@@ -696,3 +696,20 @@ Pluie :
 - Ahmad et al. 2024 (doi 10.1186/s12870-024-05541-3) et 2025 (10.1038/s41598-025-87262-7) — Niveau A · Lecture : résumés via OpenAlex, textes entiers non lus. Serre, abri de pluie, serre-filet et champ ouvert sur piment en Indonésie.
 
 Tentés sans succès : Purdue « Nitrogen loss from wet soils » (page vide à la lecture, non citée).
+
+## Lectures du 2026-12-07 : sol argileux, sol sableux, sol calcaire, amender un sol
+
+Copies de lecture dans `tmp/so/`. Aucune page citée sans ouverture. Les sources sur le sol sont des fiches de vulgarisation d'extension (grade B). Aucune ne teste le piment dans une argile, un sable ou un sol calcaire : les pages le disent.
+
+Lues en entier (texte récupéré) :
+- INRAE, Les Mots de l'agronomie, « Excès d'eau : conséquences » (4 200 contre 800 J/kg/K, 10 % d'oxygène, gâchage) : lue, B.
+- RHS, « Warming soil for sowing and planting » (argile lente à chauffer, cloche 4 à 6 semaines) et « Raised beds » (définition d'un sol lourd, mélanges, sécheresse plus rapide) : lues, B. Le texte lu ne dit pas qu'un bac se réchauffe plus tôt : la page ne le dit pas.
+- Chalker-Scott (WSU), mythes du sable et du gypse (PDF de `amender-un-sol/`, texte extrait) : lus, B.
+- Clemson HGIC 1655 (sable, gypse, 25 % et 50 % de matière organique, sols sableux) : lue, B.
+- Ou et coll. 2011, Photosynthetica (PDF de `sol-argileux/`, texte extrait) : piments immergés 1 à 3 jours en bac, grade A, hors sol.
+- Oregon State, « Add organic matter to improve garden soils » ; Maryland, « Organic matter and soil amendments » ; NC State (Pender), « Improving sandy soils » ; Utah State, « Gardening in sandy soils » et « Solutions to soil problems II : high pH » : lues, B.
+- University of Arizona AZ1415 (PDF, fer et sols calcaires) ; UC IPM, « Iron deficiency » ; NMSU H-240 (pH 7,0 à 8,5 pour le chile) ; UF/IFAS HS503 (PDF, chaulage, test de sol) ; Mississippi State (pH 6,0 à 6,5) ; Penn State, « Understanding soil pH » : lus, B.
+
+Tentés sans succès : University of Minnesota Extension (pages sur les piments et le sol vivant) en 403 depuis le script de lecture, non citées ici. Colorado State CMG 223 (chlorose ferrique des plantes ligneuses) : récupérée, non citée.
+
+Désaccords gardés dans les détails : doses de compost (2,5 à 10 cm), plafond de matière organique (20 à 50 %), doses de soufre (Utah contre Californie), pH du piment (NMSU contre Mississippi et Floride), sable dans les mélanges de bac contre sable seul dans l'argile. Les fiches françaises qui conseillent « un peu de sable » n'ont pas été relues pour ce lot.

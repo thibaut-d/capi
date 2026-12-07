@@ -1,0 +1,321 @@
+{
+  "id": "sol-calcaire",
+  "domain": "15-pleine-terre-et-sol",
+  "title": {
+    "fr": "Sol calcaire"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras pourquoi un sol calcaire bloque le fer, et ce qui aide sans abîmer la terre."
+  },
+  "brief": {
+    "fr": "Niveau 2. Sources B lues dans tmp/so : University of Arizona AZ1415, USU high pH, UC IPM, UF HS503, Mississippi State, NMSU H-240. Sources sur arbres, ornement et légumes, aucune sur piment calcaire. Désaccord de pH piment dit (NMSU 7-8,5 contre MSU, UF). Doses de soufre non retenues : divergentes. Cohérent avec Fer et Comprendre le pH."
+  },
+  "body": [],
+  "related": [
+    "fer",
+    "comprendre-le-ph",
+    "mesurer-le-ph",
+    "feuilles-jaunes",
+    "amender-un-sol",
+    "connaitre-son-sol-le-test-du-trou-d-eau",
+    "cultiver-en-bac-potager",
+    "cultiver-en-pleine-terre",
+    "compost"
+  ],
+  "tags": [
+    "sol",
+    "calcaire",
+    "pH",
+    "fer",
+    "pleine terre"
+  ],
+  "screens": [
+    {
+      "id": "c-est-quoi",
+      "icon": "texture",
+      "figure": {
+        "value": "8 à 8,5",
+        "unit": "pH",
+        "label": {
+          "fr": "dans la plupart des sols de désert riches en calcaire"
+        }
+      },
+      "title": {
+        "fr": "Un sol calcaire, c'est quoi ?"
+      },
+      "text": {
+        "fr": "Un sol calcaire contient beaucoup de calcaire, une roche. Cela fait monter son pH : il devient basique."
+      },
+      "details": {
+        "text": {
+          "fr": "University of Arizona : le carbonate de calcium s'accumule dans les sols secs, car la pluie ne suffit pas à le laver. Quand il se dissout dans l'eau, il élève le pH à 8,0 à 8,5, la plage de la plupart des sols désertiques. Utah State : ces sols contiennent de grandes quantités de « chaux libre » qui tamponne le pH et le rend très difficile à changer, et l'eau d'irrigation locale est elle aussi alcaline. Ces fiches viennent de régions sèches. Pour le pH en général, voir « Comprendre le pH »."
+        },
+        "sources": [
+          {
+            "label": "University of Arizona, AZ1415, Recognizing and treating iron deficiency in the home yard",
+            "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1415.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Solutions to soil problems II : high pH",
+            "url": "https://extension.usu.edu/yardandgarden/research/solutions-to-soil-problems-ii-high-ph",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fer-bloque",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Le fer est là, mais bloqué"
+      },
+      "text": {
+        "fr": "Dans un sol calcaire, le fer existe mais se dissout mal. Les jeunes feuilles jaunissent alors entre les nervures."
+      },
+      "details": {
+        "text": {
+          "fr": "University of Arizona : dans ces sols il y a en général beaucoup de fer, mais pas assez de fer soluble pour les plantes sensibles. Le manque se voit sur les feuilles les plus jeunes, jaune pâle ou blanches entre les nervures. Utah State : le fer est un problème très courant en sol à pH élevé. UC IPM : le manque est aussi courant quand le sol est froid, riche en calcium, mal drainé ou gorgé d'eau, ou quand les racines sont abîmées. University of Arizona : un excès d'arrosage peut déclencher ou aggraver le manque, et la sensibilité varie beaucoup d'une plante à l'autre. Ces fiches parlent d'arbres, de plantes d'ornement et de plantes de jardin, aucune ne teste le piment. Voir « Fer » et « Feuilles jaunes »."
+        },
+        "sources": [
+          {
+            "label": "University of Arizona, AZ1415, Recognizing and treating iron deficiency in the home yard",
+            "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1415.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Solutions to soil problems II : high pH",
+            "url": "https://extension.usu.edu/yardandgarden/research/solutions-to-soil-problems-ii-high-ph",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Iron deficiency",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/iron-deficiency/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "piment",
+      "icon": "pepper",
+      "title": {
+        "fr": "Quel pH pour le piment ?"
+      },
+      "text": {
+        "fr": "Les repères de pH diffèrent selon les régions et les cultures. On ne sait pas comment un piment réagit dans un sol calcaire."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Nouveau-Mexique, piment chile : pH 7,0 à 8,5."
+          },
+          {
+            "fr": "Mississippi, légumes : pH 6,0 à 6,5."
+          },
+          {
+            "fr": "Floride, légumes : pH 5,8 à 6,3."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU (piment chile, Nouveau-Mexique) : un sol bien drainé de pH 7,0 à 8,5. Mississippi State : le pH idéal des légumes est de 6,0 à 6,5, et les légumes poussent mal au-dessus de 7,5. UF/IFAS : la plupart des légumes poussent mieux entre 5,8 et 6,3. Les trois fiches se contredisent donc pour des plantes voisines, et aucune ne compare un piment dans un sol calcaire et dans un autre. Utah State vit bien avec un sol légèrement alcalin, de 7,0 à 8,0, plus facile et moins cher que de baisser le pH. « Comprendre le pH » décrit le même désaccord."
+        },
+        "sources": [
+          {
+            "label": "NMSU, Guide H-240, Growing chile peppers in gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/index.html",
+            "grade": "B"
+          },
+          {
+            "label": "Mississippi State University Extension, Test soil to find its pH value",
+            "url": "https://extension.msstate.edu/lawn-and-garden/vegetable-gardens/test-soil-find-its-ph-value",
+            "grade": "B"
+          },
+          {
+            "label": "UF/IFAS, Soil preparation and liming for vegetable gardens (HS503)",
+            "url": "https://edis.ifas.ufl.edu/publication/VH024/pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Solutions to soil problems II : high pH",
+            "url": "https://extension.usu.edu/yardandgarden/research/solutions-to-soil-problems-ii-high-ph",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mesure",
+      "icon": "flask",
+      "title": {
+        "fr": "Mesure avant d'agir"
+      },
+      "text": {
+        "fr": "Un test de sol donne le pH et le calcaire. Sans lui, on ne sait pas si le jaunissement vient du fer."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Mesure le pH : voir « Mesurer le pH »."
+          },
+          {
+            "fr": "Regarde si les jeunes feuilles jaunissent entre les nervures."
+          },
+          {
+            "fr": "Regarde l'eau : un sol trempé ou froid bloque aussi le fer."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "University of Arizona : un test de sol donne le pH et le taux de carbonate de calcium, et des analyses peuvent indiquer le fer disponible. Utah State : un laboratoire mesure le pH pour quelques dollars, et les kits vendus en jardinerie estiment le pH assez bien. UC IPM : on pose le diagnostic d'après les symptômes et les pratiques, car l'analyse des tissus peut être peu fiable. Un sol froid ou trempé, ou des racines abîmées, imitent aussi le manque de fer. Voir « Mesurer le pH »."
+        },
+        "sources": [
+          {
+            "label": "University of Arizona, AZ1415, Recognizing and treating iron deficiency in the home yard",
+            "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1415.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Solutions to soil problems II : high pH",
+            "url": "https://extension.usu.edu/yardandgarden/research/solutions-to-soil-problems-ii-high-ph",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Iron deficiency",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/iron-deficiency/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-de-chaux",
+      "icon": "shield",
+      "title": {
+        "fr": "Pas de chaux ici"
+      },
+      "text": {
+        "fr": "La chaux fait monter le pH. On n'en met que si un test montre que le sol est acide."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Fais mesurer le pH avant tout apport."
+          },
+          {
+            "fr": "Un adulte manipule la chaux ou toute poudre, avec des gants et un masque."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N'ajoute pas de chaux « pour bien faire »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UF/IFAS : n'appliquer un produit de chaulage que si un test de sol en montre le besoin. En règle générale un pH sous 5,5 indique ce besoin, et trop de chaux peut être aussi mauvais que pas assez. Mississippi State : la chaux sert aux sols acides, et un sol chaulé revient à l'acidité avec le temps. Les fiches ne disent pas en toutes lettres « pas de chaux en sol calcaire ». C'est la conclusion de la page, puisque le sol y est déjà basique. Sécurité : les fiches lues ne traitent pas de la poussière de chaux, gants, masque et adulte sont une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "UF/IFAS, Soil preparation and liming for vegetable gardens (HS503)",
+            "url": "https://edis.ifas.ufl.edu/publication/VH024/pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Mississippi State University Extension, Test soil to find its pH value",
+            "url": "https://extension.msstate.edu/lawn-and-garden/vegetable-gardens/test-soil-find-its-ph-value",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qui-aide",
+      "icon": "leaf",
+      "title": {
+        "fr": "Ce qui aide, doucement"
+      },
+      "text": {
+        "fr": "Du compost mûr en paillis aide peu à peu. Un sol trop arrosé ou froid bloque encore plus le fer."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Étale du compost mûr en paillis autour du plant."
+          },
+          {
+            "fr": "Arrose sans noyer le sol."
+          },
+          {
+            "fr": "Demande à un adulte avant tout soufre ou fer en poudre."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne mets pas de fer ordinaire sur ce sol : le plant ne le prend pas."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : du matériau organique bien composté posé en paillis corrige très lentement le manque de fer, à mesure qu'il se décompose et acidifie le sol, et on évite l'excès d'eau en espaçant les arrosages. Utah State : les sols riches en matière organique ont en moyenne un pH plus bas. University of Arizona : un fer « chélaté » (protégé par une molécule) peut dépanner, mais seul le fer chélaté convient et le fer ordinaire, comme le sulfate de fer, n'est pas absorbé. Le soufre acidifie lentement, il agit mal en sol très calcaire (University of Arizona, UC IPM) et les doses diffèrent d'une fiche à l'autre (Utah State : 6 à 10 livres par 1 000 pieds carrés par an, Californie : 1 à 4 livres par 100 pieds carrés avant plantation). La page ne retient aucune dose. Utah State rappelle de baisser le pH seulement s'il dépasse 8,0."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Iron deficiency",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/iron-deficiency/",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Solutions to soil problems II : high pH",
+            "url": "https://extension.usu.edu/yardandgarden/research/solutions-to-soil-problems-ii-high-ph",
+            "grade": "B"
+          },
+          {
+            "label": "University of Arizona, AZ1415, Recognizing and treating iron deficiency in the home yard",
+            "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1415.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bac",
+      "icon": "container",
+      "title": {
+        "fr": "Un petit volume se corrige mieux"
+      },
+      "text": {
+        "fr": "Corriger un grand sol calcaire est difficile. Dans un bac ou un pot, le volume est petit et plus facile à changer."
+      },
+      "details": {
+        "text": {
+          "fr": "University of Arizona : acidifier est peu praticable en sols secs très tamponnés, et réussit surtout en pots ou en planches dont on traite de petits volumes. Utah State propose des planches surélevées remplies de sable et de matière organique acide, ou des caisses. Aucune de ces fiches ne teste le piment. Voir « Cultiver en bac potager » et « Comprendre le pH »."
+        },
+        "sources": [
+          {
+            "label": "University of Arizona, AZ1415, Recognizing and treating iron deficiency in the home yard",
+            "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1415.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Solutions to soil problems II : high pH",
+            "url": "https://extension.usu.edu/yardandgarden/research/solutions-to-soil-problems-ii-high-ph",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

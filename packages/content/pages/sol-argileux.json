@@ -1,0 +1,365 @@
+{
+  "id": "sol-argileux",
+  "domain": "15-pleine-terre-et-sol",
+  "title": {
+    "fr": "Sol argileux"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras pourquoi un sol argileux garde l'eau et le froid, et ce qui l'aide vraiment."
+  },
+  "brief": {
+    "fr": "Niveau 2, sol de jardin. Sources B lues dans tmp/so : INRAE (eau, froid, travail du sol mouillé), RHS (définition, bacs surélevés, réchauffement), Chalker-Scott WSU (sable, gypse), Clemson, OSU, Ou 2011 (piment immergé, A, hors sol). Mythes sable et gypse dits comme ce qu'en disent les sources B. Aucun test sur piment en argile. Doses : page Amender un sol."
+  },
+  "body": [],
+  "related": [
+    "connaitre-son-sol-le-test-du-trou-d-eau",
+    "racines-asphyxiees",
+    "drainage-et-eau-stagnante",
+    "quand-planter",
+    "amender-un-sol",
+    "sol-sableux",
+    "compost",
+    "pourquoi-pailler",
+    "cultiver-en-bac-potager",
+    "saison-courte",
+    "cultiver-en-pleine-terre"
+  ],
+  "tags": [
+    "sol",
+    "argile",
+    "jardin",
+    "pleine terre"
+  ],
+  "screens": [
+    {
+      "id": "c-est-quoi",
+      "icon": "texture",
+      "title": {
+        "fr": "Un sol argileux, c'est quoi ?"
+      },
+      "text": {
+        "fr": "Un sol argileux est fait de grains très fins. Il retient bien l'eau, mais l'eau et l'air y circulent mal."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS (glossaire de la page sur les bacs surélevés) : un sol riche en particules d'argile fines est dit « lourd », dense, un peu collant et difficile à bêcher. Il draine souvent mal après la pluie et se réchauffe lentement au printemps, mais il est en général fertile et retient bien l'eau. Chalker-Scott (WSU) : l'argile fixe les éléments minéraux, mais draine et s'aère mal. Elle ajoute que l'argile n'est pas mauvaise en soi, elle pose problème quand sa structure manque. Aucune de ces fiches ne parle du piment. Pour reconnaître son sol, voir « Connaître son sol : le test du trou d'eau »."
+        },
+        "sources": [
+          {
+            "label": "RHS, Raised beds",
+            "url": "https://www.rhs.org.uk/garden-features/raised-beds",
+            "grade": "B"
+          },
+          {
+            "label": "Chalker-Scott (WSU), The Myth of Soil Amendments Part II : add sand to clay",
+            "url": "https://wpcdn.web.wsu.edu/wp-puyallup/uploads/sites/403/2015/03/soil-amendments-2.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "froid",
+      "icon": "thermometer",
+      "figure": {
+        "value": "environ 5",
+        "unit": "fois",
+        "label": {
+          "fr": "plus de chaleur pour chauffer l'eau que pour chauffer un sol sec, à poids égal"
+        }
+      },
+      "title": {
+        "fr": "Il se réchauffe tard"
+      },
+      "text": {
+        "fr": "Chauffer de l'eau demande beaucoup d'énergie. Une argile mouillée reste donc froide longtemps, et ton plant y pousse mal (voir « Dehors ou dedans »)."
+      },
+      "details": {
+        "text": {
+          "fr": "INRAE : la chaleur massique de l'eau est de 4 200 J par kilo et par degré, contre 800 pour un sol sec. Un sol est donc d'autant plus long à se réchauffer en sortie d'hiver qu'il est humide, d'où l'expression « terres froides ». Le rapport « environ 5 » est le calcul 4 200 divisé par 800, fait pour la page. RHS : une argile doit perdre de l'eau par évaporation avant de se réchauffer nettement. Une cloche ou un voile posé 4 à 6 semaines avant la plantation aide, mais sur un sol gorgé d'eau l'effet peut rester faible, et élever des plants en pot est plus pratique. Ces fiches parlent de sols et de légumes en général, pas du piment. Le seuil de 16 °C à 10-15 cm de profondeur est dans « Dehors ou dedans ? »."
+        },
+        "sources": [
+          {
+            "label": "INRAE, Les Mots de l'agronomie, Excès d'eau : conséquences",
+            "url": "https://mots-agronomie.inrae.fr/index.php?title=Exc%C3%A8s_d%27eau_%3A_cons%C3%A9quences",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, Warming soil for sowing and planting",
+            "url": "https://www.rhs.org.uk/propagation/pre-warm-soil",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eau-stagne",
+      "icon": "droplet",
+      "figure": {
+        "value": "10",
+        "unit": "%",
+        "label": {
+          "fr": "d'oxygène au moins dans l'air du sol, pour que les racines travaillent bien"
+        }
+      },
+      "title": {
+        "fr": "L'eau y stagne"
+      },
+      "text": {
+        "fr": "Après la pluie, l'eau peut rester longtemps dans une argile et chasser l'air. Le piment supporte mal d'avoir les racines dans l'eau."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Fais le test du trou d'eau : voir « Connaître son sol : le test du trou d'eau »."
+          },
+          {
+            "fr": "Si les feuilles flétrissent après la pluie, lis « Racines asphyxiées »."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N'arrose pas un sol déjà gorgé d'eau."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "INRAE : les racines respirent et exigent environ 10 % d'oxygène dans l'air du sol, teneur le plus souvent non atteinte quand l'eau sature le sol. Un sol saturé perd aussi de l'azote par dénitrification. Ou et coll. 2011 (grade A) : six piments (Capsicum annuum, baccatum, chinense, frutescens, pubescens et un baccatum sauvage) ont été immergés, parties aériennes comprises, 1 à 3 jours de suite, dans des bacs d'un mètre de diamètre, en pleine floraison. Tous ont perdu pigments, photosynthèse et ouverture des stomates, fermés après 3 jours, ce qui montre une faible résistance. C. pubescens a le mieux résisté et C. chinense le moins bien. C'est une immersion totale en bac, pas une argile qui s'engorge, et aucun test lu ne suit un piment dans une argile de jardin. « N'arrose pas un sol déjà gorgé d'eau » est une prudence de la page. Voir aussi « Drainage et eau stagnante »."
+        },
+        "sources": [
+          {
+            "label": "INRAE, Les Mots de l'agronomie, Excès d'eau : conséquences",
+            "url": "https://mots-agronomie.inrae.fr/index.php?title=Exc%C3%A8s_d%27eau_%3A_cons%C3%A9quences",
+            "grade": "B"
+          },
+          {
+            "label": "Ou et coll., Responses of pepper to waterlogging stress, Photosynthetica (2011)",
+            "url": "https://doi.org/10.1007/s11099-011-0043-x",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-mouillee",
+      "icon": "glove",
+      "title": {
+        "fr": "Ne la travaille pas mouillée"
+      },
+      "text": {
+        "fr": "Une argile bêchée trop mouillée se tasse et durcit. Attends qu'elle soit moins mouillée, et fais-la bêcher par un adulte."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Attends que la terre soit moins mouillée avant de la travailler."
+          },
+          {
+            "fr": "Demande à un adulte pour la bêche ou la fourche."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne marche pas sur la planche : fais des allées."
+          },
+          {
+            "fr": "Ne tasse pas la terre en la piétinant."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "INRAE : une intervention mécanique au-delà d'un certain seuil d'humidité détruit les mottes et refait des ensembles plus compacts, ce qu'on appelle le « gâchage », par analogie avec le plâtre travaillé par le plâtrier. Le texte ne donne pas de seuil simple pour un jardin. RHS : éviter de travailler un sol très mouillé ou gelé. Chalker-Scott : les sols structurés sont détruits facilement par le tassement. Clemson cite le travail du sol et l'aération comme moyens sûrs de réduire le tassement, sans parler du moment. Les fiches ne se contredisent donc pas franchement. Les allées reprennent « Cultiver en pleine terre ». L'aide d'un adulte pour la bêche et la fourche est une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "INRAE, Les Mots de l'agronomie, Excès d'eau : conséquences",
+            "url": "https://mots-agronomie.inrae.fr/index.php?title=Exc%C3%A8s_d%27eau_%3A_cons%C3%A9quences",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, Raised beds",
+            "url": "https://www.rhs.org.uk/garden-features/raised-beds",
+            "grade": "B"
+          },
+          {
+            "label": "Chalker-Scott (WSU), The Myth of Soil Amendments Part II : add sand to clay",
+            "url": "https://wpcdn.web.wsu.edu/wp-puyallup/uploads/sites/403/2015/03/soil-amendments-2.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson HGIC, Soil conditioning (HGIC 1655)",
+            "url": "https://hgic.clemson.edu/factsheet/soil-conditioning-establishing-a-successful-gardening-foundation/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qui-aide",
+      "icon": "leaf",
+      "title": {
+        "fr": "Ce qui aide vraiment"
+      },
+      "text": {
+        "fr": "Du compost et un paillis aident l'argile à former de petits blocs, c'est-à-dire une meilleure structure. Voir « Amender un sol »."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Du compost mûr, un peu chaque année."
+          },
+          {
+            "fr": "Un paillis végétal sur la terre."
+          },
+          {
+            "fr": "Des allées pour ne pas tasser."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "OSU : dans les sols argileux, la matière organique améliore le drainage et l'aération et aide le sol à sécher et à se réchauffer plus vite au printemps. Clemson : ajouter de la matière organique améliore les sols argileux comme les sableux. Chalker-Scott : beaucoup de problèmes de l'argile, comme l'aération et le drainage, se corrigent par une bonne gestion, dont un paillis organique, et la voie efficace est la structure, pas la texture. Les doses sont dans « Amender un sol ». Aucune de ces fiches n'est un test sur piment."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, Add organic matter to improve garden soils",
+            "url": "https://extension.oregonstate.edu/news/add-organic-matter-improve-garden-soils",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson HGIC, Soil conditioning (HGIC 1655)",
+            "url": "https://hgic.clemson.edu/factsheet/soil-conditioning-establishing-a-successful-gardening-foundation/",
+            "grade": "B"
+          },
+          {
+            "label": "Chalker-Scott (WSU), The Myth of Soil Amendments Part II : add sand to clay",
+            "url": "https://wpcdn.web.wsu.edu/wp-puyallup/uploads/sites/403/2015/03/soil-amendments-2.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "surelever",
+      "icon": "container",
+      "title": {
+        "fr": "Une planche surélevée"
+      },
+      "text": {
+        "fr": "Une planche surélevée se remplit d'une terre qui draine bien, utile si le sol est lourd. Elle sèche aussi plus vite : voir « Cultiver en bac potager »."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : un bac surélevé permet un mélange fertile et bien drainé, ce qui est utile si le sol du jardin est pauvre, lourd ou sujet à l'engorgement. Les plantes y souffrent plus vite et plus fort de la sécheresse que dans le sol du jardin, à cause du meilleur drainage. La page RHS ne parle pas du piment. Mélanges et profondeurs : « Cultiver en bac potager »."
+        },
+        "sources": [
+          {
+            "label": "RHS, Raised beds",
+            "url": "https://www.rhs.org.uk/garden-features/raised-beds",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sable",
+      "icon": "science",
+      "figure": {
+        "value": "près de 50",
+        "unit": "%",
+        "label": {
+          "fr": "de sable en volume, pour que l'argile se comporte comme un sable"
+        }
+      },
+      "title": {
+        "fr": "Le sable ne règle rien seul"
+      },
+      "text": {
+        "fr": "Mêler un peu de sable à une argile peut la rendre plus dure, comme du béton. Il en faudrait près de la moitié du volume."
+      },
+      "details": {
+        "text": {
+          "fr": "Chalker-Scott : les pores d'une argile sont tous petits et ceux d'un sable tous grands. En mêlant les deux, les petites particules d'argile comblent les grands pores du sable, d'où un sol plus dense, avec moins de pores que chacun des deux. Il faut près de 50 % de sable en volume pour que le sol prenne les caractères d'un sable, ce qui est hors de prix sur un terrain réel. Clemson : du sable seul mêlé à l'argile donne un mélange semblable à du béton, plus dur à travailler que l'argile seule. OSU : le sable seul ne retient ni eau ni éléments nutritifs et peut tasser davantage un sol argileux, il faut l'associer à un amendement organique si on l'utilise. Désaccord apparent : la RHS mélange 2 parts de sable gros pour 7 de terre et 3 de matière organique, et Clemson prévoit une part de sable dans un mélange de bac si on corrige une argile. Ce sont des mélanges de remplissage avec beaucoup de compost, pas du sable ajouté seul à une argile en place. Aucun test sur piment."
+        },
+        "sources": [
+          {
+            "label": "Chalker-Scott (WSU), The Myth of Soil Amendments Part II : add sand to clay",
+            "url": "https://wpcdn.web.wsu.edu/wp-puyallup/uploads/sites/403/2015/03/soil-amendments-2.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson HGIC, Soil conditioning (HGIC 1655)",
+            "url": "https://hgic.clemson.edu/factsheet/soil-conditioning-establishing-a-successful-gardening-foundation/",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Add organic matter to improve garden soils",
+            "url": "https://extension.oregonstate.edu/news/add-organic-matter-improve-garden-soils",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, Raised beds",
+            "url": "https://www.rhs.org.uk/garden-features/raised-beds",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gypse",
+      "icon": "flask",
+      "title": {
+        "fr": "Le gypse : pas de miracle"
+      },
+      "text": {
+        "fr": "Le gypse est une poudre de calcium. Pour un jardin, il aide rarement, et ses effets ne durent que quelques mois."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Fais analyser ton sol avant toute poudre."
+          },
+          {
+            "fr": "Un adulte manipule la poudre, avec des gants et un masque."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N'en répands pas « au cas où »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Chalker-Scott : le gypse change vraiment la structure des argiles lourdes de grandes cultures, surtout très altérées, et soigne les sols sodiques, salés, en remplaçant le sodium par du calcium. Sur les autres sols, il n'a aucun effet sur la fertilité, la structure ou le pH. Il peut même augmenter le lessivage du fer et du manganèse, d'où des carences, ou provoquer une carence en magnésium sur sol acide. Ses effets durent souvent quelques mois. Exceptions citées : régions arides et côtières à sels élevés, et sud-est des États-Unis aux argiles lourdes. Avant toute poudre, faire analyser le sol. Clemson : les effets structurants sont souvent de courte durée et à répéter chaque année. Il recommande aussi un peu de gypse pour compenser les sels d'un fumier composté, c'est un autre usage. University of Arizona : le gypse n'acidifie pas le sol. Gants et masque sont une prudence de la page, aucune fiche lue ne traite de la poussière de gypse."
+        },
+        "sources": [
+          {
+            "label": "Chalker-Scott (WSU), The Myth of Gypsum Magic",
+            "url": "https://s3.wp.wsu.edu/uploads/sites/403/2015/03/gypsum.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson HGIC, Soil conditioning (HGIC 1655)",
+            "url": "https://hgic.clemson.edu/factsheet/soil-conditioning-establishing-a-successful-gardening-foundation/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Arizona, AZ1415, Recognizing and treating iron deficiency in the home yard",
+            "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1415.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

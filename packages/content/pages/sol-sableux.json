@@ -1,0 +1,307 @@
+{
+  "id": "sol-sableux",
+  "domain": "15-pleine-terre-et-sol",
+  "title": {
+    "fr": "Sol sableux"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras pourquoi un sol sableux sèche vite et lave l'engrais, et ce qui l'aide."
+  },
+  "brief": {
+    "fr": "Niveau 2, sol de jardin. Sources B lues dans tmp/so : USU, NC State, Clemson, OSU, NMSU H-240, UMD, Chalker-Scott. Aucun test sur piment en sable : dit. Sécurité engrais reprise de Lire une étiquette d'engrais. Doses de compost : page Amender un sol."
+  },
+  "body": [],
+  "related": [
+    "connaitre-son-sol-le-test-du-trou-d-eau",
+    "amender-un-sol",
+    "compost",
+    "pourquoi-pailler",
+    "choisir-son-paillage",
+    "nourrir-le-sol-plutot-que-la-plante",
+    "combien-arroser",
+    "lire-une-etiquette-d-engrais",
+    "sol-argileux",
+    "cultiver-en-pleine-terre"
+  ],
+  "tags": [
+    "sol",
+    "sable",
+    "jardin",
+    "pleine terre"
+  ],
+  "screens": [
+    {
+      "id": "c-est-quoi",
+      "icon": "texture",
+      "title": {
+        "fr": "Un sol sableux, c'est quoi ?"
+      },
+      "text": {
+        "fr": "Un sol sableux est fait de gros grains qu'on voit à l'œil nu. Mouillé, il est rugueux et ne garde pas sa forme en boule."
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State : les sols sableux sont ceux qui contiennent au moins 70 % de sable (sable limoneux) ou 90 % (sable). Les grains ont 0,05 à 2 mm, se voient à l'œil nu, et le sol mouillé est rugueux entre les doigts. Leur faible surface et leur faible charge ne retiennent ni eau ni éléments nutritifs, donc le sable draine librement et il est pauvre. NMSU : le piment chile aime un sol bien drainé de type limon ou limon sableux, ce qui n'est pas du sable pur. Aucune fiche lue ne teste le piment en sable."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Gardening in sandy soils",
+            "url": "https://extension.usu.edu/yardandgarden/research/gardening-in-sandy-soils",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Guide H-240, Growing chile peppers in gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/index.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seche-vite",
+      "icon": "desert",
+      "figure": {
+        "value": "1,3",
+        "unit": "cm",
+        "label": {
+          "fr": "d'eau pour remouiller 30 cm de sol sableux, d'après une fiche de l'Utah"
+        }
+      },
+      "title": {
+        "fr": "L'eau le traverse vite"
+      },
+      "text": {
+        "fr": "L'eau entre vite et file vite. Quelques jours après une bonne pluie, le sol peut déjà être sec."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Pour un piment en sol sableux, on ne connaît pas de rythme d'arrosage : voir « Combien arroser ? »."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : les grains de sable sont gros, avec beaucoup d'air entre eux, donc l'eau entre vite et part aussi vite, et les plantes peuvent être « à sec » quelques jours après une bonne pluie. Un sable ne peut pas fournir l'humidité régulière dont la plupart des plantes ont besoin. Utah State : un sol sableux s'arrose souvent, et il faut environ un demi-pouce d'eau, soit 1,3 cm, pour remouiller 30 cm de profondeur. Ce chiffre est un ordre de grandeur de la fiche, pas une dose d'arrosage pour un piment. Aucun test lu ne donne un rythme d'arrosage du piment en sable."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension (Pender), Improving sandy soils",
+            "url": "https://pender.ces.ncsu.edu/news/improving-sandy-soils/",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Gardening in sandy soils",
+            "url": "https://extension.usu.edu/yardandgarden/research/gardening-in-sandy-soils",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "engrais",
+      "icon": "drop",
+      "title": {
+        "fr": "L'engrais s'en va"
+      },
+      "text": {
+        "fr": "Le sable garde mal la nourriture des plantes. Un engrais s'y lave vite, et les plants peuvent en manquer."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Demande à un adulte de donner l'engrais en petites doses, plus souvent."
+          },
+          {
+            "fr": "Fais préparer l'engrais par un adulte, avec des gants."
+          },
+          {
+            "fr": "Si ça touche les yeux ou la peau, rince à l'eau courante et préviens un adulte. Si quelqu'un en avale, un adulte appelle un centre antipoison."
+          },
+          {
+            "fr": "Range l'engrais hors de portée des enfants et des animaux."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne force pas la dose : lis l'étiquette avec un adulte."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : un sable ne stocke pas les éléments nutritifs et en contient peu, donc les engrais se lavent peu après l'apport. Les plantes montrent alors des manques, comme des feuilles jaunes, un plant petit, peu de fleurs ou peu de fruits. Clemson : un sable peut perdre beaucoup d'éléments, et de petits apports fréquents réduisent cette perte. Utah State : un sol sableux se fertilise plus souvent qu'un autre. Aucune dose n'est donnée ici, aucune fiche lue n'en fixe une pour le piment. Les gestes de sécurité sont ceux de « Lire une étiquette d'engrais » et sont une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension (Pender), Improving sandy soils",
+            "url": "https://pender.ces.ncsu.edu/news/improving-sandy-soils/",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson HGIC, Soil conditioning (HGIC 1655)",
+            "url": "https://hgic.clemson.edu/factsheet/soil-conditioning-establishing-a-successful-gardening-foundation/",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Gardening in sandy soils",
+            "url": "https://extension.usu.edu/yardandgarden/research/gardening-in-sandy-soils",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "compost",
+      "icon": "leaf",
+      "figure": {
+        "value": "2,5 à 10",
+        "unit": "cm",
+        "label": {
+          "fr": "de compost mêlés à la terre, selon les avis"
+        }
+      },
+      "title": {
+        "fr": "Le compost aide le plus"
+      },
+      "text": {
+        "fr": "Le compost retient l'eau et garde mieux la nourriture dans le sable. On en ajoute un peu chaque année."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Prends du compost mûr, pas du fumier frais."
+          },
+          {
+            "fr": "Mets des gants et lave-toi les mains ensuite."
+          },
+          {
+            "fr": "Demande à un adulte de le mêler à la terre à la bêche."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : étaler 3 à 4 pouces (7,5 à 10 cm) de compost et le mêler au sol le plus profondément possible, puis en ajouter au moins une fois par an au potager. OSU : 1 à 3 pouces (2,5 à 7,5 cm) de compost mûr, mêlés aux 6 à 8 pouces (15 à 20 cm) du dessus. Clemson : commencer à 25 % du volume ou 2 pouces dans les 6 premiers pouces. Maryland : 1 pouce par an aide à maintenir le sol. NMSU : le compost augmente la rétention d'eau et d'éléments nutritifs des sols sableux, et il aide contre les nématodes à galles, qui peuvent poser problème dans les sables. Utah State : on préfère le compost à la matière brute, plus riche en azote et moins susceptible de bloquer les minéraux. Bois, écorce et paille se composent d'abord. OSU : un fumier frais peut brûler les racines. Les doses varient du simple au quadruple, la page garde « un peu » et renvoie à « Amender un sol ». Aucun test lu n'est fait sur piment."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension (Pender), Improving sandy soils",
+            "url": "https://pender.ces.ncsu.edu/news/improving-sandy-soils/",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Add organic matter to improve garden soils",
+            "url": "https://extension.oregonstate.edu/news/add-organic-matter-improve-garden-soils",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson HGIC, Soil conditioning (HGIC 1655)",
+            "url": "https://hgic.clemson.edu/factsheet/soil-conditioning-establishing-a-successful-gardening-foundation/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Organic matter and soil amendments",
+            "url": "https://extension.umd.edu/resource/organic-matter-and-soil-amendments",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Guide H-240, Growing chile peppers in gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/index.html",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Gardening in sandy soils",
+            "url": "https://extension.usu.edu/yardandgarden/research/gardening-in-sandy-soils",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "paillis",
+      "icon": "plant",
+      "title": {
+        "fr": "Couvre la terre"
+      },
+      "text": {
+        "fr": "Un paillis végétal se décompose et ajoute peu à peu de la matière au sable. Pose-le sur une terre chaude (voir « Pourquoi pailler »)."
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : garder les plantations bien paillées, car en se décomposant le paillis ajoute de la matière organique au sol, un texte écrit pour des massifs d'ornement. Clemson : un paillis ajoute de la matière organique de façon régulière. OSU : pailler après la plantation pour garder l'humidité et continuer à construire le sol. La règle de pose sur sol chaud et de l'espace autour de la tige vient de « Pourquoi pailler ? ». Aucun test lu ne suit un piment sur sable paillé."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension (Pender), Improving sandy soils",
+            "url": "https://pender.ces.ncsu.edu/news/improving-sandy-soils/",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson HGIC, Soil conditioning (HGIC 1655)",
+            "url": "https://hgic.clemson.edu/factsheet/soil-conditioning-establishing-a-successful-gardening-foundation/",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Add organic matter to improve garden soils",
+            "url": "https://extension.oregonstate.edu/news/add-organic-matter-improve-garden-soils",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arroser",
+      "icon": "pin",
+      "title": {
+        "fr": "Arrose au pied"
+      },
+      "text": {
+        "fr": "Dans le sable, l'eau descend tout droit et s'étale peu sur les côtés. Arrose juste au-dessus des racines."
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State : l'eau descend vite dans un sable et ne se déplace guère sur le côté. Avec un goutte-à-goutte, un tuyau percé qui laisse tomber l'eau, il faut placer les goutteurs juste au-dessus de la zone des racines. Cette fiche parle d'arbres et de plantes d'ornement, pas d'un piment."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Gardening in sandy soils",
+            "url": "https://extension.usu.edu/yardandgarden/research/gardening-in-sandy-soils",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-de-miracle",
+      "icon": "shield",
+      "title": {
+        "fr": "Gypse : pas pour le sable"
+      },
+      "text": {
+        "fr": "Le gypse ne rend pas un sable plus fertile et ne l'aide pas à garder l'eau. Un test de sol dit ce qui manque vraiment."
+      },
+      "details": {
+        "text": {
+          "fr": "Chalker-Scott : le gypse n'améliore ni la fertilité ni la rétention d'eau des sols sableux, il peut gêner le transport du phosphore, du cuivre et du zinc, et ajouter du gypse à un sol sableux ou non sodique est une dépense inutile. Elle conseille une analyse du sol avant toute poudre. OSU : le sable seul ne retient ni eau ni nutriments, alors ajouter du sable à un sable n'apporte rien. Aucun test sur piment."
+        },
+        "sources": [
+          {
+            "label": "Chalker-Scott (WSU), The Myth of Gypsum Magic",
+            "url": "https://s3.wp.wsu.edu/uploads/sites/403/2015/03/gypsum.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Add organic matter to improve garden soils",
+            "url": "https://extension.oregonstate.edu/news/add-organic-matter-improve-garden-soils",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

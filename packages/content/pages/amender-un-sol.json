@@ -1,0 +1,377 @@
+{
+  "id": "amender-un-sol",
+  "domain": "15-pleine-terre-et-sol",
+  "title": {
+    "fr": "Amender un sol"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que le compost et la chaux changent au sol, et comment éviter d'en mettre trop."
+  },
+  "brief": {
+    "fr": "Niveau 2. Sources B lues dans tmp/so : UMD, Clemson, OSU, NC State, UF HS503, Mississippi State, Penn State, Chalker-Scott. Compost d'abord, chaux seulement sur test. Doses de compost divergentes dites (2,5 à 10 cm). Aucune dose de chaux, de soufre ou de gypse. Sécurité poudres : prudence de la page."
+  },
+  "body": [],
+  "related": [
+    "compost",
+    "pourquoi-pailler",
+    "choisir-son-paillage",
+    "nourrir-le-sol-plutot-que-la-plante",
+    "sol-argileux",
+    "sol-sableux",
+    "sol-calcaire",
+    "comprendre-le-ph",
+    "mesurer-le-ph",
+    "connaitre-son-sol-le-test-du-trou-d-eau",
+    "cultiver-en-pleine-terre",
+    "exces-d-engrais"
+  ],
+  "tags": [
+    "sol",
+    "amendement",
+    "compost",
+    "chaux",
+    "pleine terre"
+  ],
+  "screens": [
+    {
+      "id": "c-est-quoi",
+      "icon": "recycle",
+      "title": {
+        "fr": "Amender, c'est quoi ?"
+      },
+      "text": {
+        "fr": "Amender un sol, c'est y mêler une matière pour changer ses qualités. Le compost en est l'exemple le plus courant."
+      },
+      "details": {
+        "text": {
+          "fr": "University of Maryland : les amendements sont appliqués sur la terre du dessus ou mêlés à elle pour changer ses propriétés et aider les plantes. Par exemple le compost améliore la structure et la chaux fait monter le pH. La plupart des amendements apportent aussi des éléments nutritifs. Maryland : la plupart des plantes de jardin profitent d'une hausse de matière organique du sol. Aucune de ces fiches n'est un test sur piment."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Organic matter and soil amendments",
+            "url": "https://extension.umd.edu/resource/organic-matter-and-soil-amendments",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "teste",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Teste avant d'ajouter"
+      },
+      "text": {
+        "fr": "Un test de sol dit ce qui manque et ce qui est en trop. Sans lui, on peut abîmer le sol."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Fais une analyse de sol, ou mesure le pH."
+          },
+          {
+            "fr": "Regarde comment l'eau s'écoule : voir « Connaître son sol : le test du trou d'eau »."
+          },
+          {
+            "fr": "N'ajoute une poudre que si le test le dit."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UF/IFAS : « Don't guess, soil test ! », et n'appliquer un produit de chaulage que si un test en montre le besoin. Penn State : apporter plus de nutriments que ce que dit l'analyse nuit aux plantes, peut abaisser la qualité des fruits et retarder la récolte. Chalker-Scott : faire analyser le sol avant d'y mettre tout produit chimique, pour trouver carences, toxicités et nature du sol. Ces fiches ne sont pas écrites pour le piment, la logique est la même pour lui. Le test du trou d'eau, plus simple, est dans « Connaître son sol : le test du trou d'eau »."
+        },
+        "sources": [
+          {
+            "label": "UF/IFAS, Soil preparation and liming for vegetable gardens (HS503)",
+            "url": "https://edis.ifas.ufl.edu/publication/VH024/pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Understanding soil pH",
+            "url": "https://extension.psu.edu/understanding-soil-ph",
+            "grade": "B"
+          },
+          {
+            "label": "Chalker-Scott (WSU), The Myth of Gypsum Magic",
+            "url": "https://s3.wp.wsu.edu/uploads/sites/403/2015/03/gypsum.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "compost",
+      "icon": "leaf",
+      "figure": {
+        "value": "2,5 à 10",
+        "unit": "cm",
+        "label": {
+          "fr": "de compost mêlés à la terre, selon les avis"
+        }
+      },
+      "title": {
+        "fr": "Le compost d'abord"
+      },
+      "text": {
+        "fr": "Le compost aide les sols sableux comme les sols argileux. Il retient l'eau dans l'un et aère l'autre."
+      },
+      "details": {
+        "text": {
+          "fr": "OSU : la matière organique est le meilleur moyen d'améliorer presque tous les sols. Elle augmente la rétention d'eau et d'éléments nutritifs des sables, et améliore drainage et aération des argiles. Clemson : ajouter de la matière organique aide les sols argileux et sableux. Maryland : 2 à 4 pouces de compost (5 à 10 cm) pour de nouvelles planches très argileuses ou à terre mince, puis 1 pouce par an pour entretenir. OSU : 1 à 3 pouces (2,5 à 7,5 cm) mêlés aux 6 à 8 pouces du dessus (15 à 20 cm). NC State : 3 à 4 pouces (7,5 à 10 cm) dans un sable. Clemson : 2 pouces dans les 6 pouces du dessus, soit 25 % du volume. Les doses diffèrent et ne viennent pas de tests sur piment. Voir « Compost » pour le fabriquer."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, Add organic matter to improve garden soils",
+            "url": "https://extension.oregonstate.edu/news/add-organic-matter-improve-garden-soils",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson HGIC, Soil conditioning (HGIC 1655)",
+            "url": "https://hgic.clemson.edu/factsheet/soil-conditioning-establishing-a-successful-gardening-foundation/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Organic matter and soil amendments",
+            "url": "https://extension.umd.edu/resource/organic-matter-and-soil-amendments",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension (Pender), Improving sandy soils",
+            "url": "https://pender.ces.ncsu.edu/news/improving-sandy-soils/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-trop",
+      "icon": "ruler",
+      "figure": {
+        "value": "25",
+        "unit": "%",
+        "label": {
+          "fr": "du volume au départ, jamais plus de la moitié"
+        }
+      },
+      "title": {
+        "fr": "Pas trop d'un coup"
+      },
+      "text": {
+        "fr": "Trop de matière organique peut nuire aux plants. Commence avec un quart du volume de la couche du dessus."
+      },
+      "details": {
+        "text": {
+          "fr": "Clemson : l'ajout de matière organique est bénéfique mais trop peut nuire, commencer à 25 % du volume ou 2 pouces dans les 6 pouces du dessus, et plus de 50 % peut réduire la croissance. Clemson note aussi que 2 pouces dans 6 pouces font environ un tiers, la fiche est donc approximative. UC IPM, pour des plantations d'arbustes et d'ornement, plafonne l'apport à 20 % du volume et prévient que le sol amendé se tasse en se décomposant. Les repères vont donc de 20 à 50 % selon les cas. Aucun test sur piment."
+        },
+        "sources": [
+          {
+            "label": "Clemson HGIC, Soil conditioning (HGIC 1655)",
+            "url": "https://hgic.clemson.edu/factsheet/soil-conditioning-establishing-a-successful-gardening-foundation/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Iron deficiency",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/iron-deficiency/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mur",
+      "icon": "check",
+      "title": {
+        "fr": "Du compost mûr, pas frais"
+      },
+      "text": {
+        "fr": "Un compost mûr est sombre et stable. Un fumier frais peut brûler les racines et porter des microbes dangereux : composte-le d'abord."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Prends du compost mûr, sombre et sans odeur forte."
+          },
+          {
+            "fr": "Mets des gants et lave-toi les mains ensuite."
+          },
+          {
+            "fr": "Demande à un adulte l'origine du compost ou du fumier."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne mets pas de fumier frais près des racines."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "OSU : le fumier frais peut brûler les racines et ne doit pas être mis directement sur des planches installées, il faut le composter. Clemson : le fumier frais est riche en ammoniac et présente des risques pour la santé, il faut attendre 90 jours avant la récolte, 120 si la partie mangée touche la terre. Il peut aussi contenir des traces d'herbicides persistants. Maryland : de rares herbicides à longue durée (aminopyralide, clopyralide) ont contaminé du fumier et des composts du commerce, le risque général est très bas. Gants et lavage des mains sont une prudence de la page. « Compost » décrit un compost mûr."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, Add organic matter to improve garden soils",
+            "url": "https://extension.oregonstate.edu/news/add-organic-matter-improve-garden-soils",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson HGIC, Soil conditioning (HGIC 1655)",
+            "url": "https://hgic.clemson.edu/factsheet/soil-conditioning-establishing-a-successful-gardening-foundation/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Organic matter and soil amendments",
+            "url": "https://extension.umd.edu/resource/organic-matter-and-soil-amendments",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "comment",
+      "icon": "scissors",
+      "title": {
+        "fr": "Où le mettre ?"
+      },
+      "text": {
+        "fr": "Étale le compost, puis mêle-le avec peu de passages, ou laisse-le en surface sous un paillis. Les deux se pratiquent."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Étale le compost sur la terre."
+          },
+          {
+            "fr": "Fais-le mêler par un adulte, ou laisse-le en surface sous un paillis : voir « Pourquoi pailler ? »."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne bêche pas une terre trop mouillée."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "OSU : étaler 1 à 3 pouces de compost mûr, le mêler aux 6 à 8 pouces du dessus avec le moins de passages possible, car trop travailler le sol crée une couche dense qui gêne les racines, puis pailler après la plantation. Maryland : le compost peut aussi servir en couche de surface ou en paillis. Clemson mêle le mélange au sol avant plantation. « Nourrir le sol plutôt que la plante » décrit l'apport en surface sans bêcher. Ne travaille pas un sol trop mouillé : voir « Sol argileux ». L'aide d'un adulte pour la bêche est une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, Add organic matter to improve garden soils",
+            "url": "https://extension.oregonstate.edu/news/add-organic-matter-improve-garden-soils",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Organic matter and soil amendments",
+            "url": "https://extension.umd.edu/resource/organic-matter-and-soil-amendments",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson HGIC, Soil conditioning (HGIC 1655)",
+            "url": "https://hgic.clemson.edu/factsheet/soil-conditioning-establishing-a-successful-gardening-foundation/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chaux",
+      "icon": "flask",
+      "figure": {
+        "value": "5,5",
+        "unit": "pH",
+        "label": {
+          "fr": "en dessous, de la chaux peut servir, d'après une fiche pour légumes de Floride"
+        }
+      },
+      "title": {
+        "fr": "Chaux : seulement sur test"
+      },
+      "text": {
+        "fr": "La chaux fait monter le pH d'un sol acide. On n'en met que si un test montre que le sol est acide."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Fais mesurer le pH avant tout apport."
+          },
+          {
+            "fr": "Un adulte manipule la chaux, avec des gants et un masque."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N'en mets pas sur un sol déjà basique : voir « Sol calcaire »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UF/IFAS : la plupart des légumes poussent mieux à pH 5,8 à 6,3. Un pH sous 5,5 indique un besoin de chaux, et trop de chaux peut être aussi mauvais que pas assez. La chaux dolomitique est lente et se pose 2 à 3 mois avant plantation. Mississippi State : pH idéal de 6,0 à 6,5 pour les légumes, un sol chaulé revient à l'acidité avec le temps, on refait un test tous les trois ans, et un sable redevient acide plus vite. Penn State : le test dit quelle chaux choisir. Les repères de pH du piment divergent (voir « Comprendre le pH » et « Sol calcaire »). Aucune dose n'est retenue ici. La poussière de chaux n'est pas traitée par ces fiches, gants, masque et adulte sont une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "UF/IFAS, Soil preparation and liming for vegetable gardens (HS503)",
+            "url": "https://edis.ifas.ufl.edu/publication/VH024/pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Mississippi State University Extension, Test soil to find its pH value",
+            "url": "https://extension.msstate.edu/lawn-and-garden/vegetable-gardens/test-soil-find-its-ph-value",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Understanding soil pH",
+            "url": "https://extension.psu.edu/understanding-soil-ph",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-magique",
+      "icon": "shield",
+      "title": {
+        "fr": "Sable et gypse sans recette"
+      },
+      "text": {
+        "fr": "Du sable seul ou du gypse ne sont pas des amendements sûrs au jardin. Les détails sont dans « Sol argileux »."
+      },
+      "details": {
+        "text": {
+          "fr": "Chalker-Scott : il faut près de 50 % de sable en volume pour changer une argile, et en dessous le sol devient plus dense. Le gypse ne change que les argiles lourdes de grandes cultures et les sols salés, et ses effets durent quelques mois. Clemson dit la même chose du sable seul et note que les effets du gypse sont courts. OSU : si on utilise du sable, il faut l'associer à un amendement organique. Ces mythes ne sont pas reconnus par les fiches B lues. Aucun test sur piment."
+        },
+        "sources": [
+          {
+            "label": "Chalker-Scott (WSU), The Myth of Soil Amendments Part II : add sand to clay",
+            "url": "https://wpcdn.web.wsu.edu/wp-puyallup/uploads/sites/403/2015/03/soil-amendments-2.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Chalker-Scott (WSU), The Myth of Gypsum Magic",
+            "url": "https://s3.wp.wsu.edu/uploads/sites/403/2015/03/gypsum.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson HGIC, Soil conditioning (HGIC 1655)",
+            "url": "https://hgic.clemson.edu/factsheet/soil-conditioning-establishing-a-successful-gardening-foundation/",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Add organic matter to improve garden soils",
+            "url": "https://extension.oregonstate.edu/news/add-organic-matter-improve-garden-soils",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
