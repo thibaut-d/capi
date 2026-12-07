@@ -2412,3 +2412,15 @@ Aucune photo libre vérifiée pour ces écrans : picto en attendant.
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Brief initial : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies, couleurs riches et naturelles, un seul sujet net au centre, grande zone calme pour le texte. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque, aucune main. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Paysage 4:3, 1200 × 900. Sujet : Des graines de piment ivoire étalées en une couche mince sur une assiette en céramique blanche, posée près d'une fenêtre dans une pièce lumineuse sans soleil direct. Fond neutre.
+
+## Matériel : lot 2 — 2026-12-07
+
+Aucune photo libre vérifiée pour cet écran : picto en attendant.
+
+### guide/tuteurs-et-attaches/en-huit.webp
+- Statut : todo
+- Écran : tuteurs-et-attaches / écran en-huit
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, objectif macro, lumière naturelle douce. Une tige verte de piment et un tuteur en bambou, reliés par une bande de tissu souple nouée en huit : un rond serré sur le tuteur, un rond lâche autour de la tige, avec un peu de jeu. Arrière-plan flou de feuillage, grande zone calme pour le texte. Aucun texte, aucun chiffre, aucune lettre.

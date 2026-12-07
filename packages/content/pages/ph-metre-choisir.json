@@ -1,0 +1,314 @@
+{
+  "id": "ph-metre-choisir",
+  "domain": "25-materiel-et-equipement",
+  "title": {
+    "fr": "pH-mètre : choisir"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qu'il faut regarder dans un pH-mètre, comment le régler et l'entretenir, et quand il peut attendre."
+  },
+  "brief": {
+    "fr": "pH-mètre, objet seulement, sans marque ni prix. Cohérent avec Mesurer le pH (les gestes de mesure et de réglage y sont, cette page les renvoie), Comprendre le pH, pH en hydroponie, Le kit de départ (les appareils de pH et d'EC y sont dans « ce qui peut attendre »). Appuis B : UMass (stylos exacts s'ils sont réglés, tout appareil doit pouvoir se régler, réglage à chaque séance au début, sonde jamais plantée dans le terreau, fournitures de cuisine suffisantes), OSU hydroponie (mesurer chaque jour, rincer et ranger la sonde dans un liquide), Cornell. Bluelab (D) ne fonde aucune règle visible : réglage mensuel, liquide de conservation et bout qui ne doit pas sécher restent dans les détails comme règles de ce fabricant. « Peut attendre » pour un piment en pot de terreau est un choix de la page. Aucune source lue ne compare des modèles. Sources : sources/guide/25-materiel-et-equipement/ph-metre-choisir/sources.md et sources.md du domaine, section Pages du second lot Matériel (2026-12-07)."
+  },
+  "body": [],
+  "related": [
+    "mesurer-le-ph",
+    "comprendre-le-ph",
+    "ph-en-hydroponie",
+    "mesurer-l-ec",
+    "ec-metre-choisir",
+    "le-kit-de-depart",
+    "produits-de-culture-et-securite",
+    "solution-nutritive"
+  ],
+  "tags": [
+    "pH-mètre",
+    "matériel",
+    "étalonnage",
+    "entretien",
+    "mesure"
+  ],
+  "screens": [
+    {
+      "id": "a-quoi-ca-sert",
+      "icon": "flask",
+      "title": {
+        "fr": "À quoi sert un pH-mètre ?"
+      },
+      "text": {
+        "fr": "Un pH-mètre donne le pH de l'eau sous forme de chiffre. Pour un premier piment en pot, il peut attendre."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Utile : une culture sans terre, où le pH bouge (voir « pH en hydroponie »)"
+          },
+          {
+            "fr": "Utile : quand tu veux un chiffre plutôt qu'une couleur"
+          },
+          {
+            "fr": "Peut attendre : un premier piment en pot de terreau (voir « Le kit de départ »)"
+          },
+          {
+            "fr": "Lire le chiffre : voir « Comprendre le pH »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass (serre, grade B) : les stylos de pH, bien utilisés, donnent des pH exacts, que le cultivateur emploie pour décider tout de suite ou pour demander une analyse plus poussée. Oklahoma State (hydroponie, grade B) : sans terre, le pH et l'EC se contrôlent chaque jour. Aucune fiche lue ne dit si un débutant en pot de terreau a besoin d'un pH-mètre. « Peut attendre » est le choix de la page, comme dans « Le kit de départ ». « Comprendre le pH » dit que personne ne donne de plage pour un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quel-appareil",
+      "icon": "flask",
+      "title": {
+        "fr": "Quel genre d'appareil ?"
+      },
+      "text": {
+        "fr": "Un stylo de pH, un appareil de la taille d'un gros stylo, peut suffire. Des appareils plus grands et plus chers marchent sur le même principe."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Stylo : on le plonge dans l'eau et il affiche un chiffre"
+          },
+          {
+            "fr": "Appareil plus grand : même principe, même réglage"
+          },
+          {
+            "fr": "Bandelettes et gouttes : on lit des couleurs (voir « Mesurer le pH »)"
+          },
+          {
+            "fr": "Un stylo pH et EC existe : il demande les deux sortes de liquides de réglage"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass : les stylos de pH et d'EC sont courants, un stylo double existe, et les appareils plus chers fonctionnent sur les mêmes principes et donnent les mêmes lectures s'ils sont bien réglés. Oklahoma State parle d'un appareil combiné pour l'EC et le pH. Le besoin des deux liquides de réglage pour un stylo double est déduit de ces deux fiches. Aucun comparatif de modèles ni de marques n'a été lu : la page n'en recommande aucun."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "que-regarder",
+      "icon": "check",
+      "title": {
+        "fr": "Que regarder avant de choisir ?"
+      },
+      "text": {
+        "fr": "Un bon appareil se règle avec des liquides de référence. Sans réglage possible, il donne probablement de mauvais chiffres."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Choisis un appareil qu'on peut régler (calibrer), avec une notice."
+          },
+          {
+            "fr": "Prévois les liquides de réglage : pH 7, ou pH 4 et pH 7."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne compte pas sur un appareil qu'on plante dans le terreau : les professionnels ne le conseillent pas."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass : tous les stylos et appareils doivent être calibrés, et un appareil sans moyen de calibrage ne donne probablement pas de bons résultats. Pour un pH-mètre, le réglage se fait avec le tampon à pH 7, ou en deux points avec les tampons à pH 4 et 7. Certains appareils bon marché prétendent qu'on peut planter la sonde dans le terreau : UMass dit que cela n'a aucune base en analyse de sol et ne le recommande pas. Oklahoma State : les tampons se vendent en pH 4, 7 ou 10. Un fabricant de sondes (Bluelab, grade D) règle ses stylos en deux points, avec pH 10 si les chiffres attendus sont au-dessus de 7. Cette précision décrit ses appareils et ne fonde aucune règle ici."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Bluelab, How to calibrate your Bluelab pH Pen or Probe (fabricant de sondes)",
+            "url": "https://support.bluelab.com/calibrate-bluelab-ph-pen",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regler",
+      "icon": "droplet",
+      "title": {
+        "fr": "Comment le régler ?"
+      },
+      "text": {
+        "fr": "Tu plonges le bout de l'appareil dans un liquide de pH connu et tu ajustes le chiffre. Les gestes exacts sont dans la notice."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Règle-le au début de chaque séance, tant que tu ne vois pas de combien il se décale."
+          },
+          {
+            "fr": "Si un chiffre te surprend, règle l'appareil de nouveau avant de conclure."
+          },
+          {
+            "fr": "Jette un liquide de réglage après l'avoir utilisé."
+          },
+          {
+            "fr": "Par prudence, range les flacons fermés, hors de portée des enfants."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Par prudence, ne goûte jamais ces liquides."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass : le calibrage est indispensable, les lectures dérivent avec le temps même sur les meilleurs appareils, et il faut calibrer au début de chaque séance tant qu'on ne connaît pas la dérive. Les solutions utilisées sont jetées. Un fabricant de sondes (Bluelab, grade D) conseille pour ses appareils un réglage une fois par mois, plus souvent en usage intensif, et aussi avant la première utilisation, après un nettoyage, après un changement de piles ou si le chiffre n'est pas celui qu'on attendait. D'où la phrase « lis la notice » : le rythme dépend de l'appareil. Ranger les flacons loin des enfants et ne pas les goûter sont des prudences de la page, aucune fiche lue ne les écrit. Les étapes du réglage sont dans « Mesurer le pH »."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Bluelab, Care, Calibration & Maintenance (fabricant de sondes)",
+            "url": "https://bluelab.com/pages/care-calibration-maintenance",
+            "grade": "D"
+          },
+          {
+            "label": "Bluelab, How to calibrate your Bluelab pH Pen or Probe (fabricant de sondes)",
+            "url": "https://support.bluelab.com/calibrate-bluelab-ph-pen",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "entretien",
+      "icon": "droplet",
+      "title": {
+        "fr": "Comment l'entretenir ?"
+      },
+      "text": {
+        "fr": "Rince la sonde, le bout qui touche l'eau, après chaque mesure. Range-la ensuite comme le dit la notice."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Rince la sonde à l'eau du robinet après chaque mesure."
+          },
+          {
+            "fr": "Range-la comme le dit la notice, avec son capuchon ou dans son liquide."
+          },
+          {
+            "fr": "Si elle est sale, un adulte la nettoie comme le dit la notice."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Par prudence, ne goûte pas le liquide de conservation et garde-le hors de portée des enfants."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (hydroponie) : rincer la sonde à l'eau du robinet puis la ranger dans un liquide de nettoyage ou de conservation. Un fabricant de sondes (Bluelab, grade D) précise pour ses appareils : ne pas laisser sécher le bout de la sonde pH, sinon les chiffres peuvent être faux (il faut alors la réhydrater 24 heures dans une solution de chlorure de potassium puis la régler de nouveau), ne pas toucher le bulbe de verre avec les doigts, éviter les huiles et les matières en suspension qui encrassent le verre, renouveler le liquide de conservation environ chaque semaine. Pour la sonde d'EC, il décrit un nettoyage du bout avec quelques gouttes de nettoyant de cuisine, puis un rinçage. Ces gestes sont ceux d'un fabricant : la notice de ton appareil prime. Ne pas goûter le liquide de conservation est une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Bluelab, Care, Calibration & Maintenance (fabricant de sondes)",
+            "url": "https://bluelab.com/pages/care-calibration-maintenance",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-minimum",
+      "icon": "check",
+      "title": {
+        "fr": "Qu'est-ce qui suffit pour débuter ?"
+      },
+      "text": {
+        "fr": "Un stylo qu'on peut régler, des liquides de réglage et de l'eau distillée suffisent. Du matériel de cuisine remplace celui du laboratoire."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un stylo de pH qu'on peut régler"
+          },
+          {
+            "fr": "Des liquides de réglage : pH 7, ou pH 4 et pH 7"
+          },
+          {
+            "fr": "De l'eau distillée, de l'eau pure vendue en bidon, pour mesurer un terreau"
+          },
+          {
+            "fr": "Des gobelets et des filtres à café : pas besoin de verrerie de laboratoire"
+          },
+          {
+            "fr": "Peut attendre : un appareil cher, un stylo qui mesure aussi l'EC"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass : la liste de base comprend les tampons pH 4 et 7, de l'eau distillée, des filtres à café en panier, des bocaux et des gobelets en carton ciré achetés à l'épicerie ou à la maison, et la fiche écrit que des fournitures plus coûteuses ne donnent pas de meilleurs résultats. Ces fournitures servent surtout à mesurer un terreau, avec un adulte, comme dans « Mesurer le pH ». « Peut attendre » est le choix de la page, comme dans « Le kit de départ » : aucune fiche lue ne classe les appareils par utilité pour un débutant."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

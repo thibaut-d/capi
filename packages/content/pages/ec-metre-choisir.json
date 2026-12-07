@@ -1,0 +1,363 @@
+{
+  "id": "ec-metre-choisir",
+  "domain": "25-materiel-et-equipement",
+  "title": {
+    "fr": "EC-mètre : choisir"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que mesure un EC-mètre, comment le choisir, le régler et l'entretenir, et quand il peut attendre."
+  },
+  "brief": {
+    "fr": "EC-mètre (conductimètre), objet seulement, sans marque ni prix. Cohérent avec Mesurer l'EC (méthodes non comparables, noter la température), Comprendre l'EC (unités, ppm à échelles variables, aucun chiffre sûr pour un piment en pot de terreau), EC en hydroponie, pH-mètre : choisir, Le kit de départ. Appuis B : Cornell (le conductimètre mesure le passage du courant), UMass (réglage obligatoire, liquide étalon, sonde jamais plantée dans le terreau, solutions d'engrais mesurées directement), OSU hydroponie (liquide étalon souvent vers 1,41 mS/cm, mesure quotidienne sans terre, rinçage et rangement). Bluelab (D) ne décrit que ses produits (échelles ppm 500 et 700, nettoyage de la sonde) et ne fonde aucune règle visible. Le choix d'un appareil qui affiche des mS/cm est une prudence de la page. « Peut attendre » en pot de terreau est un choix de la page. Sources : sources/guide/25-materiel-et-equipement/ec-metre-choisir/sources.md et sources.md du domaine."
+  },
+  "body": [],
+  "related": [
+    "mesurer-l-ec",
+    "comprendre-l-ec",
+    "ec-en-hydroponie",
+    "ph-metre-choisir",
+    "le-kit-de-depart",
+    "solution-nutritive",
+    "accumulation-de-sels",
+    "produits-de-culture-et-securite"
+  ],
+  "tags": [
+    "EC-mètre",
+    "conductimètre",
+    "matériel",
+    "étalonnage",
+    "mesure"
+  ],
+  "screens": [
+    {
+      "id": "a-quoi-ca-sert",
+      "icon": "flask",
+      "title": {
+        "fr": "À quoi sert un EC-mètre ?"
+      },
+      "text": {
+        "fr": "Un EC-mètre, ou conductimètre, mesure la quantité de sels dissous dans l'eau, engrais compris. Pour un piment en pot de terreau, il peut attendre."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Utile : une culture sans terre, pour suivre l'eau riche en engrais (voir « EC en hydroponie »)"
+          },
+          {
+            "fr": "Peut attendre : un premier piment en pot de terreau (voir « Le kit de départ »)"
+          },
+          {
+            "fr": "Ce que dit l'EC : voir « Comprendre l'EC »"
+          },
+          {
+            "fr": "Comment mesurer : voir « Mesurer l'EC »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell : le conductimètre mesure le passage d'un courant électrique dans une solution, et plus il y a de sels, mieux le courant passe. UMass : les stylos d'EC servent à contrôler une solution d'engrais, par exemple pour vérifier un injecteur de serre. Oklahoma State (hydroponie) : l'EC et le pH se contrôlent chaque jour sans terre. « Comprendre l'EC » dit que pour un piment en pot de terreau on ne connaît pas de chiffre sûr : « peut attendre » est le choix de la page, comme dans « Le kit de départ »."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Mattson, Testing container media (document de cours)",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "unites",
+      "icon": "ruler",
+      "title": {
+        "fr": "Quelle unité sur l'écran ?"
+      },
+      "text": {
+        "fr": "Regarde l'unité affichée : l'EC en mS/cm ou dS/m, ou un ppm. Le ppm dépend de l'échelle de l'appareil."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "mS/cm et dS/m : le même nombre, c'est l'EC"
+          },
+          {
+            "fr": "ppm : un calcul fait à partir de l'EC, avec des échelles qui changent d'un appareil à l'autre"
+          },
+          {
+            "fr": "Pour comparer avec ce guide : un appareil qui affiche l'EC en mS/cm"
+          },
+          {
+            "fr": "Toutes les unités : voir « Comprendre l'EC »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "« Comprendre l'EC » détaille les unités. Oklahoma State parle de la conductivité en mS/cm, parfois en µS/cm. Un fabricant de sondes (Bluelab, grade D) décrit des appareils qui affichent l'EC, les mS/cm, un « CF », ou des ppm sur deux échelles (500 et 700) : il montre que deux appareils peuvent donner deux ppm pour la même eau, mais ne fonde aucune règle. Choisir un affichage en mS/cm est une prudence de la page, pour comparer avec les chiffres des fiches d'extension, qui sont en mS/cm ou dS/m."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Bluelab, Care, Calibration & Maintenance (fabricant de sondes)",
+            "url": "https://bluelab.com/pages/care-calibration-maintenance",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "que-regarder",
+      "icon": "check",
+      "title": {
+        "fr": "Que regarder avant de choisir ?"
+      },
+      "text": {
+        "fr": "Comme un pH-mètre, il doit se régler avec un liquide étalon, un liquide dont l'EC est connue. Sans réglage possible, ses chiffres risquent d'être faux."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Choisis un appareil qu'on peut régler, avec une notice."
+          },
+          {
+            "fr": "Prévois le liquide étalon qui va avec."
+          },
+          {
+            "fr": "Vérifie l'unité affichée : de préférence des mS/cm."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne compte pas sur un appareil qu'on plante dans le terreau : les professionnels ne le conseillent pas."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass : tous les stylos et appareils, d'EC comme de pH, doivent être calibrés, et un appareil sans moyen de calibrage ne donne probablement pas de bons résultats. Le stylo d'EC se règle avec une solution étalon d'EC connue. Oklahoma State : un liquide étalon a une EC précise, le plus souvent 1,41 mS/cm. Planter la sonde dans le terreau : UMass dit que cela n'a aucune base en analyse de sol."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regler",
+      "icon": "droplet",
+      "title": {
+        "fr": "Comment le régler ?"
+      },
+      "text": {
+        "fr": "Tu plonges le bout de l'appareil dans le liquide étalon, tu attends que le chiffre se stabilise, puis tu ajustes. Lis la notice pour le geste exact."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Règle-le au début de chaque séance, tant que tu ne vois pas de combien il se décale."
+          },
+          {
+            "fr": "Jette le liquide étalon après l'avoir utilisé."
+          },
+          {
+            "fr": "Par prudence, range le flacon fermé, hors de portée des enfants."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne réutilise pas un liquide étalon déjà servi."
+          },
+          {
+            "fr": "Par prudence, ne goûte jamais ce liquide."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass : le liquide étalon d'EC s'emploie comme les tampons de pH, le stylo posé dans un petit gobelet jusqu'à une lecture stable, avec un ajustement si besoin, et les solutions utilisées sont jetées. Les lectures dérivent avec le temps : calibrer au début de chaque séance tant qu'on ne connaît pas la dérive. Oklahoma State : sur son appareil, on règle l'EC lue sur celle du liquide en tournant un bouton. Un fabricant de sondes (Bluelab, grade D) conseille pour ses stylos un réglage une fois par mois. Ranger le flacon loin des enfants et ne pas le goûter sont des prudences de la page. Note la méthode et la température comme dans « Mesurer l'EC »."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Bluelab, Care, Calibration & Maintenance (fabricant de sondes)",
+            "url": "https://bluelab.com/pages/care-calibration-maintenance",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "entretien",
+      "icon": "droplet",
+      "title": {
+        "fr": "Comment l'entretenir ?"
+      },
+      "text": {
+        "fr": "Rince la sonde, le bout qui touche l'eau, après chaque mesure. Range-la ensuite comme le dit la notice."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Rince la sonde à l'eau du robinet après chaque mesure."
+          },
+          {
+            "fr": "Range-la comme le dit la notice, avec son capuchon ou dans son liquide."
+          },
+          {
+            "fr": "Si elle est sale, un adulte la nettoie comme le dit la notice."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Par prudence, ne goûte pas le liquide de conservation et garde-le hors de portée des enfants."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (hydroponie) : rincer la sonde à l'eau du robinet puis la ranger dans un liquide de nettoyage. Un fabricant de sondes (Bluelab, grade D) explique que des dépôts de saleté, d'huile et de sels s'accumulent sur ses capteurs et faussent les chiffres : il nettoie le bout avec quelques gouttes de nettoyant de cuisine puis rince jusqu'à ce que l'eau forme un film sans perles. C'est le geste de ce fabricant, la notice de ton appareil prime, et le nettoyage par un adulte est une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Bluelab, Care, Calibration & Maintenance (fabricant de sondes)",
+            "url": "https://bluelab.com/pages/care-calibration-maintenance",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "terre-ou-eau",
+      "icon": "droplet",
+      "title": {
+        "fr": "En terre ou sans terre ?"
+      },
+      "text": {
+        "fr": "Sans terre, tu plonges la sonde dans l'eau du bac. Avec du terreau, on mesure plutôt l'eau qu'on en sort."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Sans terre : mesure l'eau du bac (voir « EC en hydroponie »)"
+          },
+          {
+            "fr": "Terreau : ne plante pas la sonde dedans (voir « Mesurer l'EC »)"
+          },
+          {
+            "fr": "Compare seulement des mesures prises de la même façon"
+          },
+          {
+            "fr": "Pour un piment en pot de terreau, personne ne donne de chiffre sûr"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass : l'EC d'une solution d'engrais se mesure directement avec le stylo, tandis qu'un terreau se teste en extrayant le liquide avec de l'eau distillée. Cornell : les appareils ne mesurent qu'une solution dans l'eau et ne s'insèrent pas dans le terreau. « Mesurer l'EC » dit qu'une mesure dans le bac, une eau de drainage et un extrait de terreau ne répondent pas à la même question, et « Comprendre l'EC » qu'on ne connaît pas de chiffre sûr pour un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Mattson, Testing container media (document de cours)",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-minimum",
+      "icon": "check",
+      "title": {
+        "fr": "Qu'est-ce qui suffit pour débuter ?"
+      },
+      "text": {
+        "fr": "Un EC-mètre qu'on peut régler et un liquide étalon suffisent. Pour un pot de terreau, tu peux attendre."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un EC-mètre qu'on peut régler, avec sa notice"
+          },
+          {
+            "fr": "Un liquide étalon, souvent vers 1,41 mS/cm : le chiffre exact est dans la notice"
+          },
+          {
+            "fr": "De l'eau distillée, de l'eau pure vendue en bidon, pour un extrait de terreau"
+          },
+          {
+            "fr": "Peut attendre : un appareil qui mesure aussi le pH, ou un appareil cher"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State : un liquide étalon a une EC précise, le plus souvent 1,41 mS/cm, et des appareils combinés pour l'EC et le pH existent. UMass : l'eau distillée sert aux extraits de terreau, et des fournitures de cuisine donnent d'aussi bons résultats que du matériel de laboratoire. Le chiffre exact d'un liquide est celui de la notice : le 1,41 est celui que cite la fiche. « Peut attendre » est le choix de la page, aucune fiche lue ne classe les appareils par utilité pour un débutant."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
