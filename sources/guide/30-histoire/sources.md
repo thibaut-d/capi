@@ -116,3 +116,19 @@
   · Droits : **inspiration seule**
   · Pages : « Les semenciers de référence », « Festivals et communautés du piment »
   · Ce qu'on y prend : l'histoire d'un des plus gros stocks de graines de piment d'Europe.
+
+## Pages « Origine des piments » et « Diffusion mondiale du piment » (2026-12-07)
+
+Aucune source Wikipédia (grade E) ne fonde un fait visible de ces deux pages. Textes gardés dans `tmp/bo/` et `tmp/barboza2022.txt`.
+
+- Barboza et al. 2022, monographie, https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/ — niveau **A**. Relue dans le texte complet (Europe PMC) : section « Domestication » (cinq espèces domestiquées indépendamment, restes vers 8000 avant notre ère au nord du Pérou d'après Dillehay 2017, trois espèces andines vers 4000-4500 avant notre ère, mot « piment » en proto-otomangue vers 4500 avant notre ère), « Taxonomic history » (lettre de Chanca de 1494, dessins de Fuchs de 1542), propagation hors des Amériques après Colomb d'après Powis et al. 2013, origines supposées du chinense (Amazonie), du baccatum (Amazonie bolivienne et vallées andines) et du pubescens (Andes du sud, aucune population sauvage confirmée). Les articles de Dillehay et Powis, cités de seconde main, ne sont pas relus.
+- Kraft et al. 2014, PNAS, https://pmc.ncbi.nlm.nih.gov/articles/PMC4035960/ — niveau **A**, résumé lu par l'API Europe PMC (le texte complet renvoie une erreur serveur, `tmp/bo/kraft-meta.json`) : centre-est ou nord-est du Mexique, quatre preuves croisées, génétique seule plutôt nord-est.
+- Chiou et al. 2024, PNAS 121 (le `sources.md` plus haut l'appelle « Kistler et al. » par erreur : les auteurs sont Chiou, Lira-Noriega, Gallaga, Hastorf, Aguilar-Meléndez), https://pmc.ncbi.nlm.nih.gov/articles/PMC11588045/ — niveau **A**, CC BY-NC-ND 4.0, texte complet lu par l'API Europe PMC (`tmp/bo/kistler2024.txt`) : plaines du Yucatán et de la côte sud du Guerrero, au moins deux événements, graines rares, graines de Tehuacán non retrouvées.
+- Perry et al. 2007, Science, https://pubmed.ncbi.nlm.nih.gov/17303753/ — niveau **A**, résumé lu par l'API Europe PMC (`tmp/bo/perry-meta.json`, article payant) : amidon de piment sur sept sites, avec du maïs.
+- Tripodi et al. 2021, PNAS 118, https://pmc.ncbi.nlm.nih.gov/articles/PMC8403938/ — niveau **A**, CC BY 4.0, texte complet lu (`tmp/bo/tripodi2021.txt`) : ressemblances génétiques entre Amérique, Afrique et Asie, routes portugaise et de l'argent « qui peuvent être invoquées », route trans-Pacifique d'avant 1492 discutée, rôle de l'Afrique.
+- Silvar et al. 2022, Plants 11, https://pmc.ncbi.nlm.nih.gov/articles/PMC9699223/ — niveau **B** (l'introduction d'un article de recherche), CC BY, lue en texte complet (`tmp/bo/iberia2022.txt`) : arrivée en péninsule Ibérique après Colomb, puis Méditerranée, Afrique, Inde, Chine ; centre secondaire de diversification ; l'annuum dominant car arrivé le premier (hypothèse citée).
+
+Tentés sans succès :
+- Kraft et al. 2014 en texte complet : l'API Europe PMC répond « 500 » et pnas.org est bloqué par un contrôle anti-robot. Seul le résumé est cité.
+- Dillehay et al. 2017 et Powis et al. 2013 : non ouverts, cités seulement comme « d'après la monographie ».
+- Dates d'arrivée en Italie, en Hongrie, en Angleterre, en Chine, au Japon et en Corée, qu'on lit sur Wikipédia : non retenues, aucune source A ou B ouverte pour les confirmer.

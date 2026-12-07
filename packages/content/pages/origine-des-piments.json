@@ -1,0 +1,302 @@
+{
+  "id": "origine-des-piments",
+  "domain": "30-histoire",
+  "title": {
+    "fr": "Origine des piments"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras d'où viennent les piments, ce que montrent les vieux restes et ce qui reste discuté."
+  },
+  "brief": {
+    "fr": "Origine et domestication d'après des études (monographie Barboza 2022, Kraft 2014 et Perry 2007 en résumé, Chiou 2024), toutes de grade A. Les dates et les lieux sont donnés comme des estimations, et le désaccord sur le lieu de domestication de l'annuum est montré sans trancher. Aucune source de grade C, D ou E ne fonde un fait visible. Pas de photo libre trouvée utile pour une carte : entrée Statut todo dans TODO-IMAGES.md."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "les-ameriques",
+      "icon": "origin",
+      "title": {
+        "fr": "Les piments viennent des Amériques"
+      },
+      "text": {
+        "fr": "Toutes les espèces de piment sont nées dans les Amériques. Les cinq cultivées y ont été choisies et semées par des peuples, bien avant les Européens."
+      },
+      "details": {
+        "text": {
+          "fr": "La monographie de Barboza et al. (2022) écrit que cinq espèces ont été domestiquées indépendamment pour leurs fruits, dans des régions différentes d'Amérique centrale et d'Amérique du Sud. Perry et al. (2007) donnent des traces de piment sur des sites archéologiques allant de 6 000 ans avant aujourd'hui jusqu'à l'arrivée des Européens. Chiou et al. (2024) proposent comme zone de l'ancêtre commun du genre le nord des Andes, et disent que des espèces sauvages ont probablement gagné les Caraïbes, l'Amérique centrale et le Mexique avant l'arrivée des humains. C'est une hypothèse."
+        },
+        "sources": [
+          {
+            "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/",
+            "grade": "A"
+          },
+          {
+            "label": "Perry et al. (2007), Starch fossils and the domestication and dispersal of chili peppers (Capsicum spp. L.) in the Americas, Science (résumé)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/17303753/",
+            "grade": "A"
+          },
+          {
+            "label": "Chiou et al. (2024), Interdisciplinary insights into the cultural and chronological context of chili pepper (Capsicum annuum var. annuum L.) domestication in Mexico, PNAS 121",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11588045/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-plus-vieux-restes",
+      "icon": "hourglass",
+      "figure": {
+        "value": "10 000",
+        "unit": "ans",
+        "label": {
+          "fr": "environ, l'âge de restes de piment trouvés près d'habitations, au nord du Pérou"
+        }
+      },
+      "title": {
+        "fr": "Des restes très anciens"
+      },
+      "text": {
+        "fr": "Des restes de piment ont été trouvés près d'anciennes habitations du nord du Pérou. Cela ne dit pas encore si ces piments étaient cultivés."
+      },
+      "details": {
+        "text": {
+          "fr": "La monographie (Barboza et al. 2022) écrit que des restes de Capsicum associés à des habitations du nord du Pérou datent d'environ 8000 avant notre ère, d'après Dillehay et al. (2017), article non relu ici. 8000 avant notre ère font environ 10 000 ans. La monographie parle de présence de piment, pas de domestication. Chiou et al. (2024) écrivent que la domestication des cinq espèces a commencé il y a au moins 10 000 ans dans les Néotropiques, avec parfois plusieurs événements pour une même espèce."
+        },
+        "sources": [
+          {
+            "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/",
+            "grade": "A"
+          },
+          {
+            "label": "Chiou et al. (2024), Interdisciplinary insights into the cultural and chronological context of chili pepper (Capsicum annuum var. annuum L.) domestication in Mexico, PNAS 121",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11588045/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cinq-fois",
+      "icon": "plant",
+      "title": {
+        "fr": "Cinq espèces, cinq histoires"
+      },
+      "text": {
+        "fr": "Les cinq espèces ont été domestiquées chacune de son côté. Domestiquer, c'est choisir et semer des plants au fil des générations."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Andes : frutescens, chinense et baccatum auraient été mangés ou cultivés dès 4500 à 4000 avant notre ère."
+          },
+          {
+            "fr": "Mexique : des linguistes retrouvent un mot pour « piment » dans une langue ancienne, vers 4500 avant notre ère."
+          },
+          {
+            "fr": "Les dates varient selon les chercheurs."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Barboza et al. (2022) : au moins trois espèces (frutescens, chinense, baccatum) auraient été cultivées ou consommées le long des Andes vers 4000 à 4500 avant notre ère, d'après Perry et al. (2007), Clement et al. (2010) et Kraft et al. (2014). La paléolinguistique reconstruit les mots de langues disparues. Pour le proto-otomangue, la plus ancienne langue mère pour laquelle un mot « piment » se reconstruit, la monographie donne environ 4500 avant notre ère et conclut que les piments étaient reconnus et peut-être mangés. Chiou et al. (2024) notent que certaines espèces ont peut-être été domestiquées plusieurs fois au même endroit. Les dates sont des estimations."
+        },
+        "sources": [
+          {
+            "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/",
+            "grade": "A"
+          },
+          {
+            "label": "Kraft et al. (2014), Multiple lines of evidence for the origin of domesticated chili pepper, Capsicum annuum, in Mexico, PNAS 111 (résumé)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4035960/",
+            "grade": "A"
+          },
+          {
+            "label": "Chiou et al. (2024), Interdisciplinary insights into the cultural and chronological context of chili pepper (Capsicum annuum var. annuum L.) domestication in Mexico, PNAS 121",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11588045/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "piment-et-mais",
+      "icon": "basket",
+      "figure": {
+        "value": "7",
+        "unit": "sites",
+        "label": {
+          "fr": "des Bahamas au sud du Pérou, avec de l'amidon de piment"
+        }
+      },
+      "title": {
+        "fr": "Le piment et le maïs, ensemble"
+      },
+      "text": {
+        "fr": "Sur sept sites, des Bahamas au sud du Pérou, on a retrouvé de l'amidon de piment, la réserve de sucre de la plante. Le maïs et le piment formaient déjà un duo alimentaire."
+      },
+      "details": {
+        "text": {
+          "fr": "Résumé de Perry et al. (2007, Science, article payant, seul le résumé a été lu) : un type de grain d'amidon propre au genre Capsicum permet d'identifier le piment sur des sites archéologiques. Il a été trouvé sur sept sites datés de 6 000 ans avant aujourd'hui jusqu'au contact avec les Européens, des Bahamas au sud du Pérou. Les auteurs concluent que le maïs et le piment formaient un ensemble de plantes alimentaires ancien et répandu dans les Néotropiques, antérieur à la poterie dans certaines régions."
+        },
+        "sources": [
+          {
+            "label": "Perry et al. (2007), Starch fossils and the domestication and dispersal of chili peppers (Capsicum spp. L.) in the Americas, Science (résumé)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/17303753/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ou-l-annuum",
+      "icon": "search",
+      "title": {
+        "fr": "Où l'annuum a-t-il été domestiqué ?"
+      },
+      "text": {
+        "fr": "Pour l'annuum, le piment du jalapeño, deux équipes de chercheurs ne s'accordent pas sur le lieu. Toutes deux parlent de plusieurs zones possibles au Mexique."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "2014 : le centre-est du Mexique, avec la vallée de Tehuacán, ou le nord-est."
+          },
+          {
+            "fr": "2014, l'ADN seul : plutôt le nord-est."
+          },
+          {
+            "fr": "2024 : au moins deux foyers, dont le Yucatán et la côte sud du Guerrero, des plaines."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Kraft et al. (2014, résumé lu) croisent quatre preuves : modèles de répartition des espèces, paléolinguistique, génétique par microsatellites et restes de plantes. Ils concluent que la domestication de l'annuum a pu avoir lieu dans l'une ou dans les deux zones, le nord-est et le centre-est du Mexique. La génétique seule soutient plutôt le nord, l'ensemble des preuves plutôt le centre-est, où des restes antérieurs à la poterie ont été trouvés dans la vallée de Tehuacán. Chiou et al. (2024) combinent des graines anciennes mesurées, des modèles de climat sur 20 000 ans et des sites archéologiques. Leurs résultats remettent en cause l'idée d'une domestication en hautes terres ou en grottes sèches. Ils indiquent des plaines, la péninsule du Yucatán et la côte sud du Guerrero, et proposent au moins deux événements non simultanés. Ils disent que leurs conclusions rejoignent l'hypothèse de plusieurs régions de Kraft et al. Ils n'ont pas pu examiner les graines célèbres de Tehuacán. Les deux études n'utilisent pas les mêmes méthodes."
+        },
+        "sources": [
+          {
+            "label": "Kraft et al. (2014), Multiple lines of evidence for the origin of domesticated chili pepper, Capsicum annuum, in Mexico, PNAS 111 (résumé)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4035960/",
+            "grade": "A"
+          },
+          {
+            "label": "Chiou et al. (2024), Interdisciplinary insights into the cultural and chronological context of chili pepper (Capsicum annuum var. annuum L.) domestication in Mexico, PNAS 121",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11588045/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-autres-especes",
+      "icon": "mountain",
+      "title": {
+        "fr": "Et les quatre autres espèces ?"
+      },
+      "text": {
+        "fr": "Pour les autres espèces, on parle surtout d'hypothèses. Le rocoto n'a même pas de plante sauvage confirmée."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Chinense : plaines du nord et du centre de l'Amazonie, selon des hypothèses"
+          },
+          {
+            "fr": "Baccatum : Amazonie bolivienne et vallées entre les Andes, selon des hypothèses"
+          },
+          {
+            "fr": "Rocoto : probablement les Andes du sud, sans plante sauvage confirmée"
+          },
+          {
+            "fr": "Frutescens : très peu étudié"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Barboza et al. (2022). Chinense : les formes sauvages auraient vécu dans les plaines du nord et du centre du bassin amazonien, où l'on pense que la domestication a eu lieu. Baccatum : le principal centre de domestication serait l'Amazonie bolivienne et les vallées entre les Andes. Pubescens : originaire de Bolivie et du Pérou, probablement des Andes du sud à moyenne altitude, mais aucune population sauvage confirmée n'a été notée. Chiou et al. (2024) écrivent que l'histoire de la domestication du frutescens reste largement inexplorée."
+        },
+        "sources": [
+          {
+            "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/",
+            "grade": "A"
+          },
+          {
+            "label": "Chiou et al. (2024), Interdisciplinary insights into the cultural and chronological context of chili pepper (Capsicum annuum var. annuum L.) domestication in Mexico, PNAS 121",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11588045/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "book",
+      "title": {
+        "fr": "Ce qu'on ne sait pas encore"
+      },
+      "text": {
+        "fr": "Les dates et les lieux changent selon les chercheurs, et de nouveaux restes peuvent encore les déplacer."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Les graines de piment sont rares dans les fouilles du Mexique."
+          },
+          {
+            "fr": "Une même plante peut avoir été domestiquée plusieurs fois, à plusieurs endroits."
+          },
+          {
+            "fr": "Les chercheurs n'emploient pas tous les mêmes méthodes."
+          },
+          {
+            "fr": "Les dates avant notre ère sont des estimations."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Chiou et al. (2024) notent que les graines de piment sont rares dans les contextes archéologiques du Mexique et que peu ont pu être datées directement au carbone 14. Kraft et al. (2014) écrivent qu'il est difficile de situer avec précision le temps et le lieu d'origine d'une plante quand les restes anciens et la répartition génétique sont peu parlants."
+        },
+        "sources": [
+          {
+            "label": "Chiou et al. (2024), Interdisciplinary insights into the cultural and chronological context of chili pepper (Capsicum annuum var. annuum L.) domestication in Mexico, PNAS 121",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11588045/",
+            "grade": "A"
+          },
+          {
+            "label": "Kraft et al. (2014), Multiple lines of evidence for the origin of domesticated chili pepper, Capsicum annuum, in Mexico, PNAS 111 (résumé)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4035960/",
+            "grade": "A"
+          }
+        ]
+      }
+    }
+  ],
+  "related": [
+    "le-monde-des-capsicum",
+    "les-especes-cultivees",
+    "diffusion-mondiale-du-piment",
+    "capsicum-chinense",
+    "capsicum-baccatum",
+    "capsicum-pubescens"
+  ],
+  "tags": [
+    "histoire",
+    "origine",
+    "domestication"
+  ]
+}

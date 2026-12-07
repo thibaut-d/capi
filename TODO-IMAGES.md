@@ -2523,3 +2523,36 @@ Photo libre posée : « Sphinx et grosses chenilles » (sphinx du tabac couvert 
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Prompt : Photographie éditoriale réaliste, objectif macro, lumière naturelle douce. Le dessous d'une feuille de piment vert, avec un acarien prédateur clair à longues pattes, en forme de goutte, qui avance près de plusieurs minuscules acariens rouges et de fines toiles. Grande zone calme pour le texte. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
+
+
+## Pages Comprendre le piment : espèces, origine, diffusion, flexuosum (2026-12-07)
+
+Photos libres posées (Commons, licence et auteur lus par l'API) : fleur de rocoto, fleur d'annuum et fleur de flexuosum, plus trois photos déjà publiées sur les pages d'espèces. Deux cartes seraient utiles. Une carte originale se dessine à la main : aucune carte libre dont le contenu colle n'a été trouvée.
+
+### guide/les-especes-cultivees/une-fleur-de-rocoto.webp
+- Statut : done — 2026-12-07, recadrée en carré, 800 × 800. [Micah Talkiewicz, CC-BY-SA-4.0](https://commons.wikimedia.org/wiki/File:Capsicum_pubescens_flower_and_bud.JPG)
+- Écran : les-especes-cultivees / la-fleur (comparatif)
+
+### guide/les-especes-cultivees/une-fleur-d-annuum.webp
+- Statut : done — 2026-12-07, recadrée en carré, 800 × 800. [Ranjithsiji, CC-BY-SA-4.0](https://commons.wikimedia.org/wiki/File:Capsicum_annuum_flower_DSC_4532.jpg)
+- Écran : les-especes-cultivees / l-annuum
+
+### guide/capsicum-flexuosum-le-piment-qui-supporte-le-gel/une-fleur-de-flexuosum.webp
+- Statut : done — 2026-12-07, recadrée en carré, 800 × 800. [Horticulturalist RJ, CC-BY-SA-4.0](https://commons.wikimedia.org/wiki/File:Capsicum_flexuosum_at_flowering.jpg)
+- Écran : capsicum-flexuosum-le-piment-qui-supporte-le-gel / un-piment-sauvage
+
+### guide/origine-des-piments/ou-l-annuum.webp
+- Statut : todo
+- Écran : origine-des-piments / écran ou-l-annuum
+- Taille : 1200 × 900, paysage 4:3
+- Style : carte simple, fond ivoire, pinceau (charte § 2), aucun texte dans l'image
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief : carte du Mexique avec trois zones repérées par des taches de couleur, sans noms écrits : le centre-est (vallée de Tehuacán), le nord-est, et les plaines du Yucatán et de la côte sud du Guerrero. Les zones sont des estimations : bords flous.
+
+### guide/diffusion-mondiale-du-piment/les-routes.webp
+- Statut : todo
+- Écran : diffusion-mondiale-du-piment / écran les-routes
+- Taille : 1200 × 900, paysage 4:3
+- Style : carte simple, fond ivoire, pinceau (charte § 2), aucun texte dans l'image
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief : carte du monde avec deux routes en traits fins : la route portugaise (Brésil, côte d'Afrique, Inde, Chine) et la route espagnole de l'argent (Pérou et Mexique vers la Chine). Routes en pointillés : ce sont des hypothèses.

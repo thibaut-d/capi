@@ -1,0 +1,286 @@
+{
+  "id": "les-especes-cultivees",
+  "domain": "29-botanique",
+  "title": {
+    "fr": "Les espèces cultivées"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras nommer les cinq espèces de piment cultivées et les reconnaître avec quelques signes simples."
+  },
+  "brief": {
+    "fr": "Page de repérage des cinq espèces cultivées, sans répéter les pages d'espèces. Source principale : la clé des espèces domestiquées de la monographie du genre (Barboza et al., PhytoKeys 2022, grade A) pour fleur, calice, graines. Tripodi 2021 (grade A) pour les erreurs de classement dans les banques de graines et pour la place de l'annuum. Aucun signe n'est donné comme suffisant seul. Photos libres de Commons (fleurs de rocoto et d'annuum), deux photos déjà publiées sur les pages baccatum, chinense et frutescens."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "cinq-especes",
+      "icon": "species",
+      "title": {
+        "fr": "Cinq espèces de piment"
+      },
+      "text": {
+        "fr": "On cultive cinq espèces de piment. Une espèce est un grand groupe de plantes qui se ressemblent."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "annuum : jalapeño, cayenne et poivron, un piment doux sans piquant"
+          },
+          {
+            "fr": "baccatum : l'ají amarillo"
+          },
+          {
+            "fr": "chinense : l'habanero et le Scotch bonnet"
+          },
+          {
+            "fr": "frutescens : le tabasco"
+          },
+          {
+            "fr": "pubescens : le rocoto"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "La monographie du genre (Barboza et al. 2022) écrit que la plupart des travaux de classement et de sélection reconnaissent cinq espèces domestiquées, cultivées pour leur fruit. Un recueil de l'UC Santa Cruz (2016) donne le même découpage avec des noms d'usage : frutescens pour le tabasco, baccatum pour les ajís, chinense pour les habaneros. Tripodi et al. (2021) écrivent que l'annuum est l'espèce la plus cultivée dans le monde. Les frontières entre annuum, chinense et frutescens font débat. La monographie parle d'un « complexe annuum » dont la place du chinense est discutée depuis 1957, et une étude de l'ADN des chloroplastes place le chinense plus près de l'ancêtre sauvage de l'annuum que du frutescens. Le nom d'espèce donné à une variété peut donc changer d'un livre à l'autre."
+        },
+        "sources": [
+          {
+            "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/",
+            "grade": "A"
+          },
+          {
+            "label": "Tripodi et al. (2021), Global range expansion history of pepper (Capsicum spp.) revealed by over 10,000 genebank accessions, PNAS 118",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8403938/",
+            "grade": "A"
+          },
+          {
+            "label": "UC Santa Cruz (CASFS), Orin Martin, Peppers: from sweet to fiery (recueil 2016)",
+            "url": "https://www.ccfruitandnuts.ucanr.edu/sites/default/files/2025-05/Peppers-From-Sweet-to-Fiery.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-fleur",
+      "title": {
+        "fr": "Regarde la fleur"
+      },
+      "text": {
+        "fr": "Des pétales violets font penser à un rocoto. Des taches vert-jaune sur des pétales blancs font penser à un baccatum."
+      },
+      "comparison": [
+        {
+          "image": "guide/les-especes-cultivees/une-fleur-de-rocoto.webp",
+          "label": {
+            "fr": "Rocoto (pubescens) : pétales violets, centre blanc"
+          }
+        },
+        {
+          "image": "guide/capsicum-baccatum/une-fleur-tachetee.webp",
+          "label": {
+            "fr": "Baccatum : pétales blancs, taches vert-jaune"
+          }
+        }
+      ],
+      "details": {
+        "text": {
+          "fr": "Clé de la monographie (Barboza et al. 2022). Chez le pubescens, les boutons sont violet foncé et la corolle est violet foncé avec un centre blanc ou vert-jaune. Chez le baccatum, la corolle est blanche avec de grandes taches vert-jaune. Chez l'annuum cultivé, elle est tout à fait blanche, plus rarement entièrement violette ou jaune pâle. Une fleur violette ne suffit donc pas à elle seule. Photos de Wikimedia Commons : rocoto par Micah Talkiewicz (CC BY-SA 4.0), baccatum par Rouibi Dhia Eddine Nadjm (CC BY-SA 4.0)."
+        },
+        "sources": [
+          {
+            "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-annuum",
+      "image": "guide/les-especes-cultivees/une-fleur-d-annuum.webp",
+      "title": {
+        "fr": "L'annuum, le plus cultivé"
+      },
+      "text": {
+        "fr": "L'annuum est l'espèce la plus cultivée dans le monde. Sa fleur est le plus souvent seule à chaque nœud, là où une feuille part de la tige."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Annuum : fleur blanche, le plus souvent seule à chaque nœud"
+          },
+          {
+            "fr": "Chinense et frutescens : plutôt 2 à 5 fleurs à chaque nœud"
+          },
+          {
+            "fr": "Pour l'annuum en détail : voir « Capsicum annuum »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Clé de la monographie (Barboza et al. 2022). Annuum cultivé : fleurs solitaires, rarement par paires ou plus, corolle entièrement blanche, fruits le plus souvent grands, jusqu'à 300 mm. Chinense et frutescens : 2 à 5 fleurs, rarement une seule, corolle blanc terne ou verdâtre, fruits petits à moyens, jusqu'à 100 mm. Le nombre de fleurs ne sépare donc pas chinense et frutescens. Tripodi et al. (2021) écrivent que l'annuum est l'espèce la plus cultivée dans le monde. Photo de Wikimedia Commons par Ranjithsiji (CC BY-SA 4.0)."
+        },
+        "sources": [
+          {
+            "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/",
+            "grade": "A"
+          },
+          {
+            "label": "Tripodi et al. (2021), Global range expansion history of pepper (Capsicum spp.) revealed by over 10,000 genebank accessions, PNAS 118",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8403938/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sous-le-fruit",
+      "title": {
+        "fr": "Regarde sous le fruit"
+      },
+      "text": {
+        "fr": "Le calice est la petite coupe verte au bout de la queue du fruit. Un collier net en dessous annonce un chinense, une coupe profonde un frutescens."
+      },
+      "comparison": [
+        {
+          "image": "guide/capsicum-chinense/le-collier-sous-le-fruit.webp",
+          "label": {
+            "fr": "Chinense : un collier net sous le calice"
+          }
+        },
+        {
+          "image": "guide/capsicum-frutescens/un-calice-en-coupe.webp",
+          "label": {
+            "fr": "Frutescens : une coupe profonde, sans collier"
+          }
+        }
+      ],
+      "details": {
+        "text": {
+          "fr": "Clé de la monographie (Barboza et al. 2022). Chinense : calice du fruit en disque ou en coupe peu profonde, avec un étranglement net à la jonction avec la queue. Frutescens : calice en coupe profonde, sans étranglement. L'étranglement existe aussi chez quelques espèces sauvages. Les auteurs écrivent qu'une délimitation sûre du chinense est difficile : des types intermédiaires existent, et certains échantillons sont presque impossibles à distinguer de leurs plus proches parents. Photos : panneaux des figures 47 et 68 de la monographie (G. E. Barboza, CC BY 4.0)."
+        },
+        "sources": [
+          {
+            "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-graines",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Regarde les graines"
+      },
+      "text": {
+        "fr": "Le rocoto est le seul des cinq à avoir des graines noires. Les autres espèces les ont plutôt jaune pâle."
+      },
+      "details": {
+        "text": {
+          "fr": "Clé de la monographie (Barboza et al. 2022). Pubescens : graines brun-noir à noires. Baccatum : graines jaune pâle à jaunes. Pour annuum, chinense et frutescens, la monographie reprend Carrizo García et al. (2016) : des graines jaune pâle dans les lignées annuum et baccatum, brun-noir ou noires dans les lignées andines. La description du chinense parle de graines pâles. Le mot « plutôt » garde la place des exceptions, et la couleur ne se lit que sur une graine mûre."
+        },
+        "sources": [
+          {
+            "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-seul-signe",
+      "icon": "search",
+      "title": {
+        "fr": "Un seul signe ne suffit pas"
+      },
+      "text": {
+        "fr": "Certains plants sont à mi-chemin entre deux espèces. Même dans les banques de graines, des échantillons sont rangés dans la mauvaise espèce."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Compare plusieurs signes : la fleur, le calice, les graines et toute la plante."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Tripodi et al. (2021) ont lu l'ADN de 10 038 échantillons de piment de banques de graines. Ils écrivent que l'ambiguïté et les erreurs de classement concernent souvent des hybrides entre espèces, difficiles à classer d'après leur forme. La monographie de Barboza et al. (2022) ajoute que certains chinense sont presque indiscernables du frutescens ou de l'annuum à la floraison ou à la fructification. Le conseil de comparer plusieurs signes est une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "Tripodi et al. (2021), Global range expansion history of pepper (Capsicum spp.) revealed by over 10,000 genebank accessions, PNAS 118",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8403938/",
+            "grade": "A"
+          },
+          {
+            "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "une-page-par-espece",
+      "icon": "book",
+      "title": {
+        "fr": "Une page pour chaque espèce"
+      },
+      "text": {
+        "fr": "Chaque espèce a sa page, avec ses signes et ses limites. Les espèces sauvages sont dans « Le monde des Capsicum »."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "annuum : voir « Capsicum annuum »"
+          },
+          {
+            "fr": "baccatum : voir « Capsicum baccatum »"
+          },
+          {
+            "fr": "chinense : voir « Capsicum chinense »"
+          },
+          {
+            "fr": "frutescens : voir « Capsicum frutescens »"
+          },
+          {
+            "fr": "pubescens : voir « Capsicum pubescens »"
+          }
+        ]
+      }
+    }
+  ],
+  "related": [
+    "le-monde-des-capsicum",
+    "capsicum-annuum",
+    "capsicum-baccatum",
+    "capsicum-chinense",
+    "capsicum-frutescens",
+    "capsicum-pubescens",
+    "anatomie-d-un-plant-de-piment",
+    "annuum",
+    "baccatum",
+    "chinense",
+    "frutescens",
+    "pubescens"
+  ],
+  "tags": [
+    "botanique",
+    "especes",
+    "capsicum"
+  ]
+}

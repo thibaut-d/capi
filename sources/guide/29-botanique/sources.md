@@ -147,3 +147,21 @@ Tentés sans succès ou non trouvés :
 - Aucune fiche d'extension, de banque de gènes ou étude lue ne donne de règle de culture propre à *C. baccatum* ni à *C. frutescens* (froid, durée du cycle, pot, taille) ; une recherche web le 2026-12-04 n'a rendu que des semenciers, des pépinières et une fiche d'accession GRIN sans durée en jours. La phrase « le baccatum tolère mieux le froid que le chinense » (Wikipédia, grade E) n'est pas reprise.
 - Kew POWO : 403 aux robots (déjà noté plus haut), non cité dans ces pages.
 - La fiche Wikipédia citée plus haut (grade E) n'est pas utilisée pour les faits visibles de ces trois pages.
+
+## Pages « Les espèces cultivées » et « Capsicum flexuosum » (2026-12-07)
+
+Textes gardés dans `tmp/bo/` (copies de lecture) et `tmp/barboza2022.txt`.
+
+- Barboza et al. 2022, monographie — niveau **A**. Relue le 2026-12-07 dans la copie texte complète de l'API Europe PMC (`tmp/barboza2022.txt`) : la clé des espèces domestiquées (fleur, calice, graines de annuum, chinense, frutescens, pubescens, baccatum), la description et l'écologie de *C. flexuosum* (arbuste de 0,9 à 2 m, baies de 5 à 8 mm, 30 à 1 300 m, forêts), la description du *C. pubescens*. Aucune mesure de gel dans la monographie.
+- Tripodi et al. 2021, PNAS 118 (génomique de 10 038 échantillons, CC BY 4.0) — niveau **A**. Lu en texte complet par l'API Europe PMC (`tmp/bo/tripodi2021.txt`) : l'annuum est l'espèce la plus cultivée, erreurs de classement et hybrides dans les banques de graines.
+- Fil Hot-Pain.de « Wie winterhart ist C. flexuosum ? Das Experiment » (11 pages, `tmp/bo/hotpain*.txt`) — grade **A** selon la grille de l'axe gel (observations datées, plusieurs plants et hivers, issue suivie), pas selon la grille des études : −10,9 °C trois nuits, 22 plants, environ quatre jours sous −20 °C, un survivant, boutures. Pas de mois repris dans les pages.
+- Open Source Plant Breeding Forum, fil « Hardy Chili (Capsicum flexuosum) » (`tmp/bo/ospb.txt`) — grade **B** : île de Vancouver, −10 °C, serre non chauffée, 6 plants sur 6 repartis des racines. Un message de 2021 (grade E) dit que les hybrides seront moins résistants sans rétrocroisements.
+- Il Manifesto 2020 (copie Wayback, `tmp/bo/manifesto.txt`) — grade **C** : −13 °C dehors sans protection, deux hivers, en Italie, propos rapportés d'un cultivateur. Le −25 °C en Finlande y est une rumeur (« si hanno notizie »), non repris.
+- The Hot Pepper, fil « pics Capsicum flexuosum » 2023 (copie Wayback, `tmp/bo/thp.txt`) — grade **B** : plants givrés qui repartent plusieurs années, « isn't indestructible ».
+- Forum Hot-Pain.de « Rocotos / Locotos : wieviel Kälte vertragen sie ? » (`tmp/bo/rocoto.txt`) — grade **B** : un rocoto passe une nuit de gel, pas deux ou trois, tepin à −4 °C une nuit.
+- Europe PMC, requête « Capsicum flexuosum » (11 résultats, titres relevés le 2026-12-07) : aucun article sur le gel.
+- Photos Commons, licence et auteur lus par l'API de la page du fichier : *Capsicum pubescens flower and bud.JPG* (Micah Talkiewicz, CC BY-SA 4.0), *Capsicum annuum flower DSC 4532.jpg* (Ranjithsiji, CC BY-SA 4.0), *Capsicum flexuosum at flowering.jpg* (Horticulturalist RJ, CC BY-SA 4.0, photo d'une plante cultivée en serre à partir de graines).
+
+Tentés sans succès ou non utilisés :
+- Les affirmations de pépinières (−15 °C et plus) et la fiche Pepperfriends « −20 °C en Finlande » ne sont pas rouvertes ici et ne sont pas reprises.
+- Aucune source rouverte ne documente un flexuosum dans un petit pot ni un jeune plant sous un gel : la page le dit.
