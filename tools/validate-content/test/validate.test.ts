@@ -564,6 +564,20 @@ describe('validateContent', () => {
       expect(errors(withPages(page({ screens: [screen(1, { text: { fr: mots(25) } }), screen(2), screen(3)] })))).toMatch(/essai.*ecran-1.*phrase de 25 mots, 24 mots au plus/);
       expect(errors(withPages(page({ status: 'planned', screens: [screen(1, { text: { fr: mots(25) } }), screen(2), screen(3)] })))).toBe('');
     });
+    it('un titre cité entre guillemets français ne termine pas la phrase', () => {
+      const text = (fr: string) => errors(withPages(page({ screens: [screen(1, { text: { fr } }), screen(2), screen(3)] })));
+      // Une seule phrase : le « ? » du titre cité n'est pas une fin de phrase.
+      expect(text('Lis la page « Vert ou mûr ? » avant de cueillir.')).toBe('');
+      // Deux phrases dont une avec titre cité : 2 au plus, accepté ; une troisième est refusée.
+      expect(text('Lis « Vert ou mûr ? » avant de cueillir. Puis note la couleur.')).toBe('');
+      expect(text('Lis « Vert ou mûr ? » avant de cueillir. Puis note la couleur. Enfin cueille.')).toMatch(/ecran-1.*3 phrases/);
+      // Deux vraies phrases comptent toujours pour deux, trois pour trois.
+      expect(text('Une. Deux.')).toBe('');
+      expect(text('Une. Deux. Trois.')).toMatch(/ecran-1.*3 phrases/);
+      // Les mots d'une phrase avec titre cité restent comptés d'un seul tenant : 25 mots échouent toujours.
+      const long = 'Lis « Vert ou mûr ? » ' + Array.from({ length: 18 }, () => 'mot').join(' ') + '.';
+      expect(text(long)).toMatch(/phrase de 25 mots, 24 mots au plus/);
+    });
     it('une page publiée d’un parcours a 3 à 8 écrans ; hors parcours, pas de minimum', () => {
       expect(errors(inPath(page({ screens: [screen(1), screen(2)] })))).toMatch(/3 à 8 écrans/);
       expect(errors(inPath(page({ screens: Array.from({ length: 9 }, (_, i) => screen(i)) })))).toMatch(/3 à 8 écrans/);

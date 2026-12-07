@@ -180,8 +180,16 @@ export function knownRoutes(c: Content): Set<string> {
 }
 
 const wordCount = (s: string) => s.trim().split(/\s+/).filter(Boolean).length;
-/** Fins de phrase : . ! ? … suivis d'une espace ou de la fin (« 0,5 cm » et « 25 °C » n'en sont pas). */
-const sentenceCount = (s: string) => Math.max(1, (s.trim().match(/[.!?…](?=\s|$)/g) ?? []).length);
+const QUOTE_MASK: Record<string, string> = { '.': '', '!': '', '?': '', '…': '' };
+const QUOTE_UNMASK = Object.fromEntries(Object.entries(QUOTE_MASK).map(([k, v]) => [v, k]));
+/** Rend muette la ponctuation finale à l'intérieur de « … » : un titre cité (« Vert ou mûr ? ») ne termine pas la phrase. */
+const maskQuoted = (s: string) => s.replace(/«[^»]*»/g, (q) => q.replace(/[.!?…]/g, (c) => QUOTE_MASK[c]!));
+const unmaskQuoted = (s: string) => s.replace(/[-]/g, (c) => QUOTE_UNMASK[c]!);
+/** Les phrases d'un texte : coupe après . ! ? suivis d'une espace, sauf dans des guillemets français. */
+export const splitSentences = (s: string): string[] => maskQuoted(s).split(/(?<=[.!?])\s+/).map(unmaskQuoted);
+/** Fins de phrase : . ! ? … suivis d'une espace ou de la fin (« 0,5 cm » et « 25 °C » n'en sont pas), hors guillemets français. */
+const sentenceCount = (s: string) => Math.max(1, (maskQuoted(s.trim()).match(/[.!?…](?=\s|$)/g) ?? []).length);
+export { sentenceCount };
 /** Une phrase d'écran publiée reste lisible par un lecteur dyslexique : 24 mots au plus. */
 const MAX_SENTENCE_WORDS = 24;
 /** Mots d'une consigne de rédaction : ils n'ont rien à faire dans un texte public. */
@@ -211,7 +219,7 @@ export function screenPageErrors(p: Page, inPath: boolean, manifest: Map<string,
     if (sentenceCount(s.text.fr) > 2) out.push(`${at} : texte de ${sentenceCount(s.text.fr)} phrases, 2 phrases au plus — le détail va dans « details »`);
     if (wordCount(s.text.fr) > 45) out.push(`${at} : texte de ${wordCount(s.text.fr)} mots, 45 mots au plus — le détail va dans « details »`);
     if (p.status === 'published') {
-      for (const sentence of s.text.fr.split(/(?<=[.!?])\s+/)) {
+      for (const sentence of splitSentences(s.text.fr)) {
         if (wordCount(sentence) > MAX_SENTENCE_WORDS) {
           out.push(`${at} : phrase de ${wordCount(sentence)} mots, ${MAX_SENTENCE_WORDS} mots au plus — coupe-la ou déplace le détail dans « details » : « ${sentence.slice(0, 50)}… »`);
         }
