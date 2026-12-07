@@ -1,0 +1,388 @@
+{
+  "domain": "24-maladies-ravageurs-lutte",
+  "scope": "universel",
+  "status": "published",
+  "body": [],
+  "id": "traiter-sans-nuire-aux-pollinisateurs",
+  "title": {
+    "fr": "Traiter sans nuire aux pollinisateurs"
+  },
+  "level": 1,
+  "summary": {
+    "fr": "Tu sauras quand et comment traiter un plant sans faire de mal aux abeilles et aux bourdons."
+  },
+  "brief": {
+    "fr": "Page du plan § 2.24 (chapitre Les bêtes du jardin). Sources B lues : OSU ANR-68 (pollinisateurs et pesticides de jardin : fleurs, formulation, heure, vent, eau, tableaux de produits), Illinois Extension (version adaptée), University of Missouri (pas de pesticide sur les fleurs ouvertes, heure, température, case sur l'étiquette), UMass Extension (jardins : fleurs ouvertes, soirée, températures), University of Minnesota (fleurs en fleurs, résidus durables, étiquette, essais surtout sur l'abeille domestique), University of Kentucky (piment : éviter la floraison, matin ou soir, ennemis naturels), UC IPM (base des matières actives : équipement). Désaccord gardé visible : l'huile de neem (NPIC contre OSU, voir la page Huile de neem). Les heures des sources valent pour l'abeille domestique. Aucune source lue ne dit comment traiter un piment en pot en fleurs sans toucher aux fleurs : la consigne « vise les feuilles touchées » est une prudence de la page. Aucune dose, aucun nom de produit chimique repris. Aucune photo libre utile trouvée : picto, entrée todo."
+  },
+  "related": [
+    "savon-noir-et-savons-insecticides",
+    "huile-de-neem",
+    "biodiversite-et-auxiliaires-au-jardin",
+    "pieges-jaunes-et-bleus",
+    "prevenir-plutot-que-guerir",
+    "petites-betes-sous-les-feuilles",
+    "coccinelle",
+    "chrysope",
+    "chenilles",
+    "polliniser-a-la-main",
+    "produits-de-culture-et-securite",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
+  ],
+  "tags": [
+    "pollinisateurs",
+    "abeilles",
+    "bourdons",
+    "insecticide",
+    "floraison",
+    "heure du traitement",
+    "sécurité"
+  ],
+  "screens": [
+    {
+      "id": "pourquoi",
+      "icon": "flower",
+      "title": {
+        "fr": "Pourquoi faire attention ?"
+      },
+      "text": {
+        "fr": "Les pollinisateurs, comme les abeilles et les bourdons, portent le pollen d'une fleur à l'autre. Un produit contre les ravageurs, ces bêtes qui abîment les plants, peut leur nuire, même s'il est naturel."
+      },
+      "details": {
+        "text": {
+          "fr": "OSU : les pollinisateurs sont les animaux qui transportent le pollen entre les fleurs, comme les abeilles, les papillons, les mouches, les coléoptères, les oiseaux et les chauves-souris. Ils visitent aussi les cultures des jardins familiaux. Parmi les causes de leur déclin, la fiche cite les pesticides. UMass : beaucoup de pesticides peuvent nuire aux abeilles, y compris des pesticides bio, et la toxicité varie selon la formulation. Missouri : même une exposition qui ne tue pas peut gêner l'orientation, l'alimentation et la reproduction des abeilles. La page « Polliniser à la main » traite de la pollinisation du piment. Ici, il s'agit seulement de ne pas tuer les insectes qui visitent les fleurs."
+        },
+        "sources": [
+          {
+            "label": "Ohio State University Extension, Protecting pollinators while using pesticides (ANR-68)",
+            "url": "https://ohioline.osu.edu/factsheet/anr-68",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Extension, Protecting bees and pollinators from pesticides in home gardens and landscapes",
+            "url": "https://www.umass.edu/agriculture-food-environment/home-lawn-garden/fact-sheets/protecting-bees-pollinators-from-pesticides-in-home-gardens-landscapes",
+            "grade": "B"
+          },
+          {
+            "label": "University of Missouri Extension, Protecting pollinators in your yard",
+            "url": "https://ipm.missouri.edu/MEG/2015/5/Protecting-Pollinators-in-Your-Yard",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sans-produit",
+      "icon": "shield",
+      "title": {
+        "fr": "D'abord sans produit"
+      },
+      "text": {
+        "fr": "Un jet d'eau, le ramassage à la main ou le retrait d'une feuille protègent mieux les abeilles. Un produit vient en dernier."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Regarde souvent : traite tôt, quand il y a peu de bêtes."
+          },
+          {
+            "fr": "Traite seulement les endroits touchés, pas tout le plant."
+          },
+          {
+            "fr": "Reconnais la bête avant : chaque produit vise certaines bêtes."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "OSU : la lutte intégrée combine plusieurs moyens et laisse les pesticides pour la suite si besoin. Il faut surveiller, agir tant que les bêtes sont peu nombreuses pour utiliser le moins de produit possible, ne pas traiter tout le jardin, et envisager de retirer les bêtes à la main. Missouri : l'insecticide doit être le dernier recours, et la plupart des insectes qui mangent les plantes en petit nombre sont à tolérer. Voir « Prévenir plutôt que guérir » et « Petites bêtes sous les feuilles »."
+        },
+        "sources": [
+          {
+            "label": "Ohio State University Extension, Protecting pollinators while using pesticides (ANR-68)",
+            "url": "https://ohioline.osu.edu/factsheet/anr-68",
+            "grade": "B"
+          },
+          {
+            "label": "University of Missouri Extension, Protecting pollinators in your yard",
+            "url": "https://ipm.missouri.edu/MEG/2015/5/Protecting-Pollinators-in-Your-Yard",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fleurs",
+      "icon": "flower",
+      "title": {
+        "fr": "Pas sur les fleurs ouvertes"
+      },
+      "text": {
+        "fr": "Ne pulvérise jamais sur des fleurs ouvertes. Si ton piment est en fleurs, vise seulement les feuilles touchées."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Vise seulement les feuilles touchées, loin des fleurs ouvertes."
+          },
+          {
+            "fr": "Si tu peux, choisis un moment où peu de fleurs sont ouvertes."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne pulvérise jamais sur des fleurs ouvertes."
+          },
+          {
+            "fr": "Ne pulvérise pas par vent : le brouillard va sur les fleurs voisines."
+          },
+          {
+            "fr": "N'utilise pas de poudre sur les fleurs : elle colle aux poils des abeilles."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass : ne pas traiter des plantes en fleurs et ne jamais pulvériser des fleurs ouvertes, ni laisser dériver le produit sur des plantes voisines en fleurs, y compris les mauvaises herbes. Missouri : le plus important pour protéger les pollinisateurs est de ne pas appliquer de pesticide sur des plantes aux fleurs ouvertes. UMN : ne pas appliquer sur des fleurs ouvertes et attendre que tous les pétales soient tombés avant de traiter une culture. Kentucky (piment, culture commerciale) : éviter de pulvériser un insecticide pendant la floraison pour ne pas tuer des abeilles pour rien. OSU : appliquer de façon ciblée plutôt que sur tout le plant, ne pas pulvériser les jours de vent, et savoir que les poudres et les formulations microencapsulées sont les plus dangereuses car leurs particules collent aux poils des abeilles comme du pollen. Ces textes parlent de jardins, de vergers et de champs. Aucune source lue ne dit comment traiter un piment en pot en fleurs sans toucher aux fleurs : « vise les feuilles touchées » est une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "UMass Extension, Protecting bees and pollinators from pesticides in home gardens and landscapes",
+            "url": "https://www.umass.edu/agriculture-food-environment/home-lawn-garden/fact-sheets/protecting-bees-pollinators-from-pesticides-in-home-gardens-landscapes",
+            "grade": "B"
+          },
+          {
+            "label": "University of Missouri Extension, Protecting pollinators in your yard",
+            "url": "https://ipm.missouri.edu/MEG/2015/5/Protecting-Pollinators-in-Your-Yard",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Pesticides and pollinators",
+            "url": "https://extension.umn.edu/pollinators/pesticides",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky Entomology, Common insects attacking peppers (ENTFACT-301)",
+            "url": "https://entomology.mgcafe.uky.edu/ef301",
+            "grade": "B"
+          },
+          {
+            "label": "Ohio State University Extension, Protecting pollinators while using pesticides (ANR-68)",
+            "url": "https://ohioline.osu.edu/factsheet/anr-68",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "heure",
+      "icon": "clock",
+      "title": {
+        "fr": "À quelle heure ?"
+      },
+      "text": {
+        "fr": "Traite quand les abeilles ne volent pas : tard le soir ou en fin de nuit. Le soir ne suffit pas pour un produit qui reste actif longtemps."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Soir : à partir d'une heure après le coucher du soleil"
+          },
+          {
+            "fr": "Fin de nuit : jusqu'à deux heures avant le lever du soleil"
+          },
+          {
+            "fr": "Temps très doux : les abeilles sortent plus tôt et rentrent plus tard, alors attends encore"
+          },
+          {
+            "fr": "Ces heures valent pour les abeilles domestiques : d'autres bêtes peuvent réagir autrement"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "OSU : les abeilles domestiques sont en général inactives de une heure après le coucher du soleil jusqu'à deux heures avant le lever, mais un temps inhabituellement chaud les fait butiner plus tôt et plus tard. Illinois : même texte. UMass : beaucoup d'insecticides peuvent s'appliquer en fin de soirée, la nuit ou tôt le matin avec une sécurité relative pour les abeilles, et il faut arrêter de pulvériser quand la température monte et que les abeilles butinent. Elles peuvent butiner dès 55 °F (environ 13 °C). Missouri : tôt le matin ou tard le soir, ou quand l'air est sous 55 °F. Kentucky : un dépôt sec est moins dangereux pour les abeilles. UMN : un produit peut rester présent dans les fleurs pendant des semaines à des mois après l'application, même s'il n'a pas été appliqué sur les fleurs, c'est le cas des produits qui passent dans la plante. OSU : les produits à action longue restent toxiques des semaines. UMN : les essais de toxicité sont faits presque uniquement sur l'abeille domestique, donc les consignes de l'étiquette ne reflètent que cette abeille parmi des centaines d'espèces."
+        },
+        "sources": [
+          {
+            "label": "Ohio State University Extension, Protecting pollinators while using pesticides (ANR-68)",
+            "url": "https://ohioline.osu.edu/factsheet/anr-68",
+            "grade": "B"
+          },
+          {
+            "label": "Illinois Extension, Protecting pollinators when using pesticides",
+            "url": "https://extension.illinois.edu/news-releases/protecting-pollinators-when-using-pesticides",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Extension, Protecting bees and pollinators from pesticides in home gardens and landscapes",
+            "url": "https://www.umass.edu/agriculture-food-environment/home-lawn-garden/fact-sheets/protecting-bees-pollinators-from-pesticides-in-home-gardens-landscapes",
+            "grade": "B"
+          },
+          {
+            "label": "University of Missouri Extension, Protecting pollinators in your yard",
+            "url": "https://ipm.missouri.edu/MEG/2015/5/Protecting-Pollinators-in-Your-Yard",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky Entomology, Common insects attacking peppers (ENTFACT-301)",
+            "url": "https://entomology.mgcafe.uky.edu/ef301",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Pesticides and pollinators",
+            "url": "https://extension.umn.edu/pollinators/pesticides",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "produits",
+      "icon": "flask",
+      "title": {
+        "fr": "Quels produits ?"
+      },
+      "text": {
+        "fr": "Un produit « naturel » n'est pas toujours sans danger pour les abeilles. Lis l'étiquette, et cherche ce qu'elle dit des abeilles."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Savon insecticide : peu risqué pour les abeilles, mais mauvais pour les poissons"
+          },
+          {
+            "fr": "Huile de neem : les avis diffèrent, donc pas sur les fleurs ni en pleine journée"
+          },
+          {
+            "fr": "Poudre : la forme la plus dangereuse, elle colle aux poils des abeilles"
+          },
+          {
+            "fr": "Produit qui passe dans la plante : il peut rester des semaines dans les fleurs"
+          },
+          {
+            "fr": "Étiquette muette sur les abeilles : cela ne veut pas dire sans danger"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "OSU (tableaux de produits de jardin) : le savon insecticide est classé « faible toxicité pour les abeilles, précautions minimales », avec la mention toxique pour les invertébrés aquatiques. L'azadirachtine (extrait de neem) figure parmi les produits « modérément toxiques pour les abeilles touchées directement », à ne pas appliquer sur les plantes en fleurs sauf juste après le coucher du soleil. NPIC écrit à l'inverse que le neem est pratiquement non toxique pour les abeilles, car elles doivent manger la plante pour être tuées (voir la page Huile de neem). Les formulations les plus dangereuses sont les poudres, et les produits qui passent dans la plante peuvent rester dans le pollen et le nectar (OSU, UMN). OSU : certains produits de jardin n'ont pas de mention sur les abeilles même s'ils sont très toxiques, parce que le lieu d'emploi de l'étiquette n'attire pas les abeilles. UMN : l'étiquette est un document légal, cherche les mentions sur les pollinisateurs dans la partie risques pour l'environnement. Missouri : depuis 2014, certaines étiquettes portent une case ou un dessin d'abeille. Les noms de matières actives plus dangereuses (spinosad, pyréthrines, néonicotinoïdes) sont dans les sources et ne sont pas repris ici : c'est l'étiquette et un adulte qui choisissent."
+        },
+        "sources": [
+          {
+            "label": "Ohio State University Extension, Protecting pollinators while using pesticides (ANR-68)",
+            "url": "https://ohioline.osu.edu/factsheet/anr-68",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Pesticides and pollinators",
+            "url": "https://extension.umn.edu/pollinators/pesticides",
+            "grade": "B"
+          },
+          {
+            "label": "University of Missouri Extension, Protecting pollinators in your yard",
+            "url": "https://ipm.missouri.edu/MEG/2015/5/Protecting-Pollinators-in-Your-Yard",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Extension, Protecting bees and pollinators from pesticides in home gardens and landscapes",
+            "url": "https://www.umass.edu/agriculture-food-environment/home-lawn-garden/fact-sheets/protecting-bees-pollinators-from-pesticides-in-home-gardens-landscapes",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "allies",
+      "icon": "ornamental",
+      "title": {
+        "fr": "Pense aux autres alliés"
+      },
+      "text": {
+        "fr": "Les coccinelles et les chrysopes souffrent aussi d'un produit large, qui tue beaucoup de sortes de bêtes. Garde-les, voir « Biodiversité et auxiliaires au jardin »."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Un produit large tue aussi les bêtes utiles, comme les coccinelles et les chrysopes."
+          },
+          {
+            "fr": "Savon et huile touchent surtout ce que le spray atteint : voir « Savon noir et savons insecticides »."
+          },
+          {
+            "fr": "Des fleurs loin du plant traité nourrissent les alliés : voir « Biodiversité et auxiliaires au jardin »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Kentucky (piment) : les coccinelles, chrysopes, punaises prédatrices et larves de syrphes maîtrisent d'ordinaire les pucerons. Les insecticides à large spectre, surtout les pyréthrinoïdes, détruisent ces ennemis naturels et laissent les pucerons proliférer. Il faut n'appliquer un insecticide que si c'est nécessaire. UC IPM jardin (pucerons) : savons et huiles peuvent tuer des ennemis naturels touchés par le spray mais ne laissent pas de résidu toxique pour ceux qui arrivent après. Voir la page Savon noir pour ses limites."
+        },
+        "sources": [
+          {
+            "label": "University of Kentucky Entomology, Common insects attacking peppers (ENTFACT-301)",
+            "url": "https://entomology.mgcafe.uky.edu/ef301",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Aphids (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/aphids/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "glove",
+      "title": {
+        "fr": "Protège-toi aussi"
+      },
+      "text": {
+        "fr": "Demande à un adulte de pulvériser, avec des gants. Il lit l'étiquette en entier, y compris ce qu'elle dit des abeilles."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Pas avant la pluie, pas près d'une mare : les abeilles boivent aussi dans les flaques."
+          },
+          {
+            "fr": "Dans l'œil : rince à l'eau au moins 15 minutes, 20 si possible, sans frotter, et appelle un adulte."
+          },
+          {
+            "fr": "Avalé ou respiré : un adulte appelle le centre antipoison et garde l'emballage."
+          },
+          {
+            "fr": "Garde le produit dans son emballage d'origine, hors de portée des enfants et des animaux."
+          },
+          {
+            "fr": "Ne mélange jamais deux produits."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "OSU : ne pas appliquer avant la pluie ou si une forte rosée est prévue, ne pas laisser le produit gagner l'eau, y compris les flaques où boivent les pollinisateurs, et lire l'étiquette entière, avec l'équipement de protection demandé. UC IPM (base des matières actives) : même quand l'étiquette d'un produit grand public ne le dit pas, porter au moins des gants résistant aux produits chimiques, des manches longues et des lunettes. La durée de rinçage de l'œil est la consigne commune du guide : voir « Que faire en cas de contact avec les yeux ? » et « Produits de culture et sécurité ». « Demande à un adulte », « hors de portée » et « ne mélange jamais » sont des prudences de la page. Le numéro du centre antipoison dépend du pays : aucun n'est donné ici."
+        },
+        "sources": [
+          {
+            "label": "Ohio State University Extension, Protecting pollinators while using pesticides (ANR-68)",
+            "url": "https://ohioline.osu.edu/factsheet/anr-68",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pesticide active ingredients database : azadirachtin",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=91",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

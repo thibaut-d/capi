@@ -1,0 +1,438 @@
+{
+  "domain": "24-maladies-ravageurs-lutte",
+  "scope": "universel",
+  "status": "published",
+  "body": [],
+  "id": "huile-de-neem",
+  "title": {
+    "fr": "Huile de neem"
+  },
+  "level": 2,
+  "summary": {
+    "fr": "Tu sauras ce qu'est l'huile de neem, si elle est permise chez toi et quels risques elle a."
+  },
+  "brief": {
+    "fr": "Page du plan § 2.24, niveau 2 (chapitre Les bêtes du jardin). Sources B lues : NPIC (Oregon State University, fiche neem, revue en 2012 : composants, abeilles, poissons, chats, irritation), UNH Extension (étouffement, jeunes stades, brûlures, plants stressés, essai, dernier recours), UC IPM jardin (pucerons, aleurodes, thrips : huiles et savons, couverture complète, sous 90 °F, plant pas assoiffé, début de soirée), UC IPM base des matières actives (équipement de protection), University of Arizona AZ1765 (azadirachtine, produits bio contaminés), OSU ANR-68 (azadirachtine classée parmi les produits modérément toxiques pour les abeilles touchées directement), DRAAF 2011 et deux réponses ministérielles à l'Assemblée (2014, 2018) pour la France. Désaccords gardés visibles : abeilles (NPIC « pratiquement non toxique » contre OSU « éviter les plantes en fleurs sauf après le coucher du soleil »), et ce qui agit (NPIC et Arizona : azadirachtine, UNH : les sprays de jardinerie contiennent l'huile clarifiée sans azadirachtine). Aucune dose : aucune source B lue n'en donne une utilisable à la maison, et les produits diffèrent. Aucune source lue ne teste le neem sur un piment en pot. La base e-phy est interactive : non lue, donc le statut actuel en France n'est pas établi. Une mention du piment parmi des cultures où le neem convient mal (bulletin de comté de Caroline du Nord) n'a pas pu être lue : non citée. Aucune photo libre utile : picto."
+  },
+  "related": [
+    "savon-noir-et-savons-insecticides",
+    "traiter-sans-nuire-aux-pollinisateurs",
+    "pieges-jaunes-et-bleus",
+    "petites-betes-sous-les-feuilles",
+    "puceron",
+    "aleurode",
+    "thrips-californien",
+    "cochenille-farineuse",
+    "chenilles",
+    "coccinelle",
+    "chrysope",
+    "biodiversite-et-auxiliaires-au-jardin",
+    "prevenir-plutot-que-guerir",
+    "ravageurs-d-hiver",
+    "produits-de-culture-et-securite",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
+  ],
+  "tags": [
+    "huile de neem",
+    "neem",
+    "azadirachtine",
+    "margousier",
+    "insecticide",
+    "ravageurs",
+    "abeilles"
+  ],
+  "screens": [
+    {
+      "id": "c-est-quoi",
+      "icon": "leaf",
+      "title": {
+        "fr": "C'est quoi, l'huile de neem ?"
+      },
+      "text": {
+        "fr": "L'huile de neem est pressée dans les graines du margousier, un arbre. Selon le produit, elle étouffe les petites bêtes ou les empêche de manger et de grandir."
+      },
+      "details": {
+        "text": {
+          "fr": "NPIC : l'huile de neem est un biopesticide tiré des graines de l'arbre neem, jaune à brun, d'odeur d'ail et de soufre. C'est un mélange. L'azadirachtine en est le composant le plus actif : elle réduit l'appétit des insectes, les repousse et perturbe leurs hormones, ce qui les gêne pour grandir et pondre. D'autres composants tuent en gênant la prise de nourriture. UNH donne une autre version : l'azadirachtine n'existe que dans des produits vendus aux professionnels, et les sprays prêts à l'emploi des jardineries contiennent l'huile de neem clarifiée (sans azadirachtine), qui tue par étouffement en bouchant les orifices respiratoires. Arizona décrit les deux modes. Les sources ne s'accordent donc pas sur ce que contient un spray de jardin : l'étiquette le dit."
+        },
+        "sources": [
+          {
+            "label": "NPIC (Oregon State University), Neem oil general fact sheet",
+            "url": "https://npic.orst.edu/factsheets/neemgen.html",
+            "grade": "B"
+          },
+          {
+            "label": "UNH Extension, What should neem be used for on plants?",
+            "url": "https://extension.unh.edu/blog/2020/01/what-should-neem-be-used-plants",
+            "grade": "B"
+          },
+          {
+            "label": "University of Arizona Cooperative Extension, Alternative pesticide options for the home gardener (AZ1765)",
+            "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1765-2018.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "statut",
+      "icon": "flag",
+      "title": {
+        "fr": "Est-elle permise chez toi ?"
+      },
+      "text": {
+        "fr": "Selon le pays, l'huile de neem est permise ou non. Un adulte cherche la règle de ton pays avant d'en acheter."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "France : longtemps, aucun produit au neem n'était autorisé. e-phy, la base officielle de l'État, dit ce qui l'est aujourd'hui"
+          },
+          {
+            "fr": "États-Unis : des produits au neem sont enregistrés"
+          },
+          {
+            "fr": "Ailleurs : c'est la loi du pays qui décide, donc un adulte la cherche"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "France. DRAAF Bourgogne-Franche-Comté (2011) : les produits à base d'huile de neem ou d'azadirachtine sont des produits phytopharmaceutiques, soumis à une autorisation de mise sur le marché. Aucun n'était autorisé en France, et leur mise sur le marché était une infraction. Réponse du ministre de l'Agriculture (2014) : l'azadirachtine n'est pas interdite en elle-même, mais aucune demande d'autorisation n'avait été déposée à l'Anses, donc le ministre ne pouvait rien autoriser. Il avait accordé en 2014 une autorisation pour 120 jours à un produit à base d'azadirachtine sur pommiers. Réponse de 2018 : l'azadirachtine A est approuvée au niveau européen depuis 2011, des demandes pour des pucerons de fruitiers étaient en cours d'examen à l'Anses, et la substance fait l'objet d'une proposition de classement comme toxique pour la reproduction, ce qui justifie une utilisation avec précaution. Ces trois textes parlent d'usages agricoles. La base e-phy est interactive : elle n'a pas pu être lue, donc la situation actuelle d'un produit pour un particulier n'est pas établie ici. États-Unis. NPIC : le neem et ses composants sont dans plus de 100 produits pesticides appliqués à de nombreuses cultures et plantes d'ornement. Autres pays : aucune source lue."
+        },
+        "sources": [
+          {
+            "label": "DRAAF Bourgogne-Franche-Comté, Message réglementaire : neem et azadirachtine (2011)",
+            "url": "https://draaf.bourgogne-franche-comte.agriculture.gouv.fr/IMG/pdf/Message_reglementaire_Neem-Azadirachtine_mars_2011_cle0d194f.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Assemblée nationale, question écrite n° 56682 et réponse du ministre de l'Agriculture (2014)",
+            "url": "https://www2.assemblee-nationale.fr/questions/detail/14/qe/56682/(vue)/pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Assemblée nationale, question écrite n° 3580 et réponse du ministre de l'Agriculture (2018)",
+            "url": "https://questions.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE3580.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "NPIC (Oregon State University), Neem oil general fact sheet",
+            "url": "https://npic.orst.edu/factsheets/neemgen.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "betes",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Sur quelles bêtes ?"
+      },
+      "text": {
+        "fr": "Le neem vise de petites bêtes qui mangent les feuilles ou en sucent la sève. Il ne les tue pas toutes, et pas tout de suite."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pucerons, aleurodes, thrips, cochenilles farineuses, chenilles : souvent cités sur les produits au neem"
+          },
+          {
+            "fr": "Seules les bêtes touchées par le spray meurent : il faut bien couvrir les feuilles"
+          },
+          {
+            "fr": "Les jeunes sont touchés plus facilement que les adultes"
+          },
+          {
+            "fr": "Le résultat n'est pas immédiat : il faut parfois recommencer"
+          },
+          {
+            "fr": "Si la bête n'est pas sur l'étiquette, n'utilise pas le produit"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UNH : l'huile de neem agit surtout sur les jeunes insectes, les adultes ne sont en général pas tués et continuent à manger et à se reproduire. Il ne faut pas attendre de résultat immédiat, et il faut parfois répéter. Les produits citent couramment pucerons, larves de coléoptères, chenilles, tigres, cicadelles, mineuses, cochenilles farineuses, thrips et aleurodes : n'appliquer que si la bête est sur l'étiquette. UC IPM jardin : sur les pucerons, savons, huiles et neem ne tuent que ceux qui sont présents le jour du traitement, il faut les couvrir à fond, dessus et dessous, et recommencer. Sur les aleurodes, ces produits « peuvent réduire sans supprimer » les populations. Sur les thrips, les produits de contact (azadirachtine, neem, savons, huiles) marchent sur les thrips qui vivent à découvert, à condition de bien couvrir les bourgeons et les pousses. Aucune source lue ne teste le neem sur un piment en pot, ni ne classe ces bêtes par fréquence."
+        },
+        "sources": [
+          {
+            "label": "UNH Extension, What should neem be used for on plants?",
+            "url": "https://extension.unh.edu/blog/2020/01/what-should-neem-be-used-plants",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Aphids (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/aphids/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Whiteflies (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/whiteflies/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Thrips (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/thrips/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d-abord",
+      "icon": "shield",
+      "title": {
+        "fr": "Les gestes avant le produit"
+      },
+      "text": {
+        "fr": "Le jet d'eau, les feuilles retirées et le ramassage à la main passent avant. L'huile de neem est un dernier recours, une fois la bête reconnue."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Jet d'eau, retrait des feuilles très touchées, ramassage à la main"
+          },
+          {
+            "fr": "Un carton collant pour surveiller : voir « Pièges jaunes et bleus »"
+          },
+          {
+            "fr": "Le savon vient aussi en dernier : voir « Savon noir et savons insecticides »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UNH : utiliser le neem, comme tout autre pesticide, doit toujours être un dernier recours. Beaucoup de problèmes se règlent en corrigeant les conditions de culture ou en ramassant à la main les insectes ou les feuilles malades. UC IPM jardin (aleurodes) : au début d'une attaque, retirer les feuilles touchées ou rincer au jet d'eau peut freiner les bêtes. Voir aussi les fiches Puceron, Aleurode et Thrips."
+        },
+        "sources": [
+          {
+            "label": "UNH Extension, What should neem be used for on plants?",
+            "url": "https://extension.unh.edu/blog/2020/01/what-should-neem-be-used-plants",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Whiteflies (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/whiteflies/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "comment",
+      "icon": "droplet",
+      "title": {
+        "fr": "Comment l'appliquer"
+      },
+      "text": {
+        "fr": "Suis l'étiquette : la dilution change d'un produit à l'autre, et aucune dose n'est donnée ici. Teste d'abord sur quelques feuilles."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Choisis un plant qui n'est ni assoiffé, ni tout juste changé de pot, ni en plein soleil chaud."
+          },
+          {
+            "fr": "Teste sur quelques feuilles et regarde si elles brûlent."
+          },
+          {
+            "fr": "Traite le soir, quand le soleil ne tape plus sur le plant."
+          },
+          {
+            "fr": "Couvre bien les feuilles touchées, dessus et dessous."
+          },
+          {
+            "fr": "Regarde après quelques jours : il faut parfois recommencer, comme dit l'étiquette."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UNH : il faut couvrir complètement les plantes pour que le produit agisse, et tester d'abord sur une petite zone : si aucun signe de toxicité n'apparaît, on traite toute la plante. UNH ne donne pas de délai d'attente. L'attente d'un jour est la règle d'UConn pour les savons (voir la page Savon noir). UC IPM jardin (aleurodes) : couvrir le dessous de toutes les feuilles infestées, souvent les plus basses et les plus difficiles à atteindre, et recommencer si besoin. Un début de soirée, quand il y a assez de lumière mais pas de plein soleil sur les plantes, est un bon moment. UC IPM jardin (pucerons) : pour les huiles, y compris végétales comme le neem, une solution à 1 à 2 % d'huile dans l'eau, appliquée en grand volume. Ce pourcentage n'est pas repris : les produits du commerce n'ont pas la même concentration, et l'étiquette fait loi. Arizona : des produits au neem certifiés bio ont été trouvés contaminés par des matières actives de synthèse et l'Oregon a ordonné l'arrêt de la vente et de l'usage de cinq produits à l'azadirachtine depuis 2017. Cela rappelle de lire l'étiquette. Aucune source lue ne compare un produit du commerce à un mélange maison."
+        },
+        "sources": [
+          {
+            "label": "UNH Extension, What should neem be used for on plants?",
+            "url": "https://extension.unh.edu/blog/2020/01/what-should-neem-be-used-plants",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Whiteflies (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/whiteflies/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Aphids (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/aphids/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Arizona Cooperative Extension, Alternative pesticide options for the home gardener (AZ1765)",
+            "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1765-2018.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chaleur",
+      "icon": "heat",
+      "title": {
+        "fr": "Les limites : brûlures et chaleur"
+      },
+      "text": {
+        "fr": "Le neem peut brûler les feuilles. Pas par forte chaleur, ni sur un plant qui manque d'eau ou qui vient de changer de pot."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Traite le soir, après un essai sur quelques feuilles."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne traite pas par plus de 32 °C ni en plein soleil."
+          },
+          {
+            "fr": "Ne traite pas un plant assoiffé ou déjà stressé."
+          },
+          {
+            "fr": "Ne traite pas un plant qui vient d'être repiqué ou changé de pot."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UNH : quelle que soit la plante, l'huile de neem peut abîmer le feuillage en le brûlant, et il ne faut pas l'utiliser sur des plants récemment repiqués ni sur des plantes stressées. UC IPM jardin (aleurodes) : utiliser savons ou huiles, neem compris, quand la plante n'est pas assoiffée et sous 90 °F (environ 32 °C), pour éviter les brûlures. L'étiquette d'un produit peut fixer une autre limite. Aucune source lue ne teste la sensibilité des variétés de piment au neem."
+        },
+        "sources": [
+          {
+            "label": "UNH Extension, What should neem be used for on plants?",
+            "url": "https://extension.unh.edu/blog/2020/01/what-should-neem-be-used-plants",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Whiteflies (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/whiteflies/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "abeilles",
+      "icon": "shield",
+      "title": {
+        "fr": "Abeilles, poissons et alliés"
+      },
+      "text": {
+        "fr": "Les avis diffèrent sur les abeilles : par prudence, évite les fleurs et traite le soir. Tiens le produit loin de l'eau, car il peut nuire aux poissons."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Il peut aussi toucher les auxiliaires, les bêtes utiles, quand le spray les atteint."
+          },
+          {
+            "fr": "Piment en fleurs : voir « Traiter sans nuire aux pollinisateurs »."
+          },
+          {
+            "fr": "Pas près d'une mare ou d'un bassin."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Abeilles : les sources ne s'accordent pas. NPIC (revue en 2012) : l'huile de neem est pratiquement non toxique pour les abeilles, car l'insecte doit manger la plante traitée pour être tué, donc les abeilles et autres pollinisateurs sont peu susceptibles d'être touchés. OSU (ANR-68) classe l'azadirachtine parmi les produits modérément toxiques pour les abeilles touchées directement : éviter de l'appliquer sur des plantes en fleurs, sauf juste après le coucher du soleil si l'étiquette le permet. UC IPM jardin (thrips) : les produits de contact qui ne laissent pas de résidu durable, dont le neem, ont une faible toxicité pour les personnes, les animaux domestiques et les pollinisateurs. La page garde la consigne la plus prudente. Poissons : NPIC écrit que l'huile est légèrement toxique pour les poissons et que l'azadirachtine est modérément toxique pour les poissons et autres animaux aquatiques. Alliés : UNH écrit que le neem peut nuire aux insectes utiles comme aux ravageurs. UC IPM jardin (pucerons) : ces produits peuvent tuer des ennemis naturels touchés par le spray, mais ne laissent pas de résidu toxique pour ceux qui arrivent après. NPIC : l'azadirachtine se dégrade vite sur les feuilles (demi-vie de 1 à 2,5 jours)."
+        },
+        "sources": [
+          {
+            "label": "NPIC (Oregon State University), Neem oil general fact sheet",
+            "url": "https://npic.orst.edu/factsheets/neemgen.html",
+            "grade": "B"
+          },
+          {
+            "label": "Ohio State University Extension, Protecting pollinators while using pesticides (ANR-68)",
+            "url": "https://ohioline.osu.edu/factsheet/anr-68",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Thrips (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/thrips/",
+            "grade": "B"
+          },
+          {
+            "label": "UNH Extension, What should neem be used for on plants?",
+            "url": "https://extension.unh.edu/blog/2020/01/what-should-neem-be-used-plants",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Aphids (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/aphids/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "glove",
+      "title": {
+        "fr": "Protège-toi"
+      },
+      "text": {
+        "fr": "Demande à un adulte de pulvériser, avec des gants, sans respirer le brouillard ni toucher tes yeux. Range le produit hors de portée des enfants."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Dans l'œil : rince à l'eau au moins 15 minutes, 20 si possible, sans frotter, et appelle un adulte."
+          },
+          {
+            "fr": "Sur la peau : rince longtemps à l'eau et lave-toi les mains."
+          },
+          {
+            "fr": "Avalé ou respiré : un adulte appelle le centre antipoison et garde l'emballage."
+          },
+          {
+            "fr": "Ne mets jamais d'huile de neem sur un animal : des chats en ont été malades."
+          },
+          {
+            "fr": "Garde le produit dans son emballage d'origine, hors de portée des enfants et des animaux."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NPIC : l'huile de neem peut irriter légèrement les yeux et la peau, l'azadirachtine peut irriter fortement la peau et l'estomac. Les personnes qui l'appliquent peuvent être exposées si elles respirent le brouillard, si le produit touche leur peau ou si elles ne se lavent pas les mains avant de manger. Suivre les premiers secours de l'étiquette et appeler le centre antipoison en cas d'exposition. Des chats traités au neem contre les puces à l'étranger ont eu de l'abattement, de la salive en excès, des tremblements et des convulsions, et certains sont morts, mais la plupart ont guéri en 1 à 5 jours. UC IPM (base des matières actives) : même quand l'étiquette d'un produit grand public n'indique pas de protection, porter au moins des gants résistant aux produits chimiques, des manches longues et des lunettes. Arizona : tous les pesticides, « remèdes maison » compris, ont des dangers, et les enfants peuvent être plus sensibles. NPIC ne trouve pas de preuve que les enfants soient plus sensibles au neem. La durée de rinçage de l'œil est la consigne commune du guide, voir « Que faire en cas de contact avec les yeux ? » et « Produits de culture et sécurité ». « Demande à un adulte », « hors de portée » et « lave-toi les mains » sont des prudences de la page. Le numéro du centre antipoison dépend du pays : aucun n'est donné ici."
+        },
+        "sources": [
+          {
+            "label": "NPIC (Oregon State University), Neem oil general fact sheet",
+            "url": "https://npic.orst.edu/factsheets/neemgen.html",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pesticide active ingredients database : azadirachtin",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=91",
+            "grade": "B"
+          },
+          {
+            "label": "University of Arizona Cooperative Extension, Alternative pesticide options for the home gardener (AZ1765)",
+            "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1765-2018.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

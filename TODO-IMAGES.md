@@ -2476,3 +2476,24 @@ Photos libres posées : « Botrytis » (poivron rouge, Commons, CC BY-SA 3.0), �
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Prompt : Photographie éditoriale réaliste, objectif macro, lumière naturelle douce. Le bas de la tige d'un plant de piment, au ras du terreau : le collet est foncé, mouillé et affaissé, et au-dessus les feuilles pendent, molles. Un plant voisin sain en arrière-plan flou. Grande zone calme pour le texte. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
+
+
+## Pages Bêtes et lutte, lot 4 : pièges, neem, chenilles, pollinisateurs (2026-12-07)
+
+Photo libre réutilisée : « Chenilles » (sphinx sur piment, Commons, domaine public, déjà dans le dépôt). Aucune photo libre utile trouvée pour un piège collant couvert d'insectes ni pour une abeille sur une fleur de piment : picto en attendant.
+
+### guide/pieges-jaunes-et-bleus/carton-colle.webp
+- Statut : todo
+- Écran : pieges-jaunes-et-bleus / écran a-quoi-ca-sert
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, objectif macro, lumière naturelle douce. Un petit carton collant jaune fixé par une pince à linge sur un tuteur en bambou, à côté de feuilles de piment, avec quelques minuscules insectes noirs et blancs collés. Grande zone calme pour le texte. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
+
+### guide/traiter-sans-nuire-aux-pollinisateurs/abeille-sur-fleur.webp
+- Statut : todo
+- Écran : traiter-sans-nuire-aux-pollinisateurs / écran pourquoi
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, objectif macro, lumière naturelle douce. Un bourdon posé sur une fleur blanche de piment, pétales ouverts et étamines visibles, feuilles vertes floues en arrière-plan. Grande zone calme pour le texte. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
