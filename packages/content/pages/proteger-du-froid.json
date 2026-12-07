@@ -11,7 +11,7 @@
     "fr": "Tu sauras protéger un plant dehors des nuits fraîches, sans gel : rentrer, mur, voile, anneaux d'eau."
   },
   "brief": {
-    "fr": "Protéger du froid (plan 2.7). Nuits fraîches, entre 0 et 12 °C environ, pas le gel : les gels sont dans Premières gelées, le voile dans Tunnel bas et voile, le chauffage dans Stress dû au froid. Sources lues le 2026-12-07 dans tmp/sc/ et tmp/sr/ : Utah State (jardin amateur : bâtiments plus chauds, creux froids, anneaux d'eau), RHS piment (mur au sud), Maryland, New Hampshire, New Mexico State (voile 2 à 10 °F contre le gel), RHS cloches (bouteilles, retirer le jour). Tous B. Désaccord montré : un voile flottant sur un piment (Maryland) ou jamais (New Mexico State), la page garde le plus prudent. Aucun gain mesuré pour une nuit à 10 °C : dit. Pas d'image : pictos. Mesure du mur : aucune sur un piment."
+    "fr": "Protéger du froid (plan 2.7). Nuits fraîches, au-dessus de 0 °C et sous 12 °C environ, pas le gel : les gels sont dans Premières gelées, le voile dans Tunnel bas et voile, le chauffage dans Stress dû au froid. Sources lues le 2026-12-07 dans tmp/sc/ et tmp/sr/ : Utah State (jardin amateur : bâtiments plus chauds, creux froids, anneaux d'eau), RHS piment (mur au sud), Maryland, New Hampshire, New Mexico State (voile 2 à 10 °F contre le gel), RHS cloches (bouteilles, retirer le jour). Tous B. Désaccord montré : un voile flottant sur un piment (Maryland) ou jamais (New Mexico State), la page garde le plus prudent. Aucun gain mesuré pour une nuit à 10 °C : dit. Pas d'image : pictos. Mesure du mur : aucune sur un piment."
   },
   "body": [],
   "related": [
@@ -43,7 +43,7 @@
         "fr": "Fraîche, pas gelée"
       },
       "text": {
-        "fr": "Cette page parle des nuits fraîches, de 0 °C à 12 °C environ, sans gel. Pour le gel, lis « Premières gelées »."
+        "fr": "Cette page parle des nuits fraîches, au-dessus de 0 °C et sous 12 °C environ. Pour le gel, lis « Premières gelées »."
       },
       "details": {
         "text": {
@@ -65,12 +65,12 @@
         "fr": "Rentre le pot"
       },
       "text": {
-        "fr": "Si la nuit annoncée passe sous 10 °C, rentre le pot à l'abri. Les autres gestes aident un peu, ils ne remplacent pas cela."
+        "fr": "Si la nuit annoncée passe sous 10 °C, rentre le pot dans une pièce sans gel. Les autres gestes aident un peu, ils ne remplacent pas cela."
       },
       "block": {
         "kind": "callout",
         "text": {
-          "fr": "Un pot plein de terre est lourd : demande de l'aide à un adulte pour le porter. Un chauffage d'appoint demande aussi un adulte : voir « Stress dû au froid »."
+          "fr": "Un pot plein de terre est lourd : demande de l'aide à un adulte. Un chauffage d'appoint, un petit chauffage en plus, peut mettre le feu : demande à un adulte, lis « Stress dû au froid »."
         }
       },
       "details": {
@@ -103,11 +103,11 @@
         "fr": "Un mur garde la chaleur"
       },
       "text": {
-        "fr": "Près d'un mur de maison, il fait souvent quelques degrés de plus. Pose le pot contre un mur au soleil, et pas dans un creux."
+        "fr": "Près d'un mur de maison, il fait souvent quelques degrés de plus. Pose le pot contre un mur au soleil, pas dans un creux, un coin bas où l'air froid s'accumule."
       },
       "details": {
         "text": {
-          "fr": "Utah State (jardin amateur) : près des bâtiments, il fait souvent quelques degrés de plus, côtés sud et ouest, grâce à la chaleur reflétée et gardée et à l'abri du vent. L'exemple montré concerne des arbustes. L'air froid, plus lourd, se rassemble dans les creux, les bas de pente et les coins fermés, qui sont presque toujours plus froids. RHS : le piment dehors se place dans le coin le plus chaud et le plus ensoleillé, près d'un mur au sud. Aucune mesure sur un pot de piment contre un mur."
+          "fr": "Utah State (jardin amateur) : près des bâtiments, il fait souvent quelques degrés de plus, côtés sud et ouest, grâce à la chaleur reflétée et gardée et à l'abri du vent. L'exemple montré concerne des arbustes. L'air froid, plus lourd, se rassemble dans les creux, les bas de pente et les coins fermés, qui sont presque toujours plus froids. RHS : le piment dehors se place dans le coin le plus chaud et le plus ensoleillé, près d'un mur au sud. Aucune mesure sur un pot de piment contre un mur. Utah State : l'effet des bâtiments disparaît si bâtiments ou clôtures retiennent l'air froid, dans un coin fermé ou un creux."
         },
         "sources": [
           {
@@ -130,13 +130,16 @@
         "fr": "Couvre le soir"
       },
       "text": {
-        "fr": "Le soir, pose un voile, un tissu léger, sur des barres courbées au-dessus du plant. Il gagne peu : environ 1 à 4 °C, mesuré contre le gel."
+        "fr": "Le soir, pose un voile, un tissu léger, sur des arceaux, des barres courbées, au-dessus du plant. Il gagne environ 1 à 4 °C contre le gel, et pour une nuit à 10 °C, on ne sait pas."
       },
       "block": {
         "kind": "doDont",
         "do": [
           {
             "fr": "Monte le voile sur des arceaux, au-dessus du plant."
+          },
+          {
+            "fr": "Fixe les bords au sol : le vent soulève un voile."
           },
           {
             "fr": "Retire-le le matin."
@@ -150,7 +153,7 @@
       },
       "details": {
         "text": {
-          "fr": "Maryland : 2 °F (environ 1 °C) pour un voile léger, 4 à 6 °F pour un moyen, jusqu'à 8 °F (environ 4 °C) pour un lourd, contre le gel. New Hampshire : 2 °F pour un voile léger, 6 à 10 °F (environ 3 à 6 °C) pour un lourd, utilisé quand la température passe sous 30 °F, et à retirer le jour. New Mexico State : 2 à 7 °F, et jamais de voile flottant sur une culture à tige unique comme le piment, car la tige peut casser par vent, alors que Maryland en photographie sur des piments : la page garde le plus prudent. Le plastique ne doit pas toucher les feuilles (New Hampshire). Pour une nuit à 10 °C, aucun chiffre lu. Voir « Tunnel bas et voile »."
+          "fr": "Maryland : 2 °F (environ 1 °C) pour un voile léger, 4 à 6 °F pour un moyen, jusqu'à 8 °F (environ 4 °C) pour un lourd, contre le gel. New Hampshire : 2 °F pour un voile léger, 6 à 10 °F (environ 3 à 6 °C) pour un lourd, utilisé quand la température passe sous 30 °F, et à retirer le jour. New Mexico State : 2 à 7 °F, et jamais de voile flottant sur une culture à tige unique comme le piment, car la tige peut casser par vent, alors que Maryland en photographie sur des piments : la page garde le plus prudent. Le plastique ne doit pas toucher les feuilles (New Hampshire). Pour une nuit à 10 °C, aucun chiffre lu. Voir « Tunnel bas et voile ». New Hampshire : lester les bords pour qu'ils ne s'envolent pas et pour garder la chaleur. NMSU : un voile flottant peut casser la tige d'un piment par vent."
         },
         "sources": [
           {
@@ -178,11 +181,11 @@
         "fr": "Des anneaux d'eau"
       },
       "text": {
-        "fr": "Des anneaux de plastique remplis d'eau gardent la chaleur du jour et la rendent la nuit. Un plant qui dépasse en haut reste exposé."
+        "fr": "Des parois creuses de plastique, remplies d'eau et posées autour d'un plant en terre, gardent la chaleur du jour et la rendent la nuit. Pour un pot, on ne sait pas."
       },
       "details": {
         "text": {
-          "fr": "Utah State : les cloches à parois d'eau chauffent le jour et rendent la chaleur la nuit, et servent pour des plantes de saison chaude comme la tomate et le piment. Quand la plante dépasse du haut, elle subit le froid et doit être protégée. Ces anneaux sont faits pour des plants en terre : aucun texte lu ne les utilise sur un piment en pot, et le texte lu ne chiffre pas le gain. Les petites cloches faites de bouteilles coupées sont notées par la RHS pour des semis, à condition de bien les aérer."
+          "fr": "Utah State : les cloches à parois d'eau chauffent le jour et rendent la chaleur la nuit, et servent pour des plantes de saison chaude comme la tomate et le piment. Quand la plante dépasse du haut, elle subit le froid et doit être protégée. Ces anneaux sont faits pour des plants en terre : aucun texte lu ne les utilise sur un piment en pot, et le texte lu ne chiffre pas le gain. Les petites cloches faites de bouteilles coupées sont notées par la RHS pour des semis, à condition de bien les aérer. Utah State : le jour, il peut y faire 20 à 40 °F de plus (environ 11 à 22 °C) qu'à l'air libre, donc à retirer dès que les journées restent au-dessus de 60 °F (environ 15 °C), sinon la chaleur abîme les plants. Un plant qui dépasse en haut reste exposé au froid. Ces parois sont décrites pour des plants en pleine terre."
         },
         "sources": [
           {
@@ -205,11 +208,11 @@
         "fr": "Si un gel est annoncé"
       },
       "text": {
-        "fr": "Contre un gel, un voile ou un mur donnent quelques degrés seulement. Par prudence, rentre le pot : lis « Premières gelées »."
+        "fr": "Contre un gel, un voile donne quelques degrés seulement. Par prudence, rentre le pot : lis « Premières gelées »."
       },
       "details": {
         "text": {
-          "fr": "Les gains des voiles lus sont de 1 à 6 °C et mesurés pour des cultures de légumes, jamais pour un piment (Maryland, New Hampshire, New Mexico State). « Premières gelées » dit de couvrir pour une nuit de gel léger, de cueillir si le plant ne peut être protégé, et de rentrer les pots. La page choisit rentrer, plus sûr."
+          "fr": "Les gains des voiles lus sont de 1 à 6 °C et mesurés pour des cultures de légumes, jamais pour un piment (Maryland, New Hampshire, New Mexico State). « Premières gelées » dit de couvrir pour une nuit de gel léger, de cueillir si le plant ne peut être protégé, et de rentrer les pots. La page choisit rentrer, plus sûr. « Par prudence » : la page choisit rentrer. Utah State parle de quelques degrés près des bâtiments de façon générale, jamais contre un gel."
         },
         "sources": [
           {
