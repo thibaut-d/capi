@@ -12,7 +12,7 @@
     "fr": "Tu sauras chercher pourquoi des feuilles se détachent du plant et quoi vérifier avant d'agir."
   },
   "brief": {
-    "fr": "Symptôme : des feuilles se détachent. Pages lues sur plantes d'intérieur (Iowa State, Maine, Maryland, Missouri), sur le piment pour les sels (NMSU H-249) et acariens (UC IPM). Iowa State : plusieurs facteurs se cumulent, lumière, eau, froid, engrais, air sec, changement brusque. Aucune source lue ne dit quelle chute est normale, ni la fréquence des causes : dit. Distinct de « Feuilles molles qui tombent » (plant mou) : celle-ci part de la chute. Vérifier avant d'agir, aucune dose, aucun produit."
+    "fr": "Symptôme : des feuilles se détachent. Page recentrée sur ce que « Feuilles molles qui tombent » n'a pas : lumière, froid ou courant d'air, sels, acariens, compter et noter. Eau et rempotage : renvois visibles vers « Feuilles molles qui tombent » et « Choc après un rempotage ». Pages lues sur plantes d'intérieur (Iowa State, Maine, Maryland), sur le piment pour les sels (NMSU H-249) et acariens (UC IPM). Aucune source lue ne dit quelle chute est normale, ni ne donne de fréquence chiffrée : dit. Vérifier avant d'agir, aucune dose, aucun produit."
   },
   "related": [
     "feuilles-molles-qui-tombent",
@@ -27,6 +27,8 @@
     "le-test-du-poids-du-pot",
     "petites-betes-sous-les-feuilles",
     "accumulation-de-sels",
+    "ec-trop-elevee",
+    "croute-dure-ou-blanche-sur-le-terreau",
     "corriger-une-carence-verifier-avant-d-agir",
     "lire-les-feuilles-d-un-piment"
   ],
@@ -43,11 +45,11 @@
         "fr": "Ce que tu vois"
       },
       "text": {
-        "fr": "Des feuilles se détachent du plant, vertes, jaunes ou sèches. Cherche d'abord ce qui a changé."
+        "fr": "Des feuilles se détachent du plant, vertes, jaunes ou sèches. Si elles pendent sans tomber, voir « Feuilles molles qui tombent »."
       },
       "details": {
         "text": {
-          "fr": "Iowa State (plantes d'intérieur) : jaunissement, brunissement et chute de feuilles sont difficiles à diagnostiquer, car plusieurs facteurs se cumulent souvent : température, arrosage, engrais, humidité de l'air et lumière. La page voit dans de mauvaises conditions de milieu la première cause de chute de feuilles. Elle ne dit pas quelle chute est normale. Ces pages portent sur des plantes d'intérieur en général. Aucune ne porte sur le piment en pot, et aucune ne classe les causes par fréquence. Pour un plant mou : voir « Feuilles molles qui tombent »."
+          "fr": "Iowa State (plantes d'intérieur) : jaunissement, brunissement et chute de feuilles sont difficiles à diagnostiquer, car plusieurs facteurs se cumulent souvent : température, arrosage, engrais, humidité de l'air et lumière. La page voit dans de mauvaises conditions de milieu la première cause de chute de feuilles. Elle ne dit pas quelle chute est normale. Ces pages portent sur des plantes d'intérieur en général. Aucune ne donne de fréquence chiffrée, et aucune ne porte sur le piment en pot."
         },
         "sources": [
           {
@@ -80,7 +82,7 @@
             "fr": "Feuilles molles, terreau sec, pot léger : manque d'eau, peut-être"
           },
           {
-            "fr": "Plant déplacé, rempoté ou passé au froid : un choc, peut-être"
+            "fr": "Plant déplacé ou passé au froid : un choc, peut-être"
           },
           {
             "fr": "Bords bruns, croûte blanche sur le terreau : des sels, peut-être"
@@ -89,7 +91,7 @@
       },
       "details": {
         "text": {
-          "fr": "Maine : un manque de lumière peut jaunir et faire tomber les vieilles feuilles, avec une pousse faible. Maryland : l'excès d'eau fait flétrir ou jaunir les feuilles du bas et de l'intérieur, et s'il dure, il donne aussi des signes de sécheresse, dont la chute de feuilles. Le manque d'eau est cité par Iowa State parmi les causes. Iowa State, Maine : un froid, un déplacement ou un passage dedans-dehors brusque font jaunir et tomber des feuilles. NMSU H-249 (piment adulte) : l'excès de sels donne des bords de feuilles nécrosés, un flétrissement et une chute des feuilles. UC IPM : des feuilles très abîmées par les acariens, ces petites bêtes sous les feuilles, peuvent jaunir et tomber, voir « Petites bêtes sous les feuilles ». Ces associations viennent de sources générales, sans ordre de fréquence."
+          "fr": "Maine : un manque de lumière peut jaunir et faire tomber les vieilles feuilles, avec une pousse faible. Maryland : l'excès d'eau fait flétrir ou jaunir les feuilles du bas et de l'intérieur, et s'il dure, il donne aussi des signes de sécheresse, dont la chute de feuilles. Le manque d'eau est cité par Iowa State parmi les causes : l'eau est détaillée dans « Feuilles molles qui tombent ». Iowa State, Maine : un froid, un déplacement ou un passage dedans-dehors brusque font jaunir et tomber des feuilles. NMSU H-249 (piment adulte) : l'excès de sels donne des bords de feuilles nécrosés, un flétrissement et une chute des feuilles. Ces associations viennent de sources générales, sans ordre de fréquence. UC IPM : des feuilles très abîmées par les acariens, ces petites bêtes sous les feuilles, peuvent jaunir et tomber, voir « Petites bêtes sous les feuilles »."
         },
         "sources": [
           {
@@ -121,71 +123,30 @@
       }
     },
     {
-      "id": "compte",
-      "icon": "eye",
-      "title": {
-        "fr": "Compte et note"
-      },
-      "text": {
-        "fr": "Note combien de feuilles tombent, lesquelles, et depuis quand. Prends une photo du plant entier pour comparer."
-      },
-      "details": {
-        "text": {
-          "fr": "Aucune source lue ne dit combien de feuilles tombées sont normales, ni lesquelles : Iowa State ne traite pas ce point. Noter et photographier est une prudence de la page, pour voir si la chute continue après chaque changement."
-        },
-        "sources": [
-          {
-            "label": "Iowa State University Extension, What causes leaves on my houseplant to turn yellow or brown and drop off?",
-            "url": "https://yardandgarden.extension.iastate.edu/faq/what-causes-leaves-my-houseplant-turn-yellow-or-brown-and-drop",
-            "grade": "B"
-          }
-        ]
-      }
-    },
-    {
-      "id": "l-eau",
-      "icon": "droplet",
-      "title": {
-        "fr": "L'eau, dans les deux sens"
-      },
-      "text": {
-        "fr": "Trop d'eau et trop peu d'eau peuvent faire tomber des feuilles. Soupèse le pot avant de décider."
-      },
-      "details": {
-        "text": {
-          "fr": "Maryland : l'excès d'eau réduit l'oxygène du sol, abîme les racines fines, et la plante ne peut plus prendre l'eau. Les signes ressemblent à ceux d'une racine pourrie ou d'une sécheresse. Pour juger, soulever le pot et comparer son poids à celui d'après l'arrosage, puis arroser selon le besoin. Maine : l'excès d'eau donne des bouts ou bords bruns, du jaune et une chute de feuilles, et le sous-arrosage vient surtout d'arrosages légers et fréquents. Voir « Carence ou excès d'eau ? » et « Le test du poids du pot ». Ces pages portent sur des plantes d'intérieur."
-        },
-        "sources": [
-          {
-            "label": "Université du Maryland, Houseplant dieback (excès d'eau)",
-            "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
-            "grade": "B"
-          },
-          {
-            "label": "University of Maine Cooperative Extension, Bulletin 2612, Dealing with houseplant problems",
-            "url": "https://extension.umaine.edu/publications/2612e/",
-            "grade": "B"
-          },
-          {
-            "label": "Iowa State University Extension, What causes leaves on my houseplant to turn yellow or brown and drop off?",
-            "url": "https://yardandgarden.extension.iastate.edu/faq/what-causes-leaves-my-houseplant-turn-yellow-or-brown-and-drop",
-            "grade": "B"
-          }
-        ]
-      }
-    },
-    {
       "id": "le-changement",
       "icon": "hourglass",
       "title": {
         "fr": "Un changement brusque"
       },
       "text": {
-        "fr": "Un déplacement, un courant d'air froid ou un nouveau pot peuvent faire lâcher des feuilles. Change la lumière peu à peu, jamais d'un coup."
+        "fr": "Un déplacement ou un courant d'air froid peut faire lâcher des feuilles. Après un rempotage, voir « Choc après un rempotage »."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Change la lumière peu à peu, jamais d'un coup."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne mets pas le plant dans un courant d'air froid."
+          }
+        ]
       },
       "details": {
         "text": {
-          "fr": "Iowa State : des plantes jaunissent et perdent des feuilles après un froid pendant le transport ou des souffles d'air d'une porte, d'une fenêtre ou d'une bouche d'aération, et la lumière se change toujours peu à peu en déplaçant une plante. Maine : une plante élevée en pépinière, avec beaucoup d'humidité et de lumière, peut jaunir et perdre des feuilles en passant dedans, et une hausse brusque de lumière abîme même des plantes de plein soleil. Missouri Botanical Garden : un changement brusque de lumière peut causer une chute de feuilles. Voir « Choc après un rempotage » et « Stress dû au froid »."
+          "fr": "Iowa State : des plantes jaunissent et perdent des feuilles après un froid pendant le transport ou des souffles d'air d'une porte, d'une fenêtre ou d'une bouche d'aération, et la lumière se change toujours peu à peu en déplaçant une plante. Maine : une plante élevée en pépinière, avec beaucoup d'humidité et de lumière, peut jaunir et perdre des feuilles en passant dedans, et une hausse brusque de lumière abîme même des plantes de plein soleil. Missouri Botanical Garden : un changement brusque de lumière peut causer une chute de feuilles. Aucune de ces sources ne parle de rempotage : le renvoi vers « Choc après un rempotage » est une prudence de la page. Voir aussi « Stress dû au froid »."
         },
         "sources": [
           {
@@ -222,10 +183,10 @@
             "fr": "Eau : soupèse le pot, lourd et mouillé, ou léger et sec ?"
           },
           {
-            "fr": "Lumière : le plant se penche-t-il, avec de grands écarts entre les feuilles ?"
+            "fr": "Lumière : les tiges sont-elles longues et fines, avec de grands écarts entre les feuilles ?"
           },
           {
-            "fr": "Changement : le plant a-t-il bougé, été rempoté ou eu froid récemment ?"
+            "fr": "Changement : le plant a-t-il bougé ou eu froid récemment ?"
           },
           {
             "fr": "Dessous des feuilles : regarde avec une loupe, voir « Petites bêtes sous les feuilles »."
@@ -237,7 +198,7 @@
       },
       "details": {
         "text": {
-          "fr": "L'ordre suit la facilité du contrôle, non une fréquence : aucune source lue ne classe ces causes. Maryland : soulever le pot juge l'eau. Maine : tiges longues et fines avec de grands écarts entre les feuilles et chute des vieilles feuilles vont avec un manque de lumière. UC IPM, acariens : les fins points clairs sous les feuilles, avec une loupe. NMSU H-249 : un excès de sels brûle aussi les bouts de racines. Regarder les racines est une prudence de la page : voir « Carence ou problème racinaire ? »."
+          "fr": "L'ordre suit la facilité du contrôle, non une fréquence : aucune source lue ne classe ces causes. Maryland : soulever le pot juge l'eau. Maine : tiges longues et faibles avec de grands espaces entre les feuilles, et chute des vieilles feuilles, vont avec un manque de lumière. UC IPM, acariens : les fins points clairs sous les feuilles, avec une loupe. NMSU H-249 : un excès de sels brûle aussi les bouts de racines. Regarder les racines est une prudence de la page : voir « Carence ou problème racinaire ? »."
         },
         "sources": [
           {
@@ -277,6 +238,9 @@
         "do": [
           {
             "fr": "Change une seule chose à la fois, puis regarde les nouvelles feuilles."
+          },
+          {
+            "fr": "Note combien de feuilles tombent, et prends une photo du plant entier pour comparer."
           }
         ],
         "dont": [
@@ -290,7 +254,7 @@
       },
       "details": {
         "text": {
-          "fr": "UC IPM : ajouter des éléments ne répare pas un feuillage abîmé par une autre cause et peut détourner de la vraie cause. UC IPM, fer : un manque sévère peut aussi faire tomber des feuilles trop tôt, signe de plus qu'un même effet a plusieurs causes. Iowa State ne donne aucun remède détaillé, seulement d'examiner toutes les causes possibles. Aucune dose n'est donnée : aucune source lue n'en donne pour un piment en pot. Changer une chose à la fois et ne pas jeter sans confirmation sont des prudences de la page."
+          "fr": "UC IPM : ajouter des éléments ne répare pas un feuillage abîmé par une autre cause et peut détourner de la vraie cause. UC IPM, fer : un manque sévère peut aussi faire tomber des feuilles trop tôt, signe de plus qu'un même effet a plusieurs causes. Iowa State ne donne aucun remède détaillé, seulement d'examiner toutes les causes possibles. Aucune dose n'est donnée : aucune source lue n'en donne pour un piment en pot. Compter les feuilles tombées, photographier le plant entier, changer une chose à la fois et ne pas jeter sans confirmation sont des prudences de la page, car aucune source lue ne dit combien de feuilles tombées sont normales."
         },
         "sources": [
           {
@@ -318,7 +282,7 @@
         "fr": "Un doute ? Demande un avis"
       },
       "text": {
-        "fr": "Prends des photos du plant entier et de ses feuilles, dessus et dessous. Montre-les à un adulte, puis à un service de conseil de jardinage."
+        "fr": "Prends des photos du plant entier et de ses feuilles, dessus et dessous. Montre-les à un adulte, puis à un service de conseil agricole ou à un laboratoire."
       },
       "details": {
         "text": {

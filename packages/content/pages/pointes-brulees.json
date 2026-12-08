@@ -9,15 +9,19 @@
   "level": 1,
   "scope": "piment",
   "summary": {
-    "fr": "Tu sauras chercher pourquoi le bout des feuilles brunit et vérifier l'eau, l'air et les sels avant d'agir."
+    "fr": "Tu sauras chercher pourquoi le bout des feuilles brunit, surtout à cause de l'air et de l'eau du robinet."
   },
   "brief": {
-    "fr": "Symptôme : le bout de la feuille brunit, le reste vert. Pages lues sur plantes d'intérieur (Missouri, Iowa State, Maine, Missouri Botanical Garden) et NMSU H-249 pour le piment adulte (sels). Causes citées : sels, arrosage irrégulier, air sec, excès d'eau, eau du robinet (chlore, fluor, plantes sensibles). Aucun classement, aucune source sur le piment en pot : dit. Distinct de « Bords des feuilles bruns », où le brun longe le bord : renvoi. Vérifier avant d'agir, aucune dose."
+    "fr": "Symptôme : le bout de la feuille brunit, le reste vert. Page recentrée sur ce que « Bords des feuilles bruns » n'a pas : air sec, eau du robinet (chlore, fluor), perlite, eau adoucie, couper le bout sec. Eau, sels et racines : renvoi visible vers « Bords des feuilles bruns ». Pages lues sur plantes d'intérieur (Missouri, Iowa State, Maine, Missouri Botanical Garden), aucune sur le piment en pot : dit. Aucune fréquence chiffrée. Vérifier avant d'agir, aucune dose."
   },
   "related": [
     "bords-des-feuilles-bruns",
     "accumulation-de-sels",
     "croute-dure-ou-blanche-sur-le-terreau",
+    "ec-trop-elevee",
+    "eau-du-robinet",
+    "eau-de-pluie",
+    "coco-et-perlite",
     "carence-ou-exces-d-engrais",
     "carence-ou-manque-d-eau",
     "carence-ou-exces-d-eau",
@@ -42,21 +46,16 @@
         "fr": "Ce que tu vois"
       },
       "text": {
-        "fr": "Le bout de la feuille brunit et sèche, alors que le reste reste vert. Un bout mort ne redevient jamais vert."
+        "fr": "Le bout de la feuille brunit et sèche, alors que le reste reste vert. Si le brun suit tout le bord, voir « Bords des feuilles bruns »."
       },
       "details": {
         "text": {
-          "fr": "Missouri : la brûlure des pointes est un brunissement du bout, parfois aussi des bords, qui n'est pas une maladie : une fois le bout mort, rien ne lui rend son aspect. Ces pages portent sur des plantes d'intérieur, sauf NMSU qui décrit les sels sur le piment adulte. Aucune ne porte sur les bouts de feuille du piment en pot, et aucune ne classe les causes par fréquence. Si le brun longe tout le bord : voir « Bords des feuilles bruns »."
+          "fr": "Missouri : la brûlure des pointes est un brunissement du bout, parfois aussi des bords, qui n'est pas une maladie. Une fois le bout mort, rien ne lui rend son aspect : il ne redevient pas vert. Ces pages portent sur des plantes d'intérieur. Aucune ne porte sur les bouts de feuille du piment en pot, et aucune ne donne de fréquence chiffrée. Les contrôles de l'eau, des sels et des racines sont dans « Bords des feuilles bruns » : cette page ne les répète pas."
         },
         "sources": [
           {
             "label": "University of Missouri IPM, Leaf tipburn on houseplants (2021)",
             "url": "https://ipm.missouri.edu/meg/2021/1/leafTipburn-DT",
-            "grade": "B"
-          },
-          {
-            "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress",
-            "url": "https://pubs.nmsu.edu/_h/H249.pdf",
             "grade": "B"
           }
         ]
@@ -69,7 +68,7 @@
         "fr": "Plusieurs pistes, pas une"
       },
       "text": {
-        "fr": "Plusieurs causes donnent ce signe. Aucune ne se reconnaît à l'œil seul."
+        "fr": "Plusieurs causes donnent ce signe, et aucune ne se reconnaît à l'œil seul. Pour l'eau, les sels et les racines, suis « Bords des feuilles bruns »."
       },
       "block": {
         "kind": "infoRow",
@@ -84,10 +83,10 @@
             "fr": "Terreau détrempé, feuilles du bas jaunes : trop d'eau, peut-être"
           },
           {
-            "fr": "Air sec de la maison chauffée en hiver : un air trop sec, peut-être"
+            "fr": "Air sec de la maison en hiver : un air trop sec, peut-être"
           },
           {
-            "fr": "Eau du robinet : chlore ou fluor, chez des plantes sensibles, peut-être"
+            "fr": "Eau du robinet, chez des plantes sensibles : chlore ou fluor, peut-être"
           }
         ]
       },
@@ -115,130 +114,17 @@
       }
     },
     {
-      "id": "verifie",
-      "icon": "ruler",
-      "title": {
-        "fr": "Vérifie dans cet ordre"
-      },
-      "text": {
-        "fr": "Du plus simple à contrôler au plus long. N'ajoute pas d'engrais avant ces contrôles."
-      },
-      "block": {
-        "kind": "stepFlow",
-        "items": [
-          {
-            "fr": "Eau : soupèse le pot, il sèche à fond par moments, ou reste lourd ?"
-          },
-          {
-            "fr": "Engrais : y a-t-il une croûte blanche ? Combien de fois en donnes-tu ?"
-          },
-          {
-            "fr": "Air : le plant est-il dans une pièce chauffée, ou près d'un souffle d'air ?"
-          },
-          {
-            "fr": "Racines : regarde-les avec un adulte, voir « Carence ou problème racinaire ? »."
-          }
-        ]
-      },
-      "details": {
-        "text": {
-          "fr": "L'ordre suit la facilité du contrôle, non une fréquence. Missouri : les clés données sont l'historique d'arrosage et d'engrais et une croûte blanche sur le terreau. Iowa State : l'air sec est la première piste citée. Missouri Botanical Garden : le brunissement des bouts indique en général un stress non résolu, venant d'un ou de plusieurs facteurs. Regarder les racines est une prudence de la page : voir « Carence ou problème racinaire ? »."
-        },
-        "sources": [
-          {
-            "label": "University of Missouri IPM, Leaf tipburn on houseplants (2021)",
-            "url": "https://ipm.missouri.edu/meg/2021/1/leafTipburn-DT",
-            "grade": "B"
-          },
-          {
-            "label": "Iowa State University Extension, Why does my houseplant have brown leaf tips and edges?",
-            "url": "https://yardandgarden.extension.iastate.edu/faq/why-does-my-houseplant-have-brown-leaf-tips-and-edges",
-            "grade": "B"
-          },
-          {
-            "label": "Missouri Botanical Garden, Why does my indoor plant have leaves with brown tips?",
-            "url": "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/gardening-help-faqs/question/1578/why-does-my-indoor-plant-have-leaves-with-brown-tips",
-            "grade": "B"
-          }
-        ]
-      }
-    },
-    {
-      "id": "les-sels",
-      "icon": "flask",
-      "title": {
-        "fr": "Si ce sont les sels"
-      },
-      "text": {
-        "fr": "Les sels sont des restes d'engrais qui s'accumulent. Arrête l'engrais et lis « Accumulation de sels » avec un adulte."
-      },
-      "details": {
-        "text": {
-          "fr": "Missouri : ne pas laisser les sels d'engrais s'accumuler dans le terreau, suivre les doses de l'étiquette, vider l'eau de drainage après l'engrais, et rincer le terreau si un résidu apparaît. Iowa State : trop d'engrais fait monter les sels, qui brunissent aussi les bouts. NMSU H-249 : chez le piment adulte, l'excès de sels brûle les bouts de racines et donne des bords de feuilles nécrosés, un flétrissement et une chute de feuilles. La page « Accumulation de sels » donne les gestes pour un pot. Aucune dose n'est donnée ici."
-        },
-        "sources": [
-          {
-            "label": "University of Missouri IPM, Leaf tipburn on houseplants (2021)",
-            "url": "https://ipm.missouri.edu/meg/2021/1/leafTipburn-DT",
-            "grade": "B"
-          },
-          {
-            "label": "Iowa State University Extension, Why does my houseplant have brown leaf tips and edges?",
-            "url": "https://yardandgarden.extension.iastate.edu/faq/why-does-my-houseplant-have-brown-leaf-tips-and-edges",
-            "grade": "B"
-          },
-          {
-            "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress",
-            "url": "https://pubs.nmsu.edu/_h/H249.pdf",
-            "grade": "B"
-          }
-        ]
-      }
-    },
-    {
-      "id": "l-arrosage",
-      "icon": "droplet",
-      "title": {
-        "fr": "Si c'est l'arrosage"
-      },
-      "text": {
-        "fr": "Garde le terreau régulièrement humide, sans le détremper. Arrose à fond, puis vide l'eau de la soucoupe."
-      },
-      "details": {
-        "text": {
-          "fr": "Iowa State : laisser le terreau sécher trop longtemps entre deux arrosages brunit les bouts et les bords. Missouri : garder les substrats légers « uniformément humides, mais pas mouillés », car un excès d'eau tue plus de plantes que tout le reste. Missouri Botanical Garden : arroser à fond, laisser l'eau s'égoutter 10 à 15 minutes, puis la jeter, car l'eau qui reste peut causer des problèmes de feuilles et des pourritures de racines. Voir « Le test du poids du pot ». Ces conseils viennent de plantes d'intérieur."
-        },
-        "sources": [
-          {
-            "label": "Iowa State University Extension, Why does my houseplant have brown leaf tips and edges?",
-            "url": "https://yardandgarden.extension.iastate.edu/faq/why-does-my-houseplant-have-brown-leaf-tips-and-edges",
-            "grade": "B"
-          },
-          {
-            "label": "University of Missouri IPM, Leaf tipburn on houseplants (2021)",
-            "url": "https://ipm.missouri.edu/meg/2021/1/leafTipburn-DT",
-            "grade": "B"
-          },
-          {
-            "label": "Missouri Botanical Garden, Why does my indoor plant have leaves with brown tips?",
-            "url": "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/gardening-help-faqs/question/1578/why-does-my-indoor-plant-have-leaves-with-brown-tips",
-            "grade": "B"
-          }
-        ]
-      }
-    },
-    {
       "id": "l-air",
       "icon": "sun",
       "title": {
         "fr": "Si l'air est trop sec"
       },
       "text": {
-        "fr": "Dans une maison chauffée en hiver, l'air est souvent très sec. Éloigne le plant des souffles d'air chaud ou froid."
+        "fr": "Dans une maison, l'air est souvent très sec, surtout en hiver. Éloigne le plant des souffles d'air chaud ou froid."
       },
       "details": {
         "text": {
-          "fr": "Iowa State : un air sec, surtout en hiver, peut brunir les bouts et se corrige par un humidificateur, un plateau de galets ou des plantes regroupées. Maine : la plupart des plantes d'intérieur préfèrent environ 50 % d'humidité, la brumisation ne donne pas une humidité régulière, et trop d'humidité favorise les moisissures. Missouri Botanical Garden : éviter les souffles d'air chaud ou froid. Aucune source lue ne donne l'humidité qui convient à un piment, et ces valeurs ne sont pas des consignes pour lui."
+          "fr": "Iowa State : le plus probable est l'air sec, souvent bas dans les maisons, surtout en hiver, et il se corrige par un humidificateur, un plateau de galets ou des plantes regroupées. Maine : la plupart des plantes d'intérieur préfèrent environ 50 % d'humidité, la brumisation ne donne pas une humidité régulière, et trop d'humidité favorise les moisissures. Missouri Botanical Garden : éviter les souffles d'air chaud ou froid. Aucune source lue ne donne l'humidité qui convient à un piment, et ces valeurs ne sont pas des consignes pour lui."
         },
         "sources": [
           {
@@ -254,6 +140,33 @@
           {
             "label": "Missouri Botanical Garden, Why does my indoor plant have leaves with brown tips?",
             "url": "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/gardening-help-faqs/question/1578/why-does-my-indoor-plant-have-leaves-with-brown-tips",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-eau-et-le-perlite",
+      "icon": "drop",
+      "title": {
+        "fr": "L'eau du robinet et le perlite"
+      },
+      "text": {
+        "fr": "Chez des plantes sensibles, le chlore ou le fluor de l'eau du robinet peuvent brunir les bouts. Une eau adoucie, riche en sels, est à éviter pour arroser."
+      },
+      "details": {
+        "text": {
+          "fr": "Iowa State : trop de chlore et d'autres produits de l'eau, comme le fluor, brunissent les bouts, surtout après longtemps et chez des espèces sensibles (plante araignée, dracaena, calathea), et la page conseille une autre source d'eau si on le soupçonne. Missouri : le perlite, une roche légère mélangée à certains terreaux, contient des fluorures, et les plantes sensibles poussent mieux dans un mélange sans perlite, arrosées à l'eau de pluie ou distillée. Il ne faut jamais arroser avec une eau passée dans un adoucisseur, qui ajoute des sels. Aucune source lue ne dit si le piment est sensible au fluor ou au chlore : l'éviction de l'eau adoucie est donnée par prudence, d'après des plantes d'intérieur. Voir « Eau du robinet », « Eau de pluie » et « Coco et perlite »."
+        },
+        "sources": [
+          {
+            "label": "Iowa State University Extension, Why does my houseplant have brown leaf tips and edges?",
+            "url": "https://yardandgarden.extension.iastate.edu/faq/why-does-my-houseplant-have-brown-leaf-tips-and-edges",
+            "grade": "B"
+          },
+          {
+            "label": "University of Missouri IPM, Leaf tipburn on houseplants (2021)",
+            "url": "https://ipm.missouri.edu/meg/2021/1/leafTipburn-DT",
             "grade": "B"
           }
         ]
@@ -312,7 +225,7 @@
         "fr": "Un doute ? Demande un avis"
       },
       "text": {
-        "fr": "Prends des photos du plant entier et de ses feuilles, dessus et dessous. Montre-les à un adulte, puis à un service de conseil de jardinage."
+        "fr": "Prends des photos du plant entier et de ses feuilles, dessus et dessous. Montre-les à un adulte, puis à un service de conseil agricole ou à un laboratoire."
       },
       "details": {
         "text": {
