@@ -46,7 +46,7 @@
         "fr": "À quoi sert le zinc"
       },
       "text": {
-        "fr": "Le zinc fait marcher beaucoup d'enzymes, ces petites machines qui lancent les réactions de la plante. Il en faut très peu : c'est un oligoélément."
+        "fr": "Le zinc fait marcher beaucoup d'enzymes, ces petites machines qui lancent les réactions de la plante. Il en faut très peu : c'est un oligoélément, un élément en toute petite dose."
       },
       "details": {
         "text": {
@@ -78,19 +78,19 @@
         "fr": "Quand il manque"
       },
       "text": {
-        "fr": "Le manque se voit surtout sur la pousse neuve : jaune entre les nervures, feuilles qui s'enroulent, plant freiné. Dans d'autres plantes, les feuilles restent petites et serrées."
+        "fr": "Le manque se voit surtout sur la pousse neuve, jaune entre les nervures, ces petits traits de la feuille. Le plant peut aussi rester freiné."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Tomate et piment (décrits ensemble) : jeunes feuilles jaunes entre les nervures, feuilles enroulées, croissance freinée"
+            "fr": "Tomate et piment : jeunes feuilles jaunes entre les nervures, feuilles enroulées, croissance freinée"
           },
           {
-            "fr": "Aubergine : feuilles plus petites, feuillage en rosette, peu de fleurs"
+            "fr": "Aubergine : feuilles plus petites, feuillage serré en touffe, peu de fleurs"
           },
           {
-            "fr": "Arbres : feuilles étroites et pointues, bouts de tiges raccourcis"
+            "fr": "Arbres fruitiers : feuilles étroites et pointues, feuilles serrées en touffe"
           }
         ]
       },
@@ -145,7 +145,7 @@
       },
       "details": {
         "text": {
-          "fr": "UC IPM : les signes du zinc ressemblent d'ordinaire à ceux du fer, du manganèse ou d'un dégât de glyphosate ou d'herbicide de prélevée. Arizona (page sur le fer) : il peut être difficile de séparer le fer du zinc ; les taches du fer sont anguleuses, bordées par les nervures, celles du zinc plus arrondies aux bords moins nets. Cornell : plusieurs manques jaunissent entre les nervures, et des causes sans lien avec l'engrais donnent des signes proches. NC State : la confirmation passe par des tests de sol et de feuille."
+          "fr": "UC IPM : les signes du zinc ressemblent d'ordinaire à ceux du fer, du manganèse ou d'un dégât de glyphosate ou d'herbicide de prélevée. Arizona (page sur le fer) : il peut être difficile de séparer le fer du zinc ; les taches du fer sont anguleuses, bordées par les nervures, celles du zinc plus arrondies aux bords moins nets. Cornell : plusieurs manques jaunissent entre les nervures, et des causes sans lien avec l'engrais donnent des signes proches. NC State : la confirmation passe par des tests de sol et de feuille. L'âge des feuilles touchées par le magnésium vient de la page Magnésium : Cornell n'est pas net sur ce point (voir « Jaunissement entre les nervures »)."
         },
         "sources": [
           {
@@ -172,52 +172,25 @@
       }
     },
     {
-      "id": "le-ph",
-      "icon": "flask",
-      "title": {
-        "fr": "Un pH haut le cache"
-      },
-      "text": {
-        "fr": "Quand le pH monte, le zinc devient plus dur à prendre, même s'il est là. Un pH très bas peut au contraire en faire prendre trop."
-      },
-      "details": {
-        "text": {
-          "fr": "NC State : le zinc devient moins disponible quand le pH dépasse 7,0, et les manques sont plus probables au-dessus de 7,5 ; sous pH 6,0 il est plus soluble, et dans des conditions très acides il peut être pris en excès. UC IPM : un pH haut fait partie des conditions qui empêchent la plante d'absorber le zinc présent. Ces seuils sont ceux de sols de jardin et de champ, pas d'un terreau : la plage visée en pot est dans « Comprendre le pH ». Dans les sources lues, le zinc n'est lié qu'à un pH haut pour le manque."
-        },
-        "sources": [
-          {
-            "label": "NC State Extension, The importance of zinc in vegetable crop nutrition in North Carolina",
-            "url": "https://content.ces.ncsu.edu/the-importance-of-zinc-in-vegetable-crop-nutrition-in-north-carolina",
-            "grade": "B"
-          },
-          {
-            "label": "UC IPM, Zinc deficiency",
-            "url": "https://ipm.ucanr.edu/home-and-landscape/zinc-deficiency/",
-            "grade": "B"
-          }
-        ]
-      }
-    },
-    {
-      "id": "sol-eau-racines",
+      "id": "il-est-la-mais-mal-pris",
       "icon": "pot",
       "title": {
         "fr": "Il est là, mais mal pris"
       },
       "text": {
-        "fr": "Trop de phosphore peut gêner le zinc. Le froid, l'eau en trop et les racines abîmées le gênent aussi."
+        "fr": "Le pH est l'acidité du terreau. Quand il monte, ou avec trop de phosphore, le zinc devient plus dur à prendre, même s'il est là."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
+            "fr": "pH haut : moins de zinc pris par les racines"
+          },
+          {
             "fr": "Trop de phosphore dans l'engrais ou le terreau"
           },
           {
-            "fr": "Sol sableux, ou très riche en matière organique"
-          },
-          {
-            "fr": "Terreau froid"
+            "fr": "Terreau très organique, très sableux ou froid"
           },
           {
             "fr": "Eau en trop ou racines abîmées"
@@ -226,7 +199,7 @@
       },
       "details": {
         "text": {
-          "fr": "NC State : les manques sont plus probables en sols sableux pauvres en matière organique, en sols à pH haut, et là où l'on a beaucoup mis d'engrais phosphoré, car trop de phosphore gêne l'entrée du zinc ; un excès d'eau prive les racines d'oxygène et un sol trop sec limite le zinc. Université du Minnesota : un excès d'engrais phosphoré a causé un manque de zinc sur maïs, surtout en sol calcaire, avec des doses très fortes (plus de 200 livres de P2O5 par acre) ; un sol froid freine la libération du zinc et les racines. Alabama : un excès de phosphore, surtout avec un pH au-dessus de 6,5, peut causer un manque de zinc et de fer. UC IPM : un sol très riche en matière organique ou en sable, des racines abîmées (écrasées, nématodes, pourritures) et un arrosage mal conduit (trop d'eau, sol noyé) donnent des signes de manque sans manque dans le sol. Ces pages parlent de champs et de jardins, pas de pots ; aucune ne classe ces causes par fréquence. La page Phosphore et l'étiquette de l'engrais (« Lire une étiquette d'engrais ») disent ce qu'il y a dedans."
+          "fr": "NC State : le zinc devient moins disponible quand le pH dépasse 7,0, et les manques sont plus probables au-dessus de 7,5 ; sous pH 6,0 il est plus soluble, et dans des conditions très acides il peut être pris en excès. UC IPM : un pH haut fait partie des conditions qui empêchent la plante d'absorber le zinc présent. Ces seuils sont ceux de sols de jardin et de champ, pas d'un terreau : la plage visée en pot est dans « Comprendre le pH ». Dans les sources lues, le zinc n'est lié qu'à un pH haut pour le manque. NC State : les manques sont plus probables en sols sableux pauvres en matière organique, en sols à pH haut, et là où l'on a beaucoup mis d'engrais phosphoré, car trop de phosphore gêne l'entrée du zinc ; un excès d'eau prive les racines d'oxygène et un sol trop sec limite le zinc. Université du Minnesota : un excès d'engrais phosphoré a causé un manque de zinc sur maïs, surtout en sol calcaire, avec des doses très fortes (plus de 200 livres de P2O5 par acre) ; un sol froid freine la libération du zinc et les racines. Alabama : un excès de phosphore, surtout avec un pH au-dessus de 6,5, peut causer un manque de zinc et de fer. UC IPM : un sol très riche en matière organique ou en sable, des racines abîmées (écrasées, nématodes, pourritures) et un arrosage mal conduit (trop d'eau, sol noyé) donnent des signes de manque sans manque dans le sol. Ces pages parlent de champs et de jardins, pas de pots ; aucune ne classe ces causes par fréquence. La page Phosphore et l'étiquette de l'engrais (« Lire une étiquette d'engrais ») disent ce qu'il y a dedans. Le pH très bas qui ferait prendre trop de zinc ne vient que de NC State (conditions très acides) : la page « Excès d'oligoéléments » écrit au contraire que le zinc n'est lié qu'à un pH haut dans les sources qu'elle a lues, et ce désaccord n'est pas tranché ici. Voir « Excès d'oligoéléments » pour l'excès. Les seuils de pH et les 200 livres de P2O5 par acre sont ceux de champs, pas de pots."
         },
         "sources": [
           {
@@ -265,10 +238,7 @@
         "kind": "stepFlow",
         "items": [
           {
-            "fr": "Le pot : lourd et mouillé, ou léger et sec ?"
-          },
-          {
-            "fr": "Les racines, avec un adulte : voir « Carence ou problème racinaire ? »"
+            "fr": "Le pot lourd ou léger, puis les racines avec un adulte : voir « Carence ou problème racinaire ? »"
           },
           {
             "fr": "Le pH de l'eau qui sort du pot : voir « Mesurer le pH »"
@@ -278,6 +248,9 @@
           },
           {
             "fr": "Au moindre doute, un adulte fait tester le terreau ou une feuille par un laboratoire"
+          },
+          {
+            "fr": "Pas à pas : voir « Jaunissement entre les nervures »"
           }
         ]
       },
@@ -306,7 +279,7 @@
         "fr": "Corriger la cause, pas la couleur"
       },
       "text": {
-        "fr": "Règle d'abord l'eau, le pH et l'excès de phosphore. Un produit de zinc vient après, et un adulte le dose en suivant l'étiquette."
+        "fr": "Regarde d'abord l'eau, le pH et le phosphore de l'engrais. Un produit de zinc vient après, et un adulte le dose en suivant l'étiquette."
       },
       "block": {
         "kind": "doDont",
@@ -359,6 +332,9 @@
           },
           {
             "fr": "Produit dans l'œil ? Rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil. Voir « Que faire en cas de contact avec les yeux ? »"
+          },
+          {
+            "fr": "Produit avalé : un adulte appelle un centre antipoison"
           }
         ],
         "dont": [
@@ -387,7 +363,7 @@
         "fr": "Quand il y en a trop"
       },
       "text": {
-        "fr": "Trop de zinc abîme aussi la plante. La page « Excès d'oligoéléments » en parle, avec ses sources possibles : eau, tuyaux, produit trop dosé."
+        "fr": "Trop de zinc abîme aussi la plante. La page « Excès d'oligoéléments » dit d'où il peut venir : eau, tuyaux, produit trop dosé."
       },
       "details": {
         "text": {
@@ -400,16 +376,6 @@
             "grade": "B"
           }
         ]
-      }
-    },
-    {
-      "id": "si-les-feuilles-jaunissent",
-      "icon": "droplet",
-      "title": {
-        "fr": "Si tes jeunes feuilles jaunissent"
-      },
-      "text": {
-        "fr": "Va à la page « Jaunissement entre les nervures » : elle te guide pas à pas, du pot jusqu'au pH."
       }
     }
   ]

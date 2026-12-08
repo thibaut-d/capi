@@ -28,7 +28,9 @@
     "corriger-une-carence-verifier-avant-d-agir",
     "lire-les-feuilles-d-un-piment",
     "carence-ou-probleme-racinaire",
-    "que-faire-en-cas-de-contact-avec-les-yeux"
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "calcium",
+    "phosphore"
   ],
   "tags": [
     "nutrition",
@@ -47,7 +49,7 @@
         "fr": "À quoi sert le manganèse"
       },
       "text": {
-        "fr": "Le manganèse aide la plante à faire sa photosynthèse, c'est-à-dire à fabriquer ses sucres avec la lumière. Il en faut très peu : c'est un oligoélément."
+        "fr": "Le manganèse aide la plante à faire sa photosynthèse, c'est-à-dire à fabriquer ses sucres avec la lumière. Il en faut très peu : c'est un oligoélément, un élément en toute petite dose."
       },
       "details": {
         "text": {
@@ -74,7 +76,7 @@
         "fr": "Quand il manque"
       },
       "text": {
-        "fr": "Le manganèse se déplace très peu dans la plante. Le manque se voit donc sur les jeunes feuilles, jaunes entre les nervures restées vertes."
+        "fr": "Le manganèse se déplace très peu dans la plante. Le manque se voit donc sur les jeunes feuilles, jaunes entre les nervures, ces petits traits restés verts."
       },
       "block": {
         "kind": "infoRow",
@@ -83,10 +85,10 @@
             "fr": "Jeunes feuilles, en haut : jaunes entre les nervures vertes"
           },
           {
-            "fr": "Croissance ralentie, moins de fleurs et de fruits (décrit pour tomate et piment ensemble)"
+            "fr": "Croissance ralentie, moins de fleurs et de fruits (vu sur tomate et piment)"
           },
           {
-            "fr": "Cas fort : zones brunes et mortes sur les feuilles (décrit sur le soja)"
+            "fr": "Cas fort : zones brunes et mortes sur les feuilles (vu sur le soja)"
           }
         ]
       },
@@ -141,7 +143,7 @@
       },
       "details": {
         "text": {
-          "fr": "Université du Minnesota : ces signes peuvent souvent être confondus avec ceux du fer ; chez les plantes à deux feuilles, les bandes vertes le long des nervures sont souvent plus larges avec le manganèse, en arête de poisson. Après un traitement au glyphosate, des signes proches du manque de manganèse peuvent apparaître, d'abord passagers. UC IPM (page Zinc) : le manque de zinc ressemble à celui du fer, du manganèse ou à un dégât d'herbicide. Cornell : le magnésium jaunit aussi entre les nervures, et des causes sans lien avec l'engrais donnent des signes proches. L'arête de poisson vient de grandes cultures et de la tomate, pas du piment : ne la prends pas comme preuve. Seul un test par un laboratoire tranche."
+          "fr": "Université du Minnesota : ces signes peuvent souvent être confondus avec ceux du fer ; chez les plantes à deux feuilles, les bandes vertes le long des nervures sont souvent plus larges avec le manganèse, en arête de poisson. Après un traitement au glyphosate, des signes proches du manque de manganèse peuvent apparaître, d'abord passagers. UC IPM (page Zinc) : le manque de zinc ressemble à celui du fer, du manganèse ou à un dégât d'herbicide. Cornell : le magnésium jaunit aussi entre les nervures, et des causes sans lien avec l'engrais donnent des signes proches. L'arête de poisson vient de grandes cultures et de la tomate, pas du piment : ne la prends pas comme preuve. Seul un test par un laboratoire tranche. L'âge des feuilles touchées par le magnésium vient de la page Magnésium : Cornell n'est pas net sur ce point (voir « Jaunissement entre les nervures »)."
         },
         "sources": [
           {
@@ -163,31 +165,37 @@
       }
     },
     {
-      "id": "le-ph",
-      "icon": "flask",
+      "id": "il-est-la-mais-mal-pris",
+      "icon": "pot",
       "title": {
-        "fr": "Un pH haut le cache"
+        "fr": "Il est là, mais mal pris"
       },
       "text": {
-        "fr": "Quand le pH monte, le manganèse devient plus dur à prendre, même s'il est là. À l'inverse, un pH très bas peut en laisser entrer trop."
+        "fr": "Le pH est l'acidité du terreau. Quand il monte, ou quand le terreau est froid et mouillé ou très sec, le manganèse passe mal."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "pH haut : moins de manganèse pris par les racines"
+            "fr": "pH haut, ou trop de chaux dans le terreau : moins de manganèse pris"
           },
           {
-            "fr": "Trop de chaux dans le terreau : même effet"
+            "fr": "Terreau froid et mouillé : racines au ralenti"
           },
           {
-            "fr": "pH très bas : risque d'en prendre trop, voir « Excès d'oligoéléments »"
+            "fr": "Terreau très sec : moins de manganèse disponible"
+          },
+          {
+            "fr": "Beaucoup de calcium, de magnésium ou de phosphore : il passe moins bien"
+          },
+          {
+            "fr": "Matière organique : le manganèse s'y accroche"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Université du Minnesota : le manque est probable dans les sols sableux très lessivés et les sols organiques ou tourbeux au-dessus de pH 6,0, et dans les sols calcaires dès pH 6,5 ; quand le pH baisse, le manganèse disponible monte, et il peut devenir toxique en dessous de pH 5,0. NC State : un sol alcalin (pH au-dessus de 7,5) limite fortement le manganèse, la plage de 6,0 à 6,8 est visée, et trop chauler en réduit l'absorption. UC IPM (pH) : un pH haut donne du jaune entre les nervures sur les jeunes pousses, et sous environ 5,5 des signes de toxicité du cuivre et du manganèse peuvent apparaître. Ces seuils sont ceux de sols de champ et de jardin, pas d'un terreau de pot : la plage visée en pot est dans « Comprendre le pH »."
+          "fr": "Université du Minnesota : le manque est probable dans les sols sableux très lessivés et les sols organiques ou tourbeux au-dessus de pH 6,0, et dans les sols calcaires dès pH 6,5 ; quand le pH baisse, le manganèse disponible monte, et il peut devenir toxique en dessous de pH 5,0. NC State : un sol alcalin (pH au-dessus de 7,5) limite fortement le manganèse, la plage de 6,0 à 6,8 est visée, et trop chauler en réduit l'absorption. UC IPM (pH) : un pH haut donne du jaune entre les nervures sur les jeunes pousses, et sous environ 5,5 des signes de toxicité du cuivre et du manganèse peuvent apparaître. Ces seuils sont ceux de sols de champ et de jardin, pas d'un terreau de pot : la plage visée en pot est dans « Comprendre le pH ». Université du Minnesota : l'humidité manquante réduit le manganèse disponible ; un sol froid et mouillé peut causer le manque (moins de minéralisation, racines plus lentes) ; beaucoup de cuivre, de fer, de nickel ou de zinc dans le sol peut gêner son absorption ; les formes ioniques se fixent facilement sur la matière organique. NC State : beaucoup de calcium et de magnésium (sols chaulés) freinent l'absorption, et trop de phosphore le fait précipiter en composés insolubles ; un excès d'eau en sol sableux le lessive, et un sol noyé peut au contraire en faire monter l'excès. Aucune source lue ne dit si l'eau d'arrosage apporte ou bloque le manganèse dans un pot : une eau très calcaire fait monter le pH, voir « pH trop haut ». Ces pages parlent de sols, pas de pots. NC State dit aussi qu'un sol noyé fait au contraire monter le manganèse, avec un risque d'excès : le texte visible ne dit donc pas « trempé ». Les repères de pH sont ceux de sols de champ, pas d'un terreau : voir « Comprendre le pH ». Aucune source lue ne dit si l'eau d'arrosage apporte ou bloque le manganèse dans un pot."
         },
         "sources": [
           {
@@ -209,50 +217,6 @@
       }
     },
     {
-      "id": "sol-eau-racines",
-      "icon": "pot",
-      "title": {
-        "fr": "Il est là, mais mal pris"
-      },
-      "text": {
-        "fr": "Le froid, un terreau très sec ou trempé, et des racines abîmées freinent le manganèse. Trop de calcium, de magnésium ou de phosphore le bloque aussi."
-      },
-      "block": {
-        "kind": "infoRow",
-        "items": [
-          {
-            "fr": "Terreau froid et mouillé : racines au ralenti"
-          },
-          {
-            "fr": "Terreau très sec : moins de manganèse disponible"
-          },
-          {
-            "fr": "Beaucoup de calcium, de magnésium ou de phosphore : il passe moins bien"
-          },
-          {
-            "fr": "Matière organique : le manganèse s'y accroche"
-          }
-        ]
-      },
-      "details": {
-        "text": {
-          "fr": "Université du Minnesota : l'humidité manquante réduit le manganèse disponible ; un sol froid et mouillé peut causer le manque (moins de minéralisation, racines plus lentes) ; beaucoup de cuivre, de fer, de nickel ou de zinc dans le sol peut gêner son absorption ; les formes ioniques se fixent facilement sur la matière organique. NC State : beaucoup de calcium et de magnésium (sols chaulés) freinent l'absorption, et trop de phosphore le fait précipiter en composés insolubles ; un excès d'eau en sol sableux le lessive, et un sol noyé peut au contraire en faire monter l'excès. Aucune source lue ne dit si l'eau d'arrosage apporte ou bloque le manganèse dans un pot : une eau très calcaire fait monter le pH, voir « pH trop haut ». Ces pages parlent de sols, pas de pots."
-        },
-        "sources": [
-          {
-            "label": "University of Minnesota Extension, Manganese in Minnesota soils",
-            "url": "https://extension.umn.edu/micro-and-secondary-macronutrients/manganese-minnesota-soils",
-            "grade": "B"
-          },
-          {
-            "label": "NC State Extension, The importance of manganese in vegetable crop nutrition in North Carolina",
-            "url": "https://content.ces.ncsu.edu/the-importance-of-manganese-in-vegetable-crop-nutrition-in-north-carolina",
-            "grade": "B"
-          }
-        ]
-      }
-    },
-    {
       "id": "verifier",
       "icon": "search",
       "title": {
@@ -265,7 +229,7 @@
         "kind": "stepFlow",
         "items": [
           {
-            "fr": "Le pot : lourd et mouillé, ou léger et sec ?"
+            "fr": "Le pot : lourd et mouillé, ou léger et sec ? Et le froid des derniers jours ?"
           },
           {
             "fr": "Les racines, avec un adulte : voir « Carence ou problème racinaire ? »"
@@ -274,10 +238,10 @@
             "fr": "Le pH de l'eau qui sort du pot : voir « Mesurer le pH »"
           },
           {
-            "fr": "Le froid des derniers jours"
+            "fr": "Au moindre doute, un adulte fait tester le terreau ou une feuille par un laboratoire"
           },
           {
-            "fr": "Au moindre doute, un adulte fait tester le terreau ou une feuille par un laboratoire"
+            "fr": "Pas à pas : voir « Jaunissement entre les nervures »"
           }
         ]
       },
@@ -364,6 +328,9 @@
           },
           {
             "fr": "Produit dans l'œil ? Rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil. Voir « Que faire en cas de contact avec les yeux ? »"
+          },
+          {
+            "fr": "Produit avalé : un adulte appelle un centre antipoison"
           }
         ],
         "dont": [
@@ -410,16 +377,6 @@
             "grade": "B"
           }
         ]
-      }
-    },
-    {
-      "id": "si-les-feuilles-jaunissent",
-      "icon": "droplet",
-      "title": {
-        "fr": "Si tes jeunes feuilles jaunissent"
-      },
-      "text": {
-        "fr": "Va à la page « Jaunissement entre les nervures » : elle te guide pas à pas, du pot jusqu'au pH."
       }
     }
   ]
