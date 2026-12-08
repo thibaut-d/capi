@@ -1,0 +1,322 @@
+{
+  "id": "tamponner-la-coco",
+  "domain": "12-coco",
+  "title": {
+    "fr": "Tamponner la coco"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras pourquoi on tamponne la coco au calcium et au magnésium, et lire l’étiquette."
+  },
+  "brief": {
+    "fr": "Page « Tamponner la coco » du chapitre Terreau et coco, niveau 2. Pourquoi : de Kreij et van Leeuwen 2001 (A, plantes d’ornement en pot) lient les manques de calcium et de magnésium à la richesse en potassium et sodium et à l’adsorption par la fibre ; la coco lavée avec une solution calcium-magnésium a égalé la tourbe. Mécanisme d’échange expliqué par un fabricant (D), dit comme tel. Coco du commerce : brute, lavée, tamponnée, lecture de l’étiquette. Aucune dose ni durée de tamponnage maison : aucune source A ou B lue n’en donne. Aucun essai sur piment. Sécurité des produits de calcium et de magnésium dite. Cohérente avec Préparer la coco, Fertiliser en coco et Rincer la coco."
+  },
+  "body": [],
+  "related": [
+    "comprendre-la-fibre-de-coco",
+    "preparer-la-coco",
+    "fertiliser-en-coco",
+    "rincer-la-coco",
+    "cultiver-en-coco",
+    "calmag",
+    "calcium",
+    "magnesium",
+    "lire-une-etiquette-d-engrais",
+    "comprendre-l-ec",
+    "fibre-de-coco"
+  ],
+  "tags": [
+    "coco",
+    "tamponner",
+    "calcium",
+    "magnésium",
+    "potassium",
+    "sodium"
+  ],
+  "screens": [
+    {
+      "id": "pourquoi",
+      "icon": "search",
+      "title": {
+        "fr": "Pourquoi tamponner ?"
+      },
+      "text": {
+        "fr": "La coco brute contient beaucoup de potassium et de sodium. Aux Pays-Bas, des plantes d’ornement en pot y ont manqué de calcium et de magnésium."
+      },
+      "details": {
+        "text": {
+          "fr": "De Kreij et van Leeuwen 2001 (A, résumé lu) : à l’arrivée de la coco en horticulture néerlandaise, des cultures ont poussé moins bien ; les analyses du substrat et des plantes ont montré des manques de calcium et de magnésium, liés à la forte teneur en potassium et en sodium et à l’adsorption du calcium et du magnésium sur la coco. L’essai porte sur begonia, chrysanthème, schefflera et kalanchoé, pas sur le piment : on ne sait pas dans quelle mesure c’est le même pour un piment en pot. Abad et al. 2002 (A) confirme un potassium très élevé et peu de calcium et de magnésium disponibles dans treize cocos."
+        },
+        "sources": [
+          {
+            "label": "de Kreij & van Leeuwen 2001, Growth of pot plants in treated coir dust as compared to peat, Comm. Soil Sci. Plant Anal. 32 (résumé)",
+            "url": "https://doi.org/10.1081/css-120000281",
+            "grade": "A"
+          },
+          {
+            "label": "Abad et al. 2002, Physico-chemical and chemical properties of some coconut coir dusts for use as a peat substitute for containerised ornamental plants, Bioresource Technology 82(3):241-245",
+            "url": "https://doi.org/10.1016/S0960-8524(01)00189-4",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "echange",
+      "icon": "flask",
+      "title": {
+        "fr": "Un échange de places"
+      },
+      "text": {
+        "fr": "Les fibres retiennent des éléments de nourriture par de petites charges électriques. Le calcium et le magnésium, plus fortement chargés, prennent la place du potassium et du sodium."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Potassium et sodium : une seule charge, ils tiennent moins fort"
+          },
+          {
+            "fr": "Calcium et magnésium : deux charges, ils tiennent plus fort"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cette explication de l’échange vient d’un fabricant (Botanicare, D) : le calcium a une double charge positive et se fixe plus fort que le potassium ou le sodium ; traiter la coco avec une source de calcium, ici du nitrate de calcium, remplace une partie du potassium et du sodium avant l’usage. De Kreij et van Leeuwen (A) observent le résultat (adsorption du calcium et du magnésium, coco lavée avec une solution qui en contient), pas le détail de la charge. Handreck 1993 (A) parle d’une capacité à retenir les cations : voir « Comprendre la fibre de coco ». Le magnésium n’est pas détaillé dans le texte du fabricant : la page reste prudente."
+        },
+        "sources": [
+          {
+            "label": "Botanicare, Calcium, Magnesium, and Coco (article de fabricant)",
+            "url": "https://www.botanicare.com/hydro-101/calcium-magnesium-and-coco/",
+            "grade": "D"
+          },
+          {
+            "label": "de Kreij & van Leeuwen 2001, Growth of pot plants in treated coir dust as compared to peat, Comm. Soil Sci. Plant Anal. 32 (résumé)",
+            "url": "https://doi.org/10.1081/css-120000281",
+            "grade": "A"
+          },
+          {
+            "label": "Handreck 1993, Properties of coir dust, and its use in the formulation of soilless potting media, Comm. Soil Sci. Plant Anal. 24 (résumé)",
+            "url": "https://doi.org/10.1080/00103629309368804",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "essai",
+      "icon": "plant",
+      "title": {
+        "fr": "Ce que le tamponnage a donné"
+      },
+      "text": {
+        "fr": "Dans l’essai, une coco lavée avec du calcium et du magnésium a fait pousser les plantes aussi bien que la tourbe. Pour le kalanchoé, elle a même donné une plus forte pousse."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Quatre plantes d’ornement en pot, aucun piment"
+          },
+          {
+            "fr": "Les auteurs conseillent d’éviter le risque de manque : utiliser la coco traitée"
+          },
+          {
+            "fr": "Cet essai n’indique ni dose ni durée à copier"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "De Kreij et van Leeuwen 2001 (A, résumé lu) : la coco lavée avec une solution contenant calcium et magnésium, pour chasser l’excès de potassium et de sodium, est appelée « traitée ». Begonia, Dendranthema et Schefflera y ont poussé comme sur la tourbe, le kalanchoé plus fort. Les auteurs recommandent aux producteurs d’utiliser la coco traitée. Le résumé ne donne ni quantités ni durée ; le texte complet est payant et n’a pas été lu. Aucune dose n’est donc indiquée sur cette page."
+        },
+        "sources": [
+          {
+            "label": "de Kreij & van Leeuwen 2001, Growth of pot plants in treated coir dust as compared to peat, Comm. Soil Sci. Plant Anal. 32 (résumé)",
+            "url": "https://doi.org/10.1081/css-120000281",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "du-commerce",
+      "icon": "label",
+      "title": {
+        "fr": "Une coco déjà tamponnée"
+      },
+      "text": {
+        "fr": "Beaucoup de cocos du commerce sont déjà lavées, et certaines tamponnées. Lis l’étiquette et suis la notice du fabricant."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Brute : à rincer toi-même"
+          },
+          {
+            "fr": "Lavée : sels enlevés avant la vente"
+          },
+          {
+            "fr": "Tamponnée : lavée, puis traitée au calcium"
+          },
+          {
+            "fr": "Un fabricant d’engrais recommande une coco déjà tamponnée plutôt que brute"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "RHS (B) : la coco tamponnée au nitrate de calcium est faite pour les producteurs qui veulent maîtriser précisément la nutrition de plantes sensibles aux sels, et peu en utilisent. Botanicare (D) et Atami (D) recommandent ou vendent une coco déjà tamponnée ; Botanicare écrit qu’une coco non tamponnée peut poser problème. Ce sont des fabricants qui vendent ces produits. Purdue (B) : si le coco n’est pas bien traité (trempé et rincé), son EC peut être trop haute à cause du potassium, du sodium et du chlorure : voir « Préparer la coco » pour le rinçage."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How sustainable is coir for gardening?",
+            "url": "https://www.rhs.org.uk/advice/peat/coir-questions-answered",
+            "grade": "B"
+          },
+          {
+            "label": "Botanicare, Calcium, Magnesium, and Coco (article de fabricant)",
+            "url": "https://www.botanicare.com/hydro-101/calcium-magnesium-and-coco/",
+            "grade": "D"
+          },
+          {
+            "label": "Atami, Growing with Coco Coir (blog de fabricant)",
+            "url": "https://atami.com/blog/cultivation/growing-with-coco-and-what-to-consider",
+            "grade": "D"
+          },
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "maison",
+      "icon": "pot",
+      "title": {
+        "fr": "Tamponner soi-même ?"
+      },
+      "text": {
+        "fr": "Aucune source lue de qualité ne donne la quantité ni la durée pour tamponner une coco chez soi. Le plus simple est d’acheter une coco déjà tamponnée."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pas de dose sur cette page, par choix"
+          },
+          {
+            "fr": "Des fabricants décrivent leur propre méthode : suis leur notice, avec un adulte"
+          },
+          {
+            "fr": "Pour une coco brute, commence par la rincer : voir « Préparer la coco »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les articles lus qui décrivent un tamponnage (Botanicare, D) n’en donnent pas de quantité vérifiable ; les essais A et B lus (de Kreij et van Leeuwen, RHS, Purdue) ne donnent ni dose ni durée applicables à un pot. Des guides de vendeurs décrivent des protocoles maison : aucun n’est repris, car aucune source A ou B ne les appuie. « Acheter déjà tamponnée » est un conseil de prudence de la page, pas un résultat d’essai."
+        },
+        "sources": [
+          {
+            "label": "Botanicare, Calcium, Magnesium, and Coco (article de fabricant)",
+            "url": "https://www.botanicare.com/hydro-101/calcium-magnesium-and-coco/",
+            "grade": "D"
+          },
+          {
+            "label": "de Kreij & van Leeuwen 2001, Growth of pot plants in treated coir dust as compared to peat, Comm. Soil Sci. Plant Anal. 32 (résumé)",
+            "url": "https://doi.org/10.1081/css-120000281",
+            "grade": "A"
+          },
+          {
+            "label": "Royal Horticultural Society, How sustainable is coir for gardening?",
+            "url": "https://www.rhs.org.uk/advice/peat/coir-questions-answered",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ensuite",
+      "icon": "leaf",
+      "title": {
+        "fr": "Et après le tamponnage ?"
+      },
+      "text": {
+        "fr": "La coco demande plus de calcium que la tourbe. Les engrais pour coco n’en contiennent pas tous : lis l’étiquette."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Voir « Fertiliser en coco » pour le calcium et le magnésium"
+          },
+          {
+            "fr": "Pour un piment en pot de coco, on ne connaît ni fréquence ni dose"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue (B) : les substrats à base de coco demandent plus de calcium, de soufre, de cuivre et de fer, et moins de potassium. Handreck 1993 (A, pétunias en pot) : calcium, soufre, cuivre et fer à ajouter. Ni l’un ni l’autre ne dit si un tamponnage initial suffit pour toute la culture : des guides de fabricants (D) disent qu’il ne suffit pas, mais ils n’ont pas été retenus ici faute de lecture. « Fertiliser en coco » reste la page de référence pour le geste."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Handreck 1993, Properties of coir dust, and its use in the formulation of soilless potting media, Comm. Soil Sci. Plant Anal. 24 (résumé)",
+            "url": "https://doi.org/10.1080/00103629309368804",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "shield",
+      "title": {
+        "fr": "Un adulte pour les produits"
+      },
+      "text": {
+        "fr": "Le calcium et le magnésium concentrés, le nitrate de calcium et les engrais pour coco se manipulent avec précaution. C’est un travail d’adulte."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Fais lire l’étiquette et préparer le produit par un adulte, avec gants et lunettes"
+          },
+          {
+            "fr": "Si ça touche les yeux ou la peau, rince longtemps à l’eau courante et préviens un adulte"
+          },
+          {
+            "fr": "Si quelqu’un en avale, un adulte appelle un centre antipoison"
+          },
+          {
+            "fr": "Range les produits fermés, hors de portée des enfants et des animaux"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne mélange jamais deux produits"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Prudence de la page, d’après les règles de « Lire une étiquette d’engrais » et de « Fertiliser en coco » : leur application aux produits de calcium et de magnésium est une prudence de la page. Aucune source lue ne donne de consigne de sécurité propre à la coco."
+        },
+        "sources": []
+      }
+    }
+  ]
+}

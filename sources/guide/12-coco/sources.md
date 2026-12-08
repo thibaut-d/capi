@@ -475,3 +475,19 @@ Tentés sans succès ou non retenus :
 - Mejia Guerra et al. 2018 (Food Sci. Nutr. 6(8)) : Europe PMC répond 500 sur le texte intégral. Non cité.
 - Hyder, Sims et Wegulo 2009 (HortTechnology 19(1)) : ASHS bloque l'agent. Non cité.
 - Coco For Cannabis (How to Manage Run-off EC, Watering Coco, How to Reuse/Recycle Coco Coir), Grow Weed Easy, forums (RollItUp, Chilifoorumi) : grade D ou E sur le cannabis, non repris pour un geste ou un chiffre visible. Le tableau d'écart EC entrée-sortie, le tamis fin et le retamponnage de Coco For Cannabis ne sont pas dans les pages.
+
+
+## Lot « coco » — pages Comprendre la fibre de coco, Tamponner la coco, pH en coco, EC en coco (2026-12-08)
+
+Vérification de rétractation (api.crossref.org, champ updated-by) : aucun retrait pour de Kreij & van Leeuwen 2001, Handreck 1993, Abad 2002, Noguera 1997, Yeo 2023, Wamser 2017, Rubio 2011, Pimentel-Pujols 2026.
+
+Lus en entier (WebFetch ou fichier local) : Wamser 2017 (PLOS ONE), Rubio 2011 (SciELO), Pimentel-Pujols 2026 (PMC), Yeo 2023 (MDPI), RHS (coir), Canna (formes de coco), Botanicare (calcium, magnésium et coco), CANNA COCO (canna-uk), Atami (growing with coco), House & Garden (Cocos A&B), CANNA AQUA, Purdue HO-255-W (PDF local, texte extrait avec pypdf).
+Lus par le résumé seulement : de Kreij & van Leeuwen 2001, Handreck 1993, Noguera 1997 (via OpenAlex, texte du résumé), Abad 2002 (via PubMed, résumé).
+
+Tentés sans succès :
+- tandfonline.com (de Kreij 2001, Handreck 1993) : 403 en WebFetch, « not captured » avec scripts/fetch-with-chrome.mjs ; résumés lus par OpenAlex.
+- sciencedirect.com (Abad 2002) : « not captured » avec scripts/fetch-with-chrome.mjs ; résumé lu par PubMed.
+- extension.okstate.edu (HLA-6722, EC et pH pour l'hydroponie) : 403 en WebFetch ; non citée dans les nouvelles pages.
+- scielo.br (lien direct de l'article Rubio 2011) : 404 ; texte lu par le lien de redirection du DOI.
+- CANNA AQUA (other.canna.com) ne donne pas de plage de pH pour la coco, seulement pour AQUA en circuit recirculant : utilisée seulement pour la dérive du pH (grade D).
+- Coco For Cannabis (protocoles de tamponnage maison) : non rouverte pour ce lot, donc aucune dose ni durée reprise.

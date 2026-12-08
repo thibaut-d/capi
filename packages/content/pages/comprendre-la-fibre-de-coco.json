@@ -1,0 +1,331 @@
+{
+  "id": "comprendre-la-fibre-de-coco",
+  "domain": "12-coco",
+  "title": {
+    "fr": "Comprendre la fibre de coco"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qu’est la fibre de coco, pourquoi elle garde eau et air, et d’où vient son sel."
+  },
+  "brief": {
+    "fr": "Page « Comprendre la fibre de coco » du chapitre Terreau et coco, niveau 1. Ce qu’est la coco (enveloppe broyée, poussière, fibres, chips), eau et air (RHS B, Purdue B, Noguera A), sel d’origine très variable (Abad A, Purdue B), pauvre en azote, calcium, magnésium et riche en potassium (Noguera A, Handreck A), pas tout à fait inerte (capacité d’échange mesurée différemment selon les études), brute, lavée, tamponnée. Renvoie vers Préparer la coco, Tamponner la coco, Rincer la coco, Fertiliser en coco sans les contredire. Aucune dose. Les chiffres viennent d’essais sur plantes d’ornement ou de laboratoire, jamais d’un pot de piment."
+  },
+  "body": [],
+  "related": [
+    "fibre-de-coco",
+    "cultiver-en-coco",
+    "preparer-la-coco",
+    "tamponner-la-coco",
+    "rincer-la-coco",
+    "fertiliser-en-coco",
+    "coco-et-perlite",
+    "arroser-en-coco",
+    "comprendre-l-ec",
+    "accumulation-de-sels",
+    "substrat"
+  ],
+  "tags": [
+    "coco",
+    "fibre de coco",
+    "substrat",
+    "sels",
+    "capacité d’échange"
+  ],
+  "screens": [
+    {
+      "id": "c-est-quoi",
+      "icon": "package",
+      "title": {
+        "fr": "La coco, c’est quoi ?"
+      },
+      "text": {
+        "fr": "La fibre de coco vient de l’enveloppe de la noix de coco, un déchet de sa transformation. On la broie, on la sèche, puis on la presse en briques."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS (B) : le coco vient de l’enveloppe fibreuse de la noix, sous-produit de sa transformation. Purdue (B) : le coco horticole est broyé et tamisé à moins de 2 cm, séché à l’air, puis comprimé trois à quatre fois en balles ou en briques ; frais, il est brun clair. Ces textes ne parlent pas du piment : la page décrit la matière, pas un geste."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How sustainable is coir for gardening?",
+            "url": "https://www.rhs.org.uk/advice/peat/coir-questions-answered",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trois-tailles",
+      "icon": "texture",
+      "title": {
+        "fr": "Poussière, fibres ou chips"
+      },
+      "text": {
+        "fr": "Une coco est un mélange de morceaux de tailles différentes. Les petits gardent l’eau, les gros laissent l’air circuler."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Poussière : elle garde le plus d’eau, mais trop de poussière tasse la coco et manque d’air"
+          },
+          {
+            "fr": "Fibres : elles forment des poches d’air et aident l’eau à se répartir"
+          },
+          {
+            "fr": "Chips : de gros morceaux qui aèrent beaucoup et laissent bien l’eau passer"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Canna (D, fabricant) décrit les trois grades : la poussière retient le plus d’eau et, en excès, donne un mélange tassé et mal aéré ; la fibre grossière offre des poches d’air et une saturation plus régulière ; les chips aèrent et drainent bien. C’est un avis de fabricant, non une mesure. Purdue (B) dit seulement que la structure en fibres ou en poussière offre une grande surface, une bonne rétention d’eau et un excellent drainage par volume. Pour mêler la coco à de la perlite : voir « Coco et perlite »."
+        },
+        "sources": [
+          {
+            "label": "Canna, Coir: common forms and applications of coco (article de fabricant)",
+            "url": "https://www.cannagardening.com/articles/coir-common-forms-and-applications-coco",
+            "grade": "D"
+          },
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eau-et-air",
+      "icon": "droplet",
+      "title": {
+        "fr": "Elle garde l’eau et l’air"
+      },
+      "text": {
+        "fr": "La coco retient beaucoup d’eau et garde de l’air entre ses fibres. Contrairement à la tourbe, elle se remouille bien quand elle a séché."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Elle garde environ dix fois son poids sec en eau"
+          },
+          {
+            "fr": "Elle contient entre 10 et 20 % d’air, contre 5 à 15 % pour la tourbe"
+          },
+          {
+            "fr": "Très sèche, elle boit mal d’un coup : voir « Préparer la coco »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "RHS (B) : le coco retient environ dix fois son poids sec en eau, une porosité à l’air de 10 à 20 % contre 5 à 15 % pour la tourbe, et reste stable grâce à sa lignine alors que la tourbe se tasse. Purdue (B) : contrairement à la tourbe, le coco est hydrophile, donc l’eau se répartit sur les fibres. Noguera et al. 1997 (A, deux cocos du commerce, résumé lu) : porosité totale très haute, beaucoup d’air et une rétention d’eau plutôt faible, ce qui nuance « garde beaucoup d’eau » : cela dépend de la coco. Pour une coco très sèche, « Préparer la coco » conseille de mouiller en plusieurs fois par prudence."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How sustainable is coir for gardening?",
+            "url": "https://www.rhs.org.uk/advice/peat/coir-questions-answered",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Noguera et al. 1997, Physical and chemical properties of coir waste and their relation to plant growth, Acta Horticulturae 450 (résumé)",
+            "url": "https://doi.org/10.17660/ActaHortic.1997.450.45",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d-ou-vient-le-sel",
+      "icon": "flask",
+      "title": {
+        "fr": "D’où vient le sel ?"
+      },
+      "text": {
+        "fr": "La coco brute peut contenir beaucoup de sels, surtout du potassium, du sodium et du chlorure. Leur quantité change beaucoup d’une coco à l’autre."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Treize cocos d’Asie, d’Amérique et d’Afrique : les sels allaient de 39 à 597 dans l’unité de l’étude, soit environ quinze fois plus"
+          },
+          {
+            "fr": "Une coco lavée pour les jardiniers a en général une EC faible"
+          },
+          {
+            "fr": "Rincer ou acheter lavée : voir « Préparer la coco » et « Rincer la coco »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Abad et al. 2002 (A) : treize poussières de coco, toutes les propriétés diffèrent entre origines et au sein d’une même origine ; salinité de 39 à 597 mS/m dans l’extrait saturé (rapport d’environ 15) ; potassium très élevé (2,97 à 52,66 mol/m³), sodium et chlorure élevés. Purdue (B) : si la coco n’a pas été trempée et rincée, son EC peut dépasser les niveaux conseillés à cause du potassium, du sodium et du chlorure. RHS (B) : la coco horticole est lavée à la source ; une coco lavée est spécifiée sous 500 µS, la moyenne étant probablement autour de 300 ou moins. L’EC est expliquée dans « Comprendre l’EC »."
+        },
+        "sources": [
+          {
+            "label": "Abad et al. 2002, Physico-chemical and chemical properties of some coconut coir dusts for use as a peat substitute for containerised ornamental plants, Bioresource Technology 82(3):241-245",
+            "url": "https://doi.org/10.1016/S0960-8524(01)00189-4",
+            "grade": "A"
+          },
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How sustainable is coir for gardening?",
+            "url": "https://www.rhs.org.uk/advice/peat/coir-questions-answered",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "apporte-peu",
+      "icon": "plant",
+      "title": {
+        "fr": "Elle nourrit très peu"
+      },
+      "text": {
+        "fr": "La coco tient les racines, mais elle apporte peu de nourriture. Elle manque d’azote, de calcium et de magnésium, et contient beaucoup de potassium."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "La nourriture vient de l’engrais dissous dans l’eau"
+          },
+          {
+            "fr": "Une étude demande d’y ajouter du calcium, du soufre, du cuivre et du fer"
+          },
+          {
+            "fr": "Voir « Fertiliser en coco » pour le geste"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Noguera et al. 1997 (A, résumé lu) : peu d’azote minéral, de calcium et de magnésium disponibles, potassium naturel extrêmement élevé. Abad et al. 2002 (A) : azote, calcium, magnésium et oligo-éléments faibles, phosphore et potassium très élevés. Handreck 1993 (A, pétunias en pot) : il a fallu ajouter calcium, soufre, cuivre et fer, et un peu d’azote en plus quand la coco remplace la tourbe ; les engrais peuvent contenir moins de potassium. Purdue (B) : même liste, et une immobilisation de l’azote plus forte qu’avec la tourbe d’après des producteurs. Aucune de ces études ne porte sur le piment : aucune quantité n’est donnée ici."
+        },
+        "sources": [
+          {
+            "label": "Noguera et al. 1997, Physical and chemical properties of coir waste and their relation to plant growth, Acta Horticulturae 450 (résumé)",
+            "url": "https://doi.org/10.17660/ActaHortic.1997.450.45",
+            "grade": "A"
+          },
+          {
+            "label": "Abad et al. 2002, Physico-chemical and chemical properties of some coconut coir dusts for use as a peat substitute for containerised ornamental plants, Bioresource Technology 82(3):241-245",
+            "url": "https://doi.org/10.1016/S0960-8524(01)00189-4",
+            "grade": "A"
+          },
+          {
+            "label": "Handreck 1993, Properties of coir dust, and its use in the formulation of soilless potting media, Comm. Soil Sci. Plant Anal. 24 (résumé)",
+            "url": "https://doi.org/10.1080/00103629309368804",
+            "grade": "A"
+          },
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-tout-a-fait-inerte",
+      "icon": "science",
+      "title": {
+        "fr": "Pas tout à fait inerte"
+      },
+      "text": {
+        "fr": "Ses fibres retiennent un peu de nourriture à leur surface. Au départ, cette place est prise surtout par du potassium et du sodium."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Plus de détails sur le calcium et le magnésium : voir « Tamponner la coco »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "La capacité d’échange de cations (CEC) de la coco n’est pas nulle, mais les chiffres diffèrent selon la méthode : 73 à 117 méq/100 g (Noguera 1997, A), 31,7 à 95,4 cmol/kg (Abad 2002, A), 21 à 30 méq/L (Handreck 1993, A, contre 78 pour une tourbe, ce qui l’amène à parler d’une faible capacité à tamponner le pH). Ces unités ne se comparent pas directement. De Kreij et van Leeuwen 2001 (A) lient les manques de calcium et de magnésium de plantes en pot au potassium et au sodium élevés de la coco et à l’adsorption du calcium et du magnésium par la fibre. Aucun de ces essais ne porte sur le piment."
+        },
+        "sources": [
+          {
+            "label": "Noguera et al. 1997, Physical and chemical properties of coir waste and their relation to plant growth, Acta Horticulturae 450 (résumé)",
+            "url": "https://doi.org/10.17660/ActaHortic.1997.450.45",
+            "grade": "A"
+          },
+          {
+            "label": "Abad et al. 2002, Physico-chemical and chemical properties of some coconut coir dusts for use as a peat substitute for containerised ornamental plants, Bioresource Technology 82(3):241-245",
+            "url": "https://doi.org/10.1016/S0960-8524(01)00189-4",
+            "grade": "A"
+          },
+          {
+            "label": "Handreck 1993, Properties of coir dust, and its use in the formulation of soilless potting media, Comm. Soil Sci. Plant Anal. 24 (résumé)",
+            "url": "https://doi.org/10.1080/00103629309368804",
+            "grade": "A"
+          },
+          {
+            "label": "de Kreij & van Leeuwen 2001, Growth of pot plants in treated coir dust as compared to peat, Comm. Soil Sci. Plant Anal. 32 (résumé)",
+            "url": "https://doi.org/10.1081/css-120000281",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "brute-lavee-tamponnee",
+      "icon": "label",
+      "title": {
+        "fr": "Brute, lavée, tamponnée"
+      },
+      "text": {
+        "fr": "Au magasin, trois mots reviennent sur les briques de coco. Lis l’étiquette et suis la notice du fabricant."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Brute : à rincer toi-même"
+          },
+          {
+            "fr": "Lavée : sels enlevés avant la vente"
+          },
+          {
+            "fr": "Tamponnée : lavée, puis traitée au calcium"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Mêmes définitions que « Préparer la coco ». RHS (B) : la coco horticole est lavée à la source ; la coco tamponnée au nitrate de calcium existe pour les producteurs qui veulent maîtriser précisément la nutrition, et peu l’utilisent. Le mot « tamponnée » n’a pas de définition légale : chaque fabricant décide, d’où la lecture de l’étiquette. Suite : « Préparer la coco » et « Tamponner la coco »."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How sustainable is coir for gardening?",
+            "url": "https://www.rhs.org.uk/advice/peat/coir-questions-answered",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
