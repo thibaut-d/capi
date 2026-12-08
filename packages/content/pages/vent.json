@@ -22,7 +22,8 @@
     "stress-du-a-la-chaleur",
     "fleurs-qui-tombent",
     "humidite-de-l-air",
-    "stomates"
+    "stomates",
+    "des-fleurs-mais-pas-de-fruits"
   ],
   "tags": [
     "vent",
@@ -42,18 +43,24 @@
         "fr": "Un vent très faible renforce les tiges de beaucoup de plantes. Un vent fort fait des dégâts."
       },
       "figure": {
-        "value": "5-8",
+        "value": "moins de 5-8",
         "unit": "km/h",
         "label": {
-          "fr": "un vent très faible, à peine senti"
+          "fr": "vent très faible, utile à beaucoup de plantes, non mesuré sur piment"
         }
       },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Très faible : tiges plus épaisses chez beaucoup de plantes." },
-          { "fr": "Fort : feuilles arrachées, branches cassées." },
-          { "fr": "Pour le piment, l'effet d'un vent faible sur les tiges n'est pas mesuré." }
+          {
+            "fr": "Très faible : tiges plus épaisses chez beaucoup de plantes."
+          },
+          {
+            "fr": "Fort : feuilles arrachées, branches cassées."
+          },
+          {
+            "fr": "Pour le piment, l'effet d'un vent faible sur les tiges n'est pas mesuré."
+          }
         ]
       },
       "details": {
@@ -81,8 +88,12 @@
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Un jeune plant fouetté par le vent casse près du sol." },
-          { "fr": "Du sable ou de la terre soulevés font des taches mortes sur les feuilles." }
+          {
+            "fr": "Un jeune plant fouetté par le vent casse près du sol."
+          },
+          {
+            "fr": "Du sable ou de la terre soulevés font des taches mortes sur les feuilles."
+          }
         ]
       },
       "details": {
@@ -110,11 +121,11 @@
         "fr": "Le vent fait perdre de l'eau"
       },
       "text": {
-        "fr": "Un jour venteux, sec et chaud, les feuilles perdent leur eau très vite, même si le terreau est mouillé. Les stomates, les petites bouches de la feuille, restent plus fermés."
+        "fr": "Un jour venteux, sec et chaud, les feuilles perdent leur eau très vite, même si le terreau est mouillé. Au champ, des poivrons (piments doux) non abrités avaient les stomates, petites bouches de la feuille, plus fermés."
       },
       "details": {
         "text": {
-          "fr": "Oregon State (guide du piment) : même quand l'humidité du sol est suffisante, une journée sèche, chaude ou venteuse peut provoquer une transpiration rapide et excessive que la plante ne supporte pas, et faire tomber boutons, fleurs et petits fruits. Wehrbein et Wortman 2025 (HortScience, poivron doux au Nebraska, résumé lu) : derrière un brise-vent de seigle, la conductance stomatique, qui dit à quel point les stomates sont ouverts, était de 27 à 29 % plus haute que sans abri, deux années de suite ; le sol était aussi 0,9 °C plus chaud en 2024. Les auteurs relient ces écarts à l'abri contre le vent ; l'étude ne mesure pas séparément chaque cause. Pour le terreau d'un pot : voir « Acclimater au vent »."
+          "fr": "Oregon State (guide du piment) : même quand l'humidité du sol est suffisante, une journée sèche, chaude ou venteuse peut provoquer une transpiration rapide et excessive que la plante ne supporte pas, et faire tomber boutons, fleurs et petits fruits. Wehrbein et Wortman 2025 (HortScience, poivron doux au Nebraska, résumé lu) : derrière un brise-vent de seigle, la conductance stomatique, qui dit à quel point les stomates sont ouverts, était de 27 à 29 % plus haute que sans abri, deux années de suite ; le sol était aussi 0,9 °C plus chaud en 2024. Cet essai porte surtout sur la durée de vie d'un paillis biodégradable : la conductance stomatique est un résultat secondaire, sous paillis, sur deux années, avec un seigle comme brise-vent. Les auteurs relient ces écarts à l'abri contre le vent ; l'étude ne mesure pas séparément chaque cause. Pour le terreau d'un pot : voir « Acclimater au vent »."
         },
         "sources": [
           {
@@ -123,7 +134,7 @@
             "grade": "B"
           },
           {
-            "label": "Wehrbein et Wortman 2025, Cover crop windbreaks and bell pepper yield, HortScience 60(11) (résumé lu)",
+            "label": "Wehrbein et Wortman 2025, Cover crop windbreaks can slow deterioration of biodegradable mulch film and increase bell pepper yield, HortScience 60(11) (résumé lu)",
             "url": "https://doi.org/10.21273/hortsci18857-25",
             "grade": "A"
           }
@@ -137,7 +148,7 @@
         "fr": "Le vent et les fleurs"
       },
       "text": {
-        "fr": "Un vent fort dessèche les parties de la fleur et gêne la fécondation, donc les fruits. Un léger mouvement aide pourtant le pollen à passer."
+        "fr": "Un vent fort dessèche les parties de la fleur et gêne la fécondation, donc les fruits. Un léger mouvement aide pourtant le pollen, la poudre jaune, à passer."
       },
       "details": {
         "text": {
@@ -169,11 +180,11 @@
         "fr": "À l'abri, plus de fleurs"
       },
       "text": {
-        "fr": "Dans une étude du Nebraska, des poivrons abrités par un brise-vent avaient presque cinq fois plus de fleurs après 30 jours. Leur rendement vendable était doublé."
+        "fr": "Dans des essais du Nebraska, des poivrons abrités par des plantes hautes avaient près de cinq fois plus de fleurs à 30 jours. Avec moins de tache bactérienne, leur rendement vendable était doublé."
       },
       "details": {
         "text": {
-          "fr": "University of Nebraska–Lincoln (EC1779), à propos d'essais de terrain sur du poivron : les plants abrités étaient plus grands, fleurissaient plus tôt et avaient presque cinq fois plus de fleurs par plant 30 jours après la plantation ; avec davantage de fleurs et moins de tache bactérienne, le rendement vendable était deux fois plus grand dans les zones abritées. Le guide ne donne pas, dans ce passage, la référence détaillée de l'essai, ni la vitesse du vent : c'est un résumé d'extension, pas l'étude elle-même. Un autre essai, Wehrbein et Wortman (2025), a vu 24 % de rendement en plus l'année ventée et aucune différence l'année calme : l'effet dépend donc du vent de l'année. Les gestes d'abri sont dans « Protéger du vent »."
+          "fr": "University of Nebraska–Lincoln (EC1779), qui résume des essais de terrain sur du poivron : les plants abrités étaient plus grands, fleurissaient plus tôt et avaient presque cinq fois plus de fleurs par plant 30 jours après la plantation ; avec davantage de fleurs et moins de tache bactérienne, le rendement vendable était deux fois plus grand dans les zones abritées. Le guide ne donne pas, dans ce passage, la référence détaillée de l'essai, ni la vitesse du vent : c'est un résumé d'extension, pas l'étude elle-même. Un autre essai, Wehrbein et Wortman (2025), a vu 24 % de rendement en plus l'année ventée et aucune différence l'année calme : l'effet dépend donc du vent de l'année. Les gestes d'abri sont dans « Protéger du vent »."
         },
         "sources": [
           {
@@ -182,7 +193,7 @@
             "grade": "B"
           },
           {
-            "label": "Wehrbein et Wortman 2025, Cover crop windbreaks and bell pepper yield, HortScience 60(11) (résumé lu)",
+            "label": "Wehrbein et Wortman 2025, Cover crop windbreaks can slow deterioration of biodegradable mulch film and increase bell pepper yield, HortScience 60(11) (résumé lu)",
             "url": "https://doi.org/10.21273/hortsci18857-25",
             "grade": "A"
           }

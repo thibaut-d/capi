@@ -11,7 +11,7 @@
     "fr": "Tu sauras ce qu'est le VPD, comment le calculer, et pourquoi aucun repère sûr n'existe pour un piment."
   },
   "brief": {
-    "fr": "VPD (plan 2.7, niveau 3). Définition : Arizona Cooperative Extension (2026, lu le 2026-12-08) et FAO-56 (chap. 3, lu : VPD = es − ea, es = 0,6108 exp[17,27 T / (T + 237,3)], HR = ea / es). Le calcul et le petit tableau sont calculés par script (tmp/humid-vpd-calc.mjs) avec la formule FAO, pour l'air seulement ; pas une table de vendeur. Pour le piment, un seul chiffre sourcé A : Erickson et Markhart 2001 (JASHS, résumé lu via OpenAlex, deux cultivars de poivron, 33 °C, VPD 2,1 contre 1,1 kPa : aucun effet sur le nombre de fleurs ni sur la nouaison). Aucune plage cible par stade pour le piment : la revue USDA-ARS (tomate) dit que les plages dépendent de la culture et du stade ; e-GRO (plantes d'ornement en serre, 0,45 à 1,15 kPa) est dit, pas repris comme règle. Les fiches brouillon (0,7 à 1,5 kPa, stress au-delà de 3,0 kPa) ne sont pas des sources et ne sont pas reprises. Pas d'image : pictos ; entrée dans tmp/todo-images-humid.md."
+    "fr": "VPD (plan 2.7, niveau 3). Définition : Arizona Cooperative Extension (2026, lu le 2026-12-08) et FAO-56 (chap. 3, lu : VPD = es − ea, es = 0,6108 exp[17,27 T / (T + 237,3)], HR = ea / es). Le calcul et le petit tableau sont calculés par script (tmp/humid-vpd-calc.mjs) avec la formule FAO, pour l'air seulement ; pas une table de vendeur. Pour le piment, un seul chiffre sourcé A : Erickson et Markhart 2001 (JASHS, résumé lu via OpenAlex, deux cultivars de poivron, 33 °C, VPD 2,1 contre 1,1 kPa : aucun effet sur le nombre de fleurs ni sur la nouaison). Aucune plage cible par stade pour le piment : la revue USDA-ARS (tomate) dit que les valeurs conseillées pour la tomate diffèrent selon les publications et les stades ; e-GRO (plantes d'ornement en serre, 0,45 à 1,15 kPa) est dit, pas repris comme règle. Les fiches brouillon (0,7 à 1,5 kPa, stress au-delà de 3,0 kPa) ne sont pas des sources et ne sont pas reprises. Pas d'image : pictos ; entrée dans tmp/todo-images-humid.md."
   },
   "body": [],
   "related": [
@@ -39,7 +39,7 @@
         "fr": "Le VPD, la soif de l'air"
       },
       "text": {
-        "fr": "Le VPD dit à quel point l'air peut encore boire de l'eau. Plus il est grand, plus l'air tire l'eau des feuilles."
+        "fr": "Le VPD, ou déficit de pression de vapeur, dit à quel point l'air peut encore boire de l'eau. Plus il est grand, plus l'air tire l'eau des feuilles."
       },
       "details": {
         "text": {
@@ -71,9 +71,15 @@
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Plus chaud : le VPD monte." },
-          { "fr": "Plus humide : le VPD baisse." },
-          { "fr": "Deux jours à la même température peuvent avoir des VPD très différents." }
+          {
+            "fr": "Plus chaud : le VPD monte."
+          },
+          {
+            "fr": "Plus humide : le VPD baisse."
+          },
+          {
+            "fr": "Deux jours à la même température peuvent avoir des VPD très différents."
+          }
         ]
       },
       "details": {
@@ -106,14 +112,20 @@
       "block": {
         "kind": "stepFlow",
         "items": [
-          { "fr": "Pression de l'air plein d'eau, en kPa : 0,6108 × exp(17,27 × T ÷ (T + 237,3)), avec T en °C." },
-          { "fr": "Part vide : 1 moins l'humidité relative divisée par 100." },
-          { "fr": "VPD = pression de l'air plein d'eau × part vide." }
+          {
+            "fr": "Pression de l'air plein d'eau, en kPa (unité de pression) : 0,6108 × exp(17,27 × T ÷ (T + 237,3)), T en °C."
+          },
+          {
+            "fr": "Part vide : 1 moins l'humidité relative divisée par 100."
+          },
+          {
+            "fr": "VPD = pression de l'air plein d'eau × part vide."
+          }
         ]
       },
       "details": {
         "text": {
-          "fr": "FAO-56 : la pression de vapeur à saturation vaut e°(T) = 0,6108 exp[17,27 T / (T + 237,3)] (éq. 11, T en °C, résultat en kPa). L'humidité relative est le rapport entre la pression de vapeur réelle et celle à saturation, à la même température (éq. 10). Le VPD est leur différence : VPD = e°(T) × (1 − HR/100). C'est le calcul pour une seule lecture de température et d'humidité de l'air, que nous avons fait par script. La FAO prévient aussi que les mesures d'humidité sont sujettes à des erreurs : un petit hygromètre donne un VPD approximatif."
+          "fr": "FAO-56 : la pression de vapeur à saturation vaut e°(T) = 0,6108 exp[17,27 T / (T + 237,3)] (éq. 11, T en °C, résultat en kPa). L'humidité relative est le rapport entre la pression de vapeur réelle et celle à saturation, à la même température (éq. 10). Le VPD est leur différence : VPD = e°(T) × (1 − HR/100). C'est le calcul pour une seule lecture de température et d'humidité de l'air, que nous avons fait par script. Ce n'est pas le calcul journalier de la FAO, qui moyenne les pressions à la température maximale et minimale. La FAO prévient aussi que les mesures d'humidité des stations sont sujettes à des erreurs ; nous étendons par prudence cet avertissement aux petits hygromètres, qui donnent un VPD approximatif."
         },
         "sources": [
           {
@@ -143,9 +155,15 @@
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "20 °C : 60 % donne 0,94 kPa, 80 % donne 0,47 kPa." },
-          { "fr": "25 °C : 60 % donne 1,27 kPa, 80 % donne 0,63 kPa." },
-          { "fr": "30 °C : 60 % donne 1,70 kPa, 80 % donne 0,85 kPa." }
+          {
+            "fr": "20 °C : 60 % donne 0,94 kPa, 80 % donne 0,47 kPa."
+          },
+          {
+            "fr": "25 °C : 60 % donne 1,27 kPa, 80 % donne 0,63 kPa."
+          },
+          {
+            "fr": "30 °C : 60 % donne 1,70 kPa, 80 % donne 0,85 kPa."
+          }
         ]
       },
       "details": {
@@ -172,7 +190,7 @@
       },
       "details": {
         "text": {
-          "fr": "e-GRO Alert (bulletin d'horticulteurs de l'université de Géorgie, plantes d'ornement en serre, pas le piment) : la différence d'humidité entre la feuille et l'air autour d'elle règle la perte d'eau, et la température de la feuille, avec le soleil dessus, joue autant que celle de l'air. Il conseille de poser un capteur dans le feuillage plutôt qu'au loin. Nous n'avons pas de source lue qui chiffre l'écart entre feuille et air pour un piment : le VPD calculé ici est donc un repère de l'air, pas celui de la feuille."
+          "fr": "e-GRO Alert (bulletin e-GRO signé d'un auteur de l'université de Géorgie, plantes d'ornement en serre, pas le piment) : la différence d'humidité entre la feuille et l'air autour d'elle règle la perte d'eau, et la température de la feuille, avec le soleil dessus, joue aussi. Il conseille de poser un capteur dans le feuillage plutôt qu'au loin. Nous n'avons pas de source lue qui chiffre l'écart entre feuille et air pour un piment : le VPD calculé ici est donc un repère de l'air, pas celui de la feuille."
         },
         "sources": [
           {
@@ -190,11 +208,11 @@
         "fr": "Pourquoi ça compte"
       },
       "text": {
-        "fr": "Dans les cultures en général, un VPD très grand fait fermer en partie les stomates, les petites bouches de la feuille. Un VPD très petit freine l'eau dans la plante et aide les maladies."
+        "fr": "Dans les cultures en général, un VPD très grand fait fermer en partie les stomates, les petites bouches de la feuille. Un VPD très petit freine la transpiration et peut aider les maladies."
       },
       "details": {
         "text": {
-          "fr": "Arizona Cooperative Extension (cultures de plein champ, document général) : quand le VPD devient très élevé, les plantes ferment en partie leurs stomates, ce qui économise l'eau mais limite l'entrée du CO₂ et la photosynthèse ; une exposition prolongée peut réduire la croissance, la biomasse et le rendement. Un VPD extrêmement bas peut freiner la transpiration et le déplacement des éléments nutritifs, et il va avec un air humide et des feuilles mouillées longtemps, qui peuvent favoriser des maladies de champignons et de bactéries. e-GRO (plantes d'ornement en serre) dit la même chose : feuilles déformées ou brûlées au bord quand le VPD est haut, croissance molle et maladies quand il est très bas. Ces résumés ne sont pas des mesures sur le piment. Pour les maladies, voir « Humidité et maladies »."
+          "fr": "Arizona Cooperative Extension (cultures de plein champ, document général) : quand le VPD devient très élevé, les plantes ferment en partie leurs stomates, ce qui économise l'eau mais limite l'entrée du CO₂ et la photosynthèse ; une exposition prolongée peut réduire la croissance, la biomasse et le rendement. Un VPD extrêmement bas peut freiner la transpiration et le déplacement des éléments nutritifs, et il va avec un air humide et des feuilles mouillées longtemps, qui peuvent favoriser des maladies de champignons et de bactéries. e-GRO (plantes d'ornement en serre) dit la même chose : feuilles déformées ou brûlées au bord quand le VPD est haut, croissance molle et maladies quand il est très bas. Ces résumés ne sont pas des mesures sur le piment. Pour les maladies, voir « Humidité et maladies ». Arizona précise que le VPD seul ne prédit pas une attaque de maladie ou de ravageur."
         },
         "sources": [
           {
@@ -227,7 +245,7 @@
       },
       "details": {
         "text": {
-          "fr": "Erickson et Markhart 2001 (Journal of the American Society for Horticultural Science, résumé lu) : deux cultivars de poivron (Ace et Bell Boy) à 33 °C avec un VPD de 2,1 kPa ou de 1,1 kPa. Le VPD n'a eu aucun effet sur le nombre de fleurs ni sur la nouaison, et les mesures de photosynthèse et d'état hydrique n'ont pas été touchées. Les auteurs en concluent que l'effet de la chaleur sur la nouaison ressemble à un effet direct de la température, pas à un manque d'eau causé par le VPD. C'est un seul essai, en conditions contrôlées, sur du poivron : il ne donne pas de « bonne zone » de VPD. La revue USDA-ARS sur la tomate de serre (Shamshiri et collègues 2018) note que les valeurs conseillées diffèrent selon les publications et les stades, donc qu'on ne transpose pas une plage d'une culture à l'autre. e-GRO donne 0,45 à 1,15 kPa pour des plantes d'ornement en serre : c'est une plage de ce secteur, pas du piment. Les fiches de ce guide ne reprennent aucune plage de vendeur."
+          "fr": "Erickson et Markhart 2001 (Journal of the American Society for Horticultural Science, résumé lu) : deux cultivars de poivron (Ace et Bell Boy) à 33 °C avec un VPD de 2,1 kPa ou de 1,1 kPa. Le VPD n'a eu aucun effet sur le nombre de fleurs ni sur la nouaison, et les mesures de photosynthèse et d'état hydrique n'ont pas été touchées. Les auteurs en concluent que l'effet de la chaleur sur la nouaison ressemble à un effet direct de la température, pas à un manque d'eau causé par le VPD. C'est un seul essai sur du poivron, dont le résumé ne décrit pas le dispositif : il ne donne pas de « bonne zone » de VPD. La revue USDA-ARS sur la tomate de serre (Shamshiri et collègues 2018) dit que les valeurs conseillées pour la tomate diffèrent selon les publications et les stades ; en tirer qu'une plage ne se transpose pas d'une culture à l'autre est notre prudence. e-GRO donne 0,45 à 1,15 kPa pour des plantes d'ornement en serre : c'est une plage de ce secteur, pas du piment. Les fiches de ce guide ne reprennent aucune plage de vendeur."
         },
         "sources": [
           {

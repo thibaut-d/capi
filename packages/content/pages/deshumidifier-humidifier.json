@@ -46,7 +46,7 @@
       },
       "details": {
         "text": {
-          "fr": "L'EPA (agence américaine de l'environnement, cours sur les moisissures) conseille de garder l'humidité relative d'une maison sous 60 %, idéalement entre 30 et 50 %, et d'utiliser un indicateur d'humidité pour la lire. Penn State Extension cite le seuil de 30 à 60 % de l'ASHRAE pour l'air intérieur et note qu'en hiver, avec le chauffage, l'humidité d'une maison peut facilement descendre sous 30 %. Ces chiffres protègent la maison et ses habitants : ce ne sont pas ceux d'un piment. Nebraska Extension écrit que que 70 à 80 % conviendraient aux plantes d'appartement, mais pour des plantes tropicales en général, pas pour le piment. Aucune source lue ne donne d'humidité idéale pour un piment en pot : voir « Humidité de l'air ». Pour poser l'appareil de mesure : voir « Thermo-hygromètre »."
+          "fr": "L'EPA (agence américaine de l'environnement, cours sur les moisissures) conseille de garder l'humidité relative d'une maison sous 60 %, idéalement entre 30 et 50 %, et d'utiliser un indicateur d'humidité pour la lire. Penn State Extension cite le seuil de 30 à 60 % de l'ASHRAE pour l'air intérieur et note qu'en hiver, avec le chauffage, l'humidité d'une maison peut facilement descendre sous 30 %. Ces chiffres protègent la maison et ses habitants : ce ne sont pas ceux d'un piment. Nebraska Extension écrit que 70 à 80 % conviennent en général aux plantes d'appartement (le texte parle des plantes tropicales), pas au piment. Aucune source lue ne donne d'humidité idéale pour un piment en pot : voir « Humidité de l'air ». Pour poser l'appareil de mesure : voir « Thermo-hygromètre »."
         },
         "sources": [
           {
@@ -106,15 +106,23 @@
       "block": {
         "kind": "stepFlow",
         "items": [
-          { "fr": "Aère la pièce quelques minutes : de l'air du dehors remplace l'air humide." },
-          { "fr": "Fais circuler l'air avec un ventilateur : voir « Ventilation et brassage »." },
-          { "fr": "Sors l'air humide avec un extracteur : voir « Extraction d'air »." },
-          { "fr": "Si l'air reste humide, un déshumidificateur retire l'eau de l'air." }
+          {
+            "fr": "Aère la pièce quelques minutes : de l'air du dehors remplace l'air humide."
+          },
+          {
+            "fr": "Fais circuler l'air avec un ventilateur : il évite les coins humides mais ne retire pas l'eau (voir « Ventilation et brassage »)."
+          },
+          {
+            "fr": "Sors l'air humide avec un extracteur : voir « Extraction d'air »."
+          },
+          {
+            "fr": "Si l'air reste humide, un déshumidificateur retire l'eau de l'air."
+          }
         ]
       },
       "details": {
         "text": {
-          "fr": "EPA : pour maîtriser l'humidité d'une maison, utiliser des ventilateurs d'extraction dans la cuisine et la salle de bains qui rejettent l'air dehors, faire sortir l'air du sèche-linge à l'extérieur, augmenter la circulation d'air avec des ventilateurs, éteindre un humidificateur si de l'eau apparaît sur les vitres, et utiliser un déshumidificateur ou un climatiseur en veillant à ce que l'appareil ne devienne pas lui-même une source de microbes. Limite à garder en tête : en saison froide, l'air qui entre est froid, et un piment noue mal quand la nuit passe sous environ 14 °C (voir « Extraction d'air »). Un ventilateur de brassage mélange l'air sans retirer l'humidité (voir « Ventilation et brassage »). e-GRO décrit pour des serres une pratique de serre, chauffer l'air de quelques degrés avant d'aérer : il n'est pas repris ici, car aucune source lue ne le valide pour une tente ou une pièce."
+          "fr": "EPA : pour maîtriser l'humidité d'une maison, utiliser des ventilateurs d'extraction dans la cuisine et la salle de bains qui rejettent l'air dehors, faire sortir l'air du sèche-linge à l'extérieur, augmenter la circulation d'air avec des ventilateurs, éteindre un humidificateur si de l'eau apparaît sur les vitres, et utiliser un déshumidificateur ou un climatiseur en veillant à ce que l'appareil ne devienne pas lui-même une source de microbes. Limite à garder en tête : en saison froide, l'air qui entre est froid, et un piment noue mal quand la nuit passe sous environ 13 à 16 °C selon les sources (voir « Température idéale du piment »). Un ventilateur de brassage mélange l'air sans retirer l'humidité (voir « Ventilation et brassage »). e-GRO décrit pour des serres une pratique de serre, chauffer l'air de quelques degrés avant d'aérer : il n'est pas repris ici, car aucune source lue ne le valide pour une tente ou une pièce. L'ordre des quatre gestes est un conseil de bon sens, pas un classement de la source : l'EPA liste ces moyens sans les ordonner."
         },
         "sources": [
           {
@@ -137,23 +145,33 @@
         "fr": "Le déshumidificateur"
       },
       "text": {
-        "fr": "Il retire l'eau de l'air et la garde dans un réservoir. Un adulte le branche et le surveille."
+        "fr": "Il retire l'eau de l'air et la garde dans un réservoir. Un adulte le branche, le vide et le nettoie."
       },
       "block": {
         "kind": "doDont",
         "do": [
-          { "fr": "Garde le réservoir intégré : il coupe l'appareil quand il est plein." },
-          { "fr": "Branche-le directement sur une prise protégée, sans rallonge si possible." },
-          { "fr": "Débranche-le quand personne n'est à la maison." },
-          { "fr": "Vérifie qu'il ne figure pas sur une liste de rappels de produits." }
+          {
+            "fr": "Par prudence, garde le réservoir intégré : il coupe l'appareil quand il est plein."
+          },
+          {
+            "fr": "Branche-le directement sur une prise protégée, sans rallonge si possible."
+          },
+          {
+            "fr": "Par prudence, débranche-le quand personne n'est à la maison."
+          },
+          {
+            "fr": "Débranche-le avant de le vider, et garde prise et câble loin de l'eau."
+          }
         ],
         "dont": [
-          { "fr": "Ne touche jamais l'appareil branché les mains mouillées." }
+          {
+            "fr": "Ne touche jamais l'appareil branché les mains mouillées."
+          }
         ]
       },
       "details": {
         "text": {
-          "fr": "EPA : un déshumidificateur aide à éviter la moisissure dans une pièce trop humide comme une cave ; il faut le nettoyer régulièrement selon la notice, pour qu'il ne devienne pas une source de microbes. Madison Fire Department (bulletin de pompiers de 2019, grade C) : ils constatent des incendies dus à des déshumidificateurs défectueux, surtout quand le tuyau de vidange est branché directement à un drain, ce qui fait tourner l'appareil plus souvent. Ils conseillent le réservoir intégré, qui arrête l'appareil quand il est plein, de l'éteindre ou le débrancher quand on est absent, de le brancher directement sur une prise plutôt que sur une rallonge (ou sur une rallonge de calibre adapté), de suivre la notice et de chercher son modèle sur la liste des rappels du CPSC (organisme américain). Pour les prises et l'eau, voir « Sécurité électrique et eau ». Aucune source lue ne dit quelle taille de déshumidificateur convient à une tente ou un placard de piments, ni s'il aide la plante."
+          "fr": "EPA : un déshumidificateur aide à éviter la moisissure dans une pièce trop humide comme une cave ; il faut le nettoyer régulièrement selon la notice, pour qu'il ne devienne pas une source de microbes. Madison Fire Department (bulletin de pompiers de 2019, grade C) : ils constatent des incendies dus à des déshumidificateurs défectueux, surtout quand le tuyau de vidange est branché directement à un drain, ce qui fait tourner l'appareil plus souvent. Ils conseillent le réservoir intégré, qui arrête l'appareil quand il est plein, de l'éteindre ou le débrancher quand on est absent, de le brancher directement sur une prise plutôt que sur une rallonge (ou sur une rallonge de calibre adapté), de suivre la notice et de chercher son modèle sur la liste des rappels du CPSC (organisme américain : ailleurs, un adulte cherche la liste officielle des rappels de produits de son pays). Pour les prises et l'eau, voir « Sécurité électrique et eau ». Aucune source lue ne dit quelle taille de déshumidificateur convient à une tente ou un placard de piments, ni s'il aide la plante. Les gestes marqués « par prudence » ne reposent que sur ce bulletin de pompiers (grade C) ; vider l'appareil après l'avoir débranché et tenir la prise loin de l'eau sont des prudences de bon sens, appuyées sur la page « Sécurité électrique et eau »."
         },
         "sources": [
           {
@@ -176,7 +194,7 @@
         "fr": "Quand l'air est trop sec"
       },
       "text": {
-        "fr": "En hiver, le chauffage assèche l'air d'une maison, parfois sous 30 %. Un humidificateur aide à le remonter, mais ne suffit pas toujours."
+        "fr": "En hiver, le chauffage assèche l'air d'une maison, parfois sous 30 %. Un humidificateur, appareil qui ajoute de l'eau dans l'air, aide à le remonter, mais ne suffit pas toujours."
       },
       "details": {
         "text": {
@@ -203,13 +221,15 @@
         "fr": "Plateau d'eau et brumisation"
       },
       "text": {
-        "fr": "Un plateau de cailloux mouillés remonte peu l'humidité, surtout autour des feuilles. Brumiser ne dure que quelques minutes et mouille les feuilles."
+        "fr": "Les avis diffèrent : un plateau de cailloux mouillés ne change presque rien à la pièce, ou seulement autour des feuilles. Brumiser ne dure que quelques minutes et mouille les feuilles."
       },
       "block": {
         "kind": "doDont",
         "do": [],
         "dont": [
-          { "fr": "Ne pose pas le pot dans l'eau du plateau : le terreau resterait trempé." }
+          {
+            "fr": "Ne pose pas le pot dans l'eau du plateau : le terreau resterait trempé."
+          }
         ]
       },
       "details": {
@@ -242,18 +262,28 @@
       "block": {
         "kind": "doDont",
         "do": [
-          { "fr": "Débranche avant de remplir ou de nettoyer." },
-          { "fr": "Utilise une eau peu minérale, comme l'eau distillée." },
-          { "fr": "Baisse ou coupe l'appareil si de l'eau apparaît sur les vitres." }
+          {
+            "fr": "Débranche avant de remplir ou de nettoyer, et garde prise et câble loin de l'eau et des gouttes."
+          },
+          {
+            "fr": "Utilise une eau peu minérale, comme l'eau distillée."
+          },
+          {
+            "fr": "Baisse ou coupe l'appareil si de l'eau apparaît sur les vitres."
+          }
         ],
         "dont": [
-          { "fr": "N'humidifie pas une pièce de vie au-delà de 50 %." },
-          { "fr": "Ne laisse pas l'eau stagner dans le réservoir." }
+          {
+            "fr": "N'humidifie pas une pièce de vie au-delà de 50 %."
+          },
+          {
+            "fr": "Ne laisse pas un humidificateur à vapeur chaude à portée d'un enfant : la vapeur brûle."
+          }
         ]
       },
       "details": {
         "text": {
-          "fr": "EPA (Use and care of home humidifiers, 2022) : vider le réservoir, essuyer les surfaces et remplir à nouveau chaque jour, nettoyer un humidificateur portable tous les trois jours ; utiliser une eau peu minérale, comme l'eau distillée, car les humidificateurs à ultrasons et à turbine peuvent disperser des microbes et des minéraux dans l'air ; rincer longuement après un produit de nettoyage ; ne pas dépasser 50 % d'humidité dans la pièce, car au-delà, les moisissures et les acariens peuvent se développer ; si de l'eau se condense sur les vitres ou les murs, baisser le réglage ou réduire l'usage. Les vaporisateurs à vapeur chaude sont à garder hors de portée des enfants, à cause des brûlures. Les jeunes, les personnes âgées et celles qui ont des problèmes respiratoires sont plus sensibles. Ce plafond de 50 % protège la maison : aucune source lue n'en donne un pour un piment. Aucune source lue ne traite d'un humidificateur dans une tente de culture."
+          "fr": "EPA (Use and care of home humidifiers, 2022) : vider le réservoir, essuyer les surfaces et remplir à nouveau chaque jour, nettoyer un humidificateur portable tous les trois jours ; utiliser une eau peu minérale, comme l'eau distillée, car les humidificateurs à ultrasons et à turbine peuvent disperser des microbes et des minéraux dans l'air ; rincer longuement après un produit de nettoyage ; ne pas dépasser 50 % d'humidité dans la pièce, car au-delà, les moisissures et les acariens peuvent se développer ; si de l'eau se condense sur les vitres ou les murs, baisser le réglage ou réduire l'usage. Les vaporisateurs à vapeur chaude sont à garder hors de portée des enfants, à cause des brûlures. Les jeunes, les personnes âgées et celles qui ont des problèmes respiratoires sont plus sensibles. Ce plafond de 50 % protège la maison : aucune source lue n'en donne un pour un piment. Aucune source lue ne traite d'un humidificateur dans une tente de culture. L'EPA demande aussi de ne pas laisser la zone autour de l'appareil devenir humide ou mouillée."
         },
         "sources": [
           {
