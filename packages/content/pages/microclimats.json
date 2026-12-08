@@ -1,0 +1,237 @@
+{
+  "id": "microclimats",
+  "domain": "07-temperature-humidite-et-climat",
+  "title": {
+    "fr": "Microclimats"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras pourquoi deux coins d'un même jardin ou balcon n'ont pas la même température, et comment le repérer."
+  },
+  "brief": {
+    "fr": "Microclimats (plan 2.7). Message : une petite zone a son propre climat ; mur, pente, creux d'air froid, vent, ville. Sources lues le 2026-12-08 dans tmp/mc/ et tmp/sc/ : RHS (fiche microclimats), Utah State (bâtiments plus chauds, creux froids), Auburn (air froid qui coule), Maryland (probabilité de gel variable dans un quartier), NC State (bas-fonds), EPA (îlot de chaleur : 1-7 °F le jour, 2-5 °F la nuit, études américaines). Tous B. Les écarts chiffrés viennent de la seule EPA ; les autres sont qualitatifs ou « quelques degrés ». Aucune mesure sur un balcon ni sur un piment en pot. Hémisphère nord : la face au soleil est le sud, dit dans les détails. Pas d'image : pictos ; entrée TODO-IMAGES."
+  },
+  "body": [],
+  "related": [
+    "creer-un-microclimat",
+    "dernieres-gelees",
+    "proteger-du-froid",
+    "proteger-du-vent",
+    "choisir-son-emplacement",
+    "cultiver-en-pot-exterieur",
+    "balcon-peu-ensoleille",
+    "le-pot-qui-chauffe-au-soleil",
+    "thermo-hygrometre",
+    "orientation-d-une-fenetre"
+  ],
+  "tags": [
+    "microclimat",
+    "mur",
+    "creux",
+    "air froid",
+    "ville",
+    "balcon"
+  ],
+  "screens": [
+    {
+      "id": "un-climat-par-coin",
+      "icon": "pin",
+      "title": {
+        "fr": "Un petit climat par coin"
+      },
+      "text": {
+        "fr": "Dans un même jardin, la température change d'un coin à l'autre. On appelle microclimat ce petit climat local."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : chaque jardin a un climat local un peu différent, et à l'intérieur d'un jardin des zones diffèrent encore du climat local ; ces variations peuvent beaucoup influencer ce qu'on cultive. Maryland : la probabilité de gel varie d'un terrain à l'autre dans une même ville, parfois dans un même quartier. La fiche RHS est britannique : ses exemples d'orientation et de pluie sont écrits pour la Grande-Bretagne. Aucune des sources ne mesure un balcon ni un pot de piment."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, Microclimates: assessing your garden",
+            "url": "https://www.rhs.org.uk/garden-design/microclimates-assessing-garden",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Frost dates in Maryland",
+            "url": "https://extension.umd.edu/resource/frost-dates-maryland",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-mur",
+      "icon": "window",
+      "title": {
+        "fr": "Un mur garde la chaleur"
+      },
+      "text": {
+        "fr": "Un mur au soleil chauffe le jour et rend un peu de chaleur la nuit. Près d'un bâtiment, il fait souvent quelques degrés de plus."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : un mur ou une clôture côté sud (hémisphère nord) renforce l'effet du soleil en retenant et reflétant la chaleur, et les murs au sud la rendent la nuit, ce qui peut empêcher le gel. Utah State : les abords des bâtiments sont souvent quelques degrés plus chauds, côtés sud et ouest, tant que le bâtiment ne laisse pas l'air froid s'y accumuler ; l'exemple montré est celui d'arbustes, plus verts près du mur. Aucun chiffre pour un pot de piment. Dans l'hémisphère sud, le côté du soleil est le nord : c'est une déduction du guide, non lue dans ces pages."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, Microclimates: assessing your garden",
+            "url": "https://www.rhs.org.uk/garden-design/microclimates-assessing-garden",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Extending the garden season",
+            "url": "https://extension.usu.edu/yardandgarden/research/extending-the-garden-season.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-creux",
+      "icon": "ice",
+      "title": {
+        "fr": "L'air froid descend"
+      },
+      "text": {
+        "fr": "Par nuit claire et calme, l'air froid coule vers le bas et s'amasse dans les creux. Un coin bas peut geler quand un coin plus haut reste hors gel."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Creux, bas de pente, coin fermé : plus froid la nuit."
+          },
+          {
+            "fr": "Une haie ou un mur en travers de la pente retient l'air froid."
+          },
+          {
+            "fr": "Une ouverture au bas de l'écran laisse l'air froid partir."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : l'air froid se forme sur les objets qui refroidissent, tombe au sol et coule comme de l'eau vers les points bas, les poches de gel ; un jardin dans une poche de gel a des gelées plus tardives et plus précoces et une saison de culture plus courte. Auburn : sur les nuits froides sans vent, l'air proche du sol se refroidit, devient plus dense et descend, de sorte que les bas du relief deviennent bien plus froids que les hauts. Utah State : les bas de pente et les coins entourés de clôtures ou de bâtiments qui bloquent l'air sont presque toujours plus froids. NC State cite des températures sous zéro dans des zones basses de campagne lors d'une nuit claire et calme. Ces sources parlent de jardins et de vergers, jamais d'un pot sur un balcon."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, Microclimates: assessing your garden",
+            "url": "https://www.rhs.org.uk/garden-design/microclimates-assessing-garden",
+            "grade": "B"
+          },
+          {
+            "label": "Auburn University, Principles of freeze protection for fruit crops",
+            "url": "https://ssl.acesag.auburn.edu/department/peaches/frzmicro.html",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Extending the garden season",
+            "url": "https://extension.usu.edu/yardandgarden/research/extending-the-garden-season.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension, Frost and freeze protection for vegetable crops",
+            "url": "https://vegetables.ces.ncsu.edu/news/frost-and-freeze-protection-for-vegetable-crops/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "soleil-et-pente",
+      "icon": "sun",
+      "title": {
+        "fr": "Soleil, pente et ombre"
+      },
+      "text": {
+        "fr": "Une pente tournée vers le soleil reçoit plus de chaleur et un coin au nord reste plus frais. Plus on monte, plus il fait froid."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : les zones au sud reçoivent plus de lumière et de chaleur, les zones au nord le moins (hémisphère nord) ; une pente accentue l'effet ; plus un jardin est haut au-dessus de la mer, plus il est froid et probablement exposé. Le côté au nord d'un mur a un climat plus égal, sans extrêmes de chaud ni de froid. L'ombre des arbres, haies et murs donne des conditions proches d'un sous-bois. Un piment veut le coin le plus chaud et le plus ensoleillé (RHS, piment) : lis « Choisir son emplacement »."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, Microclimates: assessing your garden",
+            "url": "https://www.rhs.org.uk/garden-design/microclimates-assessing-garden",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-vent",
+      "icon": "leaf",
+      "title": {
+        "fr": "Le vent compte aussi"
+      },
+      "text": {
+        "fr": "Un coin abrité du vent est plus calme. Un couloir entre deux bâtiments souffle fort et dessèche les plantes."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : l'abri du vent, par un relief, des arbres, des haies, des clôtures ou des bâtiments, est très important ; les couloirs entre bâtiments dessèchent et refroidissent les plantes, avec des rafales turbulentes ; les contenants, balcons et toits sont particulièrement exposés. Un bon écran ralentit le vent plutôt qu'il ne le bloque, et un mur plein fait des tourbillons. Voir « Protéger du vent »."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, Microclimates: assessing your garden",
+            "url": "https://www.rhs.org.uk/garden-design/microclimates-assessing-garden",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-ville",
+      "icon": "thermometer",
+      "title": {
+        "fr": "En ville, il fait plus chaud"
+      },
+      "text": {
+        "fr": "Rues, murs et toits gardent la chaleur. Aux États-Unis, la nuit, l'air d'une ville est en moyenne de 1 à 3 °C plus chaud qu'autour."
+      },
+      "details": {
+        "text": {
+          "fr": "EPA : en ville, les bâtiments, routes et autres surfaces dures absorbent et rendent plus de chaleur que les paysages naturels, avec peu de végétation ; une revue d'études et de données aux États-Unis donne des températures de jour de 1 à 7 °F (environ 0,5 à 4 °C) et de nuit de 2 à 5 °F (environ 1 à 3 °C) plus hautes en ville qu'autour, l'écart étant le plus grand dans les villes grandes et denses des régions humides. Ces moyennes viennent de villes américaines : ton balcon peut s'en éloigner, et aucune étude lue ne porte sur un piment. "
+        },
+        "sources": [
+          {
+            "label": "US Environmental Protection Agency, Learn about heat island effects",
+            "url": "https://www.epa.gov/heatislands/learn-about-heat-islands",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regarde-ton-coin",
+      "icon": "eye",
+      "title": {
+        "fr": "Regarde ton coin"
+      },
+      "text": {
+        "fr": "Regarde ce qui entoure ton coin : murs, pente, arbres, vent. Un thermomètre mini-maxi lu chaque matin le confirme."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : aucune technologie n'est nécessaire pour enquêter sur un microclimat. Elle conseille de regarder les bâtiments, le relief et les arbres, l'exposition au vent, l'orientation, et si l'air froid vient de plus haut et peut s'échapper ou va s'amasser. Le thermomètre mini-maxi, qui garde la nuit la plus froide, vient de la page « Thermo-hygromètre » du guide, par prudence : aucune source lue ne le conseille pour comparer deux coins."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, Microclimates: assessing your garden",
+            "url": "https://www.rhs.org.uk/garden-design/microclimates-assessing-garden",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

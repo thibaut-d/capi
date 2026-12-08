@@ -1,0 +1,340 @@
+{
+  "id": "creer-un-microclimat",
+  "domain": "07-temperature-humidite-et-climat",
+  "title": {
+    "fr": "Créer un microclimat"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras quels gestes réchauffent un coin pour ton piment, lesquels sont mesurés et lesquels ne le sont pas."
+  },
+  "brief": {
+    "fr": "Créer un microclimat (plan 2.7). Message : on choisit d'abord le coin, puis quelques gestes ; aucun n'est mesuré sur un piment en pot. Sources lues le 2026-12-08 dans tmp/mc/ : RHS (microclimats, piment, cloches, sol), Utah State (bâtiments, tubes d'eau), Nebraska (essai Virginia Tech sur tomate : bidons, papier ciré, tube d'eau), Connecticut (paillis colorés, piment), Maryland et New Hampshire (voile), MSU (tunnel bas). Tous B. Lecture du 2026-12-08 : l'essai de Nebraska ne teste pas des bouteilles pleines d'eau au pied du plant, mais des bidons de lait servant de capuchons ; la page dit « pas prouvé » pour les bouteilles. Désaccord montré : les chiffres du paillis diffèrent d'une source à l'autre. Renvois : proteger-du-froid, proteger-du-vent, chassis-froid. Pas d'image : pictos ; entrée TODO-IMAGES. Mur et pot contre un mur : aucune mesure sur un piment."
+  },
+  "body": [],
+  "related": [
+    "microclimats",
+    "proteger-du-froid",
+    "proteger-du-vent",
+    "chassis-froid",
+    "tunnel-bas-et-voile",
+    "prolonger-la-saison",
+    "choisir-son-emplacement",
+    "pourquoi-pailler",
+    "choisir-son-paillage",
+    "temperature-du-sol",
+    "le-pot-qui-chauffe-au-soleil",
+    "cultiver-en-pot-exterieur",
+    "saison-courte"
+  ],
+  "tags": [
+    "microclimat",
+    "mur",
+    "paillage",
+    "voile",
+    "vent",
+    "bouteilles"
+  ],
+  "screens": [
+    {
+      "id": "mesure-ou-pas",
+      "icon": "science",
+      "title": {
+        "fr": "Mesuré, ou pas ?"
+      },
+      "text": {
+        "fr": "Choisis d'abord le bon coin : il compte plus que tout objet. Pour un piment en pot, aucun geste n'a de gain mesuré."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Mesuré sur d'autres cultures : voile, tunnel, plastique sur le sol, tube d'eau."
+          },
+          {
+            "fr": "Jamais mesuré sur un piment : mur, pot contre un mur."
+          },
+          {
+            "fr": "Pas prouvé : bouteilles d'eau."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les gains chiffrés lus viennent d'autres cultures et de plein champ : voile (légumes de jardin américains), tunnel et plastique sur le sol (légumes), tube d'eau (tomate). Mur, pot contre un mur, regroupement de pots et bouteilles d'eau n'ont aucune mesure sur un piment. RHS (microclimats) : choisir et évaluer les abris, murs et pentes existants vient avant d'en fabriquer. Chaque écran dit lequel des deux cas il est."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, Microclimates: assessing your garden",
+            "url": "https://www.rhs.org.uk/garden-design/microclimates-assessing-garden",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Row covers",
+            "url": "https://extension.umd.edu/resource/row-covers/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Nebraska-Lincoln Extension, Hotcaps: a cold protection method for the early season vegetable garden",
+            "url": "https://lancaster.unl.edu/hotcaps-cold-protection-method-early-season-vegetable-garden/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-bon-coin",
+      "icon": "sun",
+      "title": {
+        "fr": "Le bon coin d'abord"
+      },
+      "text": {
+        "fr": "Choisis plein soleil, un mur au soleil et un abri du vent. Évite le creux où l'air froid s'amasse."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Au moins 6 heures de soleil direct."
+          },
+          {
+            "fr": "Un mur côté soleil, à l'abri du vent."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Pas dans un creux, un bas de pente ou un coin fermé."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "RHS (piment) : un abri ensoleillé dehors, de préférence contre un mur au sud (hémisphère nord) ou sur un patio ou balcon ensoleillé. Maryland : au moins 6 heures de soleil direct par jour, 8 à 10 de préférence. RHS (microclimats) et Utah State : l'air froid s'amasse dans les creux et les coins fermés. Voir « Microclimats », « Choisir son emplacement » et « Balcon peu ensoleillé » si ce coin n'existe pas chez toi."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Growing peppers in a home garden (2024)",
+            "url": "https://extension.umd.edu/resource/growing-peppers-home-garden",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, Microclimates: assessing your garden",
+            "url": "https://www.rhs.org.uk/garden-design/microclimates-assessing-garden",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Extending the garden season",
+            "url": "https://extension.usu.edu/yardandgarden/research/extending-the-garden-season.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-pot-pres-d-un-mur",
+      "icon": "window",
+      "title": {
+        "fr": "Un pot près d'un mur"
+      },
+      "text": {
+        "fr": "Pose le pot près d'un mur au soleil. Le mur peut donner quelques degrés, mais personne n'a mesuré un pot de piment."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "En plein été, un côté de pot au soleil peut trop chauffer : lis « Le pot qui chauffe au soleil »."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State : quelques degrés de plus près des bâtiments, côtés sud et ouest, d'après un exemple d'arbustes. RHS : un mur au sud qui rend la chaleur la nuit. Aucune mesure sur un pot de piment. Par prudence, regarde le pot en plein été : le côté au soleil peut trop chauffer, voir « Le pot qui chauffe au soleil »."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Extending the garden season",
+            "url": "https://extension.usu.edu/yardandgarden/research/extending-the-garden-season.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, Microclimates: assessing your garden",
+            "url": "https://www.rhs.org.uk/garden-design/microclimates-assessing-garden",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-paillis",
+      "icon": "leaf",
+      "title": {
+        "fr": "Plastique ou paillis"
+      },
+      "text": {
+        "fr": "Au champ, un plastique sur le sol le réchauffe de quelques degrés. Un paillis de paille posé trop tôt retarde ce réchauffement."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Pour la terre d'un pot, on ne connaît pas l'effet d'un paillis ni d'un plastique."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Connecticut : sous un plastique noir, le sol de jour est environ 5 °F (près de 3 °C) plus chaud à 5 cm, sous un plastique transparent 8 à 14 °F de plus (environ 4 à 8 °C) ; un air coincé entre le plastique et la terre réduit l'effet. « Température du sol » cite d'autres essais (environ 2 °C pour le noir, 3 à 5 °C pour le transparent) : les chiffres varient d'un essai à l'autre. Connecticut (piment) : pailler une fois le sol à 70 °F (environ 21 °C). RHS : couvrir le sol de cloches ou de voile le réchauffe le jour et ralentit la perte de chaleur la nuit. Ces essais sont faits en pleine terre : pour la terre d'un pot, on ne connaît pas l'effet."
+        },
+        "sources": [
+          {
+            "label": "University of Connecticut, The use of different colored mulches for yield and earliness",
+            "url": "https://ipm.cahnr.uconn.edu/the-use-of-different-colored-mulches-for-yield-and-earliness/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Connecticut, Peppers (home garden fact sheet)",
+            "url": "https://homegarden.cahnr.uconn.edu/factsheets/peppers/",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, Warming soil for sowing and planting",
+            "url": "https://www.rhs.org.uk/propagation/pre-warm-soil",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-voile",
+      "icon": "shield",
+      "title": {
+        "fr": "Un voile, le soir"
+      },
+      "text": {
+        "fr": "Un voile posé le soir sur des arceaux garde un peu de chaleur. Il gagne environ 1 à 4 °C contre le gel, pas plus."
+      },
+      "details": {
+        "text": {
+          "fr": "Maryland : 2 °F (environ 1 °C) pour un voile léger, 4 à 6 °F pour un moyen, jusqu'à 8 °F (environ 4 °C) pour un lourd, contre le gel. New Hampshire : voile à retirer le jour. Ces gains viennent de légumes de jardin, jamais d'un piment en pot. Le détail des gestes est dans « Protéger du froid » et « Tunnel bas et voile »."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Row covers",
+            "url": "https://extension.umd.edu/resource/row-covers/",
+            "grade": "B"
+          },
+          {
+            "label": "University of New Hampshire Extension, Using row covers in the garden (2020)",
+            "url": "https://extension.unh.edu/blog/2020/10/using-row-covers-garden",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bouteilles",
+      "icon": "droplet",
+      "title": {
+        "fr": "Des bouteilles d'eau ?"
+      },
+      "text": {
+        "fr": "Des bouteilles pleines d'eau ne sont pas testées sur un piment. Ce qui est mesuré, ce sont des tubes d'eau autour d'une tomate."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [],
+        "dont": [
+          {
+            "fr": "Ne compte pas sur des bouteilles d'eau contre un gel."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Nebraska (essai de Virginia Tech sur des plants de tomate) : un tube d'eau autour du plant a gardé l'air jusqu'à 3,4 degrés (unité non précisée, sans doute °F, soit près de 2 °C) au-dessus de l'air extérieur la nuit et avancé de 10 jours le premier fruit mûr ; les plants sortis des abris étaient grêles. Les bidons de lait opaques de cet essai servaient de capuchons et n'ont pas gardé l'air plus chaud que la nuit dehors : ce ne sont pas des bouteilles d'eau. Utah State : les tubes d'eau chauffent le jour et rendent la chaleur la nuit, et doivent être retirés quand les jours restent au-dessus de 60 °F (environ 15 °C). RHS : des bouteilles coupées en cloche doivent être retirées vite, bien ancrées, et souffrent de la buée. Aucune source lue ne teste des bouteilles pleines d'eau posées au pied d'un plant. « Ne compte pas sur des bouteilles contre un gel » est une prudence de la page, non une consigne lue."
+        },
+        "sources": [
+          {
+            "label": "University of Nebraska-Lincoln Extension, Hotcaps: a cold protection method for the early season vegetable garden",
+            "url": "https://lancaster.unl.edu/hotcaps-cold-protection-method-early-season-vegetable-garden/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Nebraska-Lincoln Extension, Early season extension using hotcaps (G1745)",
+            "url": "https://extensionpubs.unl.edu/publication/g1745/early-season-extension-using-hotcaps",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Extending the garden season",
+            "url": "https://extension.usu.edu/yardandgarden/research/extending-the-garden-season.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, Cloches: how to use them",
+            "url": "https://www.rhs.org.uk/prevention-protection/cloches",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "abri-du-vent",
+      "icon": "width",
+      "title": {
+        "fr": "Un écran contre le vent"
+      },
+      "text": {
+        "fr": "Un écran percé, haie ou lattes, ralentit le vent mieux qu'un mur plein. L'abri s'étend derrière lui sur plusieurs fois sa hauteur."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Un écran fixé sur un balcon se pose avec un adulte et l'accord du gérant de l'immeuble."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : les bons écrans ralentissent le vent plutôt qu'ils ne le bloquent, et l'abri améliore les conditions jusqu'à 30 fois la hauteur de l'écran, davantage près de lui ; un écran plein fait des tourbillons. Rien n'est mesuré pour un piment en pot : voir « Protéger du vent ». Fixe un écran solidement, avec un adulte et l'accord du propriétaire ou du gérant de l'immeuble."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, Microclimates: assessing your garden",
+            "url": "https://www.rhs.org.uk/garden-design/microclimates-assessing-garden",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plus-de-chaleur",
+      "icon": "rocket",
+      "title": {
+        "fr": "Pour aller plus loin"
+      },
+      "text": {
+        "fr": "Un châssis froid ou un tunnel bas chauffent plus que ces petits gestes, le jour. La nuit, on ne sait pas ce qu'ils gagnent."
+      },
+      "details": {
+        "text": {
+          "fr": "Voir « Châssis froid » (souvent 3 à 6 °C de plus que dehors le jour, aucune mesure de nuit pour un piment) et « Tunnel bas et voile » (plastique : 11 à 17 °C de plus au soleil, à ouvrir). Un abri fermé garde aussi l'air humide : « Humidité et maladies ». Nebraska : sous les abris à tube d'eau, des plants sont devenus grêles faute d'air et de lumière."
+        },
+        "sources": [
+          {
+            "label": "University of Nebraska-Lincoln Extension, Hotcaps: a cold protection method for the early season vegetable garden",
+            "url": "https://lancaster.unl.edu/hotcaps-cold-protection-method-early-season-vegetable-garden/",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Extending the garden season",
+            "url": "https://extension.usu.edu/yardandgarden/research/extending-the-garden-season.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

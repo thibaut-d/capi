@@ -2852,3 +2852,37 @@ Trois pages reprennent une photo libre déjà au manifeste (toile de tétranyque
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Un jeune plant de piment avec ses premières vraies feuilles, sa motte de racines blanches posée sur une cuillère à côté de son godet, et un petit pot neuf rempli de terreau humide. Fond neutre calme. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
+
+## Lot Température, humidité et climat du 2026-12-08
+
+### guide/dernieres-gelees/thermometre-au-matin.webp
+- Statut : todo
+- Écran : dernieres-gelees / ton-coin (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière douce de petit matin. Un thermomètre mini-maxi fixé à un piquet près d'un pot de piment sur un balcon, l'herbe et le bord du pot couverts d'une fine gelée blanche. Fond calme. Aucun texte, aucun chiffre lisible, aucune lettre, aucune marque, aucune main.
+
+### guide/microclimats/mur-et-creux.webp
+- Statut : todo
+- Écran : microclimats / le-creux (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière de petit matin. Un jardin en légère pente : en haut, un mur clair au soleil avec un pot de piment contre lui, l'herbe verte ; en bas, un creux entouré d'une haie où l'herbe est blanche de givre. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
+
+### guide/creer-un-microclimat/pot-contre-un-mur.webp
+- Statut : todo
+- Écran : creer-un-microclimat / un-pot-pres-d-un-mur (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle de fin d'après-midi. Un pot de piment avec quelques fruits verts posé sur un balcon contre un mur clair exposé au soleil, à côté d'un écran en lattes qui coupe le vent. Fond calme. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
+
+### guide/humidite-et-maladies/feuilles-mouillees.webp
+- Statut : todo
+- Écran : humidite-et-maladies / l-eau-qui-reste (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, objectif macro, lumière douce. Des feuilles de piment couvertes de gouttes d'eau après une arrosée par-dessus, avec une fleur fanée brune au milieu des feuilles serrées. Fond calme. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.

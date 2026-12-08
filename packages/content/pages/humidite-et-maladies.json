@@ -1,0 +1,310 @@
+{
+  "id": "humidite-et-maladies",
+  "domain": "07-temperature-humidite-et-climat",
+  "title": {
+    "fr": "Humidité et maladies"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras pourquoi des feuilles mouillées longtemps et un air humide aident certaines maladies, et comment les éviter."
+  },
+  "brief": {
+    "fr": "Humidité et maladies (plan 2.7). Message : c'est l'eau qui reste sur les feuilles, l'air immobile et la température qui comptent ensemble, pas l'humidité seule. Maladies retenues parce que la source les lie au piment : botrytis (PNW, UC IPM), oïdium (Elad 2007, A, serres de poivron ; UC IPM), tache bactérienne (Maryland, PNW, UC IPM). Sources lues le 2026-12-08 dans tmp/mc/ (curl) et tmp/cl/elad-abs.txt (résumé). Écartées : le mildiou (aucune source lue ne le lie au piment), l'anthracnose et le phytophthora (la pluie et le sol gorgé d'eau, pas l'air humide : pages dédiées). Aucun seuil d'humidité pour un piment en pot. Gestes d'arrosage et d'espacement : lecture prudente pour un pot, dite. Non chimique d'abord : aucun produit ici (voir pages de maladies). Pas d'image : pictos ; entrée TODO-IMAGES."
+  },
+  "body": [],
+  "related": [
+    "humidite-de-l-air",
+    "botrytis",
+    "oidium",
+    "maladies-bacteriennes",
+    "taches-sur-les-feuilles",
+    "anthracnose-des-fruits",
+    "pourriture-du-collet-phytophthora",
+    "reconnaitre-une-maladie",
+    "aerer-une-serre",
+    "espacement-des-plants",
+    "proteger-de-la-pluie",
+    "thermo-hygrometre",
+    "prevenir-plutot-que-guerir",
+    "tunnel-bas-et-voile"
+  ],
+  "tags": [
+    "humidité",
+    "maladie",
+    "botrytis",
+    "oïdium",
+    "aération",
+    "arrosage"
+  ],
+  "screens": [
+    {
+      "id": "l-eau-qui-reste",
+      "icon": "droplet",
+      "title": {
+        "fr": "L'eau qui reste sur les feuilles"
+      },
+      "text": {
+        "fr": "Des feuilles mouillées longtemps aident des moisissures et des bactéries. L'humidité seule ne suffit pas."
+      },
+      "details": {
+        "text": {
+          "fr": "Pacific Northwest : pour le botrytis, le froid, l'humidité élevée, l'eau libre sur la plante, des plants serrés et un arrosage qui les garde mouillés aident la maladie. UC IPM (fiche de jardin) : les spores du botrytis germent après au moins 6 heures de mouillure ou d'humidité forte. Pour la tache bactérienne, Maryland et l'Oregon citent la pluie qui éclabousse et l'humidité. Elad : pour l'oïdium, c'est l'humidité avec la fraîcheur qui compte. Ces pages parlent de champs et de serres, pas d'un pot."
+        },
+        "sources": [
+          {
+            "label": "Pacific Northwest Pest Management Handbooks, Pepper: gray mold",
+            "url": "https://pnwhandbooks.org/plantdisease/host-disease/pepper-capsicum-spp-gray-mold",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Botrytis (gray mold), jardin et paysage",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISEASES/botrytis.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Bacterial leaf spot of peppers",
+            "url": "https://extension.umd.edu/resource/bacterial-leaf-spot-peppers/",
+            "grade": "B"
+          },
+          {
+            "label": "Elad et al. 2007, Effect of microclimate on Leveillula taurica powdery mildew of sweet pepper, Phytopathology 97",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18943930/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-botrytis",
+      "icon": "drop",
+      "title": {
+        "fr": "Le botrytis : frais et mouillé"
+      },
+      "text": {
+        "fr": "Cette moisissure grise aime l'air frais, très humide, et les feuilles mouillées. Elle démarre souvent sur une fleur fanée ou une partie abîmée."
+      },
+      "details": {
+        "text": {
+          "fr": "Pacific Northwest (poivron) : le champignon pousse de 50 à 80 °F (10 à 27 °C), au mieux vers 68 °F (20 °C), avec l'humidité élevée, l'eau libre sur le plant et des plants serrés ; la maladie commence souvent sur des fleurs qui vieillissent ou des fruits abîmés par un coup de soleil. UC IPM : les parties vertes en bonne santé sont rarement atteintes directement. Voir « Botrytis ». Aucune source lue ne donne de seuil d'humidité pour un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Pacific Northwest Pest Management Handbooks, Pepper: gray mold",
+            "url": "https://pnwhandbooks.org/plantdisease/host-disease/pepper-capsicum-spp-gray-mold",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Botrytis (gray mold), jardin et paysage",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISEASES/botrytis.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-oidium",
+      "icon": "flask",
+      "title": {
+        "fr": "L'oïdium : nuits fraîches et humides"
+      },
+      "text": {
+        "fr": "Dans des serres de poivron, l'oïdium, du blanc sur les feuilles, a été le plus grave avec des nuits fraîches et humides. De longues périodes à plus de 25 °C le freinent."
+      },
+      "details": {
+        "text": {
+          "fr": "Elad et al. (2007, serres commerciales de poivron doux, article primaire) : les infections sévères suivent de longues périodes à 10-15 °C avec 85 à 95 % d'humidité le jour, et l'humidité de la nuit pèse ; la maladie recule avec de longues périodes au-dessus de 25 °C ; chauffer la nuit ou fermer les parois le jour l'a réduite dans deux essais. UC IPM : l'infection a lieu de 18 à 33 °C avec peu ou beaucoup d'humidité, l'humidité favorisant la germination des spores : les deux sources ne disent pas la même chose, donc rien n'est certain pour un piment en pot. Résumé seul lu pour Elad. Voir « Oïdium »."
+        },
+        "sources": [
+          {
+            "label": "Elad et al. 2007, Effect of microclimate on Leveillula taurica powdery mildew of sweet pepper, Phytopathology 97",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18943930/",
+            "grade": "A"
+          },
+          {
+            "label": "UC IPM, Peppers: powdery mildew",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/powdery-mildew/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-tache-bacterienne",
+      "icon": "leaf",
+      "title": {
+        "fr": "La tache bactérienne : chaud"
+      },
+      "text": {
+        "fr": "Cette maladie grandit par temps chaud et humide. Elle passe par la pluie qui éclabousse et quand on touche des plants mouillés."
+      },
+      "details": {
+        "text": {
+          "fr": "Maryland : les taches grossissent par temps chaud et humide ; la maladie se propage par la pluie qui éclabousse et en manipulant des plants mouillés ; un temps chaud et sec la ralentit ; elle peut arriver par la graine ou des plants achetés. Pacific Northwest : l'humidité forte ou l'eau libre avec 75 à 86 °F (24 à 30 °C) favorisent la maladie. UC IPM : une maladie « relativement mineure », favorisée par l'humidité forte et l'eau sur la plante. Voir « Maladies bactériennes » et « Taches sur les feuilles »."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Bacterial leaf spot of peppers",
+            "url": "https://extension.umd.edu/resource/bacterial-leaf-spot-peppers/",
+            "grade": "B"
+          },
+          {
+            "label": "Pacific Northwest Pest Management Handbooks, Pepper: bacterial spot",
+            "url": "https://pnwhandbooks.org/plantdisease/host-disease/pepper-capsicum-spp-bacterial-spot",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Peppers: bacterial spot",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/bacterial-spot/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "frais-ou-chaud",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Frais ou chaud : pas pareil"
+      },
+      "text": {
+        "fr": "Chaque maladie a sa météo. Le botrytis aime le frais, la tache bactérienne le chaud, et l'oïdium les nuits fraîches et humides."
+      },
+      "details": {
+        "text": {
+          "fr": "D'après les sources lues : botrytis, frais (10 à 27 °C, meilleur vers 20 °C) ; oïdium, nuits fraîches et humides en serre ; tache bactérienne, chaud (jusqu'à 24 à 30 °C) et humide. Ces plages se chevauchent, et aucune source n'ordonne les maladies par fréquence. Le mildiou est écarté ici : aucune source lue ne le lie au piment. Pour un sol gorgé d'eau et une pourriture du collet, voir « Pourriture du collet (Phytophthora) »."
+        },
+        "sources": [
+          {
+            "label": "Pacific Northwest Pest Management Handbooks, Pepper: gray mold",
+            "url": "https://pnwhandbooks.org/plantdisease/host-disease/pepper-capsicum-spp-gray-mold",
+            "grade": "B"
+          },
+          {
+            "label": "Elad et al. 2007, Effect of microclimate on Leveillula taurica powdery mildew of sweet pepper, Phytopathology 97",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18943930/",
+            "grade": "A"
+          },
+          {
+            "label": "University of Maryland Extension, Bacterial leaf spot of peppers",
+            "url": "https://extension.umd.edu/resource/bacterial-leaf-spot-peppers/",
+            "grade": "B"
+          },
+          {
+            "label": "Pacific Northwest Pest Management Handbooks, Pepper: bacterial spot",
+            "url": "https://pnwhandbooks.org/plantdisease/host-disease/pepper-capsicum-spp-bacterial-spot",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arrose-au-pied",
+      "icon": "pot",
+      "title": {
+        "fr": "Arrose au pied, le matin"
+      },
+      "text": {
+        "fr": "Arrose au pied, le matin, pour que le plant sèche avant la nuit. Évite de mouiller les feuilles."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Arrose au pied, le matin."
+          },
+          {
+            "fr": "Laisse sécher le dessus du terreau : voir « Quand arroser ? »."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N'arrose pas par-dessus les feuilles le soir."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Pacific Northwest : arroser le matin pour que les plants ne restent pas mouillés plus de 12 heures. UC IPM : éviter de mouiller le feuillage. Maryland : éviter l'arrosage par-dessus. Ces gestes viennent de champs et de serres : pour un pot, c'est une lecture prudente, que la page « Botrytis » fait aussi. Aucune source lue ne dit combien d'heures de feuilles mouillées sont sans danger."
+        },
+        "sources": [
+          {
+            "label": "Pacific Northwest Pest Management Handbooks, Pepper: gray mold",
+            "url": "https://pnwhandbooks.org/plantdisease/host-disease/pepper-capsicum-spp-gray-mold",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Botrytis (gray mold), jardin et paysage",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISEASES/botrytis.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Bacterial leaf spot of peppers",
+            "url": "https://extension.umd.edu/resource/bacterial-leaf-spot-peppers/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "laisse-passer-l-air",
+      "icon": "width",
+      "title": {
+        "fr": "Laisse passer l'air"
+      },
+      "text": {
+        "fr": "Espace les plants et laisse l'air circuler entre les feuilles. Sous un abri ou dans une serre, aère."
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : améliorer la circulation de l'air, espacer les plants et tailler pour enlever des branches. Pacific Northwest : les plants serrés aident le botrytis ; en serre, baisser l'humidité forte par la ventilation ou le chauffage. Elad : chauffer la nuit ou fermer les parois le jour, donc réchauffer l'air, a réduit l'oïdium dans deux essais de serre : ce n'est pas un conseil de fermer un abri. Voir « Aérer une serre », « Espacement des plants » et « Protéger de la pluie »."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Botrytis (gray mold), jardin et paysage",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISEASES/botrytis.html",
+            "grade": "B"
+          },
+          {
+            "label": "Pacific Northwest Pest Management Handbooks, Pepper: gray mold",
+            "url": "https://pnwhandbooks.org/plantdisease/host-disease/pepper-capsicum-spp-gray-mold",
+            "grade": "B"
+          },
+          {
+            "label": "Elad et al. 2007, Effect of microclimate on Leveillula taurica powdery mildew of sweet pepper, Phytopathology 97",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18943930/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Pas de chiffre pour un pot"
+      },
+      "text": {
+        "fr": "Aucun pourcentage d'humidité sûr n'est connu pour un piment en pot. Les chiffres viennent de serres et de champs."
+      },
+      "details": {
+        "text": {
+          "fr": "Les sources lues ne donnent pas de seuil d'humidité pour un piment en pot ni pour un balcon. Elles ne disent pas non plus si ces gestes suffisent. Si des taches ou une moisissure apparaissent, lis « Reconnaître une maladie » avant de traiter ; un adulte lit l'étiquette de tout produit."
+        },
+        "sources": [
+          {
+            "label": "Pacific Northwest Pest Management Handbooks, Pepper: gray mold",
+            "url": "https://pnwhandbooks.org/plantdisease/host-disease/pepper-capsicum-spp-gray-mold",
+            "grade": "B"
+          },
+          {
+            "label": "Elad et al. 2007, Effect of microclimate on Leveillula taurica powdery mildew of sweet pepper, Phytopathology 97",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18943930/",
+            "grade": "A"
+          }
+        ]
+      }
+    }
+  ]
+}
