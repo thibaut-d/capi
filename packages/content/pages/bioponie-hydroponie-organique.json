@@ -44,13 +44,13 @@
         "kind": "stepFlow",
         "items": [
           {
-            "fr": "Matière organique (digestat, compost) dans la cuve"
+            "fr": "Matière organique, comme le digestat, ce qui reste d'un biogaz, dans la cuve"
           },
           {
             "fr": "Des bactéries la transforment en nutriments"
           },
           {
-            "fr": "Le biofiltre change l'ammonium en nitrate"
+            "fr": "Un bac à bactéries, le biofiltre, change l'ammonium en nitrate"
           },
           {
             "fr": "Les racines prennent le nitrate"
@@ -59,7 +59,7 @@
       },
       "details": {
         "text": {
-          "fr": "Gartmann et coll. 2023 (A) : les systèmes bioponiques utilisent des sources de nutriments issues de déchets organiques et s'appuient sur les microbes qui libèrent les nutriments de la matière organique ; un biofiltre, dans le circuit ou à part, aide à convertir vite l'engrais riche en ammonium en formes disponibles pour la plante. Kechasov et coll. 2021 (A) : le digestat de lisier de porc était nitrifié dans un bioréacteur à lit mobile avant d'arriver aux racines. Les deux essais portent sur la laitue et la tomate, pas sur le piment."
+          "fr": "Gartmann et coll. 2023 (A) : les systèmes bioponiques utilisent des sources de nutriments issues de déchets organiques et s'appuient sur les microbes qui libèrent les nutriments de la matière organique ; un biofiltre, dans le circuit ou à part, aide à convertir vite l'engrais riche en ammonium en formes disponibles pour la plante. Kechasov et coll. 2021 (A) : le digestat de lisier de porc était nitrifié dans un bioréacteur à lit mobile avant d'arriver aux racines. Les deux essais portent sur la laitue et la tomate, pas sur le piment. Gartmann et coll. 2023 (A) : la différence clé avec l'hydroponie classique est la promotion active des microbes pour minéraliser la matière ; les fonctions écologiques (nitrification, transformation des nutriments, suppression de maladies) sont décrites comme semblables à celles d'un système sur sol, alors que l'hydroponie commerciale s'appuie sur les engrais minéraux et utilise couramment des produits qui limitent le biofilm. La comparaison au sol vivant est celle de la page, pas celle des auteurs. Voir Solution nutritive pour la voie minérale. Le compost n'a été vu qu'en substrat (essai sur poivron), pas en solution recirculée."
         },
         "sources": [
           {
@@ -76,35 +76,13 @@
       }
     },
     {
-      "id": "entre-deux",
-      "icon": "plant",
-      "title": {
-        "fr": "Entre hydro et sol vivant"
-      },
-      "text": {
-        "fr": "La bioponie est à mi-chemin entre l'hydroponie et le sol vivant. Comme dans un sol, c'est la vie microbienne qui fait le travail, mais sans terre."
-      },
-      "details": {
-        "text": {
-          "fr": "Gartmann et coll. 2023 (A) : la différence clé avec l'hydroponie classique est la promotion active des microbes pour minéraliser la matière ; les fonctions écologiques (nitrification, transformation des nutriments, suppression de maladies) sont décrites comme semblables à celles d'un système sur sol, alors que l'hydroponie commerciale s'appuie sur les engrais minéraux et utilise couramment des produits qui limitent le biofilm. La comparaison au sol vivant est celle de la page, pas celle des auteurs. Voir Solution nutritive pour la voie minérale."
-        },
-        "sources": [
-          {
-            "label": "Gartmann et coll. 2023, Bioponics, Agronomy 13(6):1436",
-            "url": "https://doi.org/10.3390/agronomy13061436",
-            "grade": "A"
-          }
-        ]
-      }
-    },
-    {
       "id": "le-biofiltre",
       "icon": "flask",
       "title": {
         "fr": "Le biofiltre fait le travail"
       },
       "text": {
-        "fr": "Un biofiltre est un bac aéré où vivent des bactéries. Il change l'ammonium en nitrate, que la plante prend mieux."
+        "fr": "Un biofiltre est un bac aéré où vivent des bactéries. Il change l'ammonium, une forme d'azote que la plante supporte mal en excès, en nitrate."
       },
       "details": {
         "text": {
@@ -126,7 +104,7 @@
         "fr": "Ce que disent les essais"
       },
       "text": {
-        "fr": "Les essais donnent de bons légumes, mais souvent moins que la solution minérale. Aucun ne porte sur un piment fort."
+        "fr": "Les essais donnent des récoltes, souvent plus faibles qu'avec la solution minérale. Aucun ne porte sur un piment fort."
       },
       "block": {
         "kind": "infoRow",
@@ -138,16 +116,19 @@
             "fr": "Tomate : fruits plus gros, mais moins nombreux et moins sucrés"
           },
           {
-            "fr": "Poivron doux avec un compost fermenté, le bokashi : 2,6 fruits par plant contre 8,4"
+            "fr": "Poivron doux, compost dans le substrat : 2,6 fruits par plant contre 8,4, mais un poids de récolte proche"
           },
           {
-            "fr": "Piment fort : aucun essai lu"
+            "fr": "Piment fort : aucun essai connu"
+          },
+          {
+            "fr": "C'est une voie d'expert, pas un premier système"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Gartmann 2023 (A, laitue) : rendement de 3,09 kg/m² en bioponie contre 4,26 en hydroponie (environ 72 %) et 2,83 en sol, soit entre les deux ; salinité en hausse avec le concentré de digestat. Kechasov 2021 (A, tomate, un seul essai, 10 plants par traitement) : 38,7 fruits par plant contre 54,4 ; fruits de 94 g contre 86 g ; récolte par plant de 3,7 kg contre 4,7, écart non significatif ; sucres de 4,1 °Brix contre 5,0 ; les auteurs jugent l'engrais organique moins faisable que le minéral. Tong 2021 (A, poivron « King Arthur », 5 plants par réplique, une saison) : bokashi mélangé au substrat, pas une solution recirculée ; 2,6 fruits par plant contre 8,4, mais poids de récolte par plant de 0,76 kg contre 1,02, non significatif ; moins de calcium, nitrate et magnésium dans l'eau de drainage ; texte et tableaux parfois contradictoires. Aucun de ces essais n'est un piment fort."
+          "fr": "Gartmann 2023 (A, laitue) : rendement de 3,09 kg/m² en bioponie contre 4,26 en hydroponie (environ 72 %) et 2,83 en sol, soit entre les deux ; salinité en hausse avec le concentré de digestat. Kechasov 2021 (A, tomate, un seul essai, 10 plants par traitement) : 38,7 fruits par plant contre 54,4 ; fruits de 94 g contre 86 g ; récolte par plant de 3,7 kg contre 4,7, écart non significatif ; sucres de 4,1 °Brix contre 5,0 ; les auteurs jugent l'engrais organique moins faisable que le minéral. Tong 2021 (A, poivron « King Arthur », 5 plants par réplique, une saison) : bokashi mélangé au substrat, pas une solution recirculée ; 2,6 fruits par plant contre 8,4, mais poids de récolte par plant de 0,76 kg contre 1,02, non significatif ; moins de calcium, nitrate et magnésium dans l'eau de drainage ; texte et tableaux parfois contradictoires. Aucun de ces essais n'est un piment fort. Le bokashi de Tong 2021 contient du fumier de poule (15 %), du son de blé, du tourteau et de la mélasse. Le seul essai de piment (doux) lu, Tong 2021 (A), emploie un compost fermenté dans un substrat et donne moins de fruits que la solution minérale ; il n'est pas une bioponie recirculée. Gartmann 2023 (A) conclut que la bioponie demande de l'engagement et de l'expérience, et que la recherche devrait améliorer la composition des engrais organiques pour les rendre aussi simples à utiliser que le minéral. « Pas un premier système » est un avis de la page, déduit de ces limites. Pour une voie plus simple, voir DWC ou Kratky ; pour la voie vivante avec poissons, voir Aquaponie."
         },
         "sources": [
           {
@@ -175,11 +156,11 @@
         "fr": "Le pH, entre bactéries et plantes"
       },
       "text": {
-        "fr": "Les bactéries aiment un pH autour de 7, la plante un peu plus bas. Dans un essai, le pH est passé de 8 à 4,5 en une semaine."
+        "fr": "Les bactéries aiment un pH autour de 7, la plante un peu plus bas. Dans un essai, le pH est tombé à 4,5 une semaine après un apport d'engrais."
       },
       "details": {
         "text": {
-          "fr": "Gartmann et coll. 2023 (A) : les bactéries nitrifiantes visent 7 à 9, la laitue 5,5 à 5,8 ; la bioponie a été tenue à 7,0 ± 0,5 et l'hydroponie à 6,5 ± 0,5. Le pH de départ était de 8 et ne baissait pas vite, à cause du biochar (alcalin et tampon) ; après un apport d'engrais le pH a chuté jusqu'à environ 4,5 en une semaine, une chute que les auteurs relient à l'activité microbienne. Les auteurs relient aussi un rendement plus faible à un pH plus haut qui gêne les micronutriments. Kechasov 2021 (A) : pH moyen de 6,3 ± 1,0 en organique, avec le plus de variation, dû à l'apport par lots d'un déchet à pH 9,7. Le pH du piment en eau est de 5,5 à 6 (Oklahoma State, B) : voir pH en hydroponie."
+          "fr": "Gartmann et coll. 2023 (A) : les bactéries nitrifiantes visent 7 à 9, la laitue 5,5 à 5,8 ; la bioponie a été tenue à 7,0 ± 0,5 et l'hydroponie à 6,5 ± 0,5. Le pH de départ était de 8, corrigé à 7,0 ± 0,5 en trois jours avec de l'acide citrique (usage propre à cet essai, déconseillé en aquaponie avec poissons où il peut tuer les bactéries du biofiltre) ; il ne baissait pas vite, à cause du biochar (alcalin et tampon) ; après un apport d'engrais le pH a chuté jusqu'à environ 4,5 en une semaine, une chute que les auteurs relient à l'activité microbienne. Les auteurs suggèrent qu'un pH plus haut pourrait gêner l'absorption des micronutriments et expliquer un rendement plus faible. Kechasov 2021 (A) : pH moyen de 6,3 ± 1,0 en organique, avec le plus de variation, dû à l'apport par lots d'un déchet à pH 9,7. Le pH du piment en eau est de 5,5 à 6 (Oklahoma State, B) : voir pH en hydroponie."
         },
         "sources": [
           {
@@ -207,7 +188,7 @@
         "fr": "Un EC-mètre ne voit pas tout"
       },
       "text": {
-        "fr": "Une solution organique contient des molécules que l'EC-mètre ne compte pas. Il faut aussi doser l'ammonium, le nitrate, le phosphate et le potassium."
+        "fr": "Un EC-mètre, qui mesure les sels de l'eau, ne voit pas tout. Il faut aussi doser l'ammonium, le nitrate, le phosphate et le potassium."
       },
       "details": {
         "text": {
@@ -241,7 +222,7 @@
             "fr": "Sels : ils montent dans la solution avec le digestat"
           },
           {
-            "fr": "Odeur : aucune source lue ne la mesure"
+            "fr": "Odeur : personne ne l'a mesurée"
           },
           {
             "fr": "Il faut un suivi continu et des apports fractionnés"
@@ -296,7 +277,7 @@
       },
       "details": {
         "text": {
-          "fr": "Prudence de la page, non issue d'un essai de bioponie : les essais lus emploient du digestat traité (autoclavé, nitrifié) ou un compost fermenté, et ne parlent pas de microbes dangereux. Gartmann 2023 (A) décrit un travail propre qui évite le contact entre feuilles et solution pour limiter les risques de contamination, et rappelle les métaux lourds possibles dans les engrais. Pour une autre pratique voisine, la FAO (B) dit d'utiliser un compost entièrement décomposé et de toujours laver les légumes. Le conseil « ne mets pas de matière crue » est une prudence de la page."
+          "fr": "Prudence de la page, non issue d'un essai de bioponie : les essais lus emploient du digestat traité (autoclavé, nitrifié) ou un compost fermenté, et ne parlent pas de microbes dangereux. Gartmann 2023 (A) décrit un travail propre qui évite le contact entre feuilles et solution pour limiter les risques de contamination, et rappelle les métaux lourds possibles dans les engrais. Pour une autre pratique voisine, la FAO (B) dit d'utiliser un compost entièrement décomposé et de toujours laver les légumes. Le conseil « ne mets pas de matière crue » est une prudence de la page. Le bokashi de l'essai sur poivron contient du fumier de poule : un exemple de matière à manipuler avec ces précautions."
         },
         "sources": [
           {
@@ -308,33 +289,6 @@
             "label": "FAO, Small-scale aquaponic food production (Fisheries and Aquaculture Technical Paper 589, 2014)",
             "url": "https://openknowledge.fao.org/handle/20.500.14283/i4021e",
             "grade": "B"
-          }
-        ]
-      }
-    },
-    {
-      "id": "pour-un-piment",
-      "icon": "pepper",
-      "title": {
-        "fr": "Et pour un piment ?"
-      },
-      "text": {
-        "fr": "Aucun essai lu ne porte sur un piment fort en bioponie. C'est une voie d'expert, pas un premier système."
-      },
-      "details": {
-        "text": {
-          "fr": "Le seul essai de piment (doux) lu, Tong 2021 (A), emploie un compost fermenté dans un substrat et donne moins de fruits que la solution minérale ; il n'est pas une bioponie recirculée. Gartmann 2023 (A) conclut que la bioponie demande de l'engagement et de l'expérience, et que la recherche devrait améliorer la composition des engrais organiques pour les rendre aussi simples à utiliser que le minéral. « Pas un premier système » est un avis de la page, déduit de ces limites. Pour une voie plus simple, voir DWC ou Kratky ; pour la voie vivante avec poissons, voir Aquaponie."
-        },
-        "sources": [
-          {
-            "label": "Tong, Whitehead et Fawole 2021, hydroponie bokashi et conventionnelle (poivron), Plants 10(7):1281",
-            "url": "https://doi.org/10.3390/plants10071281",
-            "grade": "A"
-          },
-          {
-            "label": "Gartmann et coll. 2023, Bioponics, Agronomy 13(6):1436",
-            "url": "https://doi.org/10.3390/agronomy13061436",
-            "grade": "A"
           }
         ]
       }
