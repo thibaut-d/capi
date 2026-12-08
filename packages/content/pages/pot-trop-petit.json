@@ -1,0 +1,237 @@
+{
+  "id": "pot-trop-petit",
+  "domain": "05-contenants-et-rempotage",
+  "title": {
+    "fr": "Pot trop petit"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras repérer un piment à l'étroit, ne pas le confondre avec autre chose, et savoir quoi faire."
+  },
+  "brief": {
+    "fr": "Complète « Quand rempoter ? » et « Racines à l'étroit » sans les répéter : ce que coûte un pot trop petit, ce qui y ressemble, quoi faire, la saison. Aucune source lue ne donne la saison d'un piment adulte : le dire. Sources : sources/guide/05-contenants-et-rempotage/sources.md, section du lot Contenants (2026-12-08)."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "le-pot-freine",
+      "icon": "pot",
+      "figure": {
+        "value": "23",
+        "unit": "%",
+        "label": {
+          "fr": "de récolte en moins (en poids), dans un essai de piments aux racines à l'étroit"
+        }
+      },
+      "title": {
+        "fr": "Un pot trop petit freine"
+      },
+      "text": {
+        "fr": "Dans un essai sans terre, des piments aux racines très serrées ont poussé moins et donné environ 23 % de récolte en moins. C'est un seul essai : pas une règle."
+      },
+      "details": {
+        "text": {
+          "fr": "Zakaria et al. (2020) : piment Capsicum annuum en colonnes de 2 392 cm³ (racines à l'étroit) ou de 9 570 cm³ (témoin), culture hors sol, 112 jours. La croissance, la photosynthèse et le rendement par plant baissent d'environ 23 % ; le nombre de fruits baisse de 17 %. Deux volumes seulement, sans terre, en goutte-à-goutte : on n'en tire pas de seuil. Le chiffre et ses limites sont aussi dans « Quel volume de pot ? »."
+        },
+        "sources": [
+          {
+            "label": "Zakaria et al. 2020, Effect of root restriction on the growth, photosynthesis rate, and source and sink relationship of chilli grown in soilless culture (BioMed Research International)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7008264/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-trois-signes",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Trois signes à repérer"
+      },
+      "text": {
+        "fr": "Des racines qui sortent par les trous, un terreau qui sèche très vite, une croissance arrêtée malgré l'engrais. Un seul signe ne prouve rien : regarde les racines."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Racines visibles sous le pot."
+          },
+          {
+            "fr": "Terreau sec très vite, même par temps frais."
+          },
+          {
+            "fr": "Plant qui ne grandit plus, même nourri."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State, à propos des plantes d'intérieur : terreau qui sèche très vite même par temps frais, racines par les trous, croissance arrêtée ou ralentie malgré un engrais régulier ; pour confirmer, sortir la plante et regarder les racines. L'université du Nebraska : une grande plante dans un pot trop petit sèche vite. Aucune source lue ne classe ces signes par fréquence ni ne les chiffre pour le piment. Le détail est dans « Quand rempoter ? »."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Repotting houseplants",
+            "url": "https://extension.psu.edu/repotting-houseplants",
+            "grade": "B"
+          },
+          {
+            "label": "University of Nebraska-Lincoln Extension in Lancaster County, Choosing containers for houseplants",
+            "url": "https://lancaster.unl.edu/choosing-container-houseplants/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seche-en-quelques-heures",
+      "icon": "droplet",
+      "title": {
+        "fr": "Il sèche encore et encore"
+      },
+      "text": {
+        "fr": "Si tu dois arroser très souvent, et que le terreau est déjà sec peu après, le pot est peut-être trop petit. Chaud, vent et grand plant sèchent aussi un pot."
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State : un terreau qui sèche très vite, même par temps frais, est un signe de plante à l'étroit. Nebraska : une grande plante dans un pot trop petit sèche vite. RHS, pour le piment : en conteneur, il peut sécher très vite en été, d'où un arrosage chaque jour par temps chaud et sec. Aucune source lue ne donne un nombre d'heures : « en quelques heures » n'est pas chiffré ici. Le test du poids du pot et le test du doigt aident à suivre le séchage."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Repotting houseplants",
+            "url": "https://extension.psu.edu/repotting-houseplants",
+            "grade": "B"
+          },
+          {
+            "label": "University of Nebraska-Lincoln Extension in Lancaster County, Choosing containers for houseplants",
+            "url": "https://lancaster.unl.edu/choosing-container-houseplants/",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ca-y-ressemble",
+      "icon": "search",
+      "title": {
+        "fr": "Ce qui y ressemble"
+      },
+      "text": {
+        "fr": "Un plant mou ou lent n'est pas toujours à l'étroit : trop d'eau, pot brûlant ou autre cause donnent les mêmes signes. Regarde d'abord le terreau et les racines."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Terreau trempé : voir « Terreau qui reste mouillé »."
+          },
+          {
+            "fr": "Pot brûlant au soleil : voir « Le pot qui chauffe au soleil »."
+          },
+          {
+            "fr": "Plant qui ne grandit plus : voir « Plant qui ne grandit plus »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Nebraska : des racines qui restent dans une terre détrempée pourrissent, et la plante flétrit comme si elle avait soif, alors que plus d'eau est ce dont elle a le moins besoin. Penn State range la croissance arrêtée parmi les signes à vérifier en regardant les racines : d'autres causes existent. Les pages Plant Doctor et « Le pot qui chauffe au soleil » traitent ces causes. Sources sur des plantes d'intérieur ; aucune ne dit laquelle des causes est la plus fréquente chez un piment."
+        },
+        "sources": [
+          {
+            "label": "University of Nebraska-Lincoln Extension in Lancaster County, Choosing containers for houseplants",
+            "url": "https://lancaster.unl.edu/choosing-container-houseplants/",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Repotting houseplants",
+            "url": "https://extension.psu.edu/repotting-houseplants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "que-faire",
+      "icon": "check",
+      "title": {
+        "fr": "Que faire ?"
+      },
+      "text": {
+        "fr": "Sors la motte et regarde les racines. Si elles tournent autour ou remplissent le bas, passe à un pot un peu plus grand, pas à un énorme."
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State : sortir la plante ; si les racines tournent autour de la motte ou sont si denses qu'on voit à peine du terreau dans le tiers du bas, rempoter dans un pot légèrement plus grand. Nebraska : un petit plant dans un pot trop grand garde la terre saturée. Le geste est dans « Rempoter sans stresser la plante », la taille dans « Quel volume de pot ? », la reprise dans « Choc après un rempotage »."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Repotting houseplants",
+            "url": "https://extension.psu.edu/repotting-houseplants",
+            "grade": "B"
+          },
+          {
+            "label": "University of Nebraska-Lincoln Extension in Lancaster County, Choosing containers for houseplants",
+            "url": "https://lancaster.unl.edu/choosing-container-houseplants/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "et-la-saison",
+      "icon": "calendar",
+      "title": {
+        "fr": "Et selon la saison ?"
+      },
+      "text": {
+        "fr": "Pour un jeune plant, suis les racines visibles. Pour un grand piment en fleurs ou en fruits, aucune source lue ne dit quand rempoter : demande un avis à une pépinière."
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State conseille de rempoter les plantes d'intérieur à la reprise de croissance de saison, quand les racines gagnent vite le terreau neuf. L'université de Géorgie (arbustes et vivaces, pas des légumes) dit de même qu'une bonne période est le printemps. La RHS indique le moment d'un jeune piment par les racines visibles aux trous. Aucune source lue ne traite d'un piment adulte en fleurs ou en fruits : la page ne donne ni feu vert ni interdiction. « Demande un avis à une pépinière » dit à qui s'adresser, par prudence."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Repotting houseplants",
+            "url": "https://extension.psu.edu/repotting-houseplants",
+            "grade": "B"
+          },
+          {
+            "label": "University of Georgia Extension, Repotting basics (Circular 1240)",
+            "url": "https://fieldreport.caes.uga.edu/publications/C1240/repotting-basics",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ],
+  "related": [
+    "quand-rempoter",
+    "racines-a-l-etroit",
+    "quel-volume-de-pot",
+    "rempoter-sans-stresser-la-plante",
+    "choc-apres-rempotage",
+    "plant-qui-ne-grandit-plus",
+    "terreau-qui-reste-mouille",
+    "le-pot-qui-chauffe-au-soleil",
+    "le-test-du-poids-du-pot",
+    "rempotage"
+  ],
+  "tags": [
+    "rempotage",
+    "pot"
+  ]
+}

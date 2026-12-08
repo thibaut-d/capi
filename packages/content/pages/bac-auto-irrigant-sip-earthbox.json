@@ -1,0 +1,220 @@
+{
+  "id": "bac-auto-irrigant-sip-earthbox",
+  "domain": "05-contenants-et-rempotage",
+  "title": {
+    "fr": "Bac auto-irrigant (SIP, EarthBox)"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras comment fonctionne un bac à réserve d'eau, ce qu'il apporte au piment et ses limites."
+  },
+  "brief": {
+    "fr": "SIP = sub-irrigated planter. Sources lues : Mississippi State Extension, Wikipédia, Illinois Extension, Mashal et al. 2020 (piment en serre). La page de l'éditeur EarthBox a refusé la lecture (403) : le produit n'est pas décrit d'après elle. Sources : sources/guide/05-contenants-et-rempotage/sources.md, section du lot Contenants (2026-12-08)."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "le-principe",
+      "icon": "container",
+      "title": {
+        "fr": "Une réserve d'eau sous la terre"
+      },
+      "text": {
+        "fr": "Dans un bac auto-irrigant, l'eau attend au fond et remonte vers les racines toute seule, comme dans une éponge. On dit par capillarité."
+      },
+      "details": {
+        "text": {
+          "fr": "Mississippi State Extension : un bac sub-irrigué a un puits au fond pour l'eau ; l'humidité monte dans la zone des racines par capillarité, comme une éponge posée dans un fond d'eau. Illinois Extension : un petit panier de terre trempe dans le réservoir et sert de mèche pour le reste de la terre, un trou de trop-plein empêchant le réservoir de trop se remplir. Wikipédia (article court) : l'eau est apportée par le bas et monte dans le substrat par capillarité. Aucune de ces sources ne décrit un modèle de marque en détail ; la page de l'éditeur EarthBox n'a pas pu être lue (403) et n'est pas citée."
+        },
+        "sources": [
+          {
+            "label": "Mississippi State University Extension, Subirrigated containers for the Mississippi gardener",
+            "url": "https://extension.msstate.edu/publications/subirrigated-containers-for-the-mississippi-gardener",
+            "grade": "B"
+          },
+          {
+            "label": "University of Illinois Extension, Self-watering containers (2015)",
+            "url": "https://extension.illinois.edu/blogs/hort-home-landscape/2015-06-22-self-watering-containers",
+            "grade": "B"
+          },
+          {
+            "label": "Wikipédia, Sub-irrigated planter",
+            "url": "https://en.wikipedia.org/wiki/Sub-irrigated_planter",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "moins-d-arrosage",
+      "icon": "droplet",
+      "title": {
+        "fr": "Moins d'arrosages, mais pas aucun"
+      },
+      "text": {
+        "fr": "Tu remplis la réserve au lieu d'arroser le terreau, et le trop-plein l'empêche de déborder. Elle doit rester pleine : sans eau, l'eau ne monte plus."
+      },
+      "details": {
+        "text": {
+          "fr": "Mississippi State : il faut remplir le réservoir chaque jour pour garder un flux d'eau constant, car la capillarité s'arrête quand il est vide ; un mécanisme de trop-plein, comme celui d'un évier, empêche l'excès d'eau ; un couvercle percé réduit l'eau perdue à celle que la plante transpire. Illinois : pratique pour qui préfère arroser peu souvent. La fiche du Mississippi ne parle pas du piment ni de la taille du bac pour les grandes plantes. Aucune source lue ne dit à quelle fréquence remplir un bac de piment : suis le niveau d'eau."
+        },
+        "sources": [
+          {
+            "label": "Mississippi State University Extension, Subirrigated containers for the Mississippi gardener",
+            "url": "https://extension.msstate.edu/publications/subirrigated-containers-for-the-mississippi-gardener",
+            "grade": "B"
+          },
+          {
+            "label": "University of Illinois Extension, Self-watering containers (2015)",
+            "url": "https://extension.illinois.edu/blogs/hort-home-landscape/2015-06-22-self-watering-containers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-que-disent-les-essais",
+      "icon": "science",
+      "figure": {
+        "value": "24",
+        "unit": "%",
+        "label": {
+          "fr": "d'eau en moins en moyenne, pour des piments en pots auto-irrigants, dans un essai en serre"
+        }
+      },
+      "title": {
+        "fr": "Ce que montre un essai"
+      },
+      "text": {
+        "fr": "En serre, des piments en pots auto-irrigants ont bu environ 24 % d'eau en moins et donné plus de récolte qu'arrosés par le dessus. C'est un seul essai."
+      },
+      "details": {
+        "text": {
+          "fr": "Mashal et al. (2020, Sustainability) : piment Capsicum annuum, une saison (de l'été), serre en tunnel de l'université d'Almería (Espagne), pots de 30 cm de diamètre et 30 cm de haut (21,2 L) en mélange coco-perlite 3:1 sur une réserve de gravier ; comparaison de pots auto-irrigants et d'un arrosage de surface, avec deux profondeurs de substrat (25 et 15 cm) et deux salinités d'eau. Réduction d'eau de 19 à 28 % selon les traitements (24 % en moyenne) ; rendement frais par plant plus élevé en pots auto-irrigants (par exemple 57,5 contre 41,2 g à 25 cm de substrat), plantes plus hautes, racines plus lourdes. Le substrat de 25 cm donne plus de récolte que celui de 15 cm. Une seule saison, une serre, trois répétitions : les auteurs demandent d'autres essais. Rien n'est mesuré sur un balcon ni dans un bac à terreau du commerce."
+        },
+        "sources": [
+          {
+            "label": "Mashal et al. 2020, Growth, yield, and water productivity responses of pepper to sub-irrigated planter systems in a greenhouse (Sustainability 12:1100)",
+            "url": "https://mdpi.com/2071-1050/12/3/1100",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-sels",
+      "icon": "flask",
+      "title": {
+        "fr": "Les sels s'accumulent"
+      },
+      "text": {
+        "fr": "L'eau ne traverse pas la terre pour ressortir, donc les sels de l'eau et de l'engrais restent dans le bac. Il faut parfois les rincer."
+      },
+      "details": {
+        "text": {
+          "fr": "Wikipédia : dans un système fermé, les sels solubles ne sont pas rincés vers le bas et s'accumulent avec le temps. Mashal et al. (piment) : malgré une eau modérément salée, la salinité des deux couches du haut dépassait la tolérance du piment dans le substrat de 25 cm, d'où un lessivage léger en cours de saison ; avec le substrat de 15 cm elle est restée proche de la limite. Aucune source lue ne donne la méthode ni la fréquence du rinçage dans un bac domestique : voir « Accumulation de sels » pour les signes. Un adulte s'en charge."
+        },
+        "sources": [
+          {
+            "label": "Wikipédia, Sub-irrigated planter",
+            "url": "https://en.wikipedia.org/wiki/Sub-irrigated_planter",
+            "grade": "C"
+          },
+          {
+            "label": "Mashal et al. 2020, Growth, yield, and water productivity responses of pepper to sub-irrigated planter systems in a greenhouse (Sustainability 12:1100)",
+            "url": "https://mdpi.com/2071-1050/12/3/1100",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-engrais",
+      "icon": "package",
+      "title": {
+        "fr": "L'engrais en bande dessus"
+      },
+      "text": {
+        "fr": "Un guide d'extension conseille un engrais granulé posé en bande sur le terreau, pas d'engrais soluble dans l'eau du réservoir. Un adulte le dose avec l'étiquette."
+      },
+      "details": {
+        "text": {
+          "fr": "Mississippi State : engrais granulé en bande étroite sur le substrat, l'eau amenant les éléments lentement ; ne jamais le mélanger au substrat (libération trop rapide, racines blessées) ; ne pas mettre d'engrais soluble dans le réservoir, qui augmente les sels solubles et peut brûler les racines (une exception est donnée pour du nitrate de calcium sur les plantes très gourmandes comme la tomate). La fiche donne des doses, non reprises ici : l'étiquette du produit fait foi. Elle ne parle pas du piment ; aucune source lue ne dit si ce régime convient au piment."
+        },
+        "sources": [
+          {
+            "label": "Mississippi State University Extension, Subirrigated containers for the Mississippi gardener",
+            "url": "https://extension.msstate.edu/publications/subirrigated-containers-for-the-mississippi-gardener",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-melange",
+      "icon": "cube",
+      "title": {
+        "fr": "Un mélange sans terre de jardin"
+      },
+      "text": {
+        "fr": "Ces bacs demandent un terreau léger à base de tourbe ou de coco, pas de la terre de jardin. La terre lourde ne laisserait pas l'eau monter comme il faut."
+      },
+      "details": {
+        "text": {
+          "fr": "Mississippi State : utiliser un mélange sans terre à base de tourbe ; terre du jardin et produits amendants « absolument inappropriés » dans ces bacs ; de la chaux ajoutée avant plantation parce que la tourbe est acide. Mashal et al. : mélange coco-perlite 3:1. La raison physique (« la terre lourde ne laisserait pas l'eau monter ») est notre lecture, sans mesure dans ces sources. Aucune source lue ne compare des mélanges pour le piment dans un bac auto-irrigant."
+        },
+        "sources": [
+          {
+            "label": "Mississippi State University Extension, Subirrigated containers for the Mississippi gardener",
+            "url": "https://extension.msstate.edu/publications/subirrigated-containers-for-the-mississippi-gardener",
+            "grade": "B"
+          },
+          {
+            "label": "Mashal et al. 2020, Growth, yield, and water productivity responses of pepper to sub-irrigated planter systems in a greenhouse (Sustainability 12:1100)",
+            "url": "https://mdpi.com/2071-1050/12/3/1100",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-eau-du-reservoir",
+      "icon": "shield",
+      "title": {
+        "fr": "Surveille l'eau du réservoir"
+      },
+      "text": {
+        "fr": "Dans les pépinières, l'eau réutilisée peut porter des maladies des racines. Par prudence, si un plant va mal, vide et rince le réservoir."
+      },
+      "details": {
+        "text": {
+          "fr": "Pacific Northwest Plant Disease Management Handbook, écrit pour des pépinières et serres qui réutilisent leur eau : l'eau d'irrigation peut devenir un moyen efficace de livrer Pythium et Phytophthora, et l'eau recyclée doit être supposée contaminée. Un bac domestique a son propre réservoir, sans eau partagée : l'application est notre lecture, par prudence, non testée sur un piment. Vider et rincer le réservoir est un geste de bon sens, sans source lue. Les maladies de racines sont dans « Racines asphyxiées » et « Hygiène du matériel »."
+        },
+        "sources": [
+          {
+            "label": "Pacific Northwest Plant Disease Management Handbook, Treating irrigation water to eliminate water molds",
+            "url": "https://pnwhandbooks.org/plantdisease/pesticide-articles/treating-irrigation-water-eliminate-water-molds",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ],
+  "related": [
+    "combien-arroser",
+    "cultiver-en-pot-exterieur",
+    "choisir-son-terreau",
+    "fertiliser-en-terreau",
+    "accumulation-de-sels",
+    "racines-asphyxiees",
+    "hygiene-du-materiel",
+    "drainage-et-eau-stagnante",
+    "quel-volume-de-pot"
+  ],
+  "tags": [
+    "pot",
+    "arrosage"
+  ]
+}

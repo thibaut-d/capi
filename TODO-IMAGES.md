@@ -2834,3 +2834,21 @@ Trois pages reprennent une photo libre déjà au manifeste (toile de tétranyque
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Un essuie-tout humide déroulé sur une table, avec dix graines de piment pâles et plates, bien espacées, dont trois ont une petite racine blanche sortie. À côté, un sachet refermable transparent. Fond neutre calme. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
+
+## Lot Contenants et rempotage du 2026-12-08
+
+### guide/bac-auto-irrigant-sip-earthbox/bac-en-coupe.webp
+- Statut : todo
+- Écran : bac-auto-irrigant-sip-earthbox / le-principe (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Un bac auto-irrigant en plastique, ouvert sur le côté pour montrer l'intérieur : un réservoir d'eau au fond, un panier de terreau qui y trempe comme une mèche, le terreau au-dessus avec un jeune plant de piment, un trou de trop-plein sur le côté. Fond neutre calme. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
+
+### guide/le-premier-rempotage/motte-sur-la-cuillere.webp
+- Statut : todo
+- Écran : le-premier-rempotage / les-gestes (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Un jeune plant de piment avec ses premières vraies feuilles, sa motte de racines blanches posée sur une cuillère à côté de son godet, et un petit pot neuf rempli de terreau humide. Fond neutre calme. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
