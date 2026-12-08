@@ -24,7 +24,9 @@
     "azote",
     "manque-d-engrais-la-plante-palit-etape-par-etape",
     "exces-d-engrais",
-    "fertiliser-en-croissance"
+    "fertiliser-en-croissance",
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "produits-de-culture-et-securite"
   ],
   "tags": [
     "engrais",
@@ -40,7 +42,7 @@
         "fr": "Ton terreau est-il déjà nourri ?"
       },
       "text": {
-        "fr": "Un sac de terreau neuf peut déjà contenir de l'engrais, ou presque pas. Lis le sac avant de donner quoi que ce soit."
+        "fr": "Un sac de terreau neuf peut déjà contenir de l'engrais, ou presque pas. Lis le sac : « Fertiliser en terreau » détaille chaque cas."
       },
       "details": {
         "text": {
@@ -59,14 +61,14 @@
       "id": "sac-charge",
       "icon": "check",
       "title": {
-        "fr": "Sac chargé : laisse-le faire"
+        "fr": "Sac chargé : attends, mais surveille"
       },
       "text": {
-        "fr": "Si le sac dit qu'il nourrit pendant des mois, n'ajoute rien au début. Regarde ton plant, et pas seulement le calendrier."
+        "fr": "Un sac chargé peut nourrir un moment, mais l'arrosage l'emporte. Compte deux à six semaines après le rempotage, puis regarde ton plant."
       },
       "details": {
         "text": {
-          "fr": "Pas d'engrais en plus sur un terreau déjà chargé est une prudence de la page, reprise de « Fertiliser en terreau », qui explique aussi le risque de sels en double. UMN Extension (plantes en conteneur) : même avec un engrais à libération lente dans le terreau, l'arrosage répété finit par entraîner les nutriments ; elle conseille de commencer des apports réguliers de deux à six semaines après la mise en pot, selon le type de terreau, l'arrosage et la vitesse de croissance. La fourchette est large et la fiche ne parle pas du piment en particulier. Elle ajoute que les grandes plantes à croissance rapide peuvent demander plus qu'un engrais lent ne donne."
+          "fr": "UNH Extension : les sacs de terreau à engrais à libération lente annoncent par exemple « nourrit jusqu'à 6 mois » : c'est ce que dit le fabricant, la fiche ne mesure rien sur un piment. UMN Extension (plantes en conteneur) : même avec un engrais lent dans le terreau, l'arrosage répété finit par entraîner les nutriments ; elle conseille de commencer des apports réguliers de deux à six semaines après la mise en pot, selon le type de terreau, l'arrosage et la vitesse de croissance. La fourchette est large et la fiche ne parle pas du piment en particulier. Elle ajoute que les grandes plantes à croissance rapide peuvent demander plus qu'un engrais lent ne donne. Ne pas ajouter d'engrais en double sur un terreau chargé est une prudence de la page, reprise de « Fertiliser en terreau », qui explique le risque de sels."
         },
         "sources": [
           {
@@ -86,20 +88,28 @@
       "id": "sac-pauvre",
       "icon": "flask",
       "title": {
-        "fr": "Terreau pauvre : engrais plus tôt"
+        "fr": "Semis : un quart de dose"
       },
       "text": {
-        "fr": "Avec un terreau sans engrais, la plante n'a que ce que tu lui donnes. Quand ton plant a ses vraies feuilles, un adulte peut commencer par un engrais très dilué."
+        "fr": "Un terreau de semis sans vraie terre ne contient pas toujours d'engrais. Après plusieurs paires de vraies feuilles, un adulte peut donner un quart de la dose de l'étiquette."
       },
       "details": {
         "text": {
-          "fr": "UMN Extension (semis en intérieur) : les plantules vivent d'abord sur les nutriments de la graine et n'ont pas besoin d'engrais avant plusieurs paires de vraies feuilles ; dans un mélange sans terre, elles profitent d'un engrais général soluble faible, à un quart de force, une fois par semaine. La fiche est générale sur les plantules, pas un essai sur le piment, et ne chiffre pas le « quart de force ». La dose en grammes n'est pas donnée ici : elle suit l'étiquette, comme dans « Nourrir une plantule »."
+          "fr": "UMN Extension (semis en intérieur) : les plantules vivent d'abord sur les nutriments de la graine et n'ont pas besoin d'engrais avant plusieurs paires de vraies feuilles ; dans un mélange sans terre, elles profitent d'un engrais général soluble faible, à un quart de force, une fois par semaine. La fiche est générale sur les plantules, pas un essai sur le piment, et ne chiffre pas le « quart de force » : « un quart de la dose de l'étiquette » en est une lecture prudente. La fiche parle d'un mélange sans terre ; un terreau sans engrais est un autre cas, déduit de « Fertiliser en terreau » (la plante n'a alors que ce qu'on lui donne). Aucune dose en grammes : elle suit l'étiquette, comme dans « Nourrir une plantule » et « Quand commencer l'engrais ? », qui détaillent ce cas."
         },
         "sources": [
           {
             "label": "UMN Extension, Starting seeds indoors",
             "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
             "grade": "B"
+          }
+        ]
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pour un jeune plant, voir « Quand commencer l'engrais ? » et « Nourrir une plantule »."
           }
         ]
       }
@@ -189,7 +199,7 @@
       },
       "details": {
         "text": {
-          "fr": "NMSU, guide H-240 (piments chile au jardin, plein champ) : phosphore apporté avant la plantation, une application légère d'azote avant plantation, puis un complément d'azote une semaine après le début de la floraison, la dose étant fondée sur une analyse de sol. Ces doses sont en livres pour 100 pieds carrés et en onces pour 10 pieds de rang : elles ne se transposent pas à un pot, et la page n'en reprend aucune. Le même guide demande de ne pas trop stimuler la plante avec l'azote. La suite du calendrier est dans « Fertiliser en croissance », « en floraison » et « en fructification »."
+          "fr": "NMSU, guide H-240 (piments chile dans les jardins du Nouveau-Mexique, pour le jardinier amateur) : phosphore apporté avant la plantation, une application légère d'azote avant plantation, puis un complément d'azote une semaine après le début de la floraison, la dose étant fondée sur une analyse de sol. Ces doses sont en livres pour 100 pieds carrés et en onces pour 10 pieds de rang : elles ne se transposent pas à un pot, et la page n'en reprend aucune. Le même guide demande de ne pas trop stimuler la plante avec l'azote. La suite du calendrier est dans « Fertiliser en croissance », « en floraison » et « en fructification »."
         },
         "sources": [
           {
@@ -213,24 +223,27 @@
         "kind": "doDont",
         "do": [
           {
-            "fr": "Un adulte lit l'étiquette et mesure la dose."
+            "fr": "Un adulte lit l'étiquette et mesure la dose. Range l'engrais fermé, hors de portée des enfants et des animaux."
           },
           {
-            "fr": "Range l'engrais fermé, hors de portée des enfants et des animaux."
+            "fr": "Par prudence, mets des gants pour un concentré, et lave-toi les mains après."
           },
           {
-            "fr": "Par prudence, mets des gants pour un produit concentré."
+            "fr": "Rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil."
+          },
+          {
+            "fr": "Pour l'œil : voir « Que faire en cas de contact avec les yeux ? »."
           }
         ],
         "dont": [
           {
-            "fr": "Ne dépasse jamais la dose de l'étiquette."
+            "fr": "Ne donne pas l'engrais plus souvent ni plus fort que l'étiquette."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "UMN Extension : suivre l'étiquette pour ne pas trop fertiliser, ce qui abîme les plantes. UNH : l'étiquette d'un engrais pour pots doit donner des doses pour la culture en conteneur, et un engrais de jardin en granulés, comme un 10-10-10, ne convient pas à un pot. Ranger l'engrais hors de portée, le faire doser par un adulte et porter des gants pour un concentré sont des prudences de la page (voir « Lire une étiquette d'engrais » pour le détail, dont les gestes en cas de contact)."
+          "fr": "UMN Extension : suivre l'étiquette pour ne pas trop fertiliser, ce qui abîme les plantes. UNH : l'étiquette d'un engrais pour pots doit donner des doses pour la culture en conteneur, et un engrais de jardin en granulés, comme un 10-10-10, ne convient pas à un pot. Ranger l'engrais hors de portée, le faire doser par un adulte et porter des gants pour un concentré sont des prudences de la page (voir « Lire une étiquette d'engrais » pour le détail, dont les gestes en cas de contact). Poison Control (B, page sur les produits de pelouse, dont les engrais) : un engrais peut irriter les yeux, le nez et la bouche et donner mal au ventre s'il est avalé ; certains produits vendus avec de l'engrais contiennent aussi un désherbant ou un insecticide ; si la peau ou les yeux sont touchés, rincer à l'eau courante pendant 15 à 20 minutes, puis appeler un centre antipoison. La formule du geste est celle de « Produits de culture et sécurité » et de « Que faire en cas de contact avec les yeux ? ». Se laver les mains après est une prudence de la page."
         },
         "sources": [
           {
@@ -241,6 +254,11 @@
           {
             "label": "University of New Hampshire Extension, Using fertilizers and potting soil to grow plants",
             "url": "https://extension.unh.edu/resource/using-fertilizers-potting-soil-grow-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Poison Control (National Capital Poison Center), Lawn chemicals",
+            "url": "https://www.poison.org/articles/lawn-chemicals",
             "grade": "B"
           }
         ]

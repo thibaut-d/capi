@@ -28,7 +28,9 @@
     "ec-trop-basse",
     "comprendre-l-ec",
     "accumulation-de-sels",
-    "lire-une-etiquette-d-engrais"
+    "lire-une-etiquette-d-engrais",
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "produits-de-culture-et-securite"
   ],
   "tags": [
     "engrais",
@@ -42,14 +44,14 @@
       "id": "potassium",
       "icon": "fruit",
       "title": {
-        "fr": "Potassium : les essais divergent"
+        "fr": "Potassium : deux essais, deux mesures"
       },
       "text": {
-        "fr": "En hydroponie, plus de potassium a donné des fruits plus fermes et plus sucrés. En coco, la même plage n'a rien changé au rendement."
+        "fr": "Dans un essai sans terre, plus de potassium a donné des fruits plus fermes et plus sucrés. Dans un essai en fibre de coco, il n'a rien changé au rendement."
       },
       "details": {
         "text": {
-          "fr": "Botella et al. 2017 (A, piment, hydroponie en serre contrôlée, solutions de Hoagland modifiées) : rendement maximal à 7 mM de potassium dans la solution ; un apport plus élevé améliorait fermeté, sucres solubles et vitamine C des fruits sans baisser le rendement. Wamser et al. 2017 (A, poivron en coco, serre, Brésil, sans écoulement) : de 3 à 9 mmol/L de potassium, aucun effet sur la production ni sur la pourriture apicale. Les deux essais ne se recoupent pas : substrat, climat et mesures diffèrent. La page ne choisit pas, et ne donne aucun chiffre de pot. Elle ne reprend pas l'idée du brouillon d'un potassium « prioritaire » à ce stade : aucune source lue ne la prouve. Le rôle du potassium est dans « Potassium »."
+          "fr": "Botella et al. 2017 (A, piment, culture dans l'eau sans terre en serre contrôlée, solutions de Hoagland modifiées) : rendement maximal à 7 mM de potassium dans la solution ; un apport plus élevé améliorait fermeté, sucres solubles et vitamine C des fruits sans baisser le rendement. Seul le résumé a été lu : la plage de potassium testée, l'espèce de piment et la variété ne sont pas connues. Wamser et al. 2017 (A, poivron en coco, serre, Brésil, sans écoulement) : de 3 à 9 mmol/L de potassium, aucun effet sur la production ni sur la pourriture apicale ; les auteurs avancent un potassium déjà élevé dans le substrat. Les deux essais ne mesurent pas la même chose (qualité des fruits d'un côté, rendement et pourriture apicale de l'autre) et ne se recoupent pas : substrat, climat et mesures diffèrent. La page ne choisit pas, et ne donne aucun chiffre de pot. Elle ne reprend pas l'idée du brouillon d'un potassium « prioritaire » à ce stade : aucune source lue ne la prouve. Le rôle du potassium est dans « Potassium »."
         },
         "sources": [
           {
@@ -72,19 +74,12 @@
         "fr": "Le potassium ne fait pas tout"
       },
       "text": {
-        "fr": "Un engrais très riche en potassium n'est pas sans risque : l'excès d'un élément peut en gêner un autre. Lis l'étiquette avant d'ajouter un produit."
+        "fr": "Dans les guides de jardin, trop de potassium peut gêner le magnésium. Lis l'étiquette avant d'ajouter un produit."
       },
       "details": {
         "text": {
-          "fr": "Que l'excès de potassium gêne l'entrée du magnésium et peut ajouter des sels vient des pages « Potassium » et « Excès de potassium, de magnésium, de calcium, de phosphore », qui donnent leurs sources ; cette page ne les rouvre pas. Botella et al. 2017 (A) ne teste que des solutions sans terre, et le rendement n'y baissait pas avec plus de potassium. Lire l'étiquette avant d'ajouter un produit à part est une prudence de la page, comme dans « Fertiliser en coco »."
-        },
-        "sources": [
-          {
-            "label": "Botella et al. 2017, Potassium fertilization enhances pepper fruit quality, J. Plant Nutr. 40(2):145-155",
-            "url": "https://doi.org/10.1080/01904167.2016.1201501",
-            "grade": "A"
-          }
-        ]
+          "fr": "Que l'excès de potassium gêne l'entrée du magnésium et peut ajouter des sels vient des pages « Potassium » et « Excès de potassium, de magnésium, de calcium, de phosphore », qui donnent leurs sources (guides de jardin et de tomate, pas le piment en pot) ; cette page ne les rouvre pas et n'en cite donc aucune ici. Botella et al. 2017 (A, résumé lu) ne contredit pas ce point : il ne teste que des solutions sans terre, et le rendement n'y baissait pas avec plus de potassium. Lire l'étiquette avant d'ajouter un produit à part est une prudence de la page, comme dans « Fertiliser en coco »."
+        }
       }
     },
     {
@@ -94,7 +89,7 @@
         "fr": "Fruit noir : l'eau d'abord"
       },
       "text": {
-        "fr": "Un fruit noir au bout manque de calcium dans sa chair. Le plus souvent, c'est l'eau qui manque ou varie, pas la terre qui est pauvre."
+        "fr": "Un fruit noir au bout manque de calcium dans sa chair. Au jardin, on le relie d'abord à l'eau irrégulière, pas à une terre pauvre."
       },
       "block": {
         "kind": "stepFlow",
@@ -109,13 +104,13 @@
             "fr": "Rince le terreau si une croûte blanche apparaît."
           },
           {
-            "fr": "Fais tester le terreau avant de verser du calcium."
+            "fr": "Fais tester le terreau avant de verser du calcium : un spray sur les feuilles ne suffit pas."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "UF/IFAS (SL 284, poivron, Floride) : la pourriture apicale vient d'un manque de calcium dans les jeunes fruits qui grossissent vite ; les sols cultivés en contiennent en général assez, et d'autres facteurs sont en cause. Le calcium monte avec l'eau qui s'évapore par les feuilles, et les feuilles en reçoivent plus que les fruits. La lutte commence par l'irrigation et l'azote ; viser une humidité du sol uniforme de jour comme de nuit, car la pression des racines aide le calcium à monter. Les fruits les plus précoces sont les plus touchés. La liste de quatre gestes suit cette fiche, sans classement par fréquence. Tout est détaillé dans « Fruit noir au bout » ; la fiche ne parle pas d'un pot."
+          "fr": "UF/IFAS (SL 284, poivron, Floride) : la pourriture apicale vient d'un manque de calcium dans les jeunes fruits qui grossissent vite ; les sols cultivés en contiennent en général assez, et d'autres facteurs sont en cause. Le calcium monte avec l'eau qui s'évapore par les feuilles, et les feuilles en reçoivent plus que les fruits. La lutte commence par l'irrigation et l'azote ; viser une humidité du sol uniforme de jour comme de nuit, car la pression des racines aide le calcium à monter. Les fruits les plus précoces sont les plus touchés. UF/IFAS dit aussi qu'un test de sol confirme un calcium insuffisant (test de sol de champ, Mehlich-1) et que les engrais de calcium sur les feuilles ne corrigent ni ne préviennent en général la pourriture apicale, car le calcium ne redescend pas des feuilles vers les fruits. Aucune source lue ne dit où faire tester un terreau de pot : « fais tester le terreau » est une prudence de la page, reprise de « Fruit noir au bout », qui détaille tout cela, dont la position de Clemson et de l'Université du Maryland sur les sprays. La liste de quatre gestes suit cette fiche, sans classement par fréquence."
         },
         "sources": [
           {
@@ -133,7 +128,7 @@
         "fr": "Moins d'azote pour les fruits"
       },
       "text": {
-        "fr": "Trop d'azote fait pousser des feuilles qui prennent le calcium. Il en reste moins pour les fruits."
+        "fr": "Trop d'azote fait pousser beaucoup de feuilles. Elles peuvent prendre le calcium des jeunes fruits."
       },
       "details": {
         "text": {
@@ -160,7 +155,7 @@
         "fr": "Solution forte, fruits noirs ?"
       },
       "text": {
-        "fr": "Dans un essai de serre, une solution à demi-force a donné moins de fruits noirs au bout qu'une solution pleine. Pour un pot, on ne connaît pas de chiffre."
+        "fr": "En serre, une solution à demi-force, la moitié de la force habituelle, a donné moins de fruits noirs, avec trois tiges par plant. Pour un pot, on ne connaît pas de chiffre."
       },
       "details": {
         "text": {
@@ -181,35 +176,13 @@
       }
     },
     {
-      "id": "produit-calcium",
-      "icon": "flask",
-      "title": {
-        "fr": "Un produit au calcium ?"
-      },
-      "text": {
-        "fr": "N'ajoute pas de calcium avant d'avoir contrôlé l'eau. Les sprays de calcium sur les feuilles ne corrigent en général pas le problème."
-      },
-      "details": {
-        "text": {
-          "fr": "UF/IFAS : un test de sol confirme un calcium insuffisant ; les engrais de calcium solubles coûtent cher ; les engrais de calcium sur les feuilles ne corrigent ni ne préviennent en général la pourriture apicale, car le calcium ne redescend pas des feuilles vers les fruits. Le test est un test de sol de champ ; la page « Fruit noir au bout » détaille le reste, dont la position de Clemson et de l'Université du Maryland sur les sprays."
-        },
-        "sources": [
-          {
-            "label": "UF/IFAS, SL 284, Blossom-end rot in bell pepper: causes and prevention",
-            "url": "https://ask.ifas.ufl.edu/publication/SS497",
-            "grade": "B"
-          }
-        ]
-      }
-    },
-    {
       "id": "ne-pas-surdoser",
       "icon": "shield",
       "title": {
         "fr": "Ne dépasse jamais l'étiquette"
       },
       "text": {
-        "fr": "Dans un essai en coco sans écoulement, les sels ont fini par monter trop haut. Plus d'engrais ne donne pas plus de fruits."
+        "fr": "Dans un essai en fibre de coco sans écoulement, les sels, des grains dissous dans l'eau, ont fini par monter trop haut. Plus d'engrais ne donne pas plus de fruits."
       },
       "block": {
         "kind": "doDont",
@@ -218,7 +191,7 @@
             "fr": "Laisse l'eau sortir par les trous du fond du pot."
           },
           {
-            "fr": "Si un doute apparaît sur les sels, fais mesurer l'EC."
+            "fr": "Au moindre doute sur les sels, fais mesurer l'EC, la quantité de sels dans l'eau du pot."
           }
         ],
         "dont": [
@@ -263,25 +236,35 @@
         "kind": "doDont",
         "do": [
           {
-            "fr": "Un adulte lit l'étiquette et mesure la dose."
+            "fr": "Un adulte lit l'étiquette et mesure la dose. Range l'engrais fermé, hors de portée des enfants et des animaux."
           },
           {
-            "fr": "Range l'engrais fermé, hors de portée des enfants et des animaux."
+            "fr": "Par prudence, mets des gants pour un concentré, et lave-toi les mains après."
           },
           {
-            "fr": "Par prudence, mets des gants pour un produit concentré."
+            "fr": "Rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil."
+          },
+          {
+            "fr": "Pour l'œil : voir « Que faire en cas de contact avec les yeux ? »."
           }
         ],
         "dont": [
           {
-            "fr": "Ne mélange pas deux produits, sauf si l'étiquette le demande."
+            "fr": "Ne donne pas l'engrais plus souvent ni plus fort que l'étiquette. Par prudence, ne mélange pas deux produits, sauf si l'étiquette le demande."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Le rangement hors de portée, le dosage par un adulte, les gants pour un concentré et le non-mélange de deux produits sont des prudences de la page, comme dans « Lire une étiquette d'engrais » et « Excès d'azote : feuilles en griffe », où se trouvent les gestes en cas de contact avec la peau ou les yeux et la source de sécurité (Poison Control)."
-        }
+          "fr": "Le rangement hors de portée, le dosage par un adulte, les gants pour un concentré et le non-mélange de deux produits sont des prudences de la page. Poison Control (B, page sur les produits de pelouse, dont les engrais) : un engrais peut irriter les yeux, le nez et la bouche et donner mal au ventre s'il est avalé ; certains produits vendus avec de l'engrais contiennent aussi un désherbant ou un insecticide ; si la peau ou les yeux sont touchés, rincer à l'eau courante pendant 15 à 20 minutes, puis appeler un centre antipoison. La formule du geste est celle de « Produits de culture et sécurité » et de « Que faire en cas de contact avec les yeux ? ». Se laver les mains après est une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (National Capital Poison Center), Lawn chemicals",
+            "url": "https://www.poison.org/articles/lawn-chemicals",
+            "grade": "B"
+          }
+        ]
       }
     }
   ]
