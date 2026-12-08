@@ -1,0 +1,120 @@
+{
+  "id": "mesurer-l-humidite-du-sol",
+  "domain": "13-living-soil-et-no-till",
+  "title": { "fr": "Mesurer l'humidité du sol" },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu compareras le doigt, le poids du pot et l'humidimètre, et tu sauras ce que chacun peut dire." },
+  "brief": { "fr": "Mesurer l'humidité d'un pot : doigt, poids, humidimètre du commerce, tensiomètre en renvoi. Aucune étude lue ne mesure la justesse d'un humidimètre de commerce dans un pot de piment : la seule réponse d'un service de conseil agricole est un avis non testé (grade C). Les essais de capteurs lus (Cahn et Farrara, Qi 2024) portent sur des sols de légumes et des capteurs de recherche, dits comme tels. Capteurs multiples dans un grand pot : prudence, non sourcée pour un pot. Sources : sources/guide/13-living-soil-et-no-till/sources.md, section Pages Mesurer l'humidité, Tensiomètre, Cônes d'arrosage en céramique et Olla (2026-12-08)." },
+  "body": [],
+  "related": [
+    "le-test-du-doigt",
+    "le-test-du-poids-du-pot",
+    "quand-arroser",
+    "combien-arroser",
+    "tensiometre",
+    "blumat",
+    "arroser-un-living-soil",
+    "accumulation-de-sels",
+    "securite-electrique-et-eau"
+  ],
+  "tags": ["arrosage", "humidité", "capteur", "humidimètre"],
+  "screens": [
+    {
+      "id": "sous-la-surface",
+      "icon": "magnifier",
+      "title": { "fr": "Regarde sous la surface" },
+      "text": { "fr": "Le dessus de la terre peut tromper. Touche plus bas, près de la tige, là où sont les racines." },
+      "details": {
+        "text": { "fr": "Un service de conseil agricole universitaire (Maryland, réponse d'expert sur les plantes d'intérieur) conseille de sentir la terre à 2,5 à 5 cm sous la surface, et environ 7,5 cm pour de très grands pots. Le fabricant d'un système d'arrosage dit aussi de ne pas se laisser tromper par une surface sèche : l'eau se répand sous la terre, et seule la zone sous le goutteur est visiblement humide. Ce sont des conseils de jardinage, pas des mesures sur un piment." },
+        "sources": [
+          { "label": "Ask Extension (University of Maryland Extension, HGIC), Are house plant moisture meters accurate, and safe to use? (2022)", "url": "https://ask.extension.org/kb/faq.php?id=799752", "grade": "C" },
+          { "label": "Blumat, Tropf-Blumat user manual (fabricant)", "url": "https://www.blumat.com/storage/app/media/tropf/manual/Tropf-Blumat_user_manual_EN.pdf", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "le-doigt",
+      "icon": "search",
+      "title": { "fr": "Le doigt, ou un bâtonnet" },
+      "text": { "fr": "Enfonce un doigt dans la terre. Dans une terre très serrée, plante un bâtonnet en bois : la terre humide colle au bois." },
+      "details": {
+        "text": { "fr": "Maryland : sentir avec le doigt, ou, pour une motte dense de racines, sonder avec une brochette en bois, un tournevis ou un bâton de glace. La terre humide colle au bois, la terre sèche paraît poudreuse. La page « Le test du doigt » donne le geste complet avec ses sources." },
+        "sources": [
+          { "label": "Ask Extension (University of Maryland Extension, HGIC), Are house plant moisture meters accurate, and safe to use? (2022)", "url": "https://ask.extension.org/kb/faq.php?id=799752", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "le-poids",
+      "icon": "scales",
+      "title": { "fr": "Le poids, une comparaison" },
+      "text": { "fr": "Soulever le pot ne donne pas un chiffre d'humidité. Il montre seulement si ce pot est plus léger qu'après son dernier arrosage." },
+      "details": {
+        "text": { "fr": "Aucune source lue ne donne un poids ou un pourcentage d'humidité pour un piment en pot. Les sources de la page « Le test du poids du pot » parlent d'un repère personnel, qui change quand la plante grossit. Cette page-ci ne le reprend que comme une méthode de plus à comparer." },
+        "sources": []
+      }
+    },
+    {
+      "id": "l-humidimetre",
+      "icon": "science",
+      "title": { "fr": "L'humidimètre : un repère" },
+      "text": { "fr": "Un humidimètre de commerce donne un chiffre ou une aiguille. Aucun test lu ne dit s'il est juste dans un pot de piment." },
+      "details": {
+        "text": { "fr": "Le service de conseil agricole du Maryland dit n'avoir jamais testé ces appareils scientifiquement et pense qu'ils sont probablement moins fiables que le doigt : c'est un avis d'expert (grade C), pas une mesure. Un conseiller californien (Cahn et Farrara, légumes de plein champ) écrit que beaucoup de capteurs d'humidité du volume sont justes à 2 ou 3 % près sans étalonnage, que le seuil d'arrosage dépend de la texture du sol (25 % dans un limon sableux, 35 % dans un limon argileux) et qu'un seul chiffre peut ne pas suffire pour décider. Ces fiches parlent de sols de champ, pas de terreau en pot. Aucune source lue ne compare un humidimètre bon marché à une pesée de terreau." },
+        "sources": [
+          { "label": "Ask Extension (University of Maryland Extension, HGIC), Are house plant moisture meters accurate, and safe to use? (2022)", "url": "https://ask.extension.org/kb/faq.php?id=799752", "grade": "C" },
+          { "label": "Cahn et Farrara, University of California Cooperative Extension, Using tensiometers for scheduling irrigations of coastal vegetables", "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2013-08/171009.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-sels",
+      "icon": "flask",
+      "title": { "fr": "Les sels faussent certains capteurs" },
+      "text": { "fr": "Dans une terre chargée en sels, des capteurs de laboratoire lisent plus humide que la réalité. Les sels viennent de l'eau et de l'engrais." },
+      "details": {
+        "text": { "fr": "Qi et coll. (2024, laboratoire, un limon de polder, environ 25 °C) : huit capteurs de recherche testés à quatre niveaux de sel ; tous surestiment l'humidité de plus en plus quand le sel monte, et tous restent corrects à 1,0 dS/m ou moins. Ces capteurs ne sont pas des humidimètres de commerce : aucune source lue ne dit si ceux-ci se trompent de la même façon dans un terreau. Pour l'accumulation de sels dans un pot, voir la page « Accumulation de sels »." },
+        "sources": [
+          { "label": "Qi et coll., Performance of Soil Moisture Sensors at Different Salinity Levels: Comparative Analysis and Calibration, Sensors 24(19), 2024", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11478466/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "comparer",
+      "icon": "check",
+      "title": { "fr": "Compare avec ton doigt" },
+      "text": { "fr": "Vérifie ton humidimètre avec ton doigt dans le même pot. Un seul chiffre peut se tromper : regarde plusieurs jours de suite." },
+      "details": {
+        "text": { "fr": "Cahn et Farrara : un seul relevé peut ne pas être assez juste pour décider d'arroser ; un appareil qui enregistre dans le temps aide à vérifier qu'il fonctionne. Comparer l'appareil au doigt et au poids du pot, dans le même pot, est une prudence de bon sens : aucune source lue ne la teste. Suivre la tendance plutôt qu'un chiffre isolé vient des fiches de travail du guide, non d'une étude." },
+        "sources": [
+          { "label": "Cahn et Farrara, University of California Cooperative Extension, Using tensiometers for scheduling irrigations of coastal vegetables", "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2013-08/171009.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "plusieurs-zones",
+      "icon": "pot",
+      "title": { "fr": "Un capteur lit un petit coin" },
+      "text": { "fr": "Un capteur lit seulement la terre autour de lui. Dans un grand pot, mesure à deux endroits ou à deux profondeurs." },
+      "details": {
+        "text": { "fr": "Hawaii (Hensley et Deputy, 1999, tensiomètres) : un tensiomètre n'est influencé que par le petit volume de terre qui entoure sa pointe, et plusieurs appareils peuvent être nécessaires si les sols diffèrent. Cahn et Farrara : au moins trois emplacements dans un champ et deux profondeurs par emplacement. Ces conseils sont écrits pour des champs et des massifs : deux endroits dans un grand pot est une application de prudence, non sourcée pour un pot." },
+        "sources": [
+          { "label": "Hensley et Deputy, University of Hawaii CTAHR, Using tensiometers for measuring soil water and scheduling irrigation (L-10, 1999)", "url": "https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/L-10.pdf", "grade": "B" },
+          { "label": "Cahn et Farrara, University of California Cooperative Extension, Using tensiometers for scheduling irrigations of coastal vegetables", "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2013-08/171009.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "shield",
+      "title": { "fr": "Piles, prises et eau" },
+      "text": { "fr": "Un adulte branche tout capteur relié à une prise ou à un programmateur. Garde l'eau loin des prises : si ça mouille, n'y touche plus et préviens un adulte." },
+      "details": {
+        "text": { "fr": "Règle du guide pour l'eau et l'électricité, détaillée dans la page « Sécurité électrique et eau » avec ses sources. Les humidimètres à piles ou à sonde simple ne se branchent pas, mais un capteur relié à une prise, à un programmateur ou à une pompe suit cette règle." },
+        "sources": []
+      }
+    }
+  ]
+}
