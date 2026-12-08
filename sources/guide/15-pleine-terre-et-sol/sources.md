@@ -731,7 +731,7 @@ Lues en entier (texte récupéré par script, ou PDF extrait) :
 
 Lue par résumé : Wikipédia « Battance » (WebFetch, résumé de la page, C ; le texte brut renvoyait une erreur 429).
 
-Tentés sans succès : Kim et coll. 2023, Sci. Rep. (PMC10468523, page vide à la lecture, non citée). Butte : l'idée d'un bois frais qui mobilise l'azote la première année n'est portée par aucune source lue (seulement « déséquilibre possible si la matière verte manque », Permacultureformation) : non écrite comme fait.
+Tentés sans succès : Kim et coll. 2023, Sci. Rep. (PMC10468523, page vide à la lecture, non citée). Butte : un bois frais qui limite l'azote pendant sa décomposition est dit par OSU (« new plants may require supplemental nitrogen fertilizer », avec conseil de légumineuses les premières saisons) et, plus vaguement, par Permacultureformation (déséquilibre possible si la matière verte manque) : écrit dans les détails comme avis de guides, sans mesure. Correction de la relecture du 2026-12-08 : la phrase précédente de cette note était fausse. Wikipédia « Battance » : le fichier de lecture ne contient que l'erreur 429, la lecture vient du résumé WebFetch.
 
 Désaccords gardés dans les détails : bêcher ou non (UGA contre Dowding), engrais d'une botte (organique pour WSU, urée ou sulfate d'ammonium pour Clemson), durée de préparation d'une botte (10 jours, 2 à 3 semaines), réutilisation d'une botte (non pour WSU, une ou deux saisons pour Clemson), durée de vie d'une butte hügelkultur (5 à 6 ans, 10 à 20 ans). Écart avec la consigne des dossiers : « Protéger de la chaleur » et « Préparer le sol » sont de niveau 1 selon le plan et les readmes, pas 2.
 
