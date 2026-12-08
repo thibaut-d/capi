@@ -1,0 +1,220 @@
+{
+  "id": "passer-de-l-interieur-a-l-exterieur",
+  "domain": "03-jeunes-plants",
+  "title": {
+    "fr": "Passer de l’intérieur à l’extérieur"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu suivras le parcours complet, de la dernière gelée à la plantation, et tu sauras où trouver chaque geste."
+  },
+  "brief": {
+    "fr": "Niveau 1, universel. Page de parcours : résume l’ordre des gestes et renvoie vers « Endurcir un plant », « Acclimater au soleil », « Acclimater au vent » et « Quand sortir les plants » sans les répéter. Règle gel : sortir après la dernière gelée, nuits à 10 °C ou plus (Vermont, Minnesota, comme « Quand sortir les plants »). Sources : Vermont, Minnesota, Nebraska-Lincoln, Cornell (B). Position contraire de Cornell sur l’endurcissement dite dans le dernier écran."
+  },
+  "body": [],
+  "related": [
+    "endurcir-un-plant",
+    "acclimater-au-soleil",
+    "acclimater-au-vent",
+    "quand-sortir-les-plants",
+    "quand-planter",
+    "apres-un-gel-la-plante-est-elle-perdue",
+    "choc-apres-rempotage"
+  ],
+  "tags": [
+    "plantule",
+    "endurcissement",
+    "plantation"
+  ],
+  "screens": [
+    {
+      "id": "plusieurs-jours",
+      "icon": "calendar",
+      "title": {
+        "fr": "Plusieurs jours, pas un seul geste"
+      },
+      "text": {
+        "fr": "Dedans, ton plant n’a connu ni soleil direct, ni vent, ni nuits fraîches. Il lui faut une à deux semaines pour s’y habituer."
+      },
+      "details": {
+        "text": {
+          "fr": "Vermont : le soleil direct est bien plus fort qu’une lampe ou une fenêtre et peut brûler des feuilles tendres, le vent peut casser les tiges, et vent et soleil sèchent les pots plus vite. Minnesota : sans habitude, les feuilles peuvent être brûlées par le soleil ou le vent, et le plant peut faner et mourir. Durées lues : deux semaines (Vermont, Minnesota), 7 à 10 jours (Nebraska-Lincoln)."
+        },
+        "sources": [
+          {
+            "label": "University of Vermont Extension, Moving starter plants to the garden",
+            "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "University of Nebraska-Lincoln (Lancaster), Hardening off transplants",
+            "url": "https://lancaster.unl.edu/hardening-transplants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-parcours",
+      "icon": "check",
+      "title": {
+        "fr": "Le parcours dans l’ordre"
+      },
+      "text": {
+        "fr": "Voici les étapes dans l’ordre. Chacune a sa page pour les détails."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Trouve la date moyenne de dernière gelée de ton coin."
+          },
+          {
+            "fr": "Deux semaines avant, sors le plant à l’abri les jours doux."
+          },
+          {
+            "fr": "Allonge les sorties chaque jour, avec un peu plus de soleil."
+          },
+          {
+            "fr": "Rentre-le quand la nuit se refroidit."
+          },
+          {
+            "fr": "Plante-le après la dernière gelée, quand les nuits restent à 10 °C ou plus."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Ordre repris de Vermont : trouver la date moyenne de dernière gelée, commencer l’endurcissement environ deux semaines avant, par une heure ou deux à l’abri les jours doux, puis ne mettre les piments en place que lorsque les nuits sont au-dessus de 10 °C. Minnesota : rentrer le plant si la nuit descend sous 13 °C pendant l’endurcissement. Les seuils pour rentrer varient selon les sources : voir « Quand sortir les plants »."
+        },
+        "sources": [
+          {
+            "label": "University of Vermont Extension, Moving starter plants to the garden",
+            "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-deux-semaines",
+      "icon": "sun",
+      "title": {
+        "fr": "Les sorties, jour après jour"
+      },
+      "text": {
+        "fr": "Le premier jour, une à trois heures à l’abri suffisent. Chaque jour, ajoute un peu de temps dehors et un peu de soleil."
+      },
+      "details": {
+        "text": {
+          "fr": "Vermont : une heure ou deux le premier jour, à l’abri sous un porche ou en ombre tachetée, puis plus longtemps pendant deux semaines. Nebraska-Lincoln : 2 à 3 heures à l’ombre, abrité d’un vent fort, par un jour doux ou nuageux, puis plus de temps et de soleil, en arrosant un peu moins sans laisser faner. Le détail est dans « Acclimater au soleil » et « Acclimater au vent »."
+        },
+        "sources": [
+          {
+            "label": "University of Vermont Extension, Moving starter plants to the garden",
+            "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden",
+            "grade": "B"
+          },
+          {
+            "label": "University of Nebraska-Lincoln (Lancaster), Hardening off transplants",
+            "url": "https://lancaster.unl.edu/hardening-transplants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuits-et-gel",
+      "icon": "snowflake",
+      "title": {
+        "fr": "Dehors pour de bon"
+      },
+      "text": {
+        "fr": "Plante après la dernière gelée, quand les nuits restent à 10 °C ou plus. Si un gel est annoncé, rentre un plant en pot, par prudence."
+      },
+      "details": {
+        "text": {
+          "fr": "Vermont et Minnesota : planter les piments quand les nuits sont au-dessus de 50 °F, soit 10 °C. Vermont : un gel tardif reste toujours possible, malgré la date moyenne de dernière gelée. Rentrer un plant en pot est une prudence de bon sens de la page, non une consigne lue. Les repères détaillés, dont les 12 °C de la RHS pour un climat frais, sont dans « Quand sortir les plants ». Si le gel est déjà passé : « Après un gel, la plante est-elle perdue ? »."
+        },
+        "sources": [
+          {
+            "label": "University of Vermont Extension, Moving starter plants to the garden",
+            "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-jour-j",
+      "icon": "pin",
+      "title": {
+        "fr": "Le jour de la plantation"
+      },
+      "text": {
+        "fr": "Choisis un jour couvert ou la fin d’après-midi. Un plant peut faner un peu au début et se reprend en général en un jour environ."
+      },
+      "details": {
+        "text": {
+          "fr": "Minnesota : transplanter par temps nuageux ou en fin d’après-midi, quand le soleil a passé son maximum, et les plants endurcis peuvent faner au premier plein soleil mais se rétablissent généralement en un jour environ. Minnesota (piment) : plutôt par temps calme. Un plant qui reste arrêté plus longtemps : voir « Choc après le rempotage » pour les gestes de soin."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "avis-partage",
+      "icon": "scales",
+      "title": {
+        "fr": "Des avis qui divergent"
+      },
+      "text": {
+        "fr": "Certains jardiniers sautent l’endurcissement et leurs plants repartent après une semaine d’arrêt. Un plant élevé sous lampe a plus à perdre : habitue-le quelques jours au moins."
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell (chronique d’un chercheur) : sur des essais de tomate et de piment au champ, des plants non endurcis se sont arrêtés environ une semaine puis ont donné leurs premiers fruits mûrs en même temps que les plants endurcis, avec parfois des feuilles blanchies. L’auteur conseille tout de même, pour des plants élevés sous lampe, quelques jours de soleil et de brise, car ils risquent des dégâts graves, parfois durables. Ces essais ne portent pas sur un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Avoid transplant shock",
+            "url": "https://cals.cornell.edu/school-integrative-plant-science/school-sections/horticulture-section/outreach-and-extension/pandemic-vegetable-gardening/pandemic-vegetable-gardening-2021-archive/avoid-transplant-shock",
+            "grade": "B"
+          },
+          {
+            "label": "University of Nebraska-Lincoln (Lancaster), Hardening off transplants",
+            "url": "https://lancaster.unl.edu/hardening-transplants",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
