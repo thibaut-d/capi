@@ -491,3 +491,9 @@ Tentés sans succès :
 - scielo.br (lien direct de l'article Rubio 2011) : 404 ; texte lu par le lien de redirection du DOI.
 - CANNA AQUA (other.canna.com) ne donne pas de plage de pH pour la coco, seulement pour AQUA en circuit recirculant : utilisée seulement pour la dérive du pH (grade D).
 - Coco For Cannabis (protocoles de tamponnage maison) : non rouverte pour ce lot, donc aucune dose ni durée reprise.
+
+Correctif (relecture du lot coco, 2026-12-08) :
+- Abad 2002 : résumé lu par Europe PMC / PubMed (PMID 11991072), qui la qualifie de capacité d'échange et de rapport C/N « élevés » ; la copie OpenAlex était vide. Ne pas confondre avec un DOI erroné en ...00143-4 : le DOI valide est 10.1016/S0960-8524(01)00189-4 (confirmé par Crossref).
+- Yeo 2023 : le pH de la zone racinaire (6,5 à 7,3 puis 6,0 à 6,2) et l'EC de la zone racinaire visée (5,0 dS/m) sont des valeurs de serre en circuit fermé, pas des cibles de pot.
+- CANNA AQUA : seuils de pH (sous 5,0, au-dessus de 6,4) non retenus, aucune copie du texte gardée.
+- RHS : « dans la plupart des cas les plantes n'ont pas besoin de coco tamponnée » ; les conseils d'achat de coco tamponnée viennent de fabricants (grade D) et ne fondent aucun geste.

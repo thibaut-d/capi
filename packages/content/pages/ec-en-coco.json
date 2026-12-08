@@ -27,7 +27,8 @@
     "fertiliser-en-coco",
     "ph-en-coco",
     "cultiver-en-coco",
-    "lire-une-etiquette-d-engrais"
+    "lire-une-etiquette-d-engrais",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
   ],
   "tags": [
     "coco",
@@ -56,7 +57,7 @@
             "fr": "Sortie : l’EC de l’eau qui ressort par le fond"
           },
           {
-            "fr": "Voir « Comprendre l’EC » pour les unités"
+            "fr": "mS/cm est l’unité de l’EC : voir « Comprendre l’EC »"
           }
         ]
       },
@@ -80,19 +81,22 @@
         "fr": "Quelle EC viser ?"
       },
       "text": {
-        "fr": "Pour un piment en pot de coco, aucun chiffre n’est sûr. Les essais de serre sur poivron vont de 1,2 à 3,5 mS/cm, selon le stade et le climat."
+        "fr": "Pour un piment en pot de coco, aucun chiffre n’est sûr. Les essais de serre sur poivron, un cousin du piment, vont de 1,2 à 3,5 mS/cm selon l’essai."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Une serre : trois programmes de 1,2 à 2,2, le plus faible a été le moins bon"
+            "fr": "Une serre : trois programmes de 1,2 à 2,2, le plus faible a eu le rendement le plus bas"
           },
           {
-            "fr": "Une serre en Espagne : 1,7 a donné plus de fruits que 2,3"
+            "fr": "Une serre en Espagne : 1,7 donné huit fois par jour a donné une récolte plus lourde que 2,3 donné quatre fois par jour"
           },
           {
-            "fr": "Une serre coréenne d’hiver : de 2,0 à 3,5"
+            "fr": "Une serre coréenne d’hiver : de 2,0 à 3,5 à l’arrosage"
+          },
+          {
+            "fr": "Dans la coco elle-même, la même serre coréenne a mesuré jusqu’à 5 ou 6"
           },
           {
             "fr": "Aucun de ces chiffres n’est un chiffre de pot"
@@ -101,7 +105,7 @@
       },
       "details": {
         "text": {
-          "fr": "Pimentel-Pujols et al. 2026 (A, poivron, serre, 141 jours) : trois programmes de 1,2–1,4 à 1,9–2,2 dS/m ; le plus faible a donné le moins de fruits, surtout en coco seule, qui draine vite et a donné les fruits les plus légers. Rubio et al. 2011 (A, poivron, coco, serre en Espagne) : solution à demi-force, EC 1,7, mieux que pleine force, EC 2,3, avec ou sans sel ; moins de fruits noirs au bout. Yeo et al. 2023 (A, paprika, coco, hiver en Corée) : 2,0 à 3,5 selon le stade, avec suivi continu du drainage. Les trois tests diffèrent en climat et en rythme d’arrosage : la cible dépend de la lumière et de la chaleur. mS/cm et dS/m sont la même unité. Même lecture que « Fertiliser en coco »."
+          "fr": "Pimentel-Pujols et al. 2026 (A, poivron, serre, 141 jours) : trois programmes de 1,2–1,4 à 1,9–2,2 dS/m ; le plus faible a eu le rendement le plus bas, surtout en coco seule, qui draine vite et a donné les fruits les plus légers. Rubio et al. 2011 (A, poivron, coco, serre en Espagne) : solution à demi-force, EC 1,7, donnée huit fois par jour, a donné un rendement plus élevé (poids moyen des fruits) que la pleine force, EC 2,3, donnée quatre fois par jour : les deux solutions différaient aussi par le nombre d’arrosages ; moins de fruits noirs au bout surtout pour la demi-force à trois tiges. Yeo et al. 2023 (A, paprika, coco, hiver en Corée) : 2,0 à 3,5 à l’arrosage selon le stade, avec suivi continu du drainage ; l’EC visée dans la zone racinaire est de 5,0 dS/m (mesurée jusqu’à 5–6 pendant la nouaison). Les trois essais diffèrent en rythme d’arrosage, en saison et en lieu : le climat n’est pas testé séparément. mS/cm et dS/m sont la même unité. Même lecture que « Fertiliser en coco »."
         },
         "sources": [
           {
@@ -123,49 +127,13 @@
       }
     },
     {
-      "id": "limite-substrat",
-      "icon": "search",
-      "title": {
-        "fr": "Une limite dans le substrat"
-      },
-      "text": {
-        "fr": "En serre, sur poivron en coco, des auteurs ont gardé l’EC du substrat sous 1,5 dS/m. Pour un pot, on ne connaît pas de limite."
-      },
-      "block": {
-        "kind": "infoRow",
-        "items": [
-          {
-            "fr": "Les auteurs conseillent de laisser sortir plus d’eau quand le substrat dépasse 1,5"
-          },
-          {
-            "fr": "L’autre levier : moins d’engrais dans la solution"
-          },
-          {
-            "fr": "Cette mesure se fait sur le substrat, pas sur l’eau de sortie"
-          }
-        ]
-      },
-      "details": {
-        "text": {
-          "fr": "Wamser et al. 2017 (A, poivron doux, coco, serre, 252 jours, bacs de 240 L au Brésil) : 1,5 dS/m est la limite d’EC retenue pour le substrat ; les auteurs conseillent d’augmenter le drainage quand elle est dépassée et notent qu’on peut aussi baisser la concentration de la solution. Pour les pots, la page « EC trop élevée » donne le même repère de serre. Un chiffre mesuré sur le substrat ne se compare pas à celui de l’eau qui sort : voir « Mesurer le runoff »."
-        },
-        "sources": [
-          {
-            "label": "Wamser et al. 2017, Influence of drainage and nutrient-solution nitrogen and potassium concentrations on the agronomic behavior of bell-pepper plants cultivated in a substrate, PLoS ONE 12(7)",
-            "url": "https://doi.org/10.1371/journal.pone.0180529",
-            "grade": "A"
-          }
-        ]
-      }
-    },
-    {
       "id": "sans-ecoulement",
       "icon": "timer",
       "title": {
         "fr": "Sans écoulement, les sels montent"
       },
       "text": {
-        "fr": "En serre, sur poivron en coco, laisser sortir 10 à 20 % de l’eau a donné une récolte plus lourde qu’aucun écoulement. Sans écoulement, les sels ont atteint la limite vers six mois."
+        "fr": "En serre, sur poivron en coco, des auteurs ont retenu 1,5 dS/m comme limite d’EC dans la coco. Sans écoulement elle a été dépassée vers six mois, avec 10 à 20 % d’eau qui sort, bien plus tard."
       },
       "block": {
         "kind": "infoRow",
@@ -174,7 +142,10 @@
             "fr": "Sans écoulement : limite dépassée au plus tard à 181 jours"
           },
           {
-            "fr": "Avec 10 à 20 % d’eau qui sort : limite dépassée à 252 jours"
+            "fr": "Avec 10 à 20 % d’eau qui sort : limite atteinte seulement en fin de culture, à 252 jours"
+          },
+          {
+            "fr": "Pour un pot, on ne connaît pas de limite"
           },
           {
             "fr": "Pour comprendre les sels qui restent : « Accumulation de sels »"
@@ -183,12 +154,17 @@
       },
       "details": {
         "text": {
-          "fr": "Wamser et al. 2017 (A) : le substrat dépasse 1,5 dS/m dès 132 jours pour les plus fortes doses d’azote et de potassium, et au plus tard à 181 jours dans tous les traitements sans drainage ; avec drainage, à 252 jours seulement. La production est plus faible sans drainage, au total (8,00 contre 9,35 kg/m²) comme en fin de culture. Les auteurs notent que le système sans écoulement reste possible et que l’écart apparaît surtout tard. Chiffres d’une serre et de canaux de 240 L, non d’un pot. Même résultat que dans « Rincer la coco »."
+          "fr": "Wamser et al. 2017 (A, poivron doux, coco, serre, 252 jours, bacs de 240 L au Brésil) : 1,5 dS/m est la limite d’EC retenue pour le substrat (extrait aqueux 1:1,5 ou solution du substrat). Elle est dépassée dès 132 jours pour les plus fortes doses d’azote et de potassium, et au plus tard à 181 jours dans tous les traitements sans drainage ; avec drainage, à 252 jours seulement. Rendement : 9,35 contre 8,00 kg/m² en fin de culture, écart surtout à la dernière récolte. Les auteurs conseillent d’augmenter le drainage quand la limite est dépassée, ou de baisser la concentration de la solution, et notent que le système sans écoulement reste possible. Yeo et al. 2023 (A) visent au contraire une EC de 5 dS/m dans la zone racinaire de paprika en coco, avec un autre mode de mesure : la limite de 1,5 n’est donc pas un chiffre général. Un chiffre mesuré dans la coco ne se compare pas à celui de l’eau qui sort : voir « Mesurer le runoff ». Chiffres d’une serre, non d’un pot. Même résultat que dans « Rincer la coco »."
         },
         "sources": [
           {
             "label": "Wamser et al. 2017, Influence of drainage and nutrient-solution nitrogen and potassium concentrations on the agronomic behavior of bell-pepper plants cultivated in a substrate, PLoS ONE 12(7)",
             "url": "https://doi.org/10.1371/journal.pone.0180529",
+            "grade": "A"
+          },
+          {
+            "label": "Yeo et al. 2023, Development of Nutrient Solution Compositions for Paprika Cultivation in a Closed Coir Substrate Hydroponic System in Republic of Korea’s Winter Cropping Season, Horticulturae 9(4):412",
+            "url": "https://doi.org/10.3390/horticulturae9040412",
             "grade": "A"
           }
         ]
@@ -201,7 +177,7 @@
         "fr": "Laisse sortir un peu d’eau"
       },
       "text": {
-        "fr": "À chaque arrosage, laisse sortir quelques gouttes par le fond. Fais mesurer l’EC de l’eau qui sort : si elle monte, préviens un adulte."
+        "fr": "À chaque arrosage, laisse sortir un peu d’eau par le fond. Fais mesurer l’EC de l’eau qui sort : si elle monte, préviens un adulte."
       },
       "block": {
         "kind": "doDont",
@@ -213,21 +189,21 @@
             "fr": "Fais mesurer l’EC de l’eau qui sort, de la même façon à chaque fois"
           },
           {
-            "fr": "Si l’EC monte, ne donne plus d’engrais le temps de vérifier, et préviens un adulte"
+            "fr": "Si l’EC monte à peine, arrête l’engrais, donne quelques arrosages à l’eau claire, puis fais remesurer"
+          },
+          {
+            "fr": "Préviens un adulte si elle reste haute"
           }
         ],
         "dont": [
           {
             "fr": "Ne rince pas un pot sans trous"
-          },
-          {
-            "fr": "Ne conclus pas d’une seule mesure"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Les gestes sont ceux d’« Arroser en coco », de « Mesurer le runoff » et de « Rincer la coco » : l’écoulement à chaque arrosage s’appuie sur Wamser et al. 2017 (A, serre) et reste une prudence pour un pot. Pour comparer entrée et sortie : « EC entrée et EC sortie ». Si l’EC est trop haute ou trop basse : « EC trop élevée », « EC trop basse ». Aucune quantité d’eau ni fréquence de grand rinçage pour un piment en pot de coco n’est donnée par les sources A à C lues."
+          "fr": "Les gestes sont ceux d’« Arroser en coco », de « Mesurer le runoff » et de « Rincer la coco » : l’écoulement à chaque arrosage s’appuie sur Wamser et al. 2017 (A, serre) et reste une prudence pour un pot. Les 10 à 20 % de Wamser sont un volume d’eau bien supérieur à quelques gouttes : le chiffre vient d’une serre, pas d’un pot. Si l’EC monte à peine, le geste (arrêter l’engrais, quelques arrosages à l’eau claire) est celui d’« EC trop élevée », écrit pour le terreau : son application à la coco est une prudence de la page. Wamser dit seulement : baisser la concentration de la solution ou drainer davantage. Pour comparer entrée et sortie : « EC entrée et EC sortie ». Si l’EC est trop haute ou trop basse : « EC trop élevée », « EC trop basse ». Aucune quantité d’eau ni fréquence de grand rinçage pour un piment en pot de coco n’est donnée par les sources A à C lues."
         },
         "sources": [
           {
@@ -251,10 +227,13 @@
         "kind": "doDont",
         "do": [
           {
-            "fr": "Fais lire l’étiquette et préparer le produit par un adulte, avec gants et lunettes"
+            "fr": "Fais lire l’étiquette et préparer le produit par un adulte, avec gants et lunettes, sans mélanger deux produits"
           },
           {
-            "fr": "Si ça touche les yeux ou la peau, rince longtemps à l’eau courante et préviens un adulte"
+            "fr": "Si ça touche l’œil : rince tout de suite à l’eau, et appelle un adulte en même temps. Ne frotte pas ton œil."
+          },
+          {
+            "fr": "Si ça touche la peau, rince longtemps à l’eau et préviens un adulte"
           },
           {
             "fr": "Si quelqu’un en avale, un adulte appelle un centre antipoison"
@@ -263,15 +242,11 @@
             "fr": "Range les produits fermés, hors de portée des enfants et des animaux"
           }
         ],
-        "dont": [
-          {
-            "fr": "Ne mélange jamais deux produits"
-          }
-        ]
+        "dont": []
       },
       "details": {
         "text": {
-          "fr": "Mêmes règles que « Fertiliser en coco » et « Lire une étiquette d’engrais » : application aux engrais pour coco par prudence de la page."
+          "fr": "Mêmes règles que « Fertiliser en coco » et « Lire une étiquette d’engrais » : application aux engrais pour coco par prudence de la page. Pour l’œil : voir « Que faire en cas de contact avec les yeux ». La formule œil est celle de « pH trop haut » et de « Corriger le pH vers le haut »."
         },
         "sources": []
       }

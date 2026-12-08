@@ -8,7 +8,7 @@
   "scope": "piment",
   "status": "published",
   "summary": {
-    "fr": "Tu sauras quelle plage de pH on lit pour la coco, comment la mesurer, et qui corrige."
+    "fr": "Tu sauras quelles plages de pH on donne pour la coco, comment le mesurer, et qui corrige."
   },
   "brief": {
     "fr": "Page « pH en coco » du chapitre Terreau et coco, niveau 2. Aucune source A à C ne donne un pH sûr pour un piment en pot de coco : plages de fabricants (CANNA 5,2 à 6,2, Atami 5,5 à 6,5, House & Garden 5,8 à 6,3, grade D, comme Fertiliser en coco) et une serre de paprika en coco (Yeo 2023, A, 5,8 à 6,0). Faible tampon de pH de la coco (Handreck 1993, A, déduit de la capacité d’échange), pH naturel plus haut que la tourbe (Purdue B). Mesure de l’eau qui sort renvoie à Mesurer le runoff. Correction : adulte, gants, lunettes. Renvoie vers Comprendre le pH, pH trop haut, pH trop bas, Mesurer le pH."
@@ -26,7 +26,8 @@
     "cultiver-en-coco",
     "comprendre-la-fibre-de-coco",
     "ph-metre-choisir",
-    "ec-en-coco"
+    "ec-en-coco",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
   ],
   "tags": [
     "coco",
@@ -42,28 +43,25 @@
         "fr": "Quel pH viser en coco ?"
       },
       "text": {
-        "fr": "Pour un piment en pot de coco, aucune étude ne donne de pH sûr. Les fabricants d’engrais donnent des plages un peu différentes."
+        "fr": "Pour un piment en pot de coco, on ne connaît pas de pH sûr. Les engrais pour coco donnent des plages un peu différentes."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "CANNA : de 5,2 à 6,2"
+            "fr": "Le pH dit si l’eau est acide"
           },
           {
-            "fr": "Atami : de 5,5 à 6,5"
+            "fr": "Les engrais pour coco indiquent des plages de pH de 5,2 à 6,5 selon le produit"
           },
           {
-            "fr": "House & Garden : de 5,8 à 6,3"
-          },
-          {
-            "fr": "Une serre de paprika en coco, en Corée : solution à 5,8–6,0"
+            "fr": "Une serre de poivrons en coco, en Corée, circuit fermé : solution à 5,8–6,0"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Fabricants (D) : CANNA, guide Coco, 5,2 à 6,2 ; Atami, article sur la coco, 5,5 à 6,5 ; House & Garden, Cocos A&B, 5,8 à 6,3. Ce sont des conseils pour leurs engrais, non des mesures sur piment. Yeo et al. 2023 (A, paprika en dalles de coco, culture d’hiver en Corée) : solution apportée à pH 5,8–6,0 ; la même étude vise 6,0 à 6,2 dans la zone racinaire après les cinquante premiers jours, mais ce sont des pilotages de serre. Aucune source A à C lue ne donne un pH pour un piment en pot de coco. Même constat que « Fertiliser en coco » (plages de 5,2 à 6,5). Le pH est expliqué dans « Comprendre le pH »."
+          "fr": "Fabricants (D) : CANNA, guide Coco, 5,2 à 6,2 ; Atami, article sur la coco, 5,5 à 6,5 ; House & Garden, Cocos A&B, 5,8 à 6,3. Ce sont des conseils pour leurs engrais, non des mesures sur piment. Yeo et al. 2023 (A, paprika en dalles de coco, culture d’hiver en Corée, circuit fermé en hydroponie, solution recyclée : ce n’est pas un pot) : solution apportée à pH 5,8–6,0 ; la même étude mesure, dans la zone racinaire, un pH monté à 6,5–7,3 dès 15 jours après la plantation, puis redescendu à 6,0–6,2 après 50 jours : valeurs observées, pas des cibles. Aucune source A à C lue ne donne un pH pour un piment en pot de coco. Même constat que « Fertiliser en coco » (plages de 5,2 à 6,5). Le pH est expliqué dans « Comprendre le pH »."
         },
         "sources": [
           {
@@ -93,10 +91,10 @@
       "id": "bouge-vite",
       "icon": "thermometer",
       "title": {
-        "fr": "Il peut bouger vite"
+        "fr": "Le pH peut dériver"
       },
       "text": {
-        "fr": "Une étude estime que la coco encaisse mal les écarts de pH. Par prudence, mesure plus souvent qu’en terreau."
+        "fr": "On ne sait pas si la coco résiste bien aux écarts de pH. Par prudence, mesure plus souvent qu’en terreau."
       },
       "block": {
         "kind": "infoRow",
@@ -105,13 +103,13 @@
             "fr": "Une coco neuve a en général un pH plus haut qu’une tourbe"
           },
           {
-            "fr": "Le pH de l’eau d’arrosage compte donc beaucoup"
+            "fr": "En circuit fermé sur coco, le pH des racines est monté de 5,8–6,0 à 6,5–7,3 avant de redescendre"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Handreck 1993 (A, pétunias en pot, résumé lu) : la faible capacité d’échange de la coco « indique une faible capacité à retenir les cations et à tamponner le pH » ; c’est une déduction des auteurs à partir de la capacité d’échange, que les autres études mesurent plus haut (Noguera 1997 et Abad 2002, A) : la conclusion est donc incertaine. Purdue (B) : la coco a en général un pH plus haut que la tourbe, donc demande moins de chaux. « Mesure plus souvent qu’en terreau » est une prudence de la page, non un résultat d’essai."
+          "fr": "Handreck 1993 (A, pétunias en pot, résumé lu) déduit d’une faible capacité d’échange (21–30 méq/L) une faible capacité à tamponner le pH. Mais Abad 2002 (A) qualifie la capacité d’échange d’élevée, Noguera 1997 (A) donne 73 à 117 méq/100 g et Purdue (B) range la coco parmi les composants à capacité d’échange élevée : les sources se contredisent, d’où « on ne sait pas ». Purdue (B) : la coco a en général un pH plus haut que la tourbe, donc demande moins de chaux. Yeo et al. 2023 (A, circuit fermé, poivron en coco) : pH de la zone racinaire monté à 6,5–7,3 puis redescendu, la seule mesure A d’une dérive de pH en coco lue. « Mesure plus souvent qu’en terreau » est une prudence de la page, non un résultat d’essai."
         },
         "sources": [
           {
@@ -120,9 +118,24 @@
             "grade": "A"
           },
           {
+            "label": "Abad et al. 2002, Physico-chemical and chemical properties of some coconut coir dusts for use as a peat substitute for containerised ornamental plants, Bioresource Technology 82(3):241-245",
+            "url": "https://doi.org/10.1016/S0960-8524(01)00189-4",
+            "grade": "A"
+          },
+          {
+            "label": "Noguera et al. 1997, Physical and chemical properties of coir waste and their relation to plant growth, Acta Horticulturae 450 (résumé)",
+            "url": "https://doi.org/10.17660/ActaHortic.1997.450.45",
+            "grade": "A"
+          },
+          {
             "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
             "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
             "grade": "B"
+          },
+          {
+            "label": "Yeo et al. 2023, Development of Nutrient Solution Compositions for Paprika Cultivation in a Closed Coir Substrate Hydroponic System in Republic of Korea’s Winter Cropping Season, Horticulturae 9(4):412",
+            "url": "https://doi.org/10.3390/horticulturae9040412",
+            "grade": "A"
           }
         ]
       }
@@ -155,7 +168,7 @@
       },
       "details": {
         "text": {
-          "fr": "Le geste est celui de « Mesurer le runoff ». Aucune source A à C lue ne donne de pH cible pour l’eau qui sort d’un pot de coco de piment : on compare l’entrée et la sortie et on regarde la tendance. Le pH d’un pot dérive : CANNA (D, systèmes recirculants, non pot) dit que les plantes tendent à faire monter le pH en croissance et que le contraire arrive en floraison, et conseille un ajustement si le pH reste sous 5,0 ou au-dessus de 6,4 quelques jours. Ces repères ne sont pas ceux d’un pot et la page ne les retient pas comme seuils."
+          "fr": "Le geste est celui de « Mesurer le runoff ». Aucune source A à C lue ne donne de pH cible pour l’eau qui sort d’un pot de coco de piment : on compare l’entrée et la sortie et on regarde la tendance. Le pH d’un pot dérive : CANNA (D, systèmes recirculants, non pot) dit que les plantes tendent à faire monter le pH en croissance et que le contraire arrive en floraison, et ne vaut pas pour un pot : la page ne retient aucun seuil de ce texte."
         },
         "sources": [
           {
@@ -179,7 +192,10 @@
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Eau du robinet riche en calcaire : le pH a tendance à monter"
+            "fr": "On ne sait pas comment cela joue en coco"
+          },
+          {
+            "fr": "Eau du robinet riche en calcaire : en terreau, le pH a tendance à monter"
           },
           {
             "fr": "Engrais : plus ou moins acide ou basique selon le produit"
@@ -191,7 +207,7 @@
       },
       "details": {
         "text": {
-          "fr": "Même logique que « Comprendre le pH » et « pH trop haut », écrites surtout pour le terreau. CANNA (D, systèmes recirculants) décrit une dérive naturelle du pH selon le stade de la plante. Aucune source lue ne mesure cette dérive dans un pot de coco de piment."
+          "fr": "Même logique que « Comprendre le pH » et « pH trop haut » (voir ces pages pour les sources), écrites surtout pour le terreau : l’effet de l’eau calcaire et des engrais n’est pas mesuré ici en coco. CANNA (D, systèmes recirculants) décrit une dérive naturelle du pH selon le stade de la plante. Aucune source lue ne mesure cette dérive dans un pot de coco de piment."
         },
         "sources": [
           {
@@ -218,7 +234,7 @@
             "fr": "Un adulte lit l’étiquette et prépare le produit, avec gants et lunettes"
           },
           {
-            "fr": "Si un produit touche la peau ou les yeux, rince longtemps à l’eau et préviens un adulte"
+            "fr": "Si ça touche l’œil : rince tout de suite à l’eau, et appelle un adulte en même temps. Ne frotte pas ton œil."
           },
           {
             "fr": "Range les flacons fermés, hors de portée des enfants et des animaux"
@@ -235,7 +251,7 @@
       },
       "details": {
         "text": {
-          "fr": "CANNA (D, guide Coco) : mesurer l’EC avant de décider d’ajuster le pH ; ne pas cumuler pH+ et pH−, ce qui dérègle le tampon bicarbonate de l’eau ; les produits sont concentrés et difficiles à doser ; toujours verser l’acide dans l’eau, jamais l’inverse. Les gants et lunettes, et « un adulte prépare le produit », sont les règles de « Comprendre le pH » et de « Lire une étiquette d’engrais ». Aucune dose n’est donnée sur cette page. Pour les gestes détaillés : « Corriger le pH vers le haut » et « Corriger le pH vers le bas »."
+          "fr": "CANNA (D, guide Coco) : mesurer l’EC avant de décider d’ajuster le pH ; ne pas cumuler pH+ et pH−, ce qui dérègle le tampon bicarbonate de l’eau ; les produits sont concentrés et difficiles à doser ; toujours verser l’acide dans l’eau, jamais l’inverse. Les gants et lunettes, et « un adulte prépare le produit », sont les règles de « Comprendre le pH » et de « Lire une étiquette d’engrais ». Le visible « ne mélange jamais pH+ et pH− » est plus fort que la source (« n’en utilise pas trop des deux ») : prudence de la page. Peau : rince longtemps à l’eau et préviens un adulte ; œil : voir « Que faire en cas de contact avec les yeux ». Aucune dose n’est donnée sur cette page. Pour les gestes détaillés : « Corriger le pH vers le haut » et « Corriger le pH vers le bas »."
         },
         "sources": [
           {
