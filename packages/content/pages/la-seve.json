@@ -10,37 +10,207 @@
   "summary": {
     "fr": "Tu distingueras la circulation de l'eau et des minéraux de celle des sucres."
   },
-  "body": [
-    {
-      "kind": "infoRow",
-      "items": [
-        {
-          "fr": "Xylème : eau et ions minéraux, surtout des racines vers les feuilles"
-        },
-        {
-          "fr": "Phloème : sucres et autres molécules, des organes sources vers les organes qui les utilisent"
-        }
-      ]
-    },
-    {
-      "kind": "text",
-      "text": {
-        "fr": "Les feuilles adultes sont souvent des sources de sucres. Les jeunes feuilles, fruits et racines peuvent être des puits. Ces rôles changent avec le stade de la plante."
-      }
-    },
-    {
-      "kind": "callout",
-      "text": {
-        "fr": "La sève élaborée ne descend pas toujours. Le phloème suit la relation source-puits, qui peut changer au cours de la saison."
-      }
-    }
-  ],
   "related": [
-    "comment-la-plante-utilise-la-lumiere"
+    "xyleme-et-phloeme",
+    "stomates",
+    "comprendre-les-racines",
+    "comment-les-racines-absorbent-l-eau",
+    "comment-la-plante-utilise-la-lumiere",
+    "fructification",
+    "charge-en-fruits"
   ],
   "tags": [
     "seve",
     "xyleme",
     "phloeme"
+  ],
+  "body": [],
+  "brief": {
+    "fr": "OpenStax 30.1 et 30.5 (B), manuels de botanique générale. Aucune source sur le piment : dit. Pas de doublon avec xylème et phloème (niveau expert) ni avec la page sur les racines."
+  },
+  "screens": [
+    {
+      "id": "deux-circuits",
+      "icon": "plant",
+      "title": {
+        "fr": "Deux circuits dans la plante"
+      },
+      "text": {
+        "fr": "Une plante a deux circuits de liquide. L'un porte l'eau et les minéraux, l'autre porte le sucre."
+      },
+      "details": {
+        "text": {
+          "fr": "OpenStax 30.1 : le tissu vasculaire est fait de deux tissus conducteurs, le xylème, qui transporte l'eau et les nutriments des racines vers le reste de la plante, et le phloème, qui transporte les sucres et autres composés organiques depuis les feuilles. Le mot « sève » désigne le liquide de chacun des deux. Les anciens noms « sève brute » et « sève élaborée » ne figurent pas dans les manuels lus : la page dit simplement sève du xylème et sève du phloème."
+        },
+        "sources": [
+          {
+            "label": "OpenStax Biology 2e, 30.1 The Plant Body",
+            "url": "https://openstax.org/books/biology-2e/pages/30-1-the-plant-body",
+            "grade": "B"
+          },
+          {
+            "label": "OpenStax Biology 2e, 30.5 Transport of Water and Solutes in Plants",
+            "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-eau-monte",
+      "icon": "drop",
+      "title": {
+        "fr": "L'eau monte des racines"
+      },
+      "text": {
+        "fr": "L'eau et les minéraux du sol montent des racines vers les feuilles. Les tuyaux qui les portent forment le xylème."
+      },
+      "details": {
+        "text": {
+          "fr": "OpenStax 30.5 : le mouvement dans le xylème va toujours dans un seul sens, du sol vers la feuille puis vers l'air. Il ne demande pas d'énergie fournie par la plante : on le dit passif. Les minéraux dont parle le texte sont des nutriments dissous dans l'eau du sol. Manuel général, aucune mesure sur le piment."
+        },
+        "sources": [
+          {
+            "label": "OpenStax Biology 2e, 30.5 Transport of Water and Solutes in Plants",
+            "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "qui-tire",
+      "icon": "sun",
+      "title": {
+        "fr": "Ce sont les feuilles qui tirent"
+      },
+      "text": {
+        "fr": "Quand une feuille perd de l'eau en vapeur, elle tire l'eau dans les tuyaux. Cette perte s'appelle la transpiration."
+      },
+      "details": {
+        "text": {
+          "fr": "OpenStax 30.5 : la transpiration est le moteur principal du mouvement de l'eau dans le xylème. L'évaporation à la surface de la feuille crée une tension qui tire l'eau depuis les racines. La nuit, les stomates se ferment et la transpiration s'arrête : l'eau reste en place grâce à l'attraction des molécules d'eau entre elles et avec les parois des tuyaux. Pour les petites ouvertures qui règlent cette perte, voir « Stomates »."
+        },
+        "sources": [
+          {
+            "label": "OpenStax Biology 2e, 30.5 Transport of Water and Solutes in Plants",
+            "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-sucre-voyage",
+      "icon": "leaf",
+      "title": {
+        "fr": "Le sucre voyage aussi"
+      },
+      "text": {
+        "fr": "Les feuilles fabriquent du sucre avec la lumière. Un second circuit, le phloème, le distribue aux parties de la plante qui en ont besoin."
+      },
+      "details": {
+        "text": {
+          "fr": "OpenStax 30.5 : les sucres produits dans les feuilles, appelés photosynthétats, sont transportés par le phloème, un mouvement appelé translocation. La sève du phloème est une solution qui peut contenir jusqu'à 30 pour cent de sucre, avec des minéraux, des acides aminés et des substances qui règlent la croissance. Pour la fabrication du sucre, voir « Comment la plante utilise la lumière »."
+        },
+        "sources": [
+          {
+            "label": "OpenStax Biology 2e, 30.5 Transport of Water and Solutes in Plants",
+            "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants",
+            "grade": "B"
+          },
+          {
+            "label": "OpenStax Biology 2e, 8.1 Overview of Photosynthesis",
+            "url": "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "source-et-puits",
+      "icon": "scales",
+      "title": {
+        "fr": "Source et puits"
+      },
+      "text": {
+        "fr": "Une partie qui fabrique du sucre est une source, comme une feuille adulte. Une partie qui en consomme est un puits, comme une racine ou une jeune pousse."
+      },
+      "details": {
+        "text": {
+          "fr": "OpenStax 30.5 : les sources sont les structures qui produisent les sucres. Les puits sont les points d'arrivée, par exemple racines, jeunes pousses et graines en formation. Graines, tubercules et bulbes peuvent être source ou puits selon le stade et la saison. Le texte ne parle pas du piment : un fruit de piment en croissance est un puits par analogie avec les graines et les fruits cités."
+        },
+        "sources": [
+          {
+            "label": "OpenStax Biology 2e, 30.5 Transport of Water and Solutes in Plants",
+            "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-plus-proche",
+      "icon": "pin",
+      "title": {
+        "fr": "Vers le puits le plus proche"
+      },
+      "text": {
+        "fr": "Le sucre va en général vers le puits le plus proche. Les feuilles du haut l'envoient vers le bout de la tige, celles du bas vers les racines."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Jeune plante : surtout les racines"
+          },
+          {
+            "fr": "Plante qui pousse : tiges et feuilles"
+          },
+          {
+            "fr": "Plante qui fructifie : graines et fruits"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "OpenStax 30.5 : les produits de la source vont d'ordinaire au puits le plus proche. Les feuilles les plus hautes envoient vers le bout de la tige, les feuilles basses vers les racines, les feuilles du milieu dans les deux sens, contrairement au xylème qui va toujours dans un sens. Le schéma change avec l'âge : d'abord les racines, puis les pousses et les feuilles pendant la croissance, puis les graines et les fruits à la reproduction."
+        },
+        "sources": [
+          {
+            "label": "OpenStax Biology 2e, 30.5 Transport of Water and Solutes in Plants",
+            "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chez-le-piment",
+      "icon": "chili",
+      "title": {
+        "fr": "Et chez le piment ?"
+      },
+      "text": {
+        "fr": "Ces explications valent pour les plantes en général. Aucune source lue ne mesure le trajet de l'eau ou du sucre chez un piment."
+      },
+      "details": {
+        "text": {
+          "fr": "Toutes les sources de cette page sont des manuels de botanique générale. Pour le fruit du poivron, un piment doux, voir « Fructification », qui s'appuie sur une thèse. Les fiches illustrées du dossier de travail sont des brouillons, pas des sources."
+        },
+        "sources": [
+          {
+            "label": "OpenStax Biology 2e, 30.1 The Plant Body",
+            "url": "https://openstax.org/books/biology-2e/pages/30-1-the-plant-body",
+            "grade": "B"
+          },
+          {
+            "label": "OpenStax Biology 2e, 30.5 Transport of Water and Solutes in Plants",
+            "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    }
   ]
 }

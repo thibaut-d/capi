@@ -10,52 +10,181 @@
   "summary": {
     "fr": "Tu reconnaîtras les étapes de la fleur au fruit vert, puis au fruit coloré."
   },
-  "body": [
-    {
-      "kind": "stepFlow",
-      "items": [
-        {
-          "fr": "La fleur s'ouvre et libère son pollen."
-        },
-        {
-          "fr": "Après une nouaison réussie, l'ovaire reste attaché et gonfle."
-        },
-        {
-          "fr": "Le jeune fruit grandit jusqu'au stade vert mûr."
-        },
-        {
-          "fr": "Les pigments changent pendant la maturation."
-        }
-      ]
-    },
-    {
-      "kind": "keyPoints",
-      "items": [
-        {
-          "fr": "Une fleur peut tomber sans former de fruit."
-        },
-        {
-          "fr": "La température influence la nouaison."
-        },
-        {
-          "fr": "Le fruit vert peut déjà être récoltable."
-        },
-        {
-          "fr": "La couleur finale dépend de la variété."
-        }
-      ]
-    },
-    {
-      "kind": "callout",
-      "text": {
-        "fr": "Les 35 à 50 jours jusqu'au stade vert mûr sont un repère de culture, pas une durée identique pour toutes les variétés."
-      }
-    }
+  "related": [
+    "anatomie-d-une-fleur-de-piment",
+    "fleur-fecondee-ou-fleur-perdue",
+    "nouaison",
+    "croissance-du-fruit",
+    "maturation",
+    "changement-de-couleur",
+    "floraison",
+    "fructification"
   ],
-  "related": ["anatomie-d-une-fleur-de-piment", "fleur-fecondee-ou-fleur-perdue", "changement-de-couleur", "floraison", "fructification"],
   "tags": [
     "fleur",
     "fruit",
     "nouaison"
+  ],
+  "body": [],
+  "brief": {
+    "fr": "Vue d'ensemble : nouaison (Cruz-Huerta, Wubs), croissance et vert mûr (NMSU H-230 et H-240), couleur (Hou, H-240). Renvoie vers anatomie, fleur fécondée, croissance et maturation sans répéter leurs détails."
+  },
+  "screens": [
+    {
+      "id": "une-fleur-ouverte",
+      "icon": "flower",
+      "title": {
+        "fr": "Une fleur ouverte, pas encore un fruit"
+      },
+      "text": {
+        "fr": "Une fleur ouverte n'est pas encore un fruit. Pour qu'elle devienne un fruit, il faut que son pollen la féconde."
+      },
+      "details": {
+        "text": {
+          "fr": "Cruz-Huerta (revue sur le poivron doux) : la production de fruit commence par une pollinisation et une fécondation réussies, sinon la fleur vieillit et aucun fruit ne se forme. La même thèse cite des fruits sans fécondation dans certains cas, par exemple sous températures extrêmes, sans les détailler ici. Détail des parties de la fleur dans « Anatomie d'une fleur de piment »."
+        },
+        "sources": [
+          {
+            "label": "Cruz-Huerta 2010, thèse de l'Université de Floride (revue de littérature sur le poivron doux)",
+            "url": "https://ufdcimages.uflib.ufl.edu/uf/e0/04/12/06/00001/cruzhuerta_n.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "petales-tombent",
+      "icon": "check",
+      "title": {
+        "fr": "Les pétales tombent, l'ovaire reste"
+      },
+      "text": {
+        "fr": "Quand la fleur a noué, ses pétales tombent mais sa base verte, l'ovaire, reste et grossit. Chez le poivron étudié, c'est trois à quatre jours après l'ouverture."
+      },
+      "details": {
+        "text": {
+          "fr": "Cruz-Huerta (thèse, poivron doux Legionnaire en chambre de culture) : la chute des pétales a lieu environ 3 à 4 jours après l'ouverture, et le fruit qui continue de se développer après elle est retenu comme noué. Repère tiré d'un poivron doux, pas mesuré sur un piment fort. Voir « Nouaison » et « Fleur fécondée ou fleur perdue »."
+        },
+        "sources": [
+          {
+            "label": "Cruz-Huerta 2010, thèse de l'Université de Floride (revue de littérature sur le poivron doux)",
+            "url": "https://ufdcimages.uflib.ufl.edu/uf/e0/04/12/06/00001/cruzhuerta_n.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fleur-perdue",
+      "icon": "flag",
+      "title": {
+        "fr": "Une fleur peut tomber"
+      },
+      "text": {
+        "fr": "Une fleur peut aussi tomber sans former de fruit. Chez le poivron doux de serre, moins d'une fleur sur trois donnait un fruit à récolter."
+      },
+      "details": {
+        "text": {
+          "fr": "Wubs (thèse de Wageningen, 2010, texte intégral lu) : chez le poivron doux, seules 20 à 30 pour cent des fleurs donnent un fruit récoltable, chiffre de Marcelis et coll. 2004. Une cause principale est la concurrence entre fleurs et fruits d'un même plant. Culture en serre, un chiffre qui ne se transpose pas tel quel à un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Wubs 2010, thèse de Wageningen",
+            "url": "https://edepot.wur.nl/150654",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fruit-grossit",
+      "icon": "ruler",
+      "title": {
+        "fr": "Le fruit grossit, tout vert"
+      },
+      "text": {
+        "fr": "Le jeune fruit grossit d'abord en vert. Pour les piments de champ, la longueur finale arrive en quatre à cinq semaines."
+      },
+      "figure": {
+        "value": "4 à 5",
+        "unit": "semaines",
+        "label": {
+          "fr": "pour la longueur finale, piments de champ"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU H-230 (piments de champ du Nouveau-Mexique) : les piments atteignent d'ordinaire leur longueur finale en 4 à 5 semaines, et le poids augmente quand la paroi s'épaissit. Le détail de cette croissance est dans « Croissance du fruit »."
+        },
+        "sources": [
+          {
+            "label": "NMSU, guide H-230, Growing chiles in New Mexico",
+            "url": "https://pubs.nmsu.edu/_h/H230/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vert-mur",
+      "icon": "fruit",
+      "title": {
+        "fr": "Le stade vert mûr"
+      },
+      "text": {
+        "fr": "Le fruit atteint le stade vert mûr trente-cinq à cinquante jours après la fleur, dans les piments de champ. C'est un repère, pas une durée pour tous."
+      },
+      "figure": {
+        "value": "35 à 50",
+        "unit": "jours",
+        "label": {
+          "fr": "de la fleur au vert mûr, piments de champ"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU H-230 : le fruit atteint normalement le stade vert mûr 35 à 50 jours après la floraison. NMSU H-240 (jardins) : 45 à 55 jours après la pollinisation, par temps frais le fruit est retardé. Les deux fiches parlent de piments de climat chaud du Nouveau-Mexique. La variété et les conditions déplacent ces durées, voir « Maturation »."
+        },
+        "sources": [
+          {
+            "label": "NMSU, guide H-230, Growing chiles in New Mexico",
+            "url": "https://pubs.nmsu.edu/_h/H230/",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, guide H-240, Growing chile peppers in gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/index.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "puis-la-couleur",
+      "icon": "color",
+      "title": {
+        "fr": "Puis la couleur"
+      },
+      "text": {
+        "fr": "Un fruit vert mûr peut déjà être cueilli. Laissé sur la plante, il change de couleur, qui dépend de la variété."
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU H-240 : les poivrons sont normalement récoltés au stade vert mûr, et laissés sur la plante ils peuvent rougir, jaunir, orangir ou brunir à maturité. Hou et coll. 2018 : chez un petit piment fort suivi de une à six semaines, les fruits passaient du vert au rouge complet avec une coloration visible dès la quatrième semaine. Voir « Changement de couleur »."
+        },
+        "sources": [
+          {
+            "label": "NMSU, guide H-240, Growing chile peppers in gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/index.html",
+            "grade": "B"
+          },
+          {
+            "label": "Hou et coll. 2018, BMC Plant Biology",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6086059/",
+            "grade": "A"
+          }
+        ]
+      }
+    }
   ]
 }

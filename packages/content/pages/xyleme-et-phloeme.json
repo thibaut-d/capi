@@ -10,49 +10,198 @@
   "summary": {
     "fr": "Tu compareras les deux réseaux conducteurs qui relient racines, feuilles, fleurs et fruits."
   },
-  "body": [
-    {
-      "kind": "infoRow",
-      "items": [
-        {
-          "fr": "Xylème : cellules conductrices souvent mortes à maturité"
-        },
-        {
-          "fr": "Phloème : tubes criblés vivants et cellules compagnes"
-        },
-        {
-          "fr": "Xylème : eau et minéraux"
-        },
-        {
-          "fr": "Phloème : sucres selon les sources et les puits"
-        }
-      ]
-    },
-    {
-      "kind": "keyPoints",
-      "items": [
-        {
-          "fr": "Les deux tissus forment des faisceaux voisins."
-        },
-        {
-          "fr": "Le xylème monte surtout avec la transpiration."
-        },
-        {
-          "fr": "Le phloème peut transporter dans des directions différentes selon les organes."
-        }
-      ]
-    },
-    {
-      "kind": "callout",
-      "text": {
-        "fr": "Dire que le xylème monte et que le phloème descend aide au début, mais le phloème suit surtout les besoins de chaque organe."
-      }
-    }
+  "related": [
+    "la-seve",
+    "stomates",
+    "comprendre-les-racines",
+    "comment-les-racines-absorbent-l-eau",
+    "anatomie-d-un-plant-de-piment",
+    "comment-la-plante-utilise-la-lumiere"
   ],
-  "related": [],
   "tags": [
     "xyleme",
     "phloeme",
     "biologie"
+  ],
+  "body": [],
+  "brief": {
+    "fr": "OpenStax 30.1 (B) pour les cellules, 30.5 (B) pour les mouvements. Page niveau expert : détails plus riches que « La sève ». Aucune mesure sur le piment."
+  },
+  "screens": [
+    {
+      "id": "deux-reseaux",
+      "icon": "plant",
+      "title": {
+        "fr": "Deux réseaux voisins"
+      },
+      "text": {
+        "fr": "Le xylème et le phloème sont deux réseaux de tuyaux qui relient les racines, les feuilles et les fruits. Ils forment ensemble le tissu vasculaire."
+      },
+      "details": {
+        "text": {
+          "fr": "OpenStax 30.1 : le tissu vasculaire est un tissu complexe fait de deux tissus conducteurs, xylème et phloème. Sur une coupe de racine de courge, chaque faisceau vasculaire a de grands vaisseaux de xylème vers l'intérieur et de plus petites cellules de phloème vers l'extérieur. Manuel général, la page ne dit rien du piment."
+        },
+        "sources": [
+          {
+            "label": "OpenStax Biology 2e, 30.1 The Plant Body",
+            "url": "https://openstax.org/books/biology-2e/pages/30-1-the-plant-body",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "xyleme-cellules",
+      "icon": "drop",
+      "title": {
+        "fr": "Xylème : des tuyaux vides"
+      },
+      "text": {
+        "fr": "Les tuyaux du xylème sont des cellules mortes une fois adultes. Il ne reste que leur paroi, par où l'eau passe."
+      },
+      "details": {
+        "text": {
+          "fr": "OpenStax 30.1 : le xylème comprend trois types de cellules, les éléments de vaisseau et les trachéides, qui conduisent l'eau, et le parenchyme. Sa légende dit que les cellules du xylème sont mortes à maturité fonctionnelle. L'expression « il ne reste que leur paroi » est une façon simple de dire cela."
+        },
+        "sources": [
+          {
+            "label": "OpenStax Biology 2e, 30.1 The Plant Body",
+            "url": "https://openstax.org/books/biology-2e/pages/30-1-the-plant-body",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "phloeme-cellules",
+      "icon": "heart",
+      "title": {
+        "fr": "Phloème : des tubes vivants"
+      },
+      "text": {
+        "fr": "Les tubes du phloème sont vivants. Chaque tube est aidé par une cellule voisine, la cellule compagne, qui lui fournit de l'énergie."
+      },
+      "details": {
+        "text": {
+          "fr": "OpenStax 30.5 : les éléments de tube criblé ont un contenu réduit et sont reliés par des plaques criblées percées de pores qui permettent un écoulement en masse sous pression. Les cellules compagnes sont associées à chaque tube, assurent les activités métaboliques et fournissent l'énergie. OpenStax 30.1 : les cellules du phloème sont vivantes."
+        },
+        "sources": [
+          {
+            "label": "OpenStax Biology 2e, 30.5 Transport of Water and Solutes in Plants",
+            "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants",
+            "grade": "B"
+          },
+          {
+            "label": "OpenStax Biology 2e, 30.1 The Plant Body",
+            "url": "https://openstax.org/books/biology-2e/pages/30-1-the-plant-body",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "xyleme-moteur",
+      "icon": "sun",
+      "title": {
+        "fr": "Le xylème est tiré"
+      },
+      "text": {
+        "fr": "L'eau monte dans le xylème parce que les feuilles la tirent en transpirant. La plante ne dépense pas d'énergie pour la pousser."
+      },
+      "details": {
+        "text": {
+          "fr": "OpenStax 30.5 : la transpiration est un processus passif, sans énergie sous forme d'ATP, et le moteur principal du mouvement de l'eau dans le xylème. L'énergie vient de la différence entre l'eau du sol et l'eau de l'air. La pression des racines joue un petit rôle, voir « Comment les racines absorbent l'eau »."
+        },
+        "sources": [
+          {
+            "label": "OpenStax Biology 2e, 30.5 Transport of Water and Solutes in Plants",
+            "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "phloeme-moteur",
+      "icon": "scales",
+      "title": {
+        "fr": "Le phloème est poussé"
+      },
+      "text": {
+        "fr": "Dans le phloème, le sucre entre dans les tubes près de la source. L'eau le suit, la pression monte et le liquide est poussé vers le puits."
+      },
+      "details": {
+        "text": {
+          "fr": "OpenStax 30.5 : le saccharose est chargé activement dans les tubes, ce qui demande de l'énergie. Cela baisse le potentiel hydrique, l'eau venue du xylème entre par osmose et la pression positive pousse la sève vers les puits, où le sucre est déchargé. Le chiffre de la page, jusqu'à 30 pour cent de sucre dans la sève, vient du même texte."
+        },
+        "sources": [
+          {
+            "label": "OpenStax Biology 2e, 30.5 Transport of Water and Solutes in Plants",
+            "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-sens-ou-deux",
+      "icon": "pin",
+      "title": {
+        "fr": "Un sens ou plusieurs"
+      },
+      "text": {
+        "fr": "Le xylème va toujours dans le même sens, du sol vers l'air. Le phloème va d'une source vers un puits, dans le sens qui convient."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Xylème : un seul sens, vers le haut"
+          },
+          {
+            "fr": "Phloème : de la source vers le puits"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "OpenStax 30.5 : le flux dans le xylème est toujours unidirectionnel, du sol à la feuille puis à l'atmosphère. Pour le phloème, les feuilles hautes envoient vers le haut, les basses vers les racines et celles du milieu dans les deux sens. Dire que le phloème « descend » est donc une simplification utile au début."
+        },
+        "sources": [
+          {
+            "label": "OpenStax Biology 2e, 30.5 Transport of Water and Solutes in Plants",
+            "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pour-aller-plus-loin",
+      "icon": "book",
+      "title": {
+        "fr": "Pour aller plus loin"
+      },
+      "text": {
+        "fr": "Pour la version simple, lis « La sève ». Pour les petits trous par où l'eau sort des feuilles, lis « Stomates »."
+      },
+      "details": {
+        "text": {
+          "fr": "Cette page est de niveau expert : elle ajoute les cellules et les moteurs de chaque réseau à la page « La sève ». Aucune source lue ne décrit ces tissus chez le piment, et la page « Anatomie d'un plant de piment » reste la référence pour les parties visibles."
+        },
+        "sources": [
+          {
+            "label": "OpenStax Biology 2e, 30.1 The Plant Body",
+            "url": "https://openstax.org/books/biology-2e/pages/30-1-the-plant-body",
+            "grade": "B"
+          },
+          {
+            "label": "OpenStax Biology 2e, 30.5 Transport of Water and Solutes in Plants",
+            "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    }
   ]
 }

@@ -10,48 +10,200 @@
   "summary": {
     "fr": "Tu suivras le grossissement d'un piment jusqu'au stade vert mûr, avant sa coloration finale."
   },
-  "body": [
-    {
-      "kind": "stepFlow",
-      "items": [
-        {
-          "fr": "Après la nouaison, le jeune fruit commence à grossir."
-        },
-        {
-          "fr": "Le fruit s'allonge et se remplit."
-        },
-        {
-          "fr": "Sa longueur finale arrive souvent en quatre à cinq semaines."
-        },
-        {
-          "fr": "La couleur mûre apparaît ensuite."
-        }
-      ]
-    },
-    {
-      "kind": "infoRow",
-      "items": [
-        {
-          "fr": "Floraison → fruit vert mûr : environ 35 à 50 jours dans la référence NMSU"
-        },
-        {
-          "fr": "La variété et les conditions déplacent ce calendrier"
-        }
-      ]
-    },
-    {
-      "kind": "callout",
-      "text": {
-        "fr": "Un fruit qui a fini de grandir n'est pas forcément arrivé à sa couleur ou à son profil aromatique final."
-      }
-    }
-  ],
   "related": [
+    "de-la-fleur-au-fruit",
+    "nouaison",
+    "maturation",
+    "changement-de-couleur",
+    "pourquoi-un-fruit-tarde-a-murir",
+    "charge-en-fruits",
     "fructification"
   ],
   "tags": [
     "fruit",
     "croissance",
     "maturation"
+  ],
+  "body": [],
+  "brief": {
+    "fr": "Cruz-Huerta (revue de littérature, poivron doux) pour la courbe et la forme, NMSU H-230 (B) pour la longueur, Hou 2018 (A) pour les stades. Pas de doublon avec Maturation (calendrier) ni Fructification (sucre)."
+  },
+  "screens": [
+    {
+      "id": "apres-la-nouaison",
+      "icon": "timer",
+      "title": {
+        "fr": "Un fruit qui grossit par étapes"
+      },
+      "text": {
+        "fr": "Suivi semaine après semaine, un petit piment fort passait de petit fruit vert à gros fruit vert. La couleur ne commençait qu'à la quatrième semaine."
+      },
+      "details": {
+        "text": {
+          "fr": "Hou et coll. 2018 (Capsicum frutescens en serre, un seul type de piment fort) : six stades à 1, 2, 3, 4, 5 et 6 semaines après la floraison, jeune vert, petit vert, grand vert, début de coloration, brun, rouge complet. Les quatre derniers stades correspondent au début de la maturation. Les durées varient avec l'espèce et la variété, voir « Maturation »."
+        },
+        "sources": [
+          {
+            "label": "Hou et coll. 2018, BMC Plant Biology",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6086059/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "longueur-vite",
+      "icon": "ruler",
+      "title": {
+        "fr": "La longueur vient vite"
+      },
+      "text": {
+        "fr": "Chez les piments de champ, le fruit atteint sa longueur finale en quatre à cinq semaines. Ensuite sa paroi s'épaissit et il devient plus lourd."
+      },
+      "figure": {
+        "value": "4 à 5",
+        "unit": "semaines",
+        "label": {
+          "fr": "pour la longueur finale, piments de champ"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU H-230 : les piments atteignent d'ordinaire leur pleine longueur en 4 à 5 semaines, le poids augmente à mesure que la paroi s'épaissit, et le stade vert mûr arrive 35 à 50 jours après la floraison. Fiche sur les piments de champ du Nouveau-Mexique, pas sur le piment en pot."
+        },
+        "sources": [
+          {
+            "label": "NMSU, guide H-230, Growing chiles in New Mexico",
+            "url": "https://pubs.nmsu.edu/_h/H230/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "forme-avant",
+      "icon": "shape",
+      "title": {
+        "fr": "La forme se décide tôt"
+      },
+      "text": {
+        "fr": "Chez le poivron, un piment doux, la forme du fruit se décide surtout avant l'ouverture de la fleur. Chez les fruits très longs, elle se précise après."
+      },
+      "details": {
+        "text": {
+          "fr": "Cruz-Huerta (revue, citant Munting 1974 et d'autres) : chez les poivrons ronds ou ovoïdes, la forme est fixée avant la pollinisation par la division des cellules. Chez les génotypes à fruit long, la division et l'allongement après l'ouverture comptent aussi. Aucune mesure lue sur un piment fort : le texte ne dit pas où se placent les piments de petit calibre."
+        },
+        "sources": [
+          {
+            "label": "Cruz-Huerta 2010, thèse de l'Université de Floride (revue de littérature sur le poivron doux)",
+            "url": "https://ufdcimages.uflib.ufl.edu/uf/e0/04/12/06/00001/cruzhuerta_n.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "poids-avant-couleur",
+      "icon": "scales",
+      "title": {
+        "fr": "Le poids s'arrête avant la couleur"
+      },
+      "text": {
+        "fr": "Chez un poivron de serre, le poids frais cesse de monter avant que le fruit soit rouge. Il continue pourtant de gagner de la matière sèche, le poids sans l'eau."
+      },
+      "details": {
+        "text": {
+          "fr": "Cruz-Huerta (revue, poivron doux) : pour la variété Mazurka, le poids frais atteint son maximum entre 40 et 45 jours après l'ouverture, au stade vert vendable, alors que le poids sec monte jusqu'à 60-65 jours, au stade rouge vendable. Domino demande 56 jours puis 77 jours, California 80 puis 100 jours. La croissance suit en général une courbe en S."
+        },
+        "sources": [
+          {
+            "label": "Cruz-Huerta 2010, thèse de l'Université de Floride (revue de littérature sur le poivron doux)",
+            "url": "https://ufdcimages.uflib.ufl.edu/uf/e0/04/12/06/00001/cruzhuerta_n.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "variete-et-chaleur",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Variété et chaleur changent le temps"
+      },
+      "text": {
+        "fr": "Selon la variété, un poivron met de soixante-cinq à plus de cent jours pour arriver à maturité. Une température moyenne plus haute raccourcit cette durée."
+      },
+      "details": {
+        "text": {
+          "fr": "Cruz-Huerta (revue) : maturité vers 65 jours après l'ouverture pour Mazurka et Ariane, 75 pour Domino, plus de 100 pour California. Pour la variété Delphin, la période de croissance diminuait quand la température moyenne montait. NMSU H-240 : le temps frais retarde la maturité. Poivrons doux de serre, pas des piments forts en pot."
+        },
+        "sources": [
+          {
+            "label": "Cruz-Huerta 2010, thèse de l'Université de Floride (revue de littérature sur le poivron doux)",
+            "url": "https://ufdcimages.uflib.ufl.edu/uf/e0/04/12/06/00001/cruzhuerta_n.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, guide H-240, Growing chile peppers in gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/index.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-fini-de-murir",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Fini de grandir, pas fini de mûrir"
+      },
+      "text": {
+        "fr": "Un fruit qui ne grandit plus n'a pas fini de mûrir. La couleur arrive ensuite, avec des changements de sucres et de pigments."
+      },
+      "details": {
+        "text": {
+          "fr": "Hou et coll. 2018 : au début de la coloration, les teneurs en glucose, fructose et caroténoïdes (pigments jaunes à rouges) montent vite, tandis que saccharose et amidon baissent nettement. Un seul piment fort étudié. Pour les causes d'un retard, voir « Pourquoi un fruit tarde à mûrir »."
+        },
+        "sources": [
+          {
+            "label": "Hou et coll. 2018, BMC Plant Biology",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6086059/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "et-chez-toi",
+      "icon": "pot",
+      "title": {
+        "fr": "Et chez toi ?"
+      },
+      "text": {
+        "fr": "Aucun chiffre lu ne dit combien de jours met un piment en pot. Si ton fruit est lent, lis « Pourquoi un fruit tarde à mûrir »."
+      },
+      "details": {
+        "text": {
+          "fr": "Les chiffres de cette page viennent de poivrons doux de serre, de piments de champ et d'un petit piment fort en serre. Aucune source lue ne donne une courbe de croissance pour un piment en pot. « Charge en fruits » traite du nombre de fruits que garde un plant."
+        },
+        "sources": [
+          {
+            "label": "Cruz-Huerta 2010, thèse de l'Université de Floride (revue de littérature sur le poivron doux)",
+            "url": "https://ufdcimages.uflib.ufl.edu/uf/e0/04/12/06/00001/cruzhuerta_n.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, guide H-230, Growing chiles in New Mexico",
+            "url": "https://pubs.nmsu.edu/_h/H230/",
+            "grade": "B"
+          },
+          {
+            "label": "Hou et coll. 2018, BMC Plant Biology",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6086059/",
+            "grade": "A"
+          }
+        ]
+      }
+    }
   ]
 }
