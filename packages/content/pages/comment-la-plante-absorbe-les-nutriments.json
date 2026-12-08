@@ -1,26 +1,205 @@
 {
   "id": "comment-la-plante-absorbe-les-nutriments",
   "domain": "10-nutrition",
-  "title": { "fr": "Comment la plante absorbe les nutriments" },
+  "title": {
+    "fr": "Comment la plante absorbe les nutriments"
+  },
   "level": 2,
   "scope": "universel",
   "status": "published",
-  "summary": { "fr": "Tu suivras le trajet des éléments minéraux, de l’eau du substrat jusqu’aux organes de la plante." },
-  "body": [
-    { "kind": "stepFlow", "items": [
-      { "fr": "Les éléments minéraux deviennent disponibles sous forme d’ions dans l’eau du substrat." },
-      { "fr": "Les racines prélèvent l’eau et les ions disponibles." },
-      { "fr": "Les tissus conducteurs les transportent vers les organes en croissance." },
-      { "fr": "La plante les utilise dans ses cellules, ses enzymes et ses molécules." }
-    ] },
-    { "kind": "keyPoints", "items": [
-      { "fr": "PRÉSENT ≠ DISPONIBLE" },
-      { "fr": "L’eau porte les ions jusqu’aux racines" },
-      { "fr": "Le pH et l’état des racines modifient l’accès aux éléments" }
-    ] },
-    { "kind": "callout", "text": { "fr": "Ajouter de l’engrais ne garantit pas son absorption. Sans eau disponible ou avec des racines abîmées, les ions restent mal accessibles." } },
-    { "kind": "text", "text": { "fr": "Une matière organique doit d’abord être transformée en formes minérales disponibles. La plante n’absorbe pas directement un morceau de compost." } }
+  "summary": {
+    "fr": "Tu suivras le trajet des éléments minéraux, de l’eau du substrat jusqu’aux organes de la plante."
+  },
+  "related": [
+    "comment-les-racines-absorbent-l-eau",
+    "comprendre-le-ph",
+    "mesurer-le-ph",
+    "comprendre-les-engrais",
+    "macroelements",
+    "oligoelements",
+    "engrais-mineral-ou-organique",
+    "accumulation-de-sels",
+    "corriger-une-carence-verifier-avant-d-agir",
+    "feuilles-jaunes"
   ],
-  "related": [],
-  "tags": ["nutrition", "racines", "absorption"]
+  "tags": [
+    "nutrition",
+    "racines",
+    "absorption"
+  ],
+  "body": [],
+  "brief": {
+    "fr": "TAMU (B) pour les formes et le mode d’entrée, Cornell (B) et UMass (B) pour eau, chaleur et pH, UC IPM (B) pour les racines. Pas de trajet interne documenté sur piment : dit."
+  },
+  "screens": [
+    {
+      "id": "ions",
+      "icon": "droplet",
+      "title": {
+        "fr": "Les éléments se dissolvent"
+      },
+      "text": {
+        "fr": "Une plante ne prend que des éléments dissous dans l’eau, sous une forme précise appelée ion. Un ion est un tout petit morceau qui porte une charge électrique."
+      },
+      "details": {
+        "text": {
+          "fr": "Texas A&M : pour être utilisé, un nutriment doit être sous forme d’ion positif ou négatif. UNH : les nutriments utiles sont sous forme d’ions, comme le nitrate, le potassium ou le phosphate. La fiche de Texas A&M ajoute que presque tous entrent par les racines, le carbone entrant par les pores des feuilles."
+        },
+        "sources": [
+          {
+            "label": "Texas A&M AgriLife Extension, Essential nutrients for plants",
+            "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants",
+            "grade": "B"
+          },
+          {
+            "label": "University of New Hampshire Extension, Using fertilizers and potting soil to grow plants",
+            "url": "https://extension.unh.edu/resource/using-fertilizers-potting-soil-grow-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trajet",
+      "icon": "plant",
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Les éléments se dissolvent en ions dans l’eau du terreau."
+          },
+          {
+            "fr": "Les racines prennent l’eau et les ions."
+          },
+          {
+            "fr": "La plante déplace une partie des ions vers ses organes."
+          },
+          {
+            "fr": "Elle les utilise dans ses cellules et ses enzymes."
+          }
+        ]
+      },
+      "title": {
+        "fr": "Le trajet en quatre temps"
+      },
+      "text": {
+        "fr": "L’eau du terreau porte les ions jusqu’aux racines. La plante les prend, puis les déplace là où elle en a besoin."
+      },
+      "details": {
+        "text": {
+          "fr": "Texas A&M, tableau 1 : l’azote, le potassium, le calcium, le magnésium et le soufre arrivent surtout portés par l’eau, nommée flux de masse. Le phosphore, le fer, le zinc, le manganèse et le bore sont surtout pris au contact des racines. Cornell : certains éléments sont déplacés par la plante vers où elle en a besoin, d’autres restent où ils sont utilisés. Aucune des sources lues ne décrit le trajet interne du piment."
+        },
+        "sources": [
+          {
+            "label": "Texas A&M AgriLife Extension, Essential nutrients for plants",
+            "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "present-disponible",
+      "icon": "search",
+      "title": {
+        "fr": "Présent n’est pas disponible"
+      },
+      "text": {
+        "fr": "Un élément peut être dans le terreau sans que la plante le prenne. Le fer présent ne suffit pas, il doit être sous la bonne forme."
+      },
+      "details": {
+        "text": {
+          "fr": "Texas A&M : une plante ne peut pas utiliser un élément qui n’est pas sous la bonne forme d’ion, même présent en grande quantité. L’exemple de la fiche est le fer, dont la présence ne garantit pas assez d’ions Fe²⁺ ou Fe³⁺. La page « Fer » du guide dit pourquoi le pH compte."
+        },
+        "sources": [
+          {
+            "label": "Texas A&M AgriLife Extension, Essential nutrients for plants",
+            "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "organique",
+      "icon": "recycle",
+      "title": {
+        "fr": "Le compost doit d’abord être défait"
+      },
+      "text": {
+        "fr": "La plante ne peut pas prendre un morceau de compost ou de feuille morte. Des microbes, de tout petits êtres vivants, le défont d’abord en éléments minéraux."
+      },
+      "details": {
+        "text": {
+          "fr": "Texas A&M : une plante ne peut pas utiliser des composés organiques comme ceux du fumier ou des feuilles mortes avant qu’ils soient défaits en formes ioniques. Les microbes les transforment en composés minéraux, ce qu’on nomme minéralisation. Des champignons du sol aident aussi certaines plantes à prendre le phosphore en augmentant le contact entre sol et racines. La page « Engrais minéral ou organique ? » parle de la vitesse en pot."
+        },
+        "sources": [
+          {
+            "label": "Texas A&M AgriLife Extension, Essential nutrients for plants",
+            "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eau-chaleur-ph",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Eau, chaleur et acidité comptent"
+      },
+      "text": {
+        "fr": "Les racines ont besoin d’assez d’eau, d’une bonne chaleur et d’un pH adapté. Le pH mesure l’acidité du terreau et change ce que les racines peuvent prendre."
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell : les nutriments doivent être sous une forme utilisable, et l’humidité, la température et le pH du sol doivent convenir. UMass : le pH du substrat décide des réactions chimiques qui rendent les éléments disponibles. Pour des plants de massif en substrat sans terre, la plage optimale citée est 5,5 à 6,5. Aucune source lue ne donne la plage pour un piment en pot : la page n’en donne pas."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          },
+          {
+            "label": "New England Vegetable Management Guide, Growing media and nutrition",
+            "url": "https://nevegetable.org/vegetable-transplant-production/growing-media-and-nutrition",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "racines-saines",
+      "icon": "pot",
+      "title": {
+        "fr": "Des racines abîmées prennent mal"
+      },
+      "text": {
+        "fr": "Ajouter de l’engrais ne garantit pas qu’il soit pris. Contrôle d’abord l’eau et les racines."
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : les signes de manque viennent souvent de tout ce qui abîme les racines ou freine leur croissance, comme le sol tassé, le mauvais drainage ou un pH haut, ce qui limite la prise des nutriments. La fiche parle d’ornement et d’arbres, pas du piment. Texas A&M : l’eau et les racines passent avant d’épandre un engrais. Voir la page « Corriger une carence : vérifier avant d’agir »."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Potassium deficiency",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISORDERS/potassiumdeficiency.html",
+            "grade": "B"
+          },
+          {
+            "label": "Texas A&M AgriLife Extension, Essential nutrients for plants",
+            "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
 }

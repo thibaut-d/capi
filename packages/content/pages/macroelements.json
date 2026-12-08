@@ -1,23 +1,197 @@
 {
   "id": "macroelements",
   "domain": "10-nutrition",
-  "title": { "fr": "Macroéléments" },
+  "title": {
+    "fr": "Macroéléments"
+  },
   "level": 2,
   "scope": "universel",
   "status": "published",
-  "summary": { "fr": "Tu distingueras les six éléments minéraux dont une plante a besoin en plus grande quantité." },
-  "body": [
-    { "kind": "infoRow", "items": [
-      { "fr": "AZOTE · protéines et croissance" },
-      { "fr": "PHOSPHORE · énergie et acides nucléiques" },
-      { "fr": "POTASSIUM · équilibre de l’eau et activité cellulaire" },
-      { "fr": "CALCIUM · parois et nouvelles cellules" },
-      { "fr": "MAGNÉSIUM · chlorophylle et enzymes" },
-      { "fr": "SOUFRE · acides aminés et protéines" }
-    ] },
-    { "kind": "text", "text": { "fr": "Azote, phosphore et potassium sont souvent appelés éléments primaires. Calcium, magnésium et soufre sont dits secondaires. Tous sont des macroéléments : la plante en utilise davantage que les oligoéléments." } },
-    { "kind": "callout", "text": { "fr": "Une feuille décolorée ne suffit pas à nommer une carence. Plusieurs manques, excès ou problèmes de racines peuvent produire des signes proches." } }
+  "summary": {
+    "fr": "Tu distingueras les six éléments minéraux dont une plante a besoin en plus grande quantité."
+  },
+  "related": [
+    "azote",
+    "phosphore",
+    "potassium",
+    "calcium",
+    "magnesium",
+    "soufre",
+    "calmag",
+    "oligoelements",
+    "comprendre-npk",
+    "comprendre-les-engrais",
+    "comment-la-plante-absorbe-les-nutriments",
+    "feuilles-jaunes",
+    "lire-une-etiquette-d-engrais"
   ],
-  "related": ["phosphore", "soufre", "calmag"],
-  "tags": ["nutrition", "macroelements", "mineraux"]
+  "tags": [
+    "nutrition",
+    "macroelements",
+    "mineraux"
+  ],
+  "body": [],
+  "brief": {
+    "fr": "TAMU (B) pour les groupes, fonctions et parts. Mosaic (D) seulement pour la différence de mots. Pas de dose, pas de seuil pour le piment en pot. Voisines : azote, phosphore, potassium, calcium, magnesium, soufre, calmag."
+  },
+  "screens": [
+    {
+      "id": "six-elements",
+      "icon": "scales",
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Primaires : azote, phosphore, potassium"
+          },
+          {
+            "fr": "Secondaires : calcium, magnésium, soufre"
+          }
+        ]
+      },
+      "title": {
+        "fr": "Six éléments en grande quantité"
+      },
+      "text": {
+        "fr": "Azote, phosphore et potassium sont dits primaires, calcium, magnésium et soufre secondaires. Ensemble, ce sont les six macroéléments, ceux dont la plante a besoin le plus."
+      },
+      "details": {
+        "text": {
+          "fr": "Texas A&M classe en primaires l’azote, le phosphore, le potassium, mais aussi le carbone, l’hydrogène et l’oxygène, et en secondaires le calcium, le magnésium et le soufre. Le fabricant d’engrais lu réserve « macronutriments » à l’azote, au phosphore et au potassium. Le guide garde six éléments minéraux sous le nom de macroéléments. Les mots varient donc d’une source à l’autre."
+        },
+        "sources": [
+          {
+            "label": "Texas A&M AgriLife Extension, Essential nutrients for plants",
+            "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Mosaic Crop Nutrition, 17 key nutrients (page d’un fabricant d’engrais)",
+            "url": "https://www.cropnutrition.com/crop-nutrition/key-nutrients/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-trois-premiers",
+      "icon": "leaf",
+      "title": {
+        "fr": "Azote, phosphore, potassium"
+      },
+      "text": {
+        "fr": "L’azote sert aux protéines et à la chlorophylle. Le phosphore aide à fabriquer les cellules, et le potassium à gérer l’eau."
+      },
+      "details": {
+        "text": {
+          "fr": "Texas A&M, tableau 1 : azote, protéines, acides aminés, chlorophylle, formation des cellules. Phosphore, formation des cellules, synthèse des protéines, métabolisme des graisses et des glucides. Potassium, régulation de l’eau, activité des enzymes. Les fiches « Azote », « Phosphore » et « Potassium » donnent les signes de manque et d’excès."
+        },
+        "sources": [
+          {
+            "label": "Texas A&M AgriLife Extension, Essential nutrients for plants",
+            "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-trois-du-milieu",
+      "icon": "flask",
+      "title": {
+        "fr": "Calcium, magnésium, soufre"
+      },
+      "text": {
+        "fr": "Le magnésium sert à la chlorophylle, et le soufre à fabriquer les protéines. Le calcium compte pour les racines, et sa page dit le reste."
+      },
+      "details": {
+        "text": {
+          "fr": "Texas A&M, tableau 1 : calcium, perméabilité des racines et activité des enzymes. Magnésium, chlorophylle, formation et métabolisme des graisses. Soufre, formation des protéines, des acides aminés, des vitamines et des huiles. Les fiches « Calcium », « Magnésium » et « Soufre » du guide s’appuient sur d’autres lectures pour le calcium et ses parois cellulaires."
+        },
+        "sources": [
+          {
+            "label": "Texas A&M AgriLife Extension, Essential nutrients for plants",
+            "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-la-meme-quantite",
+      "icon": "ruler",
+      "title": {
+        "fr": "Pas la même quantité"
+      },
+      "text": {
+        "fr": "Dans un tableau de référence, l’azote et le potassium forment la plus grande part, et le soufre la plus petite. Le calcium dépasse même le phosphore."
+      },
+      "details": {
+        "text": {
+          "fr": "Texas A&M, part de chaque élément dans la plante : azote 1,75 pour cent, potassium 1,5, calcium 0,5, phosphore 0,25, magnésium 0,2, soufre 0,03. Le tableau ne dit pas si la part est calculée sur la plante fraîche ou sèche, ni pour quelle espèce. « Primaire » et « secondaire » ne rangent donc pas par quantité : le phosphore, primaire, est moins présent que le calcium, secondaire."
+        },
+        "sources": [
+          {
+            "label": "Texas A&M AgriLife Extension, Essential nutrients for plants",
+            "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-plus-rare",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Le plus rare freine tout"
+      },
+      "text": {
+        "fr": "La croissance s’arrête au niveau de l’élément le plus rare. Ajouter un élément déjà assez présent n’aide pas."
+      },
+      "details": {
+        "text": {
+          "fr": "Texas A&M : la croissance est limitée par le nutriment qui est en plus faible quantité. Clemson : quand le phosphore et le potassium sont déjà assez présents, en ajouter n’a pas d’avantage et fait perdre de l’argent. Aucune fiche lue ne dit lequel limite un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Texas A&M AgriLife Extension, Essential nutrients for plants",
+            "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson Cooperative Extension, Reading a fertilizer label (HGIC 1228)",
+            "url": "https://hgic.clemson.edu/factsheet/reading-a-fertilizer-label/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-un-diagnostic",
+      "icon": "search",
+      "title": {
+        "fr": "Une feuille pâle, pas un verdict"
+      },
+      "text": {
+        "fr": "Beaucoup de problèmes donnent des feuilles pâles ou jaunes. Avant d’ajouter un élément, vérifie l’eau, les racines et le pH."
+      },
+      "details": {
+        "text": {
+          "fr": "Texas A&M : il est difficile de savoir d’après les plantes seules si le sol a un manque, car maladies, insectes, herbicides, sol tassé et variations d’eau donnent des signes proches. La fiche conseille une analyse de laboratoire. Cornell : un test de terreau ou de sol permet de vérifier. La page « Feuilles jaunes » guide pas à pas."
+        },
+        "sources": [
+          {
+            "label": "Texas A&M AgriLife Extension, Essential nutrients for plants",
+            "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
 }

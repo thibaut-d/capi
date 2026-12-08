@@ -8,61 +8,221 @@
   "scope": "universel",
   "status": "published",
   "summary": {
-    "fr": "Tu décoderas les trois nombres d'un engrais sans les confondre avec une dose à verser."
+    "fr": "Tu décoderas les trois nombres d’un engrais sans les confondre avec une dose à verser."
   },
-  "body": [
-    {
-      "kind": "infoRow",
-      "items": [
-        {
-          "fr": "N : pourcentage d'azote"
-        },
-        {
-          "fr": "P : phosphate exprimé en P₂O₅"
-        },
-        {
-          "fr": "K : potasse exprimée en K₂O"
-        }
-      ]
-    },
-    {
-      "kind": "text",
-      "text": {
-        "fr": "Un engrais 5-3-7 contient cinq pour cent d'azote, trois pour cent de phosphate et sept pour cent de potasse en masse. Ces nombres décrivent sa composition, pas la quantité à donner."
-      }
-    },
-    {
-      "kind": "callout",
-      "text": {
-        "fr": "N ne sert pas seulement aux feuilles, P seulement aux racines ni K seulement aux fruits. Chaque élément participe à plusieurs fonctions."
-      }
-    },
-    {
-      "kind": "doDont",
-      "do": [
-        {
-          "fr": "Lis aussi la dose du fabricant."
-        },
-        {
-          "fr": "Cherche les éléments secondaires et micronutriments."
-        }
-      ],
-      "dont": [
-        {
-          "fr": "Ne choisis pas un engrais sur le plus gros chiffre."
-        },
-        {
-          "fr": "Ne double pas la dose pour aller plus vite."
-        }
-      ]
-    }
-  ],
   "related": [
-    "lire-une-etiquette-d-engrais"
+    "lire-une-etiquette-d-engrais",
+    "comprendre-les-engrais",
+    "macroelements",
+    "azote",
+    "phosphore",
+    "potassium",
+    "fertiliser-en-croissance",
+    "fertiliser-en-floraison",
+    "fertiliser-en-fructification",
+    "exces-d-engrais"
   ],
   "tags": [
     "nutrition",
     "engrais",
     "npk"
+  ],
+  "body": [],
+  "brief": {
+    "fr": "Clemson (B) pour les trois nombres, TAMU (B) pour les fonctions, UNH (B) pour les pots. Aucun rapport N-P-K pour le piment en pot : dit. Pas de doublon avec lire-une-etiquette-d-engrais."
+  },
+  "screens": [
+    {
+      "id": "trois-lettres",
+      "icon": "label",
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "N : azote"
+          },
+          {
+            "fr": "P : phosphore"
+          },
+          {
+            "fr": "K : potassium"
+          }
+        ]
+      },
+      "title": {
+        "fr": "Trois lettres, trois éléments"
+      },
+      "text": {
+        "fr": "N veut dire azote, P phosphore et K potassium. Ce sont les trois éléments que la plante prend en plus grande quantité parmi ceux d’un engrais."
+      },
+      "details": {
+        "text": {
+          "fr": "Texas A&M : l’azote, le phosphore et le potassium sont les éléments dits primaires apportés par les engrais, avec le carbone, l’hydrogène et l’oxygène qui viennent de l’air et de l’eau. Le calcium, le magnésium et le soufre sont dits secondaires, car la plante en demande des quantités moyennes. Les lettres sont les symboles chimiques des éléments."
+        },
+        "sources": [
+          {
+            "label": "Texas A&M AgriLife Extension, Essential nutrients for plants",
+            "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trois-nombres",
+      "icon": "scales",
+      "title": {
+        "fr": "Les trois nombres sont une composition"
+      },
+      "text": {
+        "fr": "Un engrais 5-3-7 contient 5 pour cent d’azote, 3 pour cent de phosphate et 7 pour cent de potasse. Ces nombres donnent sa composition, pas la quantité à verser."
+      },
+      "details": {
+        "text": {
+          "fr": "Clemson : les trois nombres donnent le pourcentage en poids d’azote, de phosphore exprimé en phosphate et de potassium exprimé en potasse, le reste étant un support. Le fabricant garantit cette composition. L’exemple 5-3-7 est inventé pour la page. La fiche décrit des étiquettes américaines."
+        },
+        "sources": [
+          {
+            "label": "Clemson Cooperative Extension, Reading a fertilizer label (HGIC 1228)",
+            "url": "https://hgic.clemson.edu/factsheet/reading-a-fertilizer-label/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "phosphate-potasse",
+      "icon": "flask",
+      "title": {
+        "fr": "Phosphate et potasse"
+      },
+      "text": {
+        "fr": "Le deuxième nombre compte le phosphore sous forme de phosphate, et le troisième le potassium sous forme de potasse. La page « Lire une étiquette d’engrais » l’explique mieux."
+      },
+      "details": {
+        "text": {
+          "fr": "Clemson : le phosphore est exprimé en phosphate, formule P₂O₅, et le potassium sous forme de potasse, formule K₂O. Ces deux nombres ne sont donc pas des masses de phosphore et de potassium purs. Aucune fiche lue ne donne la règle pour convertir l’un en l’autre, donc la page ne fait aucun calcul."
+        },
+        "sources": [
+          {
+            "label": "Clemson Cooperative Extension, Reading a fertilizer label (HGIC 1228)",
+            "url": "https://hgic.clemson.edu/factsheet/reading-a-fertilizer-label/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a-quoi-ils-servent",
+      "icon": "leaf",
+      "title": {
+        "fr": "À quoi servent-ils ?"
+      },
+      "text": {
+        "fr": "L’azote sert aux protéines et à la chlorophylle, le vert des feuilles. Le phosphore aide à fabriquer les cellules, et le potassium aide à gérer l’eau."
+      },
+      "details": {
+        "text": {
+          "fr": "Texas A&M, tableau des fonctions : azote, protéines et acides aminés, chlorophylle, formation des cellules. Phosphore, formation des cellules, synthèse des protéines, métabolisme des graisses et des glucides. Potassium, régulation de l’eau et activité des enzymes. Les pages « Azote », « Phosphore » et « Potassium » détaillent signes de manque et d’excès."
+        },
+        "sources": [
+          {
+            "label": "Texas A&M AgriLife Extension, Essential nutrients for plants",
+            "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-un-seul-role",
+      "icon": "search",
+      "title": {
+        "fr": "Pas un seul rôle chacun"
+      },
+      "text": {
+        "fr": "Chaque élément fait plusieurs choses. L’azote ne sert pas qu’aux feuilles, ni le phosphore qu’aux racines, ni le potassium qu’aux fruits."
+      },
+      "details": {
+        "text": {
+          "fr": "Texas A&M : chaque élément a plusieurs fonctions dans le tableau. L’idée « une lettre, une partie de la plante » est un raccourci de fiches pédagogiques non sourcé, donc la page ne le reprend pas. Aucune fiche lue ne prouve qu’un élément ne sert qu’à une seule partie du plant de piment."
+        },
+        "sources": [
+          {
+            "label": "Texas A&M AgriLife Extension, Essential nutrients for plants",
+            "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-a-parts-egales",
+      "icon": "scales",
+      "title": {
+        "fr": "Pas à parts égales"
+      },
+      "text": {
+        "fr": "La plante utilise plus d’azote et de potassium que de phosphore. Pour un piment en pot, on ne connaît pas de rapport idéal."
+      },
+      "details": {
+        "text": {
+          "fr": "Clemson : les plantes n’emploient pas les trois éléments en quantités égales, l’azote et le potassium étant demandés en plus grande quantité que le phosphore. Les mélanges sans terre qui drainent vite profitent des trois éléments, pas forcément d’un engrais équilibré. Aucune fiche lue ne donne un rapport N-P-K pour un piment en pot : la page n’en cite pas."
+        },
+        "sources": [
+          {
+            "label": "Clemson Cooperative Extension, Reading a fertilizer label (HGIC 1228)",
+            "url": "https://hgic.clemson.edu/factsheet/reading-a-fertilizer-label/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a-faire",
+      "icon": "check",
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Lis la dose du fabricant, et fais-la mesurer par un adulte."
+          },
+          {
+            "fr": "Cherche les lignes calcium, magnésium, soufre et oligoéléments."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne choisis pas un engrais sur le plus gros nombre."
+          },
+          {
+            "fr": "Ne double jamais la dose pour aller plus vite."
+          }
+        ]
+      },
+      "title": {
+        "fr": "Avant de choisir"
+      },
+      "text": {
+        "fr": "Le plus gros nombre ne fait pas le meilleur engrais. Regarde aussi la dose du fabricant et les autres lignes de l’étiquette."
+      },
+      "details": {
+        "text": {
+          "fr": "UNH : un engrais granulé de jardin comme un 10-10-10 ne convient pas à une culture en pot, et l’étiquette doit donner des doses pour les conteneurs. Clemson : l’étiquette liste aussi les éléments secondaires et les oligoéléments. La dose de l’étiquette est ce que dit le fabricant, pas une règle prouvée pour le piment : la page ne donne aucune dose en grammes."
+        },
+        "sources": [
+          {
+            "label": "University of New Hampshire Extension, Using fertilizers and potting soil to grow plants",
+            "url": "https://extension.unh.edu/resource/using-fertilizers-potting-soil-grow-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson Cooperative Extension, Reading a fertilizer label (HGIC 1228)",
+            "url": "https://hgic.clemson.edu/factsheet/reading-a-fertilizer-label/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
   ]
 }

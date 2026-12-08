@@ -1,32 +1,243 @@
 {
   "id": "oligoelements",
   "domain": "10-nutrition",
-  "title": { "fr": "Oligoéléments" },
+  "title": {
+    "fr": "Oligoéléments"
+  },
   "level": 2,
   "scope": "universel",
   "status": "published",
-  "summary": { "fr": "Tu reconnaîtras les huit éléments indispensables dont la plante n’utilise que de très petites quantités." },
-  "body": [
-    { "kind": "infoRow", "items": [
-      { "fr": "FER · chlorophylle et transferts d’électrons" },
-      { "fr": "MANGANÈSE · enzymes et photosynthèse" },
-      { "fr": "ZINC · enzymes et croissance" },
-      { "fr": "BORE · parois, croissance et reproduction" },
-      { "fr": "CUIVRE · enzymes et photosynthèse" },
-      { "fr": "MOLYBDÈNE · utilisation de l’azote" },
-      { "fr": "CHLORE · eau et photosynthèse" },
-      { "fr": "NICKEL · métabolisme de l’azote" }
-    ] },
-    { "kind": "text", "text": { "fr": "Pages détaillées : Fer, Manganèse, Zinc, Bore, Cuivre. Leurs excès : « Excès d’oligoéléments (Mn, Zn, Cu, Fe) » et « Toxicité au bore »." } },
-    { "kind": "text", "text": { "fr": "« Oligo » décrit la quantité nécessaire, pas l’importance. Une très petite dose suffit au fonctionnement normal ; l’absence comme l’excès peut poser problème." } },
-    { "kind": "doDont", "do": [
-      { "fr": "Vérifie d’abord que l’engrais complet en contient." },
-      { "fr": "Contrôle aussi le pH et l’état des racines." }
-    ], "dont": [
-      { "fr": "N’ajoute pas un oligoélément sur la seule couleur d’une feuille." },
-      { "fr": "Ne confonds pas petite quantité et élément facultatif." }
-    ] }
+  "summary": {
+    "fr": "Tu reconnaîtras les huit éléments indispensables dont la plante n’utilise que de très petites quantités."
+  },
+  "related": [
+    "fer",
+    "manganese",
+    "zinc",
+    "bore",
+    "cuivre",
+    "carence-en-molybdene",
+    "exces-d-oligoelements-mn-zn-cu-fe",
+    "toxicite-au-bore",
+    "corriger-une-carence-verifier-avant-d-agir",
+    "macroelements",
+    "comprendre-le-ph",
+    "lire-une-etiquette-d-engrais",
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "produits-de-culture-et-securite"
   ],
-  "related": ["fer", "manganese", "zinc", "bore", "cuivre", "exces-d-oligoelements-mn-zn-cu-fe", "toxicite-au-bore", "corriger-une-carence-verifier-avant-d-agir"],
-  "tags": ["nutrition", "oligoelements", "mineraux"]
+  "tags": [
+    "nutrition",
+    "oligoelements",
+    "mineraux"
+  ],
+  "body": [],
+  "brief": {
+    "fr": "TAMU (B) pour les groupes, IFAS HS1191 (B) pour le nickel, Mosaic (D) pour la liste de huit. Aucune dose. Liens gardés : fer, manganese, zinc, bore, cuivre, carence-en-molybdene, exces-d-oligoelements-mn-zn-cu-fe, toxicite-au-bore."
+  },
+  "screens": [
+    {
+      "id": "tres-peu",
+      "icon": "science",
+      "title": {
+        "fr": "Très peu, mais indispensable"
+      },
+      "text": {
+        "fr": "Un oligoélément est un élément dont la plante n’a besoin qu’en toute petite quantité. Petit besoin ne veut pas dire élément facultatif."
+      },
+      "details": {
+        "text": {
+          "fr": "Texas A&M : les micronutriments sont requis en quantités minuscules, mais une plante qui manque d’un nutriment essentiel ne peut pas finir son cycle de vie, et trop d’un nutriment peut aussi la tuer. Dans le tableau, leur part dans la plante va de 0,01 pour cent pour le fer et le chlore à 0,00001 pour cent pour le molybdène."
+        },
+        "sources": [
+          {
+            "label": "Texas A&M AgriLife Extension, Essential nutrients for plants",
+            "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cinq-pages",
+      "icon": "flask",
+      "title": {
+        "fr": "Cinq ont leur page"
+      },
+      "text": {
+        "fr": "Le fer, le manganèse, le zinc, le bore et le cuivre ont chacun leur page dans le guide. Tous aident des enzymes, les petits outils qui lancent les réactions de la plante."
+      },
+      "details": {
+        "text": {
+          "fr": "Texas A&M, tableau 1 : fer, enzymes (développement et activité). Zinc, enzymes. Manganèse, enzymes et pigmentation. Bore, enzymes. Cuivre, enzymes. Chaque page du guide ajoute ce que d’autres lectures disent des signes de manque. Aucune source lue ne décrit un manque de manganèse, de zinc, de bore ou de cuivre sur un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Texas A&M AgriLife Extension, Essential nutrients for plants",
+            "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-autres",
+      "icon": "science",
+      "title": {
+        "fr": "Molybdène, chlore, nickel"
+      },
+      "text": {
+        "fr": "Le molybdène et le chlore complètent la liste classique de sept. Les listes récentes ajoutent le nickel, qui aide une enzyme à transformer l’urée, un composé azoté, en azote utilisable."
+      },
+      "details": {
+        "text": {
+          "fr": "Texas A&M liste sept micronutriments : bore, chlore, cuivre, fer, manganèse, molybdène, zinc, et dit que très peu de plantes ont besoin en plus de cobalt, nickel, silicium, sodium ou vanadium. UF/IFAS : le nickel est reconnu essentiel pour les monocotylédones et les dicotylédones depuis 1987 et fait partie de plusieurs enzymes dont l’uréase, mais aucun manque n’y est décrit sur piment. Le fabricant d’engrais lu liste huit oligoéléments avec le nickel. La page « Carence en molybdène » traite le molybdène."
+        },
+        "sources": [
+          {
+            "label": "Texas A&M AgriLife Extension, Essential nutrients for plants",
+            "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants",
+            "grade": "B"
+          },
+          {
+            "label": "UF/IFAS, HS1191, Nickel nutrition in plants",
+            "url": "https://ask.ifas.ufl.edu/publication/HS1191",
+            "grade": "B"
+          },
+          {
+            "label": "Mosaic Crop Nutrition, 17 key nutrients (page d’un fabricant d’engrais)",
+            "url": "https://www.cropnutrition.com/crop-nutrition/key-nutrients/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-sur-la-couleur",
+      "icon": "search",
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Eau et racines : le pot est-il trempé ou sec à fond ?"
+          },
+          {
+            "fr": "pH : mesure-le avec un adulte."
+          },
+          {
+            "fr": "Engrais : regarde la ligne des oligoéléments sur l’étiquette."
+          }
+        ]
+      },
+      "title": {
+        "fr": "Pas sur la seule couleur"
+      },
+      "text": {
+        "fr": "Une feuille jaune ne prouve pas un manque d’oligoélément. Beaucoup d’autres causes donnent le même jaune."
+      },
+      "details": {
+        "text": {
+          "fr": "Texas A&M : les signes varient selon l’élément et l’espèce, et plusieurs causes sans lien avec les nutriments donnent des signes proches. Cornell : un test peut vérifier. UMass : le pH du terreau décide si les éléments sont disponibles pour les racines. Clemson : des oligoéléments déjà présents dans l’engrais complet n’aident pas toujours, et trop peut abîmer ou tuer la plante."
+        },
+        "sources": [
+          {
+            "label": "Texas A&M AgriLife Extension, Essential nutrients for plants",
+            "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          },
+          {
+            "label": "New England Vegetable Management Guide, Growing media and nutrition",
+            "url": "https://nevegetable.org/vegetable-transplant-production/growing-media-and-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson Cooperative Extension, Reading a fertilizer label (HGIC 1228)",
+            "url": "https://hgic.clemson.edu/factsheet/reading-a-fertilizer-label/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trop-aussi",
+      "icon": "shield",
+      "title": {
+        "fr": "Trop est dangereux aussi"
+      },
+      "text": {
+        "fr": "Trop d’un oligoélément peut abîmer la plante, voire la tuer. Les pages « Excès d’oligoéléments » et « Toxicité au bore » en parlent."
+      },
+      "details": {
+        "text": {
+          "fr": "Texas A&M : trop de manganèse jaunit puis fait mourir les feuilles, et trop de bore peut tuer la plante. Clemson : les oligoéléments en excès peuvent abîmer ou tuer la plante. Aucune fiche lue ne donne de seuil sûr pour un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Texas A&M AgriLife Extension, Essential nutrients for plants",
+            "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson Cooperative Extension, Reading a fertilizer label (HGIC 1228)",
+            "url": "https://hgic.clemson.edu/factsheet/reading-a-fertilizer-label/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "glove",
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte lit l’étiquette et mesure la dose."
+          },
+          {
+            "fr": "Range le produit fermé, hors de portée des enfants et des animaux."
+          },
+          {
+            "fr": "Rince tout de suite à l’eau, et appelle un adulte en même temps. Ne frotte pas ton œil."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N’ajoute jamais un oligoélément à l’œil."
+          },
+          {
+            "fr": "Par prudence, ne mélange pas deux produits."
+          }
+        ]
+      },
+      "title": {
+        "fr": "Un adulte, jamais à l’œil"
+      },
+      "text": {
+        "fr": "Un adulte lit l’étiquette et mesure la dose d’un produit d’oligoéléments. Il reste hors de portée des enfants et des animaux."
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : un engrais peut irriter les yeux, le nez et la bouche et donner mal au ventre s’il est avalé. Les produits se gardent dans leur emballage d’origine, hors de portée des enfants et des animaux. En cas de contact avec la peau ou les yeux, la fiche conseille de rincer à l’eau courante 15 à 20 minutes et d’appeler un centre antipoison. UF/IFAS : ranger les engrais au sec, jamais à côté des pesticides ou des carburants. Les gants et le lavage des mains sont donnés par prudence : ces fiches parlent d’engrais pour pelouse et de pesticides, pas d’engrais de piment en pot. La conduite pour les yeux suit la page « Que faire en cas de contact avec les yeux ? ». Gants et lunettes pour un adulte, et le non-mélange de deux produits, sont donnés par prudence."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (National Capital Poison Center), Lawn chemicals",
+            "url": "https://www.poison.org/articles/lawn-chemicals",
+            "grade": "B"
+          },
+          {
+            "label": "UF/IFAS Gardening Solutions, Pesticide and fertilizer disposal",
+            "url": "https://gardeningsolutions.ifas.ufl.edu/care/pests-and-diseases/pests/pesticide-and-fertilizer-disposal/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
 }

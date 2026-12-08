@@ -1,28 +1,247 @@
 {
   "id": "comprendre-les-engrais",
   "domain": "10-nutrition",
-  "title": { "fr": "Comprendre les engrais" },
+  "title": {
+    "fr": "Comprendre les engrais"
+  },
   "level": 1,
   "scope": "universel",
   "status": "published",
-  "summary": { "fr": "Tu comprendras ce qu’apporte un engrais et pourquoi plus n’est pas forcément mieux." },
-  "body": [
-    { "kind": "text", "text": { "fr": "La plante fabrique ses sucres avec la lumière, l’eau et le dioxyde de carbone. Un engrais lui apporte des éléments minéraux indispensables à son fonctionnement." } },
-    { "kind": "infoRow", "items": [
-      { "fr": "N · azote · croissance et protéines" },
-      { "fr": "P · phosphore · transferts d’énergie" },
-      { "fr": "K · potassium · régulation de l’eau et des cellules" },
-      { "fr": "AUTRES · calcium, magnésium, soufre et oligoéléments" }
-    ] },
-    { "kind": "doDont", "do": [
-      { "fr": "Lis la composition et la dose séparément." },
-      { "fr": "Tiens compte des nutriments déjà présents dans le substrat." }
-    ], "dont": [
-      { "fr": "Ne double pas la dose pour accélérer la croissance." },
-      { "fr": "Ne choisis pas un produit sur un seul chiffre NPK." }
-    ] },
-    { "kind": "callout", "text": { "fr": "Un excès peut déséquilibrer la nutrition ou abîmer les racines. La bonne dose dépend du produit, du substrat et du stade de la plante." } }
+  "summary": {
+    "fr": "Tu comprendras ce qu’apporte un engrais et pourquoi plus n’est pas forcément mieux."
+  },
+  "related": [
+    "comprendre-npk",
+    "lire-une-etiquette-d-engrais",
+    "engrais-mineral-ou-organique",
+    "macroelements",
+    "oligoelements",
+    "comment-la-plante-absorbe-les-nutriments",
+    "quand-commencer-a-fertiliser",
+    "exces-d-engrais",
+    "fertiliser-en-croissance",
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "produits-de-culture-et-securite"
   ],
-  "related": ["lire-une-etiquette-d-engrais", "engrais-mineral-ou-organique"],
-  "tags": ["nutrition", "engrais", "npk"]
+  "tags": [
+    "nutrition",
+    "engrais",
+    "npk"
+  ],
+  "body": [],
+  "brief": {
+    "fr": "TAMU pour les éléments et leurs groupes, Clemson pour les trois nombres, UNH pour les engrais en pot. Pas de dose. Sécurité : Poison Control, UF/IFAS. Voisines : comprendre-npk, lire-une-etiquette-d-engrais, exces-d-engrais, engrais-mineral-ou-organique."
+  },
+  "screens": [
+    {
+      "id": "ce-que-c-est",
+      "icon": "plant",
+      "title": {
+        "fr": "À quoi sert un engrais ?"
+      },
+      "text": {
+        "fr": "Une plante prend son carbone dans l’air. Presque tous ses autres éléments essentiels, elle les prend par les racines, et un engrais peut en apporter."
+      },
+      "details": {
+        "text": {
+          "fr": "Texas A&M : 16 éléments sont essentiels. Une plante privée de l’un d’eux ne peut pas finir son cycle de vie. Presque tous entrent par les racines. Le carbone fait exception : il entre par les stomates, de petits pores des feuilles. L’oxygène et l’hydrogène viennent de l’eau. La fiche rappelle de chercher d’autres causes avant d’épandre un engrais, car maladies, insectes ou sol tassé donnent des signes proches. Aucune fiche lue ne décrit les besoins d’un piment en pot : la page reste générale."
+        },
+        "sources": [
+          {
+            "label": "Texas A&M AgriLife Extension, Essential nutrients for plants",
+            "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trois-groupes",
+      "icon": "scales",
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Azote, phosphore, potassium : les grands"
+          },
+          {
+            "fr": "Calcium, magnésium, soufre : les moyens"
+          },
+          {
+            "fr": "Fer, zinc, bore et d’autres : les minuscules"
+          }
+        ]
+      },
+      "title": {
+        "fr": "Trois groupes d’éléments"
+      },
+      "text": {
+        "fr": "Les éléments se rangent selon la quantité dont la plante a besoin. Les pages « Macroéléments » et « Oligoéléments » détaillent les groupes."
+      },
+      "details": {
+        "text": {
+          "fr": "Texas A&M : éléments primaires (azote, phosphore, potassium, et aussi carbone, hydrogène, oxygène), secondaires (calcium, magnésium, soufre) et oligoéléments, ou micronutriments (bore, chlore, cuivre, fer, manganèse, molybdène, zinc). Le fabricant d’engrais lu classe autrement : trois macroéléments, trois secondaires et huit oligoéléments avec le nickel, et il met carbone, hydrogène et oxygène à part. Le guide suit cette seconde façon de ranger, qui garde le nom « macroéléments » pour six éléments."
+        },
+        "sources": [
+          {
+            "label": "Texas A&M AgriLife Extension, Essential nutrients for plants",
+            "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Mosaic Crop Nutrition, 17 key nutrients (page d’un fabricant d’engrais)",
+            "url": "https://www.cropnutrition.com/crop-nutrition/key-nutrients/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trois-nombres",
+      "icon": "label",
+      "title": {
+        "fr": "Les trois nombres du sac"
+      },
+      "text": {
+        "fr": "Sur un engrais, trois nombres donnent sa composition en azote, phosphate et potasse. Ils ne disent pas combien en verser."
+      },
+      "details": {
+        "text": {
+          "fr": "Clemson : les trois nombres, comme 18-4-10, donnent le pourcentage en poids d’azote, de phosphore exprimé en phosphate et de potassium exprimé en potasse. Le reste du sac est un support. La page « Comprendre NPK » et la page « Lire une étiquette d’engrais » le détaillent. La fiche décrit des étiquettes américaines."
+        },
+        "sources": [
+          {
+            "label": "Clemson Cooperative Extension, Reading a fertilizer label (HGIC 1228)",
+            "url": "https://hgic.clemson.edu/factsheet/reading-a-fertilizer-label/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deja-dans-le-terreau",
+      "icon": "pot",
+      "title": {
+        "fr": "Le terreau en a déjà"
+      },
+      "text": {
+        "fr": "Un terreau du commerce peut déjà contenir du calcium et du magnésium, ajoutés par son fabricant. La page « Quand commencer à fertiliser ? » dit comment savoir."
+      },
+      "details": {
+        "text": {
+          "fr": "UNH : un mélange pour pots est fait de tourbe, d’écorce, de fibre de coco, de perlite ou de compost. Il reçoit souvent un peu de calcaire de son fabricant, qui apporte calcium et magnésium que beaucoup d’engrais solubles n’ont pas. La fiche demande de compter ces apports, qu’ils viennent du terreau ou d’un engrais. Elle ne dit rien du piment en particulier."
+        },
+        "sources": [
+          {
+            "label": "University of New Hampshire Extension, Using fertilizers and potting soil to grow plants",
+            "url": "https://extension.unh.edu/resource/using-fertilizers-potting-soil-grow-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vite-ou-lentement",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Vite ou lentement"
+      },
+      "text": {
+        "fr": "Un engrais dissous dans l’eau agit vite et peut brûler s’il est mal mélangé. Un engrais à libération lente agit doucement et ne règle pas une urgence."
+      },
+      "details": {
+        "text": {
+          "fr": "UNH : l’engrais soluble est pris vite par la plante et peut la brûler s’il est mal mélangé. L’engrais enrobé libère lentement, ne sert pas à corriger vite un manque et espace les apports. Texas A&M : une plante ne peut pas utiliser une matière organique, comme du fumier, avant qu’elle soit défaite en formes minérales. La page « Engrais minéral ou organique ? » compare les deux familles."
+        },
+        "sources": [
+          {
+            "label": "University of New Hampshire Extension, Using fertilizers and potting soil to grow plants",
+            "url": "https://extension.unh.edu/resource/using-fertilizers-potting-soil-grow-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Texas A&M AgriLife Extension, Essential nutrients for plants",
+            "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plus-n-est-pas-mieux",
+      "icon": "scales",
+      "title": {
+        "fr": "Plus n’est pas mieux"
+      },
+      "text": {
+        "fr": "Trop d’un élément peut abîmer une plante, voire la tuer. Trop d’azote donne plus de feuilles et moins de fruits."
+      },
+      "details": {
+        "text": {
+          "fr": "Texas A&M : trop d’azote donne plus de feuilles et peu ou pas de fruits, trop de manganèse jaunit puis fait mourir les feuilles, un excès de bore peut tuer la plante. Clemson : des oligoéléments en trop peuvent abîmer ou tuer la plante. La page « Excès d’engrais » dit quoi faire. Aucune fiche lue ne donne de limite sûre pour un piment en pot, donc la page ne donne aucune dose."
+        },
+        "sources": [
+          {
+            "label": "Texas A&M AgriLife Extension, Essential nutrients for plants",
+            "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson Cooperative Extension, Reading a fertilizer label (HGIC 1228)",
+            "url": "https://hgic.clemson.edu/factsheet/reading-a-fertilizer-label/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "glove",
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte lit l’étiquette et mesure la dose."
+          },
+          {
+            "fr": "Range l’engrais fermé, dans son emballage, hors de portée des enfants et des animaux."
+          },
+          {
+            "fr": "Par prudence, lave-toi les mains après."
+          },
+          {
+            "fr": "Rince tout de suite à l’eau, et appelle un adulte en même temps. Ne frotte pas ton œil."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne double jamais la dose pour aller plus vite."
+          }
+        ]
+      },
+      "title": {
+        "fr": "Un adulte dose"
+      },
+      "text": {
+        "fr": "Un adulte lit l’étiquette, mesure la dose et prépare le mélange. L’engrais reste hors de portée des enfants et des animaux."
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : un engrais peut irriter les yeux, le nez et la bouche et donner mal au ventre s’il est avalé. Les produits se gardent dans leur emballage d’origine, hors de portée des enfants et des animaux. En cas de contact avec la peau ou les yeux, la fiche conseille de rincer à l’eau courante 15 à 20 minutes et d’appeler un centre antipoison. UF/IFAS : ranger les engrais au sec, jamais à côté des pesticides ou des carburants. Les gants et le lavage des mains sont donnés par prudence : ces fiches parlent d’engrais pour pelouse et de pesticides, pas d’engrais de piment en pot. La conduite pour les yeux suit la page « Que faire en cas de contact avec les yeux ? »."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (National Capital Poison Center), Lawn chemicals",
+            "url": "https://www.poison.org/articles/lawn-chemicals",
+            "grade": "B"
+          },
+          {
+            "label": "UF/IFAS Gardening Solutions, Pesticide and fertilizer disposal",
+            "url": "https://gardeningsolutions.ifas.ufl.edu/care/pests-and-diseases/pests/pesticide-and-fertilizer-disposal/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
 }
