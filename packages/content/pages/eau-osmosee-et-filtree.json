@@ -1,0 +1,292 @@
+{
+  "id": "eau-osmosee-et-filtree",
+  "domain": "08-eau-et-arrosage",
+  "title": {
+    "fr": "Eau osmosée et filtrée"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que retirent l'osmose et les filtres, et quand c'est utile pour un piment."
+  },
+  "brief": {
+    "fr": "Page de niveau 2 (Eau et arrosage). Sources lues : UMass (B : osmose 95 à 99 % des sels, calcium et magnésium retirés plus efficacement que potassium, sodium, chlorure ; déminéralisation 5 à 6 fois plus chère ; chlore abîme la membrane ; eau salée rejetée), Texas A&M (B, lu par WebFetch : sans micronutriments, carences ; mélange 50/50), Kentucky (B : seuils calcium 60 et magnésium 25, solutions d'hydroponie 80 à 130 et 30 à 50), Oklahoma State (B : plus de 75 mg/L d'alcalinité, osmose), Saskatchewan (B : sodium au-delà de 100 mg/L, osmose), Nebraska (B : osmose ne retire pas la chloramine), Virginia Tech (C, 1999 : charbon actif, osmose, gaspillage d'eau). Carafes à résine : aucune source A à C, fiches de fabricant non citées, dit visiblement. Pas de recette de reminéralisation (aucune dose lue). Sources : sources/guide/08-eau-et-arrosage/sources.md, lot Eau (2026-12-08)."
+  },
+  "body": [],
+  "related": [
+    "eau-du-robinet",
+    "eau-de-pluie",
+    "chlore-et-chloramine",
+    "calmag",
+    "calcium",
+    "magnesium",
+    "ph-trop-haut",
+    "ph-trop-bas",
+    "ec-en-hydroponie",
+    "comprendre-l-ec",
+    "ph-en-hydroponie",
+    "accumulation-de-sels"
+  ],
+  "tags": [
+    "eau",
+    "osmose",
+    "filtre",
+    "hydroponie",
+    "calcium",
+    "magnesium"
+  ],
+  "screens": [
+    {
+      "id": "trois-eaux",
+      "icon": "flask",
+      "title": {
+        "fr": "Osmosée, déminéralisée, filtrée"
+      },
+      "text": {
+        "fr": "L'osmose inverse pousse l'eau à travers une membrane qui retient presque tous les sels. Une eau déminéralisée en est aussi presque dépourvue."
+      },
+      "figure": {
+        "value": "95 – 99",
+        "unit": "%",
+        "label": {
+          "fr": "des sels dissous retirés par une osmose inverse, d'après un guide de serre"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "UMass : l'osmose inverse retire 95 à 99 % des sels dissous, par une membrane semi-perméable ; les sels ne sont pas tous retirés pareil, le calcium, le magnésium et le sulfate partant plus facilement que le potassium, le sodium, le nitrate et le chlorure. La déminéralisation (résines qui échangent les ions) donne une eau encore plus pure que nécessaire, pour un coût cinq à six fois plus élevé que l'osmose. Virginia Tech : l'osmose retire l'essentiel de la matière dissoute sans retirer 100 % de chaque produit ; la distillation retire la plupart des impuretés, dont les minéraux. Ces fiches parlent de serres et d'installations de maison, aucune d'un pot de piment."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, Water Quality for Crop Production",
+            "url": "https://www.umass.edu/agriculture-food-environment/book/export/html/9860",
+            "grade": "B"
+          },
+          {
+            "label": "Virginia Cooperative Extension, Household Water Treatment (356-481, révisé en 1999)",
+            "url": "https://www.wellwater.bse.vt.edu/files/356-481household%20water%20treatment.PDF",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "carafe",
+      "icon": "search",
+      "title": {
+        "fr": "Et la carafe filtrante ?"
+      },
+      "text": {
+        "fr": "Une carafe à charbon actif retire surtout le chlore, le goût et l'odeur. Elle ne rend pas l'eau « pure » comme l'osmose."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Charbon actif : chlore, goût, odeur"
+          },
+          {
+            "fr": "Osmose inverse : presque tous les sels dissous"
+          },
+          {
+            "fr": "Carafe à résine : lis l'étiquette pour savoir ce qu'elle retire"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Virginia Tech (1999, C) : les filtres à charbon actif traitent le goût et l'odeur, dont le chlore, et ne retirent ni les nitrates, ni les bactéries, ni les métaux lourds. Nebraska : un charbon actif granulaire de qualité retire aussi la chloramine, utilisé lentement. UMass range l'osmose et la déminéralisation parmi les traitements des sels, pas le charbon. Beaucoup de carafes ajoutent une résine échangeuse d'ions : seules des fiches de fabricant ont été trouvées (non ouvertes, non citées), donc la page ne dit pas ce qu'elles retirent, ni si elles ramollissent l'eau. L'étiquette du fabricant le dit, mais un chiffre de vendeur ne fonde pas une règle (grade D)."
+        },
+        "sources": [
+          {
+            "label": "Virginia Cooperative Extension, Household Water Treatment (356-481, révisé en 1999)",
+            "url": "https://www.wellwater.bse.vt.edu/files/356-481household%20water%20treatment.PDF",
+            "grade": "C"
+          },
+          {
+            "label": "University of Nebraska-Lincoln Extension, Chloramines Water Disinfection (G1704)",
+            "url": "https://extensionpubs.unl.edu/publication/g1704/2026/pdf/view/g1704-2026.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, Water Quality for Crop Production",
+            "url": "https://www.umass.edu/agriculture-food-environment/book/export/html/9860",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trop-pure",
+      "icon": "science",
+      "title": {
+        "fr": "Une eau trop pure"
+      },
+      "text": {
+        "fr": "En retirant les sels, l'osmose retire aussi le calcium et le magnésium, et d'autres éléments utiles. Il faut alors les rendre à la plante."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Calcium : au moins 60 mg/L dans l'eau d'arrosage, repère de serre"
+          },
+          {
+            "fr": "Magnésium : au moins 25 mg/L, repère de serre"
+          },
+          {
+            "fr": "Hydroponie : environ 80 à 130 mg/L de calcium et 30 à 50 mg/L de magnésium dans la solution"
+          },
+          {
+            "fr": "Voir « Calmag », « Calcium » et « Magnésium »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Texas A&M (lu par WebFetch, la page bloquant les robots) : les producteurs prennent pour acquis les micronutriments de l'eau, et l'osmose, qui les retire, expose les plantes à de nombreuses carences. Kentucky : sous 60 mg/L de calcium et 25 mg/L de magnésium, un apport est nécessaire pour la plupart des cultures ; les solutions d'hydroponie emploient 80 à 130 mg/L de calcium et 30 à 50 mg/L de magnésium ; un calcium plus fort concurrence le phosphore et le magnésium. Ce sont des repères de serre, qui valent pour des cultures en général. Aucune source lue n'écrit que l'osmose retire le calcium et le magnésium d'une eau précise : UMass dit que ces deux éléments partent plus facilement que d'autres. Aucune dose de Calmag n'est connue pour un piment en pot (voir « Calmag ») et la page n'en donne pas."
+        },
+        "sources": [
+          {
+            "label": "Texas A&M AgriLife, Treating Irrigation Water",
+            "url": "https://aggie-horticulture.tamu.edu/ornamental/greenhouse-management/treating-irrigation-water/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky, Irrigation Water Quality Criteria for greenhouse and nursery crops (HO-111)",
+            "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/HO111.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, Water Quality for Crop Production",
+            "url": "https://www.umass.edu/agriculture-food-environment/book/export/html/9860",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "melanger",
+      "icon": "recycle",
+      "title": {
+        "fr": "Mélanger deux eaux"
+      },
+      "text": {
+        "fr": "Beaucoup de producteurs mélangent l'eau osmosée à une autre eau. Une moitié et une moitié est un point de départ en serre."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le robinet garde du calcium, du magnésium et des oligoéléments"
+          },
+          {
+            "fr": "L'osmose dilue le sodium, les sels et l'alcalinité du robinet"
+          },
+          {
+            "fr": "Seule l'analyse de l'eau dit la bonne proportion"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Texas A&M : beaucoup de producteurs mélangent l'eau osmosée à une eau de puits, de ville ou de rivière pour garder des éléments utiles tout en abaissant les sels, un mélange moitié-moitié étant un point de départ ; le coût par litre baisse aussi. Saskatchewan : traiter toute l'eau est parfois impraticable, d'où le mélange d'eau traitée et non traitée. Aucune source lue ne donne la proportion pour un piment en pot ni pour une eau précise : la page n'en donne pas. Voir « Eau du robinet » pour les chiffres à connaître."
+        },
+        "sources": [
+          {
+            "label": "Texas A&M AgriLife, Treating Irrigation Water",
+            "url": "https://aggie-horticulture.tamu.edu/ornamental/greenhouse-management/treating-irrigation-water/",
+            "grade": "B"
+          },
+          {
+            "label": "Gouvernement de la Saskatchewan, Water quality in greenhouses",
+            "url": "https://saskatchewan.ca/business/agriculture-natural-resources-and-industry/agribusiness-farmers-and-ranchers/crops-and-irrigation/horticultural-crops/greenhouses/water-quality-in-greenhouses",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quand",
+      "icon": "check",
+      "title": {
+        "fr": "Quand c'est utile"
+      },
+      "text": {
+        "fr": "L'osmose sert quand l'eau du robinet est très alcaline, très dure ou salée, ou en hydroponie, où l'on règle tout soi-même. Pour un pot ordinaire, le robinet suffit en général."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Hydroponie : une alcalinité de plus de 75 mg/L fait monter le pH, l'osmose l'enlève"
+          },
+          {
+            "fr": "Sodium au-delà de 100 mg/L : l'osmose peut être nécessaire en serre"
+          },
+          {
+            "fr": "Eau de puits, de bord de mer, ou très dure : analyse d'abord"
+          },
+          {
+            "fr": "Pot ordinaire, eau municipale : le robinet suffit en général"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (hydroponie) : une alcalinité de plus de 75 mg/L fait monter le pH de la solution, et on peut la retirer par un engrais acide, un acide ou l'osmose inverse. Kentucky : en hydroponie, des problèmes apparaissent dès 50 à 75 mg/L d'alcalinité car il n'y a pas de substrat pour tamponner ; l'eau municipale est dans presque tous les cas acceptable pour arroser une serre. Saskatchewan : un sodium sous 100 mg/L se gère par un lessivage au calcium, et au-delà l'osmose peut être nécessaire. Aucune source lue ne teste l'osmose sur un piment ni ne dit à partir de quelle dureté elle devient utile pour un pot de maison. Voir « pH trop haut », « EC en hydroponie » et « pH en hydroponie »."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky, Irrigation Water Quality Criteria for greenhouse and nursery crops (HO-111)",
+            "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/HO111.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Gouvernement de la Saskatchewan, Water quality in greenhouses",
+            "url": "https://saskatchewan.ca/business/agriculture-natural-resources-and-industry/agribusiness-farmers-and-ranchers/crops-and-irrigation/horticultural-crops/greenhouses/water-quality-in-greenhouses",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "limites",
+      "icon": "recycle",
+      "title": {
+        "fr": "Prix et déchets"
+      },
+      "text": {
+        "fr": "Un osmoseur coûte, demande de l'entretien et rejette de l'eau salée. Le chlore abîme sa membrane, d'où un préfiltre."
+      },
+      "details": {
+        "text": {
+          "fr": "UMass : l'entretien et le remplacement des membranes pèsent sur le coût ; le chlore dégrade vite les membranes, d'où un prétraitement qui retire les matières en suspension, le calcaire et le chlore ; un osmoseur produit une eau salée de rejet. Virginia Tech : ces appareils rejettent jusqu'à 50 % de l'eau ou plus. Nebraska : l'osmose ne retire pas la chloramine. Aucune fiche lue ne donne le prix d'un appareil de maison, et la page n'en donne pas."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, Water Quality for Crop Production",
+            "url": "https://www.umass.edu/agriculture-food-environment/book/export/html/9860",
+            "grade": "B"
+          },
+          {
+            "label": "Virginia Cooperative Extension, Household Water Treatment (356-481, révisé en 1999)",
+            "url": "https://www.wellwater.bse.vt.edu/files/356-481household%20water%20treatment.PDF",
+            "grade": "C"
+          },
+          {
+            "label": "University of Nebraska-Lincoln Extension, Chloramines Water Disinfection (G1704)",
+            "url": "https://extensionpubs.unl.edu/publication/g1704/2026/pdf/view/g1704-2026.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

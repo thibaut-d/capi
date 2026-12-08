@@ -1,0 +1,285 @@
+{
+  "id": "eau-de-pluie",
+  "domain": "08-eau-et-arrosage",
+  "title": {
+    "fr": "Eau de pluie"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que l'eau de pluie apporte à ton piment, ses limites et comment la récupérer proprement."
+  },
+  "brief": {
+    "fr": "Page de niveau 1 (Eau et arrosage). Sources B lues : UGA B 1372 (pH 5,5 à 6,0, peu de minéraux et de sels, pas de chlore, eau non potable), OSU EM 9101 (douce, pH proche du neutre, composants du système, cuve opaque et couverte), Purdue WQ-40 (toits à éviter, détourneur de première eau, couvercle contre les algues, arroser au pied), CDC (ne pas boire, première eau, grillage ou vider tous les 10 jours, éviter pour les plantes qu'on mange), Rutgers (moustiques). Écart de pH expliqué dans les détails. Renvois vers « pH trop bas » et « pH trop haut », qui disent qu'aucune fiche ne mesurait l'eau de pluie : ces deux pages restent vraies, la présente page ajoute deux affirmations de guides (pas des mesures). Sécurité : l'eau d'une cuve ne se boit pas, couvercle. Sources : sources/guide/08-eau-et-arrosage/sources.md, lot Eau (2026-12-08)."
+  },
+  "body": [],
+  "related": [
+    "eau-du-robinet",
+    "eau-osmosee-et-filtree",
+    "chlore-et-chloramine",
+    "ph-trop-bas",
+    "ph-trop-haut",
+    "comprendre-le-ph",
+    "mesurer-le-ph",
+    "calcium",
+    "magnesium",
+    "calmag",
+    "proteger-de-la-pluie"
+  ],
+  "tags": [
+    "eau",
+    "pluie",
+    "cuve",
+    "recuperation"
+  ],
+  "screens": [
+    {
+      "id": "douce-et-gratuite",
+      "icon": "droplet",
+      "title": {
+        "fr": "Une eau douce et gratuite"
+      },
+      "text": {
+        "fr": "L'eau de pluie ne coûte rien, contient peu de sels et n'a pas de chlore. Son pH est le plus souvent un peu acide."
+      },
+      "figure": {
+        "value": "5,5 – 6,0",
+        "unit": "pH",
+        "label": {
+          "fr": "pH habituel de l'eau de pluie, d'après un guide de Géorgie (États-Unis)"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "UGA : l'eau de pluie a normalement un pH de 5,5 à 6,0, contient peu de minéraux et de sels, et ne contient pas de chlore comme l'eau traitée. OSU : l'eau de pluie est pure, douce (moins de sels que l'eau de la ville ou d'un puits) et de pH proche du neutre, et elle aide à rincer les sels d'un sol. Les deux fiches ne donnent pas le même ordre de grandeur de pH (un peu acide, proche du neutre) et aucune ne l'a mesuré : la page garde la plage de UGA, avec sa source, et elle dit « le plus souvent un peu acide ». Le pH d'une cuve peut changer avec le toit et la cuve. « pH trop bas » et « pH trop haut » disent qu'aucune fiche lue ne mesure l'eau de pluie : cette page ajoute ces deux phrases de guides, qui ne sont pas des mesures. Mesure donc la tienne, voir « Mesurer le pH »."
+        },
+        "sources": [
+          {
+            "label": "University of Georgia, Rainwater Harvesting for System Designers and Contractors (B 1372)",
+            "url": "https://secure.caes.uga.edu/extension/publications/files/pdf/B%201372_3.PDF",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Harvesting Rainwater for Use in the Garden (EM 9101)",
+            "url": "https://extension.oregonstate.edu/sites/extd8/files/documents/em9101.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qui-manque",
+      "icon": "scales",
+      "title": {
+        "fr": "Ce qui lui manque"
+      },
+      "text": {
+        "fr": "L'eau de pluie contient peu de minéraux, donc peu de calcium et de magnésium. Si ton engrais n'en apporte pas, le piment peut en manquer."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Peu de calcium et de magnésium : voir « Calcium » et « Magnésium »"
+          },
+          {
+            "fr": "Un engrais complet n'en contient pas toujours assez : lis son étiquette"
+          },
+          {
+            "fr": "Un produit « Calmag » peut les rendre : un adulte suit l'étiquette"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UGA : l'eau de pluie est pauvre en minéraux et en sels. Kentucky (serre et pépinière) : si une eau contient moins de 60 mg/L de calcium et 25 mg/L de magnésium, un apport est nécessaire pour la plupart des cultures, et beaucoup d'engrais complets n'en contiennent pas assez car l'eau en fournit une part. Aucune fiche lue ne chiffre le calcium ni le magnésium d'une eau de pluie : la page ne dit pas qu'elle est sous ces seuils, seulement qu'elle en apporte peu. Aucune source lue ne mesure un manque sur un piment arrosé à la pluie ; voir la page « Calmag », qui dit aussi qu'aucune dose n'est connue pour un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "University of Georgia, Rainwater Harvesting for System Designers and Contractors (B 1372)",
+            "url": "https://secure.caes.uga.edu/extension/publications/files/pdf/B%201372_3.PDF",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky, Irrigation Water Quality Criteria for greenhouse and nursery crops (HO-111)",
+            "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/HO111.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "son-ph",
+      "icon": "flask",
+      "title": {
+        "fr": "Et le pH du pot ?"
+      },
+      "text": {
+        "fr": "Une eau très douce retient mal l'acidité : le pH du pot peut baisser, surtout avec certains engrais. S'il baisse, voir « pH trop bas »."
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue (HO-242-W) : si l'alcalinité de l'eau est très faible, le pH du substrat peut baisser, surtout avec des engrais acides à base d'ammonium. Une eau de moins de 80 mg/L d'alcalinité est dite douce. Aucune fiche lue ne mesure l'alcalinité d'une eau de pluie : la page suppose qu'elle est douce, parce que UGA et OSU la disent pauvre en sels. C'est une déduction, et seule la mesure dit si le pH du pot bouge. Ces fiches viennent de serres, pas de pots de maison."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, Alkalinity Management in Soilless Substrates (HO-242-W)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Georgia, Rainwater Harvesting for System Designers and Contractors (B 1372)",
+            "url": "https://secure.caes.uga.edu/extension/publications/files/pdf/B%201372_3.PDF",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Harvesting Rainwater for Use in the Garden (EM 9101)",
+            "url": "https://extension.oregonstate.edu/sites/extd8/files/documents/em9101.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-trajet",
+      "icon": "container",
+      "title": {
+        "fr": "Du toit à l'arrosoir"
+      },
+      "text": {
+        "fr": "L'eau emporte ce qu'il y a sur le toit : fientes, feuilles, parfois des métaux. Le trajet compte autant que la cuve."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Un toit en bon état, sans cuivre ni bois traité"
+          },
+          {
+            "fr": "Une gouttière avec un tamis contre les feuilles"
+          },
+          {
+            "fr": "Un détourneur qui écarte les premiers litres, les plus sales"
+          },
+          {
+            "fr": "Une cuve couverte et sombre"
+          },
+          {
+            "fr": "Un robinet pour remplir l'arrosoir"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "CDC : la pluie ramasse des germes et des produits sur le toit (fientes, surtout après plusieurs jours secs) et dans les gouttières, tuyaux et cuves ; un détourneur de première eau écarte les premiers litres, qui sont les plus sales. Purdue (WQ-40) : ne pas récolter sur un toit de cuivre, de métal non traité (le métal galvanisé libère du zinc), de bois traité ou peint au plomb ; le métal, le plastique, la tuile et le béton donnent l'eau la plus propre, les bardeaux d'asphalte conviennent en bon état. OSU (EM 9101) : sept composants (toit, gouttières, crapaudines, détourneur, filtre, cuve, distribution) ; le métal retient moins de saletés, les bardeaux d'asphalte conviennent pour le jardin. Les deux fiches diffèrent sur l'asphalte pour l'eau potable, qui ne nous concerne pas. Aucune des deux ne parle d'un piment."
+        },
+        "sources": [
+          {
+            "label": "CDC, Collecting Rainwater and Your Health: An Overview",
+            "url": "https://www.cdc.gov/drinking-water/about/collecting-rainwater-and-your-health-an-overview.html",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, Rain Water Harvesting (WQ-40)",
+            "url": "https://extension.purdue.edu/rainscaping/_docs/rain-water-harvesting-wq-40.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Harvesting Rainwater for Use in the Garden (EM 9101)",
+            "url": "https://extension.oregonstate.edu/sites/extd8/files/documents/em9101.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cuve-fermee",
+      "icon": "shield",
+      "title": {
+        "fr": "Une cuve fermée"
+      },
+      "text": {
+        "fr": "L'eau d'une cuve ne se boit pas. Un couvercle et un grillage fin gardent les moustiques dehors et la lumière, donc les algues, loin de l'eau."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Couvre la cuve d'un couvercle et d'un grillage fin."
+          },
+          {
+            "fr": "Vide et nettoie la cuve de temps en temps."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne bois pas l'eau de la cuve et n'en donne à personne."
+          },
+          {
+            "fr": "Ne laisse pas la cuve ouverte."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "CDC : l'eau de pluie n'est pas forcément sûre à boire sans traitement ; pour empêcher les moustiques de pondre, mettre un grillage à l'entrée de l'eau, ou vider le bidon au moins tous les 10 jours. Rutgers : couvrir le haut du bidon d'un grillage serré, vider souvent, un tuyau de trop-plein d'au moins 2,5 à 3 m. OSU et Purdue : une cuve opaque ou couverte évite la lumière et les algues. UGA : l'eau de pluie récoltée ne sert pas à un usage potable en Géorgie. Aucune fiche lue ne parle des enfants : un couvercle verrouillé pour qu'un enfant ou un animal n'y tombe pas est une prudence de la page, non sourcée. Le nettoyage de la cuve est dans la fiche de Rutgers, sans méthode reprise ici."
+        },
+        "sources": [
+          {
+            "label": "CDC, Collecting Rainwater and Your Health: An Overview",
+            "url": "https://www.cdc.gov/drinking-water/about/collecting-rainwater-and-your-health-an-overview.html",
+            "grade": "B"
+          },
+          {
+            "label": "Rutgers Cooperative Extension, Rain Barrels and Mosquitoes (FS1240)",
+            "url": "https://njaes.rutgers.edu/fs1240",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, Rain Water Harvesting (WQ-40)",
+            "url": "https://extension.purdue.edu/rainscaping/_docs/rain-water-harvesting-wq-40.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Harvesting Rainwater for Use in the Garden (EM 9101)",
+            "url": "https://extension.oregonstate.edu/sites/extd8/files/documents/em9101.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Georgia, Rainwater Harvesting for System Designers and Contractors (B 1372)",
+            "url": "https://secure.caes.uga.edu/extension/publications/files/pdf/B%201372_3.PDF",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "piments-a-manger",
+      "icon": "chili",
+      "title": {
+        "fr": "Pour des piments qu’on mange"
+      },
+      "text": {
+        "fr": "Arrose au pied, sans mouiller les fruits. Si tu peux, utilise l'eau du robinet pour les plantes qu'on mange."
+      },
+      "details": {
+        "text": {
+          "fr": "CDC : l'eau de pluie convient pour arroser des plantes qu'on ne mange pas ; si possible, utiliser l'eau du réseau public pour arroser des plantes qu'on mange, et pour boire, cuisiner ou rincer. Purdue : arroser au pied ou sous la surface du sol limite le contact entre les parties comestibles et d'éventuelles bactéries. Les piments se mangent : la page suit donc cette prudence. Aucune source lue ne compare des piments arrosés à la pluie et au robinet, ni ne mesure un risque sur piment."
+        },
+        "sources": [
+          {
+            "label": "CDC, Collecting Rainwater and Your Health: An Overview",
+            "url": "https://www.cdc.gov/drinking-water/about/collecting-rainwater-and-your-health-an-overview.html",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, Rain Water Harvesting (WQ-40)",
+            "url": "https://extension.purdue.edu/rainscaping/_docs/rain-water-harvesting-wq-40.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

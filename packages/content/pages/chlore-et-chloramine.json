@@ -1,0 +1,249 @@
+{
+  "id": "chlore-et-chloramine",
+  "domain": "08-eau-et-arrosage",
+  "title": {
+    "fr": "Chlore et chloramine"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qui distingue le chlore de la chloramine et ce qu'ils font au pot."
+  },
+  "brief": {
+    "fr": "Page de niveau 2 (Eau et arrosage). Sources lues : Nebraska G1704 (B : chloramine sans effet sur les plantes à la dose du robinet ; le chlore part à l'air en quelques jours, la chloramine en semaines, attendre n'est pas fiable ; osmose, adoucisseur et ébullition ne la retirent pas ; charbon actif granulaire de qualité ou neutralisant), CSU PlantTalk (B : microbes du sol, chlore fixé par le sol, 5 mg/L sur 1,3 cm, repopulation en deux jours), UF/IFAS FA171 (C : fiche d'aquaculture, 24 h d'aération vigoureuse), Ask Extension (C : étude sur laitue en hydroponie signalée, non relue). Mythe « laisser reposer une nuit » : aucune fiche ne le chiffre, dit dans les détails. Étude J-Stage non lisible : non citée. Sources : sources/guide/08-eau-et-arrosage/sources.md, lot Eau (2026-12-08)."
+  },
+  "body": [],
+  "related": [
+    "eau-du-robinet",
+    "eau-de-pluie",
+    "eau-osmosee-et-filtree",
+    "les-bacteries-du-sol",
+    "comprendre-le-ph",
+    "ph-trop-haut",
+    "accumulation-de-sels"
+  ],
+  "tags": [
+    "eau",
+    "chlore",
+    "chloramine",
+    "robinet"
+  ],
+  "screens": [
+    {
+      "id": "deux-produits",
+      "icon": "flask",
+      "title": {
+        "fr": "Chlore ou chloramine ?"
+      },
+      "text": {
+        "fr": "Pour garder l'eau saine, le distributeur y met du chlore ou de la chloramine. La chloramine est du chlore combiné à de l'ammoniac."
+      },
+      "details": {
+        "text": {
+          "fr": "Nebraska (G1704) : les chloramines sont un désinfectant formé en combinant le chlore et l'ammoniac. Elles réagissent plus lentement que le chlore mais restent actives plus longtemps, et l'eau a moins de goût de chlore. Certains distributeurs américains emploient le chlore, d'autres la chloramine, d'autres les deux à des étapes différentes (Omaha et Lincoln : chloramine dans le réseau). IFAS (fiche d'aquaculture) : le mélange du chlore et de l'ammoniac forme la chloramine, qui reste active et se dégage moins facilement que le chlore seul. Ces fiches viennent des États-Unis : la page ne dit pas quel est l'usage dans un autre pays."
+        },
+        "sources": [
+          {
+            "label": "University of Nebraska-Lincoln Extension, Chloramines Water Disinfection (G1704)",
+            "url": "https://extensionpubs.unl.edu/publication/g1704/2026/pdf/view/g1704-2026.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Florida IFAS, Chlorine, Friend or Foe? (FA171, fiche d’aquaculture, pas de plantes)",
+            "url": "https://ask.ifas.ufl.edu/publication/FA171",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sur-les-plantes",
+      "icon": "leaf",
+      "title": {
+        "fr": "Sur les plantes"
+      },
+      "text": {
+        "fr": "À la dose du robinet, ni le chlore ni la chloramine ne devraient gêner les plantes. Pour le piment en pot, on n'a pas de test précis."
+      },
+      "figure": {
+        "value": "0,5 – 2,3",
+        "unit": "mg/L",
+        "label": {
+          "fr": "chloramine mesurée au robinet à Lincoln et Omaha, aux États-Unis"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Nebraska : l'eau chloraminée est sûre pour arroser un jardin, et la petite quantité de chloramine de l'eau n'a aucun effet sur le gazon, les plantes d'ornement, les légumes et les arbres ; au robinet de Lincoln et d'Omaha, la chloramine va de 0,5 à 2,3 ppm (un mg/L), le plafond fixé par l'agence américaine étant de 4. CSU : l'eau d'un distributeur du Colorado contient de 0,05 à 0,90 mg/L de chlore, environ 70 fois moins qu'un seuil de 65 mg/L qui tuait les microbes du sol sur 15 cm dans une étude. Ask Extension (C) : l'expert cite l'agence américaine et Nebraska, et signale une étude où la chloramine brunissait les racines de laitues en hydroponie (étude japonaise non lisible, non relue ici). Aucune de ces sources ne teste un piment ni un pot : la page ne dit pas « aucun effet », elle dit « ne devrait pas gêner »."
+        },
+        "sources": [
+          {
+            "label": "University of Nebraska-Lincoln Extension, Chloramines Water Disinfection (G1704)",
+            "url": "https://extensionpubs.unl.edu/publication/g1704/2026/pdf/view/g1704-2026.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University, PlantTalk, Impact of Watering Lawns and Gardens with Chlorinated Water",
+            "url": "https://planttalk.colostate.edu/topics/lawns/1548-impact-watering-lawns-gardens-chlorinated-water",
+            "grade": "B"
+          },
+          {
+            "label": "Ask Extension, Chloramine in tap water and its effects on houseplants and gardens",
+            "url": "https://ask.extension.org/kb/faq.php?id=460986",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vie-du-sol",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Et la vie du sol ?"
+      },
+      "text": {
+        "fr": "Le chlore peut tuer des microbes, mais seulement tout en haut, car le sol le retient. Les microbes se multiplient vite et reviennent."
+      },
+      "figure": {
+        "value": "1,3",
+        "unit": "cm",
+        "label": {
+          "fr": "profondeur touchée avec une eau à 5 mg/L de chlore, dans une étude sur un sol de jardin"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "CSU : l'eau chlorée peut tuer des microbes du sol ou d'un tas de compost, mais leur reproduction est si rapide que les populations reviennent. Dans une étude, de l'eau fortement chlorée appliquée pendant 126 jours au sol : deux jours après l'arrêt, les populations avaient retrouvé leur niveau à toutes les profondeurs. Le chlore se fixe sur les particules du sol, ce qui l'immobilise : une eau à 5 mg/L n'a tué que dans le demi-pouce du haut (environ 1,3 cm, conversion de la page). Ces essais portent sur un sol de jardin, pas sur un terreau de pot, et la page ne connaît aucune mesure sur le terreau. Aucune source lue ne mesure la chloramine dans le sol. Voir « Les bactéries du sol »."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University, PlantTalk, Impact of Watering Lawns and Gardens with Chlorinated Water",
+            "url": "https://planttalk.colostate.edu/topics/lawns/1548-impact-watering-lawns-gardens-chlorinated-water",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "reposer",
+      "icon": "clock",
+      "title": {
+        "fr": "Laisser reposer l'eau ?"
+      },
+      "text": {
+        "fr": "À l'air, le chlore part en quelques jours. La chloramine met des semaines : attendre n'est pas une méthode fiable."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Chlore : il part à l'air, plus vite si l'eau est aérée"
+          },
+          {
+            "fr": "Chloramine : elle reste des semaines"
+          },
+          {
+            "fr": "Une nuit de repos : aucune mesure lue"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Nebraska : le chlore se dissipe quand l'eau reste quelques jours ; la chloramine peut mettre des semaines à disparaître, le soleil et l'aération aident, mais laisser reposer l'eau n'est pas une méthode fiable. IFAS (fiche d'aquaculture, grade C) : 24 heures d'aération vigoureuse, avec une pompe à air, réduisent fortement le chlore, parfois à zéro ; avec la chloramine, le chlore baisse mais l'ammoniac reste. Aucune fiche lue ne mesure une nuit de repos d'un arrosoir immobile : la page ne dit pas que cela suffit. Elle ne dit pas non plus que c'est nécessaire, puisque aux doses du robinet rien ne montre un effet sur les plantes."
+        },
+        "sources": [
+          {
+            "label": "University of Nebraska-Lincoln Extension, Chloramines Water Disinfection (G1704)",
+            "url": "https://extensionpubs.unl.edu/publication/g1704/2026/pdf/view/g1704-2026.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Florida IFAS, Chlorine, Friend or Foe? (FA171, fiche d’aquaculture, pas de plantes)",
+            "url": "https://ask.ifas.ufl.edu/publication/FA171",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lequel",
+      "icon": "search",
+      "title": {
+        "fr": "Lequel dans mon eau ?"
+      },
+      "text": {
+        "fr": "Savoir lequel on a décide de la méthode. Un adulte peut le demander au distributeur."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Un adulte demande au distributeur : chlore ou chloramine ?"
+          },
+          {
+            "fr": "Chlore : le repos à l'air l'enlève, si on y tient."
+          },
+          {
+            "fr": "Chloramine : ne compte pas sur le repos ni sur l'ébullition."
+          },
+          {
+            "fr": "Dans les deux cas, un piment n'a sans doute pas besoin qu'on l'enlève."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Nebraska : l'ébullition n'enlève pas efficacement la chloramine. La question au distributeur est une prudence de la page : aucune source lue ne dit comment le savoir autrement. La dernière ligne reprend les fiches de CSU et de Nebraska ci-dessus, sans test sur piment."
+        },
+        "sources": [
+          {
+            "label": "University of Nebraska-Lincoln Extension, Chloramines Water Disinfection (G1704)",
+            "url": "https://extensionpubs.unl.edu/publication/g1704/2026/pdf/view/g1704-2026.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University, PlantTalk, Impact of Watering Lawns and Gardens with Chlorinated Water",
+            "url": "https://planttalk.colostate.edu/topics/lawns/1548-impact-watering-lawns-gardens-chlorinated-water",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "enlever",
+      "icon": "recycle",
+      "title": {
+        "fr": "Pour l’enlever quand même"
+      },
+      "text": {
+        "fr": "Un charbon actif de qualité retire le chlore et la chloramine. L'osmose et l'adoucisseur ne retirent pas la chloramine."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un charbon actif en grains, de qualité, qui filtre lentement."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne compte pas sur l'osmose ni sur l'adoucisseur contre la chloramine."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Nebraska : l'osmose inverse et l'adoucisseur ne retirent pas efficacement la chloramine, ni l'ébullition. Deux méthodes marchent : un produit qui neutralise la chloramine (un produit qui ne retire que le chlore ne la retire pas), ou un filtre à charbon actif granulaire de bonne qualité, utilisé lentement et changé à temps. La fiche cite les produits vendus en animalerie pour les aquariums : aucune source lue ne teste un neutralisant sur une plante, la page n'en recommande donc aucun. Voir « Eau osmosée et filtrée »."
+        },
+        "sources": [
+          {
+            "label": "University of Nebraska-Lincoln Extension, Chloramines Water Disinfection (G1704)",
+            "url": "https://extensionpubs.unl.edu/publication/g1704/2026/pdf/view/g1704-2026.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

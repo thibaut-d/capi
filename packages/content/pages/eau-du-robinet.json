@@ -1,0 +1,277 @@
+{
+  "id": "eau-du-robinet",
+  "domain": "08-eau-et-arrosage",
+  "title": {
+    "fr": "Eau du robinet"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras si l'eau du robinet convient à ton piment, et comment le vérifier."
+  },
+  "brief": {
+    "fr": "Page de niveau 1 (Eau et arrosage). Sources B lues : Kentucky HO-111 (eau municipale acceptable presque toujours en serre et pépinière ; adoucisseur jamais ; sodium sous 50 mg/L), UMass (eau municipale, 30 à 60 mg/L d'alcalinité optimum, sodium et chlorure), Purdue HO-242-W (120 mg/L de CaCO3, valeurs non absolues), Saskatchewan (adoucisseur), CDC (rapport annuel du distributeur, cas américain), CSU et Nebraska (chlore et chloramine). Repères identiques à « pH trop haut » ; écart expliqué dans les détails. Aucune source ne teste un piment au robinet : dit visiblement. Chlore et chloramine : page « Chlore et chloramine ». Sources : sources/guide/08-eau-et-arrosage/sources.md, lot Eau (2026-12-08)."
+  },
+  "body": [],
+  "related": [
+    "eau-de-pluie",
+    "chlore-et-chloramine",
+    "eau-osmosee-et-filtree",
+    "ph-trop-haut",
+    "ph-trop-bas",
+    "comprendre-le-ph",
+    "mesurer-le-ph",
+    "comprendre-l-ec",
+    "accumulation-de-sels",
+    "calmag",
+    "sol-calcaire"
+  ],
+  "tags": [
+    "eau",
+    "robinet",
+    "calcaire",
+    "adoucisseur"
+  ],
+  "screens": [
+    {
+      "id": "en-general-oui",
+      "icon": "droplet",
+      "title": {
+        "fr": "Le robinet, ça va ?"
+      },
+      "text": {
+        "fr": "En général, oui : l'eau du robinet convient pour arroser un piment. Elle ne pose un souci que dans quelques cas, qu'on peut vérifier."
+      },
+      "details": {
+        "text": {
+          "fr": "Kentucky (serre et pépinière) : l'eau d'une distribution municipale est « dans presque tous les cas » acceptable pour arroser, les problèmes de qualité se rencontrant surtout avec l'eau de puits, de ruisseau ou d'étang. UMass : l'eau municipale a en général peu de sodium et de chlorure, et un pH haut sans alcalinité forte ne gêne pas le substrat. Ces textes parlent de serres et de pépinières, aux États-Unis. Aucune source lue ne teste l'eau du robinet sur un piment en pot : la phrase « en général, oui » est celle de ces fiches, pas une mesure sur piment."
+        },
+        "sources": [
+          {
+            "label": "University of Kentucky, Irrigation Water Quality Criteria for greenhouse and nursery crops (HO-111)",
+            "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/HO111.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, Water Quality for Crop Production",
+            "url": "https://www.umass.edu/agriculture-food-environment/book/export/html/9860",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calcaire",
+      "icon": "scales",
+      "title": {
+        "fr": "Trop de calcaire ?"
+      },
+      "text": {
+        "fr": "Une eau très calcaire peut faire monter le pH du pot petit à petit. C'est le bicarbonate de l'eau, un sel basique, qui joue, plus que son pH."
+      },
+      "figure": {
+        "value": "120",
+        "unit": "mg/L",
+        "label": {
+          "fr": "alcalinité de l'eau (en carbonate de calcium) à partir de laquelle un pH haut est probable, repère de serre, non absolu"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue (HO-242-W) : une eau d'environ 120 ppm d'alcalinité (en carbonate de calcium) risque de causer des problèmes de pH haut, mais « ces valeurs ne sont pas absolues » ; un petit volume de substrat tamponne moins et réagit plus vite. Le ppm de ces fiches est un mg/L. Kentucky : sous 150 mg/L, aucun problème attendu en général, avec 100 mg/L déjà haut pour des semis. UMass : 30 à 60 mg/L est l'idéal, l'eau apportant alors du calcium et du magnésium utiles, et 0 à 100 mg/L reste dans la plage souhaitable. Les chiffres diffèrent car chaque fiche vise un pot et une culture différents ; la page garde 120 mg/L, comme « pH trop haut », en gardant les autres dans ces détails. En France, l'alcalinité d'un rapport d'eau s'appelle souvent TAC : un degré français vaut 10 mg/L, conversion de définition et non d'une fiche. La dureté (calcium et magnésium) donne une idée de l'alcalinité sans lui être strictement liée (Purdue, Kentucky). Voir « pH trop haut »."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, Alkalinity Management in Soilless Substrates (HO-242-W)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky, Irrigation Water Quality Criteria for greenhouse and nursery crops (HO-111)",
+            "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/HO111.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, Water Quality for Crop Production",
+            "url": "https://www.umass.edu/agriculture-food-environment/book/export/html/9860",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "adoucisseur",
+      "icon": "shield",
+      "title": {
+        "fr": "L'eau d'un adoucisseur"
+      },
+      "text": {
+        "fr": "Un adoucisseur retire le calcaire en le remplaçant par du sodium, un sel. L'eau qui en sort ne doit jamais servir à arroser."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Demande à un adulte si la maison a un adoucisseur."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N'arrose jamais avec l'eau d'un adoucisseur."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Kentucky : les adoucisseurs domestiques remplacent la dureté (calcium et magnésium) par des ions sodium, donc l'eau qui en est passée ne doit jamais servir à irriguer. Saskatchewan : l'eau d'un adoucisseur est riche en sodium et ne doit pas être utilisée. Sodium : Kentucky ne voit aucun problème sous 50 mg/L et attend des sels qui s'accumulent au-delà ; UMass donne aussi moins de 50 mg/L comme acceptable pour les plantes d'ornement. UMass précise que l'adoucisseur courant utilise du sodium et qu'il en existe au potassium, à préférer en serre : la page ne le recommande pas, car aucune source ne le teste sur un piment. La question « un adulte, une maison avec ou sans adoucisseur » est une prudence de la page. Voir aussi « Calmag » et « Accumulation de sels »."
+        },
+        "sources": [
+          {
+            "label": "University of Kentucky, Irrigation Water Quality Criteria for greenhouse and nursery crops (HO-111)",
+            "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/HO111.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Gouvernement de la Saskatchewan, Water quality in greenhouses",
+            "url": "https://saskatchewan.ca/business/agriculture-natural-resources-and-industry/agribusiness-farmers-and-ranchers/crops-and-irrigation/horticultural-crops/greenhouses/water-quality-in-greenhouses",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, Water Quality for Crop Production",
+            "url": "https://www.umass.edu/agriculture-food-environment/book/export/html/9860",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chlore",
+      "icon": "flask",
+      "title": {
+        "fr": "Et le chlore ?"
+      },
+      "text": {
+        "fr": "Le robinet contient un peu de chlore, qui garde l'eau propre. À cette dose, il ne devrait pas gêner les plantes."
+      },
+      "details": {
+        "text": {
+          "fr": "CSU : l'eau chlorée tue des microbes dans le sol, mais ils se multiplient si vite que les populations reviennent, et le chlore se fixe sur les particules du sol. Nebraska : la petite quantité de chloramine de l'eau du robinet n'a aucun effet sur le gazon, les plantes d'ornement, les légumes et les arbres. Ces fiches parlent de jardins et de pelouses, pas d'un piment en pot, et elles supposent la dose d'une eau potable. Détails et limites dans « Chlore et chloramine »."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University, PlantTalk, Impact of Watering Lawns and Gardens with Chlorinated Water",
+            "url": "https://planttalk.colostate.edu/topics/lawns/1548-impact-watering-lawns-gardens-chlorinated-water",
+            "grade": "B"
+          },
+          {
+            "label": "University of Nebraska-Lincoln Extension, Chloramines Water Disinfection (G1704)",
+            "url": "https://extensionpubs.unl.edu/publication/g1704/2026/pdf/view/g1704-2026.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verifier",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Comment savoir pour mon eau ?"
+      },
+      "text": {
+        "fr": "Les chiffres de ton eau existent déjà. Un adulte peut les trouver, ou faire tester l'eau."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Un adulte cherche le rapport de qualité de l'eau de son distributeur."
+          },
+          {
+            "fr": "Il y cherche le calcaire (la dureté), l'alcalinité (ou TAC) et le sodium."
+          },
+          {
+            "fr": "Si ces chiffres manquent, il les demande au distributeur."
+          },
+          {
+            "fr": "Sinon, un laboratoire teste le pH et l'alcalinité de l'eau."
+          },
+          {
+            "fr": "Mesure ensuite le pH du pot : voir « Mesurer le pH »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "CDC (cas des États-Unis) : les distributeurs doivent envoyer un rapport de qualité de l'eau chaque année, que l'on trouve par courrier ou en ligne ; si on ne paie pas soi-même la facture d'eau, il faut le demander au propriétaire ou au gestionnaire. La page n'a lu aucune source sur les rapports d'autres pays : demander au distributeur est une prudence de la page. Aucune source lue ne dit que ce rapport contient la dureté, l'alcalinité ou le sodium : d'où « demande-les ». UMass : un test d'eau d'irrigation doit comprendre le pH et l'alcalinité, car le pH seul ne dit rien de l'alcalinité. Oklahoma State : faire analyser l'eau par un laboratoire pour le pH, l'EC et l'alcalinité. Purdue : l'alcalinité d'une eau change au fil du temps, surtout celle d'un puits."
+        },
+        "sources": [
+          {
+            "label": "CDC, How to Read Drinking Water Quality Reports",
+            "url": "https://www.cdc.gov/drinking-water/about/how-to-read-drinking-water-quality-reports.html",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, Water Quality: pH and Alkalinity",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/water-quality-ph-alkalinity",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, Alkalinity Management in Soilless Substrates (HO-242-W)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quoi-faire",
+      "icon": "check",
+      "title": {
+        "fr": "Et si tout va bien ?"
+      },
+      "text": {
+        "fr": "Si ton piment pousse bien dans son pot, il n'y a aucune raison de changer d'eau. Si le pH du pot dérive, regarde les pages ci-dessous."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le pH du pot monte : voir « pH trop haut »"
+          },
+          {
+            "fr": "Le pH du pot baisse : voir « pH trop bas »"
+          },
+          {
+            "fr": "Une eau douce et gratuite : voir « Eau de pluie »"
+          },
+          {
+            "fr": "Une eau très dure ou salée : voir « Eau osmosée et filtrée »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "« Ne rien changer quand tout va bien » est un conseil de bon sens, pas une règle sourcée. UMass : l'eau municipale convient à beaucoup de cultures sans traitement, le traitement s'envisageant quand l'analyse sort de la plage. Aucune source lue ne compare l'eau du robinet à une autre eau sur un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, Water Quality for Crop Production",
+            "url": "https://www.umass.edu/agriculture-food-environment/book/export/html/9860",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky, Irrigation Water Quality Criteria for greenhouse and nursery crops (HO-111)",
+            "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/HO111.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -2946,3 +2946,23 @@ Aucune photo libre posée. Deux images seraient utiles.
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Prompt : Photographie éditoriale réaliste, lumière claire sur un plan de travail. Un pot de piment posé sur une soucoupe transparente où quelques gouttes d'eau viennent de sortir par le fond, et un stylo EC-mètre posé à côté sur un chiffon propre. Aucun flacon étiqueté, aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
+
+## Pages Eau et arrosage, quelle eau utiliser (2026-12-08)
+
+Aucune photo libre posée. Deux images seraient utiles.
+
+### guide/eau-de-pluie/cuve-couverte.webp
+- Statut : todo
+- Écran : eau-de-pluie / cuve-fermee (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Un jardin ou un balcon : une cuve de récupération d'eau de pluie sombre, fermée par un couvercle et un grillage fin à l'entrée, reliée à une gouttière. À côté, un arrosoir et un pot de piment. Aucun texte dans l'image.
+
+### guide/eau-osmosee-et-filtree/trois-eaux.webp
+- Statut : todo
+- Écran : eau-osmosee-et-filtree / trois-eaux (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière claire sur un plan de travail. Trois carafes transparentes d'eau côte à côte, d'aspect identique : l'une remplie au robinet, l'autre après une carafe filtrante, la troisième d'une eau osmosée, avec un pot de piment en arrière-plan. Aucun texte dans l'image.
