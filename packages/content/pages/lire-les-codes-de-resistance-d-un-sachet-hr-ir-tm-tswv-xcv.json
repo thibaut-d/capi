@@ -38,14 +38,14 @@
       "id": "un-code-un-microbe",
       "icon": "label",
       "title": {
-        "fr": "Un code, un microbe précis"
+        "fr": "Un code, un mal précis"
       },
       "text": {
-        "fr": "Sur la fiche d'un hybride, tu peux lire des lettres comme « HR Tm:0 ». Chaque code vise un microbe précis, jamais toutes les maladies."
+        "fr": "Résistance : la plante résiste mieux à un mal précis. Sur une fiche d'hybride, un code comme « HR Tm:0 » dit lequel, jamais tous."
       },
       "details": {
         "text": {
-          "fr": "UF/IFAS (chapitre piment du manuel de production de Floride, liste de variétés) : les fiches donnent des lignes du type « HR to TMV 0 ; IR to Xcv 1–10 and TSWV », avec une clé : R = résistant, IR = résistance intermédiaire, HR = haute résistance, T = tolérant ; Xcv = tache bactérienne, TMV = virus de la mosaïque du tabac, PVY = virus Y de la pomme de terre, TSWV = virus de la maladie bronzée de la tomate, Pc = Phytophthora capsici, Tm = tobamovirus, TEV = virus de la gravure du tabac, PepMo = virus de la marbrure du piment, « races indiquées par leurs numéros ». Le tableau de codes du semencier Enza Zaden (codes ISF) donne la même logique : un pathogène, un code, des races, un niveau. Ces exemples sont des poivrons doux d'essais en Floride, pas des piments forts en pot.",
+          "fr": "UF/IFAS (chapitre piment du manuel de production de Floride, liste de variétés) : les fiches donnent des lignes du type « HR to TMV 0 ; IR to Xcv 1–10 and TSWV », avec une clé : R = résistant, IR = résistance intermédiaire, HR = haute résistance, T = tolérant ; Xcv = tache bactérienne, TMV = virus de la mosaïque du tabac, PVY = virus Y de la pomme de terre, TSWV = virus de la maladie bronzée de la tomate, Pc = Phytophthora capsici, Tm = tobamovirus, TEV = virus de la gravure du tabac, PepMo = virus de la marbrure du piment, « races indiquées par leurs numéros ». Le tableau de codes du semencier Enza Zaden (codes ISF) donne la même logique : un pathogène, un code, des races, un niveau. Les lignes citées (Green Machine, Natasha, Key West, Autry) sont des poivrons doux et des types doux de Floride ; la même liste donne des piments forts sans niveau HR (Mesilla : R to Tm 0 and PVY, IR to TEV). Ce sont des variétés de plein champ de Floride, pas des piments en pot.",
           "en": "UF/IFAS (pepper chapter of the Florida production handbook, variety list): the entries read like HR to TMV 0; IR to Xcv 1–10 and TSWV, with a key: R = resistant, IR = intermediate resistance, HR = high resistance, T = tolerant; Xcv = bacterial leaf spot, TMV = tobacco mosaic virus, PVY = potato virus Y, TSWV = tomato spotted wilt virus, Pc = Phytophthora capsici, Tm = tobamovirus, TEV = tobacco etch virus, PepMo = pepper mottle virus; races are indicated by their numbers. The seed company Enza Zaden's code table (ISF codes) follows the same logic: a pathogen, a code, races, a level. These examples are sweet peppers from Florida trials, not potted hot peppers."
         },
         "sources": [
@@ -69,7 +69,7 @@
         "fr": "HR et IR : le niveau"
       },
       "text": {
-        "fr": "HR veut dire résistance haute : la plante freine fort le microbe. IR veut dire résistance intermédiaire : elle le freine, mais montre plus de symptômes."
+        "fr": "HR veut dire résistance haute : la plante freine fort le mal. IR veut dire résistance intermédiaire : elle le freine, mais montre plus de symptômes."
       },
       "block": {
         "kind": "callout",
@@ -108,13 +108,13 @@
         "fr": "Les codes des virus"
       },
       "text": {
-        "fr": "Tm vise la famille du virus de la mosaïque du tabac. TSWV est le virus de la maladie bronzée de la tomate, que portent les thrips."
+        "fr": "Tm vise la famille du virus de la mosaïque du tabac. TSWV est le virus de la maladie bronzée de la tomate, que portent les thrips, de petits insectes."
       },
       "block": {
         "kind": "keyPoints",
         "items": [
           {
-            "fr": "Tm 0 à 3 : tobamovirus, dont le TMV"
+            "fr": "Tm 0, 0-1, 0-2, 0-3 : famille du virus de la mosaïque du tabac"
           },
           {
             "fr": "TSWV : maladie bronzée de la tomate"
@@ -132,7 +132,7 @@
       },
       "details": {
         "text": {
-          "fr": "Enza Zaden (tableau des codes ISF, piment) : Tm 0, 0-1, 0-2 et 0-3 pour le groupe des tobamovirus (ToMV, TMV, PMMoV), tous notés HR ; TSWV 0 noté IR ; PVY 0, 1 et 1.2 notés HR ; TEV noté IR ; PepMoV noté HR. UF/IFAS : même sens des lettres. Roggero et collègues et Chung et collègues disent que le TSWV est transmis par des thrips. Un hybride sans code pour un virus n'est pas dit résistant à ce virus : aucune source lue ne dit plus. Les pages « Virus (TMV, TSWV) » et « Thrips » détaillent les virus et le vecteur.",
+          "fr": "Enza Zaden (tableau des codes ISF, piment) : le code Tm existe en quatre lignes, Tm 0 ; 0, 1 ; 0, 1, 1.2 ; 0, 1, 1.2, 1.2.3, pour le groupe des tobamovirus (ToMV, TMV, PMMoV), toutes notées HR : chaque ligne couvre plus de souches du groupe, il n'y a pas de « Tm 2 » ni de « Tm 3 ». TSWV 0 est noté IR ; PVY 0, 1 et 1.2 HR ; TEV IR ; PepMoV HR. Les noms et les codes des virus sont ceux de la liste ISF des codes d'organismes (mai 2017) ; la clé UF/IFAS écrit « PepMo » pour PepMoV. Roggero et collègues et Chung et collègues disent que le TSWV est transmis par des thrips. Le gène connu contre le TSWV est Tsw ; aucune source lue ne dit que le code TSWV d'un sachet désigne ce gène : la page le suppose. Roggero dit que Tsw a été introduit dans plusieurs cultivars commerciaux, doux et forts. Un hybride sans code pour un virus n'est pas dit résistant à ce virus : aucune source lue ne dit plus. Les pages « Virus (TMV, TSWV) » et « Thrips » détaillent les virus et le vecteur.",
           "en": "Enza Zaden (ISF code table, pepper): Tm 0, 0-1, 0-2 and 0-3 for the tobamovirus group (ToMV, TMV, PMMoV), all rated HR; TSWV 0 rated IR; PVY 0, 1 and 1.2 rated HR; TEV rated IR; PepMoV rated HR. UF/IFAS: same meaning of the letters. Roggero et al. and Chung et al. state that TSWV is transmitted by thrips."
         },
         "sources": [
@@ -150,6 +150,16 @@
             "label": "Chung et al. 2018, HR-mediated defense response is overcome at high temperatures in Capsicum species, Plant Pathology Journal 34",
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5796752/",
             "grade": "A"
+          },
+          {
+            "label": "Roggero et al., Resistance to tospoviruses in pepper, Proceedings of the 7th International Symposium on Thysanoptera",
+            "url": "https://www.ento.csiro.au/thysanoptera/Symposium/Section4/15-Roggero-et-al.pdf",
+            "grade": "C"
+          },
+          {
+            "label": "ISF, Recommended codes for pest organisms in vegetable crops (mai 2017, copie Hazera)",
+            "url": "https://www.hazera.com/wp-content/uploads/2021/08/Path_codes_May_2017-vegetables.pdf",
+            "grade": "B"
           }
         ]
       }
@@ -161,7 +171,7 @@
         "fr": "Les codes des autres maux"
       },
       "text": {
-        "fr": "Après les virus viennent une bactérie, des microbes du sol, un champignon et des petits vers, les nématodes. Chacun a son code."
+        "fr": "Après les virus viennent une bactérie, un microbe du sol, un champignon et des petits vers, les nématodes."
       },
       "block": {
         "kind": "keyPoints",
@@ -182,7 +192,7 @@
       },
       "details": {
         "text": {
-          "fr": "Enza Zaden (tableau des codes ISF, piment) : Xcv (Xanthomonas campestris pv. vesicatoria, tache bactérienne) avec les races 1 à 10, toutes notées HR ; Pc (Phytophthora capsici) noté IR ; Lt (Leveillula taurica) noté IR ; Ma, Mi et Mj (Meloidogyne arenaria, incognita, javanica, nématodes à galles) notés IR. Ce tableau ne dit pas la maladie en français ; le lien Lt = oïdium vient de la page « Oïdium » du guide (l'agent est Leveillula taurica). Les pages « Pourriture du collet » et « Nématodes » disent que ces résistances sont partielles et ne protègent pas à coup sûr. Voir aussi « Greffer un piment : pourquoi et quand ».",
+          "fr": "Liste ISF des codes d'organismes (mai 2017, copie Hazera, grade B) pour le piment : Xcv = Xanthomonas campestris pv. vesicatoria, tache bactérienne ; Pc = Phytophthora capsici, « buckeye fruit and root rot » ; Lt = Leveillula taurica, « powdery mildew », l'oïdium ; Ma, Mi, Mj = Meloidogyne arenaria, incognita, javanica, « root-knot », les nématodes à galles. Le PDF s'extrait en colonnes décalées : les codes sont lus dans leur ordre, aligné sur celui des noms. Enza Zaden (tableau des codes ISF, grade C) donne les niveaux : Xcv 1 à 10 notés HR ; Pc, Lt, Ma, Mi et Mj notés IR. La page « Oïdium » note que l'agent est renommé Phyllactinia taurica en 2025. La page « Pourriture du collet » dit que les résistances connues sont partielles. La page « Nématodes » ne traite pas des variétés résistantes : voir l'écran « Les nématodes et le sol chaud » de cette page. Voir aussi « Greffer un piment : pourquoi et quand ».",
           "en": "Enza Zaden (ISF code table, pepper): Xcv (Xanthomonas campestris pv. vesicatoria, bacterial leaf spot) with races 1 to 10, all rated HR; Pc (Phytophthora capsici) rated IR; Lt (Leveillula taurica) rated IR; Ma, Mi and Mj (Meloidogyne arenaria, incognita, javanica, root-knot nematodes) rated IR."
         },
         "sources": [
@@ -190,6 +200,11 @@
             "label": "Enza Zaden, Resistances (codes ISF, PDF)",
             "url": "https://www.enzazaden.com/us/-/media/files/enza-zaden/general/usa/resistances.pdf",
             "grade": "C"
+          },
+          {
+            "label": "ISF, Recommended codes for pest organisms in vegetable crops (mai 2017, copie Hazera)",
+            "url": "https://www.hazera.com/wp-content/uploads/2021/08/Path_codes_May_2017-vegetables.pdf",
+            "grade": "B"
           }
         ]
       }
@@ -207,7 +222,7 @@
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Fiche d'un poivron doux : « HR to TMV 0 ; IR to Xcv 1–10 and TSWV »"
+            "fr": "Fiche d'un poivron doux : « HR to TMV 0 » puis « IR to Xcv 1–10 and TSWV »"
           },
           {
             "fr": "Haute résistance au TMV, race 0"
@@ -225,7 +240,7 @@
       },
       "details": {
         "text": {
-          "fr": "ISF (définitions) : une résistance déclarée est limitée aux biotypes, pathotypes, races ou souches indiqués ; si rien n'est indiqué, c'est qu'il n'existe pas de classification admise, et les nouvelles races qui apparaissent ne sont pas couvertes. UF/IFAS : la ligne citée est celle de la variété Green Machine ; Natasha et Key West ne sont dites résistantes qu'à Xcv 1–3, Autry à Xcv 1–10 et Tm 0 avec IR au TSWV. Enza classe Xcv 1 à 10 une race à la fois, chacune notée HR. Ces exemples sont des poivrons doux de Floride. La lecture ligne par ligne est celle du guide, d'après la clé de l'UF/IFAS.",
+          "fr": "Version de 2005 (copie Hazera) : la résistance vise un « specified pest or pathogen », et de nouvelles races capables de la surmonter peuvent apparaître. Version de l'ISF de 2017 reproduite par Enza Zaden (grade C) : une résistance déclarée est limitée aux biotypes, pathotypes, races ou souches indiqués ; sans précision, c'est qu'aucune classification admise n'existe, et les races nouvelles ne sont pas couvertes. UF/IFAS : la ligne citée est celle de la variété Green Machine ; Natasha (type banane doux) et Key West ne sont dites résistantes qu'à Xcv 1–3, Autry à Xcv 1–10 et Tm 0 avec IR au TSWV. Enza note Xcv 1 à 10 une race à la fois, chacune HR. Ces variétés sont des poivrons doux et des types doux de Floride, de plein champ ; la même liste donne des piments forts sans niveau HR (Mesilla : R to Tm 0 and PVY, IR to TEV). La lecture ligne par ligne est celle du guide, d'après la clé de l'UF/IFAS.",
           "en": "ISF (definitions): a claimed resistance is limited to the specified biotypes, pathotypes, races or strains; if none is specified it is because no accepted classification exists, and new races that emerge are not covered. UF/IFAS: the quoted line is for the variety Green Machine; Natasha and Key West are only said to resist Xcv 1–3, Autry Xcv 1–10 and Tm 0 with IR to TSWV. Enza lists Xcv 1 to 10 one race at a time, each rated HR. These examples are sweet peppers from Florida."
         },
         "sources": [
@@ -254,11 +269,11 @@
         "fr": "Un code TSWV peut céder"
       },
       "text": {
-        "fr": "Le code TSWV perd de son effet par forte chaleur, vers 30 °C en laboratoire. Des souches du virus l'ont aussi contourné, en Italie."
+        "fr": "Le code TSWV faiblit par forte chaleur, vers 30 °C en laboratoire. Des souches du virus l'ont aussi contourné, en Italie."
       },
       "details": {
         "text": {
-          "fr": "Le gène en cause est Tsw, venu de Capsicum chinense (accessions PI152225 et PI159236). Chung et collègues 2018 : plants inoculés puis gardés à température constante de 15 à 30 °C ; à 25 °C, réaction d'hypersensibilité (la plante isole le virus) ; à 30 ± 2 °C, des taches nécrotiques dans les feuilles supérieures de 33 % des plants de PI152225 et une marbrure sur tout le plant chez 50 % des plants de S3669 (C. annuum). Roggero et collègues (actes, 7e symposium sur les thrips et les tospovirus) : à 33 °C constants, 20 % des plantes inoculées à deux vraies feuilles et 45 % de celles inoculées à quatre vraies feuilles réagissent en résistant : l'âge de la plante compte, les plus jeunes sont plus sensibles. Ils rapportent aussi, en Ligurie (Italie), des souches de terrain qui ont contourné la résistance d'un hybride de piment à Tsw, puis d'autres cultivars de serre. Des souches contournantes en Espagne et en Australie ont été évoquées au départ de cette page : aucune source lue ne les confirme, le guide ne les reprend pas. Ces essais sont en chambre de culture à température constante, pas sur un balcon.",
+          "fr": "Le gène connu pour cette résistance est Tsw, venu de Capsicum chinense (accessions PI152225 et PI159236) ; Roggero dit qu'il a été introduit dans plusieurs cultivars commerciaux, doux et forts. Aucune source lue ne dit que le code TSWV d'un sachet désigne ce gène : la page le suppose. Chung et collègues 2018 : un seul isolat du virus (TSWV-Pap, venu de paprika), plants inoculés puis gardés à température constante de 15 à 30 °C. À 25 °C, réaction d'hypersensibilité (le « HR » de Chung veut dire hypersensitive reaction, pas « high resistance » de l'ISF) ; à 30 ± 2 °C, sur 58 plants de PI152225, la moitié n'était pas infectée, mais 33 % avaient des nécroses dans les feuilles hautes ; sur 10 plants de S3669 (C. annuum), 30 % n'étaient pas infectés et 50 % avaient une marbrure sur tout le plant (5 plants). La résistance faiblit, elle ne disparaît pas. Roggero et collègues (actes du 7e symposium sur les thrips et les tospovirus) : à 33 °C constants, sur l'accession PI152225 et non sur un hybride commercial, 20 % des plantes inoculées à deux vraies feuilles et 45 % de celles inoculées à quatre vraies feuilles réagissent en résistant ; Moury et collègues (cités par Roggero) : 12 jours à 32 °C donnent jusqu'à 70 % de plantes à nécrose systémique si elles sont inoculées au stade cotylédons. Roggero rapporte aussi, en Ligurie (Italie), des souches de terrain qui ont contourné la résistance d'un hybride de piment porteur de Tsw, puis d'autres cultivars de serre : d'après une revue de symposium qui cite ses propres travaux, dont un non encore publié. Des souches contournantes ont été signalées par d'autres auteurs cités par Roggero (Boiteux, Moury) ; la page ne retient que l'Italie, vue par Roggero lui-même. Ces essais sont en chambre de culture à température constante, pas sur un balcon.",
           "en": "The gene involved is Tsw, from Capsicum chinense (accessions PI152225 and PI159236). Chung et al. 2018: plants inoculated then kept at constant temperatures from 15 to 30 °C; at 25 °C a hypersensitive reaction (the plant walls the virus off); at 30 ± 2 °C, necrotic spots in the upper leaves of 33% of PI152225 plants and systemic mottling in 50% of S3669 (C. annuum) plants. Roggero et al. (proceedings): at a constant 33 °C, 20% of plants inoculated at two true leaves and 45% of those inoculated at four true leaves reacted resistantly: plant age matters, younger plants are more susceptible. They also report, in Liguria (Italy), field strains that overcame the resistance of a pepper hybrid carrying Tsw, then other greenhouse cultivars. Growth-chamber trials at constant temperature, not a balcony."
         },
         "sources": [
@@ -282,11 +297,11 @@
         "fr": "Les nématodes et le sol chaud"
       },
       "text": {
-        "fr": "Le gène contre les nématodes à galles faiblit dans un sol chaud, vers 28 à 32 °C. Il reste une part de protection, mais certains nématodes le contournent."
+        "fr": "La protection contre les nématodes à galles faiblit dans un sol chaud, vers 28 à 32 °C. Il en reste une part, mais une population de nématodes testée l'a contournée."
       },
       "details": {
         "text": {
-          "fr": "Thies et Fery (résumé, Nematologica, USDA-ARS) : les poivrons Charleston Belle et Carolina Wonder, porteurs du gène N contre Meloidogyne incognita, ont perdu une partie de leur résistance à 28 et à 32 °C ; à 32 °C, la reproduction des nématodes sur ces variétés restait à 20 % de celle des variétés sensibles. UC IPM : sous un sol de 82 à 90 °F (environ 28 à 32 °C), le niveau de résistance peut baisser ; les variétés résistantes citées sont Charleston Belle et Carolina Wonder (poivrons) et Carolina Cayenne (piment fort), et leur intérêt sous le climat et avec les nématodes de Californie n'est pas encore évalué. Enza : une remarque indique que la résistance peut être affectée à des températures de sol élevées (supérieures à 28 °C). Thies 2011 (Journal of Nematology) : une population de M. incognita venue d'un champ de poivrons en Californie a contourné la résistance du gène N chez tous les génotypes résistants testés. Études en sol, aucune en pot.",
+          "fr": "Le gène en cause est le gène N. Thies et Fery (résumé, Nematologica, USDA-ARS), qui ont testé Meloidogyne incognita seul, le nématode du sud : les poivrons Charleston Belle et Carolina Wonder, porteurs du gène N contre Meloidogyne incognita, ont perdu une partie de leur résistance à 28 et à 32 °C ; à 32 °C, la reproduction des nématodes sur ces variétés restait à 20 % de celle des variétés sensibles. UC IPM : sous un sol de 82 à 90 °F (environ 28 à 32 °C), le niveau de résistance peut baisser ; les variétés résistantes citées sont Charleston Belle et Carolina Wonder (poivrons) et Carolina Cayenne (piment fort), et leur intérêt sous le climat et avec les nématodes de Californie n'est pas encore évalué. Enza : une remarque indique que la résistance peut être affectée à des températures de sol élevées (supérieures à 28 °C). Thies 2011 (Journal of Nematology) : une population de M. incognita venue d'un champ de poivrons en Californie a contourné la résistance du gène N chez tous les génotypes résistants testés. Études en sol, aucune en pot.",
           "en": "Thies and Fery (abstract, Nematologica, USDA-ARS): the bell peppers Charleston Belle and Carolina Wonder, carrying the N gene against Meloidogyne incognita, lost part of their resistance at 28 and 32 °C; at 32 °C nematode reproduction on them was still 20% of that on susceptible varieties. UC IPM: at soil temperatures of 82 to 90 °F (about 28 to 32 °C) the level of resistance may decrease. Enza: a remark says resistance can be adversely affected at elevated soil temperatures (above 28 °C). Thies 2011 (Journal of Nematology): an M. incognita population from a Californian bell pepper field overcame the N gene resistance in all resistant genotypes tested. Soil studies, none in pots."
         },
         "sources": [
@@ -343,7 +358,7 @@
       },
       "details": {
         "text": {
-          "fr": "Cette phrase découle des définitions de l'ISF : une résistance vise un pathogène défini, et ses races précisées. Qu'un code ne change rien à l'arrosage, au froid ou à la lumière est une déduction de cette définition, aucune source lue ne le teste. « Confirmé » veut dire identifié par un adulte qui fait tester le plant dans un laboratoire d'analyse des plantes ou un service de conseil agricole, comme le disent les pages « Pourriture du collet » et « Virus (TMV, TSWV) » : c'est une prudence de la page, car l'œil sépare mal ces maux. Aucune source lue ne dit à partir de quel nombre de plants perdus un code vaut la peine d'être cherché. Aucune source lue ne dit si des sachets de piment fort pour jardiniers portent ces codes.",
+          "fr": "Cette phrase découle des définitions de l'ISF (2005 et 2017) : une résistance vise un pathogène défini, et ses races précisées (voir « Le chiffre dit la race »). Qu'un code ne change rien à l'arrosage, au froid ou à la lumière est une déduction de cette définition, aucune source lue ne le teste. « Confirmé » veut dire identifié par un adulte qui fait tester le plant dans un laboratoire d'analyse des plantes ou un service de conseil agricole, comme le disent les pages « Pourriture du collet » et « Virus (TMV, TSWV) » : c'est une prudence de la page, car l'œil sépare mal ces maux. Aucune source lue ne dit à partir de quel nombre de plants perdus un code vaut la peine d'être cherché. Aucune source lue ne dit si des sachets de piment fort pour jardiniers portent ces codes.",
           "en": "This sentence follows from the ISF definitions: a resistance targets a defined pathogen and its specified races. That a code changes nothing about watering, cold or light is a deduction from that definition; no source read tests it. Confirmed means identified by an adult who has the plant tested in a plant diagnostic laboratory or an agricultural advice service, as the pages Pourriture du collet and Virus (TMV, TSWV) say: this is a precaution of the page, because the eye separates these problems poorly."
         },
         "sources": [
@@ -351,6 +366,11 @@
             "label": "ISF, Definition of the terms describing the reaction of plants to pests or pathogens (2005, copie Hazera)",
             "url": "https://www.hazera.com/wp-content/uploads/2021/08/HR_IR_definitions.pdf",
             "grade": "B"
+          },
+          {
+            "label": "Enza Zaden, Resistance terminology (version ISF 2017)",
+            "url": "https://www.enzazaden.com/products-and-services/resistance-terminology",
+            "grade": "C"
           }
         ]
       }
