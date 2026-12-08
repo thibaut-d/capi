@@ -1,0 +1,205 @@
+{
+  "id": "anecdotes-et-records-du-piment",
+  "domain": "30-histoire",
+  "title": {
+    "fr": "Anecdotes et records du piment"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu découvriras quelques faits curieux sur le piment, tous tirés d'études ou d'annonces vérifiables, sans défi à relever."
+  },
+  "brief": {
+    "fr": "Anecdotes sourcées uniquement, sans sensationnel et sans incitation, aucun défi. Faits retenus : des piments cultivés dans la station spatiale internationale (Khodadad et al., Scientific Reports, texte complet), le mot « chile » (Aguilar-Meléndez et al. 2021, Foods), le piment sauvage le plus répandu (Barboza et al. 2022), les 265 noms scientifiques (Barboza), le nombre de croisements d'un sélectionneur d'après l'annonce de Guinness 2023 (B). Le record du piment le plus fort n'est pas répété : renvoi à « La course au record de Red Savina à Pepper X » et à « Le défi du piment : pourquoi on dit non ». Aucune source de grade C, D ou E ne fonde un fait visible. Les records de défis (le plus de piments mangés) sont volontairement absents. Pas de photo libre trouvée pour la station spatiale : entrée Statut todo dans TODO-IMAGES.md."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "des-piments-dans-l-espace",
+      "icon": "space",
+      "title": {
+        "fr": "Des piments cultivés dans l'espace"
+      },
+      "text": {
+        "fr": "En 2021, des piments Hatch ont poussé dans la station spatiale internationale. Plus de 25 fruits ont été récoltés, et l'équipage en a mangé la moitié."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Les plants ont poussé dans une chambre de culture fermée, aux conditions réglées."
+          },
+          {
+            "fr": "Les analyses n'ont détecté aucun microbe qui donne des intoxications alimentaires."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Khodadad et al. (Scientific Reports) décrivent une mission de démonstration de la NASA avec l'Advanced Plant Habitat, une chambre de culture fermée de la station. Le cultivar était le piment Hatch NuMex Española Improved (Capsicum annuum), créé à l'université d'État du Nouveau-Mexique, un croisement entre le Hatch Big Jim et l'Española traditionnel, choisi parmi plus de deux douzaines de variétés. Plus de 25 piments, rouges et verts, ont été récoltés aux jours 109 et 137 après le début de l'essai. La moitié a été mangée par l'équipage, l'autre moitié congelée à −80 °C et rapportée sur Terre. Les comptes de bactéries et de champignons allaient de sous le seuil de détection à 111 unités par gramme de fruit frais, sur un seul piment, et les microbes responsables d'intoxications alimentaires n'ont pas été détectés. L'article ne dit pas que c'est la première culture de piment dans l'espace, la page ne le dit pas non plus."
+        },
+        "sources": [
+          {
+            "label": "Khodadad et al., Evaluating microbial community profiles of Chile peppers grown on the International Space Station provides implications for fruiting crops, Scientific Reports",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13096386/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-mot-chile",
+      "icon": "label",
+      "title": {
+        "fr": "Un mot venu du nahuatl"
+      },
+      "text": {
+        "fr": "Le mot espagnol « chile » vient du nahuatl, la langue des Nahuas du Mexique. Un texte de 1494 emploie un autre mot, « agi »."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le récit de 1494 est dans « Diffusion mondiale du piment »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Aguilar-Meléndez et al. (2021, Foods) écrivent que le nom courant espagnol « chile » dérive de la langue nahuatl. Le mot « agi » vient de la lettre de 1494 du médecin du deuxième voyage de Colomb, citée par Barboza et al. (2022) et détaillée dans « Diffusion mondiale du piment ». La page ne dit pas que « agi » est le mot le plus ancien jamais noté pour le piment : elle dit seulement qu'il est dans ce texte de 1494. Elle ne donne pas non plus l'histoire du mot « piment » en français, aucune source A ou B ne la donne dans les textes lus."
+        },
+        "sources": [
+          {
+            "label": "Aguilar-Meléndez et al. (2021), Chile (Capsicum spp.) as Food-Medicine Continuum in Multiethnic Mexico, Foods 10",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8535541/",
+            "grade": "A"
+          },
+          {
+            "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-plus-repandu",
+      "icon": "pin",
+      "title": {
+        "fr": "Le piment sauvage le plus répandu"
+      },
+      "text": {
+        "fr": "Le chiltepin, un piment sauvage, est le plus répandu du genre, du sud des États-Unis au nord de la Bolivie et du Brésil. En Australie de l'Est, on le signale même comme mauvaise herbe."
+      },
+      "details": {
+        "text": {
+          "fr": "Barboza et al. (2022) écrivent que le Capsicum annuum var. glabriusculum, le chiltepin, est le membre le plus largement distribué du genre, du sud des États-Unis au nord de la Bolivie et du nord du Brésil, plus courant au Mexique, en Amérique centrale, aux Caraïbes, en Colombie et au Venezuela. Dans l'est de l'Australie, la monographie rapporte qu'il est signalé comme une mauvaise herbe (Symon 1981 et Purdie et al. 1982, non relus ici)."
+        },
+        "sources": [
+          {
+            "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "265-noms",
+      "icon": "book",
+      "title": {
+        "fr": "265 noms pour des piments"
+      },
+      "text": {
+        "fr": "Les botanistes avaient donné 265 noms scientifiques à des piments. Une révision de 2022 reconnaît 43 espèces et cinq variétés dans le genre."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Un nom scientifique est le nom d'une plante en latin, le même dans tous les pays."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Le résumé de Barboza et al. (2022) écrit que la révision nomenclaturale des 265 noms attribués aux piments a donné 89 nouvelles lectotypifications et cinq néotypifications (des choix de spécimens qui servent de référence à un nom), et que les auteurs reconnaissent 43 espèces et cinq variétés. Les deux chiffres ne se comparent pas ligne à ligne, la monographie ne dit pas que 265 noms désignent 43 espèces."
+        },
+        "sources": [
+          {
+            "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cent-croisements",
+      "icon": "lineage",
+      "title": {
+        "fr": "Cent croisements pour un piment"
+      },
+      "text": {
+        "fr": "Selon une annonce de Guinness, un sélectionneur fait plus de 100 croisements par an. Il espère qu'un ou deux iront au bout d'un cycle de dix ans."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Un croisement, c'est faire se reproduire deux piments choisis. Chaque fois, il faut ensuite trier et attendre plusieurs générations."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Guinness World Records (2023, annonce du record de Pepper X) écrit qu'Ed Currie, fondateur de la PuckerButt Pepper Company, fait plus de 100 croisements par an en espérant qu'un ou deux passent le cycle de développement de dix ans. Ce passage est la narration de l'annonce, sans attribution précise à Ed Currie, la page ne le présente donc pas comme une déclaration. Les citations de l'annonce attribuées à lui (First We Feast, WIRED) parlent de ses objectifs de goût et de la lenteur du travail de sélection. Le détail du tri des générations est dans « Comment naît une variété »."
+        },
+        "sources": [
+          {
+            "label": "Guinness World Records, Pepper X dethrones Carolina Reaper as world's hottest chilli pepper (2023)",
+            "url": "https://www.guinnessworldrecords.com/news/2023/10/pepper-x-dethrones-carolina-reaper-as-worlds-hottest-chilli-pepper-759706",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-record-du-piquant",
+      "icon": "trophy",
+      "title": {
+        "fr": "Le piment le plus fort ?"
+      },
+      "text": {
+        "fr": "Le record du piment le plus fort a changé plusieurs fois, et chaque chiffre vient d'un laboratoire. Son histoire est dans « La course au record »."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Un record se mesure en laboratoire, il ne se tente pas. Lis « Le défi du piment : pourquoi on dit non »."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Cette page ne reprend pas les chiffres du record, qui sont dans « La course au record de Red Savina à Pepper X » avec leurs sources. Les records de défis (le plus de piments mangés, par exemple) sont volontairement absents : ils encouragent un geste dangereux, détaillé dans « Le défi du piment : pourquoi on dit non »."
+        },
+        "sources": [
+          {
+            "label": "Guinness World Records, Pepper X dethrones Carolina Reaper as world's hottest chilli pepper (2023)",
+            "url": "https://www.guinnessworldrecords.com/news/2023/10/pepper-x-dethrones-carolina-reaper-as-worlds-hottest-chilli-pepper-759706",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ],
+  "related": [
+    "la-course-au-record-de-red-savina-a-pepper-x",
+    "le-defi-du-piment-pourquoi-on-dit-non",
+    "diffusion-mondiale-du-piment",
+    "comment-nait-une-variete",
+    "especes-sauvages-de-capsicum",
+    "echelle-de-scoville"
+  ],
+  "tags": [
+    "anecdotes",
+    "records"
+  ]
+}

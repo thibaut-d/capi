@@ -2614,3 +2614,23 @@ Trois photos libres posées (Commons, licence et auteur lus par l'API). Un sché
 - Style : schéma simple, fond ivoire, pinceau (charte § 2), aucun texte dans l'image
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Brief : un piment coupé en deux d'où s'échappent trois petits nuages de formes différentes. Le premier évoque le fruit (une pomme, un agrume), le deuxième l'herbe et le concombre, le troisième une fleur et un morceau de bois. Aucun nuage plus grand que les autres : ce n'est pas un classement.
+
+
+## Pages Histoire et Unités (2026-12-08)
+
+Aucune photo libre posée. Deux images seraient utiles.
+
+### guide/les-piments-dans-les-ameriques/carte-des-traces.webp
+- Statut : todo
+- Écran : les-piments-dans-les-ameriques / avant-1492
+- Taille : 1200 × 900, paysage 4:3
+- Style : carte simple des Amériques, fond ivoire, pinceau (charte § 2), aucun texte dans l'image
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief : une carte douce du continent, du nord du Mexique au sud du Pérou. Deux petits points sobres seulement, un sur la côte nord du Pérou et un groupe de points au Mexique et au sud des États-Unis. Aucun trajet, aucune flèche, aucune date : les traces sont dispersées.
+
+### guide/anecdotes-et-records-du-piment/piments-dans-la-station-spatiale.webp
+- Statut : todo
+- Écran : anecdotes-et-records-du-piment / des-piments-dans-l-espace
+- Taille : 1200 × 900, paysage 4:3
+- Source préférée : photo libre de la NASA (domaine public) des piments Hatch dans la chambre de culture, licence à lire sur la page du fichier. À défaut, illustration pinceau sur fond ivoire.
+- Brief : une chambre de culture fermée avec quelques piments rouges et verts, sans astronaute identifiable.

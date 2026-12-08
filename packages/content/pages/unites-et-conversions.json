@@ -1,0 +1,320 @@
+{
+  "id": "unites-et-conversions",
+  "domain": "31-a-propos-de-ce-guide",
+  "title": {
+    "fr": "Unités et conversions"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras convertir les unités anglo-saxonnes et lire un µmol, une EC, un ppm ou un SHU."
+  },
+  "brief": {
+    "fr": "Conversions du guide, avec la formule exacte et un exemple par unité. Facteurs de longueur, volume, masse et température : NIST SP 811, annexe B (grade B), rouverte et lue. Préfixes : NIST (B). Équivalence mS/cm, dS/m et mmhos/cm : UMass (B). PPFD et DLI : fiche OSU (B). Les facteurs 500 et 700 du ppm viennent d'un fabricant (D) et sont dits comme une convention d'appareil, jamais comme une règle. Le facteur 16 des SHU vient d'une étude (A) et reste celui de cette étude. Exemples de calcul de la page, pas des conseils de culture. Cohérent avec « Comprendre l'EC » et « Échelle de Scoville ». Pas de photo : picto. Aucun nom de mois, aucun point-virgule."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "temperature",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Degrés Fahrenheit en degrés Celsius"
+      },
+      "text": {
+        "fr": "Retire 32, puis divise par 1,8. Par exemple, 77 °F font 25 °C."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Calcul : 77 moins 32 font 45, et 45 divisé par 1,8 font 25 °C."
+          },
+          {
+            "fr": "Dans l'autre sens, multiplie par 1,8 puis ajoute 32. Ainsi 25 °C font 77 °F."
+          },
+          {
+            "fr": "Pour un écart entre deux températures, on ne retire pas 32. Un écart de 9 °F fait un écart de 5 °C."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le NIST (annexe B.8) donne t/°C = (t/°F − 32)/1,8. L'autre sens, °F = °C × 1,8 + 32, est le même calcul retourné par la page. Pour un écart de température, le NIST donne une ligne à part avec le facteur 0,555 556 (soit 1/1,8) et aucun décalage de 32. Exemple de la page : 9 × 0,555 556 = 5. Le zéro des deux échelles n'est pas au même endroit, c'est pourquoi on ne peut pas se contenter d'un facteur pour une température."
+        },
+        "sources": [
+          {
+            "label": "NIST Guide to the SI, Appendix B.8 : facteurs de conversion, unités par ordre alphabétique",
+            "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pouces",
+      "icon": "ruler",
+      "title": {
+        "fr": "Pouces en centimètres"
+      },
+      "text": {
+        "fr": "Un pouce vaut exactement 2,54 cm. Par exemple, un pot de 6 pouces de large mesure 15,24 cm."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Calcul : 6 pouces fois 2,54 font 15,24 cm."
+          },
+          {
+            "fr": "Dans l'autre sens, divise par 2,54. Ainsi 30 cm font environ 11,8 pouces."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le NIST (annexes B.8 et B.9) donne 1 pouce = 2,54 cm et écrit ce facteur en gras, ce qui veut dire exact. La division de 30 par 2,54 donne 11,811 et la page arrondit à 11,8. Le pot de 6 pouces est un exemple de calcul, pas une taille de pot conseillée."
+        },
+        "sources": [
+          {
+            "label": "NIST Guide to the SI, Appendix B.9 : facteurs de conversion par grandeur",
+            "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b9",
+            "grade": "B"
+          },
+          {
+            "label": "NIST Guide to the SI, Appendix B.8 : facteurs de conversion, unités par ordre alphabétique",
+            "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gallons",
+      "icon": "container",
+      "title": {
+        "fr": "Gallons en litres"
+      },
+      "text": {
+        "fr": "Un gallon américain vaut environ 3,785 litres. Par exemple, 5 gallons font environ 18,9 litres."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Calcul : 5 gallons fois 3,785 font 18,925 litres, soit environ 18,9."
+          },
+          {
+            "fr": "Le gallon britannique est plus grand : environ 4,546 litres. Vérifie lequel est employé."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le NIST (annexe B.8) donne 1 gallon américain = 3,785 412 litres et 1 gallon canadien et britannique (impérial) = 4,546 09 litres. Ces deux facteurs ne sont pas en gras dans le tableau du NIST, la page écrit donc « environ ». Si une étiquette ne précise pas le pays, la différence est de l'ordre de 20 % : lis la notice avant de calculer."
+        },
+        "sources": [
+          {
+            "label": "NIST Guide to the SI, Appendix B.8 : facteurs de conversion, unités par ordre alphabétique",
+            "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "livres",
+      "icon": "scales",
+      "title": {
+        "fr": "Livres en kilogrammes"
+      },
+      "text": {
+        "fr": "Une livre vaut environ 0,4536 kg. Par exemple, 10 livres font environ 4,5 kg."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Calcul : 10 livres fois 0,4536 font 4,536 kg."
+          },
+          {
+            "fr": "Dans l'autre sens, divise par 0,4536. Ainsi 2 kg font environ 4,4 livres."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le NIST (annexe B.9) donne 1 livre avoirdupois (la livre courante, notée lb) = 0,453 592 4 kg, et non la livre troy ou apothicaire, plus légère. La page arrondit à 0,4536. La division de 2 par 0,4536 donne 4,409 et la page arrondit à 4,4."
+        },
+        "sources": [
+          {
+            "label": "NIST Guide to the SI, Appendix B.9 : facteurs de conversion par grandeur",
+            "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b9",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "micromoles",
+      "icon": "sun",
+      "title": {
+        "fr": "Les µmol de lumière"
+      },
+      "text": {
+        "fr": "Un micromole (µmol) est un millionième de mole, une quantité de particules. On s'en sert pour compter la lumière qu'une plante reçoit."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un éclairement s'écrit en µmol par mètre carré et par seconde."
+          },
+          {
+            "fr": "Exemple : 200 µmol par mètre carré et par seconde pendant 16 heures, soit 57 600 secondes."
+          },
+          {
+            "fr": "Calcul : 200 fois 57 600 font 11 520 000 µmol, soit 11,52 mol par mètre carré et par jour."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le NIST donne le préfixe micro : 10 puissance −6, un millionième. La fiche de l'université d'Oklahoma explique que le PPFD, la lumière qui arrive sur une surface, s'écrit en µmol par mètre carré et par seconde, et que la quantité de lumière reçue en un jour, le DLI, s'écrit en moles de particules de lumière par mètre carré et par jour. Le calcul de l'écran est celui de la page : µmol par seconde fois le nombre de secondes, divisé par 1 000 000. Les 200 µmol et les 16 heures sont des nombres d'exemple, pas des consignes d'éclairage pour un piment."
+        },
+        "sources": [
+          {
+            "label": "NIST, préfixes du Système international (SI)",
+            "url": "https://www.nist.gov/pml/owm/metric-si-prefixes",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, LED grow lights for plant production",
+            "url": "https://extension.okstate.edu/fact-sheets/led-grow-lights-for-plant-production.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ec",
+      "icon": "flask",
+      "title": {
+        "fr": "EC : mS/cm, dS/m et µS/cm"
+      },
+      "text": {
+        "fr": "L'EC mesure les sels dissous. 1 mS/cm, 1 dS/m et 1 mmhos/cm sont le même nombre."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un millisiemens vaut mille microsiemens. Pour passer de µS/cm à mS/cm, divise par 1 000."
+          },
+          {
+            "fr": "Exemple : 1 800 µS/cm divisés par 1 000 font 1,8 mS/cm."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L'université du Massachusetts écrit 1,0 mmhos/cm = 1,0 dS/m = 1,0 mS/cm. La fiche d'Oklahoma donne l'EC en mS/cm et dit qu'elle est parfois donnée en µS/cm, mais sa phrase de conversion est à l'envers : d'après les préfixes du NIST, milli = 10 puissance −3 et micro = 10 puissance −6, donc mille µS font un mS et on divise par 1 000. C'est le même point que dans « Comprendre l'EC »."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "NIST, préfixes du Système international (SI)",
+            "url": "https://www.nist.gov/pml/owm/metric-si-prefixes",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ppm",
+      "icon": "droplet",
+      "title": {
+        "fr": "ppm 500 et ppm 700"
+      },
+      "text": {
+        "fr": "Un appareil calcule le ppm, les parties par million, à partir de l'EC. Selon son échelle, il multiplie l'EC par 500 ou par 700."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Exemple : une EC de 2,4 mS/cm donne 1 200 ppm sur l'échelle 500."
+          },
+          {
+            "fr": "La même EC donne 1 680 ppm sur l'échelle 700."
+          },
+          {
+            "fr": "Par prudence, vérifie l'échelle de ton appareil avant de suivre un tableau en ppm."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Un fabricant de sondes (Bluelab, grade D) écrit ppm 500 = EC × 500 et ppm 700 = EC × 700, avec l'exemple 2,4 d'EC égal à 1 200 ppm (échelle 500) et 1 680 ppm (échelle 700). Il cite aussi une échelle 650 et précise que le ppm est un calcul à partir de l'EC, pas une analyse chimique. L'unité de l'EC n'est pas donnée dans son exemple, la page suppose des mS/cm, comme « Comprendre l'EC ». C'est donc une convention d'appareils, pas une loi. La consigne de vérifier l'échelle est une prudence de bon sens, appuyée seulement par ce fabricant, elle ne fonde aucune règle de dose."
+        },
+        "sources": [
+          {
+            "label": "Bluelab, What are the different conductivity scales ? (fabricant)",
+            "url": "https://support.bluelab.com/hc/en-us/articles/205237090-what-are-the-different-conductivity-scales-what-do-they-mean-",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "shu",
+      "icon": "fire",
+      "title": {
+        "fr": "Les unités Scoville (SHU)"
+      },
+      "text": {
+        "fr": "Les SHU mesurent le piquant d'un piment. Dans une étude, on les calcule en multipliant par 16 les ppm de molécules du piquant."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Exemple : 1 000 ppm de ces molécules dans un fruit séché font 16 000 SHU. Ce ppm n'est pas celui d'un engrais."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Bosland et Baral (2007, HortScience) ont mesuré les capsaïcinoïdes du Bhut Jolokia par chromatographie liquide à haute performance (HPLC) sur des fruits séchés et moulus, puis ont converti les ppm en SHU en multipliant par 16. Cette valeur est celle de cette étude, pas une règle valable pour tous les laboratoires. Le résultat varie donc selon la méthode, le lot de fruits et l'année. Voir « Échelle de Scoville »."
+        },
+        "sources": [
+          {
+            "label": "Bosland et Baral 2007, HortScience 42(2), copie UC Davis",
+            "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-bhutjolokiahortsciart_0.pdf",
+            "grade": "A"
+          }
+        ]
+      }
+    }
+  ],
+  "related": [
+    "comprendre-l-ec",
+    "mesurer-l-ec",
+    "echelle-de-scoville",
+    "duree-d-eclairage",
+    "distance-entre-lampe-et-plante",
+    "scoville",
+    "capsaicine"
+  ],
+  "tags": [
+    "unités",
+    "conversions"
+  ]
+}

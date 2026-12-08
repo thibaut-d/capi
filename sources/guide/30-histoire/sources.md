@@ -144,3 +144,28 @@ Tentés sans succès ou non utilisés :
 - Aji Charapita : aucune source B lue sur son origine. L'abrégé Tropentag 2014 (Perry et Dávila) est un PDF sans texte lisible par WebFetch, la page Springer *Genetic Resources and Crop Evolution* 2024 redirige vers une connexion, PLoS One 2015 (van Zonneveld) ne cite pas la charapita dans la partie lue. La monographie de Barboza ne donne que des noms vernaculaires. Page non écrite pour ce piment.
 - Quickfire et Aji Fantasy Stripey : seules des fiches de sélectionneurs et de vendeurs (grade C/D) sont disponibles, aucune ne fonde un fait visible. Non traités.
 - Wikipédia (Carolina Reaper) et le site du sélectionneur : non utilisés (grades C et D).
+
+## Pages « Les piments dans les Amériques », « Pourquoi le piment est devenu essentiel », « Anecdotes et records » (2026-12-08)
+
+Aucune source Wikipédia (grade E) ni article de presse universitaire (le Cornell Chronicle de la fiche initiale) ne fonde un fait visible. Copies de lecture dans `tmp/hi/`, `tmp/bo/` et `tmp/barboza2022.txt`.
+
+Les piments dans les Amériques :
+- Dillehay et al. 2017, *Science Advances* 3, https://pmc.ncbi.nlm.nih.gov/articles/PMC5443642/ — niveau **A**. Texte complet lu par l'API Europe PMC (`tmp/hi/PMC5443642.txt`) : graine de piment (Capsicum spp.) de la terrasse de Sangamon à Huaca Prieta, 9 330 ± 40 ans radiocarbone, 10 285 à 10 578 ans calibrés ; présence de piment, courge, haricot et avocat qui « suggère une récolte ou un échange » avec l'intérieur des terres ; le résumé dit « possiblement cultivés » : les deux formulations sont dites dans le détail.
+- Chiou et al. 2024, PNAS 121, https://pmc.ncbi.nlm.nih.gov/articles/PMC11588045/ — niveau **A**, relu (`tmp/bo/chiou2024.txt`) : 130 graines, 14 sites du Mexique, de l'Arizona et du Nouveau-Mexique, conservées surtout par dessèchement, trois datées directement (moins de 1 000 ans), échantillons de Tehuacán et Tamaulipas non retrouvés, plus anciennes graines surtout sauvages, tendance à des graines plus grosses, graines de type sauvage jusqu'à l'époque coloniale, espèces non piquantes du Mexique.
+- Barboza et al. 2022, relue (`tmp/barboza2022.txt`) : fruits « usually pungent » (résumé), répartition du chiltepin.
+- Perry et al. 2007 (résumé, `tmp/bo/perry-meta.json`) : cité seulement pour renvoyer à « Origine des piments ».
+- Tentés sans succès ou non utilisés : Aguilar-Meléndez et al. 2021, *Foods* 10 (PMC8535541), lu en texte complet mais consacré aux usages actuels au Mexique : aucun fait visible sur l'avant-1492 n'en vient. L'usage du piment comme monnaie chez les Aztèques ou les Incas (fiche initiale) : aucune source A ou B lue, non repris. Wikipédia (Chili pepper, Aztec cuisine, Échange colombien) : grade E, non repris.
+
+Pourquoi le piment est devenu essentiel dans tant de cuisines (hypothèses, sans en choisir une) :
+- Billing et Sherman 1998, *Quarterly Review of Biology* 73, https://pubmed.ncbi.nlm.nih.gov/9586227/ — niveau **A**, résumé lu par l'API Europe PMC (`tmp/hi/billing-abstract.txt`) : 4 578 recettes, 93 livres, 36 pays, 43 épices (la fiche initiale disait 4570). Article complet non ouvert.
+- Bromham et al. 2021, *Nature Human Behaviour* 5, https://pubmed.ncbi.nlm.nih.gov/33542529/ — niveau **A**, résumé lu (`tmp/hi/bromham-abstract.txt`) : 33 750 recettes, 70 cuisines, 93 épices, pas d'effet de la température. Article payant non ouvert.
+- Siebert, Lee et Prescott 2022, *Frontiers in Nutrition* 9, https://pmc.ncbi.nlm.nih.gov/articles/PMC9795841/ — niveau **A** (revue narrative), texte complet lu (`tmp/hi/PMC9795841.txt`) : thermorégulation, antimicrobien contesté par Bromham, recherche de sensations, simple exposition.
+- Caterina 2016, *Temperature* 3, https://pmc.ncbi.nlm.nih.gov/articles/PMC4861195/ — niveau **B** (lettre dans une revue), texte complet lu (`tmp/hi/PMC4861195.txt`) : thermorégulation, microbes, capsaïcine qui freine 80 % des quelques espèces testées, goût acquis par exposition.
+- Tripodi et al. 2021, PNAS 118, https://pmc.ncbi.nlm.nih.gov/articles/PMC8403938/ — niveau **A**, lu dans « Origine des piments » (`tmp/bo/tripodi2021.txt`) : substitut moins cher du poivre noir (explication proposée pour un motif génétique).
+- Non repris : « il pousse facilement » et « il se conserve bien séché » (fiche initiale), aucune source A ou B lue. Cornell Chronicle (Billing et Sherman, « jusqu'à 75 % des bactéries ») : presse universitaire, non rouverte, remplacée par le résumé de l'étude.
+
+Anecdotes et records du piment (aucun record de défi, aucun chiffre du record repris) :
+- Khodadad et al., *Scientific Reports*, https://pmc.ncbi.nlm.nih.gov/articles/PMC13096386/ — niveau **A**, texte complet lu (`tmp/hi/iss.txt`) : Hatch NuMex Española Improved sur la station spatiale en 2021, plus de 25 fruits, jours 109 et 137, moitié mangée, aucun pathogène alimentaire détecté. L'article ne dit pas « premier » : la page non plus.
+- Aguilar-Meléndez et al. 2021, *Foods* 10, https://pmc.ncbi.nlm.nih.gov/articles/PMC8535541/ — niveau **A**, lu (`tmp/hi/foods.txt`) : « chile » dérive du nahuatl.
+- Barboza et al. 2022 : chiltepin le plus répandu, signalé comme mauvaise herbe en Australie de l'Est ; 265 noms, 43 espèces et cinq variétés (résumé).
+- Guinness World Records 2023 (Pepper X), https://www.guinnessworldrecords.com/news/2023/10/pepper-x-dethrones-carolina-reaper-as-worlds-hottest-chilli-pepper-759706 — niveau **B**, relu (`tmp/sh/guinness-pepperx.txt`) : plus de 100 croisements par an, cycle de dix ans. C'est la narration de l'annonce, sans attribution à Ed Currie : dit comme tel. Records de la fiche initiale (certification 2017, 1 641 183 SHU de Wikipédia) non repris.
