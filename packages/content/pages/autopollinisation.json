@@ -1,107 +1,256 @@
 {
   "id": "autopollinisation",
   "domain": "18-fleurs-et-pollinisation",
-  "title": { "fr": "Autopollinisation" },
+  "title": {
+    "fr": "Autopollinisation"
+  },
   "level": 2,
   "scope": "piment",
   "status": "published",
-  "summary": { "fr": "Tu sauras comment une fleur de piment peut se féconder seule, et ce qui peut gêner ou changer cela." },
-  "brief": { "fr": "Page de six écrans sur la fleur parfaite (UC Davis, Barboza, Iowa State, Colorado State), le désaccord sur le besoin de secousse (Colorado State, Seeds of Diversity contre Barboza : dit, renvoi à « Vibrer les fleurs »), la position du style (Barboza, WVC, Seeds of Diversity : les sources diffèrent), la part de croisement (Gyalai 2026 : 7 à 65 % ; WVC : abeilles 98 % des visites), pollinisation contre fécondation (Iowa State) et seuil de chaleur du pollen (Gyalai : au-dessus de 32 °C de façon continue ; Aloni 2001), grade A ou B avec la condition. Pas de chiffre de température du froid ni d'humidité sur le pollen : aucune source lue pour le piment. Pas d'image : picto." },
+  "summary": {
+    "fr": "Tu sauras comment une fleur de piment peut se féconder seule, et ce qui peut gêner ou changer cela."
+  },
+  "brief": {
+    "fr": "Page de six écrans sur la fleur parfaite (UC Davis, Barboza, Iowa State, Colorado State), le désaccord sur le besoin de secousse (Colorado State, Seeds of Diversity contre Barboza : dit, renvoi à « Vibrer les fleurs »), la position du style (Barboza, WVC, Seeds of Diversity : les sources diffèrent), la part de croisement (Gyalai 2026 : 7 à 65 % ; WVC : abeilles 98 % des visites), pollinisation contre fécondation (Iowa State) et seuil de chaleur du pollen (Gyalai : au-dessus de 32 °C de façon continue ; Aloni 2001), grade A ou B avec la condition. Pas de chiffre de température du froid ni d'humidité sur le pollen : aucune source lue pour le piment. Pas d'image : picto."
+  },
   "body": [],
-  "related": ["anatomie-d-une-fleur-de-piment", "pollinisation-croisee", "autofertilite-allogamie-auto-incompatibilite", "polliniser-a-la-main", "vibrer-les-fleurs", "polliniser-sous-led", "nouaison", "isoler-une-fleur", "pollinisation", "floraison"],
-  "tags": ["fleur", "pollen", "autopollinisation", "pollinisation"],
+  "related": [
+    "anatomie-d-une-fleur-de-piment",
+    "pollinisation-croisee",
+    "autofertilite-allogamie-auto-incompatibilite",
+    "polliniser-a-la-main",
+    "vibrer-les-fleurs",
+    "polliniser-sous-led",
+    "nouaison",
+    "isoler-une-fleur",
+    "pollinisation",
+    "floraison"
+  ],
+  "tags": [
+    "fleur",
+    "pollen",
+    "autopollinisation",
+    "pollinisation"
+  ],
   "screens": [
     {
       "id": "une-fleur-deux-sexes",
       "icon": "flower",
-      "title": { "fr": "Une fleur, deux sexes" },
-      "text": { "fr": "Une fleur de piment porte à la fois le pollen et le pistil, la partie qui le reçoit. Elle peut donc se féconder toute seule : c'est l'autopollinisation." },
+      "title": {
+        "fr": "Une fleur, deux sexes"
+      },
+      "text": {
+        "fr": "Une fleur de piment porte à la fois le pollen, une poudre fine, et le pistil, la partie qui le reçoit. Elle peut donc se polliniser toute seule : c'est l'autopollinisation."
+      },
       "details": {
-        "text": { "fr": "UC Davis (Asian Seed Institute) : les fleurs de piment sont « parfaites », elles contiennent à la fois les étamines, mâles, et le pistil, femelle, et peuvent donc s'autopolliniser pour donner un fruit seules. Barboza et collègues (2022, monographie de tous les piments) décrivent toutes les fleurs de Capsicum comme parfaites. Iowa State classe le piment, comme la tomate et l'aubergine, parmi les légumes autopollinisés. Colorado State (comté de Pueblo, texte écrit surtout sur la tomate) dit la même chose des fleurs parfaites. Les mots de la fleur sont dans « Anatomie d'une fleur de piment ». La pollinisation est le transfert du pollen vers un stigmate réceptif, la fécondation vient ensuite : voir plus bas." },
+        "text": {
+          "fr": "UC Davis (Asian Seed Institute) : les fleurs de piment sont « parfaites », elles contiennent à la fois les étamines, mâles, et le pistil, femelle, et peuvent donc s'autopolliniser pour donner un fruit seules. Barboza et collègues (2022, monographie de tous les piments) décrivent toutes les fleurs de Capsicum comme parfaites. Iowa State classe le piment, comme la tomate et l'aubergine, parmi les légumes autopollinisés. Colorado State (comté de Pueblo, texte écrit surtout sur la tomate) dit la même chose des fleurs parfaites. Les mots de la fleur sont dans « Anatomie d'une fleur de piment ». La pollinisation est le transfert du pollen vers un stigmate réceptif, la fécondation vient ensuite : voir plus bas."
+        },
         "sources": [
-          { "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" },
-          { "label": "Barboza et al. 2022, Monograph of wild and cultivated chili peppers, PhytoKeys", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/", "grade": "A" },
-          { "label": "Iowa State University Extension, Pollination and fertilization in the vegetable garden", "url": "https://yardandgarden.extension.iastate.edu/how-to/pollination-and-fertilization-vegetable-garden", "grade": "B" },
-          { "label": "Colorado State University Extension (comté de Pueblo), Hand pollination, 2020", "url": "https://pueblo.extension.colostate.edu/?p=3014", "grade": "B" }
+          {
+            "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds",
+            "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Barboza et al. 2022, Monograph of wild and cultivated chili peppers, PhytoKeys",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/",
+            "grade": "A"
+          },
+          {
+            "label": "Iowa State University Extension, Pollination and fertilization in the vegetable garden",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/pollination-and-fertilization-vegetable-garden",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension (comté de Pueblo), Hand pollination, 2020",
+            "url": "https://pueblo.extension.colostate.edu/?p=3014",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "il-faut-que-le-pollen-bouge",
       "icon": "science",
-      "title": { "fr": "Il faut que le pollen bouge" },
-      "text": { "fr": "Le pollen doit passer de l'anthère, la poche à pollen, au stigmate, le bout du pistil. Un peu d'air ou une secousse l'y aide." },
+      "title": {
+        "fr": "Il faut que le pollen bouge"
+      },
+      "text": {
+        "fr": "Le pollen doit passer de l'anthère, la poche à pollen, au stigmate, le bout du pistil. Un peu d'air ou une secousse l'y aide."
+      },
       "details": {
-        "text": { "fr": "Colorado State : les plantes à fleurs parfaites n'ont besoin que d'un peu de mouvement d'air pour s'autopolliniser, le vent et les abeilles aidant à décrocher le pollen. Seeds of Diversity Canada (fiche sur les piments de serre, grade C) écrit au contraire que le piment demande une agitation par le vent ou par des insectes vibreurs pour libérer le pollen de ses anthères « poreuses ». Barboza et collègues décrivent des anthères qui s'ouvrent par une fente dans la longueur et exposent tout le pollen, sans tester la vibration. Aucune étude lue ne compare le pollen libéré avec et sans secousse chez le piment : on ne sait pas qui a raison. Le détail est dans « Vibrer les fleurs »." },
+        "text": {
+          "fr": "Colorado State : les plantes à fleurs parfaites n'ont besoin que d'un peu de mouvement d'air pour s'autopolliniser, le vent et les abeilles aidant à décrocher le pollen. Seeds of Diversity Canada (fiche sur les piments de serre, grade C) écrit au contraire que le piment demande une agitation par le vent ou par des insectes vibreurs pour libérer le pollen de ses anthères « poreuses ». Barboza et collègues décrivent des anthères qui s'ouvrent par une fente dans la longueur et exposent tout le pollen, sans tester la vibration. Aucune étude lue ne compare le pollen libéré avec et sans secousse chez le piment : on ne sait pas qui a raison. Le détail est dans « Vibrer les fleurs »."
+        },
         "sources": [
-          { "label": "Colorado State University Extension (comté de Pueblo), Hand pollination, 2020", "url": "https://pueblo.extension.colostate.edu/?p=3014", "grade": "B" },
-          { "label": "Seeds of Diversity Canada, Pollinator best practices, Greenhouse sweet and hot peppers", "url": "https://seeds.ca/pollinator/bestpractices/greenhouse_peppers.html", "grade": "C" },
-          { "label": "Barboza et al. 2022, Monograph of wild and cultivated chili peppers, PhytoKeys", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/", "grade": "A" }
+          {
+            "label": "Colorado State University Extension (comté de Pueblo), Hand pollination, 2020",
+            "url": "https://pueblo.extension.colostate.edu/?p=3014",
+            "grade": "B"
+          },
+          {
+            "label": "Seeds of Diversity Canada, Pollinator best practices, Greenhouse sweet and hot peppers",
+            "url": "https://seeds.ca/pollinator/bestpractices/greenhouse_peppers.html",
+            "grade": "C"
+          },
+          {
+            "label": "Barboza et al. 2022, Monograph of wild and cultivated chili peppers, PhytoKeys",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/",
+            "grade": "A"
+          }
         ]
       }
     },
     {
       "id": "le-pistil-haut-ou-bas",
       "icon": "ruler",
-      "title": { "fr": "Un pistil plus ou moins haut" },
-      "text": { "fr": "Sur un même plant, le pistil dépasse parfois les étamines et parfois non. S'il dépasse, un pollen venu d'une autre plante l'atteint plus facilement." },
+      "title": {
+        "fr": "Un pistil plus ou moins haut"
+      },
+      "text": {
+        "fr": "Selon la fleur et la variété, le pistil dépasse les étamines ou reste dessous. S'il dépasse, un pollen venu d'une autre plante l'atteint plus facilement."
+      },
       "details": {
-        "text": { "fr": "Barboza et collègues : chez C. annuum, C. baccatum et C. pubescens, des fleurs d'un même plant portent un style court, moyen ou long, et la longueur varie aussi d'une variété à l'autre. World Vegetable Center (guide de production de graines de piment, 2025) : le stigmate, en forme de massue, est en général un peu sous les anthères, ce qui favorise l'autopollinisation, mais il les dépasse parfois selon la variété et le milieu, ce qui augmente le risque de croisement. Seeds of Diversity Canada (C) écrit que le style est en général plus long que les étamines : les sources ne s'accordent pas sur le cas le plus courant, et aucune ne le mesure en pot. La phrase « plus facilement » reprend la lecture du World Vegetable Center." },
+        "text": {
+          "fr": "Barboza et collègues : chez C. annuum, C. baccatum et C. pubescens, des fleurs d'un même plant portent un style court, moyen ou long, et la longueur varie aussi d'une variété à l'autre. Barboza décrit pourtant le style du genre comme « souvent dépassant les anthères » (et la plupart des espèces comme homostyles), alors que le World Vegetable Center (B) place le stigmate « en général un peu sous les anthères » : l'écart entre sources est entier, et aucune ne mesure un piment en pot. World Vegetable Center (guide de production de graines de piment, 2025) : le stigmate, en forme de massue, est en général un peu sous les anthères, ce qui favorise l'autopollinisation, mais il les dépasse parfois selon la variété et le milieu, ce qui augmente le risque de croisement. Seeds of Diversity Canada (C) écrit que le style est en général plus long que les étamines : les sources ne s'accordent pas sur le cas le plus courant, et aucune ne le mesure en pot. La phrase « plus facilement » reprend la lecture du World Vegetable Center."
+        },
         "sources": [
-          { "label": "Barboza et al. 2022, Monograph of wild and cultivated chili peppers, PhytoKeys", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/", "grade": "A" },
-          { "label": "World Vegetable Center, Producing high quality pepper seed (2025)", "url": "https://worldveg.tind.io/record/76153/files/25-1099_Producing%20high%20quality%20pepper%20seed.pdf", "grade": "B" },
-          { "label": "Seeds of Diversity Canada, Pollinator best practices, Greenhouse sweet and hot peppers", "url": "https://seeds.ca/pollinator/bestpractices/greenhouse_peppers.html", "grade": "C" }
+          {
+            "label": "Barboza et al. 2022, Monograph of wild and cultivated chili peppers, PhytoKeys",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/",
+            "grade": "A"
+          },
+          {
+            "label": "World Vegetable Center, Producing high quality pepper seed (2025)",
+            "url": "https://worldveg.tind.io/record/76153/files/25-1099_Producing%20high%20quality%20pepper%20seed.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Seeds of Diversity Canada, Pollinator best practices, Greenhouse sweet and hot peppers",
+            "url": "https://seeds.ca/pollinator/bestpractices/greenhouse_peppers.html",
+            "grade": "C"
+          }
         ]
       }
     },
     {
       "id": "pas-toujours-seule",
       "icon": "scales",
-      "figure": { "value": "7 à 65", "unit": "%", "label": { "fr": "de croisement, selon les études" } },
-      "title": { "fr": "Seule, souvent, mais pas toujours" },
-      "text": { "fr": "Des abeilles peuvent apporter le pollen d'une autre plante. On parle alors de pollinisation croisée : voir la page qui lui est consacrée." },
+      "figure": {
+        "value": "7 à 91",
+        "unit": "%",
+        "label": {
+          "fr": "de croisement, au champ"
+        }
+      },
+      "title": {
+        "fr": "Seule, souvent, mais pas toujours"
+      },
+      "text": {
+        "fr": "Des abeilles peuvent apporter le pollen d'une autre plante. On parle alors de pollinisation croisée : voir la page qui lui est consacrée."
+      },
       "details": {
-        "text": { "fr": "Gyalai et collègues (Planta, 2026, revue sur le piment) : le piment est souvent en partie croisé, de 7 à 65 % de croisement selon les études citées. World Vegetable Center : on l'a longtemps cru autopollinisé, puis des croisements assez fréquents ont été vus dès les années 1940 ; les abeilles font environ 98 % des visites de fleurs ; quand elles sont exclues, l'autofécondation est courante et peut atteindre 100 % (Bosland 1991, cité par le guide, non relu ici). Ces taux viennent de cultures de production de graines et de champs, pas de pots à l'intérieur. « Souvent seule » est donc plus exact que « toujours seule »." },
+        "text": {
+          "fr": "Gyalai et collègues (Planta, 2026, revue) relaient 7 à 65 % de croisement d'après Herath 2020, sans en donner les conditions. Tanksley (1984, champs du Nouveau-Mexique, résumé lu) trouve 42 % en moyenne et jusqu'à 91 % pour un plant, et le World Vegetable Center cite 91 % comme maximum au champ : voir « Hybridation accidentelle ». World Vegetable Center : on l'a longtemps cru autopollinisé, puis des croisements assez fréquents ont été vus dès les années 1940 ; les abeilles font environ 98 % des visites de fleurs ; quand elles sont exclues, l'autofécondation est courante et peut atteindre 100 % (Bosland 1991, cité par le guide, non relu ici). Les taux de Tanksley et du World Vegetable Center viennent de champs, pas de pots à l'intérieur. « Souvent seule » est donc plus exact que « toujours seule »."
+        },
         "sources": [
-          { "label": "Gyalai et al., Planta 2026, hand pollination for hybrid pepper seed production (revue)", "url": "https://link.springer.com/article/10.1007/s00425-026-05012-z", "grade": "A" },
-          { "label": "World Vegetable Center, Producing high quality pepper seed (2025)", "url": "https://worldveg.tind.io/record/76153/files/25-1099_Producing%20high%20quality%20pepper%20seed.pdf", "grade": "B" }
+          {
+            "label": "Gyalai et al., Planta 2026, hand pollination for hybrid pepper seed production (revue)",
+            "url": "https://link.springer.com/article/10.1007/s00425-026-05012-z",
+            "grade": "A"
+          },
+          {
+            "label": "World Vegetable Center, Producing high quality pepper seed (2025)",
+            "url": "https://worldveg.tind.io/record/76153/files/25-1099_Producing%20high%20quality%20pepper%20seed.pdf",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "posee-ne-veut-pas-dire-fecondee",
       "icon": "thermometer",
-      "title": { "fr": "Pollen posé, fleur pas encore fécondée" },
-      "text": { "fr": "Le pollen posé doit encore faire pousser un petit tube jusqu'aux ovules. Une chaleur qui dure, au-dessus de 32 °C environ, abîme ce pollen." },
+      "title": {
+        "fr": "Pollen posé, fleur pas encore fécondée"
+      },
+      "text": {
+        "fr": "Le pollen posé doit encore faire pousser un petit tube jusqu'aux ovules, les futures graines. Une chaleur qui dure, vers 32 °C ou plus pendant plusieurs jours, abîme ce pollen."
+      },
       "details": {
-        "text": { "fr": "Iowa State : après le dépôt sur le stigmate, le grain de pollen forme un tube qui descend le long du style jusqu'à l'ovaire et féconde un ovule ; la pollinisation n'est pas suivie à coup sûr de la fécondation, un temps très humide ou froid au moment de la dispersion donne une mauvaise nouaison. Gyalai et collègues : le pollen est le maillon le plus sensible au stress, des températures élevées de façon continue, au-dessus de 32 °C, abîment sa formation, sa viabilité et la croissance du tube. Aloni et collègues (2001, poivron Mazurka, résumé lu) : 8 jours à 32 °C le jour et 26 °C la nuit avant l'ouverture des fleurs réduisent beaucoup la germination du pollen et le nombre de graines. UC IPM (B) : chez le piment, pollinisation et nouaison normales manquent quand le jour dépasse 85 °F (29 °C) ou que la nuit passe sous 58 °F (14 °C). Ce sont des repères avec leur condition (chaleur continue, poivron), aucun n'est mesuré sur un piment en pot. La suite est dans « Nouaison »." },
+        "text": {
+          "fr": "Iowa State : après le dépôt sur le stigmate, le grain de pollen forme un tube qui descend le long du style jusqu'à l'ovaire et féconde un ovule ; la pollinisation n'est pas suivie à coup sûr de la fécondation, un temps très humide ou froid au moment de la dispersion donne une mauvaise nouaison. Gyalai et collègues : le pollen est le maillon le plus sensible au stress, des températures élevées de façon continue, au-dessus de 32 °C, abîment sa formation, sa viabilité et la croissance du tube. Aloni et collègues (2001, poivron Mazurka, résumé lu) : 8 jours à 32 °C le jour et 26 °C la nuit avant l'ouverture des fleurs réduisent beaucoup la germination du pollen, mesurée in vitro à 25 °C, et le nombre de graines par fruit, sans changer la quantité de pollen. Le World Vegetable Center (B) écrit que la nouaison est gênée quand la moyenne de jour passe 32 °C. Les avis sur la nouaison vont de 29 à 35 °C : voir « Nouaison ». UC IPM (B) : chez le piment, pollinisation et nouaison normales manquent quand le jour dépasse 85 °F (29 °C) ou que la nuit passe sous 58 °F (14 °C). Ce sont des repères avec leur condition (chaleur continue, poivron), aucun n'est mesuré sur un piment en pot. La suite est dans « Nouaison »."
+        },
         "sources": [
-          { "label": "Iowa State University Extension, Pollination and fertilization in the vegetable garden", "url": "https://yardandgarden.extension.iastate.edu/how-to/pollination-and-fertilization-vegetable-garden", "grade": "B" },
-          { "label": "Gyalai et al., Planta 2026, hand pollination for hybrid pepper seed production (revue)", "url": "https://link.springer.com/article/10.1007/s00425-026-05012-z", "grade": "A" },
-          { "label": "Aloni et al. 2001, Physiologia Plantarum 112 : 505-512, chaleur et pollen du poivron (résumé)", "url": "https://pubmed.ncbi.nlm.nih.gov/11473710/", "grade": "A" },
-          { "label": "UC IPM, Poor or incomplete pollination in eggplants and peppers", "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html", "grade": "B" }
+          {
+            "label": "Iowa State University Extension, Pollination and fertilization in the vegetable garden",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/pollination-and-fertilization-vegetable-garden",
+            "grade": "B"
+          },
+          {
+            "label": "Gyalai et al., Planta 2026, hand pollination for hybrid pepper seed production (revue)",
+            "url": "https://link.springer.com/article/10.1007/s00425-026-05012-z",
+            "grade": "A"
+          },
+          {
+            "label": "Aloni et al. 2001, Physiologia Plantarum 112 : 505-512, chaleur et pollen du poivron (résumé)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11473710/",
+            "grade": "A"
+          },
+          {
+            "label": "UC IPM, Poor or incomplete pollination in eggplants and peppers",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html",
+            "grade": "B"
+          },
+          {
+            "label": "World Vegetable Center, Producing high quality pepper seed (2025)",
+            "url": "https://worldveg.tind.io/record/76153/files/25-1099_Producing%20high%20quality%20pepper%20seed.pdf",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "dedans-et-en-bref",
       "icon": "check",
-      "title": { "fr": "À l'intérieur, et en bref" },
-      "text": { "fr": "Dedans, l'air bouge peu et les insectes manquent : tu peux aider la fleur. Voir « Polliniser sous LED » et « Polliniser à la main »." },
+      "title": {
+        "fr": "À l'intérieur, et en bref"
+      },
+      "text": {
+        "fr": "Dedans, l'air bouge peu et les insectes manquent : tu peux aider la fleur. Voir « Polliniser sous LED » et « Polliniser à la main »."
+      },
       "block": {
         "kind": "keyPoints",
         "items": [
-          { "fr": "Une fleur de piment a les deux sexes et peut se féconder seule." },
-          { "fr": "Le pollen doit bouger, un peu d'air ou une secousse suffit souvent." },
-          { "fr": "Elle ne se féconde pas toujours seule : des abeilles peuvent croiser." },
-          { "fr": "Une chaleur qui dure abîme le pollen." }
+          {
+            "fr": "Une fleur de piment a les deux sexes et peut se féconder seule."
+          },
+          {
+            "fr": "Le pollen doit bouger : un peu d'air ou une secousse l'aide."
+          },
+          {
+            "fr": "Elle ne se féconde pas toujours seule : des abeilles peuvent croiser."
+          },
+          {
+            "fr": "Une chaleur qui dure abîme le pollen."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Seeds of Diversity Canada : en serre sans vent, l'activité des insectes est en général nécessaire à l'auto- comme à la pollinisation croisée. Ask Extension (réponse d'un expert, Ohio, à une personne qui cultive des piments à la fenêtre) : une fleur de piment n'a pas besoin d'abeille, on peut assurer la pollinisation en faisant claquer un doigt sur chaque fleur. Ces textes parlent de serres et d'un cas de fenêtre : aucun ne mesure une tente ou une étagère sous lampe. Les gestes, leurs limites et les essais sont dans « Polliniser à la main » et « Vibrer les fleurs »." },
+        "text": {
+          "fr": "Seeds of Diversity Canada : en serre sans vent, l'activité des insectes est en général nécessaire à l'auto- comme à la pollinisation croisée. Ask Extension (réponse d'un expert, Ohio, à une personne qui cultive des piments à la fenêtre) : une fleur de piment n'a pas besoin d'abeille, on peut assurer la pollinisation en faisant claquer un doigt sur chaque fleur. Ces textes parlent de serres et d'un cas de fenêtre : aucun ne mesure une tente ou une étagère sous lampe. Les gestes, leurs limites et les essais sont dans « Polliniser à la main » et « Vibrer les fleurs »."
+        },
         "sources": [
-          { "label": "Seeds of Diversity Canada, Pollinator best practices, Greenhouse sweet and hot peppers", "url": "https://seeds.ca/pollinator/bestpractices/greenhouse_peppers.html", "grade": "C" },
-          { "label": "Ask Extension, Indoor gardening pollination, réponse d'un expert, 2023", "url": "https://ask.extension.org/kb/faq.php?id=819812", "grade": "B" }
+          {
+            "label": "Seeds of Diversity Canada, Pollinator best practices, Greenhouse sweet and hot peppers",
+            "url": "https://seeds.ca/pollinator/bestpractices/greenhouse_peppers.html",
+            "grade": "C"
+          },
+          {
+            "label": "Ask Extension, Indoor gardening pollination, réponse d'un expert, 2023",
+            "url": "https://ask.extension.org/kb/faq.php?id=819812",
+            "grade": "B"
+          }
         ]
       }
     }
