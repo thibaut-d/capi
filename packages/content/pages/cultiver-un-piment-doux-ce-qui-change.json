@@ -1,0 +1,336 @@
+{
+  "id": "cultiver-un-piment-doux-ce-qui-change",
+  "domain": "21-cuisine",
+  "title": {
+    "fr": "Cultiver un piment doux"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qui change quand on cultive un piment doux à gros fruits plutôt qu'un petit piment fort."
+  },
+  "brief": {
+    "fr": "Page du plan § 2.21 (✿), niveau 2. Sources : UMN (petits fruits plus tolérants au froid et à la chaleur, arrosage régulier, cueillette), NMSU H-240 (sous-arrosage et pourriture apicale, vert ou mûr), OSU EC-1227 (poivron sucré à maturité), Rutgers FS1273 (tuteur, habanero), cahier des charges de la DOP Piquillo (cueillette tous les 10 à 15 jours), Cornell (Habanada). Aucune source lue ne compare gros et petits fruits pour la charge, le tuteur ou le calcium : la page ne l'affirme pas et renvoie à Tuteurage, Charge en fruits et Fruit noir au bout. Non repris : « un Corno cueilli vert est fade » (aucune source). Aucune règle de culture du baccatum."
+  },
+  "body": [],
+  "related": [
+    "les-piments-doux-du-gout-sans-la-brulure",
+    "piment-doux-ou-poivron-quelle-difference",
+    "piments-doux-a-rotir-et-a-farcir-corno-di-toro-marconi-jimmy-nardello-piquillo-poblano",
+    "chinense-et-baccatum-sans-piquant-habanada-trinidad-perfume-aji-dulce-biquinho-aji-delight",
+    "tuteurage",
+    "charge-en-fruits",
+    "fruit-noir-au-bout",
+    "calcium",
+    "vert-ou-mur",
+    "recolter-regulierement",
+    "un-premier-piment-facile",
+    "cultiver-en-pot-exterieur",
+    "combien-arroser",
+    "capsicum-chinense",
+    "capsicum-baccatum",
+    "recolter"
+  ],
+  "tags": [
+    "cuisine",
+    "piments doux",
+    "culture",
+    "récolte"
+  ],
+  "screens": [
+    {
+      "id": "taille",
+      "icon": "ruler",
+      "title": {
+        "fr": "Gros fruit, plus d'exigence"
+      },
+      "text": {
+        "fr": "Les piments à petits fruits supportent mieux le froid et la chaleur que les gros. Pour débuter, un petit fruit est un choix prudent."
+      },
+      "details": {
+        "text": {
+          "fr": "UMN : « en général, les piments à petits fruits tolèrent mieux les températures fraîches comme chaudes » ; planter des petits piments doux donne une récolte plus satisfaisante que viser de gros poivrons. Le conseil de débuter avec un petit fruit est une application de cette page, pas une phrase de la source. Aucune source lue ne compare les gros et les petits piments doux sur le poids, le tuteur ou le calcium."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Growing peppers in home gardens",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tuteur",
+      "icon": "plant",
+      "title": {
+        "fr": "Un plant chargé peut plier"
+      },
+      "text": {
+        "fr": "Un plant qui porte de gros fruits peut avoir besoin d'un support. Pose le tuteur tôt, comme dans « Tuteurage »."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Charge : « Charge en fruits »."
+          },
+          {
+            "fr": "Tuteur : « Tuteurage »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Rutgers FS1273 : le tuteurage peut être nécessaire pour les variétés vigoureuses, afin que le fruit ne touche pas le sol (habanero, au champ). Les fiches Piquillo et Corno di Toro ne chiffrent pas de poids de fruit mesuré : Piquillo 35 à 50 g selon le cahier des charges de la DOP. Aucune source lue ne dit qu'un piment doux à gros fruit plie plus qu'un autre : la page renvoie aux pages « Tuteurage » et « Charge en fruits » pour les règles."
+        },
+        "sources": [
+          {
+            "label": "Rutgers Cooperative Extension, FS1273, Production and marketing of habañero peppers in New Jersey",
+            "url": "https://extension.rutgers.edu/fs1273/",
+            "grade": "B"
+          },
+          {
+            "label": "Pliego de condiciones de la DOP « Pimiento del Piquillo de Lodosa » (règlement d'exécution UE 2020/1528)",
+            "url": "https://www.mapa.gob.es/images/es/pimiento_piquillo_lodosa_2020_10_21_tcm30-211189.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eau",
+      "icon": "drop",
+      "title": {
+        "fr": "Un arrosage régulier"
+      },
+      "text": {
+        "fr": "Si la terre sèche puis se trempe, le bout des fruits peut noircir. Garde l'humidité à peu près pareille d'un arrosage à l'autre."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le bout noir : « Fruit noir au bout »."
+          },
+          {
+            "fr": "Le calcium : « Calcium »."
+          },
+          {
+            "fr": "Quand arroser : « Combien arroser ? »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMN : une humidité du sol régulière donne les meilleurs fruits, et un sol trop inégal affaiblit fleurs et petits fruits et expose à la pourriture apicale. NMSU H-240 : un sous-arrosage peut causer la chute des fleurs, de plus petits fruits et la pourriture apicale, tandis qu'un excès d'eau expose à la pourriture des racines. Le détail (calcium, azote, sels) est dans « Fruit noir au bout ». Aucune source lue ne dit que les gros piments doux y sont plus exposés que les petits."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Growing peppers in home gardens",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Guide H-240, Growing chile peppers in New Mexico gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/index.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "murir",
+      "icon": "clock",
+      "title": {
+        "fr": "Vert ou mûr : tu choisis"
+      },
+      "text": {
+        "fr": "Beaucoup de piments se mangent verts. Laissé sur le plant, un fruit vire au rouge, au jaune ou à l'orange, et un poivron mûr a un goût sucré."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Goûte un fruit vert et un fruit mûr de la même plante."
+          },
+          {
+            "fr": "Le rouge demande des semaines de plus : « Vert ou mûr ? »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMN : pas besoin d'attendre le rouge, beaucoup de variétés ont une bonne qualité verte comme mûre (jalapeño vert, Hungarian wax jaune). NMSU H-240 : les poivrons se récoltent surtout au stade vert mature ; laissés sur la plante, ils virent au rouge, jaune, orange ou brun ; les fruits verts sont prêts 45 à 55 jours après la pollinisation par temps idéal. OSU EC-1227 : le poivron a un goût sucré à maturité. Le cahier des charges du Piquillo demande une cueillette « au moment optimal de maturité ». Le goût d'un piment doux précis, vert ou mûr, n'est mesuré par aucune source lue."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Growing peppers in home gardens",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Guide H-240, Growing chile peppers in New Mexico gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/index.html",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, EC 1227, Grow your own peppers",
+            "url": "https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Pliego de condiciones de la DOP « Pimiento del Piquillo de Lodosa » (règlement d'exécution UE 2020/1528)",
+            "url": "https://www.mapa.gob.es/images/es/pimiento_piquillo_lodosa_2020_10_21_tcm30-211189.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "frire",
+      "icon": "basket",
+      "title": {
+        "fr": "À l'inverse, cueille souvent"
+      },
+      "text": {
+        "fr": "Les petits piments à frire se cueillent jeunes. Cueillir régulièrement aide le plant à fleurir et à fructifier encore."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Piments à frire : « Piments à frire »."
+          },
+          {
+            "fr": "Cueillir : « Récolter régulièrement »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMN : en continuant de récolter, les plants continuent de produire des fleurs et de nouer des fruits ; les fruits se cueillent à la taille mûre avec un sécateur. Le cahier des charges de la DOP Piquillo décrit une cueillette à la main tous les 10 à 15 jours. Les piments à frire sont cueillis verts : voir « Piments à frire »."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Growing peppers in home gardens",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Pliego de condiciones de la DOP « Pimiento del Piquillo de Lodosa » (règlement d'exécution UE 2020/1528)",
+            "url": "https://www.mapa.gob.es/images/es/pimiento_piquillo_lodosa_2020_10_21_tcm30-211189.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "especes",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Chinense doux : la chaleur reste"
+      },
+      "text": {
+        "fr": "Un piment doux de l'espèce chinense, comme l'Habanada, aime la chaleur et le plein soleil. Prévois une longue saison."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Habanada : peu d'azote, eau régulière."
+          },
+          {
+            "fr": "Baccatum : cultive-le comme un piment à surveiller."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell : Habanada aime la chaleur, le plein soleil et l'eau régulière, et fait beaucoup de feuilles et peu de fruits avec trop d'azote. Rutgers FS1273 : les habaneros peuvent demander près de 200 jours pour des fruits mûrs, avec un optimum de 21 à 29 °C ; durée d'un habanero au champ, pas d'un chinense doux ni d'un pot. « Capsicum baccatum » : aucune règle de culture trouvée pour le baccatum."
+        },
+        "sources": [
+          {
+            "label": "Cornell Small Farms Quarterly (2015), Habanada: the unmasked habanero",
+            "url": "https://smallfarms.cornell.edu/2015/04/habanada",
+            "grade": "C"
+          },
+          {
+            "label": "Rutgers Cooperative Extension, FS1273, Production and marketing of habañero peppers in New Jersey",
+            "url": "https://extension.rutgers.edu/fs1273/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "petits-espaces",
+      "icon": "pot",
+      "title": {
+        "fr": "Sur un rebord ou une étagère"
+      },
+      "text": {
+        "fr": "Pour un rebord de fenêtre ou une étagère, un petit plant à petits fruits est plus simple. Regarde la note « petit pot » sur la fiche."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Fiches à regarder : Shishito, Biquinho, Aji Delight."
+          },
+          {
+            "fr": "Un gros pot : par exemple 7,5 à 10 litres pour un Piquillo selon un vendeur."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Application de la page, pas d'une source : le conseil s'appuie sur UMN (petits fruits plus tolérants) et sur les notes « petit pot » des fiches, qui sont des estimations d'après l'espèce et la taille du fruit (D). Le Biquinho mesure environ 20 à 25 mm de long (Heinrich et coll. 2015, mesure sur lignées). La fiche Piquillo cite 7,5 à 10 litres, chiffre de vendeur (Sea Spring Seeds, D). Aucune source indépendante lue ne donne une taille de pot pour un piment doux précis."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Growing peppers in home gardens",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Heinrich et coll. (2015), Caracterização e avaliação de progênies autofecundadas de pimenta biquinho salmão, Horticultura Brasileira 33 : 465-470",
+            "url": "https://doi.org/10.1590/S0102-053620150000400010",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ensuite",
+      "icon": "flag",
+      "title": {
+        "fr": "Où aller ensuite"
+      },
+      "text": {
+        "fr": "Pour choisir ou cuisiner, ces pages te guident."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "« Choisir son premier piment »."
+          },
+          {
+            "fr": "« Piments doux à rôtir et à farcir »."
+          },
+          {
+            "fr": "« Chinense et baccatum sans piquant »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Pages liées. Les gants et la sécurité de la cueillette sont dans « Manger un piment frais » et « Utiliser des gants »."
+        },
+        "sources": []
+      }
+    }
+  ]
+}

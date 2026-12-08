@@ -319,3 +319,21 @@ Copies de lecture dans `tmp/` (fichiers `cuisine-*`).
 - Aucune recette testée de sauce « piment et vinaigre seulement », ni de pâte ou de purée de piment à garder, par une source de rang B : les pages le disent et n'en donnent pas. Harissa, gochujang et sambal (déjà listés plus haut) restent en « inspiration seule ».
 - Aucune source A ou B lue ne mesure la diffusion de la capsaïcine dans un plat, ni la durée de frigo d'une sauce non traitée.
 - Missouri Extension HES143 : 403 (WebFetch). UMN Extension, page Freezing : 403 (WebFetch). USDA FSIS, Freezing and food safety : 403 (WebFetch). Page de l'éditeur de Bustamante 2022 : vide par WebFetch, sans contenu par Chrome. Non citées.
+
+## Lot « doux » (2026-12-08) : piments doux à rôtir et à farcir, chinense et baccatum sans piquant, piments doux à sécher et moudre, cultiver un piment doux
+
+Copies de lecture dans `tmp/doux/` et `tmp/cu*/`. Aucune licence de réutilisation affichée : **inspiration seule**, citations courtes.
+
+- [Cahier des charges de la DOP « Pimiento del Piquillo de Lodosa »](https://www.mapa.gob.es/images/es/pimiento_piquillo_lodosa_2020_10_21_tcm30-211189.pdf) (règlement d'exécution UE 2020/1528) — ministère espagnol de l'Agriculture, espagnol, document officiel B · WebFetch (binaire), puis `pdftotext` (`tmp/doux/piquillo-mapa.txt`), lu en entier · Pages : Piments doux à rôtir et à farcir, Cultiver un piment doux · rouge, doux, 10 cm, 4 à 5 cm, 35 à 50 g, chair de 0,3 cm, rôtissage à la flamme, pelage sans eau, cueillette tous les 10 à 15 jours. Aucun chiffre de piquant.
+- [Heinrich et coll. 2015, pimenta biquinho salmão, Horticultura Brasileira 33](https://doi.org/10.1590/S0102-053620150000400010) — A · PDF Embrapa lu en entier (`tmp/doux/biquinho.txt`) · Pages : Chinense et baccatum sans piquant, Cultiver un piment doux · chinense aromatique et non piquant, conserve, capsaïcine de 95 à 272 SHU (HPLC, quatre lignées), fruit de 20 à 25 mm, peu de chinense à la fois non piquants et aromatiques (citant Koeda 2014). Rétractation non vérifiée par Crossref : article de revue brésilienne, aucun signalement connu.
+- [Cornell Small Farms Quarterly 2015, Habanada](https://smallfarms.cornell.edu/2015/04/habanada) — C · WebFetch, copie `tmp/doux/cornell.html` · Pages : Chinense et baccatum sans piquant, Cultiver un piment doux · Mazourek, 13 générations, « premier habanero sans chaleur », parfum floral, chaleur, eau régulière, peu d'azote. Aucun SHU.
+- [Rutgers FS1273, habanero au New Jersey](https://extension.rutgers.edu/fs1273/) — B · WebFetch · Pages : Chinense et baccatum sans piquant, Cultiver un piment doux · près de 200 jours, 21 à 29 °C, tuteur pour les variétés vigoureuses.
+- NMSU H-240, UMN, OSU EC-1227, Poison Control : copies de `tmp/cu/` et `tmp/cu3/`, relues le 2026-12-08 (paprika sans chaleur, ristras, vert ou mûr, 45 à 55 jours, petits fruits plus tolérants, arrosage régulier, poivron sucré à maturité, cueillette continue).
+- Fiches variétés du catalogue (Corno di Toro, Marconi, Jimmy Nardello, Piquillo, Poblano, Cubanelle, Sweet Banana, Habanada, Trinidad Perfume, Ají dulce, Biquinho, Aji Delight, Habanero Mellow, Blondie, Chupetinho, Alma Paprika, Ñora, Peperone di Senise, Espelette Gorria, Ancho 101, Pasilla Bajio, Guajillo, Mulato) : chiffres de vendeurs (D) ou estimations (E), jamais seuls ; fiches Ñora, Senise, Guajillo, Cubanelle fondées sur Wikipédia (E).
+
+### Tentés sans succès (lot « doux »)
+
+- Document officiel de l'AOP Piment d'Espelette (INAO, extranet : connexion refusée ; `inao.gouv.fr/fichier/CDCPimentDEspelette.pdf` : 404 ; Chrome : non capté) : aucune affirmation d'appellation reprise, seulement la fiche. Document de l'IGP Peperone di Senise (EUR-Lex 2020/1718 : page vide par WebFetch, curl et Chrome) : idem.
+- Revue de l'université de Porto Rico sur l'ají dulce (`revistas.upr.edu`) : 403. Aucune source indépendante lue pour Trinidad Perfume, Ají dulce, Habanero Mellow, Aji Delight : leur piquant reste de grade D.
+- UMass, Solanaceous blossom end rot : 403. UF/IFAS SS497 : redirections sans fin par WebFetch (la page « Fruit noir au bout » la cite déjà).
+- Aucune recette de piment farci testée par une extension ou le NCHFP : la page n'en donne pas. Aucune source lue pour « un Corno cueilli vert est fade » : non repris.
