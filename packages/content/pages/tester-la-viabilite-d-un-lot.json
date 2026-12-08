@@ -36,7 +36,7 @@
         "fr": "Pourquoi tester ?"
       },
       "text": {
-        "fr": "Un test sur papier dit combien de graines de ton lot sont encore vivantes. Il t'évite de semer tout un lot pour rien."
+        "fr": "Un test sur papier dit combien de graines du lot sont encore vivantes : c'est leur viabilité. Il t'évite de semer tout un lot pour rien."
       },
       "details": {
         "text": {
@@ -58,43 +58,41 @@
       }
     },
     {
-      "id": "prepare-le-test",
-      "icon": "pot",
+      "id": "plus-de-graines",
+      "icon": "scales",
       "title": {
-        "fr": "Prépare le test"
+        "fr": "Plus de graines, plus de finesse"
       },
       "text": {
-        "fr": "Il te faut de l'essuie-tout, un sachet et des graines du lot. L'essuie-tout doit être humide, pas détrempé."
+        "fr": "Le geste de base est dans la page « Combien de temps une graine reste viable ». Avec 10 graines, une graine pèse 10 points : 25 à 50 graines donnent un chiffre moins grossier."
       },
       "block": {
-        "kind": "stepFlow",
+        "kind": "keyPoints",
         "items": [
           {
-            "fr": "Humidifie deux ou trois feuilles d'essuie-tout."
+            "fr": "Variante : roule l'essuie-tout dans un bocal, avec un peu d'eau au fond."
           },
           {
-            "fr": "Pose dessus dix graines, ou plus si tu en as."
+            "fr": "Garde le test au chaud, vers 25 à 30 °C."
           },
           {
-            "fr": "Roule l'essuie-tout, sans serrer."
-          },
-          {
-            "fr": "Glisse-le dans un sachet fermé, et note la date."
-          },
-          {
-            "fr": "Garde-le au chaud."
+            "fr": "Note la date et le nom de la variété."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Illinois Extension : 10 graines sur un essuie-tout légèrement humide, car s'il est trop mouillé les graines pourrissent ; rouler ou plier, fermer dans un sac plastique, étiqueter avec le nom et la date ; garder au-dessus de 21 °C (70 °F) pendant quelques jours, la lumière n'étant pas un facteur important pour la plupart des graines. Oregon State : 25 à 50 graines sur deux ou trois couches d'essuie-tout humides, roulées sans serrer, dans un sac plastique, au chaud. Alabama Extension : variante avec un bocal contenant un fond d'eau pour garder l'essuie-tout humide. Avec 10 graines, un résultat est un ordre de grandeur : chaque graine pèse 10 points. Ce dernier point est un calcul de la page, non écrit par les sources. « Au chaud » : aucune fiche ne donne de température pour le piment, voir « Température de germination ».",
-          "en": "Illinois: 10 seeds on a slightly damp towel, in a bag, above 70 °F. Oregon State: 25 to 50 seeds on two or three damp layers. Alabama: jar with a little water in the bottom."
+          "fr": "Illinois Extension : 10 graines sur un essuie-tout légèrement humide, rouler ou plier, sac plastique, étiqueter avec le nom et la date ; garder au-dessus de 21 °C (70 °F) pour des graines de jardin en général. Chile Pepper Institute : optimum de 80 à 85 °F (environ 27 à 29 °C) pour la germination du piment, ce qui explique « vers 25 à 30 °C », valeur de la page « Température de germination » ; pour un chinense, voir cette page. À 21 °C, un piment est plus lent que dans le godet. Oregon State : 25 à 50 graines sur deux ou trois couches d'essuie-tout humides, roulées sans serrer, dans un sac plastique, au chaud. Alabama Extension : variante avec un bocal contenant un fond d'eau. Avec 10 graines, un résultat est un ordre de grandeur : chaque graine pèse 10 points. Ce dernier point est un calcul de la page, non écrit par les sources."
         },
         "sources": [
           {
             "label": "University of Illinois Extension, Test seed viability",
             "url": "https://extension.illinois.edu/blogs/rhonda-ferrees-ilriverhort/2017-02-03-test-seed-viability",
+            "grade": "B"
+          },
+          {
+            "label": "Chile Pepper Institute (NMSU), Special seed starting instructions",
+            "url": "https://cpi.nmsu.edu/chile-info/growing-chile-pages/special-seed-starting-instructions.html",
             "grade": "B"
           },
           {
@@ -121,31 +119,14 @@
         }
       },
       "title": {
-        "fr": "Laisse-lui du temps"
+        "fr": "Un chinense demande plus"
       },
       "text": {
-        "fr": "Un piment peut mettre dix à quatorze jours à germer sur le papier. Regarde tous les deux jours, et garde l'essuie-tout humide."
-      },
-      "block": {
-        "kind": "doDont",
-        "do": [
-          {
-            "fr": "Remouille l'essuie-tout s'il sèche."
-          }
-        ],
-        "dont": [
-          {
-            "fr": "Ne le détrempe pas : les graines pourriraient."
-          },
-          {
-            "fr": "Par prudence, ne touche pas un essuie-tout moisi à mains nues."
-          }
-        ]
+        "fr": "Un piment peut mettre dix à quatorze jours à germer sur le papier, un chinense davantage. Regarde tous les deux jours, et garde l'essuie-tout humide."
       },
       "details": {
         "text": {
-          "fr": "Oregon State : certaines graines, comme le radis, germent en deux à trois jours, les piments peuvent demander 10 à 14 jours, contrôle tous les deux jours. Alabama Extension : lecture après 7 à 10 jours, une durée pour des graines de jardin en général, que la fiche d'Oregon State allonge pour le piment. Chile Pepper Institute : 2 à 4 semaines selon la température du sol, jusqu'à 5 semaines pour certains chinense, mesure faite en terreau et non sur papier : un chinense peut donc demander plus que dix à quatorze jours. Le geste sur le papier moisi est une prudence de la page, aucune fiche lue n'en parle.",
-          "en": "Oregon State: peppers can take 10 to 14 days. Alabama: 7 to 10 days for garden seed in general. Chile Pepper Institute: 2 to 4 weeks in soil, up to 5 for some chinense."
+          "fr": "Oregon State : certaines graines, comme le radis, germent en deux à trois jours, les piments peuvent demander 10 à 14 jours, contrôle tous les deux jours. Alabama Extension : lecture après 7 à 10 jours, une durée pour des graines de jardin en général, que la fiche d'Oregon State allonge pour le piment. Chile Pepper Institute : 2 à 4 semaines selon la température du sol, jusqu'à 5 semaines pour certains chinense, mesure faite en terreau et non sur papier : un chinense peut donc demander plus que dix à quatorze jours. La prudence sur un essuie-tout moisi est dans « Combien de temps une graine reste viable ? »."
         },
         "sources": [
           {
@@ -173,7 +154,7 @@
         "fr": "Compte les racines"
       },
       "text": {
-        "fr": "Une graine a germé quand sa petite racine est sortie. Compte-les, divise par le nombre de graines posées : 7 sur 10, c'est 70 %."
+        "fr": "Une graine compte quand sa petite racine est bien sortie. Divise le nombre de graines germées par le nombre de graines posées."
       },
       "details": {
         "text": {
@@ -201,26 +182,25 @@
         "fr": "Que faire du résultat ?"
       },
       "text": {
-        "fr": "Plus le résultat est bas, plus il faut de graines par godet, ou racheter un lot. Ces repères valent pour des graines de jardin en général."
+        "fr": "Plus le résultat est bas, plus il faut de graines par godet. Ces repères valent pour des graines de jardin en général, et racheter un lot reste ton choix."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Environ 50 % : environ la moitié lèvera."
+            "fr": "De 70 à 90 % : sème un peu plus de graines par godet."
           },
           {
-            "fr": "De 70 à 90 % : sème un peu plus de graines."
+            "fr": "Sous 70 % : sème plusieurs graines par godet, ou rachète un lot si tu préfères."
           },
           {
-            "fr": "Sous 70 % : rachète de nouvelles graines."
+            "fr": "Autour de 50 % : environ la moitié des graines lèvera."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Illinois Extension : si environ la moitié germent, on peut s'attendre à ce qu'environ la moitié poussent ; de 70 à 90 %, semer un peu plus dense ; sous 70 %, la fiche suggère d'acheter de nouvelles graines, sans traiter les résultats au-dessus de 90 %. Alabama Extension : si le pourcentage est bas, jeter les graines et en racheter, sans seuil donné. Ces repères sont écrits pour des graines de jardin en général, aucune source lue ne donne de seuil propre au piment. « Un peu plus de graines » : pour un godet, voir « Réveiller une vieille graine » (deux graines ou plus par godet, garder la plus belle pousse). Le test se fait sur papier, au chaud : le froid, l'eau ou la profondeur d'un semis en terreau peuvent faire lever moins de graines, voir « Combien de temps une graine reste viable ? ».",
-          "en": "Illinois: about half germinate, about half grow; 70 to 90%, sow a little thicker; under 70%, buy new seed. Alabama: if low, discard and rebuy. Garden seed in general, no pepper-specific threshold."
+          "fr": "Illinois Extension : si environ la moitié germent, on peut s'attendre à ce qu'environ la moitié poussent ; de 70 à 90 %, semer un peu plus dense ; sous 70 %, la fiche suggère qu'il vaut peut-être mieux acheter de nouvelles graines, sans traiter les résultats au-dessus de 90 %. Alabama Extension : si le pourcentage est bas, jeter les graines et en racheter, sans seuil donné. Ces repères sont écrits pour des graines de jardin en général, aucune source lue ne donne de seuil propre au piment. Les deux fiches ne disent rien de précis entre 50 et 70 %. « Semer plusieurs graines par godet » est le geste de « Combien de temps une graine reste viable ? » et de « Réveiller une vieille graine » (deux graines ou plus par godet, garder la plus belle pousse). Avec 10 graines, un seuil de 70 % ne se lit qu'à une graine près. Le test se fait sur papier, au chaud : le froid, l'eau ou la profondeur d'un semis en terreau peuvent faire lever moins de graines."
         },
         "sources": [
           {
@@ -247,8 +227,7 @@
       },
       "details": {
         "text": {
-          "fr": "Illinois Extension décrit le test de l'eau pour les pois, les haricots et le maïs : les graines qui coulent sont bonnes, celles qui flottent sont à jeter, sans pourcentage ni conseil de germination. Gardenmyths (Robert Pavlis, grade E, article de jardinage) dit que le test ne marche pas pour juger la viabilité, que la méthode varie, et que des graines de piment peuvent flotter et pourtant germer, d'après ses propres essais et une vidéo citée, sans que l'auteur donne un protocole publié. Aucune source de grade A ou B lue ne teste le verre d'eau sur le piment : la page ne le recommande pas, et ne dit pas non plus qu'il est faux.",
-          "en": "Illinois Extension describes the water test for peas, beans and corn only. Gardenmyths (E): the float test does not work, pepper seeds can float and still germinate. No A or B source tests it on pepper."
+          "fr": "Illinois Extension décrit le test de l'eau pour les pois, les haricots et le maïs : les graines qui coulent sont bonnes, celles qui flottent sont à jeter, sans pourcentage ni conseil de germination. Gardenmyths (Robert Pavlis, grade E, article de jardinage) dit que le test ne marche pas pour juger la viabilité, que la méthode varie, et que des graines de piment peuvent flotter et pourtant germer. Dans son propre essai sur un piment, les graines qui flottaient germaient moins souvent (3 sur 10 contre 8 sur 10 pour celles qui avaient d'abord coulé), mais les flotteuses n'étaient pas toutes mortes. Aucune source de grade A ou B lue ne teste le verre d'eau sur le piment : la page ne le recommande pas, et ne dit pas non plus qu'il est faux."
         },
         "sources": [
           {

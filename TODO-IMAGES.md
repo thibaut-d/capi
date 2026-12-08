@@ -2821,7 +2821,7 @@ Trois pages reprennent une photo libre déjà au manifeste (toile de tétranyque
 
 ### guide/quand-retirer-le-dome/buee-sur-le-couvercle.webp
 - Statut : todo
-- Écran : quand-retirer-le-dome / la-buee (non branché : la page est publiée avec un picto)
+- Écran : quand-retirer-le-dome / ouvre-par-etapes (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
@@ -2829,7 +2829,7 @@ Trois pages reprennent une photo libre déjà au manifeste (toile de tétranyque
 
 ### guide/tester-la-viabilite-d-un-lot/essuie-tout-roule.webp
 - Statut : todo
-- Écran : tester-la-viabilite-d-un-lot / prepare-le-test (non branché : la page est publiée avec un picto)
+- Écran : tester-la-viabilite-d-un-lot / pourquoi-tester (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)

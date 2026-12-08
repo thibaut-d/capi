@@ -11,7 +11,7 @@
     "fr": "Tu sauras quand ouvrir puis retirer le dôme d'un semis, pour garder l'humidité sans faire moisir."
   },
   "brief": {
-    "fr": "Indique le bon moment pour ouvrir puis retirer le dôme ou le film d'un plateau de semis : tant que rien ne sort, il garde l'humidité ; de la buée dit d'aérer ; après la levée, le garder trop longtemps entretient l'humidité où naissent moisissure et fonte des semis. Les conseils lus se contredisent sur le moment exact : la page le dit. Complète « Cultiver sous mini-serre » (plateau et chaleur) sans le répéter. Forme attendue : écrans courts, étapes."
+    "fr": "Indique le moment d'ouvrir puis de retirer le dôme ou le film d'un plateau de semis. Les conseils lus se contredisent sur le moment exact : la page le dit et garde un compromis prudent. Complète « Cultiver sous mini-serre » (rôle du couvercle, buée, chaleur) sans le répéter : elle renvoie vers lui pour ces points. Forme attendue : écrans courts, étapes."
   },
   "body": [],
   "related": [
@@ -30,50 +30,17 @@
   ],
   "screens": [
     {
-      "id": "a-quoi-il-sert",
-      "icon": "droplet",
-      "title": {
-        "fr": "À quoi sert le dôme ?"
-      },
-      "text": {
-        "fr": "Le dôme est un couvercle transparent posé sur le plateau de semis. Il garde le terreau humide, pour que les graines ne sèchent pas."
-      },
-      "details": {
-        "text": {
-          "fr": "UVM : couvrir le contenant avec le dôme fourni avec le plateau ou avec un sac plastique clair, pour que le milieu ne sèche pas. Il doit rester humide mais pas détrempé. Clemson : les graines sont très sensibles au dessèchement, donc il est important de garder le milieu humide. Un film plastique posé sur le contenant joue le même rôle (Iowa State).",
-          "en": "UVM: cover the container with the tray dome or a clear plastic bag so the medium does not dry out. Clemson: seeds are very sensitive to drying out."
-        },
-        "sources": [
-          {
-            "label": "UVM Extension, Seed-starting basics",
-            "url": "https://www.uvm.edu/extension/news/seed-starting-basics",
-            "grade": "B"
-          },
-          {
-            "label": "Clemson HGIC, Starting seeds indoors (HGIC 1259)",
-            "url": "https://hgic.clemson.edu/factsheet/starting-seeds-indoors/",
-            "grade": "B"
-          },
-          {
-            "label": "Iowa State University Extension, Addressing issues with starting seeds indoors",
-            "url": "https://yardandgarden.extension.iastate.edu/how-to/addressing-issues-starting-seeds-indoors",
-            "grade": "B"
-          }
-        ]
-      }
-    },
-    {
       "id": "avant-la-premiere-pousse",
       "icon": "clock",
       "title": {
         "fr": "Garde-le avant la première pousse"
       },
       "text": {
-        "fr": "Tant que rien ne sort du terreau, laisse le dôme en place. Une graine de piment peut mettre plusieurs semaines à lever."
+        "fr": "Tant que rien ne sort du terreau, laisse le dôme en place. Une graine de piment peut mettre de une à quatre semaines à lever, selon la chaleur."
       },
       "details": {
         "text": {
-          "fr": "Chile Pepper Institute : les graines de piment mettent 2 à 4 semaines à germer selon la température du sol, jusqu'à 5 semaines pour certains chinense. Le dôme sert à garder le milieu humide tout ce temps (UVM, Clemson). Aucune source lue ne mesure l'humidité sous un dôme de plateau avec des graines de piment : la durée sous dôme avant la levée est celle de la germination elle-même. Pour les durées, voir « Combien de temps pour germer ? ».",
+          "fr": "Le rôle du couvercle (garder le milieu humide, UVM, Clemson) et la buée sont dans « Cultiver sous mini-serre ». Chile Pepper Institute : les graines de piment mettent 2 à 4 semaines à germer selon la température du sol, jusqu'à 5 semaines pour certains chinense. Les durées plus courtes au chaud (environ 8 jours à 25-30 °C pour le poivron) sont dans « Combien de temps pour germer ? ». Aucune source lue ne mesure l'humidité sous un dôme de plateau avec des graines de piment.",
           "en": "Chile Pepper Institute: pepper seeds take 2 to 4 weeks to germinate depending on soil temperature, up to 5 weeks for some chinense."
         },
         "sources": [
@@ -96,36 +63,13 @@
       }
     },
     {
-      "id": "la-buee",
-      "icon": "eye",
-      "title": {
-        "fr": "De la buée : aère"
-      },
-      "text": {
-        "fr": "De la buée sur le couvercle montre qu'il y a beaucoup d'humidité dedans. Soulève le dôme un moment : trop d'humidité peut faire pourrir les graines."
-      },
-      "details": {
-        "text": {
-          "fr": "UVM : si de la buée apparaît, enlever ou aérer le couvercle, car trop d'humidité peut faire pourrir les graines. Aucune source lue ne dit combien de temps ni combien de fois aérer : « un moment » est notre formulation. Pour l'eau en trop au fond du plateau, voir « Arroser pendant la germination ».",
-          "en": "UVM: if condensation appears, remove or vent the cover, because too much humidity can make seeds rot. No source read says how long or how often."
-        },
-        "sources": [
-          {
-            "label": "UVM Extension, Seed-starting basics",
-            "url": "https://www.uvm.edu/extension/news/seed-starting-basics",
-            "grade": "B"
-          }
-        ]
-      }
-    },
-    {
       "id": "les-avis",
       "icon": "timer",
       "title": {
         "fr": "Quand l'enlever ? Les avis varient"
       },
       "text": {
-        "fr": "Les conseils ne sont pas d'accord sur le moment. Les voici, de la première pousse jusqu'à toutes les pousses."
+        "fr": "Les conseils, écrits pour des légumes de jardin, ne sont pas d'accord sur le moment. Les voici, de la première pousse jusqu'à toutes les pousses."
       },
       "block": {
         "kind": "infoRow",
@@ -143,7 +87,7 @@
       },
       "details": {
         "text": {
-          "fr": "Iowa State : enlever le film ou le dôme dès que la germination a lieu. UVM : enlever le plastique une fois les plantules sorties, pour éviter la fonte des semis. Utah State : « une fois environ 50 % des graines germées sous le dôme, l'enlever ». Clemson : pour un plateau, garder le film ou le dôme jusqu'à ce que toutes les graines aient germé ; pour un sac sur un seul contenant, l'enlever quand les plantules commencent à apparaître. Ces conseils valent pour des légumes de jardin en général, sans durée donnée pour le piment, qui lève lentement et de façon inégale. Cette inégalité est un fait de « Combien de temps pour germer ? » et de la page de Chile Pepper Institute (2 à 4 semaines).",
+          "fr": "Iowa State : enlever le film ou le dôme dès que la germination a lieu. UVM : enlever le plastique une fois les plantules sorties, pour éviter la fonte des semis. Utah State : « une fois environ 50 % des graines germées sous le dôme, l'enlever ». Clemson : pour un plateau, garder le film ou le dôme jusqu'à ce que toutes les graines aient germé ; pour un sac sur un seul contenant, l'enlever quand les plantules commencent à apparaître. Ces conseils valent pour des légumes de jardin en général, sans durée donnée pour le piment, qui lève lentement (Chile Pepper Institute : 2 à 4 semaines). « Cultiver sous mini-serre » liste aussi l'avis du Minnesota (quand les plants touchent le couvercle).",
           "en": "Iowa State: remove the film or dome as soon as germination occurs. UVM: once seedlings emerge. Utah State: once roughly 50% have germinated. Clemson: for a tray, until all seeds have germinated."
         },
         "sources": [
@@ -177,36 +121,31 @@
         "fr": "Ouvre par étapes"
       },
       "text": {
-        "fr": "Un piment lève lentement et pas tous ensemble. Par prudence, ouvre le dôme en deux temps pour que le terreau ne sèche pas d'un coup."
+        "fr": "Un piment lève lentement. Par prudence, ouvre le dôme en deux temps pour que le terreau ne sèche pas d'un coup."
       },
       "block": {
         "kind": "stepFlow",
         "items": [
           {
-            "fr": "Dès la première pousse, entrouvre le dôme."
+            "fr": "Dès la première pousse, entrouvre le dôme quelques jours."
           },
           {
-            "fr": "Mets la lampe sur les pousses sorties."
+            "fr": "Mets le plateau sous la lampe, dès la première pousse."
           },
           {
             "fr": "Regarde le terreau chaque jour : il sèche plus vite."
           },
           {
-            "fr": "Quand la moitié des graines ont levé, enlève le dôme."
+            "fr": "Quand environ la moitié des graines ont levé, enlève le dôme."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Ces quatre étapes sont un compromis de la page entre les conseils lus : l'avis le plus précoce (Iowa State, UVM) et l'avis de la moitié des graines (Utah State). Aucune source lue ne décrit une ouverture en deux temps, ni ne la teste sur le piment : c'est une prudence pour ne pas dessécher les graines qui n'ont pas encore levé. La lampe dès la première pousse vient de « Première lumière ». Sans dôme, le terreau sèche plus vite : c'est une déduction, non écrite pour le piment, et le repère « presque sec » est dans « Arroser une plantule ».",
-          "en": "A compromise of this page between the advice read: earliest advice (Iowa State, UVM) and half the seeds (Utah State). No source describes opening in two stages."
+          "fr": "Compromis de la page entre les conseils lus : « entrouvre quelques jours » vient de « Cultiver sous mini-serre » (prudence de ce site), le retrait à la moitié des graines vient d'Utah State. Aucune source lue ne décrit une ouverture en deux temps, ni ne la teste sur le piment : c'est une prudence pour ne pas dessécher les graines qui n'ont pas encore levé. De la buée sur le couvercle est un signe d'aérer (UVM, voir « Cultiver sous mini-serre »). La lampe sur le plateau dès la première pousse vient de « Première lumière ». Sans dôme, le terreau sèche plus vite : c'est une déduction, non écrite pour le piment, et le repère « presque sec » est dans « Arroser une plantule ».",
+          "en": "A compromise of this page: the few days of ventilation come from the mini-greenhouse page, the removal at about half the seeds from Utah State. No source describes opening in two stages."
         },
         "sources": [
-          {
-            "label": "Iowa State University Extension, Addressing issues with starting seeds indoors",
-            "url": "https://yardandgarden.extension.iastate.edu/how-to/addressing-issues-starting-seeds-indoors",
-            "grade": "B"
-          },
           {
             "label": "Utah State University Extension, Starting vegetable seeds indoors IV, seedling culture and transplanting",
             "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-seeding-culture-and-transplanting",
@@ -215,6 +154,11 @@
           {
             "label": "UVM Extension, Seed-starting basics",
             "url": "https://www.uvm.edu/extension/news/seed-starting-basics",
+            "grade": "B"
+          },
+          {
+            "label": "Iowa State University Extension, Addressing issues with starting seeds indoors",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/addressing-issues-starting-seeds-indoors",
             "grade": "B"
           }
         ]
@@ -231,7 +175,7 @@
       },
       "details": {
         "text": {
-          "fr": "Penn State : la fonte des semis est la plus grave quand le terreau est très humide et l'air très humide, et elle commence souvent dans des zones mal drainées ou des semis trop serrés. Utah State : une plantule qui tombe et meurt est probablement atteinte de fonte ; retirer les plantules atteintes avec leur terreau, utiliser des contenants propres, laisser sécher un peu entre deux arrosages et faire tourner un petit ventilateur à hauteur des plants. Iowa State relie la fonte au terreau mal drainé, aux semis trop serrés et à l'excès d'eau, sans parler du dôme. UVM dit d'enlever le plastique une fois les plantules sorties pour l'éviter. Aucune source lue ne mesure le risque d'un dôme gardé quelques jours de trop sur le piment.",
+          "fr": "Penn State : la fonte des semis est la plus grave quand le terreau est très humide et l'air très humide, et elle commence souvent dans des zones mal drainées ou des semis trop serrés. Utah State : une plantule qui tombe et meurt est probablement atteinte de fonte ; retirer les plantules atteintes avec leur terreau, utiliser des contenants propres, laisser sécher un peu entre deux arrosages et faire tourner un petit ventilateur à hauteur des plants. Iowa State relie la fonte au terreau mal drainé, aux semis trop serrés et à l'excès d'eau, sans parler du dôme. UVM dit d'enlever le plastique une fois les plantules sorties pour l'éviter. Aucune source lue ne mesure le risque d'un dôme gardé quelques jours de trop sur le piment. Voir aussi « Moisissure sur les graines ».",
           "en": "Penn State: damping-off is most severe with very wet soil and humid air. Utah State: small fan at plant level. UVM: remove the plastic once seedlings emerge. No source measures the risk of a few extra days under the dome for pepper."
         },
         "sources": [
