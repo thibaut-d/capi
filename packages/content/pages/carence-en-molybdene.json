@@ -1,0 +1,311 @@
+{
+  "id": "carence-en-molybdene",
+  "domain": "23-diagnostic-lire-la-plante",
+  "status": "published",
+  "body": [],
+  "title": {
+    "fr": "Carence en molybdène"
+  },
+  "level": 3,
+  "scope": "piment",
+  "summary": {
+    "fr": "Tu sauras pourquoi le molybdène est une piste rare, avec quoi on le confond et comment vérifier avant d'agir."
+  },
+  "brief": {
+    "fr": "Page niveau 3 : carence peu fréquente, difficile à voir. Wisconsin A3555 (grandes cultures, sol) : premier signe = signe d'un manque d'azote, bords bruns relevés chez certains légumes, sol acide et sableux, pH retient l'élément, aucun test de sol fiable, analyse de plante pas courante. Cornell : élément mobile, vieilles feuilles, jaune étendu, plant petit. Aucune source lue sur le piment ni sur le pot : dit. Aucune fréquence chiffrée. Vérifier eau, racines, pH avant de penser au molybdène. Aucun produit, aucune dose."
+  },
+  "related": [
+    "oligoelements",
+    "azote",
+    "soufre",
+    "vieilles-feuilles-jaunes",
+    "jeunes-feuilles-jaunes",
+    "feuilles-jaunes",
+    "ph-trop-bas",
+    "comprendre-le-ph",
+    "mesurer-le-ph",
+    "carence-ou-probleme-de-ph",
+    "carence-ou-probleme-racinaire",
+    "le-test-du-poids-du-pot",
+    "corriger-une-carence-verifier-avant-d-agir",
+    "lire-les-feuilles-d-un-piment"
+  ],
+  "tags": [
+    "diagnostic",
+    "molybdène",
+    "oligo-élément",
+    "carence rare",
+    "plant doctor"
+  ],
+  "screens": [
+    {
+      "id": "c-est-quoi",
+      "icon": "flask",
+      "title": {
+        "fr": "Un élément en très petite quantité"
+      },
+      "text": {
+        "fr": "Le molybdène est un élément dont la plante a besoin en infime quantité. Son manque est peu fréquent."
+      },
+      "details": {
+        "text": {
+          "fr": "Wisconsin : la plupart des cultures en demandent moins d'une partie par million, la plus faible concentration de tous les éléments essentiels. Le manque se voit le plus souvent en sol acide, sableux ou très altéré, et son incidence est faible. Cornell classe le molybdène parmi les éléments mobiles dans la plante. Ces pages portent sur des cultures et des sols de champ. Aucune source lue ne parle du piment ni du pot : on ne sait pas à quel point c'est rare pour un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "University of Wisconsin Extension, A3555, Soil and applied molybdenum (Schulte)",
+            "url": "https://corn.aae.wisc.edu/Management/pdfs/a3555.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "leaf",
+      "title": {
+        "fr": "Ce que tu vois"
+      },
+      "text": {
+        "fr": "Le premier signe ressemble à un manque d'azote : des feuilles pâles ou jaunes. Dans un cas grave, certains légumes ont des bords bruns relevés."
+      },
+      "details": {
+        "text": {
+          "fr": "Wisconsin : le molybdène sert à transformer le nitrate en azote utilisable, donc le premier signe de son manque ressemble à un manque d'azote. S'il est sévère, le bord des feuilles de certains légumes brunit et se relève, et des feuilles en creux peuvent montrer du jaune entre les nervures. Cornell : le molybdène manquant donne un jaune étendu et, avec le cuivre et le potassium, une plante plus petite, avec des signes qui paraissent d'abord sur les vieilles feuilles. Aucune photo ni description lue ne porte sur le piment : ces signes ne sont pas des signes prouvés pour lui."
+        },
+        "sources": [
+          {
+            "label": "University of Wisconsin Extension, A3555, Soil and applied molybdenum (Schulte)",
+            "url": "https://corn.aae.wisc.edu/Management/pdfs/a3555.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "imitations",
+      "icon": "search",
+      "title": {
+        "fr": "Ce qui y ressemble"
+      },
+      "text": {
+        "fr": "Beaucoup de causes plus simples donnent ces signes. Cherche-les avant de penser au molybdène."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Vieilles feuilles pâles ou jaunes : l'azote, voir « Azote »"
+          },
+          {
+            "fr": "Jeunes feuilles pâles : le soufre est une piste, voir « Soufre »"
+          },
+          {
+            "fr": "Terreau froid ou détrempé, racines abîmées : les racines prennent mal les éléments"
+          },
+          {
+            "fr": "Un pH hors de la plage : la plante prend mal ce qui est là"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell : des signes de manques différents se ressemblent, et des problèmes sans lien avec l'engrais donnent aussi des signes sur les feuilles. Montana State : un jaune uniforme ou vert clair oriente vers l'azote et peut-être le soufre, le soufre paraissant sur les jeunes feuilles, et le froid peut ralentir la prise de certains éléments. UC IPM : sauf pour l'azote, la plupart des signes de carence ne viennent pas d'un manque dans le sol, mais de racines abîmées, d'un mauvais drainage ou d'un pH inadapté. Voir « Azote », « Soufre » et « Vieilles feuilles jaunes »."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          },
+          {
+            "label": "Montana State University Extension, Plant nutrient deficiency symptoms",
+            "url": "https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Nutrient deficiencies (plantes de paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/nutrient-deficiencies/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-ph",
+      "icon": "flask",
+      "title": {
+        "fr": "Le pH compte"
+      },
+      "text": {
+        "fr": "Un terreau très acide retient le molybdène. Le pH se mesure : il ne se devine pas."
+      },
+      "details": {
+        "text": {
+          "fr": "Wisconsin : dans les sols acides, les oxydes de fer et d'aluminium retiennent fortement le molybdène, et sa disponibilité augmente avec le pH. Parfois, un chaulage seul suffit, et un pH de 6,0 ou plus peut suffire. Ces chiffres viennent de sols de champ, pas de terreaux de pot : la plage visée en pot est dans « Comprendre le pH » et le geste dans « Mesurer le pH ». Aucun produit pour monter le pH n'est conseillé ici : voir « Carence ou problème de pH ? »."
+        },
+        "sources": [
+          {
+            "label": "University of Wisconsin Extension, A3555, Soil and applied molybdenum (Schulte)",
+            "url": "https://corn.aae.wisc.edu/Management/pdfs/a3555.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verifie",
+      "icon": "ruler",
+      "title": {
+        "fr": "Vérifie dans cet ordre"
+      },
+      "text": {
+        "fr": "Contrôle ces points un par un avant de penser à un oligo-élément. Le plus simple vient en premier."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Soupèse le pot : lourd et mouillé, ou léger et sec ?"
+          },
+          {
+            "fr": "Mesure le pH, l'acidité de l'eau qui sort du terreau."
+          },
+          {
+            "fr": "Regarde les racines avec un adulte : voir « Carence ou problème racinaire ? »."
+          },
+          {
+            "fr": "Note où est le jaune, en bas ou en haut, et pense au froid des derniers jours."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L'ordre suit la facilité de contrôle, non une fréquence. Maryland : soulever le pot juge l'eau. UC IPM : racines abîmées, mauvais drainage et pH haut donnent des signes de carence, et un engrais ne répare pas une feuille abîmée par une autre cause. Montana State : si le froid ralentit la prise d'un élément, les signes passent quand le sol se réchauffe. Regarder les racines est une prudence de la page : voir « Carence ou problème racinaire ? »."
+        },
+        "sources": [
+          {
+            "label": "Université du Maryland, Houseplant dieback (excès d'eau)",
+            "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Nutrient deficiencies (plantes de paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/nutrient-deficiencies/",
+            "grade": "B"
+          },
+          {
+            "label": "Montana State University Extension, Plant nutrient deficiency symptoms",
+            "url": "https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-test",
+      "icon": "science",
+      "title": {
+        "fr": "Seul un test confirme"
+      },
+      "text": {
+        "fr": "Seul un test sur des feuilles peut confirmer un manque de molybdène. On ne sait pas où le faire pour un pot."
+      },
+      "details": {
+        "text": {
+          "fr": "Wisconsin : aucun test de sol fiable pour le molybdène n'a été mis au point pour son État, et aucun de ses laboratoires d'analyse de plantes ne dose couramment le molybdène, les limites précises étant mal connues. Montana State : le test des tissus a ses limites, car les valeurs dépendent de l'espèce, du stade, de la partie prélevée et du moment. Aucune source lue ne dit où faire tester un piment en pot. Un laboratoire d'analyse ou un service de conseil agricole peut dire ce qui existe dans ton pays."
+        },
+        "sources": [
+          {
+            "label": "University of Wisconsin Extension, A3555, Soil and applied molybdenum (Schulte)",
+            "url": "https://corn.aae.wisc.edu/Management/pdfs/a3555.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Montana State University Extension, Plant nutrient deficiency symptoms",
+            "url": "https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-de-produit",
+      "icon": "shield",
+      "title": {
+        "fr": "Ce que tu ne fais pas"
+      },
+      "text": {
+        "fr": "Un manque possible de molybdène ne justifie pas un produit tout de suite. Un adulte décide de tout produit."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Mesure le pH toi-même, puis montre le chiffre à un adulte."
+          },
+          {
+            "fr": "Change une seule chose à la fois, puis regarde les nouvelles feuilles."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N'ajoute aucun produit au molybdène sans test, ni sans adulte."
+          },
+          {
+            "fr": "Ne jette pas le plant sans confirmation."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Wisconsin cite des sels de molybdène, des traitements de graines et des pulvérisations de feuilles, avec des quantités par hectare pour des cultures de champ. Elles ne sont pas reprises ici : aucune source lue ne donne de dose pour un piment en pot, et ces produits sont à utiliser selon leur étiquette par un adulte. UC IPM : un engrais n'améliore pas une feuille abîmée par une autre cause. Changer une chose à la fois et ne pas jeter sans confirmation sont des prudences de la page."
+        },
+        "sources": [
+          {
+            "label": "University of Wisconsin Extension, A3555, Soil and applied molybdenum (Schulte)",
+            "url": "https://corn.aae.wisc.edu/Management/pdfs/a3555.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Nutrient deficiencies (plantes de paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/nutrient-deficiencies/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "doute",
+      "icon": "person",
+      "title": {
+        "fr": "Un doute ? Demande un avis"
+      },
+      "text": {
+        "fr": "Prends des photos du plant entier et de ses feuilles, dessus et dessous. Montre-les à un adulte, puis à un service de conseil de jardinage."
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State : certains problèmes demandent un laboratoire, qui peut recevoir des photos de plantes malades et saines. Sa clinique ne sert que les habitants de son État : cherche le service d'extension agricole ou le laboratoire de diagnostic de ton pays. Ne jette pas le plant sans confirmation : prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Your plants look sick, now what?",
+            "url": "https://extension.psu.edu/your-plants-look-sick-now-what",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

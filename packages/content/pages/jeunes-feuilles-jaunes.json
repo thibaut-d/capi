@@ -1,0 +1,363 @@
+{
+  "id": "jeunes-feuilles-jaunes",
+  "domain": "23-diagnostic-lire-la-plante",
+  "status": "published",
+  "body": [],
+  "title": {
+    "fr": "Jeunes feuilles jaunes"
+  },
+  "level": 1,
+  "scope": "piment",
+  "summary": {
+    "fr": "Tu sauras pourquoi le haut du plant jaunit en premier et quoi vérifier avant d'ajouter un engrais."
+  },
+  "brief": {
+    "fr": "Symptôme localisé : le haut jaunit, le bas reste vert. Éléments peu mobiles repris des jeunes feuilles (Cornell : soufre, calcium, bore, cuivre, fer). Montana State : soufre en haut, azote en bas, jaune non uniforme = autre élément ou maladie. UC IPM : fer et manganèse entre les nervures, herbicides imitant. Minnesota : virus, mosaïque jaune et vert clair, froid. Froid et racines : UC IPM, Montana. Sources non portées sur le piment en pot, dit. Aucune fréquence. Complète « Vieilles feuilles jaunes » sans la recopier. Vérifier avant d'agir, aucune dose, aucun produit pour l'enfant."
+  },
+  "related": [
+    "feuilles-jaunes",
+    "vieilles-feuilles-jaunes",
+    "feuilles-pales",
+    "jaunissement-entre-les-nervures",
+    "fer",
+    "manganese",
+    "soufre",
+    "virus-tmv-tswv",
+    "feuilles-tordues",
+    "carence-ou-probleme-racinaire",
+    "carence-ou-probleme-de-ph",
+    "carence-ou-stress-thermique",
+    "mesurer-le-ph",
+    "le-test-du-poids-du-pot",
+    "corriger-une-carence-verifier-avant-d-agir",
+    "lire-les-feuilles-d-un-piment"
+  ],
+  "tags": [
+    "diagnostic",
+    "jeunes feuilles",
+    "jaunissement",
+    "plant doctor"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "plant",
+      "title": {
+        "fr": "Ce que tu vois"
+      },
+      "text": {
+        "fr": "Les feuilles du haut, les plus jeunes, jaunissent d'abord. Celles du bas restent vertes."
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell : les éléments qui ne se déplacent pas dans la plante une fois utilisés, dont le soufre, le calcium, le bore, le cuivre et le fer, se voient d'abord sur les jeunes feuilles du haut. Montana State : le manque de soufre paraît d'abord sur les jeunes feuilles du haut, celui d'azote sur les vieilles feuilles du bas : voir « Vieilles feuilles jaunes ». Ces pages portent sur des cultures en général. Aucune ne porte sur le piment en pot, et aucune ne classe les causes par fréquence."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          },
+          {
+            "label": "Montana State University Extension, Plant nutrient deficiency symptoms",
+            "url": "https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pourquoi-le-haut",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Pourquoi le haut en premier ?"
+      },
+      "text": {
+        "fr": "Certains éléments ne bougent plus une fois utilisés. La plante ne peut pas les reprendre aux vieilles feuilles pour nourrir les nouvelles."
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell : les éléments peu mobiles, comme le bore, le soufre, le calcium, le cuivre et le fer, ne se déplacent plus une fois utilisés, et leurs signes tendent à paraître sur les jeunes feuilles. La même page cite le magnésium dans les deux listes : voir « Jaunissement entre les nervures ». Quand le manque est léger, il est difficile à voir, et des manques différents peuvent se ressembler."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pistes",
+      "icon": "search",
+      "title": {
+        "fr": "Plusieurs pistes, pas une"
+      },
+      "text": {
+        "fr": "L'allure du jaune oriente vers une piste. Elle ne la prouve pas."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Jaune pâle et régulier, sans nervures plus vertes : le soufre est une piste"
+          },
+          {
+            "fr": "Jaune entre les nervures, ces petits traits restés verts : le fer ou le manganèse"
+          },
+          {
+            "fr": "Jaune en plaques ou marbré de vert clair, feuilles tordues : un virus est possible"
+          },
+          {
+            "fr": "Après un produit contre les herbes : il peut copier un manque de fer"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Montana State : un jaune uniforme ou vert clair oriente vers l'azote et peut-être le soufre, le soufre paraissant d'abord en haut. Un jaune non uniforme, en rayures ou en taches, est plus typique d'une maladie ou d'un autre élément. Cornell : le jaune étendu des jeunes feuilles est cité pour le cuivre, le nickel et le soufre, le jaune entre les nervures pour le manganèse et le nickel. UC IPM : le jaune entre les nervures vient d'un manque de fer ou de manganèse, et certains herbicides appliqués avant la levée ressemblent à un manque de fer. Minnesota : un virus donne des feuilles tachetées de jaune et de vert clair. Ces pistes viennent de cultures en général, sans ordre de fréquence. Pour le fer et le manganèse : voir « Jaunissement entre les nervures »."
+        },
+        "sources": [
+          {
+            "label": "Montana State University Extension, Plant nutrient deficiency symptoms",
+            "url": "https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Iron deficiency",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/iron-deficiency/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Nutrient deficiencies (plantes de paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/nutrient-deficiencies/",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Minnesota, Pepper: discolored leaves (outil de diagnostic)",
+            "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/leavesdiscolored.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "racines-et-froid",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Les racines et le froid"
+      },
+      "text": {
+        "fr": "Un terreau froid ou détrempé, ou des racines abîmées, peuvent faire jaunir le haut. Même si l'élément est présent dans le terreau."
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM, fer : le manque est plus courant en sol froid, riche en calcium, mal drainé ou gorgé d'eau, ou quand les racines sont abîmées. UC IPM, carences en général : sauf pour l'azote, la plupart des signes ne viennent pas d'un manque dans le sol mais de racines abîmées, d'un mauvais drainage ou d'un pH haut. Montana State : le froid ralentit la prise du fer et du phosphore, et les signes passent quand le sol se réchauffe : ajouter des éléments serait alors du gaspillage. Minnesota : un froid ou un gel peut décolorer toute la plante ou ses jeunes pousses et les rendre molles. Maryland : chlorose du fer surtout quand le pH du sol dépasse 7,0, valeur de sol de jardin, pas de pot : voir « Comprendre le pH »."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Iron deficiency",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/iron-deficiency/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Nutrient deficiencies (plantes de paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/nutrient-deficiencies/",
+            "grade": "B"
+          },
+          {
+            "label": "Montana State University Extension, Plant nutrient deficiency symptoms",
+            "url": "https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Minnesota, Pepper: discolored leaves (outil de diagnostic)",
+            "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/leavesdiscolored.html",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Nutrient deficiency in vegetable plants",
+            "url": "https://extension.umd.edu/resource/nutrient-deficiency-vegetable-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "virus",
+      "icon": "eye",
+      "title": {
+        "fr": "Marbré ou déformé ?"
+      },
+      "text": {
+        "fr": "Du jaune en plaques, avec des feuilles tordues ou un plant resté petit, peut venir d'un virus. Ce n'est pas sûr."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Garde le plant à part et touche-le en dernier, mains lavées ensuite."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne le jette pas avant d'avoir une confirmation."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Minnesota : un virus (mosaïque du concombre, virus Y de la pomme de terre, maladie bronzée de la tomate, et d'autres) laisse des feuilles tachetées de jaune et de vert clair, parfois longues et minces ou enroulées, et un plant resté petit alors que ses voisins vont bien. Montana State : un jaune en plaques, rayures ou taches vient plutôt d'une maladie ou d'un autre élément qu'un manque simple. Aucune source lue ne permet de trancher à l'œil : un test de laboratoire est nécessaire, voir « Virus (TMV, TSWV) » et « Feuilles tordues ». Garder le plant à part et ne pas le jeter avant confirmation sont des prudences de la page."
+        },
+        "sources": [
+          {
+            "label": "Université du Minnesota, Pepper: discolored leaves (outil de diagnostic)",
+            "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/leavesdiscolored.html",
+            "grade": "B"
+          },
+          {
+            "label": "Montana State University Extension, Plant nutrient deficiency symptoms",
+            "url": "https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verifie",
+      "icon": "ruler",
+      "title": {
+        "fr": "Vérifie dans cet ordre"
+      },
+      "text": {
+        "fr": "Contrôle ces points un par un avant tout ajout. Le plus simple vient en premier."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Soupèse le pot : lourd et mouillé, ou léger et sec ?"
+          },
+          {
+            "fr": "Mesure le pH, l'acidité de l'eau qui sort du terreau."
+          },
+          {
+            "fr": "Regarde les racines avec un adulte : voir « Carence ou problème racinaire ? »."
+          },
+          {
+            "fr": "Regarde le dessous des jeunes feuilles avec une loupe, pour exclure de petites bêtes."
+          },
+          {
+            "fr": "Pense au froid des derniers jours et à tout produit passé sur le plant."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L'ordre suit la facilité de contrôle, non une fréquence. Maryland : soulever le pot juge l'eau, un terreau sec est plus léger. UC IPM : racines abîmées, mauvais drainage et pH haut donnent des signes de carence, et un engrais ne répare pas une feuille abîmée par une autre cause. UC IPM, fer : l'analyse des tissus peut être peu fiable, et la page conseille de juger sur les symptômes, la culture et le sol. UC IPM, acariens : des feuilles très atteintes peuvent jaunir et tomber, les dégâts apparaissant parfois avant les bêtes. Montana State : stress d'eau, maladie, insectes et herbicide imitent une carence. Regarder les racines est une prudence de la page : voir « Carence ou problème racinaire ? »."
+        },
+        "sources": [
+          {
+            "label": "Université du Maryland, Houseplant dieback (excès d'eau)",
+            "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Nutrient deficiencies (plantes de paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/nutrient-deficiencies/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Iron deficiency",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/iron-deficiency/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Spider mites",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/spider-mites/",
+            "grade": "B"
+          },
+          {
+            "label": "Montana State University Extension, Plant nutrient deficiency symptoms",
+            "url": "https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-de-produit",
+      "icon": "shield",
+      "title": {
+        "fr": "Ce que tu ne fais pas"
+      },
+      "text": {
+        "fr": "Un jaune en haut ne justifie pas un produit tout de suite. Si une mesure sort de la plage, un adulte décide."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Change une seule chose à la fois, puis regarde les nouvelles feuilles."
+          },
+          {
+            "fr": "Prends une photo avant et après pour comparer."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N'ajoute pas de fer, de soufre ou d'engrais avant d'avoir mesuré, ni sans adulte."
+          },
+          {
+            "fr": "Ne jette pas le plant sans confirmation."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : le fer chélaté, par exemple en pulvérisation sur les feuilles, ne remplace pas l'amélioration du sol et des conditions de culture. Un engrais n'améliore pas une feuille abîmée par une autre cause et peut détourner de la vraie cause. Aucune dose n'est donnée : aucune source lue n'en donne pour un piment en pot. Les produits de pH sont des acides ou des bases forts : voir « Carence ou problème de pH ? ». Changer une chose à la fois, comparer par photo et ne pas jeter sans confirmation sont des prudences de la page."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Iron deficiency",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/iron-deficiency/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Nutrient deficiencies (plantes de paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/nutrient-deficiencies/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "doute",
+      "icon": "person",
+      "title": {
+        "fr": "Un doute ? Demande un avis"
+      },
+      "text": {
+        "fr": "Prends des photos du plant entier et de ses feuilles, dessus et dessous. Montre-les à un adulte, puis à un service de conseil de jardinage."
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State : certains problèmes demandent un laboratoire, qui peut recevoir des photos de plantes malades et saines. Sa clinique ne sert que les habitants de son État : cherche le service d'extension agricole ou le laboratoire de diagnostic de ton pays. Ne jette pas le plant sans confirmation : prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Your plants look sick, now what?",
+            "url": "https://extension.psu.edu/your-plants-look-sick-now-what",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
