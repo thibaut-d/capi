@@ -1,0 +1,311 @@
+{
+  "domain": "24-maladies-ravageurs-lutte",
+  "level": 3,
+  "scope": "universel",
+  "status": "published",
+  "body": [],
+  "id": "fusariose-et-verticilliose",
+  "title": {
+    "fr": "Fusariose et verticilliose"
+  },
+  "summary": {
+    "fr": "Tu sauras reconnaître ces deux flétrissements du sol, ce que l'œil ne tranche pas et comment protéger tes plants."
+  },
+  "brief": {
+    "fr": "Page du plan § 2.24, niveau 3 (expert). Verticillium dahliae : UC IPM (piment, B), NMSU H-250 (piment fort, B). Fusarium : seule la fiche du Minnesota a été lue (B), centrée sur la tomate et Fusarium oxysporum f. sp. lycopersici ; elle dit que l'aubergine et le piment sont sensibles. Aucune fiche lue ne traite Fusarium sur piment en détail (UF IFAS 404, Kentucky PDF illisible, OMAFRA 403) : dit dans les détails. Désaccord montré : température favorable (UC IPM frais, NMSU 29-35 °C de sol), durée de rotation (2, 3, 3-4, 3-5 ans). Pas de produit : fumigation citée seulement comme non adaptée. Pas de photo libre lue sur piment : picto et entrée dans tmp/todo-images-betes3.md."
+  },
+  "related": [
+    "pourriture-racinaire",
+    "pourriture-du-collet-phytophthora",
+    "racines-brunes",
+    "feuilles-molles-qui-tombent",
+    "tige-noire-ou-molle",
+    "reconnaitre-une-maladie",
+    "maladies-bacteriennes",
+    "hygiene-du-materiel",
+    "prevenir-plutot-que-guerir",
+    "mettre-un-nouveau-plant-en-quarantaine",
+    "lire-les-codes-de-resistance-d-un-sachet-hr-ir-tm-tswv-xcv",
+    "carence-ou-exces-d-eau"
+  ],
+  "tags": [
+    "fusariose",
+    "verticilliose",
+    "Verticillium dahliae",
+    "Fusarium oxysporum",
+    "flétrissement",
+    "vaisseaux"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "plant",
+      "title": {
+        "fr": "Des feuilles qui jaunissent et pendent"
+      },
+      "text": {
+        "fr": "Les feuilles jaunissent et pendent, sur quelques branches ou sur tout le plant. Deux champignons du sol, Verticillium et Fusarium, en sont une cause possible."
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM (Verticillium, piment) : feuilles jaunes et pendantes sur quelques branches ou sur le plant entier, bords qui s'enroulent, feuillage qui finit brun et sec ; un plant atteint tôt peut rester très petit, aux feuilles jaune-vert. NMSU : d'abord un plant rabougri et le bas du feuillage un peu jaune, puis jaunissement fort et chute des feuilles ; le plant peut se remettre la nuit pendant quelques jours avant le flétrissement définitif. Minnesota (Fusarium, surtout tomate) : jaunissement parfois d'un seul côté du plant, plant qui flétrit aux heures chaudes et se remet la nuit au début. Beaucoup d'autres causes donnent ces signes : voir « Feuilles molles qui tombent » et « Carence ou excès d'eau ». Aucune de ces fiches ne décrit un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Peppers : Verticillium wilt",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/verticillium-wilt/",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU Chile Pepper Institute, H-250 Verticillium wilt of chile peppers",
+            "url": "https://pubs.nmsu.edu/_h/H250/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Fusarium wilt (tomate, aubergine, piment)",
+            "url": "https://extension.umn.edu/disease-management/fusarium-wilt",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dans-les-tuyaux",
+      "icon": "science",
+      "title": {
+        "fr": "Un champignon dans la sève"
+      },
+      "text": {
+        "fr": "Ces champignons vivent dans les petits tuyaux qui portent l'eau, appelés vaisseaux. Le plant reçoit moins d'eau et flétrit."
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : Verticillium dahliae est un champignon du sol qui colonise les tissus vasculaires de la plante. NMSU : le flétrissement vient d'un stress en eau, avec des vaisseaux plus ou moins décolorés. Minnesota : le Fusarium remonte dans le plant par le système vasculaire et entre le plus souvent par des blessures de racines, dues au travail du sol ou aux nématodes ; une fois le plant infecté, il ne contamine en général pas un autre plant la même saison. Les fiches ne disent pas que les vaisseaux sont « bouchés » : elles parlent d'un manque d'eau."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Peppers : Verticillium wilt",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/verticillium-wilt/",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU Chile Pepper Institute, H-250 Verticillium wilt of chile peppers",
+            "url": "https://pubs.nmsu.edu/_h/H250/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Fusarium wilt (tomate, aubergine, piment)",
+            "url": "https://extension.umn.edu/disease-management/fusarium-wilt",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regarde-la-coupe",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Regarde dedans"
+      },
+      "text": {
+        "fr": "Un adulte, avec un outil propre, coupe en long le bas de la tige d'un plant déjà très atteint. L'intérieur est brun, alors que l'extérieur des racines reste sain."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Intérieur du bas de la tige brun : une maladie des vaisseaux est possible"
+          },
+          {
+            "fr": "Racines brunes et molles dès l'extérieur : plutôt une pourriture, voir « Pourriture racinaire »"
+          },
+          {
+            "fr": "Tache sombre et mouillée au collet : voir « Pourriture du collet (Phytophthora) »"
+          },
+          {
+            "fr": "Terreau très sec ou détrempé : voir « Carence ou excès d'eau »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM (piment) : en coupant en long les racines et le bas de la tige d'un plant flétri, on voit un brunissement des vaisseaux ; la pourriture à Phytophthora brunit et pourrit l'écorce des racines, alors que les racines touchées par Verticillium n'ont ni décoloration ni pourriture à l'extérieur. Minnesota (tomate) : en retirant la peau du bas de la tige, on voit des vaisseaux rouge foncé à bruns. Faire couper par un adulte est une prudence de la page. Aucune source lue ne dit que ce test suffit à trancher : il oriente, et un laboratoire confirme. Plant déjà très atteint, car couper abîme la tige."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Peppers : Verticillium wilt",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/verticillium-wilt/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Fusarium wilt (tomate, aubergine, piment)",
+            "url": "https://extension.umn.edu/disease-management/fusarium-wilt",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lequel",
+      "icon": "search",
+      "title": {
+        "fr": "Verticillium ou Fusarium ?"
+      },
+      "text": {
+        "fr": "À l'œil, on ne peut pas les séparer sûrement. Un laboratoire d'analyse des plantes ou un service de conseil agricole peut dire lequel c'est."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Tous deux : feuilles jaunes, flétrissement, vaisseaux bruns"
+          },
+          {
+            "fr": "Verticillium : souvent décrit par temps frais, mais les avis diffèrent"
+          },
+          {
+            "fr": "Fusarium : décrit par temps chaud, plus grave en sol acide"
+          },
+          {
+            "fr": "Un adulte envoie des photos, ou un échantillon, pour savoir"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Minnesota : la maladie à Fusarium se confond facilement avec la verticilliose, et un échantillon à la clinique de diagnostic la confirme. Températures : UC IPM écrit que l'air et le sol frais favorisent la verticilliose ; NMSU écrit que les souches du piment fort sont favorisées par un sol à 29-35 °C (85-95 °F), avec un optimum de 25 °C (77 °F) pour V. dahliae ; la page ne choisit pas. Minnesota : Fusarium prospère par temps chaud (sol optimal à 28 °C, 82 °F) et plus fort en sol acide. Le Minnesota décrit surtout Fusarium oxysporum f. sp. lycopersici sur tomate, et dit que l'aubergine et le piment sont sensibles ; aucune fiche lue ne décrit en détail Fusarium sur piment, ni sa forme propre au piment. Aucune source lue ne dit où un particulier peut faire tester un plant : un adulte cherche près de chez lui un laboratoire d'analyse des plantes ou le service de conseil agricole de son pays."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Peppers : Verticillium wilt",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/verticillium-wilt/",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU Chile Pepper Institute, H-250 Verticillium wilt of chile peppers",
+            "url": "https://pubs.nmsu.edu/_h/H250/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Fusarium wilt (tomate, aubergine, piment)",
+            "url": "https://extension.umn.edu/disease-management/fusarium-wilt",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-de-soin",
+      "icon": "shield",
+      "title": {
+        "fr": "Peut-on guérir le plant ?"
+      },
+      "text": {
+        "fr": "On ne connaît pas de soin une fois la maladie installée. Un adulte attend une confirmation avant de jeter le plant."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Éloigne le plant, touche-le en dernier, lave-toi les mains, et nettoie pot et outils avec un adulte"
+          },
+          {
+            "fr": "Un adulte demande une confirmation à un laboratoire ou à un service de conseil agricole"
+          },
+          {
+            "fr": "Si le plant meurt et que c'est confirmé : sac fermé avec son terreau, puis poubelle"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne mets aucun produit sans l'avis d'un adulte"
+          },
+          {
+            "fr": "Pas de compost, et pas de réemploi de ce terreau"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : il n'existe pas de moyen de lutte efficace une fois la maladie installée dans un champ, d'où l'accent sur la prévention. NMSU : même constat. Minnesota (Fusarium) : aucun produit chimique ne convient, et il faut retirer entièrement les plants atteints ; la fiche propose de les brûler ou de les enterrer là où l'on ne cultivera pas de solanacées, ce que la page remplace par la règle commune : sac fermé, puis poubelle, jamais au compost. UC IPM et NMSU citent la fumigation du sol et la solarisation pour les champs : ce sont des méthodes de culture commerciale, pas un geste pour un pot, et aucun produit ni aucune dose n'est repris ici. Les gestes d'isolement, de gants et de lavage des mains sont des prudences de la page, reprises de « Reconnaître une maladie »."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Peppers : Verticillium wilt",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/verticillium-wilt/",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU Chile Pepper Institute, H-250 Verticillium wilt of chile peppers",
+            "url": "https://pubs.nmsu.edu/_h/H250/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Fusarium wilt (tomate, aubergine, piment)",
+            "url": "https://extension.umn.edu/disease-management/fusarium-wilt",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pour-les-prochains",
+      "icon": "plant",
+      "title": {
+        "fr": "Pour les prochains plants"
+      },
+      "text": {
+        "fr": "Prends un terreau neuf et un pot propre. Au jardin, change de place : ces champignons restent des années dans le sol."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Au jardin, pas de piment, de tomate, d'aubergine ni de pomme de terre au même endroit pendant plusieurs années"
+          },
+          {
+            "fr": "Nettoie bêche et outils avant d'aller sur une autre planche"
+          },
+          {
+            "fr": "Regarde sur le sachet si la variété a une résistance : voir « Lire les codes de résistance d'un sachet »"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne rapporte pas de terre d'un endroit où des plants ont flétri"
+          },
+          {
+            "fr": "N'achète pas un plant jauni ou flétri"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Survie : NMSU, les structures de repos de Verticillium meurent en général en 2 à 4 ans, mais de petites quantités causent encore des pertes, et le champignon peut en former sur des plantes non hôtes ; UC IPM, jusqu'à 14 ans dans des champs sans hôte ; Minnesota, le Fusarium survit de nombreuses années dans le sol et les débris. Rotation : UC IPM, au moins 2 ans avec brocoli, maïs, blé, orge, sorgho ou carthame, et en cas grave pas de piment pendant au moins 3 ans ; la fiche pour jardiniers dit 2 ans avec des plantes non hôtes comme le maïs, et d'éviter un sol qui a porté pommes de terre, tomates ou cucurbitacées ; NMSU, 3 à 4 ans hors piment ; Minnesota, 3 à 5 ans et plus pour Fusarium, avec un bon désherbage car des mauvaises herbes sont des hôtes. Les durées diffèrent : la page dit « plusieurs années ». Résistance : UC IPM, rare et difficile à repérer chez le piment ; NMSU, aucun cultivar commercial résistant au moment de la fiche ; Minnesota, nombreux cultivars résistants, mais pour la tomate. Matériel : UC IPM demande de nettoyer les engins avant d'entrer dans un autre champ ; Minnesota, plants sains achetés chez un fournisseur fiable et matériel nettoyé. Le pot au terreau neuf est une transposition prudente, non testée."
+        },
+        "sources": [
+          {
+            "label": "NMSU Chile Pepper Institute, H-250 Verticillium wilt of chile peppers",
+            "url": "https://pubs.nmsu.edu/_h/H250/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Peppers : Verticillium wilt",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/verticillium-wilt/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Verticillium wilt on peppers and eggplant (jardin)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/verticillium-wilt-on-peppers-and-eggplant/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Fusarium wilt (tomate, aubergine, piment)",
+            "url": "https://extension.umn.edu/disease-management/fusarium-wilt",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

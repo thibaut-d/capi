@@ -1,0 +1,343 @@
+{
+  "domain": "24-maladies-ravageurs-lutte",
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "body": [],
+  "id": "bacillus-thuringiensis",
+  "title": {
+    "fr": "Bacillus thuringiensis"
+  },
+  "summary": {
+    "fr": "Tu sauras ce qu'est le Bt, quelles bêtes il vise et pourquoi on le garde pour les petites chenilles."
+  },
+  "brief": {
+    "fr": "Page du plan § 2.24, niveau 2. Sources lues : NPIC (B), UC IPM base des matières actives, ssp. kurstaki (B, tableau de risques peu lisible), Ohioline ANR-68 (B, abeilles, monarque), UConn pyrale du piment (B, Nord-Est des États-Unis, culture commerciale), UC IPM Hornworms (B). Le Bti (moucherons) a sa fiche et la page Moucherons : renvoi. Aucune source lue ne porte sur un piment en pot ; aucune dose ; statut du produit selon le pays non vérifié (e-phy non lue) : « un adulte cherche la règle de ton pays ». Pas de photo : picto et entrée dans tmp/todo-images-betes3.md."
+  },
+  "related": [
+    "chenilles",
+    "sphinx-et-grosses-chenilles",
+    "vers-gris",
+    "bti",
+    "moucherons-du-terreau-sciarides",
+    "traiter-sans-nuire-aux-pollinisateurs",
+    "biodiversite-et-auxiliaires-au-jardin",
+    "savon-noir-et-savons-insecticides",
+    "huile-de-neem",
+    "rotation-des-traitements",
+    "prevenir-plutot-que-guerir",
+    "produits-de-culture-et-securite",
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "petites-betes-sous-les-feuilles"
+  ],
+  "tags": [
+    "bacillus thuringiensis",
+    "Bt",
+    "kurstaki",
+    "chenilles",
+    "lutte biologique"
+  ],
+  "screens": [
+    {
+      "id": "c-est-quoi",
+      "icon": "leaf",
+      "title": {
+        "fr": "Une bactérie contre les chenilles"
+      },
+      "text": {
+        "fr": "Le Bt, ou Bacillus thuringiensis, est une bactérie du sol. Une de ses formes sert contre les chenilles qui mangent les feuilles."
+      },
+      "details": {
+        "text": {
+          "fr": "NPIC : Bacillus thuringiensis est une bactérie du sol ; ses spores et les toxines qu'elles libèrent servent de biopesticide, homologué aux États-Unis depuis 1961, dans plus de 130 produits. UC IPM : la sous-espèce kurstaki est un insecticide « sélectif » et biologique, un poison d'intestin pour les chenilles de papillons et de mites. Aucune des deux fiches ne décrit un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "NPIC (Oregon State University), Bacillus thuringiensis general fact sheet",
+            "url": "https://npic.orst.edu/factsheets/btgen.html",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, base des matières actives : Bacillus thuringiensis ssp. kurstaki",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=95",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "il-faut-le-manger",
+      "icon": "science",
+      "title": {
+        "fr": "Il faut qu'il soit mangé"
+      },
+      "text": {
+        "fr": "La chenille doit manger la feuille traitée. Elle meurt en un à cinq jours, et les petites chenilles sont les plus touchées."
+      },
+      "details": {
+        "text": {
+          "fr": "NPIC : les larves qui mangent les spores ont l'intestin abîmé ; l'intestin doit avoir un pH de 9,0 à 10,5 pour activer la toxine ; la mort survient en 1 à 5 jours, et les jeunes larves sont les plus touchées. L'estomac humain détruit les toxines, et les mammifères n'ont pas ce qu'il faut pour les activer. UC IPM : les chenilles meurent d'infection et de faim après avoir mangé les spores. UC IPM (hornworms) : le Bt agit sur les petites larves. Ce qui n'est pas mangé n'est pas touché : une chenille cachée qui ne mange pas la feuille traitée y échappe."
+        },
+        "sources": [
+          {
+            "label": "NPIC (Oregon State University), Bacillus thuringiensis general fact sheet",
+            "url": "https://npic.orst.edu/factsheets/btgen.html",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, base des matières actives : Bacillus thuringiensis ssp. kurstaki",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=95",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Hornworms",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/hornworms/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "une-forme-par-bete",
+      "icon": "label",
+      "title": {
+        "fr": "Une forme pour chaque bête"
+      },
+      "text": {
+        "fr": "Il existe plusieurs formes de Bt, et chacune vise un groupe de bêtes. Une forme pour moucherons ne marche pas sur des chenilles."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Formes kurstaki et aizawai : chenilles de papillons et de mites"
+          },
+          {
+            "fr": "Forme israelensis, le Bti : larves de moucherons, voir « Moucherons du terreau »"
+          },
+          {
+            "fr": "D'autres formes visent des larves de scarabées"
+          },
+          {
+            "fr": "L'étiquette dit quelle forme et quelles bêtes"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NPIC : israelensis vise les moustiques, mouches et moucherons immatures ; aizawai et kurstaki les chenilles de mites et papillons ; tenebrionis, japonensis et san diego des larves de coléoptères ; certaines souches toxiques pour des nématodes. Les pages Chenilles et Moucherons citent aussi cette séparation. Un produit au Bt ne vise donc pas les pucerons, les aleurodes ni les acariens : aucune des fiches lues ne le donne comme actif sur eux. Le nom sur l'emballage prime : un adulte lit l'étiquette."
+        },
+        "sources": [
+          {
+            "label": "NPIC (Oregon State University), Bacillus thuringiensis general fact sheet",
+            "url": "https://npic.orst.edu/factsheets/btgen.html",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, base des matières actives : Bacillus thuringiensis ssp. kurstaki",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=95",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "limites",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Les limites"
+      },
+      "text": {
+        "fr": "Le soleil le détruit vite, donc il faut parfois recommencer. Il ne touche que les chenilles, surtout les petites."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte lit l'étiquette : plantes, bêtes visées, délai avant récolte"
+          },
+          {
+            "fr": "Regarde d'abord quelle chenille mange le plant : voir « Chenilles »"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne l'utilise pas pour des pucerons, des aleurodes ni des acariens"
+          },
+          {
+            "fr": "N'attends pas : sur de grosses chenilles il agit moins bien"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NPIC : en une heure de soleil, plus de 80 % des spores ne peuvent plus se développer ; sur les feuilles, la demi-vie typique est de 1 à 4 jours. UConn (pyrale du piment, culture commerciale du Nord-Est des États-Unis) : certaines formules protègent contre les UV ; un Bt toutes les 3 ou 4 jours peut donner un contrôle acceptable ; les piments peuvent être récoltés 4 heures après ; la fiche le présente comme cher et comme une option dans quelques cas. UC IPM (hornworms) : efficace sur les petites larves, avec ramassage à la main pour les grosses. Ces durées viennent de cultures commerciales, pas d'un pot ; l'étiquette fait règle."
+        },
+        "sources": [
+          {
+            "label": "NPIC (Oregon State University), Bacillus thuringiensis general fact sheet",
+            "url": "https://npic.orst.edu/factsheets/btgen.html",
+            "grade": "B"
+          },
+          {
+            "label": "UConn IPM, Pepper IPM : European corn borer",
+            "url": "https://ipm.cahnr.uconn.edu/pepper-ipm-european-corn-borer",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Hornworms",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/hornworms/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quand-y-penser",
+      "icon": "search",
+      "title": {
+        "fr": "Quand y penser ?"
+      },
+      "text": {
+        "fr": "Ramasse d'abord les grosses chenilles à la main, avec des gants. Un adulte pense au Bt si de petites chenilles mangent plus vite que tu ne les retires."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Reconnais la chenille : voir « Chenilles » et « Sphinx et grosses chenilles »"
+          },
+          {
+            "fr": "Un doute : un adulte demande à un service de conseil agricole"
+          },
+          {
+            "fr": "Sache si le produit est permis dans ton pays : un adulte cherche la règle"
+          },
+          {
+            "fr": "Un produit mal choisi tue aussi les alliés : voir « Rotation des traitements »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "La page Chenilles du guide cite Minnesota (pas de produit en général nécessaire, mieux vaut traiter de petites chenilles avant une forte défoliation) et recommande de retirer d'abord à la main. UC IPM (hornworms) : ramasser à la main ou couper les grosses larves ; le Bt et le spinosad conviennent aux petites. UConn : le Bt est une option notamment en culture bio ou quand il reste peu de temps avant la récolte. Aucune source lue ne dit à partir de combien de chenilles traiter un piment en pot, ni si le Bt est autorisé chez toi : les produits autorisés changent selon le pays."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Hornworms",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/hornworms/",
+            "grade": "B"
+          },
+          {
+            "label": "UConn IPM, Pepper IPM : European corn borer",
+            "url": "https://ipm.cahnr.uconn.edu/pepper-ipm-european-corn-borer",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "abeilles-et-papillons",
+      "icon": "flower",
+      "title": {
+        "fr": "Abeilles et papillons"
+      },
+      "text": {
+        "fr": "Le Bt est peu risqué pour les abeilles. Il est très toxique pour les chenilles de papillons utiles, comme le monarque."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte traite d'une heure après le coucher du soleil à deux heures avant le lever."
+          },
+          {
+            "fr": "Un adulte vise seulement les feuilles touchées, loin des fleurs ouvertes"
+          },
+          {
+            "fr": "Voir « Traiter sans nuire aux pollinisateurs »"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Pas de brouillard qui dérive vers des plantes à papillons"
+          },
+          {
+            "fr": "Pas avant la pluie, ni près de l'eau"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Ohioline (ANR-68) : le Bt est rangé parmi les produits à faible toxicité pour les abeilles, avec peu de précautions ; il est « très toxique pour les chenilles de monarque » et ne doit ni être pulvérisé ni dériver vers l'asclépiade ou d'autres plantes à papillons ; pas avant la pluie, pas directement dans l'eau ; gouttes grosses et buse basse pour limiter la dérive. NPIC : forme pure aizawai pratiquement non toxique pour l'abeille (DL50 à 72 h supérieure à 100 µg par abeille), mais certains produits ont eu des effets sur les abeilles, peut-être dus à d'autres ingrédients ; presque pas de toxicité pour chrysopes, guêpes parasites et coccinelles non visées ; quelques larves aquatiques (éphémères, trichoptères) touchées dans certaines études. UC IPM : catégorie « aucune précaution pour l'abeille au-delà de l'étiquette ». L'heure est la règle commune du guide, gardée par prudence même pour un produit peu risqué pour les abeilles : aucune fiche lue ne donne une heure propre au Bt."
+        },
+        "sources": [
+          {
+            "label": "Ohioline (Ohio State University), Protecting bees from pesticides (ANR-68)",
+            "url": "https://ohioline.osu.edu/factsheet/anr-68",
+            "grade": "B"
+          },
+          {
+            "label": "NPIC (Oregon State University), Bacillus thuringiensis general fact sheet",
+            "url": "https://npic.orst.edu/factsheets/btgen.html",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, base des matières actives : Bacillus thuringiensis ssp. kurstaki",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=95",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "protege-toi",
+      "icon": "glove",
+      "title": {
+        "fr": "Protège-toi"
+      },
+      "text": {
+        "fr": "Un adulte applique le produit, avec des gants, sans respirer le brouillard. Aucun produit pour l'enfant : il reste hors de portée des enfants et des animaux."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Œil : « Rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil. » Voir « Que faire en cas de contact avec les yeux »"
+          },
+          {
+            "fr": "Avalé ou respiré : un adulte appelle le centre antipoison et garde l'emballage"
+          },
+          {
+            "fr": "Lave-toi les mains avant de manger ou de boire"
+          },
+          {
+            "fr": "Garde le produit dans son emballage d'origine"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NPIC : très peu toxique pour les personnes et les mammifères si respiré, peu toxique avalé ; certains produits ont irrité l'œil et la peau, peut-être à cause d'autres ingrédients ; on s'expose en respirant le brouillard ou la poudre, surtout par vent, ou en ne se lavant pas les mains avant de manger ; la fiche ne décrit aucun premier secours précis : il faut suivre ceux de l'étiquette et appeler un centre antipoison. UC IPM : lire l'étiquette pour l'équipement de protection, que beaucoup d'étiquettes grand public omettent ; porter par prudence gants, manches longues et lunettes. Le délai avant récolte de 4 heures de UConn vient d'un produit commercial : lis le délai de ton étiquette avant de manger les piments."
+        },
+        "sources": [
+          {
+            "label": "NPIC (Oregon State University), Bacillus thuringiensis general fact sheet",
+            "url": "https://npic.orst.edu/factsheets/btgen.html",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, base des matières actives : Bacillus thuringiensis ssp. kurstaki",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=95",
+            "grade": "B"
+          },
+          {
+            "label": "UConn IPM, Pepper IPM : European corn borer",
+            "url": "https://ipm.cahnr.uconn.edu/pepper-ipm-european-corn-borer",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

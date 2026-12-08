@@ -1,0 +1,288 @@
+{
+  "domain": "24-maladies-ravageurs-lutte",
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "body": [],
+  "id": "pourriture-racinaire",
+  "title": {
+    "fr": "Pourriture racinaire"
+  },
+  "summary": {
+    "fr": "Tu sauras reconnaître des racines qui pourrissent, comprendre le rôle de l'eau qui reste et protéger tes prochains plants."
+  },
+  "brief": {
+    "fr": "Page du plan § 2.24, niveau 1. Page maladie : le microbe (Pythium surtout), l'eau, ce qu'on ne peut pas faire. Les pages Racines brunes (symptôme) et Racines asphyxiées (manque d'air) restent la référence : celle-ci ne les répète pas, elle renvoie. Sources : Cornell, Utah State, UC IPM (B, champs et serres, aucune sur piment en pot), Saptiningsih 2023 (B, résumé seul lu ; DOI 10.4081/nhs.2023.641, aucun retrait dans Crossref). Ou 2011 (Photosynthetica) : PDF illisible, non citée. Produits seulement dans les détails, sans dose. Pas de photo libre : picto et entrée dans tmp/todo-images-betes3.md."
+  },
+  "related": [
+    "racines-brunes",
+    "racines-asphyxiees",
+    "reconnaitre-des-racines-saines",
+    "les-racines-ont-besoin-d-oxygene",
+    "drainage-et-eau-stagnante",
+    "terreau-qui-reste-mouille",
+    "pourriture-du-collet-phytophthora",
+    "fonte-des-semis",
+    "tige-noire-ou-molle",
+    "carence-ou-probleme-racinaire",
+    "feuilles-molles-qui-tombent",
+    "hygiene-du-materiel",
+    "mettre-un-nouveau-plant-en-quarantaine",
+    "reconnaitre-une-maladie",
+    "prevenir-plutot-que-guerir",
+    "le-test-du-doigt"
+  ],
+  "tags": [
+    "pourriture racinaire",
+    "pythium",
+    "racines",
+    "eau stagnante",
+    "flétrissement"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "plant",
+      "title": {
+        "fr": "Le mal est sous la terre"
+      },
+      "text": {
+        "fr": "Le plant flétrit, jaunit ou ne pousse plus. Ses racines sont peut-être en train de pourrir."
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State : avec la pourriture des racines, les plants sont rabougris et flétris ; les racines pourrissent et perdent leur couche extérieure, il ne reste que le cœur. Dans la forme du collet, le microbe entoure la tige. Dans les deux cas le plant flétrit et meurt vite. Cornell : les jeunes plants sont plus sensibles à cause de leur tige tendre, et le haut du plant sèche et brunit. Ces fiches décrivent des champs et des serres, pas un piment en pot. Aucune ne dit en combien de temps un plant de pot meurt."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Pythium root and crown rot",
+            "url": "https://extension.usu.edu/planthealth/ipm/notes_ag/veg-pythium-root-crown-rot",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell LIHREC (Meg McGrath), Pythium crown and root rot of pepper",
+            "url": "https://blogs.cornell.edu/livegpath/gallery/peppers/pythium-crown-and-root-rot-of-pepper/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regarde-les-racines",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Regarde les racines"
+      },
+      "text": {
+        "fr": "Sors le plant avec douceur, par le bloc de terreau, puis remets-le vite en pot. Lave-toi les mains."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Racines fermes, claires, avec beaucoup de fines racines : saines, voir « Reconnaître des racines saines »"
+          },
+          {
+            "fr": "Racines brunes et molles, dont la peau glisse en laissant un cœur blanc : pourriture possible"
+          },
+          {
+            "fr": "Bas de la tige brun et ratatiné : le collet est atteint, voir « Pourriture du collet (Phytophthora) »"
+          },
+          {
+            "fr": "Racines brunes mais fermes : on ne peut pas trancher, voir « Racines brunes »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell (Pythium sur piment) : tissu brun, parfois ratatiné, à la base du plant sur environ 2,5 cm (presque 1 pouce), tissu interne brun aussi ; l'extérieur des racines se détache et laisse un cœur blanc. Utah State : chercher des racines brunes et molles dont la gaine glisse facilement. UC IPM : un examen attentif des racines et des tiges est nécessaire pour confirmer la cause. La peau qui glisse est le repère de ces fiches : aucune ne dit si elle suffit à séparer Pythium d'autres pourritures. Sortir le plant par le bloc de terreau, le remettre vite en pot et se laver les mains sont des prudences de la page, reprises de « Racines asphyxiées »."
+        },
+        "sources": [
+          {
+            "label": "Cornell LIHREC (Meg McGrath), Pythium crown and root rot of pepper",
+            "url": "https://blogs.cornell.edu/livegpath/gallery/peppers/pythium-crown-and-root-rot-of-pepper/",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Pythium root and crown rot",
+            "url": "https://extension.usu.edu/planthealth/ipm/notes_ag/veg-pythium-root-crown-rot",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Peppers : root and crown rots and damping-off diseases",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/root-and-crown-rots-and-damping-off-diseases/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-eau-qui-reste",
+      "icon": "drop",
+      "title": {
+        "fr": "L'eau qui reste"
+      },
+      "text": {
+        "fr": "Ces microbes nagent dans l'eau qui reste autour des racines. Dans un champ, 5 à 6 heures de terre gorgée d'eau ont suffi à infecter."
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State : quand le sol est saturé, le microbe produit des zoospores, de petites cellules qui nagent jusqu'aux racines ; sans sol mouillé, la menace est faible. Cornell : l'humidité compte plus que la température, et une saturation de 5 à 6 heures peut suffire ; le risque monte dans un sol tassé ou qui draine lentement. UC IPM écrit la même durée pour Pythium. Températures citées par Utah State : Pythium ultimum infecte des sols à 20-25 °C (68-77 °F), P. dissotocum à 25-30 °C (77-86 °F), P. myriotylum préfère plus chaud ; Cornell et UC IPM décrivent surtout un problème de sol frais et mouillé au début de la saison. Les fiches ne donnent donc pas une seule température. Le microbe passe par des plants contaminés, de la terre ou de l'eau contaminée et du matériel ; ses spores de repos survivent dans les tissus morts. Ces chiffres viennent de champs, pas de pots."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Pythium root and crown rot",
+            "url": "https://extension.usu.edu/planthealth/ipm/notes_ag/veg-pythium-root-crown-rot",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell LIHREC (Meg McGrath), Pythium crown and root rot of pepper",
+            "url": "https://blogs.cornell.edu/livegpath/gallery/peppers/pythium-crown-and-root-rot-of-pepper/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Peppers : root and crown rots and damping-off diseases",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/root-and-crown-rots-and-damping-off-diseases/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "noyees-ou-pourries",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Noyées ou pourries ?"
+      },
+      "text": {
+        "fr": "Dans un essai sur piment, des plants noyés 1, 3 ou 10 jours ont survécu. Après 10 jours d'eau, la baisse était nette."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Pour un pot normal, aucune durée sûre n'est connue."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Saptiningsih et al. 2023 : Capsicum frutescens, noyé 1, 3 ou 10 jours au début de la phase de croissance. Plus la durée est longue, plus les racines sont abîmées et moins le plant grandit (pigments, nombre de feuilles, poids des racines et des tiges). Les plants ont survécu en fermant leurs stomates et en formant des lenticelles gonflées et des racines adventives, des racines nées sur la tige, et ils ont évité le flétrissement définitif ; ceux qui ont récupéré ont fleuri et donné des fruits. Le seuil critique était de 10 jours : baisse drastique de la croissance et du rendement. Seul le résumé de l'article a été lu : le détail du montage (pot ou champ, température) n'est pas connu. Une autre étude, citée dans « Racines asphyxiées », donne 5 à 10 jours. Aucune source lue ne donne un repère à l'œil pour séparer des racines noyées de racines pourries : voir « Racines brunes »."
+        },
+        "sources": [
+          {
+            "label": "Saptiningsih et al. 2023, Tolerance of Capsicum frutescens to the duration of waterlogging (Natural History Sciences, résumé)",
+            "url": "https://sisn.pagepress.org/index.php/nhs/article/view/641",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "peut-on-sauver",
+      "icon": "shield",
+      "title": {
+        "fr": "Peut-on sauver le plant ?"
+      },
+      "text": {
+        "fr": "On ne connaît pas de soin simple pour des racines qui pourrissent. Un produit se choisit selon le microbe, que l'œil ne montre pas."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Vide la soucoupe, laisse le dessus du terreau sécher, isole le plant et lave-toi les mains après"
+          },
+          {
+            "fr": "Un adulte envoie des photos, ou le plant, à un laboratoire d'analyse des plantes ou à un service de conseil agricole"
+          },
+          {
+            "fr": "Si le plant meurt et qu'un adulte l'a confirmé : sac fermé avec son terreau, puis poubelle"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne jette pas un plant sans confirmation d'un adulte"
+          },
+          {
+            "fr": "Pas de produit sans l'avis d'un adulte, pas de compost, pas de réemploi de ce terreau"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune des fiches lues ne décrit un soin pour un plant dont les racines pourrissent : Cornell et Utah State disent seulement d'arracher les plants atteints, avec leurs racines, et de les jeter hors du champ, ce qui réduit la quantité de microbes. Les produits existent pour les cultures commerciales et se mettent avant les signes, selon le microbe : Cornell note qu'un produit n'agit pas sur Phytophthora capsici, donc qu'un bon diagnostic compte ; UC IPM parle de traitements au semis dans les champs à antécédents ; Utah State écrit qu'aucun fongicide n'est disponible pour le chanvre de plein champ. Aucun produit ni aucune dose n'est repris ici : les produits autorisés changent selon le pays, et un adulte lit l'étiquette et la réglementation. Isoler le plant, le toucher en dernier et le sac fermé puis la poubelle sont les règles communes des pages Maladies, pas des conseils de ces fiches ; vider la soucoupe et laisser sécher le dessus sont des prudences déduites de la gestion de l'eau (UC IPM, Utah State). Voir « Reconnaître une maladie »."
+        },
+        "sources": [
+          {
+            "label": "Cornell LIHREC (Meg McGrath), Pythium crown and root rot of pepper",
+            "url": "https://blogs.cornell.edu/livegpath/gallery/peppers/pythium-crown-and-root-rot-of-pepper/",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Pythium root and crown rot",
+            "url": "https://extension.usu.edu/planthealth/ipm/notes_ag/veg-pythium-root-crown-rot",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Peppers : root and crown rots and damping-off diseases",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/root-and-crown-rots-and-damping-off-diseases/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pour-les-prochains",
+      "icon": "pot",
+      "title": {
+        "fr": "Pour les prochains plants"
+      },
+      "text": {
+        "fr": "Un pot à trous, un terreau neuf qui draine et une soucoupe vidée gardent les racines moins mouillées. Arrose quand le terreau a séché."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Lave avec un adulte les pots et plateaux déjà servis : voir « Hygiène du matériel »"
+          },
+          {
+            "fr": "Regarde chaque plant neuf avant de le rentrer : voir « Mettre un nouveau plant en quarantaine »"
+          },
+          {
+            "fr": "Au jardin, plante dans un sol qui draine bien"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne remets pas du terreau d'un plant malade dans un autre pot"
+          },
+          {
+            "fr": "N'arrose pas un terreau encore mouillé"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State : irrigation au goutte-à-goutte ou meilleur drainage ; préparer le terreau sur une bâche pour éviter le sol nu ; en serre, pots et plateaux neufs, ou désinfectés à l'eau de Javel à 10-15 % pendant environ une heure puis bien rincés. Ce chiffre vient d'une fiche pour serres : « Hygiène du matériel » donne la règle du guide, avec ses limites. UC IPM : plants propres, bon travail du sol et gestion de l'eau, planches surélevées pour réduire le tassement, éviter de planter en sol froid, rotation de 2 ans sans plantes sensibles. Cornell : ne pas enfouir de grandes quantités de résidus frais juste avant la plantation ; les spores durent des années, donc la rotation seule est difficile. Les trous, la soucoupe vidée, le terreau neuf et l'arrosage quand le terreau a séché sont la transposition prudente de ces conseils au pot, non testée sur piment."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Pythium root and crown rot",
+            "url": "https://extension.usu.edu/planthealth/ipm/notes_ag/veg-pythium-root-crown-rot",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Peppers : root and crown rots and damping-off diseases",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/root-and-crown-rots-and-damping-off-diseases/",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell LIHREC (Meg McGrath), Pythium crown and root rot of pepper",
+            "url": "https://blogs.cornell.edu/livegpath/gallery/peppers/pythium-crown-and-root-rot-of-pepper/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

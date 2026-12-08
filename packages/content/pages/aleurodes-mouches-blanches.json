@@ -1,0 +1,361 @@
+{
+  "domain": "24-maladies-ravageurs-lutte",
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "body": [],
+  "id": "aleurodes-mouches-blanches",
+  "title": {
+    "fr": "Aleurodes (mouches blanches)"
+  },
+  "summary": {
+    "fr": "Tu sauras reconnaître les aleurodes, les chercher sous les feuilles et commencer par les gestes les plus doux."
+  },
+  "brief": {
+    "fr": "Page du plan § 2.24, niveau 1. Sources lues : UC IPM Whiteflies (B, jardins et paysages), Colorado State Greenhouse whitefly (B, serre, cite le piment parmi les plantes d'été). Aucune source lue ne porte sur un piment en pot ; aucune ne donne de seuil. Pièges, savon et neem ont leurs pages : renvois seulement. Heure de traitement commune. Plantes compagnes (œillet d'Inde, romarin) non reprises : articles non relus ici. Photos libres Wikimedia en réserve dans le sources.md ; non posées (licences non relues dans ce lot) : picto et entrée dans tmp/todo-images-betes3.md."
+  },
+  "related": [
+    "aleurode",
+    "petites-betes-sous-les-feuilles",
+    "feuilles-collantes",
+    "quel-ravageur-reconnaitre-en-un-coup-d-oeil",
+    "pucerons",
+    "cochenilles",
+    "pieges-jaunes-et-bleus",
+    "savon-noir-et-savons-insecticides",
+    "huile-de-neem",
+    "traiter-sans-nuire-aux-pollinisateurs",
+    "biodiversite-et-auxiliaires-au-jardin",
+    "auxiliaires-acariens-predateurs-et-parasitoides",
+    "mettre-un-nouveau-plant-en-quarantaine",
+    "prevenir-plutot-que-guerir",
+    "la-routine-que-regarder-chaque-jour-chaque-semaine",
+    "est-ce-vraiment-un-ravageur",
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "chrysope",
+    "coccinelle"
+  ],
+  "tags": [
+    "aleurodes",
+    "mouches blanches",
+    "miellat",
+    "ravageur",
+    "sous les feuilles"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "eye",
+      "title": {
+        "fr": "Un nuage blanc"
+      },
+      "text": {
+        "fr": "Quand tu touches le plant, de petits insectes blancs s'envolent. Ce sont des aleurodes, qu'on appelle aussi des mouches blanches."
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : les adultes sont de minuscules insectes au corps jaunâtre et à quatre ailes blanchâtres, couvertes d'une poudre cireuse blanche, d'où leur nom. Colorado State : environ 1/16 de pouce, soit 1,6 mm. Ce ne sont pas de vraies mouches : ce sont des insectes piqueurs de sève, de la famille des pucerons (UC IPM). Voir la fiche « Aleurode ». Les deux sources décrivent des jardins et des serres, pas un piment seul en intérieur."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Whiteflies",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/whiteflies/",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, Greenhouse whitefly",
+            "url": "https://extension.colostate.edu/resource/greenhouse-whitefly",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dessous",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Regarde sous les feuilles"
+      },
+      "text": {
+        "fr": "Retourne une feuille avec une loupe. Les petites bosses plates qui ne bougent pas sont les jeunes, et ce sont eux qui abîment le plus."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Adultes : blancs, minuscules, ils s'envolent"
+          },
+          {
+            "fr": "Œufs : très petits, ovales, sous la feuille"
+          },
+          {
+            "fr": "Jeunes : ovales, plats, immobiles, pâles ou presque transparents"
+          },
+          {
+            "fr": "Feuille collante ou poudre noire dessus : voir « Feuilles collantes »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : les œufs sont minuscules et oblongs, pondus sous les feuilles ; le premier stade de la larve, la larve mobile, est à peine visible à la loupe et bouge quelques heures avant de se fixer ; les stades suivants sont immobiles, ovales et aplatis, de jaune presque transparent ou blanc à noir bordé de blanc selon l'espèce. Les adultes seuls font rarement des dégâts notables, sauf s'ils portent un microbe ; les pertes viennent surtout de nombreuses larves. Colorado State : œufs crémeux qui foncent environ un jour après la ponte, larves translucides à jaune pâle qui peuvent ressembler à des cochenilles, avec parfois des filaments de cire ; on les cherche à la loupe sous les feuilles, et les adultes sont attirés par le jaune et le blanc."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Whiteflies",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/whiteflies/",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, Greenhouse whitefly",
+            "url": "https://extension.colostate.edu/resource/greenhouse-whitefly",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-degats",
+      "icon": "drop",
+      "title": {
+        "fr": "Ce qu'ils font au plant"
+      },
+      "text": {
+        "fr": "Ils sucent la sève et laissent un jus collant, le miellat. Les feuilles peuvent jaunir, sécher ou tomber."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Une poudre noire sur le collant est un champignon, la fumagine : cherche d'abord les insectes."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : les aleurodes se nourrissent de la sève du phloème ; une forte attaque jaunit, sèche ou fait tomber les feuilles. Le miellat rend les feuilles collantes et peut porter une moisissure noire, la fumagine ; il attire les fourmis, qui gênent les ennemis naturels. L'aleurode du tabac (Bemisia tabaci) peut déformer ou argenter les plants, et certaines espèces transmettent des virus aux légumes. Colorado State : forte attaque = croissance freinée, feuillage jaune, chute des feuilles ; la page ne dit pas que ces virus touchent le piment : aucune source lue ne le précise."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Whiteflies",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/whiteflies/",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, Greenhouse whitefly",
+            "url": "https://extension.colostate.edu/resource/greenhouse-whitefly",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "est-ce-bien-ca",
+      "icon": "search",
+      "title": {
+        "fr": "Est-ce bien des aleurodes ?"
+      },
+      "text": {
+        "fr": "Touche le plant et regarde ce qui s'envole. Si tu hésites, un adulte envoie une photo à un laboratoire, à un service de conseil agricole ou à un service d'identification."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Petits insectes blancs qui s'envolent : aleurodes"
+          },
+          {
+            "fr": "Corps mous en groupe, deux petits tuyaux à l'arrière : voir « Pucerons »"
+          },
+          {
+            "fr": "Bosses rondes ou ovales, collées, sans pattes visibles : voir « Cochenilles »"
+          },
+          {
+            "fr": "Points qui courent, fins fils : voir « Petites bêtes sous les feuilles »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le repère « petits insectes blancs qui s'envolent » vient des pages Petites bêtes sous les feuilles et Feuilles collantes ; UC IPM décrit les adultes blancs à quatre ailes. Les nymphes plates peuvent ressembler à des cochenilles (Colorado State). Une bête vue n'est pas toujours la coupable : voir « Est-ce vraiment un ravageur ? ». Aucune source lue ne donne un seuil à partir duquel traiter."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Whiteflies",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/whiteflies/",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, Greenhouse whitefly",
+            "url": "https://extension.colostate.edu/resource/greenhouse-whitefly",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gestes-doux",
+      "icon": "droplet",
+      "title": {
+        "fr": "D'abord les gestes sans produit"
+      },
+      "text": {
+        "fr": "Un jet d'eau décolle les adultes, et on retire les feuilles très touchées. Regarde tout plant neuf avant de le rentrer."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un jet d'eau fort sous les feuilles d'un plant solide, tôt dans la journée"
+          },
+          {
+            "fr": "Sur un jeune plant, essuie plutôt les feuilles"
+          },
+          {
+            "fr": "Retire et jette les feuilles très touchées, avec leurs jeunes"
+          },
+          {
+            "fr": "Isole un plant neuf une à deux semaines et regarde-le : voir « Mettre un nouveau plant en quarantaine »"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne secoue pas un plant infesté près des autres"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : un jet d'eau fort décolle les adultes ; retirer à la main les feuilles ou plants très touchés, surtout avec larves et pupes ; inspecter les plants neufs ; retirer les plantes annuelles infestées après la récolte ; en serre, retirer toutes les plantes hôtes pendant au moins 2 semaines en empêchant les entrées peut tout régler. Colorado State : isoler les plants neufs 1 à 2 semaines en les surveillant, enlever débris, plants morts et mauvaises herbes, et une période sans plantes hôtes de 2 à 3 semaines peut affamer une infestation. Le jet d'eau sur un jeune plant : consigne de la fiche « Aleurode » du guide, non testée sur piment en pot. « Ne secoue pas près des autres » et « pas d'engrais » sont des prudences de la page."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Whiteflies",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/whiteflies/",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, Greenhouse whitefly",
+            "url": "https://extension.colostate.edu/resource/greenhouse-whitefly",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-carton-jaune",
+      "icon": "timer",
+      "title": {
+        "fr": "Un carton jaune pour surveiller"
+      },
+      "text": {
+        "fr": "Un carton jaune collant montre si des adultes arrivent. Il surveille plus qu'il ne soigne : voir « Pièges jaunes et bleus »."
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : les cartons jaunes servent surtout à repérer les aleurodes plus qu'à les contrôler ; il faut peut-être un carton pour deux grands plants, hors du plein soleil et la face collante vers les plantes. La fiche écrit aussi qu'un carton peut réduire les nombres dans un programme plus large, mais que les aleurodes volent peu loin, donc qu'il en faut beaucoup. Colorado State (serre) : 1 carton pour 93 m² (1000 pieds carrés), au-dessus des plants, changé chaque semaine. Pour un piment en pot, aucune source lue ne donne le nombre de cartons."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Whiteflies",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/whiteflies/",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, Greenhouse whitefly",
+            "url": "https://extension.colostate.edu/resource/greenhouse-whitefly",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "allies",
+      "icon": "heart",
+      "title": {
+        "fr": "Des alliés qui les mangent"
+      },
+      "text": {
+        "fr": "Des chrysopes, de petites coccinelles et des punaises mangent les aleurodes. Évite les produits larges, qui les tuent aussi."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Chrysopes et coccinelles : voir « Biodiversité et auxiliaires au jardin »"
+          },
+          {
+            "fr": "Des fourmis qui montent sur le plant protègent les insectes à jus collant"
+          },
+          {
+            "fr": "La poussière gêne aussi les alliés"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : ennemis naturels des aleurodes : chrysopes, punaises (Geocoris, Orius), plusieurs coccinelles et des prédateurs de cochenilles ; les fourmis, attirées par le miellat, et la poussière gênent les ennemis naturels ; il faut éviter carbaryl, pyréthrinoïdes et autres insecticides à large spectre, qui détruisent aussi les auxiliaires. Les guêpes parasites Encarsia, vendues pour la serre, ne sont pas conseillées en plein air par UC IPM. Colorado State : Encarsia formosa pond dans les larves, qui noircissent ; elle travaille le mieux entre 20 et 25 °C (68-77 °F), en prévention plutôt que sur une grosse population. Repère de UC IPM : une coque vide de larve avec un trou de sortie rond ou ovale a été parasitée ; un trou en forme de T est la sortie d'un adulte sain. Pas de lâcher conseillé ici pour un piment en pot : voir « Auxiliaires : acariens prédateurs et parasitoïdes »."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Whiteflies",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/whiteflies/",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, Greenhouse whitefly",
+            "url": "https://extension.colostate.edu/resource/greenhouse-whitefly",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dernier-recours",
+      "icon": "shield",
+      "title": {
+        "fr": "En dernier recours"
+      },
+      "text": {
+        "fr": "Un savon ou une huile réduisent les aleurodes sans les supprimer. Un adulte les applique, avec des gants, quand la bête est bien reconnue."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte traite d'une heure après le coucher du soleil à deux heures avant le lever."
+          },
+          {
+            "fr": "Il teste sur quelques feuilles, attend un jour, puis couvre bien le dessous des feuilles"
+          },
+          {
+            "fr": "Œil touché : « Rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil. » Voir « Que faire en cas de contact avec les yeux »"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Pas par plus de 32 °C, ni sur un plant qui manque d'eau, ni sur des fleurs ouvertes"
+          },
+          {
+            "fr": "Aucun produit pour l'enfant"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : savons et huiles, dont l'huile de neem, réduisent les populations mais les éliminent rarement ; il faut bien couvrir le dessous des feuilles et répéter ; ne pas traiter un plant stressé par la sécheresse ni au-dessus de 32 °C (90 °F), et le début de soirée est souvent un bon moment. Colorado State : savons, huiles et neem touchent moins les auxiliaires, tuent par étouffement donc doivent toucher œufs et larves, à répéter tous les 7 à 10 jours jusqu'à la disparition, tôt le matin ou tard le soir pour éviter les brûlures. UC IPM réserve l'imidaclopride aux cas particuliers, car il nuit aux auxiliaires et aux pollinisateurs ; aucun insecticide de ce type n'est conseillé ici. Aucune dose n'est donnée : les produits autorisés changent selon le pays, et un adulte lit l'étiquette et la réglementation. L'heure est la règle commune du guide : voir « Traiter sans nuire aux pollinisateurs ». Détails des produits : voir « Savon noir et savons insecticides » et « Huile de neem »."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Whiteflies",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/whiteflies/",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, Greenhouse whitefly",
+            "url": "https://extension.colostate.edu/resource/greenhouse-whitefly",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
