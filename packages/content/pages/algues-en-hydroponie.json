@@ -1,0 +1,327 @@
+{
+  "id": "algues-en-hydroponie",
+  "domain": "14-hydroponie",
+  "title": {
+    "fr": "Algues en hydroponie"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras pourquoi l'eau d'un système verdit, ce que ça risque et comment l'éviter."
+  },
+  "brief": {
+    "fr": "Algues dans une solution nutritive : cause (lumière, engrais, eau immobile : UNH, Oklahoma State HLA-6727), ce qu'elles font (obstruction, concurrence avec la culture, mouches du terreau et des berges : Oklahoma State, e-GRO E706 ; désaccord : une eau verte n'a pas gêné la plante dans un montage de classe, Delaware), prévention (cacher la lumière : Oklahoma State, UNH, Kratky ; eau en mouvement ; laver entre les cultures ; produits déconseillés en hydroponie : Oklahoma State, UNH, e-GRO). Aucune source lue ne dit que les algues consomment l'oxygène des racines d'une solution : la seule consommation d'oxygène lue est la décomposition de tapis d'algues morts (Oklahoma State). Rien sur le piment. Aucune dose. Sources : sources/guide/14-hydroponie/sources.md, section hydro6."
+  },
+  "body": [],
+  "related": [
+    "cultiver-en-hydroponie",
+    "solution-nutritive",
+    "oxygenation-de-la-solution",
+    "temperature-de-la-solution",
+    "nettoyer-un-systeme",
+    "racines-brunes",
+    "pourquoi-des-moucherons",
+    "kratky",
+    "dwc",
+    "nft",
+    "hydroponie-dans-une-bouteille-recyclee",
+    "produits-de-culture-et-securite",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
+  ],
+  "tags": [
+    "hydroponie",
+    "algues",
+    "réservoir",
+    "lumière",
+    "nettoyage"
+  ],
+  "screens": [
+    {
+      "id": "pourquoi",
+      "icon": "drop",
+      "title": {
+        "fr": "Pourquoi l'eau verdit"
+      },
+      "text": {
+        "fr": "Les algues sont de minuscules organismes verts qui vivent de lumière. Elles poussent dans l'eau qui reçoit du soleil et qui contient de l'engrais."
+      },
+      "details": {
+        "text": {
+          "fr": "UNH : les algues prospèrent avec le soleil, l'humidité et l'engrais, trois choses abondantes dans un système qui marche. Oklahoma State (HLA-6727) : une eau peu profonde et immobile et beaucoup d'éléments nutritifs favorisent les algues ; elles ne forment ni racines ni feuilles et tirent leur énergie de la lumière. Delaware (montage d'école avec une bouteille) : si le réservoir reste au soleil, l'eau verdit."
+        },
+        "sources": [
+          {
+            "label": "University of New Hampshire Extension, Hydroponics at Home (2023)",
+            "url": "https://extension.unh.edu/resource/hydroponics-home",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Algae Control for Greenhouse Production (HLA-6727, Dunn & Hendrickson, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/algae-control-for-greenhouse-production.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Delaware Extension, Hydroponics Made Easy!",
+            "url": "https://docs.google.com/document/d/11wdM_eVLbjiXmMzXCfESIPYlWl9sP2-x/export?format=pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "degats",
+      "icon": "search",
+      "title": {
+        "fr": "Ce que ça change"
+      },
+      "text": {
+        "fr": "Les algues peuvent boucher tuyaux et pompes, et se disputer l'engrais avec la plante. Elles attirent aussi de petites mouches."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Serres et ateliers : concurrence, bouchons, mouches"
+          },
+          {
+            "fr": "Petit montage de classe : eau verte sans mal pour la plante"
+          },
+          {
+            "fr": "Sur un piment : aucune mesure"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State : les algues peuvent boucher les systèmes d'irrigation et les pompes, entrer en concurrence avec les cultures et attirer les mouches des berges et les moucherons du terreau (shore flies, fungus gnats). Les tapis d'algues sont difficiles à gérer en hydroponie, et quand un tapis meurt d'un coup, sa décomposition épuise l'oxygène de l'eau. e-GRO (E706) : les algues, fréquentes en hydroponie, peuvent réduire la croissance des plantes, et les mouches qu'elles hébergent peuvent répandre les spores d'agents des racines. Désaccord : Delaware écrit que l'eau verte d'un petit montage de classe « ne gêne pas » la plante. Aucune source lue ne mesure l'effet des algues sur un piment, ni ne dit qu'elles prennent l'oxygène des racines d'un réservoir sain."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Algae Control for Greenhouse Production (HLA-6727, Dunn & Hendrickson, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/algae-control-for-greenhouse-production.html",
+            "grade": "B"
+          },
+          {
+            "label": "e-GRO Edible Alert, Root disease management in hydroponic systems (Williams-Woodward, 2022, E706)",
+            "url": "https://greenhousehort.mgcafe.uky.edu/sites/greenhousehort.ca.uky.edu/files/E706.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Delaware Extension, Hydroponics Made Easy!",
+            "url": "https://docs.google.com/document/d/11wdM_eVLbjiXmMzXCfESIPYlWl9sP2-x/export?format=pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cacher-la-lumiere",
+      "icon": "sun",
+      "title": {
+        "fr": "Cache la lumière"
+      },
+      "text": {
+        "fr": "Ferme le réservoir pour que la lumière n'atteigne pas l'eau. Sans lumière sur l'eau, les algues peuvent ne pas se former."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Mets un couvercle opaque sur le réservoir."
+          },
+          {
+            "fr": "Couvre de plastique noir ou de papier aluminium ce qui est transparent."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne laisse pas un récipient transparent plein de solution au soleil."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State : couvrir les cuves d'un couvercle ou d'un plastique noir, parce qu'empêcher la lumière d'atteindre la solution peut empêcher les algues ; aucune prévention n'est efficace à 100 %. UNH : exclure la lumière de la solution partout où c'est possible. Kratky (2004) : la bouteille doit être couverte ou noircie. Delaware : un papier d'aluminium autour du réservoir, facultatif, garde l'eau claire. UF/IFAS (CV263) : en NFT, une feuille de plastique enroulée autour des tiges empêche les algues dans le canal. Les tuyaux ou flacons transparents sont à couvrir aussi : c'est l'application de « partout où c'est possible », aucune source lue ne parle des tuyaux seuls."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Algae Control for Greenhouse Production (HLA-6727, Dunn & Hendrickson, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/algae-control-for-greenhouse-production.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of New Hampshire Extension, Hydroponics at Home (2023)",
+            "url": "https://extension.unh.edu/resource/hydroponics-home",
+            "grade": "B"
+          },
+          {
+            "label": "Kratky, B.A. (2004), A suspended pot, non-circulating hydroponic method, Acta Horticulturae 648",
+            "url": "https://www3.ctahr.hawaii.edu/hawaii/downloads/A_Suspended_Pot_Non-circulating_Hydroponic_method.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Delaware Extension, Hydroponics Made Easy!",
+            "url": "https://docs.google.com/document/d/11wdM_eVLbjiXmMzXCfESIPYlWl9sP2-x/export?format=pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UF/IFAS EDIS, Production Systems, Florida Greenhouse Vegetable Production Handbook, Vol 3 (HS785/CV263)",
+            "url": "https://edis.ifas.ufl.edu/publication/CV263",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eau-qui-bouge",
+      "icon": "droplet",
+      "title": {
+        "fr": "Garde l'eau en mouvement"
+      },
+      "text": {
+        "fr": "Une eau qui reste immobile aide les algues. Garde l'eau aérée, avec une pompe à air qui tourne."
+      },
+      "details": {
+        "text": {
+          "fr": "UNH : augmenter l'aération pour que l'eau ne reste pas stagnante. Oklahoma State : les algues se plaisent dans une eau immobile, et augmenter le mouvement de l'eau peut les empêcher de former des tapis ; ce conseil porte d'abord sur les bassins. La page Oxygénation de la solution explique l'air des racines. Le conseil ne dit rien d'une pompe à air précise : suis la notice de ton système."
+        },
+        "sources": [
+          {
+            "label": "University of New Hampshire Extension, Hydroponics at Home (2023)",
+            "url": "https://extension.unh.edu/resource/hydroponics-home",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Algae Control for Greenhouse Production (HLA-6727, Dunn & Hendrickson, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/algae-control-for-greenhouse-production.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nettoyer",
+      "icon": "recycle",
+      "title": {
+        "fr": "Nettoie entre deux cultures"
+      },
+      "text": {
+        "fr": "Entre deux cultures, un adulte lave les bacs, les radeaux et les tuyaux où des algues se sont collées. En film d'eau, les canaux se nettoient plus souvent."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte lave avec des gants, en pièce aérée."
+          },
+          {
+            "fr": "Si un produit touche la peau ou les yeux, rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne mélange jamais deux produits de nettoyage."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UNH : nettoyer les composants entre les cultures quand c'est possible. Oklahoma State : les surfaces où poussent des algues (cuves, goutteurs, supports, radeaux, plateaux) se nettoient entre chaque culture ; les flotteurs se frottent, puis un adulte peut les désinfecter avec une solution d'eau de Javel à 1 pour 100 ou les laisser tremper au moins 15 minutes dans de l'eau vinaigrée, qui assainit sans stériliser. e-GRO : laver les radeaux pour retirer les débris et les algues avant de les désinfecter, parce que le polystyrène poreux garde des germes. UF IFAS (blog, grade C) : nettoyer les canaux du film d'eau toutes les deux semaines contre l'accumulation d'algues. Gants, rinçage et non-mélange de produits sont des prudences de la page, non tirées de ces textes. Détail du geste : page Nettoyer un système."
+        },
+        "sources": [
+          {
+            "label": "University of New Hampshire Extension, Hydroponics at Home (2023)",
+            "url": "https://extension.unh.edu/resource/hydroponics-home",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Algae Control for Greenhouse Production (HLA-6727, Dunn & Hendrickson, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/algae-control-for-greenhouse-production.html",
+            "grade": "B"
+          },
+          {
+            "label": "e-GRO Edible Alert, Root disease management in hydroponic systems (Williams-Woodward, 2022, E706)",
+            "url": "https://greenhousehort.mgcafe.uky.edu/sites/greenhousehort.ca.uky.edu/files/E706.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UF IFAS Extension, Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-de-produit",
+      "icon": "flask",
+      "title": {
+        "fr": "Pas de produit dans l'eau"
+      },
+      "text": {
+        "fr": "Les guides déconseillent en général les produits anti-algues dans l'eau d'une culture. Ils peuvent changer le pH ou abîmer des plantes."
+      },
+      "details": {
+        "text": {
+          "fr": "UNH : des traitements chimiques existent, mais ils sont en général déconseillés en hydroponie domestique. Oklahoma State : en hydroponie, les algicides sont peu testés, les doses varient selon la culture, le pH peut fluctuer et il faut suivre l'étiquette ; la paille d'orge est déconseillée dans les systèmes hydroponiques, car sa décomposition appauvrit l'eau en oxygène. e-GRO : certains traitements de l'eau peuvent modifier le pH, gêner l'absorption des éléments ou être toxiques pour certaines plantes. Aucune dose n'est donnée ici : aucune source lue n'en fixe une pour un piment."
+        },
+        "sources": [
+          {
+            "label": "University of New Hampshire Extension, Hydroponics at Home (2023)",
+            "url": "https://extension.unh.edu/resource/hydroponics-home",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Algae Control for Greenhouse Production (HLA-6727, Dunn & Hendrickson, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/algae-control-for-greenhouse-production.html",
+            "grade": "B"
+          },
+          {
+            "label": "e-GRO Edible Alert, Root disease management in hydroponic systems (Williams-Woodward, 2022, E706)",
+            "url": "https://greenhousehort.mgcafe.uky.edu/sites/greenhousehort.ca.uky.edu/files/E706.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "et-le-piment",
+      "icon": "pepper",
+      "title": {
+        "fr": "Et pour un piment ?"
+      },
+      "text": {
+        "fr": "Aucune étude lue ne suit les algues dans un système avec un piment. Ces conseils viennent de serres, de salades et de montages de classe."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Cache la lumière, garde l'eau en mouvement, lave entre deux cultures"
+          },
+          {
+            "fr": "Racines brunes : voir « Racines brunes »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune des sources lues (Oklahoma State, UNH, e-GRO, Delaware, Kratky) ne porte sur le piment. Si les racines brunissent ou ramollissent, ce n'est pas une preuve d'algues : la page Racines brunes explique comment regarder, et l'eau chaude ou sans air est une autre cause possible (page Oxygénation de la solution)."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Algae Control for Greenhouse Production (HLA-6727, Dunn & Hendrickson, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/algae-control-for-greenhouse-production.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of New Hampshire Extension, Hydroponics at Home (2023)",
+            "url": "https://extension.unh.edu/resource/hydroponics-home",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "id": "panne-de-pompe",
+  "domain": "14-hydroponie",
+  "title": {
+    "fr": "Panne de pompe"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qui arrive aux racines quand une pompe s'arrête, et qui s'en occupe."
+  },
+  "brief": {
+    "fr": "Panne de pompe ou de courant, système par système : film d'eau (racines qui sèchent, aucune réserve d'eau : UF IFAS, CV263), aéroponie (racines sèchent vite, secours de courant : UF IFAS), eau profonde (pompes à air en continu, maladies si l'oxygène baisse : UF IFAS), marée (panne mécanique ou de minuterie : UF IFAS), support (plus de marge en cas de coupure : EP623), Kratky (sans pompe : Kratky 2004). Aucun délai de survie : aucune source universitaire lue n'en chiffre un pour un piment, et les durées vues sur des blogs ne sont pas reprises. Sécurité : adulte, eau loin des prises, « n'y touche plus et préviens un adulte » (Electrical Safety First : couper l'alimentation d'une pompe en problème, électricien agréé ; page Sécurité électrique et eau). Secours et alarme : par prudence sauf secours de courant en aéroponie (UF IFAS). Sources : sources/guide/14-hydroponie/sources.md, section hydro6."
+  },
+  "body": [],
+  "related": [
+    "securite-electrique-et-eau",
+    "les-systemes-hydroponiques",
+    "kratky",
+    "dwc",
+    "nft",
+    "ebb-and-flow",
+    "aeroponie",
+    "fogponie",
+    "oxygenation-de-la-solution",
+    "racines-brunes",
+    "cultiver-en-hydroponie",
+    "pourquoi-choisir-l-hydroponie",
+    "quel-systeme-pour-un-piment"
+  ],
+  "tags": [
+    "hydroponie",
+    "pompe",
+    "panne",
+    "courant",
+    "racines",
+    "sécurité"
+  ],
+  "screens": [
+    {
+      "id": "si-elle-s-arrete",
+      "icon": "droplet",
+      "title": {
+        "fr": "Quand la pompe s'arrête"
+      },
+      "text": {
+        "fr": "Beaucoup de systèmes dépendent d'une pompe. Si elle s'arrête, les racines peuvent manquer d'eau ou d'air."
+      },
+      "details": {
+        "text": {
+          "fr": "UF IFAS (blog, grade C), pour chaque système : film d'eau, le dessèchement des racines est un risque si l'eau s'arrête (coupure de courant) ; eau profonde, les pompes à air doivent tourner en continu pour oxygéner les racines ; marée, risque de panne mécanique ou de minuterie ; aéroponie, les racines peuvent sécher vite si le brouillard cesse. Ces textes parlent de cultures en général, pas du piment."
+        },
+        "sources": [
+          {
+            "label": "UF IFAS Extension, Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "shield",
+      "title": {
+        "fr": "Un adulte d'abord"
+      },
+      "text": {
+        "fr": "Si de l'eau coule près d'une prise ou d'un câble, n'y touche plus et préviens un adulte. Seul un adulte débranche, vérifie et répare la pompe."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Préviens un adulte tout de suite, et laisse-le regarder la pompe et le courant."
+          },
+          {
+            "fr": "Un adulte débranche avant de mettre les mains dans l'eau."
+          },
+          {
+            "fr": "Fais brancher la pompe sur une prise protégée par un différentiel, qui coupe le courant s'il passe là où il ne doit pas."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne touche jamais une pompe branchée avec les mains mouillées."
+          },
+          {
+            "fr": "Ne répare pas la pompe toi-même."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Electrical Safety First (grade C, conseils pour le jardin) : une pompe à eau est protégée par un différentiel testé au moins tous les trois mois ; en cas de problème, couper tout de suite l'alimentation de la pompe, qui est ensuite réparée par un électricien agréé ; couper et débrancher le matériel avant de le nettoyer, de le régler ou de le vérifier. Ces conseils parlent d'une pompe de jardin : les appliquer à une pompe d'hydroponie est une prudence. La page Sécurité électrique et eau détaille ses propres sources."
+        },
+        "sources": [
+          {
+            "label": "Electrical Safety First, Staying safe in the garden",
+            "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "selon-le-systeme",
+      "icon": "scales",
+      "title": {
+        "fr": "Chaque système a son point faible"
+      },
+      "text": {
+        "fr": "Le danger dépend du montage. Un film d'eau ou un brouillard qui s'arrête assèche les racines, alors qu'un montage sans pompe ne s'arrête pas."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Aéroponie : les racines sèchent vite si le brouillard cesse"
+          },
+          {
+            "fr": "Film d'eau (NFT) : les racines sèchent si l'eau ne coule plus"
+          },
+          {
+            "fr": "Eau profonde (DWC) : l'air s'arrête, l'oxygène baisse"
+          },
+          {
+            "fr": "Marée : pompe ou minuterie en panne"
+          },
+          {
+            "fr": "Kratky : pas de pompe, donc pas de panne de pompe"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UF IFAS (blog) : film d'eau, racines qui sèchent si l'eau s'arrête ; aéroponie, racines qui sèchent vite si le brouillard cesse ; eau profonde, racines sensibles aux maladies si l'oxygène baisse ; marée, panne de pompe ou de minuterie possible. UF/IFAS (CV263) sur le film d'eau : aucune réserve d'eau en cas de coupure. Kratky (2004) : méthode sans pompe, où la solution ne circule pas ; sans pompe, aucun secours actif contre un manque d'oxygène ou une solution trop chaude, comme le dit la page Kratky. Les pages de chaque système donnent le détail."
+        },
+        "sources": [
+          {
+            "label": "UF IFAS Extension, Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "C"
+          },
+          {
+            "label": "UF/IFAS EDIS, Production Systems, Florida Greenhouse Vegetable Production Handbook, Vol 3 (HS785/CV263)",
+            "url": "https://edis.ifas.ufl.edu/publication/CV263",
+            "grade": "B"
+          },
+          {
+            "label": "Kratky, B.A. (2004), A suspended pot, non-circulating hydroponic method, Acta Horticulturae 648",
+            "url": "https://www3.ctahr.hawaii.edu/hawaii/downloads/A_Suspended_Pot_Non-circulating_Hydroponic_method.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-support",
+      "icon": "container",
+      "title": {
+        "fr": "Un support laisse plus de marge"
+      },
+      "text": {
+        "fr": "Un support qui garde un peu d'eau laisse plus de marge quand le courant saute. Sans support, une plante sans eau décline vite."
+      },
+      "details": {
+        "text": {
+          "fr": "UF/IFAS (EP623, hydroponie, médias) : un grand avantage d'un support par rapport à la culture dans l'eau seule est une plus grande marge d'erreur en cas de surtension ou de coupure, parce que le support peut garder de l'eau un certain temps ; sans support, une plante sans eau décline vite. La fiche ne chiffre ni « un certain temps » ni « vite ». Elle ne parle pas du piment."
+        },
+        "sources": [
+          {
+            "label": "UF/IFAS EDIS, Common Media Used in Hydroponics (Pinkerton, Whitman, Eason & Gómez, ENH1359/EP623)",
+            "url": "https://edis.ifas.ufl.edu/publication/EP623",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "combien-de-temps",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Combien de temps ça tient ?"
+      },
+      "text": {
+        "fr": "Personne n'a mesuré combien de temps un piment supporte une panne. Aucun délai sûr n'est connu."
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune source universitaire lue ne donne de durée de panne tolérée par un piment, ni pour l'air, ni pour l'eau, ni pour le brouillard : UF IFAS (blog) et UF/IFAS (CV263 et EP623) disent seulement quel risque existe, et Oklahoma State (HLA-6442) et Kratky ne chiffrent aucune durée. Une recherche sur le web n'a rapporté que des blogs de vendeurs et des forums de cultivateurs, dont les heures ne s'accordent pas : non ouverts, non repris. Les pages Aéroponie, Fogponie, DFT et marée disent de même qu'une durée sans danger n'est pas connue."
+        },
+        "sources": [
+          {
+            "label": "UF IFAS Extension, Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "C"
+          },
+          {
+            "label": "UF/IFAS EDIS, Production Systems, Florida Greenhouse Vegetable Production Handbook, Vol 3 (HS785/CV263)",
+            "url": "https://edis.ifas.ufl.edu/publication/CV263",
+            "grade": "B"
+          },
+          {
+            "label": "UF/IFAS EDIS, Common Media Used in Hydroponics (Pinkerton, Whitman, Eason & Gómez, ENH1359/EP623)",
+            "url": "https://edis.ifas.ufl.edu/publication/EP623",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "prevoir",
+      "icon": "check",
+      "title": {
+        "fr": "Prévoir un secours"
+      },
+      "text": {
+        "fr": "Un adulte peut prévoir un secours de courant pour les systèmes fragiles. Par prudence, il peut aussi garder une pompe à air de rechange."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Aéroponie : un secours de courant est conseillé"
+          },
+          {
+            "fr": "Film d'eau : une pompe fiable"
+          },
+          {
+            "fr": "Eau profonde : de l'air en continu, secours par prudence"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UF IFAS (blog) : pour l'aéroponie, prévoir des solutions de courant de secours contre la panne du brouillard ; pour le film d'eau, utiliser des pompes fiables et de bonne qualité pour un débit sans interruption ; pour l'eau profonde, veiller à ce que pompes et pierres à air fonctionnent en continu. Une pompe à air de rechange et une alarme sont des prudences de la page, aucune source lue ne les recommande ni ne dit lesquelles choisir. Aucun appareil de secours n'est conseillé ici."
+        },
+        "sources": [
+          {
+            "label": "UF IFAS Extension, Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "si-le-courant-saute",
+      "icon": "flag",
+      "title": {
+        "fr": "Si le courant saute souvent"
+      },
+      "text": {
+        "fr": "Si ton courant saute souvent, évite les montages les plus fragiles. Les pages Aéroponie et Fogponie les disent mal adaptés à un lieu sans secours."
+      },
+      "details": {
+        "text": {
+          "fr": "Les pages publiées Aéroponie et Fogponie rangent « un lieu où le courant est souvent coupé et sans secours » parmi les cas où le montage ne convient pas. Pour un piment, aucun essai lu ne compare les systèmes en cas de coupure : la page Quel système pour un piment ? donne un avis à partir des pages publiées."
+        },
+        "sources": [
+          {
+            "label": "UF IFAS Extension, Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "C"
+          }
+        ]
+      }
+    }
+  ]
+}

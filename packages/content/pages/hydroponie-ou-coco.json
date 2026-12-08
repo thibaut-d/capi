@@ -1,0 +1,283 @@
+{
+  "id": "hydroponie-ou-coco",
+  "domain": "14-hydroponie",
+  "title": {
+    "fr": "Hydroponie ou coco ?"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu verras ce qui différencie l'eau seule et la coco, et ce que les essais comparables disent vraiment."
+  },
+  "brief": {
+    "fr": "Comparer culture en eau seule et culture en coco. Cadre : EP623 (culture en eau ou en support ; la coco est un milieu organique). Essais A/B lus, avec leur condition : Virginia Cooperative Extension (poivron « Eros », support de tourbe ou de perlite contre film d'eau, petit essai sans statistiques), Frontiers 2025 (fraisier, support de perlite et tourbe contre film d'eau, tour et aéroponie, une serre, 129 jours), UF/IFAS CV263 (tomate, laine de roche, sac et film d'eau : aucune différence), Tuckeldoe 2023 (poivron doux, coco contre sol limoneux, serre, deux saisons). Aucun essai lu ne compare la coco et l'eau seule, sur piment ou autre. Marge en cas de coupure : EP623. Aucune supériorité de la coco pour pardonner les erreurs : non démontrée (pages Cultiver en coco et Comprendre la fibre de coco : peu d'azote, de calcium, de magnésium, sels au départ). Aucune dose. Sources : sources/guide/14-hydroponie/sources.md, section hydro6."
+  },
+  "body": [],
+  "related": [
+    "cultiver-en-coco",
+    "comprendre-la-fibre-de-coco",
+    "fertiliser-en-coco",
+    "ec-en-coco",
+    "ph-en-coco",
+    "coco-et-perlite",
+    "pourquoi-choisir-l-hydroponie",
+    "les-systemes-hydroponiques",
+    "quel-systeme-pour-un-piment",
+    "panne-de-pompe",
+    "cultiver-en-hydroponie",
+    "solution-nutritive",
+    "securite-electrique-et-eau"
+  ],
+  "tags": [
+    "hydroponie",
+    "coco",
+    "comparaison",
+    "substrat",
+    "essais"
+  ],
+  "screens": [
+    {
+      "id": "deux-familles",
+      "icon": "cube",
+      "title": {
+        "fr": "Eau seule ou avec un support"
+      },
+      "text": {
+        "fr": "En eau seule, les racines baignent dans la solution. En coco, elles tiennent dans un support, la fibre de coco, que l'on nourrit par l'eau."
+      },
+      "details": {
+        "text": {
+          "fr": "UF/IFAS (EP623) : en hydroponie, les plantes peuvent être cultivées directement dans une solution nutritive (culture en eau) ou dans un milieu (culture en support) ; la fibre de coco y est citée comme milieu organique, dont le rapport carbone sur azote élevé peut faire concurrence à la plante pour l'azote. « Eau seule » est le mot de la page pour la culture en eau, sans support. Les deux sont de l'hydroponie."
+        },
+        "sources": [
+          {
+            "label": "UF/IFAS EDIS, Common Media Used in Hydroponics (Pinkerton, Whitman, Eason & Gómez, ENH1359/EP623)",
+            "url": "https://edis.ifas.ufl.edu/publication/EP623",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-marge",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Une marge si le courant saute"
+      },
+      "text": {
+        "fr": "Un support garde un peu d'eau autour des racines. Si la pompe s'arrête, la plante a plus de marge qu'en eau seule."
+      },
+      "details": {
+        "text": {
+          "fr": "UF/IFAS (EP623) : un grand avantage d'un support sur la culture en eau est une plus grande marge d'erreur en cas de surtension ou de coupure, car le support peut garder de l'eau un certain temps, alors que sans support une plante sans eau décline vite. Aucune durée n'est donnée. La fiche parle des supports en général : aucune source lue ne mesure cette marge pour la coco ni pour un piment. Voir Panne de pompe."
+        },
+        "sources": [
+          {
+            "label": "UF/IFAS EDIS, Common Media Used in Hydroponics (Pinkerton, Whitman, Eason & Gómez, ENH1359/EP623)",
+            "url": "https://edis.ifas.ufl.edu/publication/EP623",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ses-exigences",
+      "icon": "flask",
+      "title": {
+        "fr": "La coco a ses propres soins"
+      },
+      "text": {
+        "fr": "Un support organique comme la coco peut prendre de l'azote à la plante, et retenir certains éléments. Il faut donc suivre l'engrais, comme en eau seule."
+      },
+      "details": {
+        "text": {
+          "fr": "UF/IFAS (EP623) : un support organique à rapport carbone sur azote supérieur à 30 pour 1 met les microbes et la plante en concurrence pour l'azote, d'où un besoin possible de plus d'azote ; certains supports ont une capacité d'échange qui retient des éléments, au risque de les rendre indisponibles. Les pages Comprendre la fibre de coco et Cultiver en coco donnent le détail pour la coco : peu d'azote, de calcium et de magnésium, des sels au départ, aucune dose reprise ici."
+        },
+        "sources": [
+          {
+            "label": "UF/IFAS EDIS, Common Media Used in Hydroponics (Pinkerton, Whitman, Eason & Gómez, ENH1359/EP623)",
+            "url": "https://edis.ifas.ufl.edu/publication/EP623",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pardonne-t-elle",
+      "icon": "search",
+      "title": {
+        "fr": "Pardonne-t-elle les erreurs ?"
+      },
+      "text": {
+        "fr": "Aucune étude lue ne montre que la coco pardonne mieux les erreurs de dosage que l'eau seule. La seule marge que les guides citent concerne les coupures de courant."
+      },
+      "details": {
+        "text": {
+          "fr": "On entend que la coco est plus tolérante, mais aucune des sources lues ne compare l'effet d'une erreur de dosage en coco et en eau seule. La page Cultiver en coco rapporte, au contraire, qu'une coco nourrie comme un terreau a donné des piments doux plus tardifs et moins nombreux. Le plan du guide présente le support comme une marge ; seule la coupure de courant est une marge écrite dans une source lue (EP623)."
+        },
+        "sources": [
+          {
+            "label": "UF/IFAS EDIS, Common Media Used in Hydroponics (Pinkerton, Whitman, Eason & Gómez, ENH1359/EP623)",
+            "url": "https://edis.ifas.ufl.edu/publication/EP623",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "essai-poivron",
+      "icon": "pepper",
+      "title": {
+        "fr": "Un essai sur poivron"
+      },
+      "text": {
+        "fr": "Un petit essai a élevé des poivrons dans trois systèmes. Le sac de support et le seau ont donné plus que le film d'eau, mais aucun n'était de la coco."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Sac de support à base de tourbe : 6,7 lb"
+          },
+          {
+            "fr": "Seau de perlite : 5,9 lb"
+          },
+          {
+            "fr": "Film d'eau : 2,4 lb"
+          },
+          {
+            "fr": "Petit essai, sans statistiques, pas de coco"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Virginia Cooperative Extension (SPES-466), poivron « Eros » (type de fruit non décrit, pas un piment fort), serre, essai arrêté par le COVID, sans statistiques : 6,7 lb en sac de support à base de tourbe posé dans un canal, 5,9 lb en seau hollandais de perlite et 2,4 lb en film d'eau. Les récoltes ne sont pas comparables à la livre près : pas de répétition ni de test. Aucune coco, aucune eau profonde."
+        },
+        "sources": [
+          {
+            "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: System and Crop Comparisons (SPES-466)",
+            "url": "https://www.pubs.ext.vt.edu/SPES/spes-466/spes-466.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "autres-plantes",
+      "icon": "leaf",
+      "title": {
+        "fr": "Des essais sur d'autres plantes"
+      },
+      "text": {
+        "fr": "Sur des fraisiers, un support a donné plus de fruits que trois systèmes en eau. Sur des tomates en Floride, laine de roche, sac et film d'eau ont donné autant."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Fraisier : support de perlite et tourbe, plus de fruits que film d'eau, tour et aéroponie"
+          },
+          {
+            "fr": "Tomate, Floride : laine de roche, sac et film d'eau, pas de différence"
+          },
+          {
+            "fr": "Aucun des deux ne testait la coco"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Hutchinson et al. (2025, grade A), fraisiers « Florida Brilliance » et « Florida Beauty », serre en Géorgie, 129 jours après la plantation : un support de perlite, de tourbe, d'écorce, d'enveloppes de riz et de vermiculite (pas de coco) en goutte-à-goutte a donné un rendement total supérieur de 144 % pour la première variété, de 613 % pour la seconde face au film d'eau, et plus haut que la tour et l'aéroponie pour la première ; le rendement vendable est resté faible partout, ce que les auteurs attribuent surtout à une pollinisation limitée ; aucune eau profonde testée, petite surface d'essai. UF/IFAS (CV263) : un essai à Suwannee Valley n'a pas trouvé de différence significative du rendement de la tomate entre laine de roche, sac et film d'eau. Ce sont d'autres plantes que le piment, et deux résultats qui ne vont pas dans le même sens."
+        },
+        "sources": [
+          {
+            "label": "Hutchinson, Nguyen, Ames, Nemali & Ferrarezi (2025), Substrate system outperforms water-culture systems for hydroponic strawberry production, Frontiers in Plant Science 16:1469430",
+            "url": "https://doi.org/10.3389/fpls.2025.1469430",
+            "grade": "A"
+          },
+          {
+            "label": "UF/IFAS EDIS, Production Systems, Florida Greenhouse Vegetable Production Handbook, Vol 3 (HS785/CV263)",
+            "url": "https://edis.ifas.ufl.edu/publication/CV263",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "coco-contre-terre",
+      "icon": "plant",
+      "title": {
+        "fr": "La coco contre la terre"
+      },
+      "text": {
+        "fr": "En serre, des poivrons doux ont été cultivés en coco et en terre. Une variété a donné plus de fruits en coco."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Poivron doux, serre, deux saisons : plus de fruits en coco pour une variété"
+          },
+          {
+            "fr": "Comparaison avec de la terre, pas avec de l'eau seule"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Tuckeldoe, Maluleke et Adriaanse (2023, grade A) : deux variétés de poivron doux (Capsicum annuum, « Ilanga » et « Sondela »), coco fertiguée contre terre limoneuse, serre en Afrique du Sud, deux saisons, un site : le nombre de fruits était plus élevé pour la combinaison coco et « Ilanga » ; la biomasse totale ne différait pas ; les plants en terre étaient plus hauts et à tige plus épaisse. Le résumé de l'article et ses résultats ne concordent pas sur plusieurs mesures de qualité : seul le nombre de fruits est repris. C'est une comparaison coco contre terre, pas contre l'eau seule. Pour un piment fort, rien."
+        },
+        "sources": [
+          {
+            "label": "Tuckeldoe, Maluleke & Adriaanse (2023), The effect of coconut coir substrate on the yield and nutritional quality of sweet peppers (Capsicum annuum) varieties, Scientific Reports 13:2742",
+            "url": "https://doi.org/10.1038/s41598-023-29914-0",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "avis",
+      "icon": "check",
+      "title": {
+        "fr": "Que retenir ?"
+      },
+      "text": {
+        "fr": "Aucun essai lu ne compare la coco et l'eau seule sur un piment. Cet avis ne vient que de ces essais et des pages publiées."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Support (dont la coco) : plus de marge si le courant saute"
+          },
+          {
+            "fr": "Eau seule : une erreur se voit vite"
+          },
+          {
+            "fr": "Dans les deux cas : mesure l'EC et le pH"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Avis de la page, non un classement. Pour une longue culture, Oklahoma State cite comme choix courant un système à support sans recirculation, ce qui range la coco du côté du support. Une coupure de courant laisse plus de marge avec un support (EP623). Sans support, une erreur se voit vite sur la plante, d'après la page Pourquoi choisir l'hydroponie ?. Un piment fort, un pot de balcon, une coco précise : aucun essai lu ne le teste. La page Quel système pour un piment ? donne un avis pour l'ensemble des systèmes."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)",
+            "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "UF/IFAS EDIS, Common Media Used in Hydroponics (Pinkerton, Whitman, Eason & Gómez, ENH1359/EP623)",
+            "url": "https://edis.ifas.ufl.edu/publication/EP623",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
