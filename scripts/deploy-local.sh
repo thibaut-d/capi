@@ -10,6 +10,7 @@
 #
 # Usage : bash scripts/deploy-local.sh                        (construit puis envoie origin/main)
 #         ROLLBACK_TO=<horodatage> bash scripts/deploy-local.sh   (retour arrière, sans construire)
+# DEPLOY_SHA=<commit> construit ce commit (déjà poussé) au lieu de origin/main, par exemple le commit du dernier gate vert.
 # Variables facultatives : DEPLOY_HOST (brindilo.com), DEPLOY_KEY (~/.ssh/brindilo_deploy),
 # DEPLOY_KNOWN_HOSTS (~/.ssh/brindilo_known_hosts), SITE, STAGE (absente : préversion).
 set -euo pipefail
@@ -26,7 +27,7 @@ docker info >/dev/null 2>&1 || { echo "Docker ne répond pas : lancer Docker Des
 
 if [ -z "${ROLLBACK_TO:-}" ]; then
   git fetch -q origin main
-  SHA="$(git rev-parse origin/main)"
+  SHA="${DEPLOY_SHA:-$(git rev-parse origin/main)}"
   if [ -d "$WT" ]; then
     git -C "$WT" checkout -q --detach "$SHA"
   else
