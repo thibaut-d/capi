@@ -1,124 +1,261 @@
 {
   "id": "du-vert-sur-le-terreau",
   "domain": "23-diagnostic-lire-la-plante",
-  "title": { "fr": "Du vert sur le terreau" },
+  "title": {
+    "fr": "Du vert sur le terreau"
+  },
   "level": 1,
   "scope": "piment",
   "status": "published",
-  "summary": { "fr": "Tu sauras ce qu'est le vert sur ton terreau, quand il gêne, et comment assécher la surface." },
-  "brief": { "fr": "Page de Plant Doctor (action). Quatre causes dans l'ordre de contrôle : arrosage (surface qui reste mouillée), trous bouchés, terreau vieux et tassé, ombre et air calme et humide. Sources : Maryland (algues et champignons sur terreau de plantes d'intérieur : « pas en général nuisibles », mais un tapis épais sèche en croûte qui gêne l'eau et peut attirer des moucherons), RHS (algues, hépatiques, mousses sur pots : causes et gestes sans produit, pas de produit ménager), UC IPM (algues et mousses : signe possible d'un sol qui draine mal ou d'un arrosage excessif ; page non écrite pour les pots). Aucune source lue ne chiffre un intervalle d'arrosage ni la fréquence des causes. Pages sur les plantes en pot en général, pas sur le piment : dit. Aucune photo libre trouvée : picto de repli. Le vert dit souvent « surface trop mouillée » : formulé avec « souvent ». Renvoi vers « Terreau qui reste mouillé » et vers les moucherons." },
+  "summary": {
+    "fr": "Tu sauras ce qu'est le vert sur ton terreau, quand il gêne, et comment assécher la surface."
+  },
+  "brief": {
+    "fr": "Page de Plant Doctor (action). Quatre causes dans l'ordre de contrôle : arrosage (surface qui reste mouillée), trous bouchés, terreau vieux et tassé, ombre et air calme et humide. Sources : Maryland (algues et champignons sur terreau de plantes d'intérieur : « pas en général nuisibles », mais un tapis épais sèche en croûte qui gêne l'eau et peut attirer des moucherons), RHS (algues, hépatiques, mousses sur pots : causes et gestes sans produit, pas de produit ménager), UC IPM (algues et mousses : signe possible d'un sol qui draine mal ou d'un arrosage excessif ; page non écrite pour les pots). Aucune source lue ne chiffre un intervalle d'arrosage ni la fréquence des causes. Pages sur les plantes en pot en général, pas sur le piment : dit. Aucune photo libre trouvée : picto de repli. Le vert dit souvent « surface trop mouillée » : formulé avec « souvent ». Renvoi vers « Terreau qui reste mouillé » et vers les moucherons."
+  },
   "body": [],
-  "related": ["terreau-qui-reste-mouille", "pourquoi-des-moucherons", "perlite-pouzzolane-ou-pierre-ponce", "drainage", "croute-dure-ou-blanche-sur-le-terreau"],
-  "tags": ["diagnostic", "algues", "mousse", "vert sur le terreau", "terreau", "plant doctor"],
+  "related": [
+    "terreau-qui-reste-mouille",
+    "pourquoi-des-moucherons",
+    "perlite-pouzzolane-ou-pierre-ponce",
+    "drainage",
+    "croute-dure-ou-blanche-sur-le-terreau"
+  ],
+  "tags": [
+    "diagnostic",
+    "algues",
+    "mousse",
+    "vert sur le terreau",
+    "terreau",
+    "plant doctor"
+  ],
   "screens": [
     {
       "id": "ce-que-tu-vois",
       "icon": "leaf",
       "image": "guide/plant-doctor/du-vert-sur-le-terreau/hepatique-pot.webp",
-      "title": { "fr": "Ce que tu vois" },
-      "text": { "fr": "Le dessus du terreau devient vert, en fine couche ou en plaques plates : souvent sans gravité, mais le dessus reste trop mouillé. La photo montre une autre plante en pot, pas un piment." },
+      "title": {
+        "fr": "Ce que tu vois"
+      },
+      "text": {
+        "fr": "Le dessus du terreau devient vert, en fine couche ou en plaques plates : souvent sans gravité, mais le dessus reste trop mouillé. La photo montre une autre plante en pot, pas un piment."
+      },
       "details": {
-        "text": { "fr": "Université du Maryland : algues et champignons forment une couche sur le terreau humide, et leur croissance n'est en général pas nuisible aux plantes. Un tapis épais peut sécher et former une croûte qui gêne l'entrée de l'eau, et attirer des moucherons dont les larves mangent les racines. Royal Horticultural Society : algues, hépatiques et mousses peuvent freiner la croissance dans certains cas, par exemple en empêchant l'eau d'entrer dans un pot, et elles sont liées à un terreau tassé, à un mauvais drainage et à un manque de lumière. UC IPM : beaucoup d'algues et de mousses indiquent parfois un sol qui draine mal ou un arrosage excessif, mais cette page ne parle pas des pots. Ces pages portent sur les plantes en pot et les jardins en général, pas sur le piment seul. Aucune photo libre n'a été trouvée : l'écran montre un picto." },
+        "text": {
+          "fr": "Université du Maryland : algues et champignons forment une couche sur le terreau humide, et leur croissance n'est en général pas nuisible aux plantes. Un tapis épais peut sécher et former une croûte qui gêne l'entrée de l'eau, et attirer des moucherons dont les larves mangent les racines. Royal Horticultural Society : algues, hépatiques et mousses peuvent freiner la croissance dans certains cas, par exemple en empêchant l'eau d'entrer dans un pot, et elles sont liées à un terreau tassé, à un mauvais drainage et à un manque de lumière. UC IPM : beaucoup d'algues et de mousses indiquent parfois un sol qui draine mal ou un arrosage excessif, mais cette page ne parle pas des pots. Ces pages portent sur les plantes en pot et les jardins en général, pas sur le piment seul. Aucune photo libre n'a été trouvée : l'écran montre un picto."
+        },
         "sources": [
-          { "label": "Université du Maryland, Algae and fungal growth on the soil of indoor plants", "url": "https://extension.umd.edu/resource/algae-and-fungal-growth-soil-indoor-plants", "grade": "B" },
-          { "label": "Royal Horticultural Society, Algae, liverworts and mosses on borders and containers", "url": "https://www.rhs.org.uk/biodiversity/algae-liverworts-moss-on-borders-containers", "grade": "B" },
-          { "label": "UC IPM, Algae, lichens and mosses", "url": "https://ipm.ucanr.edu/home-and-landscape/algae-lichens-and-mosses/", "grade": "B" }
+          {
+            "label": "Université du Maryland, Algae and fungal growth on the soil of indoor plants",
+            "url": "https://extension.umd.edu/resource/algae-and-fungal-growth-soil-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, Algae, liverworts and mosses on borders and containers",
+            "url": "https://www.rhs.org.uk/biodiversity/algae-liverworts-moss-on-borders-containers",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Algae, lichens and mosses",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/algae-lichens-and-mosses/",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "quel-vert",
       "icon": "magnifier",
-      "title": { "fr": "Regarde de près" },
-      "text": { "fr": "Les gestes sont les mêmes pour tous ces verts. Les hépatiques sont de petites plantes plates, sans vraies racines." },
+      "title": {
+        "fr": "Regarde de près"
+      },
+      "text": {
+        "fr": "Les gestes sont les mêmes pour tous ces verts. Les hépatiques sont de petites plantes plates, sans vraies racines."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Une fine couche verte, poudreuse quand elle sèche : des algues" },
-          { "fr": "Une gelée verte quand c'est mouillé, noire et croûteuse sec : Nostoc, une cyanobactérie (une sorte de bactérie)" },
-          { "fr": "Des plaques vertes plates qui se chevauchent : des hépatiques" },
-          { "fr": "Un tapis, des touffes ou des coussins : de la mousse" }
+          {
+            "fr": "Une fine couche verte, poudreuse quand elle sèche : des algues"
+          },
+          {
+            "fr": "Une gelée verte quand c'est mouillé, noire et croûteuse sec : Nostoc, une cyanobactérie, une sorte de bactérie"
+          },
+          {
+            "fr": "Des plaques vertes plates qui se chevauchent : des hépatiques"
+          },
+          {
+            "fr": "Un tapis, des touffes ou des coussins : de la mousse"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Royal Horticultural Society : les algues forment une fine couche verte à la surface du terreau, poudreuse à sec ; Nostoc, une cyanobactérie, forme des masses vertes gélatineuses quand elles sont mouillées ; les hépatiques sont des plantes basses, plates, sans vraies tiges ni feuilles ni racines ; les mousses forment des tapis, des touffes ou des coussins. La page ne donne pas de clé d'identification complète. Elle propose les mêmes gestes pour tous : éviter la saturation, dégager le drainage, retirer la croissance." },
+        "text": {
+          "fr": "Royal Horticultural Society : les algues forment une fine couche verte à la surface du terreau, poudreuse à sec ; Nostoc, une cyanobactérie, forme des masses vertes gélatineuses quand elles sont mouillées ; les hépatiques sont des plantes basses, plates, sans vraies tiges ni feuilles ni racines ; les mousses forment des tapis, des touffes ou des coussins. La page ne donne pas de clé d'identification complète. Elle propose les mêmes gestes pour tous : éviter la saturation, dégager le drainage, retirer la croissance."
+        },
         "sources": [
-          { "label": "Royal Horticultural Society, Algae, liverworts and mosses on borders and containers", "url": "https://www.rhs.org.uk/biodiversity/algae-liverworts-moss-on-borders-containers", "grade": "B" }
+          {
+            "label": "Royal Horticultural Society, Algae, liverworts and mosses on borders and containers",
+            "url": "https://www.rhs.org.uk/biodiversity/algae-liverworts-moss-on-borders-containers",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "les-causes",
       "icon": "search",
-      "title": { "fr": "Vérifie dans cet ordre" },
-      "text": { "fr": "Du plus simple à contrôler au plus compliqué. Regarde avant d'agir : le vert aime un dessus qui reste mouillé." },
+      "title": {
+        "fr": "Vérifie dans cet ordre"
+      },
+      "text": {
+        "fr": "Du plus simple à contrôler au plus compliqué. Regarde avant d'agir : le vert aime un dessus qui reste mouillé."
+      },
       "block": {
         "kind": "stepFlow",
         "items": [
-          { "fr": "Arrosage. Le dessus du terreau reste-t-il mouillé longtemps ?" },
-          { "fr": "Trous. L'eau sort-elle bien par le bas ?" },
-          { "fr": "Terreau. Est-il vieux, serré, tassé ?" },
-          { "fr": "Lumière et air. Le pot est-il à l'ombre, dans un air calme et humide ?" }
+          {
+            "fr": "Arrosage. Le dessus du terreau reste-t-il mouillé longtemps ?"
+          },
+          {
+            "fr": "Trous. L'eau sort-elle bien par le bas ?"
+          },
+          {
+            "fr": "Terreau. Est-il vieux, serré, tassé ?"
+          },
+          {
+            "fr": "Lumière et air. Le pot est-il à l'ombre, dans un air calme et humide ?"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Aucune source lue ne donne la fréquence de ces causes : l'ordre suit la facilité du contrôle. Royal Horticultural Society, pour les pots : terreau vieux ou tassé, pot trop serré, arrosage excessif, ombre. Université du Maryland : surface qui reste humide, air qui circule mal entre les pots." },
+        "text": {
+          "fr": "Aucune source lue ne donne la fréquence de ces causes : l'ordre suit la facilité du contrôle. Royal Horticultural Society, pour les pots : terreau vieux ou tassé, pot trop serré, arrosage excessif, ombre. Université du Maryland : surface qui reste humide, air qui circule mal entre les pots."
+        },
         "sources": [
-          { "label": "Royal Horticultural Society, Algae, liverworts and mosses on borders and containers", "url": "https://www.rhs.org.uk/biodiversity/algae-liverworts-moss-on-borders-containers", "grade": "B" },
-          { "label": "Université du Maryland, Algae and fungal growth on the soil of indoor plants", "url": "https://extension.umd.edu/resource/algae-and-fungal-growth-soil-indoor-plants", "grade": "B" }
+          {
+            "label": "Royal Horticultural Society, Algae, liverworts and mosses on borders and containers",
+            "url": "https://www.rhs.org.uk/biodiversity/algae-liverworts-moss-on-borders-containers",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Algae and fungal growth on the soil of indoor plants",
+            "url": "https://extension.umd.edu/resource/algae-and-fungal-growth-soil-indoor-plants",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "regle-l-arrosage",
       "icon": "droplet",
-      "title": { "fr": "Si le dessus reste mouillé" },
-      "text": { "fr": "Laisse le dessus sécher entre deux arrosages. Si le vert fait un tapis épais qui sèche en croûte, brise-le ou retire-le avec un peu de terreau." },
+      "title": {
+        "fr": "Si le dessus reste mouillé"
+      },
+      "text": {
+        "fr": "Laisse le dessus sécher entre deux arrosages. Si le vert fait un tapis épais qui sèche en croûte, brise-le ou retire-le avec un peu de terreau."
+      },
       "details": {
-        "text": { "fr": "Université du Maryland : laisser la surface sécher entre les arrosages ; si un tapis se forme, le briser avec un petit outil comme une fourche, ou retirer et jeter la couche de terreau avec le tapis ; un tapis peut attirer des moucherons (voir la page « Pourquoi des moucherons ? »). Royal Horticultural Society : retirer la croissance, ne pas laisser le terreau saturé, et ne pas verser de produit ménager (vinaigre, eau de Javel, bicarbonate, sel) qui abîme souvent les plantes et le sol. UC IPM : espacer les arrosages autant que la santé de la plante le permet. Aucune source lue ne donne d'intervalle en jours ; la page « Terreau qui reste mouillé » dit comment juger le moment d'arroser." },
+        "text": {
+          "fr": "Université du Maryland : laisser la surface sécher entre les arrosages ; si un tapis se forme, le briser avec un petit outil comme une fourche, ou retirer et jeter la couche de terreau avec le tapis ; un tapis peut attirer des moucherons (voir la page « Pourquoi des moucherons ? »). Royal Horticultural Society : retirer la croissance, ne pas laisser le terreau saturé, et ne pas verser de produit ménager (vinaigre, eau de Javel, bicarbonate, sel) qui abîme souvent les plantes et le sol. UC IPM : espacer les arrosages autant que la santé de la plante le permet. Aucune source lue ne donne d'intervalle en jours ; la page « Terreau qui reste mouillé » dit comment juger le moment d'arroser."
+        },
         "sources": [
-          { "label": "Université du Maryland, Algae and fungal growth on the soil of indoor plants", "url": "https://extension.umd.edu/resource/algae-and-fungal-growth-soil-indoor-plants", "grade": "B" },
-          { "label": "Royal Horticultural Society, Algae, liverworts and mosses on borders and containers", "url": "https://www.rhs.org.uk/biodiversity/algae-liverworts-moss-on-borders-containers", "grade": "B" },
-          { "label": "UC IPM, Algae, lichens and mosses", "url": "https://ipm.ucanr.edu/home-and-landscape/algae-lichens-and-mosses/", "grade": "B" }
+          {
+            "label": "Université du Maryland, Algae and fungal growth on the soil of indoor plants",
+            "url": "https://extension.umd.edu/resource/algae-and-fungal-growth-soil-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, Algae, liverworts and mosses on borders and containers",
+            "url": "https://www.rhs.org.uk/biodiversity/algae-liverworts-moss-on-borders-containers",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Algae, lichens and mosses",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/algae-lichens-and-mosses/",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "regle-les-trous",
       "icon": "pot",
-      "title": { "fr": "Si l'eau sort mal" },
-      "text": { "fr": "Vérifie que les trous du pot ne sont pas bouchés. Vide la soucoupe : le pot ne doit pas baigner." },
+      "title": {
+        "fr": "Si l'eau sort mal"
+      },
+      "text": {
+        "fr": "Vérifie que les trous du pot ne sont pas bouchés. Vide la soucoupe : le pot ne doit pas baigner."
+      },
       "details": {
-        "text": { "fr": "Royal Horticultural Society : pour un pot, vérifier que les trous de drainage sont dégagés et ne pas laisser le terreau saturé. Illinois Extension : une soucoupe amovible se vide pour que le terreau puisse sécher un peu. La page du guide « Terreau qui reste mouillé » détaille le pot, ses trous et sa soucoupe." },
+        "text": {
+          "fr": "Royal Horticultural Society : pour un pot, vérifier que les trous de drainage sont dégagés et ne pas laisser le terreau saturé. Illinois Extension : une soucoupe amovible se vide pour que le terreau puisse sécher un peu. La page du guide « Terreau qui reste mouillé » détaille le pot, ses trous et sa soucoupe."
+        },
         "sources": [
-          { "label": "Royal Horticultural Society, Algae, liverworts and mosses on borders and containers", "url": "https://www.rhs.org.uk/biodiversity/algae-liverworts-moss-on-borders-containers", "grade": "B" },
-          { "label": "Illinois Extension, Container drainage options", "url": "https://extension.illinois.edu/container-gardens/container-drainage-options", "grade": "B" }
+          {
+            "label": "Royal Horticultural Society, Algae, liverworts and mosses on borders and containers",
+            "url": "https://www.rhs.org.uk/biodiversity/algae-liverworts-moss-on-borders-containers",
+            "grade": "B"
+          },
+          {
+            "label": "Illinois Extension, Container drainage options",
+            "url": "https://extension.illinois.edu/container-gardens/container-drainage-options",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "regle-le-terreau",
       "icon": "texture",
-      "title": { "fr": "Si le terreau est tassé" },
-      "text": { "fr": "Au rempotage, prends un terreau qui laisse bien passer l'eau, et ne le tasse pas. Tu peux couvrir le dessus de gravier fin ou d'écorce fine." },
+      "title": {
+        "fr": "Si le terreau est tassé"
+      },
+      "text": {
+        "fr": "Au rempotage, prends un terreau qui laisse bien passer l'eau, et ne le tasse pas. Tu peux couvrir le dessus de gravier fin ou d'écorce fine."
+      },
       "details": {
-        "text": { "fr": "Royal Horticultural Society : pour les pots, rempoter dans un terreau qui draine bien, et couvrir le dessus de gravillons, de gravier ou d'écorce fine ; les mousses et hépatiques prospèrent quand le pot est trop serré et le terreau vieux et tassé. Penn State : au rempotage, le terreau ne doit pas être tassé au point de gêner l'eau et l'air. Aucune source lue ne dit quelle épaisseur de gravier ou d'écorce poser. Pour aérer un mélange, la page du guide « Perlite, pouzzolane ou pierre ponce ? » compare les roches légères." },
+        "text": {
+          "fr": "Royal Horticultural Society : pour les pots, rempoter dans un terreau qui draine bien, et couvrir le dessus de gravillons, de gravier ou d'écorce fine ; les mousses et hépatiques prospèrent quand le pot est trop serré et le terreau vieux et tassé. Penn State : au rempotage, le terreau ne doit pas être tassé au point de gêner l'eau et l'air. Aucune source lue ne dit quelle épaisseur de gravier ou d'écorce poser. Pour aérer un mélange, la page du guide « Perlite, pouzzolane ou pierre ponce ? » compare les roches légères."
+        },
         "sources": [
-          { "label": "Royal Horticultural Society, Algae, liverworts and mosses on borders and containers", "url": "https://www.rhs.org.uk/biodiversity/algae-liverworts-moss-on-borders-containers", "grade": "B" },
-          { "label": "Penn State Extension, Repotting houseplants", "url": "https://extension.psu.edu/repotting-houseplants", "grade": "B" }
+          {
+            "label": "Royal Horticultural Society, Algae, liverworts and mosses on borders and containers",
+            "url": "https://www.rhs.org.uk/biodiversity/algae-liverworts-moss-on-borders-containers",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Repotting houseplants",
+            "url": "https://extension.psu.edu/repotting-houseplants",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "regle-la-lumiere",
       "icon": "sun",
-      "title": { "fr": "Si le pot est à l'ombre" },
-      "text": { "fr": "Mets le pot dans un endroit plus lumineux. Laisse l'air circuler entre les pots." },
+      "title": {
+        "fr": "Si le pot est à l'ombre"
+      },
+      "text": {
+        "fr": "Mets le pot dans un endroit plus lumineux. Laisse l'air circuler entre les pots."
+      },
       "details": {
-        "text": { "fr": "Royal Horticultural Society : l'ombre et le manque de lumière favorisent algues, hépatiques et mousses ; pour les pots, les placer dans un endroit plus ensoleillé ou abrité. Université du Maryland : bien aérer entre les pots pour baisser l'humidité. Aucune source lue ne chiffre une durée de lumière ni un taux d'humidité." },
+        "text": {
+          "fr": "Royal Horticultural Society : l'ombre et le manque de lumière favorisent algues, hépatiques et mousses ; pour les pots, les placer dans un endroit plus ensoleillé ou abrité. Université du Maryland : bien aérer entre les pots pour baisser l'humidité. Aucune source lue ne chiffre une durée de lumière ni un taux d'humidité."
+        },
         "sources": [
-          { "label": "Royal Horticultural Society, Algae, liverworts and mosses on borders and containers", "url": "https://www.rhs.org.uk/biodiversity/algae-liverworts-moss-on-borders-containers", "grade": "B" },
-          { "label": "Université du Maryland, Algae and fungal growth on the soil of indoor plants", "url": "https://extension.umd.edu/resource/algae-and-fungal-growth-soil-indoor-plants", "grade": "B" }
+          {
+            "label": "Royal Horticultural Society, Algae, liverworts and mosses on borders and containers",
+            "url": "https://www.rhs.org.uk/biodiversity/algae-liverworts-moss-on-borders-containers",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Algae and fungal growth on the soil of indoor plants",
+            "url": "https://extension.umd.edu/resource/algae-and-fungal-growth-soil-indoor-plants",
+            "grade": "B"
+          }
         ]
       }
     }

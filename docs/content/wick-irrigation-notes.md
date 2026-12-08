@@ -26,6 +26,7 @@ honnête et c'est plus utile qu'une recette inventée.
   d'amateurs convergents). Au-delà, le haut du pot sèche même réservoir plein. Pour une étagère de
   30 cm : pot bas, réservoir plat, mèche courte — le montage du propriétaire est dans la bonne
   géométrie.
+- Correction du 2026-12-08 : les 10 cm de remontée viennent d'un bac de terre (AEN-157) et n'ont pas été mesurés en coco ; Mashhor 2020 (piment, coco-perlite) recommande le substrat de 25 cm plutôt que 15 cm. Le guide ne conseille donc plus « pot bas ».
 - **Réservoir profond > réservoir peu profond** en planter sub-irrigué sur poivron : 25 cm > 15 cm,
   et −24 % d'eau consommée par rapport à l'irrigation de surface
   ([Mashhor et al. 2020, *Sustainability*](https://doi.org/10.3390/su12031100)). Sur une étagère
@@ -44,13 +45,15 @@ honnête et c'est plus utile qu'une recette inventée.
 - **Les sels montent** : EC et pH les plus marqués **en haut du pot** en sub-irrigation (García-Santiago
   II ; Montesano 2015 : EC ×2 en surface). D'où le rinçage par le dessus périodique, même en système
   fermé.
-- **Engrais dans le réservoir = pourriture apicale** : fertiliser par la mèche plutôt que dans le
-  substrat augmente la pourriture apicale par excès d'ammonium chez la tomate
-  ([Kinoshita & Masuda 2012, Acta Hortic.](https://doi.org/10.17660/actahortic.2012.927.123)).
-  Ce n'est pas seulement un risque de colmatage : c'est un mécanisme nutritionnel. Réservoir à
-  l'eau claire ; l'engrais vient d'un substrat pré-enrichi (Coco Kaya) ou d'un engrais à libération
-  contrôlée dans le pot, ou d'un arrosage par le dessus à intervalle.
-- **Phase d'enracinement d'abord** : Lechuza impose 12 semaines et elho 10 semaines d'arrosage
+- **Engrais dans le réservoir** : une seule étude de mèche lue (Kinoshita et al. 2012, résumé, tomate forcée au Japon,
+  système « root-proof capillary wick ») a comparé un engrais liquide dans l'eau d'irrigation et un engrais à
+  libération lente : le liquide a donné un poids de fruits commercialisables plus élevé. L'étude ne parle ni de
+  pourriture apicale ni d'ammonium (lecture corrigée le 2026-12-08, la version précédente de ces notes lui faisait
+  dire l'inverse). Les sels qui montent en haut du pot (Mashhor 2020 sur piment, Montesano 2015 sur tomate) et le risque
+  de colmatage restent des raisons de prudence. Source en faveur de l'eau claire : Mississippi State, bac sub-irrigué
+  (pas d'engrais soluble dans le réservoir, sels solubles en hausse, racines brûlées). Choix du guide : réservoir à
+  l'eau claire, engrais par le dessus (Lechuza, un fabricant, prévoit au contraire l'engrais dans le réservoir).
+- **Phase d'enracinement d'abord** : Lechuza impose 12 semaines (pot où les racines plongent dans le réservoir ; la page elho relue le 2026-12-08 ne donne pas les 10 semaines relevées ici) d'arrosage
   classique par le dessus avant de basculer sur la mèche seule — les racines doivent atteindre la
   zone humide. Les tutoriels DIY sautent cette étape ; c'est l'échec n° 1 des amateurs (« racines
   qui n'atteignent jamais le réservoir, soif malgré réservoir plein »).
