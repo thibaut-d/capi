@@ -1,0 +1,307 @@
+{
+  "id": "intensite-lumineuse",
+  "domain": "06-lumiere",
+  "title": {
+    "fr": "Intensité lumineuse : la force de la lumière"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que veulent dire beaucoup ou peu de lumière pour une plante, sans compter."
+  },
+  "brief": {
+    "fr": "Page de chapitre Lumière, niveau 1, universelle avec un écran piment. Intensité lumineuse = la force de la lumière qui arrive sur les feuilles, dite d'abord en mots simples avant le lux et le PPFD (autres pages). Sources lues : Maryland Grows 2021 (fenêtre et moustiquaire retiennent de la lumière ; pousse en lumière faible ou forte), NC State (une place au sud à 8 pieds de la fenêtre peut déjà être faible), Illinois (extérieur 10 000 à 12 000 foot-candles contre 1 500 devant une fenêtre sud, ordres de grandeur du même texte), UNH (la distance change l'intensité, un piment qui mûrit demande plus de lumière qu'une plantule), Marcelis 2004 et Maier 2023 par renvoi. Aucun chiffre de lumière sûr pour un piment en pot : le texte visible le dit. Poivron de serre non présenté comme valant pour un piment en pot. Sécurité : ne pas regarder une lampe de près. Image utile : comparaison visuelle faible et forte lumière (TODO images)."
+  },
+  "body": [],
+  "related": [
+    "lux-ou-ppfd",
+    "ppfd",
+    "dli",
+    "pas-assez-de-lumiere",
+    "trop-de-lumiere",
+    "lumiere-derriere-une-vitre",
+    "orientation-d-une-fenetre",
+    "acclimater-au-soleil",
+    "distance-entre-lampe-et-plante",
+    "survivre-ou-produire-ce-que-la-lumiere-permet",
+    "comment-la-plante-utilise-la-lumiere"
+  ],
+  "tags": [
+    "lumière",
+    "intensité",
+    "luminosité",
+    "fenêtre",
+    "distance"
+  ],
+  "screens": [
+    {
+      "id": "c-est-quoi",
+      "icon": "sun",
+      "title": {
+        "fr": "La force de la lumière"
+      },
+      "text": {
+        "fr": "L'intensité lumineuse, c'est la force de la lumière qui tombe sur les feuilles. Plus la lumière est forte, plus la feuille peut travailler, jusqu'à une limite."
+      },
+      "details": {
+        "text": {
+          "fr": "Université de l'Illinois : l'intensité lumineuse désigne la luminosité ; elle se mesure en foot-candles avec un posemètre ou un luxmètre, et la lumière est l'un des facteurs les plus limitants. Université du Maryland : dans une maison, un éclairage insuffisant est en général ce qui limite la pousse et la floraison des plantes d'intérieur. La notion de limite vient de « Comment la plante utilise la lumière » et de « Photosynthèse » : au-delà d'un certain niveau, la feuille ne profite plus de plus de lumière. Les unités (lux, PPFD) sont dans « Lux ou PPFD ? » et « PPFD »."
+        },
+        "sources": [
+          {
+            "label": "University of Illinois Extension, Houseplants: Lighting",
+            "url": "https://extension.illinois.edu/houseplants/lighting",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Why light levels are important for indoor plant growth (Maryland Grows, 2021)",
+            "url": "https://marylandgrows.umd.edu/2021/12/29/why-light-levels-are-important-for-indoor-plant-growth/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dehors-dedans",
+      "icon": "window",
+      "title": {
+        "fr": "Dehors, bien plus fort que dedans"
+      },
+      "text": {
+        "fr": "Dehors, le soleil donne beaucoup plus de lumière que dans une pièce. Une vitre en retient déjà une part, et une moustiquaire en retient encore."
+      },
+      "details": {
+        "text": {
+          "fr": "Université de l'Illinois : dehors, le soleil peut donner de 10 000 à 12 000 foot-candles, alors qu'à l'intérieur il n'entre qu'une petite part de cette lumière ; la même page note 1 500 foot-candles devant une fenêtre au sud, et des niveaux plus bas à mesure qu'on s'éloigne ou que la fenêtre regarde le nord. Comparer ces deux chiffres du même texte est notre calcul : devant la meilleure fenêtre, on est déjà à une fraction de la lumière du dehors. Université du Maryland : les fenêtres bloquent une part étonnante de l'intensité du soleil par rapport au même endroit juste dehors, et une moustiquaire à l'extérieur la réduit encore ; la plupart des lampes de la maison ne donnent pas assez d'énergie pour qu'une plante survive ou prospère à long terme. NC State : une vitre sale bloque aussi une part importante de la lumière. Aucune de ces sources ne mesure la lumière derrière une fenêtre pour un piment : voir « Lumière derrière une vitre »."
+        },
+        "sources": [
+          {
+            "label": "University of Illinois Extension, Houseplants: Lighting",
+            "url": "https://extension.illinois.edu/houseplants/lighting",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Why light levels are important for indoor plant growth (Maryland Grows, 2021)",
+            "url": "https://marylandgrows.umd.edu/2021/12/29/why-light-levels-are-important-for-indoor-plant-growth/",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension (comté de Richmond), Light considerations for indoor plants",
+            "url": "https://richmond.ces.ncsu.edu/news/light-considerations-for-indoor-plants/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-distance",
+      "icon": "ruler",
+      "title": {
+        "fr": "Plus loin, bien moins de lumière"
+      },
+      "text": {
+        "fr": "Quand on s'éloigne d'une fenêtre ou d'une lampe, la lumière baisse vite. À quelques mètres de la vitre, une place peut déjà manquer de lumière."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Près de la vitre : le plus de lumière"
+          },
+          {
+            "fr": "Loin de la vitre : bien moins"
+          },
+          {
+            "fr": "Une lampe de plantes : plus tu l'éloignes, moins elle éclaire. Voir « Distance entre lampe et plante »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : l'intensité baisse rapidement quand on s'éloigne d'une fenêtre ou d'une source de lumière, et une fenêtre au sud en plein soleil peut devenir un endroit trop sombre pour pousser si la plante est reculée de seulement 8 pieds, soit environ 2,4 mètres (conversion : notre calcul). UNH : la distance change fortement l'intensité d'une lampe, quel que soit le nombre de lumens annoncé. Illinois : les niveaux donnés vont de 75 foot-candles à plusieurs mètres de la fenêtre à 1 500 devant une fenêtre sud. Ces textes parlent de plantes d'intérieur en général, pas du piment."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension (comté de Richmond), Light considerations for indoor plants",
+            "url": "https://richmond.ces.ncsu.edu/news/light-considerations-for-indoor-plants/",
+            "grade": "B"
+          },
+          {
+            "label": "University of New Hampshire Extension, Optimizing plant growth with indoor lighting Q&A (2021)",
+            "url": "https://extension.unh.edu/blog/optimizing-plant-growth-indoor-lighting-qa",
+            "grade": "B"
+          },
+          {
+            "label": "University of Illinois Extension, Houseplants: Lighting",
+            "url": "https://extension.illinois.edu/houseplants/lighting",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trop-peu",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Trop peu : la plante s'étire"
+      },
+      "text": {
+        "fr": "Sans assez de lumière, la tige s'allonge et reste fine, et les feuilles pâlissent. Voir « Pas assez de lumière » pour les gestes."
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Maryland : à la lumière faible, les entre-nœuds, les parties de tige entre deux feuilles, s'allongent pour que chaque feuille capte plus de lumière ; la plante s'étire et on dit qu'elle est étiolée ; les nouvelles feuilles mûrissent plus grandes que la moyenne, la croissance ralentit et la plante peut refuser de fleurir. NC State : une plante qui manque de lumière devient « leggy », longue et grêle, se penche vers la lumière et perd de la couleur. Ces textes parlent de plantes d'intérieur en général : voir « Pas assez de lumière » pour ce qui concerne le piment."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Why light levels are important for indoor plant growth (Maryland Grows, 2021)",
+            "url": "https://marylandgrows.umd.edu/2021/12/29/why-light-levels-are-important-for-indoor-plant-growth/",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension (comté de Richmond), Light considerations for indoor plants",
+            "url": "https://richmond.ces.ncsu.edu/news/light-considerations-for-indoor-plants/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trop",
+      "icon": "fire",
+      "title": {
+        "fr": "Trop : les feuilles brûlent"
+      },
+      "text": {
+        "fr": "Une feuille s'adapte à la lumière où elle a poussé. Un brusque plein soleil peut donc la brûler : voir « Acclimater au soleil »."
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Maryland : les feuilles se développent en fonction des conditions du moment et ont peu de moyens de changer une fois mûres ; c'est une raison pour laquelle une plante qui change de lieu peut perdre des feuilles ; trop de lumière peut blanchir ou roussir le feuillage, les nouvelles feuilles mûrissent plus petites, et la plante peut aussi rougir pour se protéger. Voir « Trop de lumière » pour reconnaître et traiter, et « Acclimater au soleil » pour l'habituer peu à peu."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Why light levels are important for indoor plant growth (Maryland Grows, 2021)",
+            "url": "https://marylandgrows.umd.edu/2021/12/29/why-light-levels-are-important-for-indoor-plant-growth/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "force-et-heures",
+      "icon": "clock",
+      "title": {
+        "fr": "La force et les heures"
+      },
+      "text": {
+        "fr": "Pour la plante, ce qui compte aussi, c'est le total de la journée : la force de la lumière fois les heures. Ce total s'appelle le DLI : voir « DLI »."
+      },
+      "details": {
+        "text": {
+          "fr": "Virginia Cooperative Extension (SPES-720) : le DLI est calculé avec le PPFD au sommet de la plante et le nombre d'heures d'éclairage ; c'est la formule reprise dans « DLI ». Le texte précise que la valeur juste du DLI est en partie subjective et dépend du coût et de l'objectif."
+        },
+        "sources": [
+          {
+            "label": "Virginia Cooperative Extension, Calculating and Using Daily Light Integral (SPES-720)",
+            "url": "https://www.pubs.ext.vt.edu/SPES/spes-720/spes-720.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pour-le-piment",
+      "icon": "chili",
+      "title": {
+        "fr": "Et pour un piment ?"
+      },
+      "text": {
+        "fr": "Un piment qui mûrit ses fruits demande plus de lumière qu'une plantule. On ne connaît pas de chiffre sûr pour un piment en pot : regarde la plante."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Des feuilles longues et pâles, une tige fine : « Pas assez de lumière »"
+          },
+          {
+            "fr": "Des feuilles blanchies ou sèches : « Trop de lumière »"
+          },
+          {
+            "fr": "Les heures de lampe : « Durée d'éclairage »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UNH : un piment qui mûrit ses fruits a un besoin de lumière plus grand qu'une plantule ; la source ne donne pas de chiffre. Pour un poivron de serre, des chercheurs donnent 12 à 30 mol/m²/j de DLI pour une bonne production (Maier et coll. 2023, repères de seconde main), mais aucune source lue ne dit que ces chiffres valent pour un piment fort en pot : voir « DLI » et « Survivre ou produire ». Aucune source lue ne donne la force de lumière, en lux ou en PPFD, qu'il faut à un piment adulte."
+        },
+        "sources": [
+          {
+            "label": "University of New Hampshire Extension, Optimizing plant growth with indoor lighting Q&A (2021)",
+            "url": "https://extension.unh.edu/blog/optimizing-plant-growth-indoor-lighting-qa",
+            "grade": "B"
+          },
+          {
+            "label": "Maier et al. 2023, Light blocking film in a glasshouse impacts Capsicum annuum L. yield differentially across planting season (Front. Plant Sci. 14:1277037)",
+            "url": "https://www.frontiersin.org/articles/10.3389/fpls.2023.1277037/full",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-mesurer",
+      "icon": "eye",
+      "title": {
+        "fr": "Comment la mesurer ?"
+      },
+      "text": {
+        "fr": "L'œil juge mal la lumière, car il s'adapte à la pénombre. Pour mesurer, on utilise un capteur, avec ses limites."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Lux et PPFD, deux façons de mesurer : « Lux ou PPFD ? »"
+          },
+          {
+            "fr": "Mesurer avec un téléphone : « Mesurer le PPFD avec son téléphone »"
+          },
+          {
+            "fr": "Fais brancher la lampe par un adulte, loin de l'eau."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Par prudence, ne regarde pas une lampe allumée de près, même pour la mesurer."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Voir « Lux ou PPFD ? » : l'œil est le plus sensible au vert et s'adapte à la pénombre, donc il ne peut pas juger la lumière que reçoit une plante. Université du Minnesota (plantes d'intérieur) : les lumens disent la clarté pour l'œil et ne mesurent pas les longueurs d'onde utiles aux plantes. Ne pas regarder une LED de près est une prudence de la page : aucune source lue ne traite des yeux devant une LED."
+        },
+        "sources": [
+          {
+            "label": "University of New Hampshire Extension, Optimizing plant growth with indoor lighting Q&A (2021)",
+            "url": "https://extension.unh.edu/blog/optimizing-plant-growth-indoor-lighting-qa",
+            "grade": "B"
+          },
+          {
+            "label": "Virginia Cooperative Extension, Calculating and Using Daily Light Integral (SPES-720)",
+            "url": "https://www.pubs.ext.vt.edu/SPES/spes-720/spes-720.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Lighting for indoor plants and starting seeds",
+            "url": "https://extension.umn.edu/houseplants/light-requirements-houseplants",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

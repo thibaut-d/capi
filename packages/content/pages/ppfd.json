@@ -1,0 +1,359 @@
+{
+  "id": "ppfd",
+  "domain": "06-lumiere",
+  "title": {
+    "fr": "PPFD : la lumière reçue à chaque seconde"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que mesure le PPFD, où le mesurer, et quels chiffres ont servi dans des essais."
+  },
+  "brief": {
+    "fr": "Page de chapitre Lumière, niveau 2, universelle avec écran piment. PPFD = µmol par mètre carré et par seconde, bande 400-700 nm (Virginia Tech SPES-720, Oklahoma State HLA-6450) ; PPF = lumière émise par la lampe en µmol par seconde ; mesure au sommet des feuilles, lampe allumée (VT, OSU), centre contre bords (Harbick et Mattson 2022). Repères alignés sur les pages publiées « DLI », « Lux ou PPFD ? », « Survivre ou produire » : 10 000 lux au soleil font environ 185 de PPFD (Thimijan et Heins 1983) ; DLI = PPFD × heures × 0,0036 ; 200 de PPFD pendant 16 heures font 11,5, jugé insuffisant par Virginia Tech pour la plupart des cultures de fruits ; poivron de serre 12 à 30 de DLI (Maier 2023, repères de seconde main), dit comme tel, jamais comme valable pour un piment en pot. Le brouillon de fiche « Régler sa lumière » (150-250, 250-400, 350-500 par stade, DLI 20) n'est pas une source : ses chiffres ne sont pas repris. Chiffres d'essais cités avec leur conditions : poivron doux 250 pendant 11 h (Si et Heins 1996), 400-500 pendant 14 h (Cruz-Huerta 2010), piment nain 45 à 66 (Choi 2023), 225 près des tubes contre moins de 50 sans lampe (Tiwari 2022). Aucun PPFD sûr pour un piment en pot : dit. Sécurité : adulte, lampe chaude, ne pas regarder la LED. Image utile : schéma de la pluie de grains de lumière (TODO images)."
+  },
+  "body": [],
+  "related": [
+    "lux-ou-ppfd",
+    "dli",
+    "mesurer-le-ppfd-avec-son-telephone",
+    "lire-une-carte-ppfd",
+    "quelle-puissance-de-led",
+    "unites-et-conversions",
+    "intensite-lumineuse",
+    "photosynthese",
+    "survivre-ou-produire-ce-que-la-lumiere-permet",
+    "distance-entre-lampe-et-plante",
+    "securite-electrique-et-eau",
+    "lumiere-derriere-une-vitre"
+  ],
+  "tags": [
+    "lumière",
+    "PPFD",
+    "µmol",
+    "photons",
+    "mesure",
+    "DLI"
+  ],
+  "screens": [
+    {
+      "id": "c-est-quoi",
+      "icon": "sun",
+      "title": {
+        "fr": "Le PPFD, des grains de lumière"
+      },
+      "text": {
+        "fr": "Le PPFD compte les grains de lumière utiles qui tombent sur une surface, chaque seconde. On l'écrit en µmol par mètre carré et par seconde."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un µmol est un très petit paquet de grains de lumière : voir « Unités et conversions »"
+          },
+          {
+            "fr": "Il compte seulement la lumière de 400 à 700 nm, celle que la plante utilise"
+          },
+          {
+            "fr": "PPFD veut dire densité de flux de photons photosynthétiques"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Virginia Cooperative Extension (SPES-720, tableau 1) : le PPFD et le PAR, rayonnement photosynthétiquement actif, se comptent en µmol par mètre carré et par seconde sur la bande de 400 à 700 nm ; le DLI se compte en mol par mètre carré et par jour. Oklahoma State : le PPFD est la quantité de lumière qui atteint une surface donnée. OpenStax 8.2 : pour les plantes, la bande de 400 à 700 nm s'appelle rayonnement photosynthétiquement actif. « Grains de lumière » est le mot de la page pour les photons."
+        },
+        "sources": [
+          {
+            "label": "Virginia Cooperative Extension, Calculating and Using Daily Light Integral (SPES-720)",
+            "url": "https://www.pubs.ext.vt.edu/SPES/spes-720/spes-720.html",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, LED grow lights for plant production (HLA-6450)",
+            "url": "https://extension.okstate.edu/fact-sheets/led-grow-lights-for-plant-production",
+            "grade": "B"
+          },
+          {
+            "label": "OpenStax, Biology 2e, 8.2 The Light-Dependent Reactions of Photosynthesis",
+            "url": "https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ppf-ou-ppfd",
+      "icon": "scales",
+      "title": {
+        "fr": "Ne confonds pas avec le PPF"
+      },
+      "text": {
+        "fr": "Le PPF est toute la lumière que la lampe émet. Le PPFD est la part qui arrive à un endroit précis."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "PPF : en µmol par seconde, une valeur de la lampe"
+          },
+          {
+            "fr": "PPFD : en µmol par mètre carré et par seconde, une valeur d'un endroit sous la lampe"
+          },
+          {
+            "fr": "La puissance d'une lampe : voir « Quelle puissance de LED ? »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State : le PPF est la quantité totale de lumière produite chaque seconde par une source, le PPFD celle qui atteint une surface donnée ; le PPF d'une LED peut aller de 13 à 2 000 selon l'appareil (la fiche écrit le PPF avec « par mètre carré » : c'est une erreur d'unité, le PPF se compte en µmol par seconde). Les chiffres de la boîte d'une lampe sont des chiffres de fabricant, grade D : voir « Lire la carte PPFD d'une lampe » pour les lire."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, LED grow lights for plant production (HLA-6450)",
+            "url": "https://extension.okstate.edu/fact-sheets/led-grow-lights-for-plant-production",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ou-mesurer",
+      "icon": "ruler",
+      "title": {
+        "fr": "Où mesurer ?"
+      },
+      "text": {
+        "fr": "Mesure à la hauteur des feuilles du haut, lampe allumée. Le PPFD change avec la hauteur et avec l'endroit sous la lampe."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Un adulte allume la lampe, comme d'habitude."
+          },
+          {
+            "fr": "Place le capteur à la hauteur des feuilles du haut."
+          },
+          {
+            "fr": "Lis le chiffre, puis refais-le à d'autres endroits : au centre, puis près des bords."
+          },
+          {
+            "fr": "Par prudence, ne regarde pas la LED de près, et ne touche pas la lampe : elle peut chauffer."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Virginia Tech : le PPFD se prend au sommet de la plante (« top of the canopy ») ; rapprocher les lampes augmente nettement le PPFD mais baisse l'uniformité de la lumière. Oklahoma State : la mesure se fait au niveau du couvert, avec une couverture homogène recherchée. Harbick et Mattson 2022 : sous des rangées de lampes, le PPFD est plus haut au centre qu'aux bords et aux coins. Mesurer au centre puis près des bords est notre suggestion de bon sens, non un test publié. Les gestes sur le téléphone et ses limites : voir « Mesurer le PPFD avec son téléphone » ; la carte d'un fabricant : « Lire la carte PPFD d'une lampe »."
+        },
+        "sources": [
+          {
+            "label": "Virginia Cooperative Extension, Calculating and Using Daily Light Integral (SPES-720)",
+            "url": "https://www.pubs.ext.vt.edu/SPES/spes-720/spes-720.html",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, LED grow lights for plant production (HLA-6450)",
+            "url": "https://extension.okstate.edu/fact-sheets/led-grow-lights-for-plant-production",
+            "grade": "B"
+          },
+          {
+            "label": "Harbick et Mattson 2022, Optimization of spatial lighting uniformity using non-planar arrays and PPFD modulation (Acta Horticulturae 1337)",
+            "url": "https://ars.usda.gov/ARSUserFiles/50820500/GPRG/2022PulicationsandSummaries/2022_Optimization%20of%20spatial%20lighting%20uniformity%20using%20nonplanar%20arrays%20and%20photosynthetic%20photon%20flux%20density.pdf",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "echelle",
+      "icon": "mountain",
+      "title": {
+        "fr": "Des ordres de grandeur"
+      },
+      "text": {
+        "fr": "Le plein soleil donne environ 2 000. Derrière une vitre ou loin d'une lampe, la lumière tombe bien plus bas."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Plein soleil : environ 2 000"
+          },
+          {
+            "fr": "10 000 lux au soleil : environ 185 de PPFD (voir « Lux ou PPFD ? »)"
+          },
+          {
+            "fr": "Beaucoup de plantes : la feuille ne profite plus de plus de lumière entre 500 et 1 000"
+          },
+          {
+            "fr": "Poivron de serre : vers 1 500. Un piment fort en pot : on ne sait pas"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Revue de la thèse de Cruz-Huerta (2010) : la plupart des plantes de type C3 atteignent leur plafond entre 500 et 1 000, le plein soleil étant d'environ 2 000 (Taiz et Zeiger 2006, non relu) ; pour des poivrons de serre, un plafond vers 1 500 (E-Jaimez et coll. 2005, non relu). Thimijan et Heins 1983 : 54 lux pour 1 µmol par mètre carré et par seconde pour le soleil et le ciel, soit environ 185 de PPFD pour 10 000 lux ; ce facteur change avec la lumière (74 pour un fluorescent blanc froid) et aucune LED n'y figure. Les chiffres du plein soleil et du plafond sont des ordres de grandeur de seconde main : voir « Photosynthèse » et « Lumière derrière une vitre »."
+        },
+        "sources": [
+          {
+            "label": "Cruz-Huerta 2010, thèse de l'Université de Floride (revue de littérature et essais sur le poivron doux)",
+            "url": "https://ufdcimages.uflib.ufl.edu/uf/e0/04/12/06/00001/cruzhuerta_n.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Thimijan et Heins 1983, Photometric, radiometric, and quantum light units of measure (HortScience 18:818-822)",
+            "url": "https://journals.ashs.org/view/journals/hortsci/18/6/article-p818.xml",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "essais",
+      "icon": "flask",
+      "title": {
+        "fr": "Ce que des essais ont utilisé"
+      },
+      "text": {
+        "fr": "Voici le PPFD qu'ont utilisé des essais sur le poivron et sur le piment. Ce ne sont pas des cibles pour un piment en pot."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Jeunes poivrons doux, 11 heures par jour : 250"
+          },
+          {
+            "fr": "Jeunes poivrons doux, 14 heures par jour : 400 à 500"
+          },
+          {
+            "fr": "Piment nain, essais en chambre de culture : 45 à 66"
+          },
+          {
+            "fr": "Tunnel d'hiver, poivrons : moins de 50 sans lampe dans le feuillage, 225 près des tubes"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Si et Heins 1996 (poivron doux 'Resistant Giant no. 4', plaquettes de semis, chambre de culture) : 250 µmol/m²/s pendant 11 heures par jour, soit 9,9 mol/m²/j, par des fluorescents blanc froid et des ampoules à incandescence. Cruz-Huerta 2010 (plants de poivron doux de variétés commerciales, chambre de culture à 22/20 °C) : 450 à 500 au-dessus du feuillage pour 14 heures, 400 à 500 dans l'essai suivant, avec fluorescents et incandescence. Choi et coll. 2023 (piment annuum nain 'MicroPep Red', chambre de culture, protocole de sélection accélérée) : 66,2 sous fluorescents pour comparer les durées de jour, 45 sous LED blanches dans les essais de rouge lointain. Tiwari et coll. 2022 (poivron 'Cannon', tunnel non chauffé en hiver) : dans le feuillage sous 1,5 m, en général moins de 50 et souvent moins de 20 sans lampe, et 225 en moyenne près des tubes blanc froid de 32 W par mètre. Ce sont des conditions de recherche, des variétés précises, parfois des poivrons doux : aucun de ces essais ne dit quel PPFD vise un piment fort en pot."
+        },
+        "sources": [
+          {
+            "label": "Si et Heins 1996, Influence of day and night temperatures on sweet pepper seedling development (J. Amer. Soc. Hort. Sci. 121:699-704)",
+            "url": "https://doi.org/10.21273/JASHS.121.4.699",
+            "grade": "A"
+          },
+          {
+            "label": "Cruz-Huerta 2010, thèse de l'Université de Floride (revue de littérature et essais sur le poivron doux)",
+            "url": "https://ufdcimages.uflib.ufl.edu/uf/e0/04/12/06/00001/cruzhuerta_n.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Choi et al. 2023, Development of a speed breeding protocol with flowering gene investigation in pepper (Front. Plant Sci. 14:1151765)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10569693/",
+            "grade": "A"
+          },
+          {
+            "label": "Tiwari et al. 2022, Daytime or edge-of-daytime intra-canopy illumination improves the fruit set of bell pepper at passive conditions in the winter (Plants 11:424)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8838261/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ppfd-et-dli",
+      "icon": "clock",
+      "title": {
+        "fr": "PPFD, heures et DLI"
+      },
+      "text": {
+        "fr": "PPFD fois heures fois 0,0036 donne le DLI du jour. Avec 200 de PPFD pendant 16 heures, on obtient environ 11,5 : voir « DLI »."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "12 de DLI en 16 heures de lampe seule : un PPFD moyen d'environ 210"
+          },
+          {
+            "fr": "30 de DLI en 16 heures de lampe seule : environ 520"
+          },
+          {
+            "fr": "12 à 30, ce sont des chiffres de poivron de serre. On ne sait pas s'ils valent pour un piment en pot"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Virginia Tech (SPES-720) : DLI = PPFD × 3 600 × heures / 1 000 000 ; l'exemple de 200 µmol/m²/s pendant 16 heures donne 11,5 mol/m²/j, un niveau jugé insuffisant pour la plupart des cultures de fruits, comme la tomate (20 à 30 pour la tomate dans son tableau 3). Maier et coll. 2023 : pour le poivron de serre, 12 à 30 mol/m²/j pour une bonne productivité, et sous 12 la lumière limite ; seuils repris d'autres travaux non relus, comme dans « DLI ». Les PPFD moyens de 210 et de 520 sont notre calcul (12 et 30 millions de µmol divisés par 3 600 secondes et 16 heures), sans lumière du jour ; ce sont des exemples de calcul, pas des réglages, et une lampe de maison reste souvent très en dessous. Pour des semis en général, les guides divergent : 5 à 10 de DLI pour Virginia Tech, 8 à 14 pour l'extension du New Hampshire (semis avant la plantation, même pour des plantes de plein soleil)."
+        },
+        "sources": [
+          {
+            "label": "Virginia Cooperative Extension, Calculating and Using Daily Light Integral (SPES-720)",
+            "url": "https://www.pubs.ext.vt.edu/SPES/spes-720/spes-720.html",
+            "grade": "B"
+          },
+          {
+            "label": "Maier et al. 2023, Light blocking film in a glasshouse impacts Capsicum annuum L. yield differentially across planting season (Front. Plant Sci. 14:1277037)",
+            "url": "https://www.frontiersin.org/articles/10.3389/fpls.2023.1277037/full",
+            "grade": "A"
+          },
+          {
+            "label": "University of New Hampshire Extension, Optimizing plant growth with indoor lighting Q&A (2021)",
+            "url": "https://extension.unh.edu/blog/optimizing-plant-growth-indoor-lighting-qa",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-de-cible",
+      "icon": "shield",
+      "title": {
+        "fr": "Quel PPFD pour ton piment ?"
+      },
+      "text": {
+        "fr": "On ne connaît pas de PPFD sûr pour un piment adulte en pot. Regarde ta plante, et demande un avis à une jardinerie en disant que c'est pour un piment."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Compare avec les signes de la plante : « Pas assez de lumière » et « Trop de lumière »."
+          },
+          {
+            "fr": "Fais installer et brancher la lampe par un adulte, loin de l'eau : « Sécurité électrique et eau »."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Par prudence, ne regarde pas la LED de près, et ne touche pas une lampe allumée : elle peut chauffer."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune source lue ne donne le PPFD d'un piment adulte sous LED, ni pour un piment fort en pot : voir « Pas assez de lumière » et « Quelle puissance de LED ? ». Les cibles de PPFD de guides de vendeurs écrits pour d'autres plantes ne sont pas reprises : aucune source lue ne les relie au piment. Extension du New Hampshire : un piment qui mûrit ses fruits a un besoin de lumière plus grand qu'une plantule. Ne pas regarder la LED de près, et attendre que la lampe refroidisse, sont des prudences de la page : aucune source lue ne traite des yeux devant une LED."
+        },
+        "sources": [
+          {
+            "label": "University of New Hampshire Extension, Optimizing plant growth with indoor lighting Q&A (2021)",
+            "url": "https://extension.unh.edu/blog/optimizing-plant-growth-indoor-lighting-qa",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, LED grow lights for plant production (HLA-6450)",
+            "url": "https://extension.okstate.edu/fact-sheets/led-grow-lights-for-plant-production",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

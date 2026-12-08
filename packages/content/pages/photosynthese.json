@@ -1,0 +1,275 @@
+{
+  "id": "photosynthese",
+  "domain": "06-lumiere",
+  "title": {
+    "fr": "Photosynthèse : de la lumière au sucre"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras comment la feuille fabrique son sucre en deux temps, et ce qui peut la ralentir."
+  },
+  "brief": {
+    "fr": "Page de chapitre Lumière, niveau 2, universelle avec une touche piment. Elle va plus loin que « Comment la plante utilise la lumière » (qui donne les ingrédients, les stomates, la sève) sans la répéter : les deux temps de la photosynthèse (OpenStax 8.1 et 8.2 : réactions dépendantes de la lumière, puis construction du sucre), le lieu (chloroplastes, chlorophylle), les couleurs absorbées (bleu et rouge, vert renvoyé : OpenStax 8.2), le plafond de lumière (revue de la thèse de Cruz-Huerta 2010 : environ 1 500 pour un poivron de serre cité d'après E-Jaimez 2005, non relu ; la plupart des plantes en C3 entre 500 et 1 000 d'après Taiz et Zeiger, non relu), ce qui freine (stomates fermés, chaleur, froid), les fruits (assimilation parfois plus haute chez un plant chargé, jusqu'à 65 % d'après la thèse, d'autres essais sans effet net). Poivron de serre jamais présenté comme valant pour un piment en pot : dit dans l'écran. Aucun PPFD sûr pour un piment fort en pot. Image à produire : spectre d'absorption de la chlorophylle (TODO images)."
+  },
+  "body": [],
+  "related": [
+    "comment-la-plante-utilise-la-lumiere",
+    "stomates",
+    "la-seve",
+    "ppfd",
+    "lux-ou-ppfd",
+    "pas-assez-de-lumiere",
+    "trop-de-lumiere",
+    "temperature-ideale-du-piment",
+    "fructification",
+    "duree-d-eclairage"
+  ],
+  "tags": [
+    "lumière",
+    "photosynthèse",
+    "chlorophylle",
+    "chloroplaste",
+    "sucre",
+    "saturation"
+  ],
+  "screens": [
+    {
+      "id": "deux-temps",
+      "icon": "science",
+      "title": {
+        "fr": "Deux temps dans la feuille"
+      },
+      "text": {
+        "fr": "La photosynthèse se fait en deux temps. D'abord la lumière donne de l'énergie, puis cette énergie sert à construire le sucre."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Temps 1 : la lumière est captée, l'eau est coupée en morceaux, de l'oxygène part dans l'air"
+          },
+          {
+            "fr": "Temps 2 : l'énergie captée sert à assembler le sucre avec le gaz carbonique"
+          },
+          {
+            "fr": "Les ingrédients et leur trajet : voir « Comment la plante utilise la lumière »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "OpenStax 8.1 : la photosynthèse a deux étapes qui se suivent, les réactions dépendantes de la lumière, où la chlorophylle absorbe l'énergie du soleil et la convertit en énergie chimique stockée, et les réactions indépendantes de la lumière, qui utilisent cette énergie pour assembler des sucres à partir du gaz carbonique. Ces dernières n'utilisent pas la lumière comme ingrédient, mais elles ont besoin des produits de la première étape, et plusieurs de leurs enzymes sont activées par la lumière. OpenStax 8.2 : l'eau est coupée dans la première étape, et il faut couper deux molécules d'eau pour former une molécule d'oxygène ; environ 10 % de cet oxygène est utilisé par les mitochondries de la feuille, le reste s'échappe dans l'air. « Couper l'eau en morceaux » est une simplification de la page : le manuel parle d'électrons, d'hydrogène et d'oxygène."
+        },
+        "sources": [
+          {
+            "label": "OpenStax, Biology 2e, 8.1 Overview of Photosynthesis",
+            "url": "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis",
+            "grade": "B"
+          },
+          {
+            "label": "OpenStax, Biology 2e, 8.2 The Light-Dependent Reactions of Photosynthesis",
+            "url": "https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ou-dans-la-feuille",
+      "icon": "leaf",
+      "title": {
+        "fr": "Où cela se passe-t-il ?"
+      },
+      "text": {
+        "fr": "Tout se passe dans les chloroplastes, de petites pièces à l'intérieur des cellules de la feuille. La chlorophylle, un pigment vert, y capte la lumière."
+      },
+      "details": {
+        "text": {
+          "fr": "OpenStax 8.1 : chez les plantes, la photosynthèse a lieu surtout dans les feuilles, dans une couche du milieu appelée mésophylle, à l'intérieur d'organites appelés chloroplastes ; dans la membrane des thylakoïdes, des disques empilés dans le chloroplaste, se trouve la chlorophylle, un pigment, c'est-à-dire une molécule qui absorbe la lumière. Les stomates, de petites ouvertures réglables, laissent passer le gaz carbonique et l'oxygène et règlent aussi l'eau perdue. Université du Minnesota (The Science of Plants, 3.1) : les cellules d'une feuille contiennent souvent beaucoup de chloroplastes, et la lame de la feuille, la partie plate, en est la plus riche."
+        },
+        "sources": [
+          {
+            "label": "OpenStax, Biology 2e, 8.1 Overview of Photosynthesis",
+            "url": "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota, The Science of Plants, 3.1 Leaves",
+            "url": "https://open.lib.umn.edu/horticulture/chapter/3-1-leaves/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quelles-couleurs",
+      "icon": "rainbow",
+      "title": {
+        "fr": "Quelles couleurs la feuille utilise ?"
+      },
+      "text": {
+        "fr": "La chlorophylle absorbe surtout le bleu et le rouge. Elle renvoie le vert, et c'est pour cela que les feuilles paraissent vertes."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "La lumière utile aux plantes va de 400 à 700 nm (nm : nanomètre, la mesure de la couleur de la lumière)"
+          },
+          {
+            "fr": "Chlorophylle : elle absorbe aux deux bouts de cette bande, le bleu et le rouge"
+          },
+          {
+            "fr": "Vert : renvoyé ou laissé passer, c'est la couleur qu'on voit"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "OpenStax 8.2 : les pigments n'absorbent que certaines longueurs d'onde ; pour les plantes, la bande de 400 à 700 nm s'appelle rayonnement photosynthétiquement actif ; la chlorophylle a absorbe aux deux extrémités du spectre visible, le bleu et le rouge, mais pas le vert, qui est renvoyé ou transmis, ce qui donne sa couleur à la feuille ; les caroténoïdes absorbent dans le bleu et dispersent en chaleur l'énergie en trop au plein soleil. Cela ne dit pas qu'une lampe doit être bleue et rouge : aucune source lue ne dit quelle couleur de lampe convient à un piment. Voir « Rouge lointain et étirement » pour ce que des essais disent d'une couleur à part."
+        },
+        "sources": [
+          {
+            "label": "OpenStax, Biology 2e, 8.2 The Light-Dependent Reactions of Photosynthesis",
+            "url": "https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-plafond",
+      "icon": "sun",
+      "title": {
+        "fr": "Plus de lumière, jusqu'à un plafond"
+      },
+      "text": {
+        "fr": "Quand la lumière monte, la feuille fabrique plus de sucre, puis elle atteint un plafond. Au-delà, plus de lumière ne l'aide plus."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Plein soleil : environ 2 000 de PPFD (la lumière reçue en une seconde, voir « PPFD »)"
+          },
+          {
+            "fr": "Beaucoup de plantes : un plafond entre 500 et 1 000"
+          },
+          {
+            "fr": "Poivron de serre, un piment doux sans piquant : un plafond vu vers 1 500"
+          },
+          {
+            "fr": "Ces chiffres ne sont pas ceux d'un piment fort en pot"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Revue de la thèse de Cruz-Huerta (2010, Université de Floride) : on admet que la plupart des plantes de type C3 atteignent leur plafond de photosynthèse entre 500 et 1 000 de PPF, le plein soleil étant d'environ 2 000 (Taiz et Zeiger 2006, ouvrage non relu) ; la variation est grande, y compris dans une même espèce (feuilles jeunes de tomate vers 750 à 800, feuilles âgées vers 300, Xu et coll. 1997) ; pour des poivrons de serre, E-Jaimez et coll. (2005, non relu) ont vu le plafond vers 1 500, et passer de 1 800 à 1 000 faisait baisser la photosynthèse d'environ 20 % par temps ensoleillé et d'environ 40 % par temps couvert, à cause d'une plus forte résistance des stomates. Ce sont des chiffres de seconde main, sur le poivron doux en serre : aucune source lue ne donne le plafond d'un piment fort, ni dans un pot. Le plafond d'une feuille n'est pas le réglage d'une lampe : une lampe de maison reste très en dessous."
+        },
+        "sources": [
+          {
+            "label": "Cruz-Huerta 2010, thèse de l'Université de Floride (revue de littérature et essais sur le poivron doux)",
+            "url": "https://ufdcimages.uflib.ufl.edu/uf/e0/04/12/06/00001/cruzhuerta_n.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qui-freine",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Ce qui peut freiner la feuille"
+      },
+      "text": {
+        "fr": "Une feuille bien éclairée peut quand même ralentir. Une chaleur forte, le froid ou la sécheresse la gênent."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Temps chaud et sec : la plante ferme ses stomates, il entre moins de gaz carbonique et le sucre se fabrique plus lentement"
+          },
+          {
+            "fr": "Trop chaud : la feuille fabrique moins de sucre et la plante en consomme plus"
+          },
+          {
+            "fr": "Froid : il freine surtout les plantes sensibles, dont le poivron"
+          },
+          {
+            "fr": "Les repères du piment : voir « Température idéale du piment »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "OpenStax 8.1 : par temps chaud et sec, les cellules de garde ferment les stomates pour garder l'eau ; le gaz carbonique baisse et la photosynthèse ralentit. Revue de la thèse de Cruz-Huerta : une température trop haute à la tige et aux feuilles baisse la photosynthèse et augmente la respiration, donc réduit le sucre disponible (Taiz et Zeiger 2006, non relu) ; un froid de 4 °C joint à une faible lumière (100 à 150 de PPF) a abîmé un des deux photosystèmes chez le concombre et le poivron doux (Li et coll. 2003, non relu), et le froid associé à une forte lumière a abîmé l'autre (Liu et coll. 2001, non relu). Aucun seuil de température pour le piment fort n'est donné ici : voir « Température idéale du piment », « Stress dû au froid » et « Stress dû à la chaleur »."
+        },
+        "sources": [
+          {
+            "label": "OpenStax, Biology 2e, 8.1 Overview of Photosynthesis",
+            "url": "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis",
+            "grade": "B"
+          },
+          {
+            "label": "Cruz-Huerta 2010, thèse de l'Université de Floride (revue de littérature et essais sur le poivron doux)",
+            "url": "https://ufdcimages.uflib.ufl.edu/uf/e0/04/12/06/00001/cruzhuerta_n.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-fruits",
+      "icon": "fruit",
+      "title": {
+        "fr": "Les fruits tirent sur le sucre"
+      },
+      "text": {
+        "fr": "Dans plusieurs essais sur le poivron, un plant chargé de fruits fabrique plus de sucre par feuille, jusqu'à 65 % de plus. Dans d'autres essais, il n'y avait pas d'effet net."
+      },
+      "details": {
+        "text": {
+          "fr": "Revue de la thèse de Cruz-Huerta (2010) : le taux d'assimilation du gaz carbonique des feuilles peut monter jusqu'à 65 % chez des plants qui portent des fruits, par rapport à des plants sans fruits ou aux mêmes plants avant la nouaison (Hall et Brady 1977, Nilwik 1980, Bhatt et Srinivasa-Rao 1989, Cruz-Huerta et coll. 2005, non relus) ; retirer des fruits en pleine croissance a baissé l'assimilation jusqu'à 30 % dans les feuilles proches (Hall et Milthorpe 1978) ; mais retirer les deux premières fleurs ou fruits n'a pas eu d'effet constant sur des feuilles exposées (Bhatt et Srinivasa-Rao 1997). Ces essais portent sur le poivron doux, pas sur un piment fort en pot. Voir « Fructification » pour la place des fruits dans la plante."
+        },
+        "sources": [
+          {
+            "label": "Cruz-Huerta 2010, thèse de l'Université de Floride (revue de littérature et essais sur le poivron doux)",
+            "url": "https://ufdcimages.uflib.ufl.edu/uf/e0/04/12/06/00001/cruzhuerta_n.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chez-toi",
+      "icon": "plant",
+      "title": {
+        "fr": "Chez toi, que retenir ?"
+      },
+      "text": {
+        "fr": "La lumière n'est qu'un maillon : la lumière, l'air, l'eau et la chaleur jouent ensemble. Les pages voisines disent comment regarder chacun."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un plant qui s'étire ou pâlit : « Pas assez de lumière »"
+          },
+          {
+            "fr": "Des feuilles brûlées : « Trop de lumière »"
+          },
+          {
+            "fr": "Mesurer la lumière reçue : « PPFD »"
+          },
+          {
+            "fr": "Les heures de lampe : « Durée d'éclairage »"
+          }
+        ]
+      }
+    }
+  ]
+}
