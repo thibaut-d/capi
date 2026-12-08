@@ -1,0 +1,215 @@
+{
+  "id": "hydropriming",
+  "domain": "02-graines-et-germination",
+  "title": {
+    "fr": "Hydropriming"
+  },
+  "level": 3,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qu'est l'hydropriming, ce que les essais en disent sur le piment, et pourquoi le séchage compte."
+  },
+  "brief": {
+    "fr": "Angle nouveau par rapport à « Trempage des graines » (qui donne le geste, les deux essais Sallaku et Granata, le plafond de 24 heures) : le sens du mot, le séchage qui fait partie du geste (rinçage et séchage décrits dans les essais), l'absorption d'eau non contrôlée (Intech, Delaware), la graine amorcée qui se garde mal (Tu 2022 sur le piment, mais avec KNO₃ et PEG, pas l'eau seule). Eau seule, aucune dose de produit. Règle principale : une graine de piment germe très bien sans produit, à la bonne chaleur."
+  },
+  "body": [],
+  "related": [
+    "trempage-des-graines",
+    "comment-germe-une-graine",
+    "reveiller-une-vieille-graine",
+    "combien-de-temps-pour-germer",
+    "temperature-de-germination",
+    "conserver-ses-graines",
+    "kno-et-germination",
+    "oxygene-et-germination",
+    "germination"
+  ],
+  "tags": [
+    "germination",
+    "graine",
+    "hydropriming",
+    "priming",
+    "amorcage",
+    "trempage"
+  ],
+  "screens": [
+    {
+      "id": "le-mot",
+      "icon": "drop",
+      "title": {
+        "fr": "L'amorçage à l'eau"
+      },
+      "text": {
+        "fr": "L'hydropriming, c'est tremper des graines dans l'eau pure, puis les sécher avant de semer. La graine démarre, mais la racine ne sort pas."
+      },
+      "details": {
+        "text": {
+          "fr": "Synthèse IntechOpen (chapitre de revue) : l'hydropriming est la méthode d'amorçage la plus simple, un trempage dans l'eau pure suivi d'un séchage jusqu'à l'humidité de départ avant le semis ; la graine passe la première étape réversible de la germination sans que la radicule sorte. Université du Missouri : l'amorçage peut être aussi simple qu'un trempage d'une nuit dans l'eau, ou une méthode plus lourde. Le mot « priming » veut dire amorçage ; « Trempage des graines » décrit le geste à la maison."
+        },
+        "sources": [
+          {
+            "label": "Seed Priming: New Comprehensive Approaches for an Old Empirical Technique, IntechOpen 2016 (chapitre de synthèse)",
+            "url": "https://www.intechopen.com/chapters/51934",
+            "grade": "B"
+          },
+          {
+            "label": "University of Missouri, Enhancing germination with primed seed (2011)",
+            "url": "https://ipm.missouri.edu/meg/2011/3/Enhancing-Germination-with-Primed-Seed",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-sechage",
+      "icon": "timer",
+      "title": {
+        "fr": "Le séchage fait partie du geste"
+      },
+      "text": {
+        "fr": "Dans les essais, les graines sont rincées puis séchées avant de germer. Le bain n'est donc pas tout le traitement."
+      },
+      "details": {
+        "text": {
+          "fr": "Conditions d'essai, jamais des consignes. Maphalaphathwa et Nciizah 2025 (texte intégral lu) : bain de 6, 12 ou 24 heures, trois rinçages à l'eau déminéralisée, séchage d'une heure à température ambiante, puis papier à germer à 25 °C. Granata et coll. 2024 : graines d'un mois gardées à 4 °C, bain de 24, 48 ou 96 heures, séchage à 30 °C, papier humide à 20 °C dans le noir. Sallaku et coll. 2020 : lavage de 2 minutes, séchage de surface sur papier buvard, puis 48 heures de plus à 24 °C avant le semis en tourbe. Aucun de ces essais ne sème directement au sortir du bain."
+        },
+        "sources": [
+          {
+            "label": "Maphalaphathwa et Nciizah 2025, Frontiers in Plant Science, KNO₃ et ZnO sur un hybride annuum",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12162978/",
+            "grade": "A"
+          },
+          {
+            "label": "Granata et coll. 2024, PeerJ, seed priming in four neglected cultivars of Capsicum annuum",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11526797/",
+            "grade": "A"
+          },
+          {
+            "label": "Sallaku, Vuksani et Balliu 2020, Journal of Agricultural Studies 8(4)",
+            "url": "https://doi.org/10.5296/jas.v8i4.17831",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-essais",
+      "icon": "science",
+      "title": {
+        "fr": "Ce que ça donne au piment"
+      },
+      "text": {
+        "fr": "Chez des piments doux anciens, l'eau seule pendant 24 heures a raccourci le temps de germination. Chez un poivron du commerce, un autre essai n'a rien vu de net."
+      },
+      "details": {
+        "text": {
+          "fr": "Granata et coll. 2024 (texte intégral lu) : quatre variétés anciennes italiennes d'annuum (papaccella et sassaniello) ; l'eau seule pendant 24 heures figure parmi les meilleurs traitements pour le temps moyen de germination, le KNO₃ faisant mieux encore pour certaines variétés. Sallaku et coll. 2020 : un poivron F1 doux, 48 ou 72 heures dans l'eau, aucun effet significatif sur la germination ni sur la croissance. Maphalaphathwa et Nciizah 2025 (hybride annuum de piment, l'eau seule servant de témoin) : le trempage de 6 heures à l'eau a donné le temps moyen de germination le plus long. Aucun de ces essais ne porte sur un piment très fort ; les résultats sont de laboratoire, sur papier ou en tourbe."
+        },
+        "sources": [
+          {
+            "label": "Granata et coll. 2024, PeerJ, seed priming in four neglected cultivars of Capsicum annuum",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11526797/",
+            "grade": "A"
+          },
+          {
+            "label": "Sallaku, Vuksani et Balliu 2020, Journal of Agricultural Studies 8(4)",
+            "url": "https://doi.org/10.5296/jas.v8i4.17831",
+            "grade": "A"
+          },
+          {
+            "label": "Maphalaphathwa et Nciizah 2025, Frontiers in Plant Science, KNO₃ et ZnO sur un hybride annuum",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12162978/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eau-non-controlee",
+      "icon": "scales",
+      "title": {
+        "fr": "L'eau entre sans contrôle"
+      },
+      "text": {
+        "fr": "Dans un bain, chaque graine boit à sa vitesse. Les graines peuvent donc se réveiller de façon inégale et lever en désordre."
+      },
+      "details": {
+        "text": {
+          "fr": "IntechOpen : le principal défaut de l'hydropriming est l'absorption d'eau non contrôlée, parce que l'eau est libre autour de la graine ; il en résulte une hydratation inégale, donc une levée non synchronisée. Les auteurs insistent sur la durée, la température et le volume d'eau à fixer avec soin. Université du Delaware : l'amorçage à l'eau est le plus ancien et le plus courant, mais celui qui donne le moins d'uniformité de tous. Les semenciers utilisent l'amorçage en tambour, où l'on apporte l'eau en petite quantité ou en vapeur (Missouri, IntechOpen) : un équipement qu'on n'a pas à la maison."
+        },
+        "sources": [
+          {
+            "label": "Seed Priming: New Comprehensive Approaches for an Old Empirical Technique, IntechOpen 2016 (chapitre de synthèse)",
+            "url": "https://www.intechopen.com/chapters/51934",
+            "grade": "B"
+          },
+          {
+            "label": "University of Delaware, Primed seed and pelleted seed in vegetable production (2023)",
+            "url": "https://sites.udel.edu/weeklycropupdate/?p=22566",
+            "grade": "B"
+          },
+          {
+            "label": "University of Missouri, Enhancing germination with primed seed (2011)",
+            "url": "https://ipm.missouri.edu/meg/2011/3/Enhancing-Germination-with-Primed-Seed",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "se-garde-mal",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Une graine amorcée se garde mal"
+      },
+      "text": {
+        "fr": "Une graine trempée puis séchée se garde moins bien qu'une graine jamais trempée. Par prudence, sème-la sans attendre."
+      },
+      "details": {
+        "text": {
+          "fr": "IntechOpen : le principal inconvénient de l'amorçage est de réduire la longévité des graines, de façon variable selon l'espèce, la variété et le lot ; la plupart des mesures viennent de vieillissement accéléré, moins fiable que le vrai stockage. Delaware : une graine amorcée se sème dans la saison, pas la suivante. Sur le piment, Tu et coll. 2022 (résumé lu) ont mesuré le stockage de graines amorcées avec du KNO₃ à 3 %, du PEG à 20 % ou les deux, sur trois lignées : les effets favorables ont disparu après 6 mois, et après 8 mois la viabilité a chuté ; à −4 °C, l'effet a été le mieux gardé. Ils n'ont pas testé l'eau seule : on ne sait pas si elle se comporte de même. « Sème-la sans attendre » est une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "Seed Priming: New Comprehensive Approaches for an Old Empirical Technique, IntechOpen 2016 (chapitre de synthèse)",
+            "url": "https://www.intechopen.com/chapters/51934",
+            "grade": "B"
+          },
+          {
+            "label": "University of Delaware, Primed seed and pelleted seed in vegetable production (2023)",
+            "url": "https://sites.udel.edu/weeklycropupdate/?p=22566",
+            "grade": "B"
+          },
+          {
+            "label": "Tu et coll. 2022, Effects of seed priming on vitality and preservation of pepper seeds, Agriculture 12(5):603 (résumé)",
+            "url": "https://doi.org/10.3390/agriculture12050603",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chaleur-d-abord",
+      "icon": "thermometer",
+      "title": {
+        "fr": "La chaleur d'abord"
+      },
+      "text": {
+        "fr": "Une graine de piment germe très bien sans aucun produit, à la bonne chaleur. Règle d'abord la chaleur du terreau avant de penser à tremper."
+      },
+      "details": {
+        "text": {
+          "fr": "Sallaku et coll. 2020 : temps moyen de germination de 17,8 jours à 18 °C et de 12,2 jours à 24 °C (moyenne de tous les traitements), sur un seul poivron F1 doux ; le trempage dans l'eau seule n'a pas eu d'effet significatif. « Avant de penser à tremper » est une prudence de la page : aucun essai lu ne compare le trempage à un simple réglage de la chaleur. Voir « Température de germination » et « Combien de temps pour germer ? »."
+        },
+        "sources": [
+          {
+            "label": "Sallaku, Vuksani et Balliu 2020, Journal of Agricultural Studies 8(4)",
+            "url": "https://doi.org/10.5296/jas.v8i4.17831",
+            "grade": "A"
+          }
+        ]
+      }
+    }
+  ]
+}

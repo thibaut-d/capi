@@ -1,0 +1,240 @@
+{
+  "id": "preparer-une-solution-de-ga",
+  "domain": "02-graines-et-germination",
+  "title": {
+    "fr": "Préparer une solution de GA₃"
+  },
+  "level": 3,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras pourquoi cette page ne donne pas de recette, et ce que les doses des essais veulent dire."
+  },
+  "brief": {
+    "fr": "Pas une recette : aucune source A ou B lue ne donne un mode d'emploi de maison, donc aucune dose consigne (les fiches brouillon du dossier, 1 800 ppm en solution mère et bains de 100 à 500 ppm, ne sont pas des sources). Angle nouveau par rapport à « Acide gibbérellique (GA₃) et germination » (qui donne les résultats) : ce que veut dire une dose en ppm, l'écart de dose entre essais (de quelques centaines à plusieurs milliers), le « plus fort n'est pas mieux », la conservation d'une solution (Pavlis, grade D, signalé tel quel). Doses seulement dans les détails, comme conditions d'essai A/B. Règle principale : une graine de piment germe très bien sans produit, à la bonne chaleur. Sécurité : adulte, gants et lunettes, hors de portée, jamais en récipient alimentaire, rinçage œil."
+  },
+  "body": [],
+  "related": [
+    "ga-et-germination",
+    "kno-et-germination",
+    "trempage-des-graines",
+    "eviter-les-plantules-qui-filent",
+    "pourquoi-une-graine-ne-germe-pas",
+    "temperature-de-germination",
+    "produits-de-culture-et-securite",
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "germination"
+  ],
+  "tags": [
+    "germination",
+    "graine",
+    "ga3",
+    "gibberelline",
+    "dose",
+    "securite"
+  ],
+  "screens": [
+    {
+      "id": "pas-de-recette",
+      "icon": "flask",
+      "title": {
+        "fr": "Pas de recette ici"
+      },
+      "text": {
+        "fr": "Cette page ne donne ni dose ni mode d'emploi. Aucun essai lu n'apprend à préparer le GA₃ à la maison en sécurité."
+      },
+      "details": {
+        "text": {
+          "fr": "Les essais lus sont des expériences de laboratoire avec balance analytique, verrerie et eau distillée. Leurs doses sont citées plus bas comme conditions d'essai, jamais comme consigne. Les fiches brouillon du dossier, qui annoncent une solution mère et des bains chiffrés, ne sont pas des sources : leurs chiffres ne sont pas repris. L'étiquette et la fiche de sécurité du produit acheté font foi."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "des-doses-ecartees",
+      "icon": "ruler",
+      "title": {
+        "fr": "Des doses très écartées"
+      },
+      "text": {
+        "fr": "D'un essai à l'autre, la dose de GA₃ va de quelques centaines à plusieurs milliers de ppm. Un essai ne vaut donc pas pour un autre."
+      },
+      "details": {
+        "text": {
+          "fr": "Conditions d'essai, jamais des consignes. Sosa-Coronel et Motes 1982 (texte intégral lu) : colonnes d'eau aérée à 30 °C, cinq cultivars ; au-dessus de 200 à 400 ppm, la levée n'augmentait plus sensiblement. Alcalá-Rico et coll. 2019 : piquin sauvage, bain de 24 heures à 5 000 ppm d'« acide gibbérellique » (l'article ne précise pas GA₃). Essai sur un habanero (grade B) : 400 ppm annoncés, mais 2,4 g dans 500 mL, ce qui revient à environ 4 800 mg/L : la dose de cet article est incertaine. Écart entre les deux extrémités : un facteur d'environ douze."
+        },
+        "sources": [
+          {
+            "label": "Sosa-Coronel et Motes 1982, J. Amer. Soc. Hort. Sci. 107(2)",
+            "url": "https://doi.org/10.21273/JASHS.107.2.290",
+            "grade": "A"
+          },
+          {
+            "label": "Alcalá-Rico et coll. 2019, Agronomy 9(6), piquin et traitements de pré-germination",
+            "url": "https://www.mdpi.com/2073-4395/9/6/325",
+            "grade": "A"
+          },
+          {
+            "label": "Scarification of Seeds of Capsicum chinense Jacq., Journal of Agronomy 2021",
+            "url": "https://scialert.net/fulltext/?doi=ja.2021.25.34",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ppm",
+      "icon": "scales",
+      "title": {
+        "fr": "Un ppm, c'est presque rien"
+      },
+      "text": {
+        "fr": "Un ppm, c'est environ un milligramme de poudre dans un litre d'eau. Une erreur de pesée change beaucoup la dose."
+      },
+      "details": {
+        "text": {
+          "fr": "Pour une solution dans l'eau, 1 ppm équivaut à peu près à 1 mg par litre : l'article sur l'habanero fait lui-même cette conversion (2,4 g dans 500 mL, soit environ 4 800 mg/L). Que la balance doive être précise est un raisonnement de la page : à ces concentrations, la quantité de poudre se compte en milligrammes pour un petit bain. Pavlis (Garden Myths, grade D, article de jardinier) écrit que les mesures de cuisine ne sont pas assez précises et qu'il faut de la verrerie de laboratoire et une balance fine ; ses commentateurs se disputent d'ailleurs sur le calcul du ppm, ce qui montre que l'erreur est facile."
+        },
+        "sources": [
+          {
+            "label": "Scarification of Seeds of Capsicum chinense Jacq., Journal of Agronomy 2021",
+            "url": "https://scialert.net/fulltext/?doi=ja.2021.25.34",
+            "grade": "B"
+          },
+          {
+            "label": "Pavlis, GA3 speeds up seed germination, Garden Myths",
+            "url": "https://www.gardenmyths.com/ga3-gibberellic-acid-speeds-up-seed-germination/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plus-fort",
+      "icon": "flame",
+      "title": {
+        "fr": "Plus fort n'est pas mieux"
+      },
+      "text": {
+        "fr": "Dans un essai, des doses plus fortes ont fait baisser la levée de certains piments. Sur un piment sauvage, une dose très forte a pourtant aidé."
+      },
+      "details": {
+        "text": {
+          "fr": "Sosa-Coronel et Motes 1982 : des doses plus fortes en colonne aérée ont réduit le pourcentage de levée chez certains cultivars, sans gain au-dessus de 200 à 400 ppm. Alcalá-Rico et coll. 2019 : sur le piquin sauvage, 40,0 % de levée avec la dose de 5 000 ppm contre 23,3 % sans traitement, une dose qui vaut pour ce piment sauvage seulement. Les deux résultats ne se contredisent pas : ils portent sur des piments et des méthodes différents. Voir « Acide gibbérellique (GA₃) et germination »."
+        },
+        "sources": [
+          {
+            "label": "Sosa-Coronel et Motes 1982, J. Amer. Soc. Hort. Sci. 107(2)",
+            "url": "https://doi.org/10.21273/JASHS.107.2.290",
+            "grade": "A"
+          },
+          {
+            "label": "Alcalá-Rico et coll. 2019, Agronomy 9(6), piquin et traitements de pré-germination",
+            "url": "https://www.mdpi.com/2073-4395/9/6/325",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ca-ne-se-garde-pas",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Une solution se garde mal"
+      },
+      "text": {
+        "fr": "Un jardinier écrit qu'une solution de GA₃ perd de son effet avec le temps. Aucune étude lue ne le mesure sur du piment."
+      },
+      "details": {
+        "text": {
+          "fr": "Pavlis (Garden Myths, grade D, article de jardinier sur d'autres plantes) : en solution, le GA₃ se dégrade plus vite que la poudre ; il conseille de garder la solution au froid et à l'obscurité, pas à température ambiante, et signale qu'il n'a pas trouvé de bonne recherche à ce sujet. Il écrit aussi que l'eau dure peut être légèrement alcaline et que le GA₃ est moins stable en milieu neutre ou alcalin. Ce sont des affirmations d'un seul jardinier, sans mesure sur le piment : elles ne sont pas des consignes, et cette page n'en tire aucune."
+        },
+        "sources": [
+          {
+            "label": "Pavlis, GA3 speeds up seed germination, Garden Myths",
+            "url": "https://www.gardenmyths.com/ga3-gibberellic-acid-speeds-up-seed-germination/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chaleur-d-abord",
+      "icon": "thermometer",
+      "title": {
+        "fr": "La chaleur d'abord"
+      },
+      "text": {
+        "fr": "Une graine de piment germe très bien sans aucun produit, à la bonne chaleur. Le GA₃ ne se discute qu'en tout dernier recours."
+      },
+      "details": {
+        "text": {
+          "fr": "« Dernier recours » est le message de « Acide gibbérellique (GA₃) et germination » : les essais lus montrent un gain de vitesse ou, sur un piment sauvage, de levée, mais aucun ne compare le GA₃ à un simple réglage de la chaleur. Voir « Température de germination » et « Combien de temps pour germer ? »."
+        },
+        "sources": [
+          {
+            "label": "INRAE ePhytia / Tropilég, fiche Poivron (2021)",
+            "url": "https://ephytia.inrae.fr/fr/C/23963/Tropileg-Poivron",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-adulte",
+      "icon": "glove",
+      "title": {
+        "fr": "Un adulte, jamais l'enfant"
+      },
+      "text": {
+        "fr": "Le GA₃ est une poudre de chimie : seul un adulte la prépare et la manipule, avec gants et lunettes. Aucun produit n'est pour l'enfant."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "L'adulte met gants et lunettes avant d'ouvrir la poudre."
+          },
+          {
+            "fr": "Il la range dans son emballage d'origine, hors de portée des enfants."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne mets jamais le GA₃ dans un récipient alimentaire ou une bouteille de boisson."
+          },
+          {
+            "fr": "L'enfant ne touche ni la poudre ni le bain."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Ces consignes sont des prudences de la page, les mêmes que dans « Produits de culture et sécurité » (gants et lunettes pour ouvrir une poudre, emballage d'origine, hors de portée, jamais dans une bouteille de boisson). Les essais lus ne parlent pas de sécurité. L'étiquette et la fiche de sécurité du produit acheté font foi."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "si-ca-touche-l-oeil",
+      "icon": "eye",
+      "title": {
+        "fr": "Si ça touche l'œil"
+      },
+      "text": {
+        "fr": "Rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "La suite est dans « Que faire en cas de contact avec les yeux ? »."
+          },
+          {
+            "fr": "Ensuite, un adulte appelle un médecin ou le centre antipoison."
+          }
+        ]
+      }
+    }
+  ]
+}
