@@ -11,7 +11,7 @@
     "fr": "Tu sauras que le parfum et le piquant se séparent, et quels piments gardent l'un sans l'autre."
   },
   "brief": {
-    "fr": "Page du plan § 2.21 (✿). Sources : Cornell Small Farms Quarterly 2015 (Habanada, C), Heinrich et coll. 2015 (Biquinho, aromatique et non piquant, capsaïcine mesurée par HPLC de 95 à 272 SHU sur quatre lignées, A), Rutgers FS1273 (habanero, saison longue, B), fiches du catalogue pour Trinidad Perfume, Ají dulce, Habanero Mellow et Aji Delight (vendeurs D, pas de source indépendante lue). « Sans piquant » est nuancé : zéro mesuré n'est donné par aucune source. Les sosies qui piquent (Blondie, Chupetinho, habanero) sont signalés. Aucune règle de culture du baccatum : aucune source lue."
+    "fr": "Page du plan § 2.21 (✿). Sources : Cornell Small Farms Quarterly 2015 (Habanada, C), Heinrich et coll. 2015 (Biquinho, aromatique et non piquant, capsaïcine mesurée par HPLC de 95 à 272 SHU sur quatre lignées, A), OSU EC-1227 (chinense et baccatum, B), fiches du catalogue pour Trinidad Perfume, Ají dulce, Habanero Mellow et Aji Delight (vendeurs D, pas de source indépendante lue). « Sans piquant » est nuancé : zéro mesuré n'est donné par aucune source. Les sosies qui piquent (Blondie, Chupetinho, habanero) sont signalés. La culture (chaleur, saison) est dans Cultiver un piment doux."
   },
   "body": [],
   "related": [
@@ -57,6 +57,9 @@
         "kind": "infoRow",
         "items": [
           {
+            "fr": "Chinense et baccatum sont deux espèces, de grands groupes de piments proches."
+          },
+          {
             "fr": "Parfum : « Arômes des piments »."
           },
           {
@@ -87,13 +90,16 @@
         "fr": "Habanada, un habanero sans brûlure"
       },
       "text": {
-        "fr": "Habanada a été sélectionné à l'université Cornell, aux États-Unis. Son sélectionneur le dit sans piquant, avec un parfum floral et tropical."
+        "fr": "Habanada a été sélectionné à l'université Cornell, aux États-Unis. Un article de Cornell le dit sans aucun piquant, avec un parfum floral et tropical."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Fruit : orange vif, effilé, 5 à 7,5 cm selon un vendeur."
+            "fr": "SHU : une mesure du piquant, en unités Scoville. Plus le chiffre est haut, plus ça pique."
+          },
+          {
+            "fr": "Fruit : orange vif, effilé, de 5 à 7,5 cm."
           },
           {
             "fr": "Un vendeur annonce quand même 1 000 SHU : goûte d'abord un petit morceau."
@@ -102,7 +108,7 @@
       },
       "details": {
         "text": {
-          "fr": "Cornell Small Farms Quarterly (2015, article de Petra Page-Mann, grade C : revue d'un programme universitaire écrite par une semencière) : Michael Mazourek, professeur à Cornell, a repris des plants sans piquant trouvés dans des lignées d'habanero de l'Université du Nouveau-Mexique et les a croisés en retour avec des habaneros pleinement piquants, sur 13 générations de sélection ; l'article l'appelle « le premier habanero vraiment sans chaleur » et décrit un goût « exotique, floral », dans les graines comme dans la chair, sans donner de chiffre de capsaïcine ni de SHU. La fiche du catalogue cite une plage d'un vendeur de 1 000 SHU (D), alors que le sélectionneur dit « pas de brûlure perceptible » : les deux sont gardés, d'où « goûte d'abord ». La taille du fruit (5 à 7,5 cm) vient d'un vendeur (Row 7)."
+          "fr": "Cornell Small Farms Quarterly (2015, article de Petra Page-Mann, cofondatrice de la semencière Fruition Seeds, grade C) : c'est l'auteure, pas Mazourek, qui écrit « le premier habanero vraiment sans chaleur » et que des plants atypiques de lignées d'habanero de l'Université du Nouveau-Mexique ne « se mesuraient même pas » sur l'échelle de Scoville. Michael Mazourek, professeur à Cornell, les a croisés en retour avec des habaneros pleinement piquants, sur 13 générations de sélection. L'article décrit un goût « exotique, floral », dans les graines comme dans la chair, sans chiffre de capsaïcine ni de SHU, et des fruits cueillis orange vif de « deux à trois pouces » (5 à 7,5 cm, ce qui confirme la fiche). La formule « pas de brûlure perceptible selon le sélectionneur » vient de la fiche du catalogue, pas de cet article. La même fiche cite une plage d'un vendeur de 1 000 SHU (D) : les deux sont gardés, d'où « goûte d'abord ». OSU EC-1227 (B) range Habanada, les habaneros sans chaleur, Trinidad Perfume, les ají dulce et un Biquinho jaune parmi les cultivars chinense à faible chaleur, sans chiffre."
         },
         "sources": [
           {
@@ -113,6 +119,11 @@
           {
             "label": "Fiche variété du catalogue Capi : Habanada (chiffres de vendeurs ou estimations)",
             "grade": "D"
+          },
+          {
+            "label": "Oregon State University Extension, EC 1227, Grow your own peppers",
+            "url": "https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers",
+            "grade": "B"
           }
         ]
       }
@@ -124,22 +135,25 @@
         "fr": "Le Biquinho, un petit bec brésilien"
       },
       "text": {
-        "fr": "Le Biquinho est un petit piment brésilien au parfum marqué. Il pique très peu, mais pas toujours zéro."
+        "fr": "Le Biquinho est un petit piment brésilien, souvent parfumé. Il pique très peu, mais pas toujours zéro."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Fruit : environ 2 cm de long, mesuré sur des lignées."
+            "fr": "Fruit : environ 2 cm de long."
           },
           {
             "fr": "Surtout mangé en conserve au vinaigre."
+          },
+          {
+            "fr": "Pas le Chupetinho : il pique fort."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Heinrich et coll. (2015) : biquinho = « petit bec », C. chinense non piquant et aromatique, de plus en plus apprécié au Brésil, surtout en conserve, « pour son goût doux et l'absence de piquant ». Sur 17 lignées, les fruits mesurent en moyenne environ 20 à 25 mm de long ; sur quatre lignées retenues, la capsaïcine mesurée par HPLC va de 95 à 272 SHU, « très bas » mais non nul, et les auteurs rappellent que la teneur varie avec la génétique, le milieu et les soins. Deux lignées avaient une capsaïcine « proche de zéro ». Les fiches du catalogue annoncent 750 à 2 500 SHU selon des vendeurs (D), plus haut que la mesure : un repère, pas une règle. Ne pas confondre avec le Chupetinho (écran des sosies)."
+          "fr": "Heinrich et coll. (2015) : biquinho = « petit bec », C. chinense non piquant et aromatique, de plus en plus apprécié au Brésil, surtout en conserve, « pour son goût doux et l'absence de piquant ». Sur 17 lignées d'un programme de l'Embrapa (biquinho « salmão », pas des graines du commerce), la longueur moyenne du fruit va de 19,8 à 28,5 mm selon la lignée, et dix lignées ont un arôme fort ou moyen, pas toutes. Sur quatre lignées retenues (CNPH 35.093, .094, .099, .103), la capsaïcine mesurée par HPLC est de 116, 185, 272 et 95 SHU, « très bas » mais non nul. Le résumé de l'article dit « proche de zéro » pour .094 et .099, alors que le corps du texte les mesure à 185 et 272 SHU : les deux ne concordent pas, la page garde les mesures. Les auteurs écrivent que ces teneurs ne déterminent pas à elles seules le piquant au palais humain (Ribeiro 2008), que Domenico et coll. (2012) n'ont détecté aucune capsaïcine sur un accès (IAC 1643) et que la teneur varie avec la génétique, le milieu et les soins. Ces mesures ne valent pas pour le sachet qu'on achète : les 750 à 2 500 SHU des vendeurs (D) décrivent une autre population, sans mesure comparable. OSU EC-1227 (B) cite un Biquinho jaune parmi les chinense à faible chaleur. Le Chupetinho, de nom proche, est annoncé de 25 000 à 70 000 SHU par des vendeurs (D)."
         },
         "sources": [
           {
@@ -150,6 +164,11 @@
           {
             "label": "Fiche variété du catalogue Capi : Biquinho (chiffres de vendeurs ou estimations)",
             "grade": "D"
+          },
+          {
+            "label": "Oregon State University Extension, EC 1227, Grow your own peppers",
+            "url": "https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers",
+            "grade": "B"
           }
         ]
       }
@@ -173,18 +192,26 @@
             "fr": "Ají dulce : fumé, bien plus doux qu'un habanero. De 0 à 1 000 SHU selon un vendeur."
           },
           {
-            "fr": "Habanero Mellow : parfum plein d'habanero, « un soupçon de chaleur » selon un vendeur."
+            "fr": "Habanero Mellow : une ligne encore en développement, le piquant varie d'un plant à l'autre."
+          },
+          {
+            "fr": "Une université range Trinidad Perfume et les ají dulce parmi les chinense peu piquants."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Fiches du catalogue : Trinidad Perfume, 0 à 500 SHU (CoqHot) et 250 SHU (Tummelsta), « presque sans piquant », arômes agrumes, fumé, ananas, melon ; Ají dulce, 0 à 1 000 SHU (Tummelsta), « peu ou pas de piquant » ; Habanero Mellow, sans plage chiffrée, « seulement un soupçon de chaleur » (Fatalii Seeds). Tout est de grade D : aucune source indépendante n'a pu être lue pour ces trois piments (la revue de l'université de Porto Rico sur l'ají dulce a répondu 403). Aucun de ces trois n'est donné à 0 SHU mesuré."
+          "fr": "Fiches du catalogue : Trinidad Perfume, 0 à 500 SHU (CoqHot) et 250 SHU (Tummelsta), « presque sans piquant », arômes agrumes, fumé, ananas, melon ; Ají dulce, 0 à 1 000 SHU (Tummelsta), « peu ou pas de piquant » ; Habanero Mellow, sans plage chiffrée, « seulement un soupçon de chaleur » (Fatalii Seeds), « une ligne en développement » dont la variation d'un plant à l'autre est annoncée. Les chiffres sont de grade D. OSU EC-1227 (B) range Trinidad Perfume et les types « Aji Dulce » des Caraïbes parmi les cultivars chinense à faible chaleur, sans chiffre ; elle ne nomme pas Habanero Mellow. Aucun des trois n'est donné à 0 SHU mesuré. La revue de l'université de Porto Rico sur l'ají dulce a répondu 403."
         },
         "sources": [
           {
             "label": "Fiche variété du catalogue Capi : Trinidad Perfume, Ají dulce, Habanero Mellow (chiffres de vendeurs ou estimations)",
             "grade": "D"
+          },
+          {
+            "label": "Oregon State University Extension, EC 1227, Grow your own peppers",
+            "url": "https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers",
+            "grade": "B"
           }
         ]
       }
@@ -206,17 +233,25 @@
           },
           {
             "fr": "Cru, grillé, sauté ou séché en paprika doux."
+          },
+          {
+            "fr": "Le baccatum pique souvent fort : ce vendeur est seul à dire 0."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Fiche Aji Delight du catalogue : 0 SHU annoncé par une ferme (Bois Taillis, D), « sucrée, aromatique, très fruitée, pointe de pomme », fruit de 6 à 10 cm selon plusieurs vendeurs, « tient bien à la cuisson » (Bois Taillis, Sainte Marthe), usage « séchée en paprika doux ». Aucune source indépendante n'a été lue pour cette variété. Le baccatum est l'espèce des ajís : voir « Capsicum baccatum », qui dit qu'un piquant « faible à modéré » est une tendance et qu'il faut lire la fiche de chaque variété."
+          "fr": "Fiche Aji Delight du catalogue : 0 SHU annoncé par une ferme (Bois Taillis, D), « sucrée, aromatique, très fruitée, pointe de pomme », fruit de 6 à 10 cm selon plusieurs vendeurs, « tient bien à la cuisson » (Bois Taillis, Sainte Marthe), usage « séchée en paprika doux ». Aucune mesure indépendante n'a été lue pour cette variété. Le baccatum est l'espèce des ajís : voir « Capsicum baccatum », qui dit qu'un piquant « faible à modéré » est une tendance et qu'il faut lire la fiche de chaque variété. OSU EC-1227 (B) écrit que les C. baccatum sont des « piments forts » (30 000 à 50 000 SHU), alors que « Capsicum baccatum » cite la monographie de Barboza 2022 (A) : piquant faible à modéré. Les deux sources divergent : le 0 SHU de la ferme du Bois Taillis, seul vendeur à le dire, va contre la tendance de l'espèce selon OSU, d'où le conseil de lire la fiche."
         },
         "sources": [
           {
             "label": "Fiche variété du catalogue Capi : Aji Delight (chiffres de vendeurs ou estimations)",
             "grade": "D"
+          },
+          {
+            "label": "Oregon State University Extension, EC 1227, Grow your own peppers",
+            "url": "https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers",
+            "grade": "B"
           }
         ]
       }
@@ -228,7 +263,7 @@
         "fr": "Des noms qui trompent"
       },
       "text": {
-        "fr": "Certains piments ressemblent à ces doux par leur nom ou leur espèce, mais piquent fort. Lis toujours la fiche."
+        "fr": "Des piments proches des doux par le nom ou l'espèce piquent fort. Lis la fiche, et goûte d'abord un petit morceau coupé par un adulte."
       },
       "block": {
         "kind": "doDont",
@@ -239,6 +274,12 @@
         ],
         "dont": [
           {
+            "fr": "Prendre Chupetinho pour Biquinho : il est annoncé de 25 000 à 70 000 SHU."
+          },
+          {
+            "fr": "Prendre Blondie, un baccatum, pour un doux : il est annoncé de 10 000 à 50 000 SHU."
+          },
+          {
             "fr": "Croire que tout chinense ou baccatum est doux."
           },
           {
@@ -248,12 +289,17 @@
       },
       "details": {
         "text": {
-          "fr": "Fiches du catalogue : Blondie (baccatum) annoncé de 10 000 à 50 000 SHU par des vendeurs, « chaleur immédiate, nette et vive » ; Chupetinho (chinense, nom proche de Biquinho) annoncé de 25 000 à 70 000 SHU par des vendeurs (D) ; un habanero courant est très fort. Les plages de vendeurs ne sont pas une mesure, mais elles dépassent largement la limite de 5 000 SHU du guide pour « doux ». « Capsicum chinense » dit que le piquant du chinense va de « très fort (parfois nul) »."
+          "fr": "Fiches du catalogue : Blondie (baccatum) annoncé de 10 000 à 50 000 SHU par des vendeurs, « chaleur immédiate, nette et vive » ; Chupetinho (chinense, nom proche de Biquinho) annoncé de 25 000 à 70 000 SHU par des vendeurs (D) ; un habanero courant est très fort. Les plages de vendeurs ne sont pas une mesure, mais elles dépassent largement la limite de 5 000 SHU du guide pour « doux ». « Capsicum chinense » dit que le piquant du chinense va de « très fort (parfois nul) ». OSU EC-1227 (B) : les C. baccatum sont des piments forts (30 000 à 50 000 SHU) et les chinense ont en général une pungence extrême, qui masque leur arôme. Le bas de Blondie (10 000 SHU) ne repose que sur ChiliLovers, qui le décrit comme « très doux » ; les deux autres vendeurs disent 30 000 à 50 000. Un homonyme existe : Sea Spring Seeds vend sous « Mellow Yellow » une autre plante autour de 18 000 SHU (fiche Habanero Mellow). Goûter selon « Manger un piment frais »."
         },
         "sources": [
           {
             "label": "Fiche variété du catalogue Capi : Blondie, Chupetinho (chiffres de vendeurs ou estimations)",
             "grade": "D"
+          },
+          {
+            "label": "Oregon State University Extension, EC 1227, Grow your own peppers",
+            "url": "https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers",
+            "grade": "B"
           }
         ]
       }
@@ -272,6 +318,9 @@
         "items": [
           {
             "fr": "Si ça touche l'œil : rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil."
+          },
+          {
+            "fr": "Rince au moins 15 minutes, 20 si possible."
           },
           {
             "fr": "Tous les gestes : « Que faire en cas de contact avec les yeux ? »"
@@ -300,47 +349,6 @@
       }
     },
     {
-      "id": "culture",
-      "icon": "hourglass",
-      "title": {
-        "fr": "Plus de patience au jardin"
-      },
-      "text": {
-        "fr": "Un chinense aime la chaleur et peut demander des mois pour mûrir. Pour un baccatum, cultive-le comme un piment à surveiller."
-      },
-      "block": {
-        "kind": "infoRow",
-        "items": [
-          {
-            "fr": "Habanada : chaleur, plein soleil, arrosage régulier."
-          },
-          {
-            "fr": "Peu d'azote : sinon beaucoup de feuilles et peu de fruits."
-          },
-          {
-            "fr": "Détails : « Cultiver un piment doux »."
-          }
-        ]
-      },
-      "details": {
-        "text": {
-          "fr": "Cornell : Habanada aime la chaleur, le plein soleil et l'eau régulière, et devient « une haie » de feuilles avec trop d'azote ; il donne environ une pinte de fruits par semaine une fois en fructification. Rutgers FS1273 (habanero, au champ, New Jersey) : les habaneros sont des plantes « de pleine saison » qui peuvent demander près de 200 jours pour des fruits mûrs, avec un optimum de 21 à 29 °C. Cette durée vient d'un habanero au champ, pas d'un pot ni d'un chinense doux : aucune source lue ne la donne pour l'Habanada ou le Biquinho. Pour le baccatum, « Capsicum baccatum » dit qu'aucune règle de culture n'a été trouvée."
-        },
-        "sources": [
-          {
-            "label": "Cornell Small Farms Quarterly (2015), Habanada: the unmasked habanero",
-            "url": "https://smallfarms.cornell.edu/2015/04/habanada",
-            "grade": "C"
-          },
-          {
-            "label": "Rutgers Cooperative Extension, FS1273, Production and marketing of habañero peppers in New Jersey",
-            "url": "https://extension.rutgers.edu/fs1273/",
-            "grade": "B"
-          }
-        ]
-      }
-    },
-    {
       "id": "ensuite",
       "icon": "flag",
       "title": {
@@ -360,6 +368,9 @@
           },
           {
             "fr": "« Quel piment pour quel usage ? »."
+          },
+          {
+            "fr": "Cultiver : « Cultiver un piment doux »."
           }
         ]
       },
