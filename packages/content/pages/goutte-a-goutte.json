@@ -8,7 +8,7 @@
   "scope": "universel",
   "status": "published",
   "summary": {
-    "fr": "Tu installeras un goutte-à-goutte et vérifieras l’eau réellement reçue par chaque racine."
+    "fr": "Tu comprendras comment marche un goutte-à-goutte et comment vérifier l'eau que reçoit chaque pot."
   },
   "brief": {
     "fr": "Niveau 2, universel. Réécrite en écrans le 2026-12-08. Sources lues : Clemson HGIC (goutteurs, filtres, régulateurs, B), Penn State (maintenance, bouchage, B), WSU (horaire fixe, minuteur, B), Illinois (arroser jusqu'à l'écoulement, B). Aucune source lue ne donne un débit ou une durée pour un piment en pot : dit dans la page. Mesure du débit réel : prudence de la page. Sécurité électrique : renvoi à securite-electrique-et-eau, un adulte branche."
@@ -21,7 +21,7 @@
     "partir-en-vacances",
     "reserve-d-eau-meches-et-ollas",
     "securite-electrique-et-eau",
-    "minuterie-et-programmateur"
+    "drainage-et-eau-stagnante"
   ],
   "tags": [
     "arrosage",
@@ -36,7 +36,7 @@
         "fr": "L'eau arrive goutte à goutte"
       },
       "text": {
-        "fr": "Un tuyau amène l'eau, et chaque goutteur la laisse tomber près d'une plante. Le goutteur règle le débit, c'est-à-dire la quantité d'eau par heure."
+        "fr": "Un tuyau amène l'eau. Au bout, de petites pièces, les goutteurs, la laissent tomber près de chaque plante."
       },
       "block": {
         "kind": "stepFlow",
@@ -80,7 +80,7 @@
         "fr": "Trois débits courants"
       },
       "text": {
-        "fr": "Les goutteurs se vendent surtout en trois débits. Une heure à 2 litres par heure donne donc 2 litres."
+        "fr": "Le débit est la quantité d'eau par heure. Les goutteurs se vendent en trois débits courants, et une heure à 2 litres par heure donne 2 litres."
       },
       "figure": {
         "value": "2, 4 ou 8",
@@ -145,7 +145,7 @@
       },
       "details": {
         "text": {
-          "fr": "Clemson : il faut un filtre de 150 mailles, parfois 200 pour certains goutteurs, car les filtres à sédiments ménagers ne suffisent pas. Un système marche bien entre 20 et 30 psi, et au-delà de 40 psi les tuyaux peuvent se rompre. Un régulateur de 30 psi convient à la plupart des systèmes de jardin, un de 10 psi à du ruban. Le fer dissous d'une eau de puits peut aussi boucher les goutteurs malgré le filtre. Un adulte monte et règle le système."
+          "fr": "Clemson : un filtre de 150 mailles, soit 150 trous par pouce de toile, parfois 200 pour certains goutteurs, car les filtres à sédiments ménagers ne suffisent pas. Penn State demande 150 à 200 mailles pour les rubans et 100 pour les tubes à goutteurs intégrés : ce n'est pas une règle absolue. Un système marche bien entre 20 et 30 psi, soit environ 1,4 à 2,1 bars, et au-delà de 40 psi, soit environ 2,8 bars, les tuyaux peuvent se rompre. Un régulateur de 30 psi, soit environ 2,1 bars, convient à la plupart des systèmes de jardin, un de 10 psi, soit environ 0,7 bar, à du ruban. Le fer dissous d'une eau de puits peut aussi boucher les goutteurs malgré le filtre. Un adulte monte et règle le système."
         },
         "sources": [
           {
@@ -182,7 +182,7 @@
         ],
         "dont": [
           {
-            "fr": "Ne suppose pas que tous les goutteurs donnent la même eau."
+            "fr": "Ne suppose pas que le débit écrit est le débit réel : un goutteur peut se boucher."
           },
           {
             "fr": "Ne garde pas une durée fixe toute la saison."
@@ -191,7 +191,7 @@
       },
       "details": {
         "text": {
-          "fr": "Illinois : arroser assez pour mouiller toute la motte, jusqu'à ce que l'eau coule des trous. WSU : ne pas arroser selon un horaire fixe, mais vérifier la terre tous les quelques jours. Aucune source lue ne donne une durée ou un volume pour un piment en pot. Voir « Combien arroser ? » et « Mesurer l'humidité du sol »."
+          "fr": "Illinois : arroser assez pour mouiller toute la motte, jusqu'à ce que l'eau coule des trous. WSU : ne pas arroser selon un horaire fixe, mais vérifier la terre tous les quelques jours. Aucune source lue ne donne une durée ou un volume pour un piment en pot. Voir « Combien arroser ? » et « Mesurer l'humidité du sol ». Clemson : un goutteur en bon état donne à peu près le même débit sur toute la ligne. Penn State : le bouchage la fait dériver. Le geste de mesurer est une prudence de la page."
         },
         "sources": [
           {
@@ -218,12 +218,17 @@
       },
       "details": {
         "text": {
-          "fr": "WSU : un goutte-à-goutte à minuteur est efficace pour de nombreux pots, par exemple réglé sur dix minutes par jour. Que le programmateur ne mesure pas les besoins de la plante est un raisonnement de la page. Pour un tensiomètre qui déclenche l'arrosage, voir « Tensiomètre ». Pour les absences, voir « Partir en vacances »."
+          "fr": "WSU : un goutte-à-goutte à minuteur est une solution efficace quand on a beaucoup de pots. Une photo de la fiche montre un réglage à dix minutes par jour : un exemple, pas une consigne. UF, pour l'extérieur : installer le montage environ une semaine à l'avance pour régler les durées. Pour un tensiomètre qui déclenche l'arrosage, voir « Tensiomètre ». Pour les absences, voir « Partir en vacances »."
         },
         "sources": [
           {
             "label": "Washington State University Extension, Vacation time and watering containers (2019)",
             "url": "https://wpcdn.web.wsu.edu/extension/uploads/sites/57/2019/09/Vacation-Time-Watering-Containers.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Florida IFAS, Vacation plant care",
+            "url": "https://gardeningsolutions.ifas.ufl.edu/design/outdoor-living/vacation-plant-care/",
             "grade": "B"
           }
         ]
@@ -231,12 +236,12 @@
     },
     {
       "id": "securite",
-      "icon": "glove",
+      "icon": "shield",
       "title": {
         "fr": "Eau et électricité"
       },
       "text": {
-        "fr": "Un adulte branche le programmateur ou la pompe. Garde l'eau loin des prises : si ça mouille, n'y touche plus et préviens un adulte."
+        "fr": "Un adulte branche le programmateur ou la pompe d'un réservoir, sur une prise protégée par un différentiel. Garde l'eau loin des prises : si ça mouille, n'y touche plus et préviens un adulte."
       },
       "details": {
         "text": {
