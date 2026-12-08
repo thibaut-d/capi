@@ -28,7 +28,7 @@
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Elle part d'un nombre de lux, puis applique un facteur."
+            "fr": "Elle part d'un nombre de lux, la lumière telle que l'œil la voit, puis applique un facteur pour donner le PPFD, la lumière que les feuilles utilisent."
           },
           {
             "fr": "Le facteur dépend du type de lampe que tu choisis dans l'appli."
@@ -37,7 +37,7 @@
       },
       "details": {
         "text": {
-          "fr": "UNH Extension (billet de questions et réponses) : ces applis utilisent le capteur de lumière du téléphone et convertissent la lecture en PAR selon le type de lampe, comme les calculateurs en ligne. Iowa State : mesurer les lux ou les foot-candles avec un luxmètre ou une application de téléphone, puis multiplier par un facteur de conversion réglé pour le type de lumière (LED, fluorescent). Virginia Tech : des applications utilisent la photodiode interne du téléphone pour mesurer le PPFD. Gutierrez-Martinez et coll. : ce capteur sert d'abord à régler la luminosité de l'écran. Les fiches ne disent pas comment chaque appli calcule son facteur."
+          "fr": "UNH Extension (billet de questions et réponses) : ces applis utilisent le capteur de lumière du téléphone et convertissent la lecture en PAR selon le type de lampe, comme les calculateurs en ligne. Iowa State : mesurer les lux ou les foot-candles avec un luxmètre ou une application de téléphone, puis multiplier par le facteur donné par le fabricant ou trouvé dans des tableaux en ligne. Virginia Tech : des applications utilisent la photodiode interne du téléphone pour mesurer le PPFD. Gutierrez-Martinez et coll. : ce capteur sert d'abord à régler la luminosité de l'écran. Les fiches ne disent pas comment chaque appli calcule son facteur. Certaines applis utilisent la caméra avant plutôt que le capteur de luminosité (DIAL), et DIAL note que sur des Sony et des Samsung l'appli semblait sans effet, le chiffre venant du capteur de luminosité."
         },
         "sources": [
           {
@@ -79,7 +79,7 @@
             "fr": "Il lit surtout la lumière qui tombe droit dessus."
           },
           {
-            "fr": "Un luxmètre de laboratoire suit la sensibilité de l'œil et pèse la lumière selon son angle d'arrivée."
+            "fr": "Un luxmètre, un appareil qui mesure les lux, suit la sensibilité de l'œil et tient compte de l'angle d'arrivée de la lumière."
           },
           {
             "fr": "Un téléphone ne fait ni l'un ni l'autre."
@@ -129,7 +129,7 @@
       },
       "details": {
         "text": {
-          "fr": "Gutierrez-Martinez et coll. 2017 (Applied Sciences, revue à comité de lecture) : pièce noire, ampoule à incandescence de 220 watts avec variateur, luxmètre de référence étalonné. Sur un LG Nexus 5, l'erreur absolue du capteur était de 39,08 % avant réglage et de 13,74 % après un facteur de correction. Sur un Sony Xperia M2 et un BQ Aquaris X5, l'erreur moyenne après ce facteur était de 10,33 % et 11,82 %. En séparant les mesures par plages, l'erreur du Nexus 5 était de 61,77 % sous 100 lux, 8,20 % de 100 à 500 lux et 4,75 % au-dessus de 500 lux (le texte ne dit pas à quelle étape du réglage ces trois erreurs se rapportent, la page n'en tire donc que « plus fortes à faible lumière »). Les auteurs concluent que les téléphones servent aux tâches où une grande précision n'est pas nécessaire, qu'ils sont moins précis que du matériel professionnel, et qu'il faudrait régler chaque appareil séparément, même entre modèles identiques. Trois téléphones seulement, des modèles anciens, une seule lampe : ce n'est pas une mesure de PPFD."
+          "fr": "Gutierrez-Martinez et coll. 2017 (Applied Sciences, revue à comité de lecture) : pièce noire, ampoule à incandescence de 220 watts avec variateur, luxmètre de référence étalonné. Sur un LG Nexus 5, l'erreur absolue du capteur était de 39,08 % avant réglage et de 13,74 % après un facteur de correction. Sur un Sony Xperia M2 et un BQ Aquaris X5, l'erreur moyenne après ce facteur était de 10,33 % et 11,82 %. En séparant les mesures par plages, l'erreur du Nexus 5 était de 61,77 % sous 100 lux, 8,20 % de 100 à 500 lux et 4,75 % au-dessus de 500 lux (après le facteur de correction unique, puis 27,01 %, 5,86 % et 1,84 % quand chaque plage est réglée séparément, ce que l'article teste, la page n'en tire que « plus fortes à faible lumière »). Les auteurs concluent que les téléphones servent aux tâches où une grande précision n'est pas nécessaire, qu'ils sont moins précis que du matériel professionnel, et qu'il faudrait régler chaque appareil séparément, même entre modèles identiques. Trois téléphones seulement, des modèles anciens, une seule lampe : ce n'est pas une mesure de PPFD."
         },
         "sources": [
           {
@@ -147,7 +147,7 @@
         "fr": "Sept applis, sept téléphones"
       },
       "text": {
-        "fr": "Un laboratoire d'éclairage a essayé sept applis sur sept téléphones, avec un luxmètre de référence. L'écart allait de 3 % à 113 %."
+        "fr": "Un laboratoire d'éclairage a comparé sept téléphones et sept applis à un luxmètre de référence. L'écart allait de 3 % à 113 %."
       },
       "block": {
         "kind": "infoRow",
@@ -168,7 +168,7 @@
       },
       "details": {
         "text": {
-          "fr": "DIAL (laboratoire d'éclairage accrédité, 2022) : sept téléphones (trois iPhone, deux Sony Xperia, un Samsung Galaxy S5, un Nokia Lumia 925), sept applis de lux (six gratuites, une payante), luxmètre de référence de classe A étalonné, trois sources de lumière dont une LED de 3 000 K (seuls les résultats LED sont publiés). Écarts à 100, 500 et 1 000 lux : jusqu'à 113 % (Galaxy S5), au plus bas 3 % (un iPhone 5 à 500 lux, mais 89 % à 100 lux avec la même appli). Médiane : environ 60 % au-dessus de la référence pour les Android et le Windows Phone, environ 60 % en dessous pour les iPhone. Deux applis différentes s'écartent jusqu'à 358 % l'une de l'autre. Sur un iPhone 5 à 10, 100, 1 000 et 10 000 lux, aucune régularité dans l'écart en pourcentage. Les auteurs concluent que seul un matériel professionnel mesure correctement, que les fonctions de réglage des applis sont souvent trop grossières, et que les applis « mènent l'utilisateur dans la mauvaise direction ». DIAL vend des logiciels d'éclairage (DIALux), ce qui n'enlève rien aux mesures publiées, mais l'essai date de modèles anciens et porte sur le lux, pas sur le PPFD."
+          "fr": "DIAL (laboratoire d'éclairage accrédité, 2022) : sept téléphones (trois iPhone, deux Sony Xperia, un Samsung Galaxy S5, un Nokia Lumia 925), sept applis de lux (six gratuites, une payante, chacune installée sur les téléphones de son système), luxmètre de référence de classe A étalonné, trois sources de lumière dont une LED de 3 000 K (seuls les résultats LED sont publiés). Écarts à 100, 500 et 1 000 lux : jusqu'à 113 % (Galaxy S5), au plus bas 3 % (un iPhone 5 à 500 lux, mais 89 % à 100 lux avec la même appli). Médiane : environ 60 % au-dessus de la référence pour les Android et le Windows Phone, environ 60 % en dessous pour les iPhone. Deux applis différentes s'écartent jusqu'à 358 % l'une de l'autre. Sur un iPhone 5 à 10, 100, 1 000 et 10 000 lux, aucune régularité dans l'écart en pourcentage. Les auteurs concluent que seul un matériel professionnel mesure correctement, que les fonctions de réglage des applis sont souvent trop grossières, et que les applis « mènent l'utilisateur dans la mauvaise direction ». DIAL vend des logiciels d'éclairage (DIALux), ce qui n'enlève rien aux mesures publiées, mais l'essai date de modèles anciens et porte sur le lux, pas sur le PPFD."
         },
         "sources": [
           {
@@ -229,7 +229,7 @@
         "fr": "Si tu mesures quand même"
       },
       "text": {
-        "fr": "Prends un chiffre d'appli comme un ordre de grandeur. L'erreur change avec la lumière, donc une correction simple ne suffit pas."
+        "fr": "Prends un chiffre d'appli comme une idée très approximative. L'erreur change avec la lumière, donc une correction simple ne suffit pas."
       },
       "block": {
         "kind": "stepFlow",
@@ -244,13 +244,13 @@
             "fr": "Ne compare pas des lumières très différentes avec la même appli."
           },
           {
-            "fr": "Avant de changer de lampe, demande un avis à une jardinerie ou au vendeur de la lampe."
+            "fr": "Avant de changer de lampe, demande un avis à une jardinerie ou à un conseiller d'extension."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Choisir le type de lampe : UNH et Iowa State (le facteur dépend de la lampe). Hauteur des feuilles : Iowa State (mesure au niveau du feuillage). Face à la lumière : déduction de la page à partir de Gutierrez-Martinez et coll. (le capteur lit surtout la lumière qui tombe droit dessus). Ne pas comparer des lumières très différentes : déduction de la page à partir de DIAL (pas de pourcentage d'erreur constant d'un niveau de lumière à l'autre). Demander un avis : prudence de la page, aucune source lue ne dit à qui s'adresser. Voir « Lux ou PPFD ? » pour le calcul et « Choisir une LED horticole » pour lire une étiquette."
+          "fr": "Choisir le type de lampe : UNH et Iowa State (le facteur dépend de la lampe). Hauteur des feuilles : Iowa State (mesure au niveau du feuillage). Face à la lumière : déduction de la page à partir de Gutierrez-Martinez et coll. (le capteur lit surtout la lumière qui tombe droit dessus). Ne pas comparer des lumières très différentes : déduction de la page à partir de DIAL (pas de pourcentage d'erreur constant d'un niveau de lumière à l'autre). Demander un avis : prudence de la page. Virginia Tech renvoie aux conseillers d'extension, la page ne renvoie pas au vendeur de la lampe, qui jugerait sa propre lampe. Voir « Lux ou PPFD ? » pour le calcul et « Choisir une LED horticole » pour lire une étiquette."
         },
         "sources": [
           {

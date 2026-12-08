@@ -37,7 +37,7 @@
       },
       "details": {
         "text": {
-          "fr": "Iowa State (fiche d'extension sur les lampes d'appoint) : le lux est le nombre de lumens par mètre carré, et le lumen est la lumière perçue par l'œil humain. Le PPFD est la quantité de lumière utile à la plante qui atteint les feuilles, en µmol par mètre carré et par seconde. Virginia Tech (SPES-720) range le lux, le lumen et le foot-candle parmi les unités fondées sur la vision humaine, et le PPFD parmi les unités liées à la photosynthèse (bande de 400 à 700 nanomètres). Thimijan et Heins (1983) donnent la même définition du lux (un lumen par mètre carré) et notent que le µmol par mètre carré et par seconde sert à décrire la lumière de photosynthèse de 400 à 700 nanomètres. Voir « Unités et conversions » pour le µmol."
+          "fr": "Iowa State (fiche d'extension sur les lampes d'appoint) : le lux est le nombre de lumens par mètre carré, et le lumen est la lumière perçue par l'œil humain. Le PPFD est la quantité de lumière utile à la plante qui atteint les feuilles, en µmol par mètre carré et par seconde. Virginia Tech (SPES-720) range le lux, le lumen et le foot-candle parmi les unités fondées sur la vision humaine, et le PPFD parmi les unités liées à la photosynthèse (bande de 400 à 700 nanomètres). Thimijan et Heins (1983) donnent la même définition du lux (un lumen par mètre carré) et notent que le µmol par mètre carré et par seconde sert à décrire la lumière de photosynthèse de 400 à 700 nanomètres. Voir « Unités et conversions » pour le µmol. PPFD : photosynthetic photon flux density, densité de flux de photons photosynthétiques."
         },
         "sources": [
           {
@@ -162,7 +162,7 @@
             "fr": "Multiplie les lux par ce facteur pour estimer le PPFD."
           },
           {
-            "fr": "Au soleil, le facteur est d'environ 0,0185, soit un divisé par 54."
+            "fr": "Au soleil dehors, le facteur est d'environ 0,0185, soit un divisé par 54. Derrière une vitre, on ne le connaît pas."
           },
           {
             "fr": "Exemple : 5 400 lux au soleil font environ 100 µmol par mètre carré et par seconde."
@@ -171,7 +171,7 @@
       },
       "details": {
         "text": {
-          "fr": "Iowa State : mesurer les lux ou les foot-candles avec un luxmètre posé au niveau du feuillage, puis calculer le PPFD en multipliant par le facteur donné par le fabricant ou trouvé dans des tableaux et calculateurs en ligne. Le luxmètre doit être réglé pour le type de lumière (LED, fluorescent). Un foot-candle vaut 10,764 lux. Une autre voie est un appareil qui mesure directement le PPFD. Virginia Tech : on peut convertir entre foot-candles et PPFD, mais le facteur dépend de la source de lumière. Le facteur de 0,0185 est le calcul de la page : un divisé par 54, le nombre de Thimijan et Heins pour le soleil. Aucun des tableaux lus ne donne de facteur pour une LED horticole : le facteur d'une LED vient donc de son fabricant, et reste une estimation. Le calcul vaut pour la lumière du soleil à l'extérieur, la page n'a rien lu sur la lumière après une vitre."
+          "fr": "Iowa State : mesurer les lux ou les foot-candles avec un luxmètre posé au niveau du feuillage, puis calculer le PPFD en multipliant par le facteur donné par le fabricant ou trouvé dans des tableaux et calculateurs en ligne. Un appareil qui mesure directement le PPFD doit être étalonné pour le type de lumière (LED, fluorescent). Un foot-candle vaut 10,764 lux. Une autre voie est un appareil qui mesure directement le PPFD. Virginia Tech : on peut convertir entre foot-candles et PPFD, mais le facteur dépend de la source de lumière. Le facteur de 0,0185 est le calcul de la page : un divisé par 54, le nombre de Thimijan et Heins pour le soleil. Aucun des tableaux lus ne donne de facteur pour une LED horticole : le facteur d'une LED vient donc de son fabricant, et reste une estimation. Le calcul vaut pour la lumière du soleil à l'extérieur, la page n'a rien lu sur la lumière après une vitre."
         },
         "sources": [
           {
@@ -243,7 +243,7 @@
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Pour estimer la lumière utile qu'une lampe émet chaque seconde, on divise souvent ses lumens par 60."
+            "fr": "Pour une première idée de la lumière utile qu'une lampe émet chaque seconde, on peut diviser ses lumens par 60."
           },
           {
             "fr": "Ce nombre va de 40 à 80 selon la lampe : le résultat est un ordre de grandeur."
@@ -252,7 +252,7 @@
       },
       "details": {
         "text": {
-          "fr": "Iowa State : les lumens et le PPF ne sont pas équivalents, l'un mesure la lumière perçue par l'œil et l'autre la lumière utilisable par les plantes. Il n'existe pas de facteur universel, car chaque lampe émet d'autres longueurs d'onde. Pour estimer le PPF (la lumière utile émise par la lampe par seconde, en µmol par seconde) à partir des lumens, la fiche propose de diviser par 60, en précisant que le nombre varie de 40 à 75 ou 80 selon la source et que le résultat est grossier. Le PPF n'est pas le PPFD : le PPFD est la lumière qui arrive sur une surface, il baisse quand la lampe s'éloigne."
+          "fr": "Iowa State : les lumens et le PPF ne sont pas équivalents, l'un mesure la lumière perçue par l'œil et l'autre la lumière utilisable par les plantes. Il n'existe pas de facteur universel, car chaque lampe émet d'autres longueurs d'onde. Pour estimer le PPF (la lumière utile émise par la lampe par seconde, en µmol par seconde) à partir des lumens, la fiche propose de diviser par 60, en précisant que le nombre varie de 40 à 75 ou 80 selon la source et que le résultat est grossier. Le PPF n'est pas le PPFD : le PPFD est la lumière qui arrive sur une surface, il baisse quand la lampe s'éloigne. Le résultat est en µmol par seconde, sans mètre carré : ce n'est donc pas un PPFD."
         },
         "sources": [
           {
