@@ -19,14 +19,14 @@
       "id": "un-plant-un-pot",
       "icon": "pot",
       "title": {
-        "fr": "En pot, un plant par pot"
+        "fr": "Un par pot, trois par sac"
       },
       "text": {
-        "fr": "Un guide britannique cultive un seul plant de piment par pot de 22 cm. Dans un grand bac, on partage la terre entre plusieurs plants."
+        "fr": "En pot, on met un plant de piment par pot de 22 cm, ou trois dans un sac de culture standard. Dans un grand bac, plusieurs plants se partagent la terre."
       },
       "details": {
         "text": {
-          "fr": "RHS : pour cultiver en conteneur, un plant dans un pot de 22 cm (9 pouces) ; variétés compactes de 20 à 30 cm citées à part. Le Maryland (Extension, garden bed) propose des rangs doubles décalés dans une planche de 60 cm de large : un lit de jardin, non testé dans un bac. Aucune source lue ne donne le nombre de plants par bac ni la taille du bac."
+          "fr": "RHS : pour cultiver en conteneur, un plant dans un pot de 22 cm (9 pouces), ou trois dans un sac de culture standard ; variétés compactes de 20 à 30 cm citées à part. Le sac de culture n'a pas de litrage dans la fiche : on ne peut pas en tirer des litres par plant. Le Maryland (Extension, lit de jardin) propose des rangs doubles décalés dans une planche de 60 cm de large : non testé dans un bac. Stoffella et Bryan (poivron, champ) : le meilleur essai était 25 cm avec deux plants par poquet. Les autres résultats de densité sont dans « Espacement des plants »."
         },
         "sources": [
           {
@@ -71,50 +71,33 @@
         "value": "2,4 / 9,6",
         "unit": "L",
         "label": {
-          "fr": "par plant : les deux volumes comparés dans le seul essai lu sur le piment"
+          "fr": "par plant : les deux volumes comparés dans l'essai en colonnes"
         }
       },
       "title": {
-        "fr": "Un seul essai, des colonnes séparées"
+        "fr": "Un essai, des colonnes séparées"
       },
       "text": {
-        "fr": "Le seul essai lu compare 2,4 et 9,6 litres par plant, dans des colonnes séparées. On n'y sait pas ce que donnent des racines qui se partagent."
+        "fr": "Le seul essai lu qui compare deux volumes seuls : 2,4 et 9,6 litres par plant, dans des colonnes séparées. On n'y voit pas des racines qui se partagent."
       },
       "details": {
         "text": {
-          "fr": "Zakaria et al. (2020) : un plant de piment par colonne, de 2 392 cm³ ou 9 570 cm³, hors sol, 112 jours : la restriction réduit la croissance, la photosynthèse et le rendement d'environ 23 %. Le témoin de 9,6 L n'a montré aucune étroitesse (essai préalable de 6,8 à 10,6 L). Aucune étude lue ne place plusieurs plants dans un même volume : une même part de terre partagée n'a donc pas forcément le même effet qu'une colonne pour un seul plant."
+          "fr": "Zakaria et al. (2020) : un plant de piment par colonne de PVC, de 2 392 cm³ (10 cm de large) ou 9 570 cm³ (20 cm de large), hors sol, 112 jours : hauteur, surface des feuilles et matière sèche baissent ; le poids frais des fruits baisse de 23 %, leur nombre de 17 %. Le témoin de 9,6 L a été choisi parce qu'un essai précédent des auteurs n'avait montré aucune étroitesse entre 6,8 et 10,6 L. Colonnes très étroites, sans terre. Mashal et al. (2020) comparent aussi, sur piment, deux hauteurs de substrat dans un même pot auto-irrigant de 21,2 L (25 et 15 cm) : plus de récolte à 25 cm, en partie attribuée à l'aération (supposé), donc pas un volume seul. Aucune étude lue ne place plusieurs plants dans un même volume de pot ou de bac : au champ, Stoffella et Bryan (poivron) trouvent moins de fruits par plant et plus à l'hectare quand la densité monte (résumé lu via Crossref) ; voir « Espacement des plants »."
         },
         "sources": [
           {
             "label": "Zakaria et al. 2020, Effect of root restriction on the growth, photosynthesis rate, and source and sink relationship of chilli grown in soilless culture (BioMed Research International)",
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7008264/",
             "grade": "A"
-          }
-        ]
-      }
-    },
-    {
-      "id": "plus-serres",
-      "icon": "space",
-      "title": {
-        "fr": "Plus serrés, moins de fruits chacun"
-      },
-      "text": {
-        "fr": "Au champ, des poivrons plantés plus serrés ont donné moins de fruits chacun, mais plus sur la même surface. Rien n'est mesuré dans un bac."
-      },
-      "details": {
-        "text": {
-          "fr": "Stoffella et Bryan (1988, résumé lu via Crossref) : poivron doux en champ en Floride, de 21 500 à 258 000 plants par hectare ; plus la densité monte, plus les racines et les pousses de chaque plant sont petites, et le nombre et le poids de fruits par plant baissent ; le rendement vendable à l'hectare monte de façon linéaire ; le meilleur essai était 25 cm avec deux plants par poquet. Hutton et Handley (2007, résumé lu) : poivron au Maine, deux rangs ont donné plus de fruits en nombre et en poids que des rangs simples, mais des fruits plus petits. Ces essais sont en plein champ, sur poivron, et ne mesurent pas l'eau ni les engrais partagés."
-        },
-        "sources": [
+          },
           {
-            "label": "Stoffella et Bryan 1988, Plant population influences growth and yields of bell pepper (JASHS 113:835)",
-            "url": "https://doi.org/10.21273/jashs.113.6.835",
+            "label": "Mashal et al. 2020, Growth, yield, and water productivity responses of pepper to sub-irrigated planter systems in a greenhouse (Sustainability 12:1100)",
+            "url": "https://mdpi.com/2071-1050/12/3/1100",
             "grade": "A"
           },
           {
-            "label": "Hutton et Handley 2007, Effects of silver reflective mulch, white inter-row mulch, and plant density on yields of pepper in Maine (HortTechnology 17:214)",
-            "url": "https://doi.org/10.21273/horttech.17.2.214",
+            "label": "Stoffella et Bryan 1988, Plant population influences growth and yields of bell pepper (JASHS 113:835)",
+            "url": "https://doi.org/10.21273/jashs.113.6.835",
             "grade": "A"
           }
         ]
@@ -124,14 +107,14 @@
       "id": "l-eau-et-l-air",
       "icon": "droplet",
       "title": {
-        "fr": "Une seule terre, une seule soif"
+        "fr": "Une terre, des voisins"
       },
       "text": {
-        "fr": "Plusieurs plants boivent dans la même terre : elle sèche plus vite. Suis-la au doigt, et laisse de l'air entre les feuilles."
+        "fr": "Plusieurs plants boivent dans la même terre : elle risque de sécher plus vite. Laisse de l'air entre eux, et par prudence isole vite un plant qui va mal."
       },
       "details": {
         "text": {
-          "fr": "RHS : en conteneur, le piment peut sécher très vite en été, arroser chaque jour par temps chaud et sec. Aucune source lue ne mesure le séchage d'un bac partagé : « plus vite » est notre déduction, par prudence. Illinois Extension : le botrytis (pourriture grise) a besoin d'humidité, une mauvaise circulation d'air l'aide à survivre et à se développer, et le piment fait partie de ses hôtes. Aucune page lue ne lie l'écart entre plants à cette maladie : le lien est une prudence."
+          "fr": "RHS : en conteneur, le piment peut sécher très vite en été, arroser chaque jour par temps chaud et sec. Aucune source lue ne mesure le séchage d'un bac partagé : « risque de sécher plus vite » est notre déduction. Illinois Extension : le botrytis (pourriture grise) a besoin d'humidité, une mauvaise circulation d'air l'aide à survivre et à se développer, le piment fait partie de ses hôtes, et l'hygiène (retirer tout le tissu infecté) est le cœur de la lutte. Le manuel du Nord-Ouest du Pacifique (pépinières et serres qui recyclent leur eau) : l'eau d'irrigation peut devenir un moyen efficace de livrer Pythium et Phytophthora. Aucune source lue ne lie l'écart entre plants à une maladie, ni ne suit une maladie entre des piments d'un même bac : le lien, et « isole vite », sont une prudence de la page. Voir « Reconnaître une maladie » et « Hygiène du matériel »."
         },
         "sources": [
           {
@@ -143,32 +126,10 @@
             "label": "University of Illinois Extension, Gray mold (Botrytis)",
             "url": "https://extension.illinois.edu/plant-problems/gray-mold-botrytis",
             "grade": "B"
-          }
-        ]
-      }
-    },
-    {
-      "id": "les-maladies",
-      "icon": "shield",
-      "title": {
-        "fr": "Un plant malade, tout le bac"
-      },
-      "text": {
-        "fr": "Dans un bac partagé, une maladie des racines peut passer d'un plant à l'autre par l'eau et la terre. Par prudence, isole vite un plant qui va mal."
-      },
-      "details": {
-        "text": {
-          "fr": "Le manuel du Nord-Ouest du Pacifique (pépinières et serres) : l'eau d'irrigation peut devenir un moyen efficace de livrer Pythium et Phytophthora. Illinois : l'hygiène (retirer tout le tissu infecté) est le cœur de la lutte contre le botrytis, sans être parfaite car les spores voyagent. Aucune source lue ne suit une maladie entre des piments d'un même bac : la phrase et « isole vite » sont une prudence de la page. Voir « Reconnaître une maladie » et « Hygiène du matériel »."
-        },
-        "sources": [
+          },
           {
             "label": "Pacific Northwest Plant Disease Management Handbook, Treating irrigation water to eliminate water molds",
             "url": "https://pnwhandbooks.org/plantdisease/pesticide-articles/treating-irrigation-water-eliminate-water-molds",
-            "grade": "B"
-          },
-          {
-            "label": "University of Illinois Extension, Gray mold (Botrytis)",
-            "url": "https://extension.illinois.edu/plant-problems/gray-mold-botrytis",
             "grade": "B"
           }
         ]
@@ -181,11 +142,11 @@
         "fr": "Ce qu'on ne sait pas"
       },
       "text": {
-        "fr": "Aucune source lue ne donne de litres par plant ni de distance entre piments dans un bac. Un plant par pot reste le repère le plus simple."
+        "fr": "On ne connaît pas de litres par plant dans un bac. Le seul repère de partage est trois plants dans un sac de culture, sans volume donné."
       },
       "details": {
         "text": {
-          "fr": "Les distances de jardin (30 à 50 cm sur le rang) sont dans « Espacement des plants » ; elles viennent de jardins et de champs, pas de bacs. Aucune étude lue ne compare plusieurs plants et un seul dans le même volume de terre pour le piment. Les deux conseils de cette page (un plant par pot de la RHS, le calcul de litres) sont des repères, pas des seuils."
+          "fr": "Les distances de jardin (30 à 50 cm sur le rang) sont dans « Espacement des plants » ; elles viennent de jardins et de champs, pas de bacs. Aucune étude lue ne compare plusieurs plants et un seul dans un même volume de pot ou de bac pour le piment. Les repères de cette page (un plant par pot de la RHS, trois dans un sac, le calcul de litres) sont des repères, pas des seuils."
         },
         "sources": []
       }
