@@ -714,6 +714,27 @@ Tentés sans succès : University of Minnesota Extension (pages sur les piments 
 
 Désaccords gardés dans les détails : doses de compost (2,5 à 10 cm), plafond de matière organique (20 à 50 %), doses de soufre (Utah contre Californie), pH du piment (NMSU contre Mississippi et Floride), sable dans les mélanges de bac contre sable seul dans l'argile. Les fiches françaises qui conseillent « un peu de sable » n'ont pas été relues pour ce lot.
 
+## Lectures du 2026-12-08 : préparer le sol, protéger de la chaleur, botte de paille, butte et hügelkultur
+
+Copies de lecture dans `tmp/pleineterre-*`. Aucune page citée sans ouverture. Pratiques populaires (botte, butte, hügelkultur) : essais mesurés (A, B) distingués des avis de guides (C, D), désaccords gardés dans les détails.
+
+Lues en entier (texte récupéré par script, ou PDF extrait) :
+- WSU, Chalker-Scott, FS329E « Using cereal straw bales in home gardens » (PDF du dossier `culture-sur-botte-de-paille/`) : lue, B. Un seul essai sur piment (El-Marzoky et Abdel-Sattar 2008, piment doux, paille de riz comprimée, serre), cité par la synthèse ; l'article d'origine n'a pas été relu. Les calendriers de conditionnement du net ne reposent pas sur la recherche, selon la fiche.
+- WSU, Chalker-Scott, FS283E « Hügelkultur : what is it, and should it be used in home gardens ? » : lue, B. Aucune étude à comité de lecture ; durée de vie de 5 à 6 ans selon la brochure d'origine ; une butte ne protège pas d'un sol pollué.
+- Clemson HGIC, « Straw bale gardening » : lue, B (calendrier de 10 jours, 37 °C avant plantation, 2 piments par botte, une à deux saisons).
+- Karsten, strawbalegardens.com (page d'accueil) : lue, D (vendeur ; 10 à 12 jours).
+- University of Georgia, C 1027-3 « Raised beds vs. in-ground gardens » : lue, B. Le texte lu dit que les planches surélevées se réchauffent plus vite et drainent mieux, que la pleine terre sèche moins vite ; il ne parle pas de l'automne : la note ancienne « perd son avance en automne » n'est pas reprise.
+- Gerbeaud (billons, 15 à 20 cm, sols sableux contre-indiqués), Fortier (Jardinier paresseux, capillarité) : lues, C. RHS « Raised beds » : lue, B. NC State « Phytophthora blight of peppers » : lue, B (buttes et paillis plastique en champ).
+- Permacultureformation.fr « Butte hugelkultur » : lue, D (site de formations payantes ; 10 à 20 ans de nutriments, fossé de 30 à 70 cm). Oklahoma State Extension « Creating a hügelkultur » : lue via Chrome, B (affirmations, aucun essai cité ; bois à éviter).
+- Dowding « Beginner's guide » (no dig) : lue, D (essais personnels non publiés : bande ameublie à la fourche 8 % de récolte en moins, lit sans bêchage 12 % de nourriture en plus). INRAE « Excès d'eau : conséquences » : lue, B. DRAAF Auvergne-Rhône-Alpes, paillage du potager (PDF du dossier `preparer-le-sol/`) : lue, B. eOrganic « Organic mulching materials for weed management » : lue, B. Lamont (Penn State) via UConn IPM, paillis colorés : lue, B.
+- Nguyen et Lantzke 2022 (PMC9608960, DOI 10.3390/plants11202794), Hassanien et coll. 2022 (PMC8844681, DOI 10.1016/j.heliyon.2022.e08877), Park, Kim et Kim 2025 (PMC12146394, DOI 10.3389/fpls.2025.1590193) : texte entier lu, A. Crossref : aucune rétractation (champ `updated-by` vide).
+
+Lue par résumé : Wikipédia « Battance » (WebFetch, résumé de la page, C ; le texte brut renvoyait une erreur 429).
+
+Tentés sans succès : Kim et coll. 2023, Sci. Rep. (PMC10468523, page vide à la lecture, non citée). Butte : l'idée d'un bois frais qui mobilise l'azote la première année n'est portée par aucune source lue (seulement « déséquilibre possible si la matière verte manque », Permacultureformation) : non écrite comme fait.
+
+Désaccords gardés dans les détails : bêcher ou non (UGA contre Dowding), engrais d'une botte (organique pour WSU, urée ou sulfate d'ammonium pour Clemson), durée de préparation d'une botte (10 jours, 2 à 3 semaines), réutilisation d'une botte (non pour WSU, une ou deux saisons pour Clemson), durée de vie d'une butte hügelkultur (5 à 6 ans, 10 à 20 ans). Écart avec la consigne des dossiers : « Protéger de la chaleur » et « Préparer le sol » sont de niveau 1 selon le plan et les readmes, pas 2.
+
 ## Réécriture en écrans : Connaître son sol, le test du trou d'eau (lot conv-sol, 2026-12-08)
 
 Page : connaitre-son-sol-le-test-du-trou-d-eau. Textes gardés dans `tmp/conv-sol/` (hors git). Mode de lecture : fetch direct (texte HTML nettoyé).

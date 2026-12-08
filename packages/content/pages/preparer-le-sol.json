@@ -1,0 +1,217 @@
+{
+  "id": "preparer-le-sol",
+  "domain": "15-pleine-terre-et-sol",
+  "title": {
+    "fr": "Préparer le sol"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras préparer une terre de jardin avant de planter, sans la tasser."
+  },
+  "brief": {
+    "fr": "Page de base de la pleine terre : les gestes avant de planter. Pas de profondeur de travail chiffrée (aucune source lue). Bêcher ou ne pas bêcher : désaccord gardé (UGA contre Dowding, essais personnels grade D). Outils maniés par un adulte. Compost mûr, jamais de fumier frais. Paillis posé plus tard, quand le sol est chaud."
+  },
+  "body": [],
+  "related": [
+    "cultiver-en-pleine-terre",
+    "connaitre-son-sol-le-test-du-boudin",
+    "connaitre-son-sol-le-test-du-trou-d-eau",
+    "amender-un-sol",
+    "compost",
+    "pourquoi-pailler",
+    "temperature-du-sol",
+    "quand-planter",
+    "sol-argileux",
+    "fertilite-du-sol"
+  ],
+  "tags": [
+    "pleine terre",
+    "sol",
+    "préparation",
+    "bêchage",
+    "compost"
+  ],
+  "screens": [
+    {
+      "id": "pas-detrempee",
+      "icon": "droplet",
+      "title": {
+        "fr": "Pas dans la terre détrempée"
+      },
+      "text": {
+        "fr": "Ne travaille pas une terre gorgée d'eau. Elle se tasse et perd ses petits trous d'air."
+      },
+      "details": {
+        "text": {
+          "fr": "INRAE : la sensibilité au tassement monte avec l'humidité jusqu'à un maximum proche de la saturation, et une intervention au-delà d'un certain seuil d'humidité détruit les mottes et refait des ensembles plus compacts, ce qu'on appelle le « gâchage ». Travailler trop mouillé fabrique souvent une semelle tassée qui freine les racines et l'eau. Le texte ne donne pas de seuil simple pour un jardin. Pour juger l'humidité, voir « Connaître son sol : le test du boudin »."
+        },
+        "sources": [
+          {
+            "label": "INRAE, Les Mots de l'agronomie, Excès d'eau : conséquences",
+            "url": "https://mots-agronomie.inrae.fr/index.php?title=Exc%C3%A8s_d%27eau_%3A_cons%C3%A9quences",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-outil",
+      "icon": "glove",
+      "title": {
+        "fr": "Bêche et fourche : un adulte"
+      },
+      "text": {
+        "fr": "Un adulte manie la bêche et la fourche, avec des chaussures fermées. Toi, tu ramasses cailloux et herbes, gants aux mains."
+      },
+      "details": {
+        "text": {
+          "fr": "Prudence de la page, non sourcée : les outils de jardin blessent les pieds et les mains, et le jugement sur l'humidité de la terre revient à l'adulte. Les gants servent aussi contre les échardes et les débris."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "les-herbes",
+      "icon": "plant",
+      "title": {
+        "fr": "Enlève ou étouffe les herbes"
+      },
+      "text": {
+        "fr": "Enlève les herbes avant de couvrir la terre : un paillis les freine, il ne les tue pas. Un carton posé dessous les étouffe aussi."
+      },
+      "details": {
+        "text": {
+          "fr": "DRAAF : la terre doit être parfaitement désherbée, car le paillage n'est pas un désherbant, il empêche la pousse des adventices. Dowding : poser un matériau qui coupe la lumière, du carton sous le compost ou du plastique noir sur le compost, étouffe l'herbe en place, sans bêcher. eOrganic : un paillis organique agit surtout sur les herbes qui naissent de graines et peu sur les vivaces à racines profondes. Aucun de ces textes ne teste le piment."
+        },
+        "sources": [
+          {
+            "label": "DRAAF Auvergne-Rhône-Alpes, fiche technique Paillage du potager",
+            "url": "https://draaf.auvergne-rhone-alpes.agriculture.gouv.fr/IMG/pdf/FICHE_TECH_PAILLAGE_AU_POTAGER-1_cle082e1d.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Charles Dowding, Beginner's Guide to no dig (essais personnels, non publiés)",
+            "url": "https://charlesdowding.co.uk/blogs/no-dig-resources/beginners-guide",
+            "grade": "D"
+          },
+          {
+            "label": "eOrganic, Organic mulching materials for weed management",
+            "url": "https://eorganic.org/node/4871",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "becher-ou-pas",
+      "icon": "scales",
+      "title": {
+        "fr": "Bêcher ou ne pas bêcher ?"
+      },
+      "text": {
+        "fr": "Les jardiniers ne sont pas d'accord. Certains ameublissent la terre, d'autres la laissent en place et la couvrent de compost."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Ameublir : un adulte travaille la terre, puis on la paille"
+          },
+          {
+            "fr": "Sans bêcher : on couvre l'herbe de carton et de compost"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UGA (Géorgie, États-Unis) : la plupart des sols conviennent au jardin à condition d'être bien travaillés, paillés et arrosés. Dowding défend le sans-bêchage et dit que, dans ses propres essais en Angleterre, une bande ameublie à la fourche a donné 8 % de récolte en moins, et que le lit sans bêchage a donné 12 % de nourriture en plus pour la même quantité de compost. Ce sont des essais personnels non publiés, d'un auteur qui vend des cours : grade D. Aucune étude lue ne compare les deux méthodes sur le piment."
+        },
+        "sources": [
+          {
+            "label": "University of Georgia Extension, Raised beds vs. in-ground gardens (C 1027-3)",
+            "url": "https://fieldreport.caes.uga.edu/publications/C1027-3/raised-beds-vs-in-ground-gardens/",
+            "grade": "B"
+          },
+          {
+            "label": "Charles Dowding, Beginner's Guide to no dig (essais personnels, non publiés)",
+            "url": "https://charlesdowding.co.uk/blogs/no-dig-resources/beginners-guide",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "compost-mur",
+      "icon": "recycle",
+      "title": {
+        "fr": "Compost mûr, jamais fumier frais"
+      },
+      "text": {
+        "fr": "Étale du compost mûr sur la terre. N'utilise jamais de fumier frais : il peut brûler les racines et porter des microbes dangereux."
+      },
+      "details": {
+        "text": {
+          "fr": "Dowding recommande le compost comme paillis de surface pour les légumes annuels, plutôt que des matières non décomposées, et entretient ses lits avec environ 2,5 cm de compost par an. Les doses varient d'une source à l'autre : voir « Amender un sol », qui reprend la règle du compost mûr et du fumier frais. Le fumier frais est exclu par prudence, pour la sécurité des mains qui touchent ensuite le sol et les fruits."
+        },
+        "sources": [
+          {
+            "label": "Charles Dowding, Beginner's Guide to no dig (essais personnels, non publiés)",
+            "url": "https://charlesdowding.co.uk/blogs/no-dig-resources/beginners-guide",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-trop-fin",
+      "icon": "texture",
+      "title": {
+        "fr": "Ne l'émiette pas trop"
+      },
+      "text": {
+        "fr": "Si ta terre est limoneuse, fine et douce, une terre trop émiettée forme une croûte après la pluie. Laisse quelques mottes et couvre le sol."
+      },
+      "details": {
+        "text": {
+          "fr": "Wikipédia (Battance) : la battance désagrège le sol sous la pluie puis forme une croûte qui bloque l'eau et l'air. Les sols limoneux y sont les plus sensibles, la matière organique, l'argile et le calcium la limitent. Conseils de l'article : ne pas travailler un sol sec trop finement, laisser des mottes en surface, couvrir le sol de résidus. L'article cite un expert pour 500 kg de paille par hectare et signale lui-même certaines affirmations comme non vérifiées. Texte lu par résumé de page : grade C."
+        },
+        "sources": [
+          {
+            "label": "Wikipédia, Battance",
+            "url": "https://fr.wikipedia.org/wiki/Battance",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "couvre-apres",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Couvre quand la terre est chaude"
+      },
+      "text": {
+        "fr": "Prépare la terre tôt, mais pose le paillis quand elle est chaude. Une paille claire posée trop tôt retarde son réchauffement."
+      },
+      "details": {
+        "text": {
+          "fr": "eOrganic : une paille claire appliquée trop tôt a freiné le réchauffement du sol et la croissance de la tomate de la photo ; le texte conseille de pailler quand la culture est bien installée et que température et humidité du sol conviennent. DRAAF : ne pas pailler un sol gelé, car cela allonge la période de réchauffement. Voir « Pourquoi pailler ? » et « Température du sol » pour les repères en degrés."
+        },
+        "sources": [
+          {
+            "label": "eOrganic, Organic mulching materials for weed management",
+            "url": "https://eorganic.org/node/4871",
+            "grade": "B"
+          },
+          {
+            "label": "DRAAF Auvergne-Rhône-Alpes, fiche technique Paillage du potager",
+            "url": "https://draaf.auvergne-rhone-alpes.agriculture.gouv.fr/IMG/pdf/FICHE_TECH_PAILLAGE_AU_POTAGER-1_cle082e1d.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

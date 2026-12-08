@@ -1,0 +1,216 @@
+{
+  "id": "proteger-de-la-chaleur",
+  "domain": "15-pleine-terre-et-sol",
+  "title": {
+    "fr": "Protéger de la chaleur"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que tu peux faire au jardin quand il fait très chaud, et ce que personne n'a mesuré."
+  },
+  "brief": {
+    "fr": "Angle pleine terre : sol couvert, ombre légère, plastique de couverture. Ne répète pas « Stress dû à la chaleur » (signes) ni « Le pot qui chauffe au soleil » (pots). Chiffres de rendement : une simulation (Park 2025), pas une mesure ; ombre : serre en Égypte (Hassanien) et toit rétractable avec brumisation (Nguyen), pas un filet de jardin. Paillis refroidissant : tomate et aubergine, pas piment. Aucun seuil universel."
+  },
+  "body": [],
+  "related": [
+    "stress-du-a-la-chaleur",
+    "le-pot-qui-chauffe-au-soleil",
+    "pourquoi-pailler",
+    "choisir-son-paillage",
+    "temperature-du-sol",
+    "coup-de-soleil-sur-les-fruits",
+    "fleurs-qui-tombent",
+    "temperature-ideale-du-piment",
+    "microclimats",
+    "creer-un-microclimat",
+    "quand-arroser",
+    "cultiver-en-pleine-terre"
+  ],
+  "tags": [
+    "chaleur",
+    "pleine terre",
+    "ombrage",
+    "paillage"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-fait-la-chaleur",
+      "icon": "heat",
+      "title": {
+        "fr": "Quand il fait trop chaud"
+      },
+      "text": {
+        "fr": "Par forte chaleur, un piment peut perdre ses fleurs et ses jeunes fruits, et ses fruits peuvent brûler au soleil. Les signes sont dans « Stress dû à la chaleur »."
+      },
+      "details": {
+        "text": {
+          "fr": "Nguyen et Lantzke (poivron, climat semi-aride d'Australie-Occidentale) : la culture est très sensible aux températures élevées et à l'excès de soleil, qui font tomber fleurs et jeunes fruits et brûlent les fruits mûrs. Park et coll. rappellent, en citant une autre étude, que le rendement économique du piment peut baisser nettement au-delà de 35 °C ; ce n'est pas un seuil mesuré par leurs propres essais."
+        },
+        "sources": [
+          {
+            "label": "Nguyen et Lantzke 2022, Retractable roof production system, Capsicum, Plants 11 : 2794",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9608960/",
+            "grade": "A"
+          },
+          {
+            "label": "Park, Kim et Kim 2025, Simulation of the impacts of high temperature stress on pepper yields, Front. Plant Sci.",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12146394/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "combien-on-perd",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Chaque variété réagit à sa façon"
+      },
+      "text": {
+        "fr": "Dans une simulation, une hausse de 3 à 5 °C a fait baisser le rendement de 31 à 53 %, selon la variété. C'est un calcul sur deux variétés coréennes, pas une mesure chez toi."
+      },
+      "details": {
+        "text": {
+          "fr": "Park et coll. 2025 (Corée du Sud, deux accessions de Capsicum annuum, modèle calibré sur des essais de terrain) : pour une température moyenne de 3 à 5 °C plus haute, le rendement simulé baisse de 31 à 44 % pour l'une et jusqu'à 53 % pour l'autre. Sous chaleur prolongée, l'une a repris sa croissance au bout de 75 jours et l'autre a donné plus de fruits au début : la réponse dépend de la variété. Un modèle n'est pas un essai au jardin."
+        },
+        "sources": [
+          {
+            "label": "Park, Kim et Kim 2025, Simulation of the impacts of high temperature stress on pepper yields, Front. Plant Sci.",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12146394/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "couvre-le-sol",
+      "icon": "leaf",
+      "title": {
+        "fr": "Couvre le sol humide"
+      },
+      "text": {
+        "fr": "Une terre couverte reste plus fraîche. Arrose d'abord, puis pose le paillis sur la terre humide."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Arrose, puis couvre la terre"
+          },
+          {
+            "fr": "Laisse un espace libre autour de la tige"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne couvre pas une terre sèche"
+          },
+          {
+            "fr": "Ne couvre pas le pied du plant"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "DRAAF : en été, lors des grosses chaleurs, épandre le paillis sur un sol humide ; arroser avant et après la pose ; ne pas recouvrir le collet. eOrganic : le sol sous la paille se refroidit nettement, ce qui aide la tomate et l'aubergine pendant les fortes chaleurs d'été, à condition de poser la paille une fois le sol réchauffé. Le texte ne parle pas du piment : un essai sur piment est résumé dans « Pourquoi pailler ? »."
+        },
+        "sources": [
+          {
+            "label": "DRAAF Auvergne-Rhône-Alpes, fiche technique Paillage du potager",
+            "url": "https://draaf.auvergne-rhone-alpes.agriculture.gouv.fr/IMG/pdf/FICHE_TECH_PAILLAGE_AU_POTAGER-1_cle082e1d.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "eOrganic, Organic mulching materials for weed management",
+            "url": "https://eorganic.org/node/4871",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plastique",
+      "icon": "sun",
+      "title": {
+        "fr": "Le plastique chauffe la terre"
+      },
+      "text": {
+        "fr": "Un plastique posé sur le sol réchauffe la terre. Un jour de pointe, elle était à environ 39 °C sous un plastique vert et 32 °C sous un blanc."
+      },
+      "details": {
+        "text": {
+          "fr": "Lamont (Penn State, essais de plein champ dans le Connecticut, tomate, piment, melon) : le jour le plus chaud noté, la température du sol était de 103 °F sous un paillis vert à transmission infrarouge et de 89 °F sous un paillis blanc, soit environ 39 °C et 32 °C. Le texte ne donne pas la profondeur de mesure dans l'extrait lu, et le rendement du piment ne différait pas de façon significative entre la plupart des couleurs. Pour le plastique noir en été, voir « Température du sol »."
+        },
+        "sources": [
+          {
+            "label": "Lamont (Penn State), colored mulches for yield and earliness, UConn IPM",
+            "url": "https://ipm.cahnr.uconn.edu/the-use-of-different-colored-mulches-for-yield-and-earliness/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ombre-legere",
+      "icon": "sun",
+      "title": {
+        "fr": "Une ombre légère"
+      },
+      "text": {
+        "fr": "Une ombre légère baisse un peu la chaleur : de 1 à 2 °C dans une serre d'essai. Les résultats au champ varient selon la variété."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Un adulte fixe le support et tend le tissu, loin des feuilles."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Hassanien et coll. 2022 (serre au Caire, piment) : des panneaux solaires couvrant 13 à 26 % du toit ont baissé la lumière de 25 à 40 % et l'air de 1 à 2 °C, avec un rendement un peu plus haut, non significatif. Nguyen et Lantzke : sous un toit rétractable avec filet et brumisation, en climat semi-aride, le rendement commercial de poivrons est passé de 39 à 97 t/ha, mais l'ombre n'était qu'une partie du dispositif. Aucun de ces essais ne teste un voile de jardin sur un piment ; pour les essais de filet d'ombre au champ, voir « Le pot qui chauffe au soleil ». Fixer le support est une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "Hassanien et al. 2022, Photovoltaics shading on chili pepper in greenhouses, Heliyon 8",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8844681/",
+            "grade": "A"
+          },
+          {
+            "label": "Nguyen et Lantzke 2022, Retractable roof production system, Capsicum, Plants 11 : 2794",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9608960/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Ce qu'on ne sait pas"
+      },
+      "text": {
+        "fr": "Chaque variété a sa propre limite. On ne sait pas chiffrer, pour un jardin, ce que gagnent un paillis ou une ombre."
+      },
+      "details": {
+        "text": {
+          "fr": "Les lectures ci-dessus portent sur des serres, des toits d'essai, un modèle informatique et des plastiques en champ de légumes. Aucune ne mesure l'effet d'un paillis organique ou d'une ombre sur la température du sol ou de l'air d'un piment au jardin familial. En cas de doute sur une plante qui dépérit malgré l'eau, voir « Stress dû à la chaleur » avant de conclure à la chaleur."
+        },
+        "sources": [
+          {
+            "label": "Park, Kim et Kim 2025, Simulation of the impacts of high temperature stress on pepper yields, Front. Plant Sci.",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12146394/",
+            "grade": "A"
+          },
+          {
+            "label": "Hassanien et al. 2022, Photovoltaics shading on chili pepper in greenhouses, Heliyon 8",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8844681/",
+            "grade": "A"
+          }
+        ]
+      }
+    }
+  ]
+}
