@@ -10,75 +10,325 @@
   "summary": {
     "fr": "Tu équilibreras matières, air et humidité pour produire un compost mûr plutôt qu'un tas qui sent mauvais."
   },
-  "body": [
-    {
-      "kind": "infoRow",
-      "items": [
-        {
-          "fr": "Bruns : feuilles sèches, carton, paille"
-        },
-        {
-          "fr": "Verts : tontes, épluchures, matières fraîches"
-        },
-        {
-          "fr": "Air : pores et retournements"
-        },
-        {
-          "fr": "Eau : humidité d'une éponge essorée"
-        }
-      ]
-    },
-    {
-      "kind": "stepFlow",
-      "items": [
-        {
-          "fr": "Mélange environ deux volumes de bruns pour un volume de verts."
-        },
-        {
-          "fr": "Humidifie sans détremper."
-        },
-        {
-          "fr": "Aère si une odeur forte apparaît."
-        },
-        {
-          "fr": "Laisse mûrir jusqu'à obtenir une matière sombre et stable."
-        }
-      ]
-    },
-    {
-      "kind": "doDont",
-      "do": [
-        {
-          "fr": "Découpe les gros morceaux."
-        },
-        {
-          "fr": "Corrige une odeur avec du brun et de l'air."
-        }
-      ],
-      "dont": [
-        {
-          "fr": "N'utilise pas un compost encore chaud au contact des racines."
-        },
-        {
-          "fr": "Ne présente pas un thé de compost maison comme traitement fiable."
-        }
-      ]
-    },
-    {
-      "kind": "callout",
-      "text": {
-        "fr": "Tous les composts ne se valent pas. La maturité et les matières de départ changent leurs effets sur les plantes et les maladies."
-      }
-    }
-  ],
+  "brief": {
+    "fr": "Page du chapitre La vie invisible du sol, section Compost et lombricompost, niveau 1. Fiches d’extension (NC State, Cornell, Maryland, Minnesota, Penn State, UConn) en B : bruns et verts, eau, air, chaleur, maturité, un peu suffit. Aucun essai lu sur piment en pot. Aucune dose de compost pour un pot. Sécurité dans le visible : gants, mains lavées, pas de fumier frais, pas de plante malade au compost."
+  },
+  "body": [],
   "related": [
     "qui-vit-dans-le-sol",
     "les-bacteries-du-sol",
     "les-champignons-du-sol",
-    "the-de-compost"
+    "rapport-carbone-azote",
+    "vermicompost",
+    "the-de-compost",
+    "top-dressing",
+    "reamender-un-living-soil",
+    "construire-un-living-soil",
+    "qu-est-ce-que-le-living-soil",
+    "utiliser-des-gants",
+    "produits-de-culture-et-securite"
   ],
   "tags": [
     "compost",
     "sol-vivant"
+  ],
+  "screens": [
+    {
+      "id": "c-definition",
+      "icon": "recycle",
+      "title": {
+        "fr": "Du compost, c’est quoi ?"
+      },
+      "text": {
+        "fr": "Le compost, ce sont des restes de plantes que des petits êtres ont transformés en une matière sombre, qui ressemble à de la terre. On l’ajoute à la terre pour la nourrir et l’aérer."
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : le compostage est une décomposition contrôlée de matières biodégradables en une matière semblable à l’humus. Un compost mêlé au sol augmente la matière organique, aide les racines à pénétrer, retient l’eau et apporte un peu d’éléments nutritifs. La même fiche écrit qu’il peut freiner certaines maladies, mais qu’il ne suffit souvent pas à nourrir toutes les plantes. Aucune des fiches lues ne mesure un compost sur un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Extension Gardener Handbook, chapitre 2, Composting (NC State Extension)",
+            "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/2-composting",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-bruns-verts",
+      "icon": "leaf",
+      "title": {
+        "fr": "Des bruns et des verts"
+      },
+      "text": {
+        "fr": "Les bruns sont secs et pauvres en azote, comme les feuilles mortes ou le carton. Les verts sont humides et riches en azote, comme les épluchures et les tontes."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Bruns : feuilles sèches, carton, paille"
+          },
+          {
+            "fr": "Verts : épluchures, tontes, marc de café"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : les bruns, riches en carbone, donnent de l’énergie aux microbes, absorbent l’eau en trop et gardent le tas aéré. Les verts apportent l’azote. Une recette simple mêle environ 2 parts de bruns pour 1 part de verts, la fiche ne dit pas si c’est en volume ou en poids. Cornell vise plutôt 30 parts de carbone pour 1 d’azote, en poids, et note qu’un mélange trop riche en azote donne des odeurs d’ammoniac. Les chiffres détaillés sont dans « Rapport carbone / azote »."
+        },
+        "sources": [
+          {
+            "label": "Extension Gardener Handbook, chapitre 2, Composting (NC State Extension)",
+            "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/2-composting",
+            "grade": "B"
+          },
+          {
+            "label": "Richard (Cornell Cooperative Extension), Composting Ingredients, fiche 2 du compostage des déchets verts",
+            "url": "https://www.compost.css.cornell.edu/Factsheets/FS2.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-eau",
+      "icon": "droplet",
+      "title": {
+        "fr": "Humide comme une éponge essorée"
+      },
+      "text": {
+        "fr": "Le tas doit être humide comme une éponge essorée. Si tu serres une poignée avec des gants, une goutte ou deux doivent sortir."
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : il faut environ 40 à 60 % d’humidité. Si aucune eau ne sort d’une poignée serrée, c’est trop sec, ce qui est le cas le plus fréquent selon la fiche. Si c’est trop mouillé, la décomposition ralentit et des odeurs apparaissent : on ajoute des feuilles sèches, du papier ou de la sciure. Un tas ouvert peut être couvert d’une bâche pour garder l’eau. Les gants sont un conseil de prudence de la page, voir l’écran sur la sécurité."
+        },
+        "sources": [
+          {
+            "label": "Extension Gardener Handbook, chapitre 2, Composting (NC State Extension)",
+            "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/2-composting",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-air",
+      "icon": "nose",
+      "title": {
+        "fr": "De l’air, pour éviter les odeurs"
+      },
+      "text": {
+        "fr": "Sans air, le tas sent mauvais et se décompose lentement. Un adulte le retourne à la fourche ou le pique avec un manche."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Coupe les gros morceaux"
+          },
+          {
+            "fr": "Corrige une odeur avec du brun et de l’air"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne tasse pas le tas détrempé"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : un tas sans air, dit anaérobie, sent mauvais, se décompose lentement et donne un compost dense et humide. Une odeur de beurre rance, de vinaigre ou d’œuf pourri signale trop d’eau, trop peu d’air ou trop d’azote : on retourne le tas et on mêle des feuilles, de la paille ou de la sciure. Retourner chaque semaine accélère le travail, et un tas jamais mélangé peut demander trois à quatre fois plus de temps."
+        },
+        "sources": [
+          {
+            "label": "Extension Gardener Handbook, chapitre 2, Composting (NC State Extension)",
+            "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/2-composting",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-chaud-mur",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Il chauffe, puis il mûrit"
+      },
+      "text": {
+        "fr": "Un tas bien fait chauffe, puis refroidit et mûrit pendant des semaines. Un compost mûr est sombre, sent la terre et on n’y reconnaît plus les matières de départ."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Matières méconnaissables"
+          },
+          {
+            "fr": "Température proche de celle de l’air"
+          },
+          {
+            "fr": "Sombre, odeur de terre"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : un tas qui chauffe vers 54 °C détruit la plupart des microbes dangereux pour l’humain, et vers 60 °C la plupart des graines de mauvaises herbes. À 71 °C, il tue aussi les décomposeurs. Après la chauffe, on laisse mûrir 6 à 12 semaines. Il est fini quand les matières sont méconnaissables, que sa température est à environ 5 °C ou moins au-dessus de celle de l’air, qu’il est brun foncé ou noir et sent la terre, pas l’ammoniac. Un tas de petite taille chauffe mal : NC State et UConn parlent d’au moins 27 pieds cubes, soit environ 0,75 mètre cube."
+        },
+        "sources": [
+          {
+            "label": "Extension Gardener Handbook, chapitre 2, Composting (NC State Extension)",
+            "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/2-composting",
+            "grade": "B"
+          },
+          {
+            "label": "Pettinelli et Wright Hirsch (UConn Extension), Compost, compost tea, and manure: food safety implications in the vegetable garden",
+            "url": "https://homegarden.cahnr.uconn.edu/wp-content/uploads/sites/3479/2022/07/foodsafetycompostfactsheet6-14.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-pas-fini",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Pas de compost pas fini"
+      },
+      "text": {
+        "fr": "Un compost pas fini peut gêner les semis et les racines. Pour un piment en pot, n’utilise que du compost mûr."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Attends que le compost soit froid et sombre"
+          },
+          {
+            "fr": "Sème quelques radis pour tester"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N’en mets pas un tas encore tiède autour des racines"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NC State propose de semer des radis dans le compost : s’ils lèvent mal ou s’abîment, il n’est pas stable. Minnesota : un compost au-dessus d’environ 38 °C n’est probablement pas fini. Mikkelsen (diapositives) : un compost très immature, avec un rapport C/N supérieur à 25, peut être toxique et bloquer l’azote disponible. Ces fiches parlent de jardins et de champs, pas de pots. Les mélanges pour piment en pot sont dans « Construire un sol vivant »."
+        },
+        "sources": [
+          {
+            "label": "Extension Gardener Handbook, chapitre 2, Composting (NC State Extension)",
+            "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/2-composting",
+            "grade": "B"
+          },
+          {
+            "label": "Hoidal, Rosen et Pagliari (University of Minnesota Extension), Too much compost and manure",
+            "url": "https://extension.umn.edu/agriculture/specialty-crops/too-much-compost-and-manure",
+            "grade": "B"
+          },
+          {
+            "label": "Mikkelsen (IPNI), What is the nitrogen contribution from added organic materials? (présentation, conférence FREP, 2017)",
+            "url": "https://www.cdfa.ca.gov/IS/ffldrs/frep/pdfs/2017FREPPresentations/12MikkelsenNContributionfromOrganicMaterials.pdf",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-un-peu",
+      "icon": "scales",
+      "title": {
+        "fr": "Un peu suffit"
+      },
+      "text": {
+        "fr": "Au jardin, une couche très mince de compost suffit souvent. Trop de compost peut apporter trop de phosphore, un élément nutritif, et trop de sels."
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State : sans analyse du compost, il vaut mieux étaler au plus environ 0,6 cm (un quart de pouce), et seulement tous les quelques ans, car le phosphore s’accumule. La photo de la fiche montre un essai sur poivron, avec des couches minces. Maryland écrit au contraire qu’un pouce (2,5 cm) par an aide à garder un potager productif : les deux avis ne s’accordent pas, et aucun ne parle d’un pot. Minnesota : trop de compost, surtout à base de fumier, fait monter éléments, sels et pH. Le compost pour un pot est traité dans « Top-dressing » et « Réamender un sol vivant »."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Less is more: how to apply compost in your vegetable garden",
+            "url": "https://extension.psu.edu/less-is-more-how-to-apply-compost-in-your-vegetable-garden",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Organic matter and soil amendments",
+            "url": "https://extension.umd.edu/resource/organic-matter-and-soil-amendments",
+            "grade": "B"
+          },
+          {
+            "label": "Hoidal, Rosen et Pagliari (University of Minnesota Extension), Too much compost and manure",
+            "url": "https://extension.umn.edu/agriculture/specialty-crops/too-much-compost-and-manure",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-securite",
+      "icon": "glove",
+      "title": {
+        "fr": "Gants et mains lavées"
+      },
+      "text": {
+        "fr": "Un adulte remue le compost avec des gants, et chacun se lave les mains après. N’y mets ni fumier frais, ni crottes d’animaux, ni plante malade."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte retourne le tas, avec des gants"
+          },
+          {
+            "fr": "Lave-toi les mains à l’eau et au savon après"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Pas de fumier frais ni de crottes d’animaux"
+          },
+          {
+            "fr": "Pas de plante malade au compost"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Maryland : gants pour manipuler le compost, mains lavées après, pas de fumier, de crottes d’animaux ni de plante malade dans un compost de potager d’école. Cornell : les crottes de chien et de chat peuvent porter des microbes dangereux, et le lavage des mains est la règle. UConn : n’utilise pas de fumier frais sur des plantes qu’on mange, et les piles de jardin chauffent rarement assez pour tuer les microbes des crottes. NC State, elle, range le fumier d’animaux végétariens parmi les matières compostables : les fiches ne s’accordent pas, et la page choisit la prudence. Une plante malade va dans un sac fermé, puis à la poubelle. Cornell : un masque anti-poussière peut aider les personnes sensibles quand le compost est sec et poussiéreux, surtout au retournement."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Food Safety in Your School Gardens, Classrooms, and Greenhouses (FS-1077)",
+            "url": "https://extension.umd.edu/resource/food-safety-your-school-gardens-classrooms-and-greenhouses-fs-1077",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell Waste Management Institute, Small Scale or Backyard Composting",
+            "url": "https://cwmi.css.cornell.edu/smallscale.htm",
+            "grade": "B"
+          },
+          {
+            "label": "Pettinelli et Wright Hirsch (UConn Extension), Compost, compost tea, and manure: food safety implications in the vegetable garden",
+            "url": "https://homegarden.cahnr.uconn.edu/wp-content/uploads/sites/3479/2022/07/foodsafetycompostfactsheet6-14.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Extension Gardener Handbook, chapitre 2, Composting (NC State Extension)",
+            "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/2-composting",
+            "grade": "B"
+          }
+        ]
+      }
+    }
   ]
 }

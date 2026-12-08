@@ -10,56 +10,279 @@
   "summary": {
     "fr": "Tu utiliseras le vermicompost comme amendement vivant sans le réduire à un simple engrais NPK."
   },
-  "body": [
-    {
-      "kind": "text",
-      "text": {
-        "fr": "Des vers transforment des matières organiques en un amendement fin. Sa structure, ses nutriments et ses organismes dépendent des matières de départ et du procédé."
-      }
-    },
-    {
-      "kind": "keyPoints",
-      "items": [
-        {
-          "fr": "Mélange au substrat ou apporte en surface."
-        },
-        {
-          "fr": "Commence avec une part modérée."
-        },
-        {
-          "fr": "Observe la réaction du plant."
-        },
-        {
-          "fr": "Garde le produit humide, jamais détrempé."
-        }
-      ]
-    },
-    {
-      "kind": "callout",
-      "text": {
-        "fr": "Sur poivron, des essais ont mesuré des gains de croissance ou de rendement. Ils ne prouvent pas qu'une proportion ou un produit fonctionne partout."
-      }
-    },
-    {
-      "kind": "doDont",
-      "do": [
-        {
-          "fr": "Considère aussi l'aération et la rétention d'eau."
-        }
-      ],
-      "dont": [
-        {
-          "fr": "Ne l'appelle pas super-aliment."
-        },
-        {
-          "fr": "N'attribue pas son effet à des hormones sans preuve directe."
-        }
-      ]
-    }
+  "brief": {
+    "fr": "Page du chapitre La vie invisible du sol, section Compost et lombricompost, niveau 1. Définition et usage depuis NC State (B). Sur piment : trois essais en A (Arancon 2004 en serre avec 40 % de mélange, deux essais éthiopiens au champ avec du vermicompost de pulpe de café). Mécanisme non prouvé. Synthèse Geisseler : peu d’azote minéral en 100 jours. Jus du bac déconseillé. Aucune dose pour un pot."
+  },
+  "body": [],
+  "related": [
+    "compost",
+    "the-de-compost",
+    "rapport-carbone-azote",
+    "qui-vit-dans-le-sol",
+    "les-bacteries-du-sol",
+    "les-champignons-du-sol",
+    "top-dressing",
+    "construire-un-living-soil",
+    "utiliser-des-gants",
+    "produits-de-culture-et-securite",
+    "qu-est-ce-que-le-living-soil"
   ],
-  "related": ["qui-vit-dans-le-sol", "les-bacteries-du-sol", "les-champignons-du-sol"],
   "tags": [
     "vermicompost",
     "sol-vivant"
+  ],
+  "screens": [
+    {
+      "id": "v-definition",
+      "icon": "recycle",
+      "title": {
+        "fr": "Le compost des vers"
+      },
+      "text": {
+        "fr": "Le vermicompost est fait par des vers. Ils mangent des restes de plantes et rejettent une matière fine, qui ressemble à de la terre."
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : le vermicompost est une matière semblable à du terreau, faite de crottes de vers et de restes de litière et de nourriture en partie décomposés. La plupart des gens utilisent un ver rouge, Eisenia fetida. La fiche le décrit comme un amendement stabilisé, bien plus actif en microbes que les matières de départ, de structure fine et qui retient bien l’eau."
+        },
+        "sources": [
+          {
+            "label": "Extension Gardener Handbook, chapitre 2, Composting (NC State Extension)",
+            "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/2-composting",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "v-pas-compost",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Pas le même que le compost"
+      },
+      "text": {
+        "fr": "Un tas de compost qui chauffe est trop chaud pour les vers. Le vermicompost se fait dans un bac, à une température douce."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Compost : un tas qui chauffe"
+          },
+          {
+            "fr": "Vermicompost : un bac, des vers, 15 à 25 °C"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : un tas qui chauffe est trop chaud pour que les vers le tolèrent, ils arrivent seulement à la phase de refroidissement. Pour le ver rouge, la température idéale est de 15 à 25 °C, avec des limites de 0 à 35 °C. La fiche conseille un bac à l’ombre, jamais en plein soleil, car il peut surchauffer et tuer les vers."
+        },
+        "sources": [
+          {
+            "label": "Extension Gardener Handbook, chapitre 2, Composting (NC State Extension)",
+            "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/2-composting",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "v-essais",
+      "icon": "pepper",
+      "title": {
+        "fr": "Des essais sur piment"
+      },
+      "text": {
+        "fr": "Dans des essais, des piments cultivés avec du vermicompost ont donné plus de fruits. Les essais ne disent pas quelle quantité marche partout."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "En serre : un mélange à 40 % a donné plus de fruits"
+          },
+          {
+            "fr": "Au champ : plus de rendement avec la dose la plus haute"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Arancon et coll. (2004), serre : du vermicompost de déchets alimentaires du commerce remplaçait 0 à 100 % d’un terreau du commerce sans terre. À 40 % de vermicompost, les piments ont donné 45 % de fruits en poids en plus et 17 % de fruits en plus. De 10 à 80 %, la hauteur, les bourgeons et les fleurs n’étaient pas significativement différents. Les plants recevaient aussi une solution nutritive trois fois par semaine. Berhe et coll. (2022) et Zergaw et coll. (2023), Éthiopie, au champ : du vermicompost de pulpe de café avec le ver Eisenia fetida a donné plus de fruits et de rendement que la terre seule, la dose la plus haute, 15 tonnes par hectare, étant la meilleure. Ce sont des doses de champ, pas de pot."
+        },
+        "sources": [
+          {
+            "label": "Arancon et coll. 2004, Effects of vermicomposts produced from food waste on the growth and yields of greenhouse peppers, Bioresource Technology 93(2)",
+            "url": "https://doi.org/10.1016/j.biortech.2003.10.015",
+            "grade": "A"
+          },
+          {
+            "label": "Berhe, Zergaw et Kebede 2022, Organic Amendments: Direct Application and Residual Effects on Vegetative and Reproductive Growth of Hot Pepper, The Scientific World Journal",
+            "url": "https://doi.org/10.1155/2022/2805004",
+            "grade": "A"
+          },
+          {
+            "label": "Zergaw, Kebede et Berhe 2023, Direct Application of Coffee Pulp Vermicompost Produced from Epigeic Earthworms and Its Residual Effect on Vegetative and Reproductive Growth of Hot Pepper, The Scientific World Journal",
+            "url": "https://doi.org/10.1155/2023/7366925",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "v-pourquoi",
+      "icon": "search",
+      "title": {
+        "fr": "On ne sait pas pourquoi"
+      },
+      "text": {
+        "fr": "Les auteurs pensent que la structure de la terre, les microbes ou des substances de croissance ont pu aider. Aucun essai lu ne l’a montré."
+      },
+      "details": {
+        "text": {
+          "fr": "Arancon et coll. : le gain de rendement ne suivait ni l’azote minéral ni l’azote des feuilles. Les auteurs écrivent que la structure du mélange, les microbes utiles et des substances produites par des microbes ont pu contribuer, sans le mesurer. NC State affirme que le vermicompost contient des hormones de croissance et des acides humiques. Aucune étude lue ne le prouve sur un piment, donc la page ne l’attribue à aucune hormone."
+        },
+        "sources": [
+          {
+            "label": "Arancon et coll. 2004, Effects of vermicomposts produced from food waste on the growth and yields of greenhouse peppers, Bioresource Technology 93(2)",
+            "url": "https://doi.org/10.1016/j.biortech.2003.10.015",
+            "grade": "A"
+          },
+          {
+            "label": "Extension Gardener Handbook, chapitre 2, Composting (NC State Extension)",
+            "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/2-composting",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "v-azote",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Pas un engrais rapide"
+      },
+      "text": {
+        "fr": "Le vermicompost libère peu d’azote en trois mois. Dans l’essai en pot, les piments recevaient aussi une solution nutritive."
+      },
+      "details": {
+        "text": {
+          "fr": "Geisseler et coll. (2021), synthèse de 113 jeux de données et modèle : le compost de déchets verts et le vermicompost sont des matières stables, avec moins de 10 % de l’azote total sous forme minérale au bout de 100 jours dans des conditions idéales. Le modèle est moins bon pour les composts que pour les farines et les guanos. Arancon et coll. arrosaient les plants avec une solution nutritive : le gain mesuré s’ajoute donc à un apport d’engrais."
+        },
+        "sources": [
+          {
+            "label": "Geisseler et coll. 2021, Nitrogen mineralization from organic fertilizers and composts: literature survey and model fitting, Journal of Environmental Quality",
+            "url": "https://doi.org/10.1002/jeq2.20295",
+            "grade": "A"
+          },
+          {
+            "label": "Arancon et coll. 2004, Effects of vermicomposts produced from food waste on the growth and yields of greenhouse peppers, Bioresource Technology 93(2)",
+            "url": "https://doi.org/10.1016/j.biortech.2003.10.015",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "v-usage",
+      "icon": "pot",
+      "title": {
+        "fr": "Dessus ou mélangé"
+      },
+      "text": {
+        "fr": "Tu peux le mélanger à la terre ou l’étaler sur le dessus d’un pot. Protège-le du soleil direct, avec de la terre ou un paillis."
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : le vermicompost se mêle au sol, ou se pose en top-dressing sur des plantes en conteneur. Il vaut mieux le protéger du soleil direct en l’incorporant ou en le couvrant de paillis. Il peut aussi se garder, séché à environ 35 % d’humidité, dans un sac percé de petits trous, au chaud et à l’obscurité. Le seul essai en mélange pour pot est celui d’Arancon (40 % de vermicompost avec un terreau du commerce) : aucune dose n’est mesurée pour un piment en pot de jardin. Par prudence, la page conseille de commencer avec peu et de regarder la réaction du plant."
+        },
+        "sources": [
+          {
+            "label": "Extension Gardener Handbook, chapitre 2, Composting (NC State Extension)",
+            "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/2-composting",
+            "grade": "B"
+          },
+          {
+            "label": "Arancon et coll. 2004, Effects of vermicomposts produced from food waste on the growth and yields of greenhouse peppers, Bioresource Technology 93(2)",
+            "url": "https://doi.org/10.1016/j.biortech.2003.10.015",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "v-jus",
+      "icon": "shield",
+      "title": {
+        "fr": "Pas de jus de bac"
+      },
+      "text": {
+        "fr": "Le liquide qui coule du fond du bac n’est pas du thé de vers. Il peut abîmer les plantes et contenir des microbes dangereux."
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : le liquide qui s’écoule d’un bac à vers est un lixiviat, passé à travers de la matière non transformée. Il peut contenir des microbes dangereux, des substances nuisibles aux plantes et des microbes sans air. La fiche déconseille de l’utiliser sur des cultures qu’on mange, sur des plantes d’intérieur ou des plantes sensibles, et propose de le verser sur des mauvaises herbes ou dans les toilettes. Pour le thé fait de compost fini, voir « Thé de compost »."
+        },
+        "sources": [
+          {
+            "label": "Extension Gardener Handbook, chapitre 2, Composting (NC State Extension)",
+            "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/2-composting",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "v-securite",
+      "icon": "glove",
+      "title": {
+        "fr": "Gants et mains lavées"
+      },
+      "text": {
+        "fr": "Un adulte s’occupe du bac, avec des gants. Lave-toi les mains après, et ne mets ni viande ni fumier frais dans le bac."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte nourrit le bac, avec des gants"
+          },
+          {
+            "fr": "Lave-toi les mains après"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Pas de viande"
+          },
+          {
+            "fr": "Pas de fumier frais"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : on nourrit les vers avec des matières organiques sans viande. Dans un compost en tas, la même fiche exclut aussi viande, poisson, produits laitiers et graisses, qui donnent des odeurs et attirent les rongeurs. Maryland : gants pour manipuler le compost, mains lavées après. UConn : le fumier frais n’a pas sa place sur des plantes qu’on mange. Le conseil sur le fumier frais dans un bac à vers est une prudence de la page, aucune source lue ne le teste."
+        },
+        "sources": [
+          {
+            "label": "Extension Gardener Handbook, chapitre 2, Composting (NC State Extension)",
+            "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/2-composting",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Food Safety in Your School Gardens, Classrooms, and Greenhouses (FS-1077)",
+            "url": "https://extension.umd.edu/resource/food-safety-your-school-gardens-classrooms-and-greenhouses-fs-1077",
+            "grade": "B"
+          },
+          {
+            "label": "Pettinelli et Wright Hirsch (UConn Extension), Compost, compost tea, and manure: food safety implications in the vegetable garden",
+            "url": "https://homegarden.cahnr.uconn.edu/wp-content/uploads/sites/3479/2022/07/foodsafetycompostfactsheet6-14.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    }
   ]
 }

@@ -1307,3 +1307,56 @@ Pages : top-dressing, amendement-equilibre, reamender-un-living-soil, quand-ne-p
 - Urrestarazu et coll. 2008 (réutilisation de substrat) : résumé introuvable cette fois (Crossref sans résumé) ; non citée.
 - Aucune étude lue ne mesure un top-dressing, un amendement équilibré ou un réamendement sur un piment en pot.
 - Dowding (No Dig FAQs) : copie locale sans la phrase cherchée ; non citée.
+
+## Réécriture en écrans : Compost, Vermicompost, Rapport carbone / azote, Choisir son paillage (lot conv-sol, 2026-12-08)
+
+Pages : compost, vermicompost, rapport-carbone-azote, choisir-son-paillage. Textes gardés dans `tmp/conv-sol/` (hors git). Mode de lecture : fetch direct (texte HTML nettoyé) sauf mention contraire ; Crossref (`api.crossref.org`) pour les résumés et le contrôle des rétractations ; PubMed (efetch) pour le résumé d'Arancon. Aucun article cité n'a de rétractation (champ `updated-by` vide pour les six DOI cités). **Aucune source lue ne mesure un compost, un vermicompost, un rapport C/N ou un paillage dans un pot de piment.**
+
+### Lues
+
+- [NC State Extension — Extension Gardener Handbook, ch. 2 Composting](https://content.ces.ncsu.edu/extension-gardener-handbook/2-composting) — manuel ★★ (B) · pages : compost, vermicompost, rapport-carbone-azote
+  · Ce qu'on y prend : 2 bruns pour 1 vert ; 40 à 60 % d'humidité ; chauffe à 54 °C et 60 °C ; mûrissement 6 à 12 semaines ; test des radis ; tableau C/N ; vermicompost : ver rouge, 15 à 25 °C, lixiviat à ne pas utiliser, usage en top-dressing. Désaccord : range le fumier d'herbivores parmi les matières compostables.
+- [Cornell — Richard, Composting Ingredients (fiche 2)](https://www.compost.css.cornell.edu/Factsheets/FS2.html), [C/N Ratio](https://compost.css.cornell.edu/calc/cn_ratio.html), [Bioavailability](https://compost.css.cornell.edu/calc/bioavail.html), [Particle size](https://compost.css.cornell.edu/calc/partsize.html), [Lignin](https://compost.css.cornell.edu/calc/lignin.html) — fiches techniques ★★ (B) · pages : compost, rapport-carbone-azote
+  · Ce qu'on y prend : cible de 30 pour 1 en poids ; compost fini vers 10 pour 1 ; trop d'azote donne l'ammoniac ; lignine et taille des morceaux ; un broyage peut doubler la vitesse ; 1 part de tontes pour 3 de feuilles ; table C/N de Cornell.
+- [Cornell Waste Management Institute — Small Scale or Backyard Composting](https://cwmi.css.cornell.edu/smallscale.htm) — portail ★★ (B) · page : compost
+  · Ce qu'on y prend : crottes de chien et de chat à éviter, lavage des mains, masque anti-poussière pour les personnes sensibles.
+- [UConn Extension — Compost, compost tea, and manure: food safety implications in the vegetable garden](https://homegarden.cahnr.uconn.edu/wp-content/uploads/sites/3479/2022/07/foodsafetycompostfactsheet6-14.pdf) — fiche ★★ (B) · PDF lu avec `pdftotext` · pages : compost, vermicompost
+  · Ce qu'on y prend : pas de fumier frais sur des plantes qu'on mange, pas de crottes d'animaux dans un compost de jardin, tas d'au moins 27 pieds cubes et 130 °F pour tuer les microbes dangereux.
+- [University of Maryland Extension — FS-1077](https://extension.umd.edu/resource/food-safety-your-school-gardens-classrooms-and-greenhouses-fs-1077) — fiche ★★ (B), copie `tmp/solvivant3/umd-fs1077.txt` relue · pages : compost, vermicompost, trou d'eau
+  · Ce qu'on y prend : gants et mains lavées, pas de fumier ni de crottes d'animaux ni de plante malade au compost, repérage des réseaux enterrés avant de creuser.
+- [University of Maryland Extension — Organic matter and soil amendments](https://extension.umd.edu/resource/organic-matter-and-soil-amendments) — fiche ★★ (B), copie `tmp/solvivant3/umd-om.txt` relue · page : compost
+  · Ce qu'on y prend : 1 pouce de compost par an au jardin ; compost de plantes environ 1,0-0,5-1,0.
+- [University of Minnesota Extension — Too much compost and manure](https://extension.umn.edu/agriculture/specialty-crops/too-much-compost-and-manure) — fiche ★★ (B), copie `tmp/solvivant3/umn-toomuch.txt` relue · page : compost
+  · Ce qu'on y prend : compost au-dessus d'environ 100 °F pas fini ; trop de compost de fumier fait monter éléments, sels et pH.
+- [Penn State Extension — Less is more](https://extension.psu.edu/less-is-more-how-to-apply-compost-in-your-vegetable-garden) — fiche ★★ (B), copie `tmp/solvivant3/psu-lessismore.txt` relue · page : compost
+  · Ce qu'on y prend : sans analyse, au plus environ ¼ pouce de compost, tous les quelques ans ; phosphore souvent en trop.
+- [Mikkelsen (IPNI), présentation FREP 2017](https://www.cdfa.ca.gov/IS/ffldrs/frep/pdfs/2017FREPPresentations/12MikkelsenNContributionfromOrganicMaterials.pdf) — diapositives ★ (C), copie `tmp/solvivant3/cdfa-mik.txt` relue · pages : compost, rapport-carbone-azote
+  · Ce qu'on y prend : compost très immature (C/N au-dessus de 25) : toxicité possible et azote bloqué ; libération d'azote ralentie sous 50 °F.
+- [University of Georgia — Organic Fertilizers Nitrogen Availability Calculator](https://aesl.ces.uga.edu/Calculators/Nitrogen) — page d'introduction ★★ (B), copie `tmp/solvivant3/uga.txt` relue · pages : rapport-carbone-azote
+  · Ce qu'on y prend : plusieurs composts ont d'abord immobilisé l'azote ; vitesse selon humidité et température.
+- [Geisseler et coll. 2021, J. Environ. Qual.](https://doi.org/10.1002/jeq2.20295) — synthèse de 113 jeux de données ★★★ (A) · résumé lu via Crossref · pages : vermicompost, rapport-carbone-azote
+  · Ce qu'on y prend : compost de déchets verts et vermicompost stables, moins de 10 % de l'azote total sous forme minérale à 100 jours ; modèle d'immobilisation et de minéralisation ; modèle insatisfaisant pour la plupart des amendements autres que farine de plumes et guano.
+- [Arancon et coll. 2004, Bioresource Technology](https://doi.org/10.1016/j.biortech.2003.10.015) — essai en serre ★★★ (A) · résumé lu via PubMed (Crossref sans résumé) · page : vermicompost
+  · Ce qu'on y prend : piment California, mélange de 0 à 100 % de vermicompost de déchets alimentaires dans un terreau du commerce ; 40 % : +45 % de poids de fruits et +17 % de nombre de fruits ; mécanisme non démontré ; plants arrosés d'une solution nutritive.
+- [Berhe, Zergaw et Kebede 2022](https://doi.org/10.1155/2022/2805004) et [Zergaw, Kebede et Berhe 2023](https://doi.org/10.1155/2023/7366925) — essais de plein champ ★★★ (A) · résumés lus via Crossref (le site de l'éditeur renvoie 403, PMC une page vide) · page : vermicompost
+  · Ce qu'on y prend : piment fort, vermicompost de pulpe de café avec Eisenia fetida, 5 à 15 t/ha, meilleurs résultats à 15 t/ha. Résumés seuls ; doses de champ, pas de pot.
+- [Clemson HGIC — Mulch (HGIC 1604)](https://hgic.clemson.edu/factsheet/mulch/) — fiche ★★ (B) · pages : choisir-son-paillage, rapport-carbone-azote
+  · Ce qu'on y prend : paillis organiques et minéraux, gravier chaud, toile tissée, plastique noir, tontes sèches en couche, foin à éviter, paille qui germe, petits copeaux qui prennent l'azote, 2 à 3 pouces, distance aux tiges des plantes ligneuses.
+- [University of Minnesota Extension — Mulching for soil and garden health](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/mulching-for-soil-and-garden-health) — fiche ★★ (B), copie `tmp/sol-vivant/umn-mulching.txt` relue · page : choisir-son-paillage
+  · Ce qu'on y prend : paille recommandée au potager, copeaux pour les plantes durables, compost pour nourrir, tontes en couches minces, 2 à 4 pouces, espace libre autour des tiges, enlever les herbes d'abord.
+- [University of Saskatchewan — Mulch and soil nitrogen (2022)](https://gardening.usask.ca/articles-and-lists/articles-healthysoils/mulch-and-soil-nitrogen.php) — article d'extension ★ (B) · pages : choisir-son-paillage, rapport-carbone-azote
+  · Ce qu'on y prend : le manque d'azote reste dans la couche tout en haut sous le paillis ; mélanger copeaux et écorce au sol bloque l'azote ; 10 à 12 cm ; arroser avant et après. Avis sans mesure citée.
+- [Gürbüz et coll. 2024, Iğdır Üniversitesi Fen Bilimleri Enstitüsü Dergisi](https://doi.org/10.21597/jist.1326729) — essai sur Capsicum annuum ★★★ (A) · résumé lu via Crossref · page : choisir-son-paillage
+  · Ce qu'on y prend : herbe, papier broyé, paille à 5, 10, 15 cm ; plus épais, meilleur contrôle des herbes annuelles ; sol plus frais et plus humide que nu. Résumé seul.
+- [El-Mogy et coll. 2026, New Zealand J. Crop Hort. Sci.](https://doi.org/10.1002/nzc2.70130) — essai en serre sur piment doux ★★★ (A) · résumé lu via Crossref · page : choisir-son-paillage
+  · Ce qu'on y prend : paillis à demi compostés (paille de riz, sciure, déchets d'olivier, un fumier de volaille) : matière organique et azote du sol en hausse, herbes freinées, rendement en hausse ; paille de riz la meilleure. Résumé seul.
+
+### Tentés sans succès
+
+- Rodale Institute, Backyard Composting Cheatsheet (PDF) : 403 au fetch direct ; non citée (une copie locale existe dans le dossier compost, non relue ici).
+- University of Minnesota Extension, Mulching vegetable gardens (autre adresse) : 403 ; la page « Mulching for soil and garden health » a été lue à la place.
+- NC State, Mulches (content.ces.ncsu.edu/mulches) : 403 ; non citée.
+- Oregon State, Mulching your garden : 404 ; non citée.
+- Garcia 2004, Bioresource Technology (DOI 10.1016/j.biortech.2004.02.006) et Thangarajan et coll. 2013 (DOI 10.1007/s11356-013-2191-y) : Crossref sans résumé ; non cités.
+- PMC9433303 (Berhe 2022) : page vide au robot (contrôle anti-robot) ; texte complet non lu, résumé seul.
+- Aucun essai lu ne compare un paillis carboné en surface à un paillis mélangé à la terre sur piment.

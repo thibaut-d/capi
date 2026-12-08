@@ -713,3 +713,21 @@ Lues en entier (texte récupéré) :
 Tentés sans succès : University of Minnesota Extension (pages sur les piments et le sol vivant) en 403 depuis le script de lecture, non citées ici. Colorado State CMG 223 (chlorose ferrique des plantes ligneuses) : récupérée, non citée.
 
 Désaccords gardés dans les détails : doses de compost (2,5 à 10 cm), plafond de matière organique (20 à 50 %), doses de soufre (Utah contre Californie), pH du piment (NMSU contre Mississippi et Floride), sable dans les mélanges de bac contre sable seul dans l'argile. Les fiches françaises qui conseillent « un peu de sable » n'ont pas été relues pour ce lot.
+
+## Réécriture en écrans : Connaître son sol, le test du trou d'eau (lot conv-sol, 2026-12-08)
+
+Page : connaitre-son-sol-le-test-du-trou-d-eau. Textes gardés dans `tmp/conv-sol/` (hors git). Mode de lecture : fetch direct (texte HTML nettoyé).
+
+### Lues
+
+- [Iowa State University Extension — Steil, Testing and Improving Soil Drainage (2024)](https://yardandgarden.extension.iastate.edu/how-to/testing-and-improving-soil-drainage) — fiche ★★ (B) · page : trou d'eau
+  · Ce qu'on y prend : trou d'au moins 12 pouces de profondeur et de 4 à 12 pouces de large ; un premier remplissage sature le sol ; second remplissage, baisse en 15 minutes multipliée par 4 ; 1 à 3 pouces par heure souhaitable, sous 1 pouce mauvais, au-dessus de 4 pouces très drainant ; pas de sable mais de la matière organique ; éviter de creuser en sol très mouillé (parois lissées). Rien entre 3 et 4 pouces.
+- [Cornell Vegetable Program — Pythium crown and root rot of pepper](https://blogs.cornell.edu/livegpath/gallery/peppers/pythium-crown-and-root-rot-of-pepper/) — fiche ★ (B) · page : trou d'eau
+  · Ce qu'on y prend : sol détrempé favorable à Pythium ; infection possible après 5 à 6 heures de sol saturé ; sol tassé ou drainant mal plus à risque.
+- [Baize (INRAE) — Hydromorphie, Les Mots de l'agronomie](https://mots-agronomie.inrae.fr/index.php/Hydromorphie) — article de référence ★★ (B) · page : trou d'eau
+  · Ce qu'on y prend : taches de rouille, veines blanchies, nodules de fer et de manganèse comme trace d'engorgement, gardées même en période sèche ; absence de traces possible dans un sol pauvre en fer, sableux ou calcaire.
+- [University of Maryland Extension — FS-1077](https://extension.umd.edu/resource/food-safety-your-school-gardens-classrooms-and-greenhouses-fs-1077) — fiche ★★ (B) · lue déjà ; seul usage ici : faire localiser les réseaux enterrés avant de creuser.
+
+### Tentés sans succès
+
+- Aucun seuil de vitesse d'infiltration n'a été trouvé relié à un piment ; les seuils d'Iowa State valent pour des plantes en général. Le nombre de trous à faire n'est donné par aucune source lue.

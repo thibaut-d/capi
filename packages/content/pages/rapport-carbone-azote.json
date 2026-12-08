@@ -10,60 +10,315 @@
   "summary": {
     "fr": "Tu comprendras pourquoi certaines matières libèrent vite leur azote tandis que d'autres se décomposent lentement."
   },
-  "body": [
-    {
-      "kind": "text",
-      "text": {
-        "fr": "Le rapport carbone sur azote compare deux ressources des décomposeurs. Une matière très carbonée peut immobiliser temporairement de l'azote lorsqu'elle est incorporée au sol."
-      }
-    },
-    {
-      "kind": "infoRow",
-      "items": [
-        {
-          "fr": "Tontes : environ 15 à 25 pour 1"
-        },
-        {
-          "fr": "Marc de café : environ 20 pour 1"
-        },
-        {
-          "fr": "Feuilles mortes : environ 30 à 80 pour 1"
-        },
-        {
-          "fr": "Paille : environ 40 à 100 pour 1"
-        },
-        {
-          "fr": "Sciure : jusqu'à plusieurs centaines pour 1"
-        }
-      ]
-    },
-    {
-      "kind": "callout",
-      "text": {
-        "fr": "Le rapport C/N ne suffit pas seul : lignine, taille des morceaux, température et position en surface ou dans le sol changent la vitesse réelle."
-      }
-    },
-    {
-      "kind": "doDont",
-      "do": [
-        {
-          "fr": "Mélange bruns et verts dans un compost."
-        },
-        {
-          "fr": "Garde un paillage carboné en surface."
-        }
-      ],
-      "dont": [
-        {
-          "fr": "N'enfouis pas beaucoup de sciure fraîche près des racines."
-        }
-      ]
-    }
+  "brief": {
+    "fr": "Page du chapitre La vie invisible du sol, section Compost et lombricompost, niveau 3. Rapport C/N des matières (NC State et Cornell, deux tableaux qui ne s’accordent pas exactement, B), cible de départ de 30 pour 1, compost fini vers 10 pour 1. Blocage d’azote quand une matière carbonée est mêlée au sol (UGA, USask, Clemson, Geisseler), moindre en surface (USask). Lignine, taille des morceaux. Aucune mesure sur piment en pot."
+  },
+  "body": [],
+  "related": [
+    "compost",
+    "vermicompost",
+    "choisir-son-paillage",
+    "pourquoi-pailler",
+    "qui-vit-dans-le-sol",
+    "les-bacteries-du-sol",
+    "les-champignons-du-sol",
+    "nourrir-le-sol-plutot-que-la-plante",
+    "qu-est-ce-que-le-living-soil"
   ],
-  "related": ["qui-vit-dans-le-sol", "les-bacteries-du-sol", "les-champignons-du-sol"],
   "tags": [
     "carbone",
     "azote",
     "compost"
+  ],
+  "screens": [
+    {
+      "id": "n-deux",
+      "icon": "science",
+      "title": {
+        "fr": "Du carbone et de l’azote"
+      },
+      "text": {
+        "fr": "Les petits êtres qui décomposent ont besoin de carbone pour l’énergie et d’azote pour grandir. Le rapport C/N compare ces deux éléments dans une matière."
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell : le rapport idéal au départ d’un compost est d’environ 30 parts de carbone pour 1 d’azote, en poids. Avec peu d’azote, la population de microbes ne grossit pas et le compostage ralentit. NC State décrit les bruns comme des sources de carbone riches en sucres qui donnent de l’énergie aux microbes. Pour calculer le rapport d’une matière : % de carbone = % d’azote × rapport C/N (Cornell)."
+        },
+        "sources": [
+          {
+            "label": "Richard (Cornell Cooperative Extension), Composting Ingredients, fiche 2 du compostage des déchets verts",
+            "url": "https://www.compost.css.cornell.edu/Factsheets/FS2.html",
+            "grade": "B"
+          },
+          {
+            "label": "Richard et Trautmann (Cornell Waste Management Institute), C/N Ratio",
+            "url": "https://compost.css.cornell.edu/calc/cn_ratio.html",
+            "grade": "B"
+          },
+          {
+            "label": "Extension Gardener Handbook, chapitre 2, Composting (NC State Extension)",
+            "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/2-composting",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-chiffres",
+      "icon": "ruler",
+      "title": {
+        "fr": "Bruns hauts, verts bas"
+      },
+      "text": {
+        "fr": "Plus le chiffre est haut, plus la matière est pauvre en azote. Ces chiffres sont des ordres de grandeur, et les tableaux ne sont pas d’accord entre eux."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Épluchures et tontes : 15 à 25 pour 1"
+          },
+          {
+            "fr": "Feuilles mortes : 30 à 80"
+          },
+          {
+            "fr": "Paille : 40 à 100"
+          },
+          {
+            "fr": "Sciure et copeaux : 100 à 500 et plus"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NC State, tableau tiré d’un guide du Northeast Regional Agricultural Engineering Service (1993) : épluchures de légumes 15 à 20 pour 1, marc de café 20, tontes 15 à 25, feuilles d’automne 30 à 80, paille 40 à 100, copeaux et sciure 100 à 500, papier mixte 150 à 200, journal et carton 560. Cornell : tontes 19, déchets de cuisine 15, feuilles 40 à 80, écorce 100 à 130, papier 170, bois et sciure 300 à 700. Les valeurs réelles dépendent de la matière précise."
+        },
+        "sources": [
+          {
+            "label": "Extension Gardener Handbook, chapitre 2, Composting (NC State Extension)",
+            "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/2-composting",
+            "grade": "B"
+          },
+          {
+            "label": "Richard (Cornell Cooperative Extension), Composting Ingredients, fiche 2 du compostage des déchets verts",
+            "url": "https://www.compost.css.cornell.edu/Factsheets/FS2.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-melange",
+      "icon": "scales",
+      "title": {
+        "fr": "Pourquoi on mélange"
+      },
+      "text": {
+        "fr": "Un tas à environ 30 parts de carbone pour 1 d’azote se décompose bien. Trop d’azote donne des odeurs d’ammoniac, trop peu ralentit tout."
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell : trop peu d’azote, le tas ne chauffe pas. Trop d’azote, les microbes grandissent vite, l’air s’épuise et le tas sent mauvais, avec de l’ammoniac qui s’échappe et de l’azote perdu. Les matières riches en azote, comme les tontes, demandent un bon mélange avec des matières riches en carbone. Cornell donne en exemple une part de tontes pour trois de feuilles."
+        },
+        "sources": [
+          {
+            "label": "Richard (Cornell Cooperative Extension), Composting Ingredients, fiche 2 du compostage des déchets verts",
+            "url": "https://www.compost.css.cornell.edu/Factsheets/FS2.html",
+            "grade": "B"
+          },
+          {
+            "label": "Richard et Trautmann (Cornell Waste Management Institute), C/N Ratio",
+            "url": "https://compost.css.cornell.edu/calc/cn_ratio.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-fin",
+      "icon": "timer",
+      "title": {
+        "fr": "À la fin, le chiffre baisse"
+      },
+      "text": {
+        "fr": "Pendant le compostage, le carbone part dans l’air sous forme de gaz carbonique. Un compost fini a un rapport d’environ 10 pour 1."
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell : en supposant peu de pertes d’azote, le rapport baisse au fil du compostage, car le carbone devient du gaz carbonique, et vaut typiquement près de 10 pour 1 pour un compost fini. Mikkelsen (diapositives) classe très immature un compost dont le rapport dépasse 25, avec un risque de blocage de l’azote. Ces chiffres viennent de composts de ferme et de jardin."
+        },
+        "sources": [
+          {
+            "label": "Richard et Trautmann (Cornell Waste Management Institute), C/N Ratio",
+            "url": "https://compost.css.cornell.edu/calc/cn_ratio.html",
+            "grade": "B"
+          },
+          {
+            "label": "Mikkelsen (IPNI), What is the nitrogen contribution from added organic materials? (présentation, conférence FREP, 2017)",
+            "url": "https://www.cdfa.ca.gov/IS/ffldrs/frep/pdfs/2017FREPPresentations/12MikkelsenNContributionfromOrganicMaterials.pdf",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-blocage",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Dans la terre, il prend l’azote"
+      },
+      "text": {
+        "fr": "Quand on mélange à la terre une matière très carbonée, les microbes prennent l’azote du sol pour se nourrir. Pendant un temps, la plante en trouve moins."
+      },
+      "details": {
+        "text": {
+          "fr": "UGA : dans leurs essais, beaucoup de composts ont d’abord immobilisé l’azote, c’est-à-dire que les microbes en gardaient une part pour eux au lieu de la rendre à la plante. Geisseler et coll. (2021) modélisent à la fois la libération et l’immobilisation de l’azote pour 113 jeux de données. Clemson : de petits copeaux de bois se décomposent vite en utilisant l’azote du sol, qu’il faut alors remplacer par un engrais azoté. USask : mélanger copeaux et écorce au sol bloque beaucoup d’azote, ce qui n’est pas recommandé."
+        },
+        "sources": [
+          {
+            "label": "University of Georgia, Organic Fertilizers Nitrogen Availability Calculator (page d’introduction)",
+            "url": "https://aesl.ces.uga.edu/Calculators/Nitrogen",
+            "grade": "B"
+          },
+          {
+            "label": "Geisseler et coll. 2021, Nitrogen mineralization from organic fertilizers and composts: literature survey and model fitting, Journal of Environmental Quality",
+            "url": "https://doi.org/10.1002/jeq2.20295",
+            "grade": "A"
+          },
+          {
+            "label": "Clemson Cooperative Extension (HGIC), Mulch, fiche HGIC 1604",
+            "url": "https://hgic.clemson.edu/factsheet/mulch/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Saskatchewan, Gardening at USask, Mulch and soil nitrogen (2022)",
+            "url": "https://gardening.usask.ca/articles-and-lists/articles-healthysoils/mulch-and-soil-nitrogen.php",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-surface",
+      "icon": "leaf",
+      "title": {
+        "fr": "En surface, le blocage reste mince"
+      },
+      "text": {
+        "fr": "Un paillis carboné posé sur la terre ne prend l’azote que dans une couche très mince, juste dessous. Mélangé à la terre, il en prend bien plus."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Garde un paillis carboné en surface"
+          },
+          {
+            "fr": "Mélange bruns et verts dans un compost"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N’enfouis pas beaucoup de sciure fraîche près des racines"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "USask (2022) : le manque d’azote ne touche que la couche la plus haute du sol, sous le paillis, et ne gagne pas les racines. La fiche y voit même un avantage, car il freine la levée des mauvaises herbes. Elle conseille de ne jamais mélanger le paillis au sol. Cette page est un avis d’extension, sans mesure citée. Pour la sciure fraîche, très pauvre en azote, la page conseille par prudence de ne pas en enfouir beaucoup près des racines. Voir « Choisir son paillage »."
+        },
+        "sources": [
+          {
+            "label": "University of Saskatchewan, Gardening at USask, Mulch and soil nitrogen (2022)",
+            "url": "https://gardening.usask.ca/articles-and-lists/articles-healthysoils/mulch-and-soil-nitrogen.php",
+            "grade": "B"
+          },
+          {
+            "label": "Richard (Cornell Cooperative Extension), Composting Ingredients, fiche 2 du compostage des déchets verts",
+            "url": "https://www.compost.css.cornell.edu/Factsheets/FS2.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-limites",
+      "icon": "search",
+      "title": {
+        "fr": "Le chiffre ne dit pas tout"
+      },
+      "text": {
+        "fr": "Le bois se décompose lentement à cause de la lignine, sa matière dure. De petits morceaux partent plus vite, et la chaleur et l’humidité jouent aussi."
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell : la lignine est difficile à dégrader et diminue la part de carbone que les microbes peuvent utiliser. Moudre les matières peut doubler la vitesse de décomposition, avec une taille conseillée de 1,3 à 7,6 cm. Mikkelsen (diapositives) : la libération d’azote d’un amendement ralentit sous 10 °C, double environ par 8 °C de plus et est freinée par un sol trop sec ou trop mouillé. UGA : la vitesse dépend aussi de l’humidité et de la température."
+        },
+        "sources": [
+          {
+            "label": "Richard (Cornell Waste Management Institute), Bioavailability of Carbon and Nitrogen",
+            "url": "https://compost.css.cornell.edu/calc/bioavail.html",
+            "grade": "B"
+          },
+          {
+            "label": "Richard (Cornell Waste Management Institute), The Effect of Lignin on Biodegradability",
+            "url": "https://compost.css.cornell.edu/calc/lignin.html",
+            "grade": "B"
+          },
+          {
+            "label": "Richard (Cornell Waste Management Institute), The Effect of Particle Size on Bioavailability",
+            "url": "https://compost.css.cornell.edu/calc/partsize.html",
+            "grade": "B"
+          },
+          {
+            "label": "Mikkelsen (IPNI), What is the nitrogen contribution from added organic materials? (présentation, conférence FREP, 2017)",
+            "url": "https://www.cdfa.ca.gov/IS/ffldrs/frep/pdfs/2017FREPPresentations/12MikkelsenNContributionfromOrganicMaterials.pdf",
+            "grade": "C"
+          },
+          {
+            "label": "University of Georgia, Organic Fertilizers Nitrogen Availability Calculator (page d’introduction)",
+            "url": "https://aesl.ces.uga.edu/Calculators/Nitrogen",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-piment",
+      "icon": "pepper",
+      "title": {
+        "fr": "Pour ton piment ?"
+      },
+      "text": {
+        "fr": "Aucune étude lue ne mesure l’effet du rapport C/N sur un piment en pot. Ces repères viennent des composts et des jardins."
+      },
+      "details": {
+        "text": {
+          "fr": "Les fiches de Cornell, NC State, UGA et USask traitent de composts, de potagers et de champs. Les deux essais de paillage sur piment lus, d’après leurs résumés, ne comparent pas un paillis carboné posé en surface à un paillis mélangé à la terre. La page ne donne donc aucune quantité de matière à mélanger pour un pot."
+        },
+        "sources": [
+          {
+            "label": "Richard (Cornell Cooperative Extension), Composting Ingredients, fiche 2 du compostage des déchets verts",
+            "url": "https://www.compost.css.cornell.edu/Factsheets/FS2.html",
+            "grade": "B"
+          },
+          {
+            "label": "Extension Gardener Handbook, chapitre 2, Composting (NC State Extension)",
+            "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/2-composting",
+            "grade": "B"
+          },
+          {
+            "label": "University of Georgia, Organic Fertilizers Nitrogen Availability Calculator (page d’introduction)",
+            "url": "https://aesl.ces.uga.edu/Calculators/Nitrogen",
+            "grade": "B"
+          },
+          {
+            "label": "University of Saskatchewan, Gardening at USask, Mulch and soil nitrogen (2022)",
+            "url": "https://gardening.usask.ca/articles-and-lists/articles-healthysoils/mulch-and-soil-nitrogen.php",
+            "grade": "B"
+          }
+        ]
+      }
+    }
   ]
 }

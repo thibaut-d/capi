@@ -10,49 +10,269 @@
   "summary": {
     "fr": "Tu choisiras un paillage selon l'eau, la température et les adventices, puis tu le poseras sans étouffer le collet."
   },
-  "body": [
-    {
-      "kind": "infoRow",
-      "items": [
-        {
-          "fr": "Paille et feuilles : organiques, se décomposent"
-        },
-        {
-          "fr": "Écorce et copeaux : durables, décomposition lente"
-        },
-        {
-          "fr": "Gravier : minéral, ne nourrit pas le sol"
-        },
-        {
-          "fr": "Toile : bloque les adventices, échange biologique limité"
-        }
-      ]
-    },
-    {
-      "kind": "keyPoints",
-      "items": [
-        {
-          "fr": "Pose généralement 5 à 10 cm de matière organique."
-        },
-        {
-          "fr": "Garde 5 à 8 cm libres autour du collet."
-        },
-        {
-          "fr": "Attends que le sol soit réchauffé si le paillis est clair et épais."
-        }
-      ]
-    },
-    {
-      "kind": "callout",
-      "text": {
-        "fr": "Sur piment, un paillage organique plus épais limite mieux les adventices et garde le sol plus frais et humide. Il ne convient pas de la même façon à tous les climats."
-      }
-    }
+  "brief": {
+    "fr": "Page du chapitre Sol vivant et pleine terre, section Paillage, niveau 1. Choisir la matière : paille, feuilles, tontes, bois, compost, gravier, toile. Fiches d’extension (Clemson, Minnesota, Saskatchewan) en B, deux essais sur piment en A (Gürbüz 2024 en plein champ, El-Mogy 2026 en serre). Le pourquoi et le moment sont dans Pourquoi pailler. Aucun essai en pot. Épaisseur de 5 à 10 cm avec les désaccords montrés."
+  },
+  "body": [],
+  "related": [
+    "pourquoi-pailler",
+    "rapport-carbone-azote",
+    "compost",
+    "top-dressing",
+    "qu-est-ce-que-le-living-soil",
+    "cultiver-en-pleine-terre",
+    "amender-un-sol",
+    "sol-argileux",
+    "sol-sableux"
   ],
-  "related": [],
   "tags": [
     "paillage",
     "sol",
     "eau"
+  ],
+  "screens": [
+    {
+      "id": "p-choix",
+      "icon": "leaf",
+      "title": {
+        "fr": "Organique ou minéral ?"
+      },
+      "text": {
+        "fr": "Un paillis organique vient de plantes et se décompose en nourrissant la terre. Un paillis minéral, comme le gravier, ne se décompose pas."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Paille, feuilles, tontes : organiques, se décomposent vite"
+          },
+          {
+            "fr": "Écorce, copeaux : organiques, plus lents"
+          },
+          {
+            "fr": "Gravier : ne nourrit pas, peut chauffer la terre"
+          },
+          {
+            "fr": "Toile tissée : bloque les herbes, ne nourrit pas"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Clemson : les paillis organiques, comme l’écorce, les copeaux, les feuilles ou les tontes, se décomposent et sont à remplacer. Les paillis minéraux, comme le gravier ou les toiles, ne se décomposent pas. Le gravier réfléchit le soleil et peut créer un milieu très chaud en été. La toile tissée laisse passer eau et air et bloque presque toutes les herbes. Un plastique noir plein bloque pluie et air et n’est en général pas recommandé. Minnesota : les paillis organiques sont en général préférés au jardin, et la pierre peut chauffer le sol."
+        },
+        "sources": [
+          {
+            "label": "Clemson Cooperative Extension (HGIC), Mulch, fiche HGIC 1604",
+            "url": "https://hgic.clemson.edu/factsheet/mulch/",
+            "grade": "B"
+          },
+          {
+            "label": "Trott (University of Minnesota Extension), Mulching for soil and garden health",
+            "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/mulching-for-soil-and-garden-health",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "p-paille",
+      "icon": "plant",
+      "title": {
+        "fr": "La paille, simple au potager"
+      },
+      "text": {
+        "fr": "La paille garde l’eau, freine les herbes et garde les fruits propres. Choisis-en sans graines, sinon elle germe."
+      },
+      "details": {
+        "text": {
+          "fr": "Minnesota : la paille est largement recommandée au potager pour garder l’eau, freiner les herbes et garder les fruits propres, à condition qu’elle soit sans graines d’herbes. Clemson : la paille de céréales se décompose vite, donc il faut en remettre, et elle peut contenir des épis de grains qui germent. Clemson déconseille le foin, qui contient trop de graines d’herbes. Voir aussi « Pourquoi pailler ? » pour ses limites."
+        },
+        "sources": [
+          {
+            "label": "Trott (University of Minnesota Extension), Mulching for soil and garden health",
+            "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/mulching-for-soil-and-garden-health",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson Cooperative Extension (HGIC), Mulch, fiche HGIC 1604",
+            "url": "https://hgic.clemson.edu/factsheet/mulch/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "p-feuilles",
+      "icon": "leaf",
+      "title": {
+        "fr": "Feuilles et tontes"
+      },
+      "text": {
+        "fr": "Des feuilles mortes déchiquetées font un bon paillis. Les tontes se posent sèches et en couche mince, sinon elles font un tapis qui bloque l’eau."
+      },
+      "details": {
+        "text": {
+          "fr": "Clemson : des feuilles broyées grossièrement, car des feuilles entières s’envolent et des feuilles très fines laissent mal passer l’eau. Pour les tontes, construire la couche peu à peu avec de l’herbe sèche, pas fraîche, pour éviter un tapis plein qui bloque l’eau, avec une couche d’environ 5 cm, et jamais de tonte d’une pelouse traitée avec un herbicide. Minnesota : les tontes en couches minces, car trop de tonte forme un tapis qui gêne l’air."
+        },
+        "sources": [
+          {
+            "label": "Clemson Cooperative Extension (HGIC), Mulch, fiche HGIC 1604",
+            "url": "https://hgic.clemson.edu/factsheet/mulch/",
+            "grade": "B"
+          },
+          {
+            "label": "Trott (University of Minnesota Extension), Mulching for soil and garden health",
+            "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/mulching-for-soil-and-garden-health",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "p-bois",
+      "icon": "tree",
+      "title": {
+        "fr": "Écorce et copeaux"
+      },
+      "text": {
+        "fr": "Écorce et copeaux se décomposent lentement, ce qui convient aux plantes qui restent des années. Ne les mélange pas à la terre, ils y prennent l’azote."
+      },
+      "details": {
+        "text": {
+          "fr": "Minnesota : copeaux et écorce conviennent aux arbres, arbustes et plantes vivaces par leur longévité. Clemson : l’écorce de pin et les copeaux durent environ 2 à 4 ans, les copeaux entièrement décomposés en 2 ans, et de petits copeaux utilisent l’azote du sol. USask : ne pas les mélanger à la terre, car cela bloque beaucoup d’azote. Pour un piment annuel, ces fiches mettent plutôt la paille en avant : la page ne l’a pas vu comparé sur piment en pot. Voir « Rapport carbone / azote »."
+        },
+        "sources": [
+          {
+            "label": "Trott (University of Minnesota Extension), Mulching for soil and garden health",
+            "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/mulching-for-soil-and-garden-health",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson Cooperative Extension (HGIC), Mulch, fiche HGIC 1604",
+            "url": "https://hgic.clemson.edu/factsheet/mulch/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Saskatchewan, Gardening at USask, Mulch and soil nitrogen (2022)",
+            "url": "https://gardening.usask.ca/articles-and-lists/articles-healthysoils/mulch-and-soil-nitrogen.php",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "p-compost",
+      "icon": "recycle",
+      "title": {
+        "fr": "Du compost mûr aussi"
+      },
+      "text": {
+        "fr": "Du compost mûr peut servir de paillis et nourrit la terre. Dans un essai en serre sur piment doux, des paillis à demi compostés ont aussi freiné les herbes."
+      },
+      "details": {
+        "text": {
+          "fr": "Minnesota : le compost convient aux cultures intensives où l’on veut nourrir le sol. El-Mogy et coll. (2026), serre en Égypte, piment doux : des paillis de paille de riz, de sciure, ou de déchets d’olivier, à demi compostés, ont amélioré la matière organique et l’azote du sol, freiné les herbes et augmenté le rendement face à un témoin sans paillis ni engrais. La paille de riz à demi compostée a donné les meilleurs résultats. Une modalité à base de fumier de volaille a aussi été testée, la page ne la reprend pas par prudence. Trop de compost n’est pas bon, voir « Compost »."
+        },
+        "sources": [
+          {
+            "label": "Trott (University of Minnesota Extension), Mulching for soil and garden health",
+            "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/mulching-for-soil-and-garden-health",
+            "grade": "B"
+          },
+          {
+            "label": "El-Mogy et coll. 2026, Application of Partially Composted Organic Materials as Mulch Improves Soil Fertility, Weed Suppression, and Agro-Physiological Properties of Colored Pepper Grown Under Greenhouse Conditions, New Zealand Journal of Crop and Horticultural Science",
+            "url": "https://doi.org/10.1002/nzc2.70130",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "p-epaisseur",
+      "icon": "ruler",
+      "title": {
+        "fr": "Quelle épaisseur ?"
+      },
+      "text": {
+        "fr": "Pose 5 à 10 cm de paillis organique. Laisse un espace libre autour de la tige, pour éviter pourriture et maladies."
+      },
+      "details": {
+        "text": {
+          "fr": "Minnesota : 5 à 10 cm, soit 2 à 4 pouces, avec un espace libre autour des tiges. USask conseille 10 à 12 cm pour des copeaux, Clemson 5 à 8 cm pour du bois et des feuilles, et les fiches ne s’accordent pas. Gürbüz et coll. (2024), piment en parcelle, avec des auteurs qui jugent le paillage surtout utile en régions arides : 5, 10 et 15 cm d’herbe, de papier broyé ou de paille. Plus la couche était épaisse, mieux les herbes annuelles étaient freinées, et la terre restait plus fraîche et plus humide que nue. Aucune source lue ne donne l’espace à laisser autour d’un piment. Clemson dit 5 à 8 cm pour des arbres et arbustes, utilisé ici par prudence."
+        },
+        "sources": [
+          {
+            "label": "Trott (University of Minnesota Extension), Mulching for soil and garden health",
+            "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/mulching-for-soil-and-garden-health",
+            "grade": "B"
+          },
+          {
+            "label": "University of Saskatchewan, Gardening at USask, Mulch and soil nitrogen (2022)",
+            "url": "https://gardening.usask.ca/articles-and-lists/articles-healthysoils/mulch-and-soil-nitrogen.php",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson Cooperative Extension (HGIC), Mulch, fiche HGIC 1604",
+            "url": "https://hgic.clemson.edu/factsheet/mulch/",
+            "grade": "B"
+          },
+          {
+            "label": "Gürbüz et coll. 2024, Performance of Some Organic Mulch Materials for Weed Suppression, Soil Conditions and Yield in Capsicum annuum L. Cultivation, Iğdır Üniversitesi Fen Bilimleri Enstitüsü Dergisi",
+            "url": "https://doi.org/10.21597/jist.1326729",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "p-pose",
+      "icon": "check",
+      "title": {
+        "fr": "Comment le poser"
+      },
+      "text": {
+        "fr": "Arrache d’abord les herbes, arrose la terre, étale le paillis, puis arrose encore."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Arrache les herbes"
+          },
+          {
+            "fr": "Arrose la terre"
+          },
+          {
+            "fr": "Étale le paillis"
+          },
+          {
+            "fr": "Arrose encore"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Minnesota : enlever les herbes existantes avant de pailler. USask : arroser le sol, étaler le paillis, puis arroser de nouveau. Clemson : pour de nouvelles plantes, pailler juste après la plantation. Le moment du paillage par rapport à la chaleur du sol est traité dans « Pourquoi pailler ? »."
+        },
+        "sources": [
+          {
+            "label": "Trott (University of Minnesota Extension), Mulching for soil and garden health",
+            "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/mulching-for-soil-and-garden-health",
+            "grade": "B"
+          },
+          {
+            "label": "University of Saskatchewan, Gardening at USask, Mulch and soil nitrogen (2022)",
+            "url": "https://gardening.usask.ca/articles-and-lists/articles-healthysoils/mulch-and-soil-nitrogen.php",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson Cooperative Extension (HGIC), Mulch, fiche HGIC 1604",
+            "url": "https://hgic.clemson.edu/factsheet/mulch/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
   ]
 }

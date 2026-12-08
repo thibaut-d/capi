@@ -10,68 +10,248 @@
   "summary": {
     "fr": "Tu mesureras l'infiltration d'un sol déjà humide et repéreras les traces d'engorgement."
   },
-  "body": [
-    {
-      "kind": "stepFlow",
-      "items": [
-        {
-          "fr": "Creuse un trou d'environ 30 cm."
-        },
-        {
-          "fr": "Remplis-le d'eau et laisse-le se vider."
-        },
-        {
-          "fr": "Remplis-le une seconde fois."
-        },
-        {
-          "fr": "Mesure la baisse pendant quinze minutes et multiplie par quatre."
-        }
-      ]
-    },
-    {
-      "kind": "infoRow",
-      "items": [
-        {
-          "fr": "Moins de 2,5 cm par heure : drainage lent"
-        },
-        {
-          "fr": "2,5 à 7,5 cm par heure : adapté à beaucoup de plantes"
-        },
-        {
-          "fr": "Plus de 10 cm par heure : sol très drainant"
-        }
-      ]
-    },
-    {
-      "kind": "keyPoints",
-      "items": [
-        {
-          "fr": "Répète le test à plusieurs endroits."
-        },
-        {
-          "fr": "Observe aussi taches rouille, veines grises et odeur."
-        },
-        {
-          "fr": "Évite de lisser les parois du trou."
-        }
-      ]
-    },
-    {
-      "kind": "callout",
-      "text": {
-        "fr": "Un test réalisé sur un sol déjà détrempé ou dans un seul point ne décrit pas toute la parcelle."
-      }
-    }
-  ],
+  "brief": {
+    "fr": "Page du chapitre Sol vivant et pleine terre, section Connaître son sol, niveau 1. Test de percolation (Iowa State, B) : trou d’au moins 30 cm, deux remplissages, baisse en 15 minutes fois 4, seuils 2,5 et 7,5 cm par heure, 10 cm par heure. Taches de rouille et zones pâles (INRAE, B) avec leur limite. Engorgement et pourriture des racines du piment (Cornell, B). Aucun seuil testé sur piment. Un adulte creuse."
+  },
+  "body": [],
   "related": [
     "connaitre-son-sol-le-test-du-bocal",
     "connaitre-son-sol-le-test-du-boudin",
     "sol-argileux",
-    "sol-sableux"
+    "sol-sableux",
+    "amender-un-sol",
+    "cultiver-en-pleine-terre",
+    "drainage-et-eau-stagnante",
+    "fertilite-du-sol",
+    "choisir-son-paillage"
   ],
   "tags": [
     "sol",
     "drainage",
     "test"
+  ],
+  "screens": [
+    {
+      "id": "t-quoi",
+      "icon": "drop",
+      "title": {
+        "fr": "Que montre le trou d’eau ?"
+      },
+      "text": {
+        "fr": "Ce test mesure la vitesse à laquelle l’eau s’enfonce dans ta terre. Une terre qui garde l’eau trop longtemps manque d’air pour les racines."
+      },
+      "details": {
+        "text": {
+          "fr": "Iowa State : dans un sol mal drainé, les pores sont petits et retiennent l’eau longtemps. L’eau en excès chasse l’oxygène, et un manque d’oxygène abîme la santé des racines. Cornell, sur la pourriture des racines du piment due à Pythium : un sol détrempé favorise la maladie, et l’infection peut arriver après 5 à 6 heures seulement de sol saturé, surtout sur des plants jeunes. Aucun seuil de ce test n’a été relié à un piment."
+        },
+        "sources": [
+          {
+            "label": "Steil (Iowa State University Extension), Testing and Improving Soil Drainage (2024)",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/testing-and-improving-soil-drainage",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell Vegetable Program, Long Island Vegetable Health, Pythium crown and root rot of pepper",
+            "url": "https://blogs.cornell.edu/livegpath/gallery/peppers/pythium-crown-and-root-rot-of-pepper/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "t-creuser",
+      "icon": "pin",
+      "title": {
+        "fr": "Un adulte creuse le trou"
+      },
+      "text": {
+        "fr": "Un adulte creuse un trou d’environ 30 cm de profondeur et de 10 à 30 cm de large. Il vérifie d’abord qu’aucun tuyau ni câble n’est enterré."
+      },
+      "details": {
+        "text": {
+          "fr": "Iowa State : au moins 12 pouces (30 cm) de profondeur, 4 à 12 pouces (10 à 30 cm) de large, et jusqu’à 18 pouces (45 cm) si la motte des plantes est plus haute. Éviter de travailler dans un sol très mouillé, car les parois du trou peuvent se lisser et fausser le test. Maryland conseille de faire localiser les réseaux enterrés avant de creuser dans un jardin d’école. Pour un jardin privé, vérifier avant de creuser est une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "Steil (Iowa State University Extension), Testing and Improving Soil Drainage (2024)",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/testing-and-improving-soil-drainage",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Food Safety in Your School Gardens, Classrooms, and Greenhouses (FS-1077)",
+            "url": "https://extension.umd.edu/resource/food-safety-your-school-gardens-classrooms-and-greenhouses-fs-1077",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "t-premier",
+      "icon": "droplet",
+      "title": {
+        "fr": "Remplis, puis attends"
+      },
+      "text": {
+        "fr": "Remplis le trou d’eau et laisse-le se vider. Cela peut prendre un moment, parfois une journée entière."
+      },
+      "details": {
+        "text": {
+          "fr": "Iowa State : ce premier remplissage sature le sol autour du trou, et il peut durer très peu de temps ou une journée. Le test mesure donc l’infiltration d’un sol déjà humide, pas celle d’un sol sec."
+        },
+        "sources": [
+          {
+            "label": "Steil (Iowa State University Extension), Testing and Improving Soil Drainage (2024)",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/testing-and-improving-soil-drainage",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "t-mesure",
+      "icon": "timer",
+      "title": {
+        "fr": "Mesure la baisse"
+      },
+      "text": {
+        "fr": "Remplis une seconde fois, mesure la hauteur d’eau à la règle, puis de nouveau 15 minutes plus tard. Multiplie la baisse par 4 pour avoir la vitesse en une heure."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Remplis le trou une seconde fois"
+          },
+          {
+            "fr": "Mesure la hauteur d’eau"
+          },
+          {
+            "fr": "Mesure encore 15 minutes plus tard"
+          },
+          {
+            "fr": "Multiplie la baisse par 4"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Iowa State : dès que l’eau du premier remplissage a fini de s’écouler, on remplit de nouveau, on mesure la profondeur d’eau avec une règle, puis la baisse après 15 minutes, qu’on multiplie par 4. Par exemple, 1 cm de baisse en 15 minutes donne 4 cm par heure."
+        },
+        "sources": [
+          {
+            "label": "Steil (Iowa State University Extension), Testing and Improving Soil Drainage (2024)",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/testing-and-improving-soil-drainage",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "t-resultat",
+      "icon": "ruler",
+      "title": {
+        "fr": "Lis le résultat"
+      },
+      "text": {
+        "fr": "Entre 2,5 et 7,5 cm par heure, la terre convient à la plupart des plantes. Plus lent, l’eau reste trop longtemps."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Moins de 2,5 cm par heure : drainage lent"
+          },
+          {
+            "fr": "2,5 à 7,5 cm par heure : bon pour la plupart des plantes"
+          },
+          {
+            "fr": "Plus de 10 cm par heure : très drainant"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Iowa State : de 1 à 3 pouces par heure (2,5 à 7,5 cm) est souhaitable pour la plupart des plantes. Sous 1 pouce par heure, le drainage est mauvais. Au-dessus de 4 pouces par heure (environ 10 cm), le sol est très drainant. La fiche ne dit rien entre 3 et 4 pouces. Ces seuils valent pour des plantes en général, pas pour un piment."
+        },
+        "sources": [
+          {
+            "label": "Steil (Iowa State University Extension), Testing and Improving Soil Drainage (2024)",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/testing-and-improving-soil-drainage",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell Vegetable Program, Long Island Vegetable Health, Pythium crown and root rot of pepper",
+            "url": "https://blogs.cornell.edu/livegpath/gallery/peppers/pythium-crown-and-root-rot-of-pepper/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "t-taches",
+      "icon": "eye",
+      "title": {
+        "fr": "Regarde les parois du trou"
+      },
+      "text": {
+        "fr": "Des taches rouille et des zones pâles dans la terre montrent que l’eau y a déjà stagné. Cherche-les sur la paroi du trou."
+      },
+      "details": {
+        "text": {
+          "fr": "INRAE (Baize) : une terre souvent engorgée garde des taches de rouille, des veines blanchies et des nodules de fer et de manganèse, parfois même en période sèche. Ces traits viennent du fer et du manganèse qui changent de forme selon la présence d’air. Si la terre contient peu de fer, par exemple dans un sol sableux ou calcaire, l’engorgement peut ne laisser aucune trace visible. Une terre sans taches n’est donc pas forcément saine."
+        },
+        "sources": [
+          {
+            "label": "Baize (Les Mots de l’agronomie, INRAE), Hydromorphie",
+            "url": "https://mots-agronomie.inrae.fr/index.php/Hydromorphie",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "t-limites",
+      "icon": "scales",
+      "title": {
+        "fr": "Les limites du test"
+      },
+      "text": {
+        "fr": "Un seul trou ne décrit pas tout le jardin, alors répète-le à plusieurs endroits. Un test sur une terre déjà détrempée peut aussi t’induire en erreur."
+      },
+      "details": {
+        "text": {
+          "fr": "Iowa State ne dit pas combien de trous faire. La fiche note que creux, tassement, couches dures et nappe haute changent le drainage d’un endroit à l’autre. Faire plusieurs trous est une prudence de la page. Le conseil d’éviter un sol très mouillé vient de la même fiche, qui parle de parois lissées."
+        },
+        "sources": [
+          {
+            "label": "Steil (Iowa State University Extension), Testing and Improving Soil Drainage (2024)",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/testing-and-improving-soil-drainage",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "t-suite",
+      "icon": "plant",
+      "title": {
+        "fr": "Si le résultat déçoit"
+      },
+      "text": {
+        "fr": "Si l’eau est lente, ajoute du compost plutôt que du sable, ou surélève la planche. Si elle file, le compost aide aussi la terre à garder l’eau."
+      },
+      "details": {
+        "text": {
+          "fr": "Iowa State : pour un sol mal drainé, ajouter de la matière organique, pas du sable, avec 5 à 10 cm de compost mêlés aux 15 à 30 cm du haut, ne pas travailler un sol mouillé, limiter le tassement, semer des engrais verts, ou construire une planche surélevée. Pour un sol très drainant, la matière organique améliore aussi la rétention de l’eau, de l’air et des éléments nutritifs. Voir « Sol argileux », « Sol sableux » et « Amender un sol »."
+        },
+        "sources": [
+          {
+            "label": "Steil (Iowa State University Extension), Testing and Improving Soil Drainage (2024)",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/testing-and-improving-soil-drainage",
+            "grade": "B"
+          }
+        ]
+      }
+    }
   ]
 }
