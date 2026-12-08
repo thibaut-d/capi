@@ -1,166 +1,340 @@
 {
   "id": "tour-hydroponique",
   "domain": "14-hydroponie",
-  "title": { "fr": "Tour hydroponique" },
+  "title": {
+    "fr": "Tour hydroponique"
+  },
   "level": 2,
   "scope": "universel",
   "status": "published",
-  "summary": { "fr": "Tu comprendras comment une tour fait couler l'eau sur plusieurs étages, et ce qu'on sait pour un piment." },
-  "brief": { "fr": "Tour hydroponique : colonne verticale, pompe au pied, solution qui ruisselle de haut en bas, peu de sol, plantes citées (salades, herbes, fraise), grandes plantes écartées. Sources B (Oklahoma State, UF IFAS). Aucune source lue sur un piment en tour ; aucune durée de panne ; prix de vendeur non repris." },
+  "summary": {
+    "fr": "Tu comprendras comment une tour fait couler l'eau sur plusieurs étages, et ce qu'on sait pour un piment."
+  },
+  "brief": {
+    "fr": "Tour hydroponique : colonne verticale, pompe au pied, solution qui ruisselle de haut en bas, peu de sol, plantes citées (salades, herbes, fraise), grandes plantes écartées. Sources B (Oklahoma State, UF IFAS). Aucune source lue sur un piment en tour ; aucune durée de panne ; prix de vendeur non repris."
+  },
   "body": [],
-  "related": ["les-systemes-hydroponiques", "nft", "dwc", "kratky", "dutch-bucket-seau-hollandais", "mini-hydroponie-de-comptoir", "securite-electrique-et-eau", "pourquoi-choisir-l-hydroponie", "ph-en-hydroponie", "ec-en-hydroponie"],
-  "tags": ["hydroponie", "tour", "vertical", "balcon"],
+  "related": [
+    "les-systemes-hydroponiques",
+    "nft",
+    "dwc",
+    "kratky",
+    "dutch-bucket-seau-hollandais",
+    "mini-hydroponie-de-comptoir",
+    "securite-electrique-et-eau",
+    "pourquoi-choisir-l-hydroponie",
+    "ph-en-hydroponie",
+    "ec-en-hydroponie"
+  ],
+  "tags": [
+    "hydroponie",
+    "tour",
+    "vertical",
+    "balcon"
+  ],
   "screens": [
     {
       "id": "l-eau-coule-vers-le-bas",
       "icon": "plant",
-      "title": { "fr": "L'eau coule de haut en bas" },
-      "text": { "fr": "Une pompe monte la solution au sommet d'une colonne. Elle ruisselle ensuite à travers les étages de plantes, puis revient dans la cuve." },
+      "title": {
+        "fr": "L'eau coule de haut en bas"
+      },
+      "text": {
+        "fr": "Une pompe monte la solution au sommet d'une colonne. Elle ruisselle ensuite à travers les étages de plantes, puis revient dans la cuve."
+      },
       "block": {
         "kind": "stepFlow",
         "items": [
-          { "fr": "La pompe monte la solution depuis la cuve." },
-          { "fr": "La solution arrive au sommet de la colonne." },
-          { "fr": "Elle ruisselle par gravité sur chaque étage de racines." },
-          { "fr": "Elle est recueillie en bas et revient dans la cuve." }
+          {
+            "fr": "La pompe monte la solution depuis la cuve."
+          },
+          {
+            "fr": "La solution arrive au sommet de la colonne."
+          },
+          {
+            "fr": "Elle ruisselle par gravité sur chaque étage de racines."
+          },
+          {
+            "fr": "Elle est recueillie en bas et revient dans la cuve."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Oklahoma State (HLA-6724, B) : l'hydroponie verticale applique les techniques classiques dans un système vertical alimenté par gravité, la solution étant amenée par le haut et recueillie en bas. UF IFAS (partie 2, B) : une tour est une structure verticale à étages empilés, où l'eau circule de la base vers le haut et ruisselle à travers chaque niveau. Le modèle à construire d'Oklahoma State utilise une cuve de 45 gallons, une pompe immergée de 400 gallons par heure et une minuterie. Aucune source lue ne décrit une tour de piment." },
+        "text": {
+          "fr": "Oklahoma State (HLA-6724, B) : l'hydroponie verticale applique les techniques classiques dans un système vertical alimenté par gravité, la solution étant amenée par le haut et recueillie en bas. UF IFAS (partie 2, B) : une tour est une structure verticale à étages empilés, où l'eau circule de la base vers le haut et ruisselle à travers chaque niveau. Le modèle à construire d'Oklahoma State utilise une cuve de 45 gallons, une pompe immergée de 400 gallons par heure et une minuterie. Aucune source lue ne décrit une tour de piment."
+        },
         "sources": [
-          { "label": "Oklahoma State University Extension, Building a Vertical Hydroponic Tower (HLA-6724, 2021)", "url": "https://extension.okstate.edu/fact-sheets/building-a-vertical-hydroponic-tower.html", "grade": "B" },
-          { "label": "University of Florida IFAS, Collier County, Hydroponic Production Methods, Part 2 (2025)", "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/30/hydroponic-production-methods-part-2/", "grade": "B" }
+          {
+            "label": "Oklahoma State University Extension, Building a Vertical Hydroponic Tower (HLA-6724, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/building-a-vertical-hydroponic-tower.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Florida IFAS, Collier County, Hydroponic Production Methods, Part 2 (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/30/hydroponic-production-methods-part-2/",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "peu-de-place",
       "icon": "size",
-      "title": { "fr": "Beaucoup de plantes, peu de sol" },
-      "text": { "fr": "La tour tient debout sur peu de surface. Un modèle à construire loge 28 plantes dans une colonne." },
+      "title": {
+        "fr": "Beaucoup de plantes, peu de sol"
+      },
+      "text": {
+        "fr": "La tour tient debout sur peu de surface. Un modèle à construire loge 28 plantes dans une colonne."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Utile pour un balcon, un patio ou une pièce" },
-          { "fr": "Les conditions doivent convenir à toutes les plantes de la colonne" },
-          { "fr": "Chaque étage doit recevoir la lumière" }
+          {
+            "fr": "Utile pour un balcon, un patio ou une pièce"
+          },
+          {
+            "fr": "Les conditions doivent convenir à toutes les plantes de la colonne"
+          },
+          {
+            "fr": "Chaque étage doit recevoir la lumière"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Oklahoma State (B) : bonne pour les petits endroits ensoleillés comme balcons, patios et toits, utilisable en intérieur avec de la lumière au-dessus ; le modèle décrit tient 28 plantes par colonne, et deux colonnes tiennent sur 5 pieds sur 5 (environ 1,5 mètre de côté), soit 56 plantes. Les deux fiches annoncent aussi une économie d'eau (plus de 90 % d'efficacité pour Oklahoma State, jusqu'à 90 % d'eau en moins que le sol pour l'IFAS), chiffres d'extension non mesurés sur piment. UF IFAS (B) : toutes les plantes de la tour partagent les mêmes conditions, et il faut adapter l'éclairage à l'uniformité, surtout en intérieur à plusieurs étages. Virginia Cooperative Extension (B), sur des piles verticales de support avec goutte-à-goutte (un montage voisin, pas une tour), a vu les plantes du haut plus vigoureuses que celles du bas, et des ombres portées d'une pile sur l'autre." },
+        "text": {
+          "fr": "Oklahoma State (B) : bonne pour les petits endroits ensoleillés comme balcons, patios et toits, utilisable en intérieur avec de la lumière au-dessus ; le modèle décrit tient 28 plantes par colonne, et deux colonnes tiennent sur 5 pieds sur 5 (environ 1,5 mètre de côté), soit 56 plantes. Les deux fiches annoncent aussi une économie d'eau (plus de 90 % d'efficacité pour Oklahoma State, jusqu'à 90 % d'eau en moins que le sol pour l'IFAS), chiffres d'extension non mesurés sur piment. UF IFAS (B) : toutes les plantes de la tour partagent les mêmes conditions, et il faut adapter l'éclairage à l'uniformité, surtout en intérieur à plusieurs étages. Virginia Cooperative Extension (B), sur des piles verticales de support avec goutte-à-goutte (un montage voisin, pas une tour), a vu les plantes du haut plus vigoureuses que celles du bas, et des ombres portées d'une pile sur l'autre."
+        },
         "sources": [
-          { "label": "Oklahoma State University Extension, Building a Vertical Hydroponic Tower (HLA-6724, 2021)", "url": "https://extension.okstate.edu/fact-sheets/building-a-vertical-hydroponic-tower.html", "grade": "B" },
-          { "label": "University of Florida IFAS, Collier County, Hydroponic Production Methods, Part 2 (2025)", "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/30/hydroponic-production-methods-part-2/", "grade": "B" },
-          { "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops (SPES-466)", "url": "https://www.pubs.ext.vt.edu/SPES/spes-466/spes-466.html", "grade": "B" }
+          {
+            "label": "Oklahoma State University Extension, Building a Vertical Hydroponic Tower (HLA-6724, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/building-a-vertical-hydroponic-tower.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Florida IFAS, Collier County, Hydroponic Production Methods, Part 2 (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/30/hydroponic-production-methods-part-2/",
+            "grade": "B"
+          },
+          {
+            "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops (SPES-466)",
+            "url": "https://www.pubs.ext.vt.edu/SPES/spes-466/spes-466.html",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "ce-que-ca-demande",
       "icon": "container",
-      "title": { "fr": "Matériel et électricité" },
-      "text": { "fr": "Il faut une cuve, une pompe, une minuterie et la colonne avec ses pots. Les tours du commerce coûtent plus cher qu'un montage fait maison." },
+      "title": {
+        "fr": "Matériel et électricité"
+      },
+      "text": {
+        "fr": "Il faut une cuve, une pompe, une minuterie et la colonne avec ses pots. Les tours du commerce coûtent plus cher qu'un montage fait maison."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Cuve fermée par un couvercle opaque, contre les algues" },
-          { "fr": "Pompe et minuterie : de l'électricité en plus" },
-          { "fr": "Colonne fixée par le haut" }
+          {
+            "fr": "Cuve fermée par un couvercle opaque, contre les algues"
+          },
+          {
+            "fr": "Pompe et minuterie : de l'électricité en plus"
+          },
+          {
+            "fr": "Colonne fixée par le haut"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Oklahoma State (B) : le couvercle de la cuve est un plastique opaque pour éviter les algues, la tour est tenue par le haut avec un fil ou une barre, et la minuterie règle la pompe. Les tours du commerce coûtent plus cher que le montage maison (les prix de vendeur ne sont pas repris). UF IFAS (B) classe la tour dans un coût moyen à élevé, de la version maison à la version du commerce, avec un investissement de départ plus haut que les systèmes horizontaux. UMass Extension (B) : les pompes font monter la facture d'électricité. Aucune source lue ne donne le bruit ou la consommation en watts." },
+        "text": {
+          "fr": "Oklahoma State (B) : le couvercle de la cuve est un plastique opaque pour éviter les algues, la tour est tenue par le haut avec un fil ou une barre, et la minuterie règle la pompe. Oklahoma State (B) cite un coût de plus de 500 dollars pour une tour du commerce, chiffre non repris ici. UF IFAS (B) classe la tour dans un coût moyen à élevé, de la version maison à la version du commerce, avec un investissement de départ plus haut que les systèmes horizontaux. UMass Extension (B) : les pompes font monter la facture d'électricité. Aucune source lue ne donne le bruit ou la consommation en watts. Le nettoyage à l'eau de Javel après chaque culture vient d'Oklahoma State (B), sans dose : par prudence, un adulte seul manipule l'eau de Javel, avec des gants, ne la mélange à aucun autre produit, aère et la range hors de portée. La page ne donne aucune dose ; voir la page Hygiène du matériel."
+        },
         "sources": [
-          { "label": "Oklahoma State University Extension, Building a Vertical Hydroponic Tower (HLA-6724, 2021)", "url": "https://extension.okstate.edu/fact-sheets/building-a-vertical-hydroponic-tower.html", "grade": "B" },
-          { "label": "University of Florida IFAS, Collier County, Hydroponic Production Methods, Part 2 (2025)", "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/30/hydroponic-production-methods-part-2/", "grade": "B" },
-          { "label": "UMass Extension, Hydroponic Systems (Bartok, 2009)", "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/hydroponic-systems", "grade": "B" }
+          {
+            "label": "Oklahoma State University Extension, Building a Vertical Hydroponic Tower (HLA-6724, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/building-a-vertical-hydroponic-tower.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Florida IFAS, Collier County, Hydroponic Production Methods, Part 2 (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/30/hydroponic-production-methods-part-2/",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Extension, Hydroponic Systems (Bartok, 2009)",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/hydroponic-systems",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "eau-et-courant",
       "icon": "shield",
-      "title": { "fr": "Eau, courant et tour haute" },
-      "text": { "fr": "La pompe et la minuterie sont branchées près de l'eau, et une tour haute peut tomber. Un adulte branche, règle et fixe la tour." },
+      "title": {
+        "fr": "Eau, courant et tour haute"
+      },
+      "text": {
+        "fr": "La pompe et la minuterie sont branchées près de l'eau, et une tour haute peut tomber. Un adulte branche, règle et fixe la tour."
+      },
       "block": {
         "kind": "doDont",
         "do": [
-          { "fr": "Débranche avant de mettre les mains dans la cuve ou de toucher la colonne." },
-          { "fr": "Attache la tour par le haut pour qu'elle ne tombe pas." },
-          { "fr": "Branche tout sur une prise protégée par un différentiel, qui coupe le courant s'il passe là où il ne doit pas." }
+          {
+            "fr": "Demande à un adulte de débrancher avant de mettre les mains dans la cuve ou de toucher la colonne."
+          },
+          {
+            "fr": "Fais attacher la tour par le haut, par un adulte, pour qu'elle ne tombe pas."
+          },
+          {
+            "fr": "Fais brancher tout sur une prise protégée par un différentiel, qui coupe le courant s'il passe là où il ne doit pas."
+          },
+          {
+            "fr": "Si l'eau coule près d'une prise, n'y touche pas : appelle un adulte, qui coupe le courant."
+          }
         ],
         "dont": [
-          { "fr": "Ne touche pas le matériel branché avec les mains mouillées." },
-          { "fr": "Ne pose pas de rallonge ni de multiprise par terre près de la cuve." }
+          {
+            "fr": "Ne touche pas le matériel branché avec les mains mouillées, et ne pose pas de rallonge par terre près de l'eau."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Cet écran reprend la page Sécurité électrique et eau : Ohio State Extension (B) pour la protection par un différentiel, Electrical Safety First (C) pour l'eau et les prises au jardin. Oklahoma State (B) conseille de soutenir la tour par le haut avec un fil ou une barre et d'éviter les fuites. Aucune source lue ne traite de la sécurité électrique d'une tour : attacher la tour pour qu'elle ne tombe pas, sur le conseil d'un support en haut, est complété par une prudence de la page." },
+        "text": {
+          "fr": "Cet écran reprend la page Sécurité électrique et eau : Ohio State Extension (B) pour la protection par un différentiel, Electrical Safety First (C) pour l'eau et les prises au jardin. Oklahoma State (B) conseille de soutenir la tour par le haut avec un fil ou une barre et d'éviter les fuites. Aucune source lue ne traite de la sécurité électrique d'une tour : attacher la tour pour qu'elle ne tombe pas, sur le conseil d'un support en haut, est complété par une prudence de la page. La page Sécurité électrique et eau donne le détail du test du différentiel et de la notice de la pompe. Que, si l'eau coule près d'une prise, il faille n'y pas toucher et appeler un adulte qui coupe le courant est une prudence de la page, sans source lue : Electrical Safety First (C) dit seulement de couper l'alimentation d'une pompe en cas de problème et de ne pas utiliser de matériel électrique dehors tant que c'est mouillé. Pour la même raison, l'enfant regarde ou aide sans toucher aux prises."
+        },
         "sources": [
-          { "label": "Ohio State University Extension, Grounding and GFCI protection (AEX-790.21, 2015)", "url": "https://ohioline.osu.edu/factsheet/aex-79021", "grade": "B" },
-          { "label": "Electrical Safety First, Staying safe in the garden", "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety", "grade": "C" },
-          { "label": "Oklahoma State University Extension, Building a Vertical Hydroponic Tower (HLA-6724, 2021)", "url": "https://extension.okstate.edu/fact-sheets/building-a-vertical-hydroponic-tower.html", "grade": "B" }
+          {
+            "label": "Ohio State University Extension, Grounding and GFCI protection (AEX-790.21, 2015)",
+            "url": "https://ohioline.osu.edu/factsheet/aex-79021",
+            "grade": "B"
+          },
+          {
+            "label": "Electrical Safety First, Staying safe in the garden",
+            "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety",
+            "grade": "C"
+          },
+          {
+            "label": "Oklahoma State University Extension, Building a Vertical Hydroponic Tower (HLA-6724, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/building-a-vertical-hydroponic-tower.html",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "les-pannes",
       "icon": "hourglass",
-      "title": { "fr": "Fuites, bouchons et éclaboussures" },
-      "text": { "fr": "Une colonne peut fuir ou se boucher, et l'eau qui éclabousse mouille les feuilles. Si la pompe s'arrête, l'eau ne ruisselle plus sur les racines." },
+      "title": {
+        "fr": "Fuites, bouchons et éclaboussures"
+      },
+      "text": {
+        "fr": "Une colonne peut fuir ou se boucher, et l'eau qui éclabousse mouille les feuilles. Si la pompe s'arrête, l'eau ne ruisselle plus sur les racines."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Fuite d'eau : à éviter" },
-          { "fr": "Racines qui bouchent la colonne" },
-          { "fr": "Feuilles mouillées : des maladies des feuilles sont possibles" },
-          { "fr": "Une durée de panne sans danger n'est pas connue" }
+          {
+            "fr": "Fuite d'eau : à éviter"
+          },
+          {
+            "fr": "Racines qui bouchent la colonne"
+          },
+          {
+            "fr": "Feuilles mouillées : des maladies des feuilles sont possibles"
+          },
+          {
+            "fr": "Une durée de panne sans danger n'est pas connue"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Oklahoma State (B) : éviter les fuites ; si l'eau éclabousse hors du pot, elle peut mouiller les feuilles, ce qui peut causer des maladies de champignons et la mort de la plante, d'où un petit bouclier en aluminium ; nettoyer la tour à l'eau de Javel après chaque culture, suivre pH et EC, et garder le niveau de la cuve. UF IFAS (B) : surveiller le débit pour que chaque plante reçoive les nutriments, nettoyer la structure entre deux cultures contre les bouchons et les racines envahissantes. Aucune source lue ne décrit une panne de pompe d'une tour ni n'en chiffre la durée tolérée : « l'eau ne ruisselle plus » découle du principe. Le rythme de l'arrosage dépend de la plante : en continu pour la laitue, sept à dix fois par jour une heure pour la fraise (Oklahoma State)." },
+        "text": {
+          "fr": "Oklahoma State (B) : éviter les fuites ; si l'eau éclabousse hors du pot, elle peut mouiller les feuilles, ce qui peut causer des maladies de champignons et la mort de la plante, d'où un petit bouclier en aluminium ; nettoyer la tour à l'eau de Javel après chaque culture, suivre pH et EC, et garder le niveau de la cuve. UF IFAS (B) : surveiller le débit pour que chaque plante reçoive les nutriments, nettoyer la structure entre deux cultures contre les bouchons et les racines envahissantes. Aucune source lue ne décrit une panne de pompe d'une tour ni n'en chiffre la durée tolérée : « l'eau ne ruisselle plus » découle du principe. Le rythme de l'arrosage dépend de la plante : en continu pour la laitue, sept à dix fois par jour une heure pour la fraise (Oklahoma State). Par prudence, un adulte seul manipule l'eau de Javel du nettoyage, avec des gants, ne la mélange à aucun autre produit, aère et la range hors de portée ; la page ne donne aucune dose (voir Hygiène du matériel)."
+        },
         "sources": [
-          { "label": "Oklahoma State University Extension, Building a Vertical Hydroponic Tower (HLA-6724, 2021)", "url": "https://extension.okstate.edu/fact-sheets/building-a-vertical-hydroponic-tower.html", "grade": "B" },
-          { "label": "University of Florida IFAS, Collier County, Hydroponic Production Methods, Part 2 (2025)", "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/30/hydroponic-production-methods-part-2/", "grade": "B" }
+          {
+            "label": "Oklahoma State University Extension, Building a Vertical Hydroponic Tower (HLA-6724, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/building-a-vertical-hydroponic-tower.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Florida IFAS, Collier County, Hydroponic Production Methods, Part 2 (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/30/hydroponic-production-methods-part-2/",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "pour-un-piment",
       "icon": "pepper",
-      "title": { "fr": "Un piment dans une tour ?" },
-      "text": { "fr": "Les plantes citées sont des salades, des herbes et des fraises. Une source écarte les grandes plantes, comme la tomate : le piment n'est pas cité." },
+      "title": {
+        "fr": "Un piment dans une tour ?"
+      },
+      "text": {
+        "fr": "Les tours servent surtout à des salades, des herbes et des fraises. On les déconseille aux grandes plantes comme la tomate."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Citées : salade, herbes, fraise, épinard, chou kale" },
-          { "fr": "Écartées : les grandes plantes aux racines profondes, comme la tomate" },
-          { "fr": "Piment en tour : on ne sait pas" }
+          {
+            "fr": "Pour : salade, herbes, fraise, épinard, chou kale"
+          },
+          {
+            "fr": "Déconseillées : les grandes plantes aux racines profondes, comme la tomate"
+          },
+          {
+            "fr": "Piment en tour : on ne sait pas"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Oklahoma State (B) : une tour peut servir pour la fraise, la laitue, la bette, les herbes, l'épinard, le kale, le brocoli et le pétunia, sans citer le piment. UF IFAS partie 2 (B) : tours adaptées aux herbes et aux légumes-feuilles, pas aux plantes à racines profondes ou grandes comme la tomate. La même série de l'IFAS range le piment parmi les cultures de fruits des seaux. Aucune étude lue ne mesure un piment, doux ou fort, en tour. Pour un grand piment, voir Dutch bucket (seau hollandais) et Les systèmes hydroponiques." },
+        "text": {
+          "fr": "Oklahoma State (B) : une tour peut servir pour la fraise, la laitue, la bette, les herbes, l'épinard, le kale, le brocoli et le pétunia, sans citer le piment. UF IFAS partie 2 (B) : tours adaptées aux herbes et aux légumes-feuilles, pas aux plantes à racines profondes ou grandes comme la tomate. La même série de l'IFAS range le piment parmi les cultures de fruits des seaux. Aucune étude lue ne mesure un piment, doux ou fort, en tour. Pour un grand piment, voir Dutch bucket (seau hollandais) et Les systèmes hydroponiques."
+        },
         "sources": [
-          { "label": "Oklahoma State University Extension, Building a Vertical Hydroponic Tower (HLA-6724, 2021)", "url": "https://extension.okstate.edu/fact-sheets/building-a-vertical-hydroponic-tower.html", "grade": "B" },
-          { "label": "University of Florida IFAS, Collier County, Hydroponic Production Methods, Part 2 (2025)", "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/30/hydroponic-production-methods-part-2/", "grade": "B" }
+          {
+            "label": "Oklahoma State University Extension, Building a Vertical Hydroponic Tower (HLA-6724, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/building-a-vertical-hydroponic-tower.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Florida IFAS, Collier County, Hydroponic Production Methods, Part 2 (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/30/hydroponic-production-methods-part-2/",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "pour-qui",
       "icon": "person",
-      "title": { "fr": "Pour qui ?" },
-      "text": { "fr": "C'est pour peu de place et des plantes légères, comme des herbes ou des salades. Pour un grand piment chargé de fruits, on ne sait pas." },
+      "title": {
+        "fr": "Pour qui ?"
+      },
+      "text": {
+        "fr": "C'est pour peu de place et des plantes légères, comme des herbes ou des salades. Pour un grand piment chargé de fruits, on ne sait pas."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Pour : un balcon ou une pièce, avec des herbes et des salades" },
-          { "fr": "Pas pour : un grand piment, faute de preuve" },
-          { "fr": "Pas pour : un lieu sans lumière sur tous les étages" }
+          {
+            "fr": "Pour : un balcon ou une pièce, avec des herbes et des salades"
+          },
+          {
+            "fr": "Prudence : un grand piment, on ne sait pas"
+          },
+          {
+            "fr": "Pas pour : un lieu sans lumière sur tous les étages"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Avis de la page, déduit des limites relevées (plantes citées légères, conditions communes à toute la colonne, aucun essai sur piment) et non d'une étude : aucune source ne dit pour qui une tour convient. Aucun prix n'est repris. Pour un seau par plante, voir Dutch bucket ; pour un petit appareil tout-en-un, Mini-hydroponie de comptoir." },
+        "text": {
+          "fr": "Avis de la page, déduit des limites relevées (plantes citées légères, conditions communes à toute la colonne, aucun essai sur piment) et non d'une étude : aucune source ne dit pour qui une tour convient. Aucun prix n'est repris. Pour un seau par plante, voir Dutch bucket ; pour un petit appareil tout-en-un, Mini-hydroponie de comptoir. « Prudence » pour un grand piment est un avis de la page : aucune source lue n'écarte le piment, elles ne le citent pas."
+        },
         "sources": []
       }
     }

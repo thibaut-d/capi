@@ -1,157 +1,318 @@
 {
   "id": "aeroponie",
   "domain": "14-hydroponie",
-  "title": { "fr": "Aéroponie : des racines dans le brouillard" },
+  "title": {
+    "fr": "Aéroponie : des racines dans le brouillard"
+  },
   "level": 3,
   "scope": "universel",
   "status": "published",
-  "summary": { "fr": "Tu comprendras l'aéroponie, pourquoi une panne y est grave, et ce qu'on sait d'elle pour un piment." },
-  "brief": { "fr": "Aéroponie : racines en chambre fermée, brouillard de solution, cycle court, pompe et buses, panne grave (racines qui sèchent vite, secours de courant). Sources B (extensions) et E (presse). Une étude A sur le bouturage de Capsicum en machine à brouillard, rien sur un plant adulte. Aucune durée de panne chiffrée par une source lue ; la durée avancée par un article de presse sans source n'est pas reprise." },
+  "summary": {
+    "fr": "Tu comprendras l'aéroponie, pourquoi une panne y est grave, et ce qu'on sait d'elle pour un piment."
+  },
+  "brief": {
+    "fr": "Aéroponie : racines en chambre fermée, brouillard de solution, cycle court, pompe et buses, panne grave (racines qui sèchent vite, secours de courant). Sources B (extensions) et E (presse). Une étude A sur le bouturage de Capsicum en machine à brouillard, rien sur un plant adulte. Aucune durée de panne chiffrée par une source lue ; la durée avancée par un article de presse sans source n'est pas reprise."
+  },
   "body": [],
-  "related": ["les-systemes-hydroponiques", "dwc", "nft", "oxygenation-de-la-solution", "securite-electrique-et-eau", "pourquoi-choisir-l-hydroponie", "ph-en-hydroponie", "ec-en-hydroponie", "kratky"],
-  "tags": ["hydroponie", "aéroponie", "brouillard", "pompe"],
+  "related": [
+    "les-systemes-hydroponiques",
+    "dwc",
+    "nft",
+    "oxygenation-de-la-solution",
+    "securite-electrique-et-eau",
+    "pourquoi-choisir-l-hydroponie",
+    "ph-en-hydroponie",
+    "ec-en-hydroponie",
+    "kratky"
+  ],
+  "tags": [
+    "hydroponie",
+    "aéroponie",
+    "brouillard",
+    "pompe"
+  ],
   "screens": [
     {
       "id": "le-principe",
       "icon": "droplet",
-      "title": { "fr": "Des racines dans l'air" },
-      "text": { "fr": "Les racines pendent dans une chambre fermée. Une pompe les arrose d'un brouillard de solution, quelques secondes toutes les quelques minutes." },
+      "title": {
+        "fr": "Des racines dans l'air"
+      },
+      "text": {
+        "fr": "Les racines pendent dans une chambre fermée. Une pompe les arrose d'un brouillard d'eau et d'engrais, quelques secondes à la fois, toutes les quelques minutes."
+      },
       "block": {
         "kind": "stepFlow",
         "items": [
-          { "fr": "Les racines pendent dans une chambre fermée." },
-          { "fr": "Une minuterie à cycle court lance la pompe." },
-          { "fr": "Les buses envoient un brouillard fin sur les racines." },
-          { "fr": "Le surplus retombe vers la cuve." }
+          {
+            "fr": "Les racines pendent dans une chambre fermée."
+          },
+          {
+            "fr": "Une minuterie très rapide lance la pompe."
+          },
+          {
+            "fr": "Les buses, de petits trous, font un brouillard fin sur les racines."
+          },
+          {
+            "fr": "Le surplus retombe vers la cuve."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Oklahoma State (B) : les racines restent suspendues dans une chambre fermée où elles sont arrosées d'un brouillard de solution, en général toutes les quelques minutes ; une minuterie à cycle court fait tourner la pompe quelques secondes toutes les quelques minutes. UMass Extension (B) : les plantes sont tenues par un couvercle de plastique au-dessus d'un réservoir fermé, et les racines reçoivent les nutriments en fine brume. UF IFAS (B) : les racines sont arrosées par intermittence et profitent de beaucoup d'oxygène. Le retour du surplus vers la cuve est le montage décrit par Oklahoma State pour les systèmes à liquide fermés. Aucune source lue ne donne un rythme pour un piment." },
+        "text": {
+          "fr": "Oklahoma State (B) : les racines restent suspendues dans une chambre fermée où elles sont arrosées d'un brouillard de solution, en général toutes les quelques minutes ; une minuterie à cycle court fait tourner la pompe quelques secondes toutes les quelques minutes. UMass Extension (B) : les plantes sont tenues par un couvercle de plastique au-dessus d'un réservoir fermé, et les racines reçoivent les nutriments en fine brume. UF IFAS (B) : les racines sont arrosées par intermittence et profitent de beaucoup d'oxygène. Le retour du surplus vers la cuve est le montage décrit par Oklahoma State pour les systèmes à liquide fermés. Aucune source lue ne donne un rythme pour un piment."
+        },
         "sources": [
-          { "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)", "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html", "grade": "B" },
-          { "label": "UMass Extension, Hydroponic Systems (Bartok, 2009)", "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/hydroponic-systems", "grade": "B" },
-          { "label": "University of Florida IFAS Extension, Collier County, Hydroponic Production Methods (2025)", "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/", "grade": "B" }
+          {
+            "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)",
+            "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Extension, Hydroponic Systems (Bartok, 2009)",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/hydroponic-systems",
+            "grade": "B"
+          },
+          {
+            "label": "University of Florida IFAS Extension, Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "ce-que-ca-demande",
       "icon": "flask",
-      "title": { "fr": "Un matériel spécialisé" },
-      "text": { "fr": "Il faut une pompe, des buses fines, une minuterie à cycle court et une chambre fermée. C'est un montage coûteux, qui demande un suivi sérieux." },
+      "title": {
+        "fr": "Un matériel spécialisé"
+      },
+      "text": {
+        "fr": "Il faut une pompe, une minuterie très rapide, des buses et une chambre fermée. C'est un montage coûteux, qui demande un suivi sérieux."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Pompe, buses fines et minuterie à cycle court" },
-          { "fr": "Chambre fermée et sombre pour les racines" },
-          { "fr": "Coût élevé, entretien élevé" },
-          { "fr": "Eau filtrée pour éviter les buses bouchées" }
+          {
+            "fr": "Pompe, minuterie très rapide et buses, de petits trous qui font le brouillard"
+          },
+          {
+            "fr": "Chambre fermée pour les racines"
+          },
+          {
+            "fr": "Coût élevé, entretien élevé"
+          },
+          {
+            "fr": "Eau filtrée pour éviter les buses bouchées"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "UF IFAS (B) : l'aéroponie demande des pompes spécialisées, des buses de brumisation et des minuteries ; la sophistication fait monter l'installation et le fonctionnement ; elle demande un entretien élevé et une surveillance technique ; l'IFAS conseille de surveiller de près les intervalles de brumisation et d'utiliser de l'eau filtrée contre les buses bouchées. Oklahoma State (B) : l'aéroponie est probablement le type de jardinage hydroponique le plus technique. Une revue de presse spécialisée (Greenhouse Canada, E) parle de chambres sombres et d'un bouchage des buses autrefois fréquent. Aucune source lue ne donne la place, le bruit ou la consommation en watts : la page ne donne aucun chiffre sur ces points." },
+        "text": {
+          "fr": "UF IFAS (B) : l'aéroponie demande des pompes spécialisées, des buses de brumisation et des minuteries ; la sophistication fait monter l'installation et le fonctionnement ; elle demande un entretien élevé et une surveillance technique ; l'IFAS conseille de surveiller de près les intervalles de brumisation et d'utiliser de l'eau filtrée contre les buses bouchées. Oklahoma State (B) : l'aéroponie est probablement le type de jardinage hydroponique le plus technique. Une revue de presse spécialisée (Greenhouse Canada, E) parle de chambres sombres et d'un bouchage des buses autrefois fréquent. Aucune source lue ne donne la place, le bruit ou la consommation en watts : la page ne donne aucun chiffre sur ces points. L'obscurité de la chambre n'est évoquée que par une revue de presse (E) : elle n'est pas dite dans le texte visible."
+        },
         "sources": [
-          { "label": "University of Florida IFAS Extension, Collier County, Hydroponic Production Methods (2025)", "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/", "grade": "B" },
-          { "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)", "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html", "grade": "B" },
-          { "label": "Greenhouse Canada, Rooting for success mid-air (Hein)", "url": "https://www.greenhousecanada.com/rooting-for-success-mid-air/", "grade": "E" }
+          {
+            "label": "University of Florida IFAS Extension, Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)",
+            "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Greenhouse Canada, Rooting for success mid-air (Hein)",
+            "url": "https://www.greenhousecanada.com/rooting-for-success-mid-air/",
+            "grade": "E"
+          }
         ]
       }
     },
     {
       "id": "eau-et-courant",
       "icon": "shield",
-      "title": { "fr": "Pompe, buses et courant" },
-      "text": { "fr": "La pompe, la minuterie et les prises sont tout près de l'eau et du brouillard. Un adulte branche et règle le matériel, sur une prise protégée par un différentiel." },
+      "title": {
+        "fr": "Pompe, buses et courant"
+      },
+      "text": {
+        "fr": "La pompe, la minuterie et les prises sont tout près de l'eau et du brouillard. Un adulte branche et règle le matériel, sur une prise protégée : un différentiel coupe le courant en cas de fuite."
+      },
       "block": {
         "kind": "doDont",
         "do": [
-          { "fr": "Débranche avant de mettre les mains dans la cuve ou la chambre, ou de nettoyer une buse." },
-          { "fr": "Garde les câbles et la minuterie au sec, loin du brouillard." },
-          { "fr": "Branche tout sur une prise protégée par un différentiel, qui coupe le courant s'il passe là où il ne doit pas." }
+          {
+            "fr": "Demande à un adulte de débrancher avant de mettre les mains dans la cuve ou la chambre, ou de nettoyer une buse."
+          },
+          {
+            "fr": "Un adulte garde les câbles et la minuterie au sec, loin du brouillard."
+          },
+          {
+            "fr": "Fais brancher tout sur une prise protégée par un différentiel, qui coupe le courant s'il passe là où il ne doit pas."
+          },
+          {
+            "fr": "Si l'eau coule près d'une prise, n'y touche pas : appelle un adulte, qui coupe le courant."
+          }
         ],
         "dont": [
-          { "fr": "Ne touche pas le matériel branché avec les mains mouillées." },
-          { "fr": "Ne pose pas de rallonge ni de multiprise par terre près de la cuve." }
+          {
+            "fr": "Ne touche pas le matériel branché avec les mains mouillées, et ne pose pas de rallonge par terre près de l'eau."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Cet écran reprend la page Sécurité électrique et eau : Ohio State Extension (B) pour la protection par un différentiel, Electrical Safety First (C) pour l'eau et les prises au jardin. Aucune source lue ne traite de la sécurité électrique de l'aéroponie. Garder les câbles loin du brouillard et débrancher avant de nettoyer une buse sont des prudences de la page, sans source lue." },
+        "text": {
+          "fr": "Cet écran reprend la page Sécurité électrique et eau : Ohio State Extension (B) pour la protection par un différentiel, Electrical Safety First (C) pour l'eau et les prises au jardin. Aucune source lue ne traite de la sécurité électrique de l'aéroponie. Garder les câbles loin du brouillard et débrancher avant de nettoyer une buse sont des prudences de la page, sans source lue. La page Sécurité électrique et eau donne le détail du test du différentiel et de la notice de la pompe. Que, si l'eau coule près d'une prise, il faille n'y pas toucher et appeler un adulte qui coupe le courant est une prudence de la page, sans source lue : Electrical Safety First (C) dit seulement de couper l'alimentation d'une pompe en cas de problème et de ne pas utiliser de matériel électrique dehors tant que c'est mouillé. Pour la même raison, l'enfant regarde ou aide sans toucher aux prises."
+        },
         "sources": [
-          { "label": "Ohio State University Extension, Grounding and GFCI protection (AEX-790.21, 2015)", "url": "https://ohioline.osu.edu/factsheet/aex-79021", "grade": "B" },
-          { "label": "Electrical Safety First, Staying safe in the garden", "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety", "grade": "C" }
+          {
+            "label": "Ohio State University Extension, Grounding and GFCI protection (AEX-790.21, 2015)",
+            "url": "https://ohioline.osu.edu/factsheet/aex-79021",
+            "grade": "B"
+          },
+          {
+            "label": "Electrical Safety First, Staying safe in the garden",
+            "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety",
+            "grade": "C"
+          }
         ]
       }
     },
     {
       "id": "une-coupure",
       "icon": "hourglass",
-      "title": { "fr": "Une coupure fait vite du mal" },
-      "text": { "fr": "Si le brouillard s'arrête, les racines n'ont plus d'eau autour d'elles et peuvent sécher vite. Prévois un secours de courant." },
+      "title": {
+        "fr": "Une coupure fait vite du mal"
+      },
+      "text": {
+        "fr": "Si le brouillard s'arrête, les racines n'ont plus d'eau autour d'elles et peuvent sécher vite. Prévois un secours de courant."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Gravité : élevée, bien plus qu'en flux et reflux" },
-          { "fr": "Coupure de courant ou pompe en panne" },
-          { "fr": "Buse bouchée : une partie des racines ne reçoit plus rien" },
-          { "fr": "Une durée sans danger pour un piment n'est pas connue" }
+          {
+            "fr": "Gravité : élevée, les racines sèchent vite"
+          },
+          {
+            "fr": "Coupure de courant ou pompe en panne"
+          },
+          {
+            "fr": "Buse bouchée : une partie des racines peut ne plus recevoir d'eau"
+          },
+          {
+            "fr": "Une durée sans danger pour un piment n'est pas connue"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "UF IFAS (B) : « les racines peuvent sécher vite si la brumisation échoue » ; l'IFAS conseille des solutions de courant de secours, la surveillance des intervalles et l'eau filtrée contre les buses bouchées. Greenhouse Canada (E) : un consultant en serre dit qu'un système de secours est essentiel si la pompe tombe en panne. Le même article avance que les cellules de racine ne survivraient qu'environ 30 minutes sans eau, sans citer de source : ce chiffre n'est pas repris. Aucune source lue ne chiffre le temps de panne qu'un piment supporte. Le classement « gravité élevée, bien plus qu'en flux et reflux » est un jugement de la page : l'IFAS ne dit le dessèchement rapide que pour l'aéroponie. Le bouchage d'une buse qui prive une partie des racines est une déduction de la page, sans source lue." },
+        "text": {
+          "fr": "UF IFAS (B) : « les racines peuvent sécher vite si la brumisation échoue » ; l'IFAS conseille des solutions de courant de secours, la surveillance des intervalles et l'eau filtrée contre les buses bouchées. Greenhouse Canada (E) : un consultant en serre dit qu'un système de secours est essentiel si la pompe tombe en panne. Le même article avance que les cellules de racine ne survivraient qu'environ 30 minutes sans eau, sans citer de source : ce chiffre n'est pas repris. Aucune source lue ne chiffre le temps de panne qu'un piment supporte. Le classement « gravité élevée, bien plus qu'en flux et reflux » est un jugement de la page : l'IFAS ne dit le dessèchement rapide que pour l'aéroponie. Le bouchage d'une buse qui prive une partie des racines est une déduction de la page, sans source lue."
+        },
         "sources": [
-          { "label": "University of Florida IFAS Extension, Collier County, Hydroponic Production Methods (2025)", "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/", "grade": "B" },
-          { "label": "Greenhouse Canada, Rooting for success mid-air (Hein)", "url": "https://www.greenhousecanada.com/rooting-for-success-mid-air/", "grade": "E" }
+          {
+            "label": "University of Florida IFAS Extension, Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "B"
+          },
+          {
+            "label": "Greenhouse Canada, Rooting for success mid-air (Hein)",
+            "url": "https://www.greenhousecanada.com/rooting-for-success-mid-air/",
+            "grade": "E"
+          }
         ]
       }
     },
     {
       "id": "propre-et-oxygene",
       "icon": "science",
-      "title": { "fr": "Une chambre propre" },
-      "text": { "fr": "Les racines reçoivent beaucoup d'oxygène, mais la chambre doit rester propre. Un biofilm, une couche de microbes collée aux parois, peut s'y former." },
+      "title": {
+        "fr": "Une chambre propre"
+      },
+      "text": {
+        "fr": "Les racines reçoivent beaucoup d'oxygène, mais la chambre doit rester propre. Un biofilm, une couche de microbes collée aux parois, peut s'y former."
+      },
       "details": {
-        "text": { "fr": "UF IFAS (B) : l'aéroponie est connue pour sa grande disponibilité d'oxygène aux racines et son absorption efficace des nutriments ; il faut stériliser régulièrement les chambres de racines pour éviter l'accumulation de biofilm. Greenhouse Canada (E) : un consultant avertit que, en aéroponie, négliger l'oxygène peut provoquer des maladies des racines. Aucune source lue ne donne de méthode ni de produit pour nettoyer la chambre : la page n'en donne pas. Pour les racines abîmées, voir Racines brunes." },
+        "text": {
+          "fr": "UF IFAS (B) : l'aéroponie est connue pour sa grande disponibilité d'oxygène aux racines et son absorption efficace des nutriments ; il faut stériliser régulièrement les chambres de racines pour éviter l'accumulation de biofilm. Greenhouse Canada (E) : un consultant avertit que, en aéroponie, négliger l'oxygène peut provoquer des maladies des racines. Aucune source lue ne donne de méthode ni de produit pour nettoyer la chambre : la page n'en donne pas. Pour les racines abîmées, voir Racines brunes."
+        },
         "sources": [
-          { "label": "University of Florida IFAS Extension, Collier County, Hydroponic Production Methods (2025)", "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/", "grade": "B" },
-          { "label": "Greenhouse Canada, Rooting for success mid-air (Hein)", "url": "https://www.greenhousecanada.com/rooting-for-success-mid-air/", "grade": "E" }
+          {
+            "label": "University of Florida IFAS Extension, Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "B"
+          },
+          {
+            "label": "Greenhouse Canada, Rooting for success mid-air (Hein)",
+            "url": "https://www.greenhousecanada.com/rooting-for-success-mid-air/",
+            "grade": "E"
+          }
         ]
       }
     },
     {
       "id": "pour-un-piment",
       "icon": "pepper",
-      "title": { "fr": "Ce qu'on sait du piment" },
-      "text": { "fr": "Un essai a fait raciner des boutures de piment dans une machine à brouillard. Aucune étude lue ne montre un piment adulte cultivé en aéroponie." },
+      "title": {
+        "fr": "Ce qu'on sait du piment"
+      },
+      "text": {
+        "fr": "Un petit essai a fait raciner des boutures de piment dans une machine à brouillard. Personne n'a montré un piment adulte cultivé en aéroponie."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Cinq espèces cultivées ont raciné, pas le piment sauvage eximium" },
-          { "fr": "L'espèce annuum a formé ses nœuds le plus vite, la chinense le plus lentement" },
-          { "fr": "Des boutures, pas des plants chargés de fruits" }
+          {
+            "fr": "Cinq espèces cultivées ont raciné, pas le piment sauvage eximium"
+          },
+          {
+            "fr": "L'annuum a repris sa croissance le plus vite, la chinense le plus lentement"
+          },
+          {
+            "fr": "Des boutures, pas des plants chargés de fruits"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Del Valle-Echevarria et coll. (2019, Horticulturae 5:30, A) : boutures de six espèces de Capsicum dans une machine de bouturage aérien, avec pulvérisation continue, dans une chambre à 21 °C. Toutes les espèces domestiques ont repris, pas l'espèce sauvage eximium, dont les tiges étaient fines. Le piment annuum a formé ses nœuds le plus vite (11,6 jours en moyenne) ; la chinense, contre toute attente des auteurs, le plus lentement. L'essai porte sur le bouturage, pas sur la culture d'un plant jusqu'à la récolte, et la machine, de marque commerciale, n'est pas recommandée ici. Aucune étude lue ne mesure une récolte de piment en aéroponie. Un chiffre de vendeur sur le rendement ne serait que de grade D : aucun n'est repris." },
+        "text": {
+          "fr": "Del Valle-Echevarria et coll. (2019, Horticulturae 5:30, A) : boutures de six espèces de Capsicum dans une machine de bouturage aérien, avec pulvérisation continue, dans une chambre à 21 °C. Toutes les espèces domestiques ont repris, pas l'espèce sauvage eximium, dont les tiges étaient fines. Le piment annuum a démarré sa croissance active (« node formation » dans l'étude, analogue à la germination) le plus vite (11,6 jours en moyenne) ; la chinense, contre toute attente des auteurs, le plus lentement. L'essai porte sur le bouturage, pas sur la culture d'un plant jusqu'à la récolte, et la machine, de marque commerciale, n'est pas recommandée ici. Aucune étude lue ne mesure une récolte de piment en aéroponie. Un chiffre de vendeur sur le rendement ne serait que de grade D : aucun n'est repris."
+        },
         "sources": [
-          { "label": "Del Valle-Echevarria et al. (2019), Aeroponic Cloning of Capsicum spp., Horticulturae 5(2):30", "url": "https://doi.org/10.3390/horticulturae5020030", "grade": "A" }
+          {
+            "label": "Del Valle-Echevarria et al. (2019), Aeroponic Cloning of Capsicum spp., Horticulturae 5(2):30",
+            "url": "https://doi.org/10.3390/horticulturae5020030",
+            "grade": "A"
+          }
         ]
       }
     },
     {
       "id": "pour-qui",
       "icon": "person",
-      "title": { "fr": "Pour qui ?" },
-      "text": { "fr": "C'est un montage d'expert, pour qui sait surveiller buses et courant, avec un secours. Ce n'est pas un premier système." },
+      "title": {
+        "fr": "Pour qui ?"
+      },
+      "text": {
+        "fr": "C'est un montage d'expert, pour qui sait surveiller buses et courant, avec un secours. Ce n'est pas un premier système."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Pour : tu veux comprendre ou tester, et tu surveilles le matériel" },
-          { "fr": "Pas pour : un premier système" },
-          { "fr": "Pas pour : un lieu où le courant est souvent coupé et sans secours" }
+          {
+            "fr": "Pour : tu veux comprendre ou tester, et tu surveilles le matériel"
+          },
+          {
+            "fr": "Pas pour : un premier système"
+          },
+          {
+            "fr": "Pas pour : un lieu où le courant est souvent coupé et sans secours"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Avis de la page, déduit des limites relevées (coût et suivi élevés, racines qui sèchent vite, aucune étude sur un piment adulte) et non d'une étude : aucune source ne dit pour qui l'aéroponie convient. Pour un montage plus simple, voir Les systèmes hydroponiques, DWC ou Kratky. La variante au brouillard encore plus fin, la fogponie, n'est pas traitée ici." },
+        "text": {
+          "fr": "Avis de la page, déduit des limites relevées (coût et suivi élevés, racines qui sèchent vite, aucune étude sur un piment adulte) et non d'une étude : aucune source ne dit pour qui l'aéroponie convient. Pour un montage plus simple, voir Les systèmes hydroponiques, DWC ou Kratky. La variante au brouillard encore plus fin, la fogponie, n'est pas traitée ici."
+        },
         "sources": []
       }
     }
