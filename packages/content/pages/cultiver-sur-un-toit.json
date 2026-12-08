@@ -28,13 +28,13 @@
       "id": "le-poids",
       "icon": "scales",
       "title": { "fr": "D'abord, le poids" },
-      "text": { "fr": "Un pot plein de terre mouillée est très lourd, et un toit ne porte qu'un poids limité. Demande à un adulte de poser la question au propriétaire ou au syndic." },
+      "text": { "fr": "Un pot plein de terre mouillée est très lourd, et un toit ne porte qu'un poids limité. Demande à un adulte de poser la question au propriétaire ou au syndic, qui gère l'immeuble." },
       "block": {
         "kind": "keyPoints",
         "items": [
-          { "fr": "Le propriétaire ou le syndic dit si le toit peut porter des pots, et où." },
+          { "fr": "Le propriétaire ou le syndic, qui gère l'immeuble, dit si le toit peut porter des pots." },
           { "fr": "S'il y a un doute, un ingénieur ou un expert du bâtiment peut vérifier." },
-          { "fr": "Les pots lourds se posent près des murs porteurs, si le propriétaire est d'accord." },
+          { "fr": "Le propriétaire ou un expert dit où poser les pots lourds, souvent près des murs porteurs, ceux qui tiennent le bâtiment." },
           { "fr": "Un terreau léger et un pot léger réduisent le poids." }
         ]
       },
@@ -54,16 +54,17 @@
       "block": {
         "kind": "doDont",
         "do": [
-          { "fr": "Demande à un adulte de vérifier qu'il y a un garde-corps solide." },
-          { "fr": "Pose les pots loin du bord, bien calés ou fixés." }
+          { "fr": "Demande à un adulte de vérifier qu'il y a un garde-corps (la barrière du bord) solide." },
+          { "fr": "Pose les pots loin du bord, bien calés ou fixés." },
+          { "fr": "Fais porter les pots pleins par un adulte." }
         ],
         "dont": [
-          { "fr": "Ne monte pas seul sur le toit." },
+          { "fr": "Ne pose aucun pot sur le rebord ou le muret." },
           { "fr": "Ne te penche pas, ne grimpe pas sur un rebord, même pour arroser." }
         ]
       },
       "details": {
-        "text": { "fr": "RHS : un toit-jardin demande une autorisation, surtout s'il n'y a ni mur périmétrique ni garde-corps et qu'il faut en installer un ; la hauteur minimale d'un garde-corps est de 1,10 m au Royaume-Uni (la règle varie selon le pays). Aucune source lue ne parle d'un enfant sur un toit ni de la chute d'un pot : « pas seul », « loin du bord » et « personne dessous » sont des prudences de la page, par prudence. Pour que les pots ne se renversent pas : voir l'écran sur le vent." },
+        "text": { "fr": "RHS : un toit-jardin demande une autorisation, surtout s'il n'y a ni mur périmétrique ni garde-corps et qu'il faut en installer un ; la hauteur minimale d'un garde-corps est de 1,10 m au Royaume-Uni (la règle varie selon le pays). Aucune source lue ne parle d'un enfant sur un toit ni de la chute d'un pot : « pas seul », « loin du bord », « personne dessous », « aucun pot sur le rebord » et « un adulte porte les pots pleins » sont des prudences de la page, dites par prudence (les deux derniers viennent de « Cultiver en pot extérieur »). Pour que les pots ne se renversent pas : voir l'écran sur le vent." },
         "sources": [
           { "label": "Royal Horticultural Society, Greening balconies and roof gardens", "url": "https://rhs.org.uk/garden-inspiration/garden-types/balconies-roof-gardens", "grade": "B" },
           { "label": "Royal Horticultural Society, Roof gardens and balconies", "url": "https://www.rhs.org.uk/advice/profile?PID=674", "grade": "B" }
@@ -76,7 +77,7 @@
       "title": { "fr": "Un écran percé, des pots bas" },
       "text": { "fr": "Pour freiner le vent, un écran à lattes ou en filet marche mieux qu'un mur plein, qui crée des tourbillons. Garde les pots bas, et fais fixer écrans et pots par un adulte." },
       "details": {
-        "text": { "fr": "RHS (toits et balcons) : si on peut, des écrans à lattes ou en filet filtrent et ralentissent le vent au lieu de créer de la turbulence comme les écrans pleins ; les contenants sur un toit exposé doivent avoir un centre de gravité bas pour ne pas être renversés, les longs bacs bas marchant bien ; les fixations d'un treillis ou d'un écran doivent être solides ; avec un terreau léger, le contenant peut devoir être fixé. RHS (brise-vent) : un écran doit laisser passer 50 à 60 % du vent ; un mur plein fait des remous de chaque côté. Les gestes sont dans « Protéger du vent » et l'effet du vent sur le piment dans « Vent ». Aucune source lue ne donne la vitesse de vent qu'un piment en pot supporte sur un toit." },
+        "text": { "fr": "RHS (toits et balcons) : si on peut, des écrans à lattes ou en filet filtrent et ralentissent le vent au lieu de créer de la turbulence comme les écrans pleins ; les contenants sur un toit exposé doivent avoir un centre de gravité bas pour ne pas être renversés, les longs bacs bas marchant bien ; les fixations d'un treillis ou d'un écran doivent être solides ; avec un terreau léger, le contenant peut devoir être fixé. RHS (brise-vent) : un écran doit laisser passer 50 à 60 % du vent ; un mur plein fait des remous de chaque côté. Les gestes sont dans « Protéger du vent » et l'effet du vent sur le piment dans « Vent ». Aucune source lue ne donne la vitesse de vent qu'un piment en pot supporte sur un toit. Par prudence, on ne fixe pas un écran en perçant le toit sans l'accord du propriétaire : la RHS demande d'abord si le toit est étanche." },
         "sources": [
           { "label": "Royal Horticultural Society, Roof gardens and balconies", "url": "https://www.rhs.org.uk/advice/profile?PID=674", "grade": "B" },
           { "label": "Royal Horticultural Society, Greening balconies and roof gardens", "url": "https://rhs.org.uk/garden-inspiration/garden-types/balconies-roof-gardens", "grade": "B" },
@@ -102,9 +103,9 @@
       "id": "l-eau",
       "icon": "droplet",
       "title": { "fr": "L'eau : près et facile" },
-      "text": { "fr": "Au vent et au soleil, les pots sèchent très vite. Prévois une arrivée d'eau facile, et un endroit où l'eau en trop s'écoule." },
+      "text": { "fr": "Au vent et au soleil, les pots sèchent très vite. Prévois une arrivée d'eau facile, et un endroit où l'eau en trop s'écoule sans gêner les voisins : demande à un adulte." },
       "details": {
-        "text": { "fr": "RHS : les contenants sèchent vite par temps chaud et venteux, d'où des contenants assez larges et profonds ; en été, les plantes ont souvent besoin d'eau deux fois par jour, voire plus, et des brûlures de feuilles peuvent arriver même bien arrosées ; l'eau en trop doit pouvoir s'écouler par un trou prévu, et les contenants se surélèvent pour que les racines ne baignent pas ; la RHS conseille aussi un robinet extérieur ou des récupérateurs d'eau de pluie. Ces textes parlent de plantes de toit en général : pour un piment en pot, la fréquence est dans « Combien arroser ? » et « Quand arroser ? ». Le poids de l'eau compte aussi dans la charge." },
+        "text": { "fr": "RHS : les contenants sèchent vite par temps chaud et venteux, d'où des contenants assez larges et profonds ; en été, les plantes ont souvent besoin d'eau deux fois par jour, voire plus, et des brûlures de feuilles peuvent arriver même bien arrosées ; l'eau en trop doit pouvoir s'écouler par un trou prévu, et les contenants se surélèvent pour que les racines ne baignent pas ; la RHS conseille aussi un robinet extérieur ou des récupérateurs d'eau de pluie. Ces textes parlent de plantes de toit en général : pour un piment en pot, la fréquence est dans « Combien arroser ? » et « Quand arroser ? ». Le poids de l'eau compte aussi dans la charge. La RHS veut que l'eau en trop rejoigne une évacuation ; « sans gêner les voisins » est dit par prudence (voir « Cultiver en pot extérieur »)." },
         "sources": [
           { "label": "Royal Horticultural Society, Roof gardens and balconies", "url": "https://www.rhs.org.uk/advice/profile?PID=674", "grade": "B" },
           { "label": "Royal Horticultural Society, Greening balconies and roof gardens", "url": "https://rhs.org.uk/garden-inspiration/garden-types/balconies-roof-gardens", "grade": "B" }

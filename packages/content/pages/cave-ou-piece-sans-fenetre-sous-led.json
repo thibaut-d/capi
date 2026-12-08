@@ -15,7 +15,7 @@
       "id": "la-lampe-seule",
       "icon": "sun",
       "title": { "fr": "La lampe est ton seul soleil" },
-      "text": { "fr": "Sans fenêtre, la plante n'a que la lumière de ta lampe. Une lampe de maison ne suffit pas : il faut une lampe faite pour les plantes." },
+      "text": { "fr": "Sans fenêtre, la plante n'a que la lumière de ta lampe. La plupart des lampes de maison donnent trop peu de lumière : il faut une lampe faite pour les plantes." },
       "details": {
         "text": { "fr": "Université du Maryland : la lumière artificielle peut compléter la lumière naturelle ou être la seule source ; la plupart des lampes de maison ou de bureau ne donnent pas assez d'énergie pour qu'une plante survive ou prospère longtemps. RHS : les ampoules ordinaires sont trop faibles. Ces textes parlent de plantes d'intérieur en général ; aucune source lue ne dit quelle lampe suffit pour un piment adulte, ni sa puissance. Voir « Cultiver sous LED » et « Choisir une LED horticole »." },
         "sources": [
@@ -28,9 +28,9 @@
       "id": "les-heures",
       "icon": "timer",
       "title": { "fr": "Une minuterie, et une vraie nuit" },
-      "text": { "fr": "Pour les jeunes plants, compte 12 à 16 heures de lampe par jour, puis une nuit sans lumière. Une minuterie allume et éteint la lampe aux mêmes heures." },
+      "text": { "fr": "Pour les jeunes plants, compte 12 à 16 heures de lampe par jour, avec une nuit sans lumière, par prudence. Une minuterie allume et éteint la lampe aux mêmes heures." },
       "details": {
-        "text": { "fr": "Université du Minnesota (semis) : 12 à 16 heures de lumière par jour, sans laisser les lampes allumées en continu, car beaucoup de plantes ont besoin d'obscurité chaque nuit. Iowa State : 14 heures, que la minuterie garde entre 8 et 16 heures. Une pièce sans fenêtre évite les lumières parasites, mais aucune source lue ne le dit : c'est un avantage de bon sens. Aucune source lue ne donne la durée d'éclairage d'un piment adulte : voir « Durée d'éclairage » et demande conseil à une jardinerie, en disant que c'est pour un piment." },
+        "text": { "fr": "Université du Minnesota (semis) : 12 à 16 heures de lumière par jour, sans laisser les lampes allumées en continu, car beaucoup de plantes ont besoin d'obscurité chaque nuit. Iowa State : 14 heures, que la minuterie garde entre 8 et 16 heures. Une pièce sans fenêtre évite les lumières parasites, mais aucune source lue ne le dit : c'est un avantage de bon sens. Pour le piment, on ne sait pas s'il a besoin de noir : la nuit est gardée par prudence (voir « Photopériode »). Aucune source lue ne donne la durée d'éclairage d'un piment adulte : voir « Durée d'éclairage » et demande conseil à une jardinerie, en disant que c'est pour un piment." },
         "sources": [
           { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
           { "label": "Iowa State University Extension, How to determine how much supplemental light to provide for indoor plants", "url": "https://yardandgarden.extension.iastate.edu/how-to/how-determine-how-much-supplemental-light-provide-indoor-plants", "grade": "B" }
@@ -54,7 +54,7 @@
       "id": "l-humidite",
       "icon": "droplet",
       "title": { "fr": "Une cave peut être humide" },
-      "text": { "fr": "L'eau peut suinter par le sol ou les murs d'une cave, et les pots arrosés ajoutent de l'humidité. Un thermo-hygromètre te dit ce qui se passe." },
+      "text": { "fr": "L'eau peut suinter par le sol ou les murs d'une cave, et les pots arrosés ajoutent de l'humidité. Un thermo-hygromètre, petit appareil qui mesure chaleur et humidité de l'air, te dit ce qui se passe." },
       "block": {
         "kind": "callout",
         "text": { "fr": "Un mur ou un sol qui suinte, ou des moisissures sur les murs : préviens un adulte avant d'installer quoi que ce soit." }
@@ -91,14 +91,15 @@
       "block": {
         "kind": "keyPoints",
         "items": [
-          { "fr": "Prise protégée par un différentiel, et prises et câbles loin de l'eau." },
-          { "fr": "Rien d'inflammable contre la lampe." },
+          { "fr": "Prise protégée par un différentiel, qui coupe le courant en cas de fuite, et prises et câbles loin de l'eau." },
+          { "fr": "Arrose loin des prises, et débranche avant d'arroser." },
+          { "fr": "Rien d'inflammable contre la lampe, et aucun chauffage d'appoint ni flamme sans un adulte." },
           { "fr": "Un détecteur de fumée qui marche, avant d'allumer la lampe." },
           { "fr": "Un câble qui chauffe : n'y touche plus et préviens un adulte." }
         ]
       },
       "details": {
-        "text": { "fr": "Les règles sont celles de « Sécurité électrique et eau » (Electrical Safety First, Maine, Ohio State, RHS) et d'« Armoire ou placard de culture » (U.S. Fire Administration, Service-Public pour le détecteur de fumée). EPA : l'eau peut entrer par le sol d'un sous-sol, d'où « sol mouillé : rien de branché », qui est une prudence de la page : aucune source lue ne traite d'un sol de cave mouillé avec du matériel de culture. Radon, monoxyde de carbone et chauffages d'appoint : aucune source lue, non traités ici." },
+        "text": { "fr": "Les règles sont celles de « Sécurité électrique et eau » (Electrical Safety First, Maine, Ohio State, RHS) et d'« Armoire ou placard de culture » (U.S. Fire Administration, Service-Public pour le détecteur de fumée). EPA : l'eau peut entrer par le sol d'un sous-sol, d'où « sol mouillé : rien de branché », qui est une prudence de la page : aucune source lue ne traite d'un sol de cave mouillé avec du matériel de culture. « Arrose loin des prises, débranche avant d'arroser » vient de « Ventilation et brassage » et « Sécurité électrique et eau ». « Aucun chauffage d'appoint ni flamme sans un adulte » est une prudence de la page, alignée sur « Serre non chauffée » : par prudence. Radon et monoxyde de carbone : aucune source lue, non traités ici." },
         "sources": [
           { "label": "Electrical Safety First, Staying safe in the garden", "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety", "grade": "C" },
           { "label": "Ohio State University Extension, Grounding and GFCI protection (AEX-790.21, 2015)", "url": "https://ohioline.osu.edu/factsheet/aex-79021", "grade": "B" },
