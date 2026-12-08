@@ -1,0 +1,292 @@
+{
+  "id": "quand-ne-pas-reamender",
+  "domain": "13-living-soil-et-no-till",
+  "title": {
+    "fr": "Quand ne pas réamender ?"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras dans quels cas ajouter un amendement ne sert à rien ou fait du tort."
+  },
+  "brief": {
+    "fr": "Page du chapitre Sol vivant et pleine terre, niveau 2. Liste de cas à vérifier avant d’amender. Appuis B : test de terre (Oregon, Minnesota), phosphore et sels en trop (Penn State, Cornell, Minnesota), azote tardif (Oregon), symptômes de feuilles aux autres causes (Cornell, Maryland), terre d’un plant malade (LSU). Vendeurs (D) en désaccord : amender par réflexe (BuildASoil) contre remplacer ce que la plante a pris (Ecothrive). La liste finale est une synthèse de la page, dite « par prudence »."
+  },
+  "body": [],
+  "related": [
+    "reamender-un-living-soil",
+    "top-dressing",
+    "amendement-equilibre",
+    "exces-d-engrais",
+    "accumulation-de-sels",
+    "croute-dure-ou-blanche-sur-le-terreau",
+    "feuilles-jaunes",
+    "carence-ou-exces-d-engrais",
+    "carence-ou-exces-d-eau",
+    "corriger-une-carence-verifier-avant-d-agir",
+    "fertilite-du-sol",
+    "reutiliser-le-terreau",
+    "azote",
+    "phosphore",
+    "potassium"
+  ],
+  "tags": [
+    "sol vivant",
+    "réamendement",
+    "excès",
+    "test de terre",
+    "prudence"
+  ],
+  "screens": [
+    {
+      "id": "s-reflexe",
+      "icon": "eye",
+      "title": {
+        "fr": "Réamender par réflexe ?"
+      },
+      "text": {
+        "fr": "Un vendeur de sol écrit que beaucoup de cultivateurs veulent toujours ajouter quelque chose, par habitude. Il juge cela souvent inutile dans une terre bien préparée."
+      },
+      "details": {
+        "text": {
+          "fr": "BuildASoil (D, 2014) : le désir d’ajouter sans cesse vient d’années d’engrais en bouteille ; si le sol est bien mélangé, cela peut être inutile. Ecothrive (D) : trop d’apports déséquilibrent la terre et demandent un test, mais « quelques grammes en plus » ne font pas ou défont une culture. KIS Organics (D) : un test après environ 5 cycles. Mejia Guerra (A, melon, tomate, laitue) : les réserves d’un mélange baissent sur plusieurs cycles, donc l’apport n’est pas toujours inutile. Pas de règle : ce sont des avis de vendeurs, pas des mesures sur un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "BuildASoil, What should I top dress my organic grow with? (vendeur, 2014)",
+            "url": "https://buildasoil.com/blogs/news/12456789-what-should-i-top-dress-my-organic-grow-with",
+            "grade": "D"
+          },
+          {
+            "label": "Ecothrive, Top dressing: how to feed your living soil (vendeur, 2026)",
+            "url": "https://ecothrive.co.uk/blogs/living-soil-academy/top-dressing-how-to-feed-your-living-soil",
+            "grade": "D"
+          },
+          {
+            "label": "Ecothrive, Introduction to top dressing in living soil (vendeur, 2024)",
+            "url": "https://ecothrive.co.uk/blogs/news/introduction-to-top-dressing-in-living-soil",
+            "grade": "D"
+          },
+          {
+            "label": "KIS Organics, How to re-amend and reuse your soil (vendeur, 2018)",
+            "url": "https://www.kisorganics.com/blogs/news/how-to-re-amend-your-soil",
+            "grade": "D"
+          },
+          {
+            "label": "Mejia Guerra, Salas Sanjuán et López 2018, Food Science & Nutrition 6(8):2066-2078",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261231/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-test",
+      "icon": "flask",
+      "title": {
+        "fr": "Un test montre déjà assez"
+      },
+      "text": {
+        "fr": "Quand un test montre assez de phosphore ou de potassium, les fiches de jardin n’en ajoutent pas. Du compost en trop fait monter le phosphore et les sels."
+      },
+      "details": {
+        "text": {
+          "fr": "Oregon State (B) : pas de farine d’os ni de phosphate naturel si le test de phosphore est élevé, et pas de cendre de bois si le potassium est déjà assez haut. Minnesota (B) : après trop de compost, arrêter d’en ajouter, retester chaque année, et se méfier surtout du fumier composté. Penn State (B) : le phosphore est souvent apporté en trop. Cornell CALS (B) : un paillis de compost a laissé trop de phosphore. Ces tests décrivent des sols de jardin. Pour un pot, voir « Fertilité du sol »."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, Fertilizing your garden (EC 1503)",
+            "url": "https://extension.oregonstate.edu/pub/ec-1503",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Too much compost and manure",
+            "url": "https://extension.umn.edu/agriculture/specialty-crops/too-much-compost-and-manure",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Less is more: how to apply compost in your vegetable garden",
+            "url": "https://extension.psu.edu/less-is-more-how-to-apply-compost-in-your-vegetable-garden",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell CALS, Optimizing tillage and cover crops for organic vegetable farms",
+            "url": "https://cals.cornell.edu/agricultural-experiment-station/research-impacts/optimizing-tillage-and-cover-crops-organic-vegetable-farms",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-signes",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Des signes de trop-plein"
+      },
+      "text": {
+        "fr": "Une croûte blanche, des bords de feuilles bruns ou un plant tout en feuilles peuvent venir d’un trop-plein. Regarde d’abord l’eau et les racines."
+      },
+      "details": {
+        "text": {
+          "fr": "Maryland et Colorado State (B) : un excès d’engrais laisse une croûte blanche de sels, brunit les bouts et les bords des feuilles, ralentit la croissance et abîme les racines. Minnesota (B, piments) : trop d’azote donne des plants touffus, tout en feuilles, lents à fructifier. Ces signes ont d’autres causes, comme l’eau ou les racines : voir « Excès d’engrais ». Les sources ne disent pas si une feuille très sombre est un signe d’excès : la page ne l’affirme pas."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Fertilizer toxicity or high soluble salts in indoor plants",
+            "url": "https://extension.umd.edu/resource/fertilizer-toxicity-or-high-soluble-salts-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University, PlantTalk 1338, Whitish crust on potting mixes",
+            "url": "https://planttalk.colostate.edu/topics/houseplants/1338-whitish-crust-potting-mixes/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-tard",
+      "icon": "clock",
+      "title": {
+        "fr": "Tard dans la saison"
+      },
+      "text": {
+        "fr": "Quand le plant ralentit ou que la terre est froide, il prend peu. Ce qu’on ajoute alors peut rester dans la terre."
+      },
+      "details": {
+        "text": {
+          "fr": "Oregon State (B) : un azote apporté tard dans la saison est mal utilisé par la plupart des plantes, et l’excès reste sans doute dans le sol. Mikkelsen (C, diapositives) : la libération de l’azote des matières organiques ralentit sous 10 °C (50 °F). Vermont (B) : un coup d’azote en cours de culture pousse le feuillage plutôt que les fruits. Ce sont des fiches de jardin, pas de pot."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, Fertilizing your garden (EC 1503)",
+            "url": "https://extension.oregonstate.edu/pub/ec-1503",
+            "grade": "B"
+          },
+          {
+            "label": "Mikkelsen (IPNI), What is the nitrogen contribution from added organic materials? (présentation, conférence FREP de Californie, 2017)",
+            "url": "https://www.cdfa.ca.gov/IS/ffldrs/frep/pdfs/2017FREPPresentations/12MikkelsenNContributionfromOrganicMaterials.pdf",
+            "grade": "C"
+          },
+          {
+            "label": "University of Vermont Extension, Give your vegetables a mid-season boost (2021)",
+            "url": "https://www.uvm.edu/extension/news/give-your-vegetables-mid-season-boost",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-autre",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Le problème vient d’ailleurs"
+      },
+      "text": {
+        "fr": "Des feuilles jaunes ou pâles peuvent venir de l’eau ou des racines, pas d’un manque. Ajouter un amendement n’y change alors rien."
+      },
+      "details": {
+        "text": {
+          "fr": "Maryland (B) : trop d’eau prive les racines d’oxygène, et le signe principal est le jaunissement ou le flétrissement des feuilles du bas. Cornell (B) : de nombreuses choses affectent les feuilles, dont des causes sans lien avec la fertilité ; un test de terre vérifie. Voir « Feuilles jaunes » et « Corriger une carence : vérifier avant d’agir »."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Overwatered indoor plants",
+            "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-malade",
+      "icon": "plant",
+      "title": {
+        "fr": "Après une maladie, terre neuve"
+      },
+      "text": {
+        "fr": "Si le plant était malade ou la terre pleine de petites bêtes, ne réamende pas. Prends de la terre neuve."
+      },
+      "details": {
+        "text": {
+          "fr": "LSU (B) : si les plants sont morts d’une maladie bactérienne, fongique ou virale, ne réutilise surtout pas la terre ; des plants sains permettent en général de la réutiliser. KIS Organics (D) : le risque de maladie est plus grand quand on réutilise la terre. Un adulte confirme la maladie avant de jeter le plant ; en cas de doute, demande un avis à un laboratoire ou au service de conseil agricole. Un plant malade confirmé va dans un sac fermé, puis à la poubelle, jamais au compost (UMD FS-1077, B). La conclusion « terre neuve » est une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "LSU AgCenter, Can you reuse your potting soil?",
+            "url": "https://www.lsuagcenter.com/articles/page1671725785873",
+            "grade": "B"
+          },
+          {
+            "label": "KIS Organics, How to re-amend and reuse your soil (vendeur, 2018)",
+            "url": "https://www.kisorganics.com/blogs/news/how-to-re-amend-your-soil",
+            "grade": "D"
+          },
+          {
+            "label": "University of Maryland Extension, FS-1077, Food safety in your school gardens, classrooms and greenhouses",
+            "url": "https://extension.umd.edu/resource/food-safety-your-school-gardens-classrooms-and-greenhouses-fs-1077",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-liste",
+      "icon": "check",
+      "title": {
+        "fr": "À vérifier avant d’amender"
+      },
+      "text": {
+        "fr": "Il faut répondre oui à chaque question. Sinon, n’ajoute rien et cherche d’abord la cause."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Le plant était-il sain ?"
+          },
+          {
+            "fr": "Un test ou l’état du plant montre-t-il un vrai manque ?"
+          },
+          {
+            "fr": "La terre est-elle sans croûte blanche ni signe de trop-plein ?"
+          },
+          {
+            "fr": "L’eau et les racines vont-elles bien ?"
+          },
+          {
+            "fr": "Reste-t-il du temps de culture avant le froid ?"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cette liste est une synthèse de la page, par prudence : chaque question reprend un écran qui précède, avec sa source. Elle n’a pas été testée sur des piments en pot."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, Fertilizing your garden (EC 1503)",
+            "url": "https://extension.oregonstate.edu/pub/ec-1503",
+            "grade": "B"
+          },
+          {
+            "label": "LSU AgCenter, Can you reuse your potting soil?",
+            "url": "https://www.lsuagcenter.com/articles/page1671725785873",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "id": "reamender-un-living-soil",
+  "domain": "13-living-soil-et-no-till",
+  "title": {
+    "fr": "Réamender un sol vivant"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que font des cultivateurs entre deux cultures, et ce qui est mesuré."
+  },
+  "brief": {
+    "fr": "Page du chapitre Sol vivant et pleine terre, niveau 2. Pratique de cultivateurs, aucune étude sur piment en pot. Appuis A : Mejia Guerra 2018 (réserves du mélange en baisse sur quatre cultures, melon tomate laitue), Li 2025 (piment sur terre de monoculture), Zhang 2024 (champ). Durées de repos en désaccord (24-36 h, 14 jours, 1-4 semaines, tous D). Aucune dose. Plant malade : terre neuve. Sécurité : gants, mains lavées, poussière."
+  },
+  "body": [],
+  "related": [
+    "top-dressing",
+    "amendement-equilibre",
+    "quand-ne-pas-reamender",
+    "passer-du-terreau-au-sol-vivant",
+    "reutiliser-le-terreau",
+    "demarrer-un-living-soil",
+    "compost",
+    "fertilite-du-sol",
+    "cultiver-un-piment-plusieurs-annees",
+    "hiverner-un-piment",
+    "sol-vivant-en-petit-pot-possible",
+    "utiliser-des-gants",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
+  ],
+  "tags": [
+    "sol vivant",
+    "réamendement",
+    "entre deux cultures",
+    "réutiliser la terre",
+    "compost"
+  ],
+  "screens": [
+    {
+      "id": "s-pourquoi",
+      "icon": "recycle",
+      "title": {
+        "fr": "Pourquoi réamender ?"
+      },
+      "text": {
+        "fr": "Réamender, c’est redonner des matières nourrissantes à la terre entre deux cultures. Dans un essai sur quatre cultures de suite en bac, les réserves du mélange ont baissé."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Mesuré (melon, tomate, laitue) : les réserves baissent"
+          },
+          {
+            "fr": "Pratique de cultivateurs : réamender entre deux cultures"
+          },
+          {
+            "fr": "Mesuré sur un piment en pot : rien"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Mejia Guerra (A) : mélanges de lombricompost et de fibre de coco cultivés pendant quatre cycles sous serre, avec racines laissées en place et thé de lombricompost ; les cations et anions du mélange sont tombés sous les valeurs idéales, et le mélange 40/60 restait adéquat plus de quatre cycles à condition d’ajouter des suppléments organiques. Cultures : melon, tomate, laitue. Ecothrive et KIS Organics (D) : la plante retire des nutriments, et en pot la terre s’épuise plus vite qu’en bac surélevé. Aucune mesure sur un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Mejia Guerra, Salas Sanjuán et López 2018, Food Science & Nutrition 6(8):2066-2078",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261231/",
+            "grade": "A"
+          },
+          {
+            "label": "Ecothrive, Reusing living soil: how to re-amend for the next cycle (vendeur, 2026)",
+            "url": "https://ecothrive.co.uk/blogs/living-soil-academy/reusing-living-soil-how-to-re-amend-for-the-next-cycle",
+            "grade": "D"
+          },
+          {
+            "label": "KIS Organics, FAQ (vendeur)",
+            "url": "https://www.kisorganics.com/pages/faq",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-jardin",
+      "icon": "leaf",
+      "title": {
+        "fr": "Du compost chaque année au jardin"
+      },
+      "text": {
+        "fr": "Les fiches de jardin conseillent d’ajouter du compost mûr chaque année, car la matière organique s’use. Elles ne sont pas d’accord sur la quantité, et aucune ne parle d’un pot."
+      },
+      "details": {
+        "text": {
+          "fr": "Maryland (B) : la matière organique est continuellement consommée, à remplacer chaque année dans les plates-bandes ; environ 2,5 cm (1 pouce) de compost par an aident à garder le jardin productif. Oregon State (B) : la matière organique « s’use », il faut en ajouter régulièrement. Penn State (B) : sans analyse de compost, au plus environ 6 mm (¼ pouce) et seulement tous les quelques ans, pour un potager."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Organic matter and soil amendments",
+            "url": "https://extension.umd.edu/resource/organic-matter-and-soil-amendments",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Fertilizing your garden (EC 1503)",
+            "url": "https://extension.oregonstate.edu/pub/ec-1503",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Less is more: how to apply compost in your vegetable garden",
+            "url": "https://extension.psu.edu/less-is-more-how-to-apply-compost-in-your-vegetable-garden",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-etendue",
+      "icon": "pot",
+      "title": {
+        "fr": "Dessus ou pot entier ?"
+      },
+      "text": {
+        "fr": "Des cultivateurs refont tout le contenu d’un petit pot, mais seulement le dessus d’un grand bac. Un fabricant de bacs vide et remélange un cycle sur deux."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Petit pot : tout le contenu"
+          },
+          {
+            "fr": "Grand bac : le dessus, les 15 à 25 cm du haut"
+          },
+          {
+            "fr": "Un autre : remplacer 10 à 30 % du terreau"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Ecothrive (D) : petit pot, tout le volume ; grand bac, les 15 à 25 cm du haut ; les petits pots ont des racines denses qu’il faut sortir et casser pour mélanger. BuildASoil (D) : pour un bac de 38 L, vider sur une bâche, remélanger et ajouter un peu de terre fraîche « un cycle sur deux ». KIS Organics (D) : en bac surélevé, secouer les racines puis ajouter les amendements. Jardinier paresseux (C), pour des bacs de vivaces et de légumes : remplacer 10 à 30 % du vieux terreau. LSU (B), terreau de pot réutilisé : une part de terreau neuf pour trois d’ancien. Le seuil entre « petit » et « grand » n’est mesuré nulle part."
+        },
+        "sources": [
+          {
+            "label": "Ecothrive, Reusing living soil: how to re-amend for the next cycle (vendeur, 2026)",
+            "url": "https://ecothrive.co.uk/blogs/living-soil-academy/reusing-living-soil-how-to-re-amend-for-the-next-cycle",
+            "grade": "D"
+          },
+          {
+            "label": "BuildASoil, Earthbox setup guide (vendeur)",
+            "url": "https://buildasoil.com/pages/earthbox-setup-guide",
+            "grade": "D"
+          },
+          {
+            "label": "KIS Organics, How to re-amend and reuse your soil (vendeur, 2018)",
+            "url": "https://www.kisorganics.com/blogs/news/how-to-re-amend-your-soil",
+            "grade": "D"
+          },
+          {
+            "label": "Jardinier paresseux, Redonnez vie au terreau de vos bacs et contenants (2025)",
+            "url": "https://jardinierparesseux.com/redonnez-vie-au-terreau-de-vos-bacs-et-contenants/",
+            "grade": "C"
+          },
+          {
+            "label": "LSU AgCenter, Can you reuse your potting soil?",
+            "url": "https://www.lsuagcenter.com/articles/page1671725785873",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-etapes",
+      "icon": "check",
+      "title": {
+        "fr": "Les étapes des cultivateurs"
+      },
+      "text": {
+        "fr": "Voici l’ordre que suivent des cultivateurs entre deux cultures. Un adulte fait ces gestes, avec des gants."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Le plant était-il sain ? Sinon, prends de la terre neuve"
+          },
+          {
+            "fr": "Regarde la terre : odeur, croûte, racines"
+          },
+          {
+            "fr": "Ajoute du compost mûr ou l’amendement de la notice"
+          },
+          {
+            "fr": "Mélange doucement et mouille"
+          },
+          {
+            "fr": "Laisse reposer, puis replante"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "KIS Organics (D) : récolter, ajouter un peu d’amendement et de compost, puis recommencer 24 à 36 heures plus tard. Ecothrive (D) : ajouter les amendements, puis arroser d’un extrait microbien ; une hausse de température est normale. Couple of Plants (D) : laisser les racines en place. LSU (B) : si les plants sont morts d’une maladie, ne pas réutiliser la terre ; s’ils étaient sains, la réutilisation est en général correcte. UMD FS-1077 (B) : ne pas mettre de matière malade au compost. La page place « plant sain ? » en premier et « regarde la terre » par prudence. En cas de doute sur une maladie, demande un avis à un laboratoire ou au service de conseil agricole, et ne jette pas le plant avant confirmation. Un plant malade confirmé va dans un sac fermé, puis à la poubelle, jamais au compost."
+        },
+        "sources": [
+          {
+            "label": "KIS Organics, How to re-amend and reuse your soil (vendeur, 2018)",
+            "url": "https://www.kisorganics.com/blogs/news/how-to-re-amend-your-soil",
+            "grade": "D"
+          },
+          {
+            "label": "Ecothrive, Reusing living soil: how to re-amend for the next cycle (vendeur, 2026)",
+            "url": "https://ecothrive.co.uk/blogs/living-soil-academy/reusing-living-soil-how-to-re-amend-for-the-next-cycle",
+            "grade": "D"
+          },
+          {
+            "label": "Couple of Plants, Living Soil richtig anwenden (fabricant)",
+            "url": "https://www.couple-of-plants.de/post/living-soil-anleitung",
+            "grade": "D"
+          },
+          {
+            "label": "LSU AgCenter, Can you reuse your potting soil?",
+            "url": "https://www.lsuagcenter.com/articles/page1671725785873",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, FS-1077, Food safety in your school gardens, classrooms and greenhouses",
+            "url": "https://extension.umd.edu/resource/food-safety-your-school-gardens-classrooms-and-greenhouses-fs-1077",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-repos",
+      "icon": "timer",
+      "title": {
+        "fr": "Combien de temps reposer ?"
+      },
+      "text": {
+        "fr": "Les cultivateurs ne sont pas d’accord. Certains replantent le lendemain, d’autres attendent de une à quatre semaines."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "24 à 36 heures : un vendeur de sol, en bac surélevé"
+          },
+          {
+            "fr": "Jusqu’à 14 jours : le même, en pot"
+          },
+          {
+            "fr": "1 à 4 semaines : un fabricant de sol"
+          },
+          {
+            "fr": "Aucune durée mesurée sur piment"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "KIS Organics (D) : replanter 24 à 36 heures après dans un bac surélevé ; en pot, la terre peut chauffer puis refroidir et attendre jusqu’à 14 jours, certains gardant une seconde terre au repos. Couple of Plants (D) : au moins 1 semaine, mieux 2 à 4 ; une recharge rapide d’environ 1 semaine est « acceptable » ; une odeur de terre fraîche veut dire prêt, une odeur de pourri veut dire plus de temps. Ecothrive (D) : une hausse de température est normale, beaucoup laissent stabiliser. Aucune durée n’est mesurée. Par prudence, une terre qui chauffe encore ou sent mauvais attend (voir « Démarrer un sol vivant »)."
+        },
+        "sources": [
+          {
+            "label": "KIS Organics, How to re-amend and reuse your soil (vendeur, 2018)",
+            "url": "https://www.kisorganics.com/blogs/news/how-to-re-amend-your-soil",
+            "grade": "D"
+          },
+          {
+            "label": "KIS Organics, FAQ (vendeur)",
+            "url": "https://www.kisorganics.com/pages/faq",
+            "grade": "D"
+          },
+          {
+            "label": "Couple of Plants, Living Soil richtig anwenden (fabricant)",
+            "url": "https://www.couple-of-plants.de/post/living-soil-anleitung",
+            "grade": "D"
+          },
+          {
+            "label": "Ecothrive, Reusing living soil: how to re-amend for the next cycle (vendeur, 2026)",
+            "url": "https://ecothrive.co.uk/blogs/living-soil-academy/reusing-living-soil-how-to-re-amend-for-the-next-cycle",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-juger",
+      "icon": "search",
+      "title": {
+        "fr": "Comment savoir quoi ajouter ?"
+      },
+      "text": {
+        "fr": "Un test de terre dit ce qui a baissé. Sans test, un fabricant juge d’après l’état du plant en fin de culture, sans mesure."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Aucune dose ici : un adulte suit la notice du produit."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Oregon State (B) : ses conseils d’engrais se fondent sur un test de terre. Minnesota (B) : tester la terre avant de corriger un apport de compost. KIS Organics (D) : il recommande un test après environ 5 cycles. Ecothrive (D) : sans test, un plant qui pâlit tôt en fin de culture appelle plus d’amendement, un plant resté très vert en demande moins ; ce n’est pas mesuré. Les fabricants donnent des doses pour leurs produits : aucune n’est reprise ici. Pour prélever un échantillon, voir « Fertilité du sol »."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, Fertilizing your garden (EC 1503)",
+            "url": "https://extension.oregonstate.edu/pub/ec-1503",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Too much compost and manure",
+            "url": "https://extension.umn.edu/agriculture/specialty-crops/too-much-compost-and-manure",
+            "grade": "B"
+          },
+          {
+            "label": "KIS Organics, How to re-amend and reuse your soil (vendeur, 2018)",
+            "url": "https://www.kisorganics.com/blogs/news/how-to-re-amend-your-soil",
+            "grade": "D"
+          },
+          {
+            "label": "Ecothrive, Reusing living soil: how to re-amend for the next cycle (vendeur, 2026)",
+            "url": "https://ecothrive.co.uk/blogs/living-soil-academy/reusing-living-soil-how-to-re-amend-for-the-next-cycle",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-meme-piment",
+      "icon": "pepper",
+      "title": {
+        "fr": "Toujours du piment ici ?"
+      },
+      "text": {
+        "fr": "Avec une terre qui avait porté du piment vert six ans de suite, la récolte en pot a baissé de 42 %. Les auteurs proposent de changer de plante ou d’ajouter des amendements."
+      },
+      "details": {
+        "text": {
+          "fr": "Li et coll. (A) : des pots remplis de terres ayant porté du piment vert 0, 1, 2 et 6 ans de suite ; à 6 ans, photosynthèse −32 %, chlorophylle −12 %, hauteur −24 % et rendement −42 %. Ils relient la baisse à une substance libérée par les racines, qui s’accumule avec les années. Zhang et coll. (A) : au champ en Chine du sud-ouest, de 2020 à 2023, un engrais vert en rotation, du biochar, ou les deux ont fait mieux que la culture continue. Terres et climats très différents d’un bac : ce n’est pas une promesse de récolte."
+        },
+        "sources": [
+          {
+            "label": "Li et coll. 2025, Agronomy 15(8):2010 (résumé lu via Crossref)",
+            "url": "https://doi.org/10.3390/agronomy15082010",
+            "grade": "A"
+          },
+          {
+            "label": "Zhang et coll. 2024, Plants 13(23):3387 (résumé lu via Crossref)",
+            "url": "https://doi.org/10.3390/plants13233387",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-securite",
+      "icon": "glove",
+      "title": {
+        "fr": "Gants, poussière, mains lavées"
+      },
+      "text": {
+        "fr": "Un adulte met des gants pour remuer la terre et le compost, la mouille contre la poussière, et se lave les mains. Pas de fumier frais."
+      },
+      "details": {
+        "text": {
+          "fr": "UMD FS-1077 (B) : gants pour le compost, lavage des mains au savon, terreau mouillé ou masque contre la poussière, pas de fumier. Rangé hors de portée des enfants, par prudence. Si de la poussière touche l’œil : rince tout de suite à l’eau, et appelle un adulte en même temps. Ne frotte pas ton œil (voir « Que faire en cas de contact avec les yeux ? »)."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, FS-1077, Food safety in your school gardens, classrooms and greenhouses",
+            "url": "https://extension.umd.edu/resource/food-safety-your-school-gardens-classrooms-and-greenhouses-fs-1077",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

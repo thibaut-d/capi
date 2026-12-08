@@ -1,0 +1,454 @@
+{
+  "id": "top-dressing",
+  "domain": "13-living-soil-et-no-till",
+  "title": {
+    "fr": "Top-dressing"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qu’est un top-dressing, comment des cultivateurs le font, et ce qui n’est pas mesuré."
+  },
+  "brief": {
+    "fr": "Page du chapitre Sol vivant et pleine terre, niveau 2. Pratique d’amateurs peu étudiée sur piment en pot : les gestes viennent de cultivateurs et de vendeurs (D), jamais seuls. Appuis B : fiches d’extension sur l’azote des engrais organiques (UGA, UNH, Maryland), moment d’un apport sur piment au jardin (Cornell, Vermont, Oregon, trois moments différents), couche mince de compost (Penn State), phosphore en trop (Cornell). Aucune dose d’amendement visible. Sécurité : gants, mains lavées, poussière, pas de fumier frais."
+  },
+  "body": [],
+  "related": [
+    "amendement-equilibre",
+    "reamender-un-living-soil",
+    "quand-ne-pas-reamender",
+    "compost",
+    "vermicompost",
+    "pourquoi-pailler",
+    "choisir-son-paillage",
+    "arroser-un-living-soil",
+    "nourrir-le-sol-plutot-que-la-plante",
+    "utiliser-des-gants",
+    "produits-de-culture-et-securite",
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "exces-d-engrais"
+  ],
+  "tags": [
+    "sol vivant",
+    "living soil",
+    "top-dressing",
+    "amendement",
+    "surface",
+    "compost"
+  ],
+  "screens": [
+    {
+      "id": "s-definition",
+      "icon": "plant",
+      "title": {
+        "fr": "C’est quoi un top-dressing ?"
+      },
+      "text": {
+        "fr": "Le top-dressing, c’est poser un amendement sur la terre sans la remuer. Un amendement est une matière qu’on ajoute pour nourrir la terre, comme le compost."
+      },
+      "details": {
+        "text": {
+          "fr": "Ecothrive (D) : apporter en surface des amendements secs, comme des poudres de roche ou des matières végétales, pour remplacer ce que la plante a pris. La terre vivante les transforme peu à peu. UMD (B) : un compost peut servir de top-dressing ou de paillis pendant la culture. UGA (B) : les nutriments d’un engrais organique sont sous forme organique et doivent être transformés par les micro-organismes du sol. Aucune de ces sources ne décrit un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Ecothrive, Top dressing: how to feed your living soil (vendeur, 2026)",
+            "url": "https://ecothrive.co.uk/blogs/living-soil-academy/top-dressing-how-to-feed-your-living-soil",
+            "grade": "D"
+          },
+          {
+            "label": "University of Maryland Extension, Organic matter and soil amendments",
+            "url": "https://extension.umd.edu/resource/organic-matter-and-soil-amendments",
+            "grade": "B"
+          },
+          {
+            "label": "University of Georgia, Organic Fertilizers Nitrogen Availability Calculator (page d’introduction)",
+            "url": "https://aesl.ces.uga.edu/Calculators/Nitrogen",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-lent",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Un effet lent"
+      },
+      "text": {
+        "fr": "Les petits êtres de la terre doivent d’abord transformer l’amendement. Un sol froid ou trop sec ralentit ce travail."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Compost de plantes : une petite part de l’azote la première année"
+          },
+          {
+            "fr": "Matières plus rapides : quelques jours, selon un vendeur"
+          },
+          {
+            "fr": "Mesuré sur un piment en pot : rien"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UGA et UNH (B) : un engrais organique doit être transformé par les microbes avant d’être pris par la plante. UNH note que la vitesse de libération d’un engrais organique solide dépend de l’humidité et de la température, et que les microbes mettent du temps à s’installer dans un mélange sans terre. UMD (B) : un compost de plantes, environ 1,0 – 0,5 – 1,0, ne libère que 5 à 10 % de son azote l’année de l’apport. Mikkelsen (C, diapositives) : la libération ralentit sous 10 °C (50 °F) et double environ par 8 °C (15 °F) de plus, et un sol trop sec ou trop mouillé la freine. Ecothrive (D) : quelques jours pour des farines d’insectes ou de sang, environ une semaine pour le frass et la farine d’os, deux à trois semaines pour la luzerne, les algues ou le neem. Ces durées de vendeur ne sont pas mesurées sur piment. Ces mesures décrivent des sols de champ, pas un pot de piment."
+        },
+        "sources": [
+          {
+            "label": "University of Georgia, Organic Fertilizers Nitrogen Availability Calculator (page d’introduction)",
+            "url": "https://aesl.ces.uga.edu/Calculators/Nitrogen",
+            "grade": "B"
+          },
+          {
+            "label": "UNH Extension, Using fertilizers and potting soil to grow plants",
+            "url": "https://extension.unh.edu/resource/using-fertilizers-potting-soil-grow-plants",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Organic matter and soil amendments",
+            "url": "https://extension.umd.edu/resource/organic-matter-and-soil-amendments",
+            "grade": "B"
+          },
+          {
+            "label": "Mikkelsen (IPNI), What is the nitrogen contribution from added organic materials? (présentation, conférence FREP de Californie, 2017)",
+            "url": "https://www.cdfa.ca.gov/IS/ffldrs/frep/pdfs/2017FREPPresentations/12MikkelsenNContributionfromOrganicMaterials.pdf",
+            "grade": "C"
+          },
+          {
+            "label": "Ecothrive, Top dressing: how to feed your living soil (vendeur, 2026)",
+            "url": "https://ecothrive.co.uk/blogs/living-soil-academy/top-dressing-how-to-feed-your-living-soil",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-geste",
+      "icon": "glove",
+      "title": {
+        "fr": "Le geste, pas à pas"
+      },
+      "text": {
+        "fr": "Voici l’ordre que décrivent des cultivateurs et des fiches de jardin. Un adulte fait le geste, avec des gants."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Un adulte met des gants"
+          },
+          {
+            "fr": "Écarte le paillis"
+          },
+          {
+            "fr": "Dépose une couche mince, loin de la tige"
+          },
+          {
+            "fr": "Remets le paillis"
+          },
+          {
+            "fr": "Arrose doucement"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UVM (B), pour des légumes au jardin : écarter le paillis, ne pas mettre l’apport contre la plante, griffer légèrement, et placer le compost avant une pluie. Ecothrive (D) : soulever le paillis, ou épandre dessus et secouer ; gratter les 2 à 4 premiers cm convient plutôt aux grands pots, car remuer un petit contenant peut gêner les racines de surface ; garder la surface humide pour que la décomposition se fasse. BuildASoil (D) remet le paillis par-dessus. Penn State (B) : une couche mince, sur des piments doux en jardin. « Couche mince » et « arrose doucement » sont des prudences de la page, pas des mesures. Gants : UMD (B) conseille des gants pour manipuler du compost et de laver les mains ensuite."
+        },
+        "sources": [
+          {
+            "label": "University of Vermont Extension, Give your vegetables a mid-season boost (2021)",
+            "url": "https://www.uvm.edu/extension/news/give-your-vegetables-mid-season-boost",
+            "grade": "B"
+          },
+          {
+            "label": "Ecothrive, Introduction to top dressing in living soil (vendeur, 2024)",
+            "url": "https://ecothrive.co.uk/blogs/news/introduction-to-top-dressing-in-living-soil",
+            "grade": "D"
+          },
+          {
+            "label": "Ecothrive, Top dressing: how to feed your living soil (vendeur, 2026)",
+            "url": "https://ecothrive.co.uk/blogs/living-soil-academy/top-dressing-how-to-feed-your-living-soil",
+            "grade": "D"
+          },
+          {
+            "label": "BuildASoil, What should I top dress my organic grow with? (vendeur, 2014)",
+            "url": "https://buildasoil.com/blogs/news/12456789-what-should-i-top-dress-my-organic-grow-with",
+            "grade": "D"
+          },
+          {
+            "label": "Penn State Extension, Less is more: how to apply compost in your vegetable garden",
+            "url": "https://extension.psu.edu/less-is-more-how-to-apply-compost-in-your-vegetable-garden",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, FS-1077, Food safety in your school gardens, classrooms and greenhouses",
+            "url": "https://extension.umd.edu/resource/food-safety-your-school-gardens-classrooms-and-greenhouses-fs-1077",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-quoi",
+      "icon": "basket",
+      "title": {
+        "fr": "Avec quoi ?"
+      },
+      "text": {
+        "fr": "Des cultivateurs utilisent du compost mûr, du lombricompost ou des farines de plantes. Un compost pas fini ou un fumier frais ne vont pas en surface."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Compost mûr, qui sent la terre"
+          },
+          {
+            "fr": "Lombricompost"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Fumier frais"
+          },
+          {
+            "fr": "Compost chaud ou qui sent l’ammoniac"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Ecothrive (D) cite le lombricompost, la luzerne et le frass d’insectes ; UNH (B) range dans les engrais organiques solides la farine d’os, la farine de coton et les fumiers. Oregon State (B) : le fumier frais peut abîmer les plantes et contenir trop de sels, des graines de mauvaises herbes ou des germes dangereux. Minnesota (B) : pas de fumier frais pour les piments ; un compost de fumier a plus de sels et de phosphore qu’un compost de plantes ; un compost encore chaud, au-dessus d’environ 38 °C (100 °F), n’est sans doute pas fini. Pour reconnaître un compost mûr, voir « Démarrer un sol vivant »."
+        },
+        "sources": [
+          {
+            "label": "Ecothrive, Introduction to top dressing in living soil (vendeur, 2024)",
+            "url": "https://ecothrive.co.uk/blogs/news/introduction-to-top-dressing-in-living-soil",
+            "grade": "D"
+          },
+          {
+            "label": "UNH Extension, Using fertilizers and potting soil to grow plants",
+            "url": "https://extension.unh.edu/resource/using-fertilizers-potting-soil-grow-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Fertilizing your garden (EC 1503)",
+            "url": "https://extension.oregonstate.edu/pub/ec-1503",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Too much compost and manure",
+            "url": "https://extension.umn.edu/agriculture/specialty-crops/too-much-compost-and-manure",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-quand",
+      "icon": "calendar",
+      "title": {
+        "fr": "Quand en mettre ?"
+      },
+      "text": {
+        "fr": "Les fiches de jardin ne sont pas d’accord sur le moment pour un piment. Les cultivateurs non plus : un apport par culture, ou plusieurs."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Une fiche : environ 4 semaines après la plantation, puis toutes les 3 à 4 semaines"
+          },
+          {
+            "fr": "Une autre : à la floraison, puis environ 4 semaines plus tard"
+          },
+          {
+            "fr": "Une troisième : quand les fruits commencent à se former"
+          },
+          {
+            "fr": "Un vendeur : un seul apport par culture"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Pour des piments au jardin, Cornell (B) : un premier apport environ 4 semaines après la plantation, puis toutes les 3 à 4 semaines. Vermont (B) : à la floraison, puis environ 4 semaines plus tard. Oregon (B) : quand les fruits commencent à se former. Aucune de ces fiches ne parle d’un pot. Vermont ajoute qu’un coup d’azote en cours de culture pousse le feuillage, et Minnesota (B) qu’un excès d’azote donne des plants touffus et lents à fructifier. Un vendeur (D, page de vente) décrit un seul top-dressing par culture ; un autre (D) en ajoute « selon les besoins » dans un bac ; un troisième conseille d’en faire deux semaines avant la floraison. Rien de cela n’est mesuré sur piment."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Reiners, Midsummer feeding (2020)",
+            "url": "https://cals.cornell.edu/school-integrative-plant-science/school-sections/horticulture-section/outreach-and-extension/pandemic-vegetable-gardening/pandemic-vegetable-gardening-2020-archive/midsummer-feeding",
+            "grade": "B"
+          },
+          {
+            "label": "University of Vermont Extension, Give your vegetables a mid-season boost (2021)",
+            "url": "https://www.uvm.edu/extension/news/give-your-vegetables-mid-season-boost",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Fertilizing vegetables midsummer gives plants a boost (2025)",
+            "url": "https://extension.oregonstate.edu/news/fertilizing-vegetables-midsummer-gives-plants-boost",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "BuildASoil, The 5 things you actually need to grow top-shelf (page de vente)",
+            "url": "https://buildasoil.com/pages/the-5-things-you-actually-need-to-grow-top-shelf",
+            "grade": "D"
+          },
+          {
+            "label": "BuildASoil, Earthbox setup guide (vendeur)",
+            "url": "https://buildasoil.com/pages/earthbox-setup-guide",
+            "grade": "D"
+          },
+          {
+            "label": "BuildASoil, What should I top dress my organic grow with? (vendeur, 2014)",
+            "url": "https://buildasoil.com/blogs/news/12456789-what-should-i-top-dress-my-organic-grow-with",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-combien",
+      "icon": "scales",
+      "title": {
+        "fr": "Combien ? Pas de chiffre sûr"
+      },
+      "text": {
+        "fr": "Aucune dose n’est mesurée sur un piment en pot. Un adulte suit la notice du produit, et préfère trop peu que trop."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte lit la notice et dose"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Mettre l’apport contre la tige"
+          },
+          {
+            "fr": "Empiler plusieurs amendements d’un coup"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune dose d’amendement n’est reprise ici. Ecothrive (D) : calculer l’apport sur les 15 cm du haut et non sur tout le pot, car trop sur la surface crée une couche « chaude » ; il écrit aussi que trop d’apports déséquilibrent la terre et demandent un test. BuildASoil (D) avoue que ses proportions de 2014 ont été « dessinées sur le papier » et pas testées. Penn State (B) : sur des piments doux en jardin, des plants ont eu tout ce qu’il leur fallait avec une couche très mince de compost ; sans analyse de compost, la fiche conseille au plus environ 6 mm (¼ pouce) et seulement tous les quelques ans, pour un potager. Cornell CALS (B) : un paillis de compost a augmenté les récoltes de légumes mais aussi laissé trop de phosphore. UVM (B) : des granulés trop près du plant peuvent l’abîmer. « Préfère trop peu » est une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "Ecothrive, Introduction to top dressing in living soil (vendeur, 2024)",
+            "url": "https://ecothrive.co.uk/blogs/news/introduction-to-top-dressing-in-living-soil",
+            "grade": "D"
+          },
+          {
+            "label": "Ecothrive, Top dressing: how to feed your living soil (vendeur, 2026)",
+            "url": "https://ecothrive.co.uk/blogs/living-soil-academy/top-dressing-how-to-feed-your-living-soil",
+            "grade": "D"
+          },
+          {
+            "label": "BuildASoil, What should I top dress my organic grow with? (vendeur, 2014)",
+            "url": "https://buildasoil.com/blogs/news/12456789-what-should-i-top-dress-my-organic-grow-with",
+            "grade": "D"
+          },
+          {
+            "label": "Penn State Extension, Less is more: how to apply compost in your vegetable garden",
+            "url": "https://extension.psu.edu/less-is-more-how-to-apply-compost-in-your-vegetable-garden",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell CALS, Optimizing tillage and cover crops for organic vegetable farms",
+            "url": "https://cals.cornell.edu/agricultural-experiment-station/research-impacts/optimizing-tillage-and-cover-crops-organic-vegetable-farms",
+            "grade": "B"
+          },
+          {
+            "label": "University of Vermont Extension, Give your vegetables a mid-season boost (2021)",
+            "url": "https://www.uvm.edu/extension/news/give-your-vegetables-mid-season-boost",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-utile",
+      "icon": "magnifier",
+      "title": {
+        "fr": "En faut-il vraiment ?"
+      },
+      "text": {
+        "fr": "Un vendeur juge ce geste souvent inutile dans une terre bien préparée, surtout en grand contenant. Un autre dit qu’il faut remplacer ce que la plante a pris."
+      },
+      "details": {
+        "text": {
+          "fr": "BuildASoil (D, 2014) : si le sol est bien mélangé, le top-dressing peut être inutile ; il l’a trouvé plus nécessaire dans de petits contenants, où la biologie travaille au maximum. Ecothrive (D) : les nutriments retirés par la plante doivent être remplacés avec le temps. Mejia Guerra (A) : dans un essai de quatre cultures de suite en conteneur, avec lombricompost et fibre de coco, les cations et anions du substrat ont baissé sous les valeurs idéales, et le mélange 40/60 restait adéquat plus de quatre cultures quand on ajoutait des suppléments organiques. Melon, tomate et laitue, pas de piment, et sans comparaison avec ou sans top-dressing. Voir « Quand ne pas réamender ? »."
+        },
+        "sources": [
+          {
+            "label": "BuildASoil, What should I top dress my organic grow with? (vendeur, 2014)",
+            "url": "https://buildasoil.com/blogs/news/12456789-what-should-i-top-dress-my-organic-grow-with",
+            "grade": "D"
+          },
+          {
+            "label": "Ecothrive, Top dressing: how to feed your living soil (vendeur, 2026)",
+            "url": "https://ecothrive.co.uk/blogs/living-soil-academy/top-dressing-how-to-feed-your-living-soil",
+            "grade": "D"
+          },
+          {
+            "label": "Mejia Guerra, Salas Sanjuán et López 2018, Food Science & Nutrition 6(8):2066-2078",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261231/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-securite",
+      "icon": "glove",
+      "title": {
+        "fr": "Gants, poussière, mains lavées"
+      },
+      "text": {
+        "fr": "Un adulte met des gants et se lave les mains après. Pour limiter la poussière, il mélange l’amendement à un peu de terre humide."
+      },
+      "details": {
+        "text": {
+          "fr": "UMD FS-1077 (B) : gants pour le compost, lavage des mains au savon après, pas de fumier ni de déjections, terreau mouillé ou masque contre la poussière, et engrais manipulés par des adultes. Oregon State (B), pour la cendre : lunettes, gants et masque antipoussière. Ecothrive (D) mélange la poudre à un peu de terre fraîche pour réduire la poussière. Rangé hors de portée des enfants, par prudence. Si de la poussière touche l’œil : rince tout de suite à l’eau, et appelle un adulte en même temps. Ne frotte pas ton œil (voir « Que faire en cas de contact avec les yeux ? »)."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, FS-1077, Food safety in your school gardens, classrooms and greenhouses",
+            "url": "https://extension.umd.edu/resource/food-safety-your-school-gardens-classrooms-and-greenhouses-fs-1077",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Fertilizing your garden (EC 1503)",
+            "url": "https://extension.oregonstate.edu/pub/ec-1503",
+            "grade": "B"
+          },
+          {
+            "label": "Ecothrive, Top dressing: how to feed your living soil (vendeur, 2026)",
+            "url": "https://ecothrive.co.uk/blogs/living-soil-academy/top-dressing-how-to-feed-your-living-soil",
+            "grade": "D"
+          }
+        ]
+      }
+    }
+  ]
+}
