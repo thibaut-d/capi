@@ -1,0 +1,247 @@
+{
+  "id": "f1-lignee-stable-variete-population-ce-que-dit-le-sachet",
+  "domain": "02-graines-et-germination",
+  "title": {
+    "fr": "F1, lignée stable, population : ce que dit le sachet"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras si tu peux ressemer les graines de ton piment, d'après le type de variété."
+  },
+  "brief": {
+    "fr": "Explique la différence entre un hybride F1 (ses graines ne redonnent pas la même plante), une lignée stable et une variété population (reproductibles d'une année sur l'autre), et où le sachet l'indique. Forme attendue : comparaison des trois types, puis ce qu'il faut faire pour ressemer."
+  },
+  "body": [],
+  "related": [
+    "lire-un-sachet-de-graines",
+    "generation-f1",
+    "generation-f2",
+    "hybride-f1",
+    "lignee-stable",
+    "pollinisation-libre",
+    "choisir-les-fruits-porte-graines",
+    "isoler-une-fleur",
+    "preserver-une-variete",
+    "croiser-deux-varietes",
+    "comment-nait-une-variete",
+    "conserver-ses-graines"
+  ],
+  "tags": [
+    "sachet",
+    "hybride",
+    "f1",
+    "ressemer"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-dit-le-sachet",
+      "icon": "label",
+      "title": {
+        "fr": "Ce que le sachet peut dire"
+      },
+      "text": {
+        "fr": "Sur un sachet, tu peux lire « F1 » après le nom de la variété. Ce mot dit si tu pourras ressemer tes propres graines."
+      },
+      "details": {
+        "text": {
+          "fr": "Réseau Semences Paysannes : la mention « F1 » après le nom d'une variété signifie qu'il s'agit d'une variété hybride (F pour filiale). Arizona Extension : « hybride » et « F1 » ont un sens strict dans l'industrie des semences et ne s'appliquent pas à des plantes croisées sans intervention humaine. La page « Lire un sachet de graines » rapporte que la loi fédérale américaine et la directive européenne lues demandent le mot « hybride » et ne parlent pas de « F1 » : ce dernier mot est celui de la pratique. Les mots « lignée stable » et « population » sont du vocabulaire de sélectionneur : aucune source lue ne dit lesquels les sachets de piment impriment.",
+          "en": "Réseau Semences Paysannes: the mention F1 after a variety name means it is a hybrid variety (F for filial). Arizona Extension: hybrid and F1 have a strict meaning in the seed industry and do not apply to plants crossed without human help. The page Lire un sachet de graines reports that the US federal rule and the EU directive read ask for the word hybrid and do not mention F1. Stable line and population are breeders' vocabulary: no source read says which of these words pepper packets print."
+        },
+        "sources": [
+          {
+            "label": "Réseau Semences Paysannes, mémento « Comment s'y retrouver ? » (semences paysannes, PDF)",
+            "url": "https://ressources.semencespaysannes.org/docs/press-memento-ok.pdf",
+            "grade": "C"
+          },
+          {
+            "label": "University of Arizona Cooperative Extension, Heirloom vs. hybrid",
+            "url": "https://extension.arizona.edu/sites/default/files/attachment/HeirloomHybrid.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trois-types",
+      "icon": "lineage",
+      "title": {
+        "fr": "Trois types de variétés"
+      },
+      "text": {
+        "fr": "Il y a trois types : l'hybride F1, la lignée stable et la variété population. Seul le F1 ne se ressème pas."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "F1 : deux parents croisés. Ses graines ne redonnent pas la même plante."
+          },
+          {
+            "fr": "Lignée stable : des plantes toutes semblables. Ses graines redonnent la même plante."
+          },
+          {
+            "fr": "Population : des plantes semblables, mais pas identiques. Ses graines redonnent des plantes proches."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Réseau Semences Paysannes (association de semences paysannes, grade C) : les variétés population ont une diversité génétique interne et varient un peu selon le sol et le climat ; les lignées pures sont très homogènes et se ressèment ; les F1 combinent deux lignées pures et ne se reproduisent pas par simple ressemis. Illinois Extension : les traits des variétés à pollinisation libre se retrouvent d'une génération à l'autre. Arizona Extension : ces variétés se ressemblent, mais sont moins uniformes que les hybrides. Ces sources parlent des semences en général, rarement du piment. Les trois types sont une grille de lecture : le Réseau cite « tomate » et « poivron » comme espèces qui ont des variétés, sans dire à quel type appartiennent les piments du commerce.",
+          "en": "Réseau Semences Paysannes (a farmers' seed association, grade C): population varieties have internal genetic diversity and vary a little with soil and climate; pure lines are very uniform and can be resown; F1 hybrids combine two pure lines and are not reproduced by simple resowing. Illinois Extension: the traits of open-pollinated varieties carry over from one generation to the next. Arizona Extension: these varieties look alike but are less uniform than hybrids. These sources speak of seeds in general, rarely about pepper."
+        },
+        "sources": [
+          {
+            "label": "Réseau Semences Paysannes, mémento « Comment s'y retrouver ? » (semences paysannes, PDF)",
+            "url": "https://ressources.semencespaysannes.org/docs/press-memento-ok.pdf",
+            "grade": "C"
+          },
+          {
+            "label": "University of Illinois Extension, Open-pollinated vs. hybrid: an important distinction when saving seeds",
+            "url": "https://extension.illinois.edu/blogs/good-growing/2025-10-10-open-pollinated-vs-hybrid-important-distinction-when-saving-seeds",
+            "grade": "B"
+          },
+          {
+            "label": "University of Arizona Cooperative Extension, Heirloom vs. hybrid",
+            "url": "https://extension.arizona.edu/sites/default/files/attachment/HeirloomHybrid.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-f1",
+      "icon": "dna",
+      "title": {
+        "fr": "L'hybride F1"
+      },
+      "text": {
+        "fr": "Un F1 naît du croisement de deux parents choisis et très réguliers. Ce n'est pas un OGM : c'est un croisement classique."
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU (guide H-262) : un hybride vient du croisement de deux lignées pures distinctes, et la première génération (F1) donne des plantes remarquables. Illinois Extension : un F1 est le croisement voulu de deux plantes de la même espèce, chacune sélectionnée pour certains traits, et ses plantes sont uniformes et prévisibles ; les F1 ne sont pas des OGM, ils viennent de la sélection classique. La page « Génération F1 » dit qu'un F1 n'est pas forcément plus vigoureux sur chaque caractère et qu'il n'est pas stérile.",
+          "en": "NMSU (guide H-262): a hybrid comes from crossing two distinct inbred lines, and the first generation (F1) gives exceptional plants. Illinois Extension: an F1 is the intended cross of two plants of the same species, each selected for certain traits, and its plants are uniform and predictable; F1s are not GMOs, they come from classical breeding."
+        },
+        "sources": [
+          {
+            "label": "NMSU Cooperative Extension, Vegetable seed saving for home gardeners and small-scale farmers (H-262)",
+            "url": "https://pubs.nmsu.edu/_h/H262.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Illinois Extension, F1 hybrid vs. heirloom vegetable seed: what the choice means",
+            "url": "https://extension.illinois.edu/blogs/flowers-fruits-and-frass/2026-01-06-f1-hybrid-vs-heirloom-vegetable-seed-what-choice-means",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ressemer-un-f1",
+      "icon": "science",
+      "title": {
+        "fr": "Ressemer un F1 : la surprise"
+      },
+      "text": {
+        "fr": "Les graines d'un F1 donnent des plantes très différentes les unes des autres. Beaucoup sont moins bonnes que le F1 acheté."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Rachète des graines F1 pour retrouver la même plante."
+          },
+          {
+            "fr": "Ou sème-les pour voir ce qui sort, comme une expérience."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N'attends pas une copie du F1 acheté."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU : les graines d'un hybride ne donnent pas des plantes uniformes ; à la deuxième génération (F2), les plantes montrent un mélange de traits, la plupart bien moins intéressants que le parent hybride. Illinois Extension : les descendants d'un F1 varient fortement en taille, goût, rendement et résistance aux maladies, le plus souvent pour le pire. Réseau Semences Paysannes : une majorité de plantes de faible vigueur, et la seule façon de retrouver le F1 est de refaire le croisement des parents. Ces formulations parlent de légumes en général : aucune des sources lues ne chiffre ce qui sort d'un F1 de piment. Voir « Génération F2 ».",
+          "en": "NMSU: the seeds of a hybrid do not give uniform plants; in the second generation (F2) plants show an assortment of traits, most far less desirable than the hybrid parent. Illinois Extension: the offspring of an F1 vary widely in size, flavor, yield and disease resistance, typically for the worse. Réseau Semences Paysannes: a majority of low-vigor plants, and the only way to get the F1 back is to remake the cross of the parents. These statements speak of vegetables in general."
+        },
+        "sources": [
+          {
+            "label": "NMSU Cooperative Extension, Vegetable seed saving (H-262)",
+            "url": "https://pubs.nmsu.edu/_h/H262.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Illinois Extension, F1 hybrid vs. heirloom vegetable seed",
+            "url": "https://extension.illinois.edu/blogs/flowers-fruits-and-frass/2026-01-06-f1-hybrid-vs-heirloom-vegetable-seed-what-choice-means",
+            "grade": "B"
+          },
+          {
+            "label": "Réseau Semences Paysannes, mémento « Comment s'y retrouver ? » (semences paysannes, PDF)",
+            "url": "https://ressources.semencespaysannes.org/docs/press-memento-ok.pdf",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ressemer-une-variete-stable",
+      "icon": "check",
+      "title": {
+        "fr": "Ressemer une variété stable"
+      },
+      "text": {
+        "fr": "Une lignée stable ou une population redonne des plantes semblables, tant qu'aucun autre pollen ne s'en mêle. Le piment se croise parfois avec ses voisins : voir « Isoler une fleur »."
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU (guide H-262) : les piments se fécondent facilement eux-mêmes, mais la structure ouverte de la fleur laisse les insectes les croiser ; un jalapeño (annuum) se croise avec un poivron (annuum), très peu probablement avec un habanero (chinense). Illinois Extension : tomates, piments, pois et haricots ont des fleurs qui se fécondent seules et demandent peu de soins pour garder des graines. Arizona Extension : les variétés qui se croisent doivent être isolées pour donner des graines « fidèles ». Choisir les plantes saines et les fruits mûrs, c'est dans « Choisir les fruits porte-graines ». Aucune source lue ne chiffre le taux de croisement d'un piment en pot, seul sur un balcon.",
+          "en": "NMSU (guide H-262): peppers readily self-pollinate, but the open flower structure lets insects cross them; a jalapeño (annuum) crosses with a bell pepper (annuum), very unlikely with a habanero (chinense). Illinois Extension: tomatoes, peppers, peas and beans have self-pollinating flowers and need little care for seed saving. Arizona Extension: varieties that cross-pollinate must be isolated to give true-to-type seed. No source read gives the crossing rate of a potted pepper alone on a balcony."
+        },
+        "sources": [
+          {
+            "label": "NMSU Cooperative Extension, Vegetable seed saving (H-262)",
+            "url": "https://pubs.nmsu.edu/_h/H262.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Illinois Extension, Open-pollinated vs. hybrid",
+            "url": "https://extension.illinois.edu/blogs/good-growing/2025-10-10-open-pollinated-vs-hybrid-important-distinction-when-saving-seeds",
+            "grade": "B"
+          },
+          {
+            "label": "University of Arizona Cooperative Extension, Heirloom vs. hybrid",
+            "url": "https://extension.arizona.edu/sites/default/files/attachment/HeirloomHybrid.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "comment-savoir",
+      "icon": "search",
+      "title": {
+        "fr": "Comment savoir ce que tu as"
+      },
+      "text": {
+        "fr": "Cherche « F1 » ou « hybride » sur le sachet ou la fiche du vendeur. S'il n'y a rien et que tu veux ressemer, demande-le au vendeur."
+      },
+      "details": {
+        "text": {
+          "fr": "Le conseil de demander au vendeur est une prudence de la page : aucune source lue ne dit que l'absence du mot « F1 » prouve qu'une variété n'est pas un hybride. La page « Choisir les fruits porte-graines » rapporte qu'OSU note que certaines variétés peuvent être des hybrides sans l'indiquer. Les règles lues sur l'étiquette (États-Unis, Union européenne) demandent le mot « hybride » pour certains lots seulement : voir « Lire un sachet de graines ».",
+          "en": "The advice to ask the seller is a precaution of this page: no source read says that the absence of the word F1 proves a variety is not a hybrid. The page Choisir les fruits porte-graines reports that OSU notes some varieties may be hybrids without saying so."
+        },
+        "sources": [
+          {
+            "label": "University of Arizona Cooperative Extension, Heirloom vs. hybrid",
+            "url": "https://extension.arizona.edu/sites/default/files/attachment/HeirloomHybrid.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

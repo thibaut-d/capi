@@ -1,0 +1,243 @@
+{
+  "id": "anatomie-d-une-graine",
+  "domain": "02-graines-et-germination",
+  "title": {
+    "fr": "Anatomie d'une graine"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras nommer les trois parties d'une graine de piment et à quoi chacune sert."
+  },
+  "brief": {
+    "fr": "Décrit les parties d'une graine de piment : tégument (coque), albumen (endosperme, la réserve) et embryon (radicule, tige, cotylédons), et le rôle de chacune à la germination. Utile pour comprendre pourquoi une graine abîmée ou vieille germe mal. Forme attendue : une partie et son rôle par écran."
+  },
+  "body": [],
+  "related": [
+    "comment-germe-une-graine",
+    "de-la-graine-aux-cotyledons",
+    "pourquoi-une-graine-ne-germe-pas",
+    "tester-la-viabilite-d-un-lot",
+    "combien-de-temps-une-graine-reste-viable",
+    "plantule-bloquee-dans-la-graine",
+    "cotyledon",
+    "germination"
+  ],
+  "tags": [
+    "graine",
+    "germination",
+    "anatomie"
+  ],
+  "screens": [
+    {
+      "id": "trois-parties",
+      "icon": "plant",
+      "title": {
+        "fr": "Trois parties dans la graine"
+      },
+      "text": {
+        "fr": "Une graine de piment cache une plante minuscule qui dort. Autour d'elle, il y a de la nourriture, puis une coque."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "La coque, ou tégument : l'emballage"
+          },
+          {
+            "fr": "L'albumen : la réserve de nourriture"
+          },
+          {
+            "fr": "L'embryon : la future plante"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State Extension : toute graine formée contient un embryon et, chez la plupart des plantes, une réserve de nourriture, le tout enveloppé d'une coque. Le manuel de biologie OpenStax (Biology 2e) décrit une graine typique avec une coque, un endosperme, un embryon et des cotylédons, et cite le piment (Capsicum annuum) parmi les dicotylédones « à albumen » : la réserve y est dans l'endosperme. « Albumen » est le mot français de l'endosperme : c'est un fait de vocabulaire, non tiré d'une des sources lues. Une étude aux rayons X sur des poivrons montre l'embryon et l'endosperme remplissant la cavité intérieure de la graine. Aucune des sources lues ne décrit la forme exacte de l'embryon du piment : le guide ne la décrit pas non plus.",
+          "en": "Penn State Extension: every fully formed seed contains an embryo and, in most plants, a store of food reserves, all wrapped in a seed coat. The OpenStax Biology 2e textbook describes a typical seed with a seed coat, endosperm, embryo and cotyledons, and lists pepper (Capsicum annuum) among endospermic dicots, with the reserves held in the endosperm. An X-ray study of sweet peppers shows the embryo and endosperm filling the inner cavity of the seed. No source read describes the exact shape of the pepper embryo."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Seed and seedling biology",
+            "url": "https://extension.psu.edu/seed-and-seedling-biology",
+            "grade": "B"
+          },
+          {
+            "label": "OpenStax Biology 2e (via Lumen Learning), Development of seeds and fruit",
+            "url": "https://courses.lumenlearning.com/wm-biology2/chapter/development-seeds-and-fruit/",
+            "grade": "B"
+          },
+          {
+            "label": "Gagliardi et Marcos-Filho 2011, Relationship between germination and bell pepper seed structure assessed by the X-ray test, Scientia Agricola 68",
+            "url": "https://revistas.usp.br/sa/en/article/view/22686",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-coque",
+      "icon": "shield",
+      "title": {
+        "fr": "La coque protège la graine"
+      },
+      "text": {
+        "fr": "La coque, ou tégument, est dure. Elle protège la plante endormie pendant que la graine attend l'eau."
+      },
+      "details": {
+        "text": {
+          "fr": "Bissoli et collègues 2022 (résumé lu via Europe PMC) : toutes les accessions de Capsicum analysées ont une coque (testa) très lignifiée, et plus il y a de lignine, plus la graine reste viable. Après un vieillissement accéléré, les chinense et les frutescens ont mieux germé que les annuum. Dans une graine de dicotylédone, la coque se divise en une couche externe (testa) et une couche interne (tegmen) (OpenStax). Le texte intégral de Bissoli n'a pas pu être lu : le serveur de l'université de Valence a répondu par une erreur.",
+          "en": "Bissoli et al. 2022 (abstract read via Europe PMC): every Capsicum accession analysed has a very lignified seed coat (testa), and the more lignin, the more viable the seed stays. After accelerated ageing, chinense and frutescens germinated better than annuum. In a dicot seed the coat has an outer layer (testa) and an inner layer (tegmen) (OpenStax). The full text of Bissoli could not be read."
+        },
+        "sources": [
+          {
+            "label": "Bissoli et al. 2022, Seed coat lignification level is crucial in Capsicum spp seed longevity, Physiologia Plantarum 174 (résumé)",
+            "url": "https://doi.org/10.1111/ppl.13600",
+            "grade": "A"
+          },
+          {
+            "label": "OpenStax Biology 2e (via Lumen Learning), Development of seeds and fruit",
+            "url": "https://courses.lumenlearning.com/wm-biology2/chapter/development-seeds-and-fruit/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-albumen",
+      "icon": "package",
+      "title": {
+        "fr": "L'albumen est la réserve"
+      },
+      "text": {
+        "fr": "Sous la coque se trouve l'albumen, la réserve de nourriture. C'est lui, plus que la coque, qui retient la petite racine au début."
+      },
+      "details": {
+        "text": {
+          "fr": "Watkins et Cantliffe 1983 (résumé lu sur PubMed Central ; texte intégral en PDF seulement), sur le poivron Early Calwonder : des graines sans coque germent plus tôt à 25 °C, mais pas à 15 °C. La coque ne semble pas retenir la racine par la force. En revanche, entailler l'endosperme juste devant la radicule raccourcit le temps de germination à 15 et à 25 °C. La résistance de l'endosperme baisse pendant que la graine boit, plus vite à 25 °C qu'à 15 °C, et la racine sort surtout quand la force de perforation tombe vers 0,3 à 0,4 newton. OpenStax : chez les dicotylédones à albumen comme le piment, les cotylédons absorbent la réserve libérée par l'endosperme. Étude faite sur une seule variété de poivron, en laboratoire.",
+          "en": "Watkins and Cantliffe 1983 (abstract read on PubMed Central; full text only as a PDF), on the sweet pepper Early Calwonder: seeds without a coat germinate earlier at 25 °C, but not at 15 °C. The coat does not seem to hold the root back mechanically. Cutting the endosperm just in front of the radicle shortens germination time at both 15 and 25 °C. The strength of the endosperm falls while the seed takes up water, faster at 25 °C than at 15 °C, and the root mostly emerges once the puncture force drops to about 0.3 to 0.4 newton. OpenStax: in endospermic dicots such as pepper, the cotyledons absorb the reserve released from the endosperm. One sweet pepper cultivar, in the laboratory."
+        },
+        "sources": [
+          {
+            "label": "Watkins et Cantliffe 1983, Mechanical resistance of the seed coat and endosperm during germination of Capsicum annuum at low temperature, Plant Physiology 72",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1066184/",
+            "grade": "A"
+          },
+          {
+            "label": "OpenStax Biology 2e (via Lumen Learning), Development of seeds and fruit",
+            "url": "https://courses.lumenlearning.com/wm-biology2/chapter/development-seeds-and-fruit/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-embryon",
+      "icon": "leaf",
+      "title": {
+        "fr": "L'embryon est la future plante"
+      },
+      "text": {
+        "fr": "Au centre dort l'embryon, une plante minuscule. Il a une petite racine, la radicule, une tige et deux feuilles de graine, les cotylédons."
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State Extension : chez les dicotylédones (« deux feuilles de graine »), la racine primaire, la radicule, sort la première. La tige a trois parties : les cotylédons, la partie sous les cotylédons (l'hypocotyle) et la partie au-dessus (l'épicotyle). OpenStax : l'axe de l'embryon comprend la plumule, la radicule et l'hypocotyle, et les deux cotylédons sont reliés à l'embryon. Le piment est une dicotylédone (OpenStax), donc deux cotylédons. Ces sources décrivent une graine de dicotylédone en général : aucune ne dessine la graine du piment.",
+          "en": "Penn State Extension: in dicots (two seed leaves) the primary root, the radicle, emerges first. The shoot has three parts: the cotyledons, the part below them (hypocotyl) and the part above them (epicotyl). OpenStax: the embryonic axis consists of the plumule, the radicle and the hypocotyl, and the two cotyledons are connected to the embryo. Pepper is a dicot (OpenStax), so two cotyledons. These sources describe a dicot seed in general: none draws the pepper seed."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Seed and seedling biology",
+            "url": "https://extension.psu.edu/seed-and-seedling-biology",
+            "grade": "B"
+          },
+          {
+            "label": "OpenStax Biology 2e (via Lumen Learning), Development of seeds and fruit",
+            "url": "https://courses.lumenlearning.com/wm-biology2/chapter/development-seeds-and-fruit/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "qui-fait-quoi",
+      "icon": "droplet",
+      "title": {
+        "fr": "Qui fait quoi à la germination"
+      },
+      "text": {
+        "fr": "Quand l'eau arrive, chaque partie a son rôle. Voici l'ordre dans lequel elles travaillent."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "La coque boit l'eau, gonfle et s'amollit."
+          },
+          {
+            "fr": "L'albumen s'adoucit : la racine peut le percer."
+          },
+          {
+            "fr": "L'embryon sort sa radicule, la petite racine."
+          },
+          {
+            "fr": "La réserve nourrit la plantule pendant qu'elle grandit."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State Extension : la graine absorbe l'eau vite, sa coque gonfle et s'amollit ; puis elle fabrique des protéines et utilise ses réserves ; les cellules s'allongent et la radicule sort ; la plantule grandit pendant que le tissu de réserve s'épuise. Watkins et Cantliffe 1983 : chez le poivron, l'endosperme devant la radicule s'affaiblit pendant que la graine boit, et c'est cela qui laisse sortir la racine. L'ordre est celui de ces deux sources, les durées ne sont données pour le piment par aucune. Voir « Comment germe une graine ? » pour les chiffres de température.",
+          "en": "Penn State Extension: the seed takes up water quickly and its coat swells and softens; then it makes proteins and uses its reserves; cells elongate and the radicle emerges; the seedling grows while the storage tissue shrinks. Watkins and Cantliffe 1983: in sweet pepper the endosperm in front of the radicle weakens while the seed imbibes, and this lets the root out. The order is the one in these two sources; neither gives durations for pepper."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Seed and seedling biology",
+            "url": "https://extension.psu.edu/seed-and-seedling-biology",
+            "grade": "B"
+          },
+          {
+            "label": "Watkins et Cantliffe 1983, Plant Physiology 72",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1066184/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "graine-abimee",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Une graine abîmée germe mal"
+      },
+      "text": {
+        "fr": "Une graine mal remplie à l'intérieur peut mal germer ou donner une plantule abîmée. Une graine vieille lève aussi moins bien."
+      },
+      "details": {
+        "text": {
+          "fr": "Gagliardi et Marcos-Filho 2011 : sur deux hybrides de poivron, 200 graines par lot, des rayons X ont classé les graines selon la part de la cavité occupée par l'embryon et l'endosperme. Les graines remplies à 50-75 % ont donné des plantules anormales ou n'ont pas germé ; des graines pleines mais à structure anormale ont donné surtout des plantules défectueuses. Cet examen aux rayons X ne se fait pas à la maison : pour savoir si un lot lève, voir « Tester la viabilité d'un lot ». Hagroo et Johal 2019 (actes, grade C, texte entier lu, deux génotypes de piment fort) : la germination, la longueur et le poids des plantules baissent quand la durée de stockage augmente. Bissoli 2022 relie la viabilité à la lignine de la coque (résumé).",
+          "en": "Gagliardi and Marcos-Filho 2011: on two sweet pepper hybrids, 200 seeds per lot, X-rays sorted seeds by the share of the cavity filled by embryo and endosperm. Seeds filled 50-75% gave abnormal seedlings or did not germinate; full seeds with an abnormal structure mostly gave defective seedlings. This X-ray check cannot be done at home. Hagroo and Johal 2019 (proceedings, grade C, full text read, two hot pepper genotypes): germination, seedling length and weight fall as storage time increases."
+        },
+        "sources": [
+          {
+            "label": "Gagliardi et Marcos-Filho 2011, Scientia Agricola 68 (résumé)",
+            "url": "https://revistas.usp.br/sa/en/article/view/22686",
+            "grade": "A"
+          },
+          {
+            "label": "Hagroo et Johal 2019, Effect of priming on physiological seed quality in aged seeds of hot pepper, J. Pharmacogn. Phytochem. SP1",
+            "url": "https://www.phytojournal.com/archives/2019/vol8issue1S/PartM/Sp-8-1-137-649.pdf",
+            "grade": "C"
+          },
+          {
+            "label": "Bissoli et al. 2022, Physiologia Plantarum 174 (résumé)",
+            "url": "https://doi.org/10.1111/ppl.13600",
+            "grade": "A"
+          }
+        ]
+      }
+    }
+  ]
+}
