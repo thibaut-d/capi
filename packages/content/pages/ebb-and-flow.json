@@ -1,0 +1,183 @@
+{
+  "id": "ebb-and-flow",
+  "domain": "14-hydroponie",
+  "title": { "fr": "Flux et reflux (ebb and flow)" },
+  "level": 3,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu comprendras comment un bac inondé puis vidé nourrit les racines, et ce qu'on sait pour un piment." },
+  "brief": { "fr": "Flux et reflux : bac inondé par une pompe sur minuterie puis vidangé, support qui draine, réglage de la fréquence, pannes de pompe ou de minuterie, sels dans le support. Sources B (extensions). Une source dit adapté aux grandes plantes à fruits, aucune étude lue sur un piment ; aucune durée de panne chiffrée ; rien de chiffré sur le bruit ou la place." },
+  "body": [],
+  "related": ["les-systemes-hydroponiques", "nft", "dwc", "kratky", "dutch-bucket-seau-hollandais", "goutte-a-goutte", "laine-de-roche-et-cubes", "cultiver-dans-des-billes-d-argile", "securite-electrique-et-eau", "pourquoi-choisir-l-hydroponie", "ph-en-hydroponie", "ec-en-hydroponie", "substrat"],
+  "tags": ["hydroponie", "flux et reflux", "ebb and flow", "marée", "minuterie"],
+  "screens": [
+    {
+      "id": "le-principe",
+      "icon": "timer",
+      "title": { "fr": "Un bac inondé puis vidé" },
+      "text": { "fr": "Une pompe sur minuterie inonde le bac de culture avec la solution. Puis l'eau redescend dans la cuve, et l'air revient autour des racines." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "La minuterie lance la pompe." },
+          { "fr": "La solution monte et inonde le support." },
+          { "fr": "La pompe s'arrête, l'eau redescend dans la cuve." },
+          { "fr": "Les racines reprennent de l'air, jusqu'à la prochaine inondation." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Oklahoma State (B) : le bac est inondé temporairement de solution, qui est ensuite vidangée vers le réservoir, normalement par une pompe immergée reliée à une minuterie. La minuterie se déclenche plusieurs fois par jour, selon la taille et le type des plantes, la température, l'humidité et le support. UF IFAS (B) : le cycle apporte l'eau, les nutriments et l'oxygène par intermittence, et l'oxygénation pendant le drainage favorise des racines robustes. Aucune source lue ne donne un rythme pour un piment." },
+        "sources": [
+          { "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)", "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html", "grade": "B" },
+          { "label": "University of Florida IFAS Extension, Collier County, Hydroponic Production Methods (2025)", "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "ce-que-ca-demande",
+      "icon": "container",
+      "title": { "fr": "Ce que ça demande" },
+      "text": { "fr": "Il faut un bac, une cuve, une pompe immergée et une minuterie. La pompe ajoute à la facture d'électricité." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Un bac de culture et une cuve d'eau et d'engrais" },
+          { "fr": "Une pompe immergée et une minuterie à régler" },
+          { "fr": "Un support qui laisse bien l'eau repartir" },
+          { "fr": "Un prix moyen, entre le seau simple et l'aéroponie" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UF IFAS (B) classe le flux et reflux dans un coût moyen, qui dépend de la taille et de la complexité : minuteries, pompes et bacs ajoutent à la dépense. UMass Extension (B) : pompes et lampes font monter la facture d'électricité. Aucune source lue ne donne la place nécessaire, le bruit ou la consommation en watts : la page ne donne aucun chiffre sur ces points. « Entre le seau simple et l'aéroponie » reprend les trois échelles de coût de l'IFAS (un DWC peu cher, une marée moyenne, une aéroponie élevée)." },
+        "sources": [
+          { "label": "University of Florida IFAS Extension, Collier County, Hydroponic Production Methods (2025)", "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/", "grade": "B" },
+          { "label": "UMass Extension, Hydroponic Systems (Bartok, 2009)", "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/hydroponic-systems", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-support",
+      "icon": "cube",
+      "title": { "fr": "Un support qui draine bien" },
+      "text": { "fr": "Les billes d'argile et le gravier sont cités pour la marée. La perlite et l'écorce de pin partent ou flottent." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Billes d'argile : l'eau repart bien, elles bouchent rarement" },
+          { "fr": "Gravier : beaucoup d'air, mais il retient mal l'eau" },
+          { "fr": "Perlite : trop légère, elle est emportée" },
+          { "fr": "Écorce de pin : elle flotte" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Oklahoma State (HLA-6728, B) : les billes d'argile ont beaucoup d'espaces, l'eau s'y écoule bien et elles bouchent rarement, ce qui en fait un bon choix pour la marée (neuves, elles flottent pourtant les premiers mois). Le gravier, utilisé avec succès en marée, apporte beaucoup d'air mais retient mal l'eau, d'où des racines qui sèchent vite. La perlite, très légère, est emportée : inadaptée à la marée. L'écorce de pin flotte et gêne la marée. Virginia Cooperative Extension (B) a employé des cubes de laine de roche en marée, parfois trop ou pas assez saturés. Aucun essai lu ne compare ces supports pour un piment." },
+        "sources": [
+          { "label": "Oklahoma State University Extension, Soilless Growing Mediums (HLA-6728, Thakulla, Dunn & Hu, 2021)", "url": "https://extension.okstate.edu/fact-sheets/soilless-growing-mediums.html", "grade": "B" },
+          { "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops (SPES-466)", "url": "https://www.pubs.ext.vt.edu/SPES/spes-466/spes-466.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "eau-et-courant",
+      "icon": "shield",
+      "title": { "fr": "Pompe, minuterie et eau" },
+      "text": { "fr": "La pompe et la minuterie sont branchées tout près de l'eau. Un adulte branche et règle le matériel, sur une prise protégée par un différentiel." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Débranche avant de mettre les mains dans la cuve ou dans le bac : la minuterie peut relancer la pompe seule." },
+          { "fr": "Garde les câbles et la minuterie au-dessus de l'eau et au sec." },
+          { "fr": "Branche tout sur une prise protégée par un différentiel, qui coupe le courant s'il passe là où il ne doit pas." }
+        ],
+        "dont": [
+          { "fr": "Ne touche pas le matériel branché avec les mains mouillées." },
+          { "fr": "Ne pose pas de rallonge ni de multiprise par terre près du bac." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Cet écran reprend la page Sécurité électrique et eau : Ohio State Extension (B) pour la protection par un différentiel, Electrical Safety First (C) pour l'eau et les prises au jardin. Aucune source lue ne traite du flux et reflux en particulier. Débrancher parce que la minuterie peut relancer la pompe seule est une prudence de la page, déduite du principe d'une pompe sur minuterie : aucune source lue ne la formule." },
+        "sources": [
+          { "label": "Ohio State University Extension, Grounding and GFCI protection (AEX-790.21, 2015)", "url": "https://ohioline.osu.edu/factsheet/aex-79021", "grade": "B" },
+          { "label": "Electrical Safety First, Staying safe in the garden", "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "les-pannes",
+      "icon": "hourglass",
+      "title": { "fr": "Pompe ou minuterie en panne" },
+      "text": { "fr": "Un support qui retient l'eau, comme la laine de roche, laisse un peu de répit. Un gravier en retient mal, et les racines y sèchent vite." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Pompe ou minuterie en panne" },
+          { "fr": "Minuterie mal réglée : support trop sec ou trop mouillé" },
+          { "fr": "Gravité : moyenne, elle dépend du support" },
+          { "fr": "Une durée sans danger pour un piment n'est pas connue" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UF IFAS (B) cite pour la marée le risque de panne mécanique et de problème de minuterie. Virginia Cooperative Extension (B) : avec des cubes de laine de roche, le support peut être trop ou pas assez saturé, et la durée d'inondation a été ajustée pendant les essais (12 minutes une fois par jour au départ, sur épinard et persil, pas sur piment). Oklahoma State (B) : la laine de roche retient l'eau en gardant de l'air, le gravier la retient mal. Le classement « gravité moyenne » est un jugement de la page : IFAS dit seulement que les racines de l'aéroponie sèchent vite si le brouillard s'arrête, et ne dit pas cela de la marée. Aucune source lue ne chiffre un temps de panne." },
+        "sources": [
+          { "label": "University of Florida IFAS Extension, Collier County, Hydroponic Production Methods (2025)", "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/", "grade": "B" },
+          { "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops (SPES-466)", "url": "https://www.pubs.ext.vt.edu/SPES/spes-466/spes-466.html", "grade": "B" },
+          { "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)", "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html", "grade": "B" },
+          { "label": "Oklahoma State University Extension, Soilless Growing Mediums (HLA-6728, Thakulla, Dunn & Hu, 2021)", "url": "https://extension.okstate.edu/fact-sheets/soilless-growing-mediums.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regler-et-rincer",
+      "icon": "drop",
+      "title": { "fr": "Régler la marée, rincer le support" },
+      "text": { "fr": "On règle le rythme selon la plante, la chaleur, l'air et le support. Rince le support de temps en temps, contre les dépôts de sel." },
+      "details": {
+        "text": { "fr": "Oklahoma State (B) : la minuterie est réglée selon la taille et le type des plantes, la température, l'humidité et le support. UF IFAS (B) : les rythmes d'inondation et de vidange dépendent de l'espèce et du support, le support est rincé environ une fois par mois pour éviter l'accumulation de sels, les bacs sont désinfectés entre deux cultures, les filtres de pompe nettoyés et les minuteries synchronisées. Aucune source lue ne donne de rythme ni de durée pour un piment. Voir pH en hydroponie et EC en hydroponie pour la solution elle-même." },
+        "sources": [
+          { "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)", "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html", "grade": "B" },
+          { "label": "University of Florida IFAS Extension, Collier County, Hydroponic Production Methods (2025)", "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "pour-un-piment",
+      "icon": "pepper",
+      "title": { "fr": "Et pour un piment ?" },
+      "text": { "fr": "Une source dit que la marée convient à de grandes plantes à fruits. Aucun essai lu ne la teste sur un piment." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Citée pour de grandes plantes à fruits" },
+          { "fr": "Pour une culture longue, on cite aussi un support sans recirculation" },
+          { "fr": "Piment fort en marée : on ne sait pas" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UF IFAS (B) : le flux et reflux convient à de nombreuses cultures, y compris de grandes plantes fruitières, sans citer de piment ni d'essai. Oklahoma State (B) : pour les cultures courtes comme la laitue, on choisit souvent le film d'eau recirculant ou des canaux de gravier en marée ; pour les cultures longues ou très exposées aux maladies des racines, souvent un support sans recirculation. Virginia Cooperative Extension (B) n'a testé la marée que sur épinard et persil. Aucune étude lue ne mesure une récolte de piment, doux ou fort, en flux et reflux." },
+        "sources": [
+          { "label": "University of Florida IFAS Extension, Collier County, Hydroponic Production Methods (2025)", "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/", "grade": "B" },
+          { "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)", "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html", "grade": "B" },
+          { "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops (SPES-466)", "url": "https://www.pubs.ext.vt.edu/SPES/spes-466/spes-466.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "pour-qui",
+      "icon": "person",
+      "title": { "fr": "Pour qui ?" },
+      "text": { "fr": "C'est pour qui aime régler pompe, minuterie et support, et peut surveiller le matériel. Sans pompe, le Kratky demande moins de réglages." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Pour : tu veux un support aéré et tu aimes régler" },
+          { "fr": "Pas pour : tu veux un montage sans pompe ni minuterie" },
+          { "fr": "Pas pour : tu ne peux pas surveiller le matériel" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Avis de la page, déduit des limites relevées (pompe et minuterie à régler, support à rincer, aucun essai sur piment) et non d'une étude : aucune source ne dit pour qui le flux et reflux convient. Le Kratky est un montage sans pompe, mais limité pour les grandes plantes (voir Kratky et Les systèmes hydroponiques). Pour un seau par plante avec goutteurs, voir Dutch bucket." },
+        "sources": []
+      }
+    }
+  ]
+}

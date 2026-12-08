@@ -1,0 +1,178 @@
+{
+  "id": "rdwc",
+  "domain": "14-hydroponie",
+  "title": { "fr": "RDWC : des seaux reliés par une pompe" },
+  "level": 3,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras comment des seaux d'eau profonde partagent une même solution, et ce que ça demande." },
+  "brief": { "fr": "RDWC (DWC recirculant) : seaux reliés, pompe de circulation, un seau de contrôle, maladie qui voyage dans l'eau partagée. Sources B pour la maladie en eau partagée, E (encyclopédie) pour la description du montage. Aucune étude lue sur un piment en RDWC ; aucune durée de panne ; rien de chiffré sur le bruit ou la place." },
+  "body": [],
+  "related": ["dwc", "oxygenation-de-la-solution", "les-systemes-hydroponiques", "securite-electrique-et-eau", "ph-en-hydroponie", "ec-en-hydroponie", "temperature-de-la-solution", "racines-brunes", "nft", "kratky"],
+  "tags": ["hydroponie", "rdwc", "dwc", "recirculation"],
+  "screens": [
+    {
+      "id": "des-seaux-relies",
+      "icon": "container",
+      "title": { "fr": "Des seaux reliés entre eux" },
+      "text": { "fr": "Chaque seau est un montage en eau profonde, où les racines trempent dans la solution. Des tuyaux relient les seaux, et une pompe fait circuler la solution entre eux." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Les racines trempent dans chaque seau." },
+          { "fr": "Des tuyaux relient les seaux." },
+          { "fr": "Une pompe fait circuler la solution jusqu'à un seau de contrôle." },
+          { "fr": "De l'air arrive dans chaque seau." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Description de l'encyclopédie Wikipédia (anglais, grade E) : les bacs d'un RDWC sont reliés, le plus souvent par un tuyau en PVC. Une pompe placée à l'avant tire l'eau de l'arrière du montage vers un seau de contrôle. Le retour porte généralement un filtre qui retire les particules avant la pompe, et tous les bacs, contrôle compris, sont aérés. C'est la seule source lue qui décrit le montage : un grade E ne crée pas de règle, il sert ici à nommer les pièces. Le principe de base d'un seau (racines dans l'eau, pompe à air et pierre à bulles) est celui du DWC décrit par Oklahoma State (B) et par la page DWC." },
+        "sources": [
+          { "label": "Wikipédia (anglais), Deep water culture, section Recirculating Deep Water Culture", "url": "https://en.wikipedia.org/wiki/Deep_water_culture", "grade": "E" },
+          { "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)", "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "un-seul-seau-a-mesurer",
+      "icon": "check",
+      "title": { "fr": "Un seul seau à mesurer" },
+      "text": { "fr": "Avec des seaux séparés, on mesure le pH et l'EC dans chacun. Avec des seaux reliés, la solution est commune, et on peut mesurer dans le seau de contrôle." },
+      "details": {
+        "text": { "fr": "Wikipédia (E) présente le RDWC comme la réponse au test individuel de chaque seau, pour le pH et la conductivité. Aucune source lue ne compare le temps ou la précision des deux montages. Les pages pH en hydroponie et EC en hydroponie donnent les repères et les gestes de mesure, valables pour un seau comme pour un RDWC. Aucune mesure sur un RDWC avec un piment n'a été lue." },
+        "sources": [
+          { "label": "Wikipédia (anglais), Deep water culture, section Recirculating Deep Water Culture", "url": "https://en.wikipedia.org/wiki/Deep_water_culture", "grade": "E" }
+        ]
+      }
+    },
+    {
+      "id": "le-materiel",
+      "icon": "pot",
+      "title": { "fr": "Ce que ça demande" },
+      "text": { "fr": "Il faut des seaux, des tuyaux, une pompe de circulation et de l'air dans chaque seau. Plus il y a de seaux, plus il y a de pièces à surveiller." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Seaux reliés par des tuyaux" },
+          { "fr": "Une pompe de circulation, souvent un filtre sur le retour" },
+          { "fr": "De l'air dans chaque seau" },
+          { "fr": "Des pompes et du courant en plus, donc une facture d'électricité plus haute" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UMass Extension (B) : dans un système hydroponique, les pompes, les cuves et les commandes ajoutent un coût de départ, et les pompes comme les lampes font monter la facture d'électricité. La phrase « plus de seaux, plus de pièces à surveiller » est un raisonnement de la page, sans source lue. Aucune source lue ne donne la place que prend un RDWC, son bruit ou sa consommation en watts : la page ne donne donc aucun chiffre sur ces points. Le DWC simple demande déjà une pompe à air continue (Oklahoma State, UF IFAS, B)." },
+        "sources": [
+          { "label": "UMass Extension, Hydroponic Systems (Bartok, 2009)", "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/hydroponic-systems", "grade": "B" },
+          { "label": "University of Florida IFAS Extension, Collier County, Hydroponic Production Methods (2025)", "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "eau-et-courant",
+      "icon": "shield",
+      "title": { "fr": "Eau, tuyaux et courant" },
+      "text": { "fr": "Pompes, tuyaux et prises sont tout près de l'eau. Un adulte branche et règle le matériel, sur une prise protégée par un différentiel." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Débranche avant de mettre les mains dans un seau ou de toucher un tuyau." },
+          { "fr": "Garde les câbles au-dessus de l'eau, loin des fuites possibles." },
+          { "fr": "Branche tout sur une prise protégée par un différentiel, qui coupe le courant s'il passe là où il ne doit pas." }
+        ],
+        "dont": [
+          { "fr": "Ne touche pas le matériel branché avec les mains mouillées." },
+          { "fr": "Ne pose pas de rallonge ni de multiprise par terre près des seaux." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Cet écran reprend la page Sécurité électrique et eau, qui détaille ses sources : Ohio State Extension (B) pour la protection par un différentiel, Electrical Safety First (C) pour l'eau et les prises dans un jardin. Aucune source lue ne traite du RDWC en particulier. Garder les câbles au-dessus de l'eau et loin des fuites est une prudence de la page : un montage à tuyaux peut fuir, et aucune source lue ne le dit." },
+        "sources": [
+          { "label": "Ohio State University Extension, Grounding and GFCI protection (AEX-790.21, 2015)", "url": "https://ohioline.osu.edu/factsheet/aex-79021", "grade": "B" },
+          { "label": "Electrical Safety First, Staying safe in the garden", "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "les-pannes",
+      "icon": "hourglass",
+      "title": { "fr": "Quand quelque chose s'arrête" },
+      "text": { "fr": "Si l'air s'arrête, les racines manquent d'oxygène, comme dans un seau simple. Si un tuyau fuit ou se bouche, la solution risque de ne plus circuler." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Air coupé : les racines manquent d'oxygène" },
+          { "fr": "Circulation coupée : les seaux ne partagent plus la même solution" },
+          { "fr": "Une durée sans danger pour un piment n'est pas connue" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UF IFAS (B) : en DWC, la plante est sensible aux maladies des racines si l'oxygène baisse, et les pompes et pierres à bulles doivent fonctionner sans arrêt. Colorado State PlantTalk (B) : un oxygène bas dans la solution favorise la maladie. Les effets d'une circulation coupée (fuite, filtre ou tuyau bouché) sont un raisonnement de la page : aucune source lue ne décrit une panne de circulation en RDWC, ni n'en chiffre la durée tolérée. Pour une fuite, Oregon State (EM 9455, DWC) note seulement que diviser le réservoir en plusieurs cuves aide à localiser les problèmes." },
+        "sources": [
+          { "label": "University of Florida IFAS Extension, Collier County, Hydroponic Production Methods (2025)", "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/", "grade": "B" },
+          { "label": "Colorado State University PlantTalk 2043, Root disease problems and management in hydroponic systems", "url": "https://planttalk.colostate.edu/topics/miscellaneous/2043-root-disease-problems-management-hydroponic-systems/", "grade": "B" },
+          { "label": "Oregon State University Extension, Hydro hints: Deep water culture (EM 9455)", "url": "https://extension.oregonstate.edu/catalog/pub/em-9455-hydro-hints-deep-water-culture", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "la-maladie-voyage",
+      "icon": "magnifier",
+      "title": { "fr": "Une maladie voyage vite" },
+      "text": { "fr": "Dans une eau partagée, un champignon des racines peut gagner tout le montage. Retire vite une plante malade, car elle contamine l'eau commune." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Racines molles et brun miel : un signe, jamais une preuve" },
+          { "fr": "Un manque d'oxygène ou une EC haute abîme les bouts de racines" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "e-GRO Edible Alert E706 (Williams-Woodward, 2022, université de Géorgie, sur des bassins de laitue) : des bassins d'eau profonde peuvent être indépendants ou reliés, l'eau circulant entre plusieurs. Le Pythium, un organisme des racines qui vit dans l'eau, libère sans cesse des spores nageuses depuis les racines infectées, et elles peuvent se répandre vite dans tout le système. Le texte conseille d'enlever les plantes infectées dès les premiers signes, d'éviter les sources de contamination et de maintenir oxygène, pH et EC. Les systèmes à eau partagée devraient avoir une désinfection de l'eau, par filtration et lumière ultraviolette par exemple : c'est un conseil de producteurs, la page ne dit aucune dose ni aucun produit. Wikipédia (E) dit de même que la maladie se propage vite dans un RDWC. Aucune source lue ne mesure cette maladie sur un piment en RDWC. Pour reconnaître des racines malades, voir Racines brunes." },
+        "sources": [
+          { "label": "e-GRO Edible Alert, Root disease management in hydroponic systems (Williams-Woodward, 2022)", "url": "https://greenhousehort.mgcafe.uky.edu/sites/greenhousehort.ca.uky.edu/files/E706.pdf", "grade": "B" },
+          { "label": "Wikipédia (anglais), Deep water culture, section Recirculating Deep Water Culture", "url": "https://en.wikipedia.org/wiki/Deep_water_culture", "grade": "E" },
+          { "label": "Colorado State University PlantTalk 2043, Root disease problems and management in hydroponic systems", "url": "https://planttalk.colostate.edu/topics/miscellaneous/2043-root-disease-problems-management-hydroponic-systems/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "pour-un-piment",
+      "icon": "pepper",
+      "title": { "fr": "Et pour un piment ?" },
+      "text": { "fr": "Aucune étude lue ne cultive un piment en RDWC. Les essais proches sont faits en eau profonde simple, avec un piment ou un poivron doux." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Piment fort en RDWC : on ne sait pas" },
+          { "fr": "Poivron doux en seau de 4 litres : plus d'oxygène, de meilleures racines" },
+          { "fr": "15 piments en eau profonde : meilleure croissance entre 24 et 26 °C d'eau" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Roosta (2024, BMC Plant Biology, A) : poivron doux « California Wonder » en seaux de 4 litres, oxygène dissous de 1,8 à 5,3 mg par litre, pompe à air de 2 watts : avec du nitrate, le niveau le plus haut donnait la plus forte croissance des racines. Aji, Hatou et Morimoto (2020, Agriculture, B) : 15 piments annuum (« Takanotsume Togarashi ») en eau profonde en chambre de culture, croissance maximale entre 24 et 26 °C d'eau selon leur modèle. Ces deux essais ne portent ni sur un RDWC ni sur un piment fort chargé de fruits. Aucun volume d'eau par plante n'est donné pour un piment adulte : voir la page DWC et la page Oxygénation de la solution." },
+        "sources": [
+          { "label": "Roosta (2024), pepper plants, nitrogen form and dissolved oxygen, BMC Plant Biology 24:281", "url": "https://doi.org/10.1186/s12870-024-04943-7", "grade": "A" },
+          { "label": "Aji, Hatou & Morimoto (2020), Modeling the dynamic response of plant growth to root zone temperature in hydroponic chili pepper, Agriculture 10:234", "url": "https://doi.org/10.3390/agriculture10060234", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "pour-qui",
+      "icon": "person",
+      "title": { "fr": "Pour qui ?" },
+      "text": { "fr": "C'est un montage d'expert, pour qui sait déjà tenir un seau en eau profonde. Pour un premier système, commence plus simple." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Pour : tu maîtrises déjà le DWC, l'air et l'eau propre" },
+          { "fr": "Pas pour : un premier montage" },
+          { "fr": "Pas pour : un seul plant, un seau suffit" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Avis de la page, déduit des limites relevées (pièces en plus, maladie qui voyage, aucune étude sur piment) et non d'une étude : aucune source ne dit pour qui un RDWC convient. Le RDWC n'a de sens que lorsque plusieurs seaux partagent la même solution, ce qui découle de sa définition (Wikipédia, E). Pour comparer avec les autres montages, voir Les systèmes hydroponiques ; pour le plus simple, DWC ; pour un montage sans pompe, Kratky." },
+        "sources": []
+      }
+    }
+  ]
+}

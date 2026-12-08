@@ -2716,3 +2716,39 @@ Aucune photo libre posée. Quatre cartes seraient utiles, à dessiner à la main
 - Style : carte simple, fond ivoire, pinceau (charte § 2), aucun texte dans l'image
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Brief : carte de l'Asie avec deux traits en pointillés : la route portugaise (côte de l'Inde, Asie du Sud-Est, côte de la Chine) et la route de l'argent depuis l'Amérique espagnole vers la Chine. Pas de frontières modernes, aucune date.
+
+## Pages Hydroponie : RDWC, flux et reflux, aéroponie, tour (2026-12-08)
+
+Aucune photo libre posée (pas de fichier Commons vérifié pour ces montages). Quatre schémas seraient utiles, sans texte dans l'image.
+
+### guide/rdwc/seaux-relies.webp
+- Statut : todo
+- Écran : rdwc / des-seaux-relies
+- Taille : 1200 × 900, paysage 4:3
+- Style : schéma simple en vue de dessus, fond ivoire, pinceau (charte § 2), aucun texte dans l'image
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief : trois seaux alignés avec un plant de piment dans chacun, reliés par un tuyau bas, et un quatrième seau de contrôle plus petit à l'extrémité avec une pompe. Une petite pierre à bulles dans chaque seau. Flèches douces qui montrent la solution qui circule, aucune légende.
+
+### guide/ebb-and-flow/cycle-de-marée.webp
+- Statut : todo
+- Écran : ebb-and-flow / le-principe
+- Taille : 1200 × 900, paysage 4:3
+- Style : coupe simple vue de côté, fond ivoire, pinceau (charte § 2), aucun texte dans l'image
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief : à gauche le bac de culture avec des plants dans des billes d'argile, à droite et en dessous la cuve avec une pompe immergée et une minuterie sur le côté. Deux petits dessins côte à côte : bac inondé (niveau haut) et bac vidé (niveau bas, racines à l'air). Aucun chiffre.
+
+### guide/aeroponie/chambre-a-brouillard.webp
+- Statut : todo
+- Écran : aeroponie / le-principe
+- Taille : 1200 × 900, paysage 4:3
+- Style : coupe simple d'une chambre fermée, fond ivoire, pinceau (charte § 2), aucun texte dans l'image
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief : une boîte fermée avec les racines d'un plant qui pendent dans l'air, de fines buses sur les côtés envoyant un brouillard blanc léger, une cuve et une pompe en bas, une minuterie à côté. Aucun chiffre, aucun nom de marque.
+
+### guide/tour-hydroponique/colonne-a-etages.webp
+- Statut : todo
+- Écran : tour-hydroponique / l-eau-coule-vers-le-bas
+- Taille : 900 × 1200, portrait 3:4
+- Style : coupe simple d'une colonne verticale, fond ivoire, pinceau (charte § 2), aucun texte dans l'image
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief : une colonne haute avec trois étages de petites plantes (herbes et salades, pas de piment) dans des pots à filet, une cuve à pied avec une pompe, un tuyau qui monte l'eau au sommet, et de fines flèches qui descendent le long des étages. Aucun chiffre.
