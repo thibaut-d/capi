@@ -1,0 +1,282 @@
+{
+  "id": "taille-et-precocite",
+  "domain": "17-taille-et-conduite",
+  "title": {
+    "fr": "Taille et précocité"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras si couper ton piment retarde ou avance les fruits, et ce qu'on sait de la durée du retard."
+  },
+  "brief": {
+    "fr": "Page niveau 2. Lien entre taille et date des premiers fruits. Retard après une coupe précoce : une à trois semaines selon des cultivateurs (Pepper Geek, Chilli King, Epic, Sandia : E et D), jamais mesuré sur un piment en pot. Saison courte : des guides ne coupent pas, surtout les chinense lents. Autre sens : couper tard pour mûrir ce qui est là (Savvy, Epic : D). Mon Jardin Potager : étêter à douze ou quinze fruits, sans dire que cela mûrit plus tôt. Gerbeaud : le « trois ou quatre tiges » est pour l'aubergine, pas pour le piment. Acharya 2022 non repris (DOI introuvable chez Crossref). Aryal 2023 (A) mesure nombre de fruits et rendement, pas la date. Deux colonnes : couper tôt, couper tard. Sécurité : outil coupant avec un adulte, désinfection. Aucun nom de mois."
+  },
+  "body": [],
+  "related": [
+    "pourquoi-tailler",
+    "quand-ne-pas-tailler",
+    "pincement",
+    "topping",
+    "taille-de-formation",
+    "taille-et-rendement",
+    "taille-pour-limiter-la-hauteur",
+    "premieres-fleurs-les-garder-ou-les-retirer",
+    "saison-courte",
+    "accelerer-la-maturation-en-fin-de-saison",
+    "premieres-gelees",
+    "hygiene-du-materiel",
+    "annuum",
+    "chinense"
+  ],
+  "tags": [
+    "taille",
+    "precocite",
+    "saison-courte",
+    "conduite"
+  ],
+  "screens": [
+    {
+      "id": "la-question",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Couper : fruits plus tôt ?"
+      },
+      "text": {
+        "fr": "Couper la pointe d'un jeune piment le fait pousser en branches avant de donner des fruits. Des cultivateurs disent que cela retarde les premiers fruits."
+      },
+      "details": {
+        "text": {
+          "fr": "Homestead and Chill (D) : couper un jeune plant peut retarder un peu la formation des fruits, car la plante pense d'abord à ses branches. Chilli King (E) : couper le bout est un stress qui arrête le plant. Cette page parle du piment cultivé pour ses fruits ; la taille pour la forme ou la hauteur est dans « Taille de formation » et « Taille pour limiter la hauteur »."
+        },
+        "sources": [
+          {
+            "label": "Homestead and Chill, Topping pepper plants",
+            "url": "https://homesteadandchill.com/topping-pepper-plants/",
+            "grade": "D"
+          },
+          {
+            "label": "The Chilli King, How to pinch out chilli plants",
+            "url": "https://www.thechilliking.com/how-to-pinch-out-chilli-plants/",
+            "grade": "E"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-retard",
+      "icon": "clock",
+      "title": {
+        "fr": "Un retard d'une à trois semaines"
+      },
+      "text": {
+        "fr": "Des cultivateurs comptent une à trois semaines d'arrêt après la coupe. Ce sont leurs mesures à eux, et aucune étude lue ne chiffre ce retard."
+      },
+      "details": {
+        "text": {
+          "fr": "Pepper Geek (E) : un arrêt d'une à deux semaines, qui ne vaut pas la peine dans leur région (zone 6b). Chilli King (E) : un arrêt d'une à trois semaines, le plant semble figé quelques jours à deux semaines. Epic Gardening (D) : la coupe retarde la récolte d'environ deux semaines. Sandia Seed (D) : couper peut ralentir le plant au début, donc réduire la récolte avant la gelée en saison courte. Ces chiffres viennent de jardins et de serres, pas d'un piment en pot. Un essai au champ (Aryal 2023, A) a mesuré le nombre de fruits et la récolte selon la date de pincement, pas la date des premiers fruits. Un autre essai publié sur le double pincement n'a pas pu être vérifié (son identifiant est introuvable chez Crossref) : il n'est pas repris."
+        },
+        "sources": [
+          {
+            "label": "Pepper Geek, Pruning pepper plants",
+            "url": "https://peppergeek.com/pruning-pepper-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "The Chilli King, How to pinch out chilli plants",
+            "url": "https://www.thechilliking.com/how-to-pinch-out-chilli-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "Epic Gardening, How to pinch your pepper plants for a better crop",
+            "url": "https://www.epicgardening.com/pinch-pepper-plants/",
+            "grade": "D"
+          },
+          {
+            "label": "Sandia Seed, When to top pepper plants (2025)",
+            "url": "https://www.sandiaseed.com/blogs/news/when-to-top-pepper-plants",
+            "grade": "D"
+          },
+          {
+            "label": "Aryal et coll. 2023, Effect of pinching on the growth and yield of chili, Turkish J. Food Agric. Sci. (résumé)",
+            "url": "https://doi.org/10.53663/turjfas.1359572",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "saison-courte",
+      "icon": "snowflake",
+      "title": {
+        "fr": "Si la saison est courte"
+      },
+      "text": {
+        "fr": "Quand l'été est court, ce retard peut coûter des fruits. Des cultivateurs ne coupent donc pas du tout, surtout les piments lents comme l'habanero."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Couper tôt : des branches d'abord, des fruits un peu plus tard."
+          },
+          {
+            "fr": "Ne pas couper : un plant plus haut, des fruits parfois plus tôt."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Chilli King (E) : dans un été britannique, des semaines perdues comptent surtout pour les chinense lents (habanero, naga, Carolina Reaper) ; des échanges entre cultivateurs disent que les plants non coupés donnent souvent autant, et plus tôt. Pepper Geek (E) : en zone 6 ou plus froide, il ne conseille pas de couper. Sandia Seed (D) : couper peut aider en petit pot ou sous lampe pour garder le plant bas. Pour la liste des cas où ne pas couper : « Quand ne pas tailler ? »."
+        },
+        "sources": [
+          {
+            "label": "The Chilli King, How to pinch out chilli plants",
+            "url": "https://www.thechilliking.com/how-to-pinch-out-chilli-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "Pepper Geek, Pruning pepper plants",
+            "url": "https://peppergeek.com/pruning-pepper-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "Sandia Seed, When to top pepper plants (2025)",
+            "url": "https://www.sandiaseed.com/blogs/news/when-to-top-pepper-plants",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "premieres-fleurs",
+      "icon": "flower",
+      "title": {
+        "fr": "Et les premières fleurs ?"
+      },
+      "text": {
+        "fr": "Des cultivateurs retirent aussi les premières fleurs d'un petit plant, pour qu'il pousse d'abord. Le détail est dans « Premières fleurs : les garder ou les retirer ? »."
+      },
+      "details": {
+        "text": {
+          "fr": "Savvy Gardening (D) : couper les fleurs pendant deux à trois semaines après la plantation aide les racines. Epic Gardening (D) : retirer les premières fleurs d'un plant de moins de 20 cm environ, pendant deux à trois semaines après la plantation. Sandia Seed (D) : pincer les premières fleurs d'un jeune plant avant la plantation. Chilli King (E) : il retire les fleurs apparues sous la lampe quand le plant sort au froid. Aucune de ces pages ne mesure la date des premiers fruits."
+        },
+        "sources": [
+          {
+            "label": "Savvy Gardening, Pruning pepper plants for improved plant health and yields",
+            "url": "https://savvygardening.com/pruning-pepper-plants/",
+            "grade": "D"
+          },
+          {
+            "label": "Epic Gardening, How to pinch your pepper plants for a better crop",
+            "url": "https://www.epicgardening.com/pinch-pepper-plants/",
+            "grade": "D"
+          },
+          {
+            "label": "Sandia Seed, When to top pepper plants (2025)",
+            "url": "https://www.sandiaseed.com/blogs/news/when-to-top-pepper-plants",
+            "grade": "D"
+          },
+          {
+            "label": "The Chilli King, How to pinch out chilli plants",
+            "url": "https://www.thechilliking.com/how-to-pinch-out-chilli-plants/",
+            "grade": "E"
+          }
+        ]
+      }
+    },
+    {
+      "id": "couper-tard",
+      "icon": "calendar",
+      "title": {
+        "fr": "Couper tard pour mûrir"
+      },
+      "text": {
+        "fr": "En fin de saison, des guides coupent toutes les pointes trois à quatre semaines avant la première gelée. Le plant met alors son énergie dans les fruits déjà là."
+      },
+      "details": {
+        "text": {
+          "fr": "Savvy Gardening (D) : couper tous les points de croissance trois à quatre semaines avant la première gelée attendue, et retirer les fleurs et les petits fruits qui ne mûriront pas avant le gel. Epic Gardening (D) : si la gelée approche, pincer aussi les nouvelles fleurs. Aucun essai lu ne mesure l'effet sur la maturité. Voir « Accélérer la maturation en fin de saison »."
+        },
+        "sources": [
+          {
+            "label": "Savvy Gardening, Pruning pepper plants for improved plant health and yields",
+            "url": "https://savvygardening.com/pruning-pepper-plants/",
+            "grade": "D"
+          },
+          {
+            "label": "Epic Gardening, How to pinch your pepper plants for a better crop",
+            "url": "https://www.epicgardening.com/pinch-pepper-plants/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "douze-fruits",
+      "icon": "fruit",
+      "title": {
+        "fr": "Étêter vers douze fruits"
+      },
+      "text": {
+        "fr": "Un guide français étête la tige principale quand elle porte une douzaine ou une quinzaine de fruits. Il ne dit pas si ces fruits mûrissent plus tôt."
+      },
+      "details": {
+        "text": {
+          "fr": "Mon Jardin Potager (E) : le pincement du poivron et du piment limite la production de fruits et garantit le bon développement des premiers ; sans étêtage, d'autres fruits apparaissent et l'énergie s'éparpille. Gerbeaud (E) range le piment parmi les légumes habituellement pincés pour « accélérer l'apparition des fruits », sans consigne propre au piment ; ses « trois ou quatre tiges » concernent l'aubergine, pas le piment. Ces deux fiches sont du potager de pleine terre."
+        },
+        "sources": [
+          {
+            "label": "Mon Jardin Potager, Le pincement des légumes",
+            "url": "https://www.mon-jardin-potager.com/guide-pratique/le-pincement-des-legumes/",
+            "grade": "E"
+          },
+          {
+            "label": "Gerbeaud, Pourquoi et comment pincer les légumes d'été",
+            "url": "https://www.gerbeaud.com/jardin/fiches/legumes-taille.php",
+            "grade": "E"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "search",
+      "title": {
+        "fr": "Ce qu'on ne sait pas"
+      },
+      "text": {
+        "fr": "Aucune étude lue ne compare les premiers fruits d'un piment coupé et non coupé, en pot, sous une lampe ou à la fenêtre. Pour décider, pense à la longueur de ta saison."
+      },
+      "details": {
+        "text": {
+          "fr": "La recherche a été faite dans des guides de cultivateurs, des fiches de jardinage et des bases d'articles : une étude plus récente peut exister. Par espèce, les cultivateurs disent que les annuum se remettent vite et que les chinense sont lents à mûrir (Chilli King, E) : voir « Taille de formation »."
+        },
+        "sources": [
+          {
+            "label": "The Chilli King, How to pinch out chilli plants",
+            "url": "https://www.thechilliking.com/how-to-pinch-out-chilli-plants/",
+            "grade": "E"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "shield",
+      "title": {
+        "fr": "Si tu coupes : un adulte"
+      },
+      "text": {
+        "fr": "Un outil propre et coupant se manipule avec un adulte ou sous sa surveillance. Désinfecte la lame entre deux plants, comme dans « Hygiène du matériel »."
+      },
+      "details": {
+        "text": {
+          "fr": "Par prudence, cette page reprend les gestes de la page « Hygiène du matériel ». Un sécateur ou des ciseaux coupent net, donc blessent. Un adulte met des gants si le plant porte des piments forts, puis se lave les mains."
+        },
+        "sources": []
+      }
+    }
+  ]
+}
