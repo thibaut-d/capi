@@ -2752,3 +2752,31 @@ Aucune photo libre posée (pas de fichier Commons vérifié pour ces montages). 
 - Style : coupe simple d'une colonne verticale, fond ivoire, pinceau (charte § 2), aucun texte dans l'image
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Brief : une colonne haute avec trois étages de petites plantes (herbes et salades, pas de piment) dans des pots à filet, une cuve à pied avec une pompe, un tuyau qui monte l'eau au sommet, et de fines flèches qui descendent le long des étages. Aucun chiffre.
+
+## Pages Nutrition, excès : azote, K/Mg/Ca/P, oligoéléments, bore (2026-12-08)
+
+Aucune photo libre posée : Commons n'a pas été fouillé pour ces signes, et aucune source lue ne donne de photo libre de piment atteint d'un excès. Trois images seraient utiles, photoréalistes et signalées comme générées, sans texte.
+
+### guide/exces-d-azote-feuilles-en-griffe/plant-tres-feuillu.webp
+- Statut : todo
+- Écran : exces-d-azote-feuilles-en-griffe / beaucoup-de-vert
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Un plant de piment en pot, très feuillu, aux feuilles larges d'un vert foncé, avec seulement deux ou trois fleurs et aucun fruit, posé à côté d'un plant de même taille plus aéré, avec des fleurs et de petits fruits verts. Même terreau, mêmes pots, fond neutre calme. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
+
+### guide/exces-d-oligoelements-mn-zn-cu-fe/eau-qui-sort-du-pot.webp
+- Statut : todo
+- Écran : exces-d-oligoelements-mn-zn-cu-fe / verifier
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Un pot de piment en terreau posé sur un bac transparent propre, de l'eau claire qui vient de sortir des trous du fond et qui s'est recueillie dans le bac, un pH-mètre à stylo posé à côté sur un plan de travail. Grande zone calme pour le texte. Aucun texte, aucun chiffre sur l'appareil, aucune lettre, aucune marque, aucune main.
+
+### guide/toxicite-au-bore/vieilles-feuilles-abimees.webp
+- Statut : todo
+- Écran : toxicite-au-bore / ce-qu-on-voit
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, objectif macro, lumière naturelle douce. Le bas d'un jeune plant de piment : les trois plus vieilles feuilles sont creusées en coupe et froissées, jaunes entre les nervures restées vertes, avec de petites taches brunes sèches le long du bord ; les feuilles du haut sont vertes et normales. Fond neutre calme. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.

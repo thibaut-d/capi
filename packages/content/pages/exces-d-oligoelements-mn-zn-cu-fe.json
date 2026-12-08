@@ -1,0 +1,351 @@
+{
+  "id": "exces-d-oligoelements-mn-zn-cu-fe",
+  "domain": "10-nutrition",
+  "title": {
+    "fr": "Excès d'oligoéléments (Mn, Zn, Cu, Fe)"
+  },
+  "level": 3,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras pourquoi un pH trop bas peut donner trop de fer, de manganèse ou de zinc, et quoi vérifier."
+  },
+  "brief": {
+    "fr": "Excès de Mn, Zn, Cu, Fe : le pH bas les rend plus solubles (Oklahoma State, MSU, Purdue, Cornell, UC IPM). Signes lus : manganèse et zinc sur concombre (NSW), fer sur piment jeune en eau (Xu 2026, A). Aucun signe lu pour le cuivre sur piment. Sosies : manque de fer, pH haut. Correction : pH d'abord (adulte), rinçage, source de zinc ou de tuyaux galvanisés. Aucune dose, aucun seuil de pot. Sources : sources/guide/10-nutrition/sources.md, section Pages du lot Nutrition, excès (2026-12-08)."
+  },
+  "body": [],
+  "related": [
+    "oligoelements",
+    "fer",
+    "comprendre-le-ph",
+    "mesurer-le-ph",
+    "carence-ou-probleme-de-ph",
+    "carence-ou-exces-d-engrais",
+    "exces-d-engrais",
+    "corriger-une-carence-verifier-avant-d-agir",
+    "macroelements",
+    "comment-la-plante-absorbe-les-nutriments",
+    "feuilles-jaunes",
+    "bords-des-feuilles-bruns",
+    "mesurer-le-runoff",
+    "toxicite-au-bore",
+    "exces-de-potassium-de-magnesium-de-calcium-de-phosphore"
+  ],
+  "tags": [
+    "oligoelements",
+    "manganese",
+    "zinc",
+    "cuivre",
+    "fer",
+    "exces",
+    "ph"
+  ],
+  "screens": [
+    {
+      "id": "petite-marge",
+      "icon": "scales",
+      "title": {
+        "fr": "Très peu, mais pas trop"
+      },
+      "text": {
+        "fr": "Un oligoélément est un élément dont la plante n'a besoin qu'en toutes petites quantités. Le manque comme l'excès peuvent l'abîmer."
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State : les oligoéléments sont nécessaires en petites quantités ; trop peu freine la croissance, trop peut donner une toxicité et abîmer les plantes. La page « Oligoéléments » dit ce que veut dire « oligo ». Cette page traite le fer, le manganèse, le zinc et le cuivre ; le bore a sa propre page, « Toxicité au bore »."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Greenhouse growth media sampling, testing and interpretations",
+            "url": "https://extension.okstate.edu/fact-sheets/greenhouse-growth-media-sampling-testing-and-interpretations.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-ph-trop-bas",
+      "icon": "flask",
+      "title": {
+        "fr": "Souvent, le pH est trop bas"
+      },
+      "text": {
+        "fr": "Quand le pH est trop bas, le fer, le manganèse et le zinc deviennent plus solubles. La plante peut alors en prendre trop."
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (terreaux de serre) : quand le pH monte, la plupart des oligoéléments deviennent moins disponibles ; un pH haut peut donner des manques et un pH bas, sous 5,5, des toxicités ; garder le pH dans la plage est la meilleure parade. MSU : sous 5,0 pour beaucoup de cultures, le fer, le manganèse, le zinc et le bore se dissolvent mieux ; le géranium, qui absorbe très bien le fer, montre alors des bords jaunes, des taches brunes et des feuilles en coupe. Purdue : le même risque pour l'œillet d'Inde, le lisianthus ou le pentas. UC IPM (plantes de paysage) : sous environ 5,5, des toxicités au cuivre et au manganèse peuvent apparaître. Ces seuils viennent de plantes de serre et de jardin, pas du piment : la plage visée en pot est dans « Comprendre le pH ». La page ne chiffre pas un excès pour un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Greenhouse growth media sampling, testing and interpretations",
+            "url": "https://extension.okstate.edu/fact-sheets/greenhouse-growth-media-sampling-testing-and-interpretations.html",
+            "grade": "B"
+          },
+          {
+            "label": "MSU Extension, Low pH induces iron and manganese toxicity in geraniums",
+            "url": "https://www.canr.msu.edu/news/low_ph_induces_iron_and_manganese_toxicity_in_geraniums",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, HO-242-W, Alkalinity management in soilless substrates",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, pH problems (plantes de paysage)",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISORDERS/phproblems.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "par-element",
+      "icon": "eye",
+      "title": {
+        "fr": "Signe et cause, par élément"
+      },
+      "text": {
+        "fr": "Ces signes sont décrits sur d'autres plantes. Pour le piment, seul un excès de fer est décrit, sur de jeunes plants en eau."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Manganèse : petites taches brun-rouge entre les nervures des vieilles feuilles (concombre). Cause : pH bas, terreau noyé."
+          },
+          {
+            "fr": "Zinc : jeunes feuilles vert pâle, petites taches brun clair (concombre). Cause : eau ou tuyaux galvanisés, produit trop dosé."
+          },
+          {
+            "fr": "Fer : feuilles gaufrées à taches blanches, racines freinées (jeune piment en eau)."
+          },
+          {
+            "fr": "Cuivre : aucun signe décrit chez le piment. Un pH bas peut en laisser passer trop (jardin)."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NSW DPI (concombre de serre) : toxicité au manganèse = nombreuses petites taches brun-rouge entre les nervures des plus vieilles feuilles et sur les pétioles, puis tissu pâle autour ; elle va avec un sol acide ou noyé. Toxicité au zinc = chlorose vert pâle des feuilles neuves, parfois de minuscules taches brun clair entre les nervures ; elle peut venir d'une eau contaminée, de tuyaux ou de structures galvanisés, ou d'un supplément trop dosé. Xu et al. 2026 (A, jeunes plants de piment en eau, résumé lu) : un excès de fer a donné des feuilles gaufrées à taches blanches et des racines freinées, un manque du jaune entre les nervures. UC IPM (pH) : cuivre et manganèse en toxicité possible sous environ 5,5. MSU et Cornell : feuilles bronzées sur les vieilles feuilles du géranium et de l'œillet d'Inde à pH bas. Aucune source lue ne décrit un excès de cuivre, de manganèse ou de zinc sur piment ; un excès de fer en pot n'est pas décrit non plus."
+        },
+        "sources": [
+          {
+            "label": "NSW DPI, Nutrient disorders of greenhouse Lebanese cucumbers (concombre de serre)",
+            "url": "https://www.dpi.nsw.gov.au/agriculture/horticulture/greenhouse/pests,-diseases-and-disorders/cucumber-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Xu et al. 2026, Iron homeostasis in pepper under iron deficiency and excess, Physiologia Plantarum (résumé)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42020922/",
+            "grade": "A"
+          },
+          {
+            "label": "UC IPM, pH problems (plantes de paysage)",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISORDERS/phproblems.html",
+            "grade": "B"
+          },
+          {
+            "label": "MSU Extension, Testing and corrective procedures for low substrate pH",
+            "url": "https://www.canr.msu.edu/news/testing_and_corrective_procedures_for_low_substrate_ph",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ca-ressemble-a-un-manque",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Ça ressemble à un manque"
+      },
+      "text": {
+        "fr": "Un excès de manganèse peut causer un manque de fer. Un pH trop haut gêne aussi le fer, le manganèse et le zinc."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Jeunes feuilles jaunes aux nervures vertes : manque de fer, ou excès de manganèse. Lis « Fer »."
+          },
+          {
+            "fr": "Jaune ou taches après un changement de pH : lis « Carence ou problème de pH ? »."
+          },
+          {
+            "fr": "Plant pâle sans cause claire : lis « Carence ou excès d'engrais ? »."
+          },
+          {
+            "fr": "Bords bruns : sels, eau, vent ou chaleur. Lis « Bords des feuilles bruns »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NSW DPI : la toxicité au manganèse peut provoquer un manque de fer. UC IPM (pH) : un pH haut réduit la disponibilité du fer, du manganèse et du zinc, et ses signes imitent ceux de ces manques. Cornell : des carences différentes se ressemblent et des causes sans lien avec l'engrais donnent aussi des signes sur les feuilles. Les pages « Fer », « Carence ou problème de pH ? », « Carence ou excès d'engrais ? » et « Bords des feuilles bruns » détaillent chaque cas."
+        },
+        "sources": [
+          {
+            "label": "NSW DPI, Nutrient disorders of greenhouse Lebanese cucumbers (concombre de serre)",
+            "url": "https://www.dpi.nsw.gov.au/agriculture/horticulture/greenhouse/pests,-diseases-and-disorders/cucumber-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, pH problems (plantes de paysage)",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISORDERS/phproblems.html",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verifier",
+      "icon": "search",
+      "title": {
+        "fr": "Vérifie avant d'agir"
+      },
+      "text": {
+        "fr": "Le pH passe en premier, car il change ce que la plante peut prendre. Les autres contrôles suivent."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Le pH de l'eau qui sort du pot. Un adulte le mesure."
+          },
+          {
+            "fr": "L'EC de la même eau, la quantité de sels."
+          },
+          {
+            "fr": "L'étiquette : quels oligoéléments, quelle dose, à quelle fréquence ?"
+          },
+          {
+            "fr": "L'eau et le matériel : tuyaux ou structures galvanisés, eau de puits."
+          },
+          {
+            "fr": "Au moindre doute, un test du terreau ou d'une feuille par un laboratoire."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State : un pH hors plage laisse craindre un déséquilibre d'éléments, et de forts taux de certains oligoéléments peuvent venir de l'eau d'arrosage ; corriger un manque ou une toxicité peut prendre deux à quatre semaines. NSW DPI : sources possibles de zinc = eau contaminée, tuyaux galvanisés. L'ordre place le pH en premier parce que les guides de serre le relient à ces excès et que Cornell dit qu'il décide de ce que la plante prend, pas parce qu'une source le classe par fréquence. « Mesurer le pH » et « Mesurer le runoff » donnent les méthodes. Aucune source lue ne dit où faire tester le terreau d'un pot."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Greenhouse growth media sampling, testing and interpretations",
+            "url": "https://extension.okstate.edu/fact-sheets/greenhouse-growth-media-sampling-testing-and-interpretations.html",
+            "grade": "B"
+          },
+          {
+            "label": "NSW DPI, Nutrient disorders of greenhouse Lebanese cucumbers (concombre de serre)",
+            "url": "https://www.dpi.nsw.gov.au/agriculture/horticulture/greenhouse/pests,-diseases-and-disorders/cucumber-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "agir",
+      "icon": "shield",
+      "title": {
+        "fr": "Corriger la cause, pas la couleur"
+      },
+      "text": {
+        "fr": "Si le pH est trop bas, montre le chiffre à un adulte : lui seul le corrige. Un rinçage par le haut peut aider."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Montre le chiffre du pH à un adulte, qui lit l'étiquette et porte des gants."
+          },
+          {
+            "fr": "Fais rincer le terreau par le haut, avec un adulte, puis mesurer l'EC."
+          },
+          {
+            "fr": "Dans un petit pot, change le terreau avec un adulte."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N'ajoute aucun oligoélément pour « compenser »."
+          },
+          {
+            "fr": "Ne mélange jamais deux produits."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State : si les oligoéléments sont élevés, envisager de rincer tous les nutriments du terreau puis de reprendre le programme ; si l'eau en apporte trop, une osmose inverse peut être nécessaire ; garder le pH dans la plage est la meilleure parade. MSU (serre) : corriger seulement un pH très bas (sous 5,5), en triant les plants touchés. NSW DPI : manganèse, chaux et meilleur drainage ; zinc, ne donner un supplément que comme l'indique le fabricant. Les produits qui montent le pH sont réservés aux adultes : aucune dose n'est donnée ici. Ces conseils viennent de plantes de serre, pas du piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Greenhouse growth media sampling, testing and interpretations",
+            "url": "https://extension.okstate.edu/fact-sheets/greenhouse-growth-media-sampling-testing-and-interpretations.html",
+            "grade": "B"
+          },
+          {
+            "label": "MSU Extension, Low pH induces iron and manganese toxicity in geraniums",
+            "url": "https://www.canr.msu.edu/news/low_ph_induces_iron_and_manganese_toxicity_in_geraniums",
+            "grade": "B"
+          },
+          {
+            "label": "NSW DPI, Nutrient disorders of greenhouse Lebanese cucumbers (concombre de serre)",
+            "url": "https://www.dpi.nsw.gov.au/agriculture/horticulture/greenhouse/pests,-diseases-and-disorders/cucumber-nutrition",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "glove",
+      "title": {
+        "fr": "Engrais et sels en sécurité"
+      },
+      "text": {
+        "fr": "Range engrais, sels et produits de pH hors de portée des enfants et des animaux. Un adulte les dose et les manipule, avec des gants."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Produit sur la peau ou dans les yeux : rince longtemps à l'eau."
+          },
+          {
+            "fr": "Produit avalé : un adulte appelle un centre antipoison."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne mélange jamais deux produits."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : un engrais est irritant, on rince la peau et les yeux, et on appelle un centre antipoison en cas d'ingestion ; il se range hors de portée des enfants. Les gants pour un produit concentré, le dosage par un adulte et le non-mélange de deux produits sont des prudences de la page : aucune fiche lue ne les écrit pour cet engrais. Aucune dose n'est donnée ici : on suit l'étiquette."
+        },
+        "sources": [
+          {
+            "label": "Poison Control, Lawn chemicals",
+            "url": "https://www.poison.org/articles/lawn-chemicals",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

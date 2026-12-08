@@ -1,0 +1,374 @@
+{
+  "id": "exces-de-potassium-de-magnesium-de-calcium-de-phosphore",
+  "domain": "10-nutrition",
+  "title": {
+    "fr": "Excès de potassium, de magnésium, de calcium, de phosphore"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras pourquoi un excès d'un élément ressemble à un manque d'un autre, et quoi vérifier avant d'agir."
+  },
+  "brief": {
+    "fr": "Antagonismes seulement s'ils sont lus : K gêne Mg (UC IPM, NSW, SDSU), Mg gêne Ca (Clemson, Lu 2021 sur piment), P gêne Zn et Fe (Alabama, Colorado State, jardin), Ca en excès : aucun signe lu sur piment, seulement Ropokis 2021 en hydroponie fermée. Chaque excès ressemble à une carence : liens vers les pages carence ou excès. Vérification avant d'agir : étiquette, EC et pH du drainage, âge des feuilles, laboratoire. Geste non chimique d'abord. Aucune dose, aucun seuil de pot. Sources : sources/guide/10-nutrition/sources.md, section Pages du lot Nutrition, excès (2026-12-08)."
+  },
+  "body": [],
+  "related": [
+    "exces-d-engrais",
+    "carence-ou-exces-d-engrais",
+    "potassium",
+    "magnesium",
+    "calcium",
+    "phosphore",
+    "fer",
+    "calmag",
+    "macroelements",
+    "corriger-une-carence-verifier-avant-d-agir",
+    "carence-ou-probleme-de-ph",
+    "fruit-noir-au-bout",
+    "comment-la-plante-absorbe-les-nutriments",
+    "mesurer-le-runoff",
+    "accumulation-de-sels",
+    "exces-d-oligoelements-mn-zn-cu-fe"
+  ],
+  "tags": [
+    "potassium",
+    "magnesium",
+    "calcium",
+    "phosphore",
+    "exces",
+    "antagonisme"
+  ],
+  "screens": [
+    {
+      "id": "ils-se-genent",
+      "icon": "scales",
+      "title": {
+        "fr": "Un excès en bloque un autre"
+      },
+      "text": {
+        "fr": "Les éléments d'un engrais se gênent entre eux. Trop de l'un peut empêcher la plante de prendre l'autre, et ressembler à un manque."
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM (plantes d'ornement et arbres) : une forte concentration de potassium réduit la disponibilité du magnésium, et un excès de magnésium rend le potassium indisponible. Clemson (jardin) : si le sol a déjà assez de magnésium, en ajouter gêne l'entrée du calcium. Alabama (jardin) : trop de phosphore, surtout avec un pH au-dessus de 6,5, peut causer des manques de zinc et de fer, difficiles à corriger parce qu'ils viennent d'un déséquilibre et non d'un simple manque. Sur piment (champ), Lu et al. 2021 (A, résumé lu) : plus de magnésium a fait baisser le calcium, le zinc et la vitamine C du fruit. Ces textes parlent de jardin, de serre et de plein champ, pas d'un piment en pot, et ne donnent aucune quantité qui bloque."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Potassium deficiency (plantes d'ornement et arbres)",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISORDERS/potassiumdeficiency.html",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson HGIC, Epsom salt in the garden: is it truly needed?",
+            "url": "https://hgic.clemson.edu/epsom-salt/",
+            "grade": "B"
+          },
+          {
+            "label": "Alabama Extension (Auburn), Excessive phosphorus in garden soils",
+            "url": "https://www.aces.edu/blog/topics/vegetables-lawn-garden/excessive-phosphorus-in-garden-soils/",
+            "grade": "B"
+          },
+          {
+            "label": "Lu et al. 2021, Nutritional quality and health risk of pepper fruit as affected by magnesium fertilization (résumé)",
+            "url": "https://doi.org/10.1002/jsfa.10670",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quel-exces-gene-quoi",
+      "icon": "flask",
+      "title": {
+        "fr": "Quel excès gêne quoi ?"
+      },
+      "text": {
+        "fr": "Ces liens sont décrits au jardin et en serre. Pour un piment en pot, on ne connaît pas la quantité qui bloque."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Trop de potassium gêne le magnésium : jaune entre les nervures, en bas. Voir « Magnésium »."
+          },
+          {
+            "fr": "Trop de magnésium gêne le calcium : fruit noir au bout possible. Voir « Fruit noir au bout »."
+          },
+          {
+            "fr": "Trop de phosphore peut gêner le zinc et le fer : jeunes feuilles jaunes aux nervures vertes. Voir « Fer »."
+          },
+          {
+            "fr": "Trop de calcium : aucun signe connu chez le piment. Voir « Calcium »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Potassium vers magnésium : UC IPM, SDSU (tomate sous tunnel : un excès de potassium peut provoquer un manque de magnésium) et NSW DPI (concombre : un manque de magnésium peut venir de fortes doses de potassium). NSW DPI cite aussi un apport fort de potassium ou d'ammonium parmi les facteurs d'un manque de calcium chez le concombre. Magnésium vers calcium : Clemson (pourriture apicale de la tomate, du piment et de l'aubergine aggravée). Phosphore vers zinc et fer : Alabama (le zinc manque aux jeunes feuilles, avec des rayures jaunes entre les nervures ; le fer jaunit les jeunes feuilles aux nervures vertes) ; Colorado State dit qu'un excès de phosphore peut aggraver les manques de fer et de zinc et ajouter des sels. Calcium : aucune page lue ne décrit un excès de calcium du terreau sur piment, la page « Calcium » le dit déjà. Aucune source lue ne classe ces cas par fréquence."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Potassium deficiency (plantes d'ornement et arbres)",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISORDERS/potassiumdeficiency.html",
+            "grade": "B"
+          },
+          {
+            "label": "SDSU Extension, Monitoring and correcting magnesium deficiency in high tunnels (tomate)",
+            "url": "https://extension.sdstate.edu/monitoring-and-correcting-magnesium-deficiency-high-tunnels",
+            "grade": "B"
+          },
+          {
+            "label": "NSW DPI, Nutrient disorders of greenhouse Lebanese cucumbers (concombre de serre)",
+            "url": "https://www.dpi.nsw.gov.au/agriculture/horticulture/greenhouse/pests,-diseases-and-disorders/cucumber-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson HGIC, Epsom salt in the garden: is it truly needed?",
+            "url": "https://hgic.clemson.edu/epsom-salt/",
+            "grade": "B"
+          },
+          {
+            "label": "Alabama Extension (Auburn), Excessive phosphorus in garden soils",
+            "url": "https://www.aces.edu/blog/topics/vegetables-lawn-garden/excessive-phosphorus-in-garden-soils/",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University, Vegetable gardens: soil management and fertilization (GardenNotes 711)",
+            "url": "https://extension.colostate.edu/resource/vegetable-gardens-soil-management-and-fertilization/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ca-ressemble-a-un-manque",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Ça ressemble à un manque"
+      },
+      "text": {
+        "fr": "Le plant montre le manque de l'élément gêné, pas celui de l'élément en excès. Au jardin, un tel déséquilibre est plus dur à corriger qu'un simple manque."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Jaune entre les nervures en bas : manque de magnésium, ou excès de potassium. Lis « Magnésium »."
+          },
+          {
+            "fr": "Jeunes feuilles jaunes aux nervures vertes : fer, pH, froid ou trop de phosphore. Lis « Fer »."
+          },
+          {
+            "fr": "Plant pâle sans cause claire : lis « Carence ou excès d'engrais ? »."
+          },
+          {
+            "fr": "Jaune après un changement de pH : lis « Carence ou problème de pH ? »."
+          },
+          {
+            "fr": "Fruit noir au bout : eau irrégulière, sels ou trop de magnésium. Lis « Fruit noir au bout »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Alabama : les manques de zinc et de fer causés par un excès de phosphore viennent d'un déséquilibre et non d'un simple manque, donc difficiles à corriger ; la meilleure solution est de prévenir par un test de sol. Cornell : des signes de carences différentes peuvent se ressembler, et des problèmes sans lien avec l'engrais donnent aussi des signes sur les feuilles. Les pages « Fer », « Magnésium », « Fruit noir au bout », « Carence ou excès d'engrais ? » et « Carence ou problème de pH ? » détaillent chaque cas. Ces textes parlent de jardin, pas d'un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Alabama Extension (Auburn), Excessive phosphorus in garden soils",
+            "url": "https://www.aces.edu/blog/topics/vegetables-lawn-garden/excessive-phosphorus-in-garden-soils/",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verifier",
+      "icon": "search",
+      "title": {
+        "fr": "Mesure avant d'agir"
+      },
+      "text": {
+        "fr": "Contrôle d'abord ces points. Ils vont du plus simple au plus compliqué, sans dire quelle cause est la plus probable."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "L'étiquette et la dose. Quels éléments as-tu donnés, et combien de fois ?"
+          },
+          {
+            "fr": "L'EC et le pH de l'eau qui sort du pot. Un adulte les mesure."
+          },
+          {
+            "fr": "L'eau et les racines : elles donnent les mêmes signes."
+          },
+          {
+            "fr": "L'âge des feuilles touchées : vieilles feuilles du bas, ou jeunes feuilles du haut ?"
+          },
+          {
+            "fr": "Au moindre doute, un test du terreau ou d'une feuille par un laboratoire."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Clemson : un test de laboratoire est plus fiable qu'un kit maison. SDSU : n'apporter du sel d'Epsom que si des signes de manque sont visibles, et tester avant d'ajouter (Alabama pour le sol). Cornell : l'humidité, la température et le pH décident de ce que la plante prend, et un manque d'un élément mobile se voit d'abord sur les vieilles feuilles, un élément peu mobile sur les jeunes. L'EC dit la quantité totale de sels, pas lesquels : voir « Mesurer le runoff ». Aucune source lue ne dit où faire tester le terreau d'un pot, ni quel chiffre d'EC ou de pH est dangereux pour un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Clemson HGIC, Epsom salt in the garden: is it truly needed?",
+            "url": "https://hgic.clemson.edu/epsom-salt/",
+            "grade": "B"
+          },
+          {
+            "label": "SDSU Extension, Monitoring and correcting magnesium deficiency in high tunnels (tomate)",
+            "url": "https://extension.sdstate.edu/monitoring-and-correcting-magnesium-deficiency-high-tunnels",
+            "grade": "B"
+          },
+          {
+            "label": "Alabama Extension (Auburn), Excessive phosphorus in garden soils",
+            "url": "https://www.aces.edu/blog/topics/vegetables-lawn-garden/excessive-phosphorus-in-garden-soils/",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "agir",
+      "icon": "shield",
+      "title": {
+        "fr": "D'abord sans produit"
+      },
+      "text": {
+        "fr": "Arrête l'engrais le temps de vérifier. Un adulte rince ou rempote, avec des gants pour un produit concentré."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Fais rincer le terreau par le haut, avec un adulte, puis mesurer l'EC."
+          },
+          {
+            "fr": "Dans un petit pot très chargé en sels, change le terreau avec un adulte."
+          },
+          {
+            "fr": "Relis l'étiquette avant de redonner de l'engrais."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N'ajoute pas de CalMag ni de sel d'Epsom pour « compenser »."
+          },
+          {
+            "fr": "Ne rince pas un pot sans trous."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Clemson : trop de sulfate de magnésium laisse des sels autour des racines, et un rinçage à l'eau aide si l'on craint une accumulation. SDSU : ne pas mélanger le sel d'Epsom à un autre engrais soluble, et ne l'utiliser qu'avec des signes visibles. Alabama : sur un sol déjà très riche en phosphore, préférer un engrais pauvre en phosphore, d'après un test de sol (jardin). Maryland et Colorado State : rincer, changer le terreau d'un petit pot très chargé. Aucune source lue ne donne la quantité d'eau d'un rinçage, ni la dose de reprise pour un piment en pot. Voir « Excès d'engrais » et « CalMag »."
+        },
+        "sources": [
+          {
+            "label": "Clemson HGIC, Epsom salt in the garden: is it truly needed?",
+            "url": "https://hgic.clemson.edu/epsom-salt/",
+            "grade": "B"
+          },
+          {
+            "label": "SDSU Extension, Monitoring and correcting magnesium deficiency in high tunnels (tomate)",
+            "url": "https://extension.sdstate.edu/monitoring-and-correcting-magnesium-deficiency-high-tunnels",
+            "grade": "B"
+          },
+          {
+            "label": "Alabama Extension (Auburn), Excessive phosphorus in garden soils",
+            "url": "https://www.aces.edu/blog/topics/vegetables-lawn-garden/excessive-phosphorus-in-garden-soils/",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Fertilizer toxicity or high soluble salts in indoor plants",
+            "url": "https://extension.umd.edu/resource/fertilizer-toxicity-or-high-soluble-salts-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University, PlantTalk 1339, Leaching salts from potting mixes",
+            "url": "https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calcium-en-boucle",
+      "icon": "droplet",
+      "title": {
+        "fr": "Trop de calcium : un cas"
+      },
+      "text": {
+        "fr": "Dans une culture sans terre où l'eau repasse en boucle, trop de calcium a fait monter les sels et freiné des poivrons. Pour un pot arrosé à la main, on ne connaît pas de seuil."
+      },
+      "details": {
+        "text": {
+          "fr": "Ropokis et al. 2021 (A, poivron doux en hydroponie fermée, résumé lu) : une eau d'arrosage à 3,0, 4,5 ou 6,0 mmol/L de calcium a fait monter le calcium de la solution qui repasse en boucle à 17, 28 puis 37 mmol/L (6,4 à 10,8 dS/m), avec une croissance, un rendement et une absorption d'eau freinés ; à 1,5 mmol/L, pas d'accumulation. Conclusion des auteurs : rester sous 3,0 mmol/L dans l'eau d'une culture sans terre à rejet nul. Ce chiffre vaut pour cette culture hydroponique, pas pour un pot de terreau ni pour une plante arrosée à la main : il n'est donné ici que pour dire que « trop de calcium » existe."
+        },
+        "sources": [
+          {
+            "label": "Ropokis et al. 2021, Sweet pepper in a closed hydroponic system and calcium concentrations (résumé)",
+            "url": "https://doi.org/10.1002/jsfa.11074",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "glove",
+      "title": {
+        "fr": "Engrais et sels en sécurité"
+      },
+      "text": {
+        "fr": "Range l'engrais et les sels hors de portée des enfants et des animaux. Un adulte les dose et les manipule, avec des gants."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Produit sur la peau ou dans les yeux : rince longtemps à l'eau."
+          },
+          {
+            "fr": "Produit avalé : un adulte appelle un centre antipoison."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne mélange jamais deux produits."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : un engrais est irritant, on rince la peau et les yeux, et on appelle un centre antipoison en cas d'ingestion ; il se range hors de portée des enfants. Les gants pour un produit concentré, le dosage par un adulte et le non-mélange de deux produits sont des prudences de la page : aucune fiche lue ne les écrit pour cet engrais. Aucune dose n'est donnée ici : on suit l'étiquette."
+        },
+        "sources": [
+          {
+            "label": "Poison Control, Lawn chemicals",
+            "url": "https://www.poison.org/articles/lawn-chemicals",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

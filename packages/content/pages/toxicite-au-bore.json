@@ -1,0 +1,365 @@
+{
+  "id": "toxicite-au-bore",
+  "domain": "10-nutrition",
+  "title": {
+    "fr": "Toxicité au bore"
+  },
+  "level": 3,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras reconnaître un excès de bore, ce qui lui ressemble, et pourquoi il ne se dose jamais à l'œil."
+  },
+  "brief": {
+    "fr": "Bore : marge étroite pour beaucoup de plantes (UC IPM, MSU, NSW), pas chiffrée sur piment ; poivron : Yermiyahu 2003 (pas de perte jusqu'à 4 mg/L en perlite) et Piñero 2017 (racines touchées d'abord). Signes sur piment : MSU, photo d'un surdosage accidentel (vieilles feuilles creusées, froissées, jaunes entre les nervures, puis taches mortes au bord). Origine : ajout mal dosé, eau ou sol riches dans certains endroits. Geste non chimique : arrêter, rincer. Aucune dose. Sources : sources/guide/10-nutrition/sources.md, section Pages du lot Nutrition, excès (2026-12-08)."
+  },
+  "body": [],
+  "related": [
+    "oligoelements",
+    "exces-d-oligoelements-mn-zn-cu-fe",
+    "exces-d-engrais",
+    "carence-ou-exces-d-engrais",
+    "accumulation-de-sels",
+    "bords-des-feuilles-bruns",
+    "feuilles-jaunes",
+    "mesurer-le-runoff",
+    "mesurer-l-ec",
+    "corriger-une-carence-verifier-avant-d-agir",
+    "lire-une-etiquette-d-engrais",
+    "comment-la-plante-absorbe-les-nutriments",
+    "exces-de-potassium-de-magnesium-de-calcium-de-phosphore"
+  ],
+  "tags": [
+    "bore",
+    "oligoelements",
+    "exces",
+    "toxicite"
+  ],
+  "screens": [
+    {
+      "id": "marge-etroite",
+      "icon": "scales",
+      "title": {
+        "fr": "Une marge très étroite"
+      },
+      "text": {
+        "fr": "Pour beaucoup de plantes, l'écart entre assez et trop de bore est petit. Pour le piment, on ne sait pas où il passe."
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : le bore est essentiel en tout petite quantité, avec une marge étroite entre assez et trop. MSU : l'écart entre une dose utile et une dose toxique peut être petit ; les légumes diffèrent beaucoup, et le piment y est rangé parmi les cultures qui répondent peu au bore ajouté (tableau de légumes de jardin). NSW DPI (concombre) : marge particulièrement étroite. Sur poivron, Yermiyahu et al. 2003 (A, poivron en perlite pendant 200 jours, résumé lu) : pas de perte de pousses ni de rendement jusqu'à 0,37 mM de bore, soit 4 mg/L dans la solution, même salée ; le sel a réduit l'entrée du bore. Piñero et al. 2017 (A, poivron doux, résumé lu) : un excès de bore touche les racines plus que les parties aériennes, et un niveau jugé toxique dans la littérature n'a pas eu d'effet toxique dans leur essai. Les seuils varient donc selon l'espèce, la variété et le milieu : aucun seuil n'est donné pour un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Boron toxicity or other specific ions in excess (plantes de paysage)",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISORDERS/boronexcess.html",
+            "grade": "B"
+          },
+          {
+            "label": "MSU Extension, Boron in vegetables: not too little, not too much",
+            "url": "https://canr.msu.edu/news/boron_in_vegetables_not_too_little_not_too_much",
+            "grade": "B"
+          },
+          {
+            "label": "NSW DPI, Nutrient disorders of greenhouse Lebanese cucumbers (concombre de serre)",
+            "url": "https://www.dpi.nsw.gov.au/agriculture/horticulture/greenhouse/pests,-diseases-and-disorders/cucumber-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Yermiyahu et al. 2003, Response of pepper to boron and salinity under greenhouse conditions (résumé)",
+            "url": "https://agris.fao.org/search/en/records/65df6870b766d82b18018b97",
+            "grade": "A"
+          },
+          {
+            "label": "Piñero et al. 2017, Amelioration of boron toxicity in sweet pepper as affected by calcium management (résumé)",
+            "url": "https://agris.fao.org/search/es/records/65deff81b766d82b18ffbf50",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-voit",
+      "icon": "eye",
+      "title": {
+        "fr": "Ce qu'on voit sur un piment"
+      },
+      "text": {
+        "fr": "Chez de jeunes piments ayant reçu trop de bore par erreur, les plus vieilles feuilles ont été touchées d'abord. Voici la suite."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Les plus vieilles feuilles se creusent et se froissent, jaunes entre les nervures."
+          },
+          {
+            "fr": "Des taches mortes apparaissent le long du bord des feuilles."
+          },
+          {
+            "fr": "Les vieilles feuilles tombent."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "MSU (photo de jeunes piments, surdosage accidentel en station de recherche) : cupules, froissements et jaune entre les nervures des plus vieilles feuilles, puis taches nécrosées le long du bord et chute des feuilles. MSU, pour les légumes en général : feuilles en coupe, bouts de feuilles roussis, bords morts, fruits déformés, plant rabougri, tiges fendues ou liégeuses, mort possible. UC IPM (plantes de paysage) : chez beaucoup de plantes, le bore s'accumule dans les vieilles feuilles, dont les bords et les bouts jaunissent puis brunissent ; chez certaines, les signes touchent les jeunes feuilles. NSW DPI (concombre) : jaune entre les nervures des vieilles feuilles, taches brunes qui se rejoignent, jeunes feuilles pâles et déformées. Ces descriptions viennent d'un seul cas de piment et d'autres plantes ; le piment en pot n'est décrit nulle part. Photos non libres : pas d'image posée."
+        },
+        "sources": [
+          {
+            "label": "MSU Extension, Boron in vegetables: not too little, not too much",
+            "url": "https://canr.msu.edu/news/boron_in_vegetables_not_too_little_not_too_much",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Boron toxicity or other specific ions in excess (plantes de paysage)",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISORDERS/boronexcess.html",
+            "grade": "B"
+          },
+          {
+            "label": "NSW DPI, Nutrient disorders of greenhouse Lebanese cucumbers (concombre de serre)",
+            "url": "https://www.dpi.nsw.gov.au/agriculture/horticulture/greenhouse/pests,-diseases-and-disorders/cucumber-nutrition",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qui-y-ressemble",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Ce qui peut y ressembler"
+      },
+      "text": {
+        "fr": "Des bords jaunes puis bruns viennent aussi des sels, du manque d'eau ou d'un autre élément. Seul un test confirme le bore."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Bords bruns et croûte blanche : sels. Lis « Accumulation de sels »."
+          },
+          {
+            "fr": "Bords bruns, pot qui sèche à fond : eau, vent, chaleur. Lis « Bords des feuilles bruns »."
+          },
+          {
+            "fr": "Jaune entre les nervures : fer, magnésium, manganèse. Lis « Feuilles jaunes »."
+          },
+          {
+            "fr": "Trop d'engrais en général : lis « Carence ou excès d'engrais ? »."
+          },
+          {
+            "fr": "Manque de bore : bout de pousse déformé ou mort. C'est l'inverse."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : les signes d'un excès de bore ou d'autres ions sont difficiles à distinguer entre eux et de ceux d'un excès global de sels ou d'un manque d'eau ; un test de laboratoire propre à chaque ion tranche. MSU : un manque de bore se voit par des points de croissance abîmés ou raccourcis, des feuilles jaunes ou brun-rouge tordues et un plant rosette. Les pages « Accumulation de sels », « Bords des feuilles bruns », « Feuilles jaunes » et « Carence ou excès d'engrais ? » détaillent chaque cas. Aucune source lue ne classe ces causes par fréquence."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Boron toxicity or other specific ions in excess (plantes de paysage)",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISORDERS/boronexcess.html",
+            "grade": "B"
+          },
+          {
+            "label": "MSU Extension, Boron in vegetables: not too little, not too much",
+            "url": "https://canr.msu.edu/news/boron_in_vegetables_not_too_little_not_too_much",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d-ou-il-vient",
+      "icon": "droplet",
+      "title": {
+        "fr": "D'où vient le trop de bore"
+      },
+      "text": {
+        "fr": "Sur les piments touchés, le bore venait d'un ajout trop fort. L'eau d'arrosage ou le sol peuvent aussi en contenir beaucoup, dans certains endroits."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un produit qui contient du bore, trop dosé ou mal mélangé."
+          },
+          {
+            "fr": "Une eau d'arrosage ou de puits riche en bore."
+          },
+          {
+            "fr": "Un pot qui draine mal : les sels restent près des racines."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "MSU : là où les toxicités sont observées dans leur région, la cause est le plus souvent une erreur d'apport (calcul, application ou mélange d'un engrais sur mesure) ; du bore en excès dans le sol ou l'eau est un problème ailleurs. UC IPM : les concentrations élevées existent naturellement dans certains sols et certaines eaux ; pour la plupart des plantes de paysage, une eau d'irrigation au-dessus d'environ 0,5 ppm de bore est toxique : ce repère ne vaut pas pour le piment (voir l'essai sur poivron à l'écran « Une marge très étroite »). Yermiyahu : la toxicité au bore touche surtout les régions arides, avec peu de drainage. Pour un piment en pot, aucune source lue ne dit combien de bore contient une eau d'arrosage ordinaire."
+        },
+        "sources": [
+          {
+            "label": "MSU Extension, Boron in vegetables: not too little, not too much",
+            "url": "https://canr.msu.edu/news/boron_in_vegetables_not_too_little_not_too_much",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Boron toxicity or other specific ions in excess (plantes de paysage)",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISORDERS/boronexcess.html",
+            "grade": "B"
+          },
+          {
+            "label": "Yermiyahu et al. 2003, Response of pepper to boron and salinity under greenhouse conditions (résumé)",
+            "url": "https://agris.fao.org/search/en/records/65df6870b766d82b18018b97",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verifier",
+      "icon": "search",
+      "title": {
+        "fr": "Vérifie avant d'agir"
+      },
+      "text": {
+        "fr": "Les contrôles vont du plus simple au plus compliqué. Aucun ne devine le bore à l'œil."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Le produit : as-tu ajouté du bore ? Relis l'étiquette et la dose."
+          },
+          {
+            "fr": "Les vieilles feuilles : sont-elles touchées d'abord ?"
+          },
+          {
+            "fr": "Les sels : un adulte mesure l'EC et le pH de l'eau qui sort du pot."
+          },
+          {
+            "fr": "L'eau d'arrosage : un laboratoire peut en mesurer le bore."
+          },
+          {
+            "fr": "Un test d'une feuille par un laboratoire confirme l'excès de bore."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : un test d'EC ne donne pas les ions un par un ; un laboratoire teste l'eau, les vieilles feuilles et le sol, avec des feuilles saines voisines pour comparer. MSU : un échantillon de feuilles confirme la toxicité ; les analyses de sol, moins fiables à cause de la variation et du lessivage, peuvent aussi aider. Aucun seuil de laboratoire n'est repris ici : ceux de ces sources viennent de légumes de jardin ou de plantes de paysage, pas du piment en pot. L'ordre suit la facilité du contrôle, par prudence."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Boron toxicity or other specific ions in excess (plantes de paysage)",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISORDERS/boronexcess.html",
+            "grade": "B"
+          },
+          {
+            "label": "MSU Extension, Boron in vegetables: not too little, not too much",
+            "url": "https://canr.msu.edu/news/boron_in_vegetables_not_too_little_not_too_much",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "agir",
+      "icon": "shield",
+      "title": {
+        "fr": "Arrête, puis rince"
+      },
+      "text": {
+        "fr": "Arrête tout produit qui contient du bore. Un adulte rince ensuite le terreau par le haut avec beaucoup d'eau claire."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Arrête tout produit qui contient du bore."
+          },
+          {
+            "fr": "Fais rincer le terreau par le haut, avec un adulte."
+          },
+          {
+            "fr": "Regarde ensuite les nouvelles feuilles : le rinçage emporte aussi de l'azote."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne dose jamais le bore à l'œil, ni pour « prévenir »."
+          },
+          {
+            "fr": "Ne rince pas un pot sans trous."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "MSU : rincer avec assez d'eau (peu chargée en bore) est la stratégie la plus efficace ; cela emporte aussi des éléments mobiles comme l'azote et parfois le potassium, à rendre ensuite. Le calcium peut augmenter la tolérance au bore, mais l'effet est modeste et ne remplace pas le rinçage. UC IPM : n'arroser qu'avec une eau de bonne qualité (peu salée) et améliorer le drainage pour que les ions descendent sous les racines. NSW DPI : un excès de bore est plus dur à corriger qu'un manque ; rincer le sol à l'eau claire. Piñero (A, poivron doux, résumé lu) : un surplus de calcium dans la solution nutritive a réduit le déséquilibre causé par un bore élevé, ce qui ne dit pas quoi faire dans un pot. Aucune source lue ne donne la quantité d'eau d'un rinçage pour un piment en pot : un rinçage se contrôle par une mesure d'EC. Demander l'aide d'un adulte est une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "MSU Extension, Boron in vegetables: not too little, not too much",
+            "url": "https://canr.msu.edu/news/boron_in_vegetables_not_too_little_not_too_much",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Boron toxicity or other specific ions in excess (plantes de paysage)",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISORDERS/boronexcess.html",
+            "grade": "B"
+          },
+          {
+            "label": "NSW DPI, Nutrient disorders of greenhouse Lebanese cucumbers (concombre de serre)",
+            "url": "https://www.dpi.nsw.gov.au/agriculture/horticulture/greenhouse/pests,-diseases-and-disorders/cucumber-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Piñero et al. 2017, Amelioration of boron toxicity in sweet pepper as affected by calcium management (résumé)",
+            "url": "https://agris.fao.org/search/es/records/65deff81b766d82b18ffbf50",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "glove",
+      "title": {
+        "fr": "Engrais et sels en sécurité"
+      },
+      "text": {
+        "fr": "Range tout produit qui contient du bore hors de portée des enfants et des animaux. Un adulte le dose et le manipule, avec des gants."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Produit sur la peau ou dans les yeux : rince longtemps à l'eau."
+          },
+          {
+            "fr": "Produit avalé : un adulte appelle un centre antipoison."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne mélange jamais deux produits."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : un engrais est irritant, on rince la peau et les yeux, et on appelle un centre antipoison en cas d'ingestion ; il se range hors de portée des enfants. Les gants pour un produit concentré, le dosage par un adulte et le non-mélange de deux produits sont des prudences de la page : aucune fiche lue ne les écrit pour cet engrais. Aucune dose n'est donnée ici : on suit l'étiquette."
+        },
+        "sources": [
+          {
+            "label": "Poison Control, Lawn chemicals",
+            "url": "https://www.poison.org/articles/lawn-chemicals",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
