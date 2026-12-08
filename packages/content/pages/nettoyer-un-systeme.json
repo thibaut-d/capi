@@ -1,0 +1,329 @@
+{
+  "id": "nettoyer-un-systeme",
+  "domain": "14-hydroponie",
+  "title": {
+    "fr": "Nettoyer un système"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras comment un adulte nettoie et désinfecte un système hydroponique entre deux cultures, sans se faire mal."
+  },
+  "brief": {
+    "fr": "Nettoyer d'abord (savon, brosse, rinçage : VCE SPES-466, e-GRO E706), désinfecter ensuite (Javel à 10 % ou produit à base de peroxyde pour l'hydroponie : Colorado State PlantTalk 2043 ; eau oxygénée à 3 % : VCE), rincer, sécher (hygiene-du-materiel). Pièces poreuses, filtres de pompe, algues (UNH, e-GRO, UF IFAS). Sécurité : adulte, gants et lunettes, jamais deux produits mélangés, pompe débranchée. Aucun rythme sourcé pour un piment. Sources : sources/guide/14-hydroponie/sources.md, section hydro5."
+  },
+  "body": [],
+  "related": [
+    "hygiene-du-materiel",
+    "securite-electrique-et-eau",
+    "produits-de-culture-et-securite",
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "changer-une-solution-nutritive",
+    "racines-brunes",
+    "oxygenation-de-la-solution",
+    "dwc",
+    "les-systemes-hydroponiques"
+  ],
+  "tags": [
+    "hydroponie",
+    "nettoyage",
+    "désinfection",
+    "hygiène"
+  ],
+  "screens": [
+    {
+      "id": "quand",
+      "icon": "calendar",
+      "title": {
+        "fr": "Quand nettoyer ?"
+      },
+      "text": {
+        "fr": "Nettoie entre deux cultures, et après un problème de racines. Un système propre évite de passer les microbes à la plante suivante."
+      },
+      "details": {
+        "text": {
+          "fr": "UNH : laver les éléments du système entre deux cultures ; en cas de pourriture des racines, vider, nettoyer, désinfecter et recommencer. Colorado State : démarrer avec un système propre en désinfectant bacs, radeaux, lits et rigoles. UF IFAS (grade C) : nettoyer les réservoirs entre deux cycles ; pour un système à film d'eau, les rigoles toutes les deux semaines. Aucune source lue ne donne de rythme pour un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "University of New Hampshire Extension, Hydroponics at Home",
+            "url": "https://extension.unh.edu/resource/hydroponics-home",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University PlantTalk 2043, Root disease problems and management in hydroponic systems",
+            "url": "https://planttalk.colostate.edu/topics/miscellaneous/2043-root-disease-problems-management-hydroponic-systems/",
+            "grade": "B"
+          },
+          {
+            "label": "UF IFAS Extension, Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "avant",
+      "icon": "glove",
+      "title": {
+        "fr": "Avant de commencer"
+      },
+      "text": {
+        "fr": "Un adulte fait tout le nettoyage. Il débranche d'abord la pompe, puis met gants et lunettes."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Débranche la pompe et la minuterie, retire les plantes, mets gants et lunettes."
+          },
+          {
+            "fr": "Si le produit touche la peau ou les yeux, rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne mélange jamais deux produits."
+          },
+          {
+            "fr": "Pas de Javel sur le métal."
+          },
+          {
+            "fr": "Ne mets jamais un produit dans une bouteille de boisson."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Débrancher avant de nettoyer est la règle d'Electrical Safety First (page Sécurité électrique et eau, grade C) ; la minuterie peut relancer la pompe seule, donc la débrancher aussi (prudence de la page). Gants, lunettes, plantes retirées avant tout produit et Javel jamais dans une bouteille de boisson sont des prudences de la page. Pour la Javel : jamais avec du vinaigre ou un autre produit, pas sur le métal, fumées possibles (UF/IFAS, voir Hygiène du matériel). Le geste pour l'œil est celui de la page Que faire en cas de contact avec les yeux."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University PlantTalk 2043, Root disease problems and management in hydroponic systems",
+            "url": "https://planttalk.colostate.edu/topics/miscellaneous/2043-root-disease-problems-management-hydroponic-systems/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "frotter",
+      "icon": "droplet",
+      "title": {
+        "fr": "Vide, puis frotte"
+      },
+      "text": {
+        "fr": "Vide le système, puis frotte tout avec de l'eau et un peu de liquide vaisselle. Rince bien."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Vide le bac. L'ancienne solution ne va pas à l'égout."
+          },
+          {
+            "fr": "Frotte les parois, les tuyaux et les pots avec de l'eau savonneuse."
+          },
+          {
+            "fr": "Enlève les dépôts, les algues et les restes de racines."
+          },
+          {
+            "fr": "Rince à l'eau claire."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Virginia Cooperative Extension : avant chaque culture, les systèmes étaient lavés au savon doux de vaisselle, frottés pour enlever les débris, puis rincés à fond. e-GRO (E706) : les radeaux se lavent pour enlever débris de plantes et algues avant d'être désinfectés. Hygiène du matériel : nettoyer et désinfecter sont deux gestes, car la saleté bloque le produit. Pour l'ancienne solution, voir Changer une solution nutritive."
+        },
+        "sources": [
+          {
+            "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: System and Crop Comparisons (SPES-466)",
+            "url": "https://www.pubs.ext.vt.edu/SPES/spes-466/spes-466.html",
+            "grade": "B"
+          },
+          {
+            "label": "e-GRO Edible Alert, Root disease management in hydroponic systems (Williams-Woodward, 2022, E706)",
+            "url": "https://greenhousehort.mgcafe.uky.edu/sites/greenhousehort.ca.uky.edu/files/E706.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "desinfecter",
+      "icon": "flask",
+      "title": {
+        "fr": "Désinfecter, avec un adulte"
+      },
+      "text": {
+        "fr": "Un adulte désinfecte avec de la Javel diluée, ou un produit au peroxyde fait pour l'hydroponie. Il suit l'étiquette."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Gants, lunettes et pièce aérée, avec un adulte."
+          },
+          {
+            "fr": "Laisse agir selon l'étiquette du produit."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Pas de Javel si l'étiquette ne donne pas de dilution."
+          },
+          {
+            "fr": "Ne mélange jamais Javel et vinaigre ou autre produit."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Colorado State : désinfectants efficaces, solutions de Javel à 10 % ou produits à base de peroxyde d'hydrogène conçus pour les systèmes hydroponiques, en suivant toutes les consignes de l'étiquette. Pour une Javel à 5,25 %, 10 % veut dire une part de Javel pour neuf d'eau (page Hygiène du matériel, OSU Extension) ; les Javel du commerce n'ont pas toutes cette force : si l'étiquette ne donne pas de dilution, ne pas utiliser de Javel. Virginia Cooperative Extension : après lavage et rinçage, désinfection à l'eau oxygénée à 3 %, puis un produit nettoyant du commerce passé 24 à 48 heures avant la culture. Aucune source lue ne donne la durée d'action pour un système : suivre l'étiquette du produit. Effet sur le piment non étudié : un résidu peut abîmer des racines, d'où le rinçage (prudence de la page)."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University PlantTalk 2043, Root disease problems and management in hydroponic systems",
+            "url": "https://planttalk.colostate.edu/topics/miscellaneous/2043-root-disease-problems-management-hydroponic-systems/",
+            "grade": "B"
+          },
+          {
+            "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: System and Crop Comparisons (SPES-466)",
+            "url": "https://www.pubs.ext.vt.edu/SPES/spes-466/spes-466.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rincer",
+      "icon": "check",
+      "title": {
+        "fr": "Rince, puis laisse sécher"
+      },
+      "text": {
+        "fr": "Rince plusieurs fois à l'eau claire. Laisse sécher avant de remplir et de replanter."
+      },
+      "details": {
+        "text": {
+          "fr": "Hygiène du matériel (OSU Extension, UF/IFAS) : rincer à l'eau claire après le produit, puis laisser sécher complètement. Virginia Cooperative Extension : rinçage à fond avant la désinfection. Rincer « jusqu'à ce que l'odeur ait disparu » et remplir seulement après séchage sont des prudences de la page, sans source lue. e-GRO : certains traitements de l'eau peuvent être toxiques pour des plantes ou changer le pH et la disponibilité des nutriments."
+        },
+        "sources": [
+          {
+            "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: System and Crop Comparisons (SPES-466)",
+            "url": "https://www.pubs.ext.vt.edu/SPES/spes-466/spes-466.html",
+            "grade": "B"
+          },
+          {
+            "label": "e-GRO Edible Alert, Root disease management in hydroponic systems (Williams-Woodward, 2022, E706)",
+            "url": "https://greenhousehort.mgcafe.uky.edu/sites/greenhousehort.ca.uky.edu/files/E706.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pieces",
+      "icon": "cube",
+      "title": {
+        "fr": "Les pièces difficiles"
+      },
+      "text": {
+        "fr": "Le polystyrène est poreux : des bouts de racines s'y logent. Le plastique lisse se nettoie mieux."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Polystyrène : poreux, des racines s'y logent"
+          },
+          {
+            "fr": "Plastique lisse : se nettoie mieux"
+          },
+          {
+            "fr": "Filtre de pompe : à nettoyer, pompe débranchée"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "e-GRO (E706) : les radeaux en polystyrène sont poreux, les racines peuvent y entrer et sont difficiles à nettoyer, et ces radeaux contaminés sont une source fréquente de maladie ; les radeaux en plastique, non poreux, se nettoient et se désinfectent plus facilement, mais coûtent plus cher. UF IFAS : nettoyer les filtres de pompe. La pompe se débranche avant. Tuyaux et pierres à bulles : à vérifier et à frotter aussi, par prudence, sans source lue."
+        },
+        "sources": [
+          {
+            "label": "e-GRO Edible Alert, Root disease management in hydroponic systems (Williams-Woodward, 2022, E706)",
+            "url": "https://greenhousehort.mgcafe.uky.edu/sites/greenhousehort.ca.uky.edu/files/E706.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UF IFAS Extension, Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "algues",
+      "icon": "sun",
+      "title": {
+        "fr": "Les algues"
+      },
+      "text": {
+        "fr": "Les algues aiment la lumière, l'eau et l'engrais. Garde la solution à l'ombre et brasse l'eau."
+      },
+      "details": {
+        "text": {
+          "fr": "UNH : les algues prospèrent avec le soleil, l'humidité et l'engrais ; nettoyer les éléments entre deux cultures, exclure la lumière de la solution, augmenter l'aération pour éviter l'eau stagnante ; les traitements chimiques contre les algues sont en général déconseillés pour l'hydroponie de maison. e-GRO : les algues peuvent héberger des mouches et des moucherons qui propagent les spores des maladies de racines."
+        },
+        "sources": [
+          {
+            "label": "University of New Hampshire Extension, Hydroponics at Home",
+            "url": "https://extension.unh.edu/resource/hydroponics-home",
+            "grade": "B"
+          },
+          {
+            "label": "e-GRO Edible Alert, Root disease management in hydroponic systems (Williams-Woodward, 2022, E706)",
+            "url": "https://greenhousehort.mgcafe.uky.edu/sites/greenhousehort.ca.uky.edu/files/E706.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "maladie",
+      "icon": "shield",
+      "title": {
+        "fr": "Après une maladie des racines"
+      },
+      "text": {
+        "fr": "Si une maladie des racines est confirmée, vide, nettoie et désinfecte tout. La plante malade va en sac fermé, puis à la poubelle, jamais au compost."
+      },
+      "details": {
+        "text": {
+          "fr": "UNH : si le système est atteint d'une pourriture des racines, le vider, le nettoyer, le désinfecter et recommencer. e-GRO : jeter les plantes malades dès les premiers signes, car plus elles restent, plus la maladie se répand par l'eau. Colorado State : les symptômes de plusieurs maladies se ressemblent, un diagnostic peut demander un spécialiste. En cas de doute, demander un avis à un laboratoire ou à un service de conseil agricole avant de jeter la plante (règle du guide)."
+        },
+        "sources": [
+          {
+            "label": "University of New Hampshire Extension, Hydroponics at Home",
+            "url": "https://extension.unh.edu/resource/hydroponics-home",
+            "grade": "B"
+          },
+          {
+            "label": "e-GRO Edible Alert, Root disease management in hydroponic systems (Williams-Woodward, 2022, E706)",
+            "url": "https://greenhousehort.mgcafe.uky.edu/sites/greenhousehort.ca.uky.edu/files/E706.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University PlantTalk 2043, Root disease problems and management in hydroponic systems",
+            "url": "https://planttalk.colostate.edu/topics/miscellaneous/2043-root-disease-problems-management-hydroponic-systems/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

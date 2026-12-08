@@ -1,0 +1,263 @@
+{
+  "id": "preparer-une-solution-nutritive",
+  "domain": "14-hydroponie",
+  "title": {
+    "fr": "Préparer une solution nutritive"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras dans quel ordre un adulte prépare une solution nutritive, et ce qu'on règle d'abord."
+  },
+  "brief": {
+    "fr": "Le geste de préparer : eau d'abord, engrais selon la notice, brasser, EC puis pH. Oklahoma State HLA-6722 (étapes EC et pH, eau d'abord, notice du fabricant), Penn State et Ohio State (deux bacs, engrais solubles, agitation). Aucune dose, aucun ordre d'ajout général : la notice du produit. Sécurité : adulte seul, gants et lunettes, jamais deux concentrés mélangés. Mêmes repères que ec-en-hydroponie et ph-en-hydroponie. Sources : sources/guide/14-hydroponie/sources.md, section hydro5."
+  },
+  "body": [],
+  "related": [
+    "solution-nutritive",
+    "ec-en-hydroponie",
+    "ph-en-hydroponie",
+    "mesurer-l-ec",
+    "mesurer-le-ph",
+    "eau-du-robinet",
+    "eau-osmosee-et-filtree",
+    "completer-un-reservoir",
+    "changer-une-solution-nutritive",
+    "produits-de-culture-et-securite",
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "securite-electrique-et-eau"
+  ],
+  "tags": [
+    "hydroponie",
+    "solution nutritive",
+    "préparer",
+    "EC",
+    "pH"
+  ],
+  "screens": [
+    {
+      "id": "un-adulte",
+      "icon": "glove",
+      "title": {
+        "fr": "Qui prépare la solution ?"
+      },
+      "text": {
+        "fr": "Un adulte prépare la solution, parce que les concentrés sont forts. Toi, tu peux lire la notice et regarder."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte met gants et lunettes, et range les flacons fermés, étiquetés, hors de portée des enfants."
+          },
+          {
+            "fr": "Si le produit touche la peau ou les yeux, rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne verse jamais un concentré dans l'autre, et ne mélange jamais deux produits purs."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State : les engrais sont des sels qui peuvent corroder certains matériaux, d'où deux bacs pour les concentrés. Les gants, les lunettes, le rangement fermé et étiqueté hors de portée des enfants sont donnés par prudence, sans source A à C lue sur les engrais de culture. Pour les produits de pH, la fiche de sécurité d'un acidifiant du commerce (grade D, un seul produit) indique de l'acide phosphorique à 40-45 %, « Danger », corrosif pour la peau, les yeux et les métaux, gants et protection des yeux, rinçage d'au moins 20 minutes. Le geste pour l'œil est celui de la page Que faire en cas de contact avec les yeux."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Hydroponics systems: nutrient solution programs and recipes",
+            "url": "https://extension.psu.edu/hydroponics-systems-nutrient-solution-programs-and-recipes",
+            "grade": "B"
+          },
+          {
+            "label": "Emerald Harvest, pH Down Premium pH Acidifier, fiche de sécurité (SDS), 22 octobre 2019",
+            "url": "https://s3.amazonaws.com/hydrofarmpubdocs/480-ph-down-sds-2019-10-22.pdf",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-eau",
+      "icon": "droplet",
+      "title": {
+        "fr": "On commence par l'eau"
+      },
+      "text": {
+        "fr": "Remplis d'abord le bac d'eau, puis ajoute l'engrais selon la notice. L'eau du robinet contient déjà des sels, qui changent l'EC et le pH."
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (HLA-6722), étapes de la gestion de l'EC : remplir le bac d'eau du robinet ou filtrée, puis ajouter l'engrais en suivant la quantité recommandée par le fabricant. La fiche commence par faire analyser l'eau (pH, EC, alcalinité) : une eau très alcaline, au-delà de 75 ppm, fait monter le pH, et on peut retirer l'alcalinité par un engrais acide, un acide ou l'osmose inverse. Mesurer le volume du bac pour calculer la quantité de la notice est une évidence de la page, aucune source lue ne l'écrit. Les pages Eau du robinet et Eau osmosée et filtrée détaillent l'eau."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-engrais",
+      "icon": "flask",
+      "title": {
+        "fr": "Quel engrais, quelle quantité ?"
+      },
+      "text": {
+        "fr": "Prends un engrais fait pour la culture sans terre, et suis la notice pour la quantité. Aucune dose n'est donnée ici : elle dépend du produit."
+      },
+      "details": {
+        "text": {
+          "fr": "Ohio State (tomate, serre) : utiliser des engrais vraiment solubles, car ceux faits pour le sol contiennent parfois des additifs qui encrassent la solution ; stocker au sec dans des seaux fermés et étiquetés. Penn State : engrais « qualité serre », plus purs et plus solubles ; pour des concentrés, deux bacs, le calcium séparé des phosphates et des sulfates, car des dépôts peuvent boucher les goutteurs. Aucune source universitaire lue ne donne d'ordre d'ajout valable pour tous les engrais : suis l'ordre de la notice. Les engrais prêts à l'emploi du commerce suivent la notice de leur marque. Aucune dose n'est donnée : aucune source A ou B lue ne la fixe pour un volume de piment."
+        },
+        "sources": [
+          {
+            "label": "Ohio State University CFAES, Hydroponic nutrient solution for optimized greenhouse tomato production (HYG-1437)",
+            "url": "https://cfaes.osu.edu/fact-sheet/hydroponic-nutrient-solution-optimized-greenhouse-tomato-production",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Hydroponics systems: nutrient solution programs and recipes",
+            "url": "https://extension.psu.edu/hydroponics-systems-nutrient-solution-programs-and-recipes",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "brasser",
+      "icon": "timer",
+      "title": {
+        "fr": "Brasse, puis attends"
+      },
+      "text": {
+        "fr": "Brasse jusqu'à ce que tout soit dissous. Laisse ensuite la lecture se stabiliser quelques minutes avant de mesurer."
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State : brasser la solution et laisser la lecture se stabiliser, ce qui peut prendre quelques minutes. Penn State : l'agitation améliore la dissolution, et la solubilité dépend de la température de l'eau (un engrais se dissout mieux dans une eau plus chaude). Pour de grands bacs, un agitateur à moteur est cité. La page ne fixe aucune durée de brassage : elle suit la notice et l'aspect de l'eau, claire quand tout est dissous (bon sens, par prudence)."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Hydroponics systems: nutrient solution programs and recipes",
+            "url": "https://extension.psu.edu/hydroponics-systems-nutrient-solution-programs-and-recipes",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ec-puis-ph",
+      "icon": "scales",
+      "title": {
+        "fr": "Règle l'EC, puis le pH"
+      },
+      "text": {
+        "fr": "Règle d'abord l'EC, qui dit si l'eau est riche en engrais. Mesure le pH seulement après."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Mesure l'EC. Trop haute, ajoute de l'eau. Trop basse, un adulte ajoute un peu de concentré."
+          },
+          {
+            "fr": "Brasse, attends quelques minutes, remesure."
+          },
+          {
+            "fr": "Quand l'EC est dans la plage, mesure le pH."
+          },
+          {
+            "fr": "Un adulte corrige le pH petit à petit, en attendant entre deux ajouts."
+          },
+          {
+            "fr": "Remesure le lendemain, à la même heure."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State : le pH se vérifie toujours après avoir amené l'EC dans la plage. Si la lecture d'EC est trop haute, on dilue avec de l'eau ; si elle est trop basse, on ajoute du concentré, en brassant et en attendant que la lecture se stabilise. Pour le pH trop haut : acide phosphorique, acide citrique, vinaigre ou produit « pH moins » ajoutés lentement, en attendant plusieurs minutes entre deux ajouts ; trop bas : hydroxyde ou carbonate de potassium, ou « pH plus ». Aucune dose : suivre l'étiquette. Confier ces produits à un adulte est une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "reperes",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Un repère pour le piment"
+      },
+      "text": {
+        "fr": "Pour les piments, une fiche donne une EC de 0,8 à 1,8 mS/cm et un pH de 5,5 à 6. C'est un repère, pas une règle."
+      },
+      "figure": {
+        "value": "0,8 – 1,8",
+        "unit": "mS/cm",
+        "label": {
+          "fr": "EC souvent donnée pour les piments (pH 5,5 à 6)"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (HLA-6722, tableau 2) : piments EC 0,8 à 1,8 mS/cm et pH 5,5 à 6,0, sans dire doux ou fort ni donner de plage par âge. Aucune étude lue ne mesure l'EC ou le pH idéal d'un piment fort en hydroponie. Les pages EC en hydroponie et pH en hydroponie discutent ces repères et un essai plus haut sur poivron doux."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ensuite",
+      "icon": "check",
+      "title": {
+        "fr": "Et ensuite ?"
+      },
+      "text": {
+        "fr": "Mesure l'EC et le pH chaque jour, à la même heure. Complète le niveau, ou change toute la solution, selon le cas."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le niveau baisse : « Compléter un réservoir »"
+          },
+          {
+            "fr": "Les proportions se dérèglent : « Changer une solution nutritive »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State : contrôler le pH et l'EC chaque jour, à la même heure. Le complément de niveau et le changement complet ont chacun leur page, car les sources ne donnent pas le même rythme."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

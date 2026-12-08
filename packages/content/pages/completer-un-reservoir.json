@@ -1,0 +1,237 @@
+{
+  "id": "completer-un-reservoir",
+  "domain": "14-hydroponie",
+  "title": {
+    "fr": "Compléter un réservoir"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras mesurer avant de compléter un réservoir, choisir entre eau et solution, et savoir quand tout changer."
+  },
+  "brief": {
+    "fr": "Compléter entre deux changements : mesurer l'EC d'abord, eau si trop haute, concentré (adulte) si trop basse (Oklahoma State HLA-6722) ; eau seule ou solution prête, les sources divergent (UNH B, Greenhouse Grower C) ; Kratky : ne jamais remonter le niveau ; compléter ne remet pas les proportions (Oklahoma, Greenhouse Grower). Aucune dose. Sécurité : pompe débranchée, adulte pour les concentrés. Sources : sources/guide/14-hydroponie/sources.md, section hydro5."
+  },
+  "body": [],
+  "related": [
+    "solution-nutritive",
+    "preparer-une-solution-nutritive",
+    "changer-une-solution-nutritive",
+    "ec-en-hydroponie",
+    "ph-en-hydroponie",
+    "mesurer-l-ec",
+    "kratky",
+    "dwc",
+    "oxygenation-de-la-solution",
+    "securite-electrique-et-eau",
+    "produits-de-culture-et-securite"
+  ],
+  "tags": [
+    "hydroponie",
+    "réservoir",
+    "EC",
+    "niveau"
+  ],
+  "screens": [
+    {
+      "id": "pourquoi",
+      "icon": "drop",
+      "title": {
+        "fr": "Pourquoi le niveau baisse"
+      },
+      "text": {
+        "fr": "La plante boit de l'eau, et un peu d'eau part aussi dans l'air. Elle ne prend pas chaque sel au même rythme que l'eau."
+      },
+      "details": {
+        "text": {
+          "fr": "UNH : le système perd de l'eau parce que les plantes en prennent et parce qu'elle part dans l'air ; toutes les substances ne sont pas absorbées au même rythme, donc la concentration s'écarte de la recette de départ. Oklahoma State : de l'eau peut devoir être ajoutée chaque jour pour remplacer celle que la plante consomme, selon la taille du bac. Aucune source lue ne chiffre la consommation d'un piment en réservoir."
+        },
+        "sources": [
+          {
+            "label": "University of New Hampshire Extension, Hydroponics at Home",
+            "url": "https://extension.unh.edu/resource/hydroponics-home",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mesure",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Mesure avant d'ajouter"
+      },
+      "text": {
+        "fr": "Mesure l'EC avant d'ajouter quoi que ce soit. Elle dit s'il faut de l'eau ou de l'engrais."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Un adulte débranche la pompe avant de mettre la main dans l'eau."
+          },
+          {
+            "fr": "Brasse, attends, puis mesure l'EC."
+          },
+          {
+            "fr": "EC trop haute : ajoute de l'eau."
+          },
+          {
+            "fr": "EC trop basse : un adulte ajoute un peu de concentré."
+          },
+          {
+            "fr": "Attends, remesure, puis vérifie le pH."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State : brasser, laisser la lecture se stabiliser, puis diluer avec de l'eau si l'EC est au-dessus de la plage, ou ajouter du concentré si elle est en dessous, et recommencer ; le pH se vérifie ensuite. Débrancher avant de mettre la main dans l'eau est la règle de la page Sécurité électrique et eau (Electrical Safety First, grade C : couper et débrancher avant de nettoyer ou de régler). Confier le concentré à un adulte est une prudence de la page. Aucune dose."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eau-ou-solution",
+      "icon": "scales",
+      "title": {
+        "fr": "Eau seule ou solution ?"
+      },
+      "text": {
+        "fr": "Complète avec de la solution déjà prête, ou avec de l'eau seule en surveillant l'EC de près. Dans les deux cas, remesure ensuite."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Solution prête : le bac n'est pas dilué"
+          },
+          {
+            "fr": "Eau seule : mesure l'EC plus souvent"
+          },
+          {
+            "fr": "Dans les deux cas : remesure après"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les sources ne s'accordent pas. UNH : quand il faut ajouter de l'eau, ajouter de la solution nutritive bien mélangée, pour que celle du système ne soit pas diluée par de l'eau pure ; et, devant des feuilles pâles, « compléter avec de la solution, pas seulement de l'eau ». Greenhouse Grower (revue de métier, grade C) : compléter avec de l'eau claire en surveillant souvent l'EC et en injectant de l'engrais au besoin, ou avec de la solution neuve, « le résultat est le même » ; une EC constante ne garantit pas un apport suffisant à long terme. Les deux textes ne portent pas sur un piment en pot. La page ne tranche pas : mesurer après l'ajout décide."
+        },
+        "sources": [
+          {
+            "label": "University of New Hampshire Extension, Hydroponics at Home",
+            "url": "https://extension.unh.edu/resource/hydroponics-home",
+            "grade": "B"
+          },
+          {
+            "label": "Greenhouse Grower, Tips on nutrient replenishment in hydroponic production (Sparks, 2021)",
+            "url": "https://www.greenhousegrower.com/production/tips-on-nutrient-replenishment-in-hydroponic-production/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "solution-prete",
+      "icon": "container",
+      "title": {
+        "fr": "Garde un peu de solution prête"
+      },
+      "text": {
+        "fr": "Garde un peu de solution déjà mélangée dans un bidon fermé. Ne la garde pas plus de quelques jours."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Bidon fermé, étiqueté avec la date, hors de portée des enfants."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne verse jamais un concentré dans l'autre."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UNH : garder de la solution supplémentaire, bien mélangée, dans un seau ou un récipient fermé. Ohio State (tomate) : les concentrés se conservent bien plus longtemps que la solution diluée, qui peut faire des algues si elle reste plus de quelques jours. Étiqueter avec la date et ranger hors de portée des enfants sont des prudences de la page."
+        },
+        "sources": [
+          {
+            "label": "University of New Hampshire Extension, Hydroponics at Home",
+            "url": "https://extension.unh.edu/resource/hydroponics-home",
+            "grade": "B"
+          },
+          {
+            "label": "Ohio State University CFAES, Hydroponic nutrient solution for optimized greenhouse tomato production (HYG-1437)",
+            "url": "https://cfaes.osu.edu/fact-sheet/hydroponic-nutrient-solution-optimized-greenhouse-tomato-production",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "niveau",
+      "icon": "ruler",
+      "title": {
+        "fr": "Jusqu'à quel niveau ?"
+      },
+      "text": {
+        "fr": "Dans un système Kratky, ne remonte jamais le niveau une fois les racines sorties dans l'air. Ailleurs, suis la notice de ton système."
+      },
+      "details": {
+        "text": {
+          "fr": "Kratky (Université d'Hawaï, 2004) : le niveau de la solution peut rester le même ou baisser, mais pas être remonté, sinon les racines « se noient » ; ajouter plus de 2 cm après la formation de l'espace d'air peut blesser la plante. Aucune source lue ne donne le niveau à viser en eau profonde ou en autre système pour un piment : suivre la notice du montage. La page Kratky détaille ce système."
+        },
+        "sources": [
+          {
+            "label": "Kratky, B.A. (2004), A suspended pot, non-circulating hydroponic method, Acta Horticulturae 648",
+            "url": "https://www3.ctahr.hawaii.edu/hawaii/downloads/A_Suspended_Pot_Non-circulating_Hydroponic_method.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tout-changer",
+      "icon": "recycle",
+      "title": {
+        "fr": "Quand compléter ne suffit plus"
+      },
+      "text": {
+        "fr": "Compléter ne remet pas les proportions entre les sels. Avec le temps, il faut changer toute la solution."
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State : les rapports entre nutriments peuvent sortir des limites avec le temps et causer carences et toxicités ; le sel de table, par exemple, s'accumule avec l'ajout constant d'eau et d'ajustements ; la fiche conseille de remplacer entièrement la solution toutes les deux semaines (hydroponie en général). Greenhouse Grower : une EC constante ne garantit pas un apport suffisant à long terme. Le rythme réel est discuté sur la page Changer une solution nutritive."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Greenhouse Grower, Tips on nutrient replenishment in hydroponic production (Sparks, 2021)",
+            "url": "https://www.greenhousegrower.com/production/tips-on-nutrient-replenishment-in-hydroponic-production/",
+            "grade": "C"
+          }
+        ]
+      }
+    }
+  ]
+}

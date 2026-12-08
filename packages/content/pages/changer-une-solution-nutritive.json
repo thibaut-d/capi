@@ -1,0 +1,260 @@
+{
+  "id": "changer-une-solution-nutritive",
+  "domain": "14-hydroponie",
+  "title": {
+    "fr": "Changer une solution nutritive"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras pourquoi et comment un adulte change toute la solution, et pourquoi le rythme varie selon les sources."
+  },
+  "brief": {
+    "fr": "Vider, rincer, reconstituer (Oklahoma State : remplacement complet toutes les deux semaines, hydroponie générale ; UNH : un à deux changements par an pour de gros systèmes, quelques mois pour un très petit ; UF IFAS DWC : 1 à 2 semaines ; Roosta 2024 : seaux de 4 L, chaque semaine puis tous les 4 jours). Ancienne solution : pas à l'égout (UNH). Racines brunes : avis, nettoyer, désinfecter. Aucune dose. Sources : sources/guide/14-hydroponie/sources.md, section hydro5."
+  },
+  "body": [],
+  "related": [
+    "solution-nutritive",
+    "preparer-une-solution-nutritive",
+    "completer-un-reservoir",
+    "nettoyer-un-systeme",
+    "ec-en-hydroponie",
+    "ph-en-hydroponie",
+    "racines-brunes",
+    "hygiene-du-materiel",
+    "securite-electrique-et-eau",
+    "accumulation-de-sels",
+    "exces-d-engrais"
+  ],
+  "tags": [
+    "hydroponie",
+    "solution nutritive",
+    "renouveler",
+    "réservoir"
+  ],
+  "screens": [
+    {
+      "id": "pourquoi",
+      "icon": "recycle",
+      "title": {
+        "fr": "Pourquoi tout changer ?"
+      },
+      "text": {
+        "fr": "Avec le temps, les sels ne gardent plus leurs bonnes proportions, même si l'EC semble bonne. Compléter ne suffit pas."
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State : les rapports entre nutriments peuvent sortir des limites, causant carences et toxicités ; le sel de table s'accumule par exemple. UNH : la plante ne prend pas tous les nutriments au même rythme, donc la solution s'écarte de la recette, et un changement périodique aide à garder les niveaux. Greenhouse Grower (grade C) : un cas de l'Université d'Arkansas où une EC maintenue sur la cible a quand même mené à une carence. Aucune source lue ne mesure ce déséquilibre sur un piment."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of New Hampshire Extension, Hydroponics at Home",
+            "url": "https://extension.unh.edu/resource/hydroponics-home",
+            "grade": "B"
+          },
+          {
+            "label": "Greenhouse Grower, Tips on nutrient replenishment in hydroponic production (Sparks, 2021)",
+            "url": "https://www.greenhousegrower.com/production/tips-on-nutrient-replenishment-in-hydroponic-production/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rythme",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Tous les combien ?"
+      },
+      "text": {
+        "fr": "Une fiche conseille de changer toute la solution toutes les deux semaines. Les autres rythmes lus varient beaucoup avec la taille du système."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Repère courant : toutes les 2 semaines"
+          },
+          {
+            "fr": "Seau de 4 litres, en essai : chaque semaine, puis tous les 4 jours"
+          },
+          {
+            "fr": "Gros système : parfois beaucoup plus rare"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State : remplacer entièrement la solution toutes les deux semaines (hydroponie en général). UF IFAS (système en eau profonde, grade C) : changer toutes les une à deux semaines. Roosta (2024, poivrons en seaux de 4 litres, grade A) : changement chaque semaine pendant cinq semaines, puis tous les quatre jours, rythme d'un essai à petit volume. UNH : pour un système recirculant, une à deux fois par an ; pour un très petit système à radeau, tous les deux mois environ ; pour un très gros, parfois des années ; ces chiffres sont pour de grands volumes et ne portent pas sur le piment. Aucune source ne donne le rythme d'un piment en réservoir de maison. La page garde, par prudence, le repère de deux semaines, plus court pour un petit volume, et regarde l'EC, le pH et les racines."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "UF IFAS Extension, Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "C"
+          },
+          {
+            "label": "Roosta (2024), pepper plants, nitrogen form and dissolved oxygen, BMC Plant Biology 24:281",
+            "url": "https://doi.org/10.1186/s12870-024-04943-7",
+            "grade": "A"
+          },
+          {
+            "label": "University of New Hampshire Extension, Hydroponics at Home",
+            "url": "https://extension.unh.edu/resource/hydroponics-home",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gestes",
+      "icon": "check",
+      "title": {
+        "fr": "Les gestes, dans l'ordre"
+      },
+      "text": {
+        "fr": "Un adulte débranche la pompe, puis on vide, on rince et on remplit avec une solution neuve."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Un adulte débranche la pompe et tout ce qui chauffe l'eau."
+          },
+          {
+            "fr": "Pose les plants à part, les racines gardées humides, à l'ombre."
+          },
+          {
+            "fr": "Vide le réservoir (voir l'écran suivant) et rince-le à l'eau claire."
+          },
+          {
+            "fr": "Prépare la solution neuve, comme dans « Préparer une solution nutritive »."
+          },
+          {
+            "fr": "Remets les plants, un adulte rebranche, puis mesure l'EC et le pH."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State : remplacer entièrement la solution. UNH : remplacer la solution périodiquement et laver les éléments du système entre deux cultures. Les étapes détaillées (débrancher d'abord, garder les racines humides, rincer, mesurer ensuite) sont celles de la page, tirées de Sécurité électrique et eau et de la logique de Préparer une solution nutritive : aucune source lue ne décrit le geste pas à pas pour un piment, et garder les racines humides est une prudence de la page, car des racines qui sèchent souffrent vite (UF IFAS, pour un système à film d'eau)."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of New Hampshire Extension, Hydroponics at Home",
+            "url": "https://extension.unh.edu/resource/hydroponics-home",
+            "grade": "B"
+          },
+          {
+            "label": "UF IFAS Extension, Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ancienne",
+      "icon": "droplet",
+      "title": {
+        "fr": "Où verser l'ancienne solution ?"
+      },
+      "text": {
+        "fr": "Ne la verse pas dans l'évier ni dans un fossé. L'azote et le phosphore font pousser des algues dans les rivières."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte la verse sur un massif ou une pelouse, loin des parties qui se mangent."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Pas dans l'évier ni dans un fossé."
+          },
+          {
+            "fr": "Pas au jardin si les racines étaient malades."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UNH : ne pas verser la vieille solution à l'égout, car l'azote et le phosphore favorisent les algues des cours d'eau et des baies ; l'utiliser plutôt comme engrais dans un massif ou sur une pelouse. UNH ajoute d'éviter le contact entre la solution et les parties qui se mangent. D'une solution venue d'un système où les racines étaient malades, ne pas faire d'engrais de jardin est une prudence de la page, sans source lue."
+        },
+        "sources": [
+          {
+            "label": "University of New Hampshire Extension, Hydroponics at Home",
+            "url": "https://extension.unh.edu/resource/hydroponics-home",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "apres",
+      "icon": "eye",
+      "title": {
+        "fr": "Après le changement"
+      },
+      "text": {
+        "fr": "Mesure l'EC et le pH quand tout est brassé. Mesure-les de nouveau le lendemain, à la même heure."
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State : amener d'abord l'EC dans la plage, puis vérifier le pH, la solution étant brassée et la lecture stabilisée ; contrôler pH et EC chaque jour, à la même heure. Aucune source lue ne dit comment un piment réagit au changement."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "maladie",
+      "icon": "shield",
+      "title": {
+        "fr": "Racines brunes et molles ?"
+      },
+      "text": {
+        "fr": "Des racines brunes et molles peuvent signaler une maladie. Demande un avis à un laboratoire ou à un service de conseil agricole avant de jeter la plante."
+      },
+      "details": {
+        "text": {
+          "fr": "UNH : plusieurs maladies de racines (Pythium, Phytophthora) peuvent vivre dans la solution ; des racines brunes ou molles peuvent indiquer une pourriture ; vérifier l'oxygénation et envisager d'envoyer un échantillon à un laboratoire de diagnostic ; si la maladie est confirmée, vider, nettoyer, désinfecter et recommencer. Colorado State : les symptômes de plusieurs champignons se ressemblent et un diagnostic peut demander un spécialiste. La plante malade, une fois le diagnostic posé, va dans un sac fermé puis à la poubelle, jamais au compost, règle du guide. Voir Racines brunes et Nettoyer un système."
+        },
+        "sources": [
+          {
+            "label": "University of New Hampshire Extension, Hydroponics at Home",
+            "url": "https://extension.unh.edu/resource/hydroponics-home",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University PlantTalk 2043, Root disease problems and management in hydroponic systems",
+            "url": "https://planttalk.colostate.edu/topics/miscellaneous/2043-root-disease-problems-management-hydroponic-systems/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
