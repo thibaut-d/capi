@@ -1,0 +1,148 @@
+{
+  "id": "segregation-genetique",
+  "domain": "26-reproduction-bouturage-hybridation",
+  "title": { "fr": "Ségrégation génétique" },
+  "level": 3,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu comprendras pourquoi les plants d'une F2 diffèrent, et quand le « 3 pour 1 » s'applique ou non." },
+  "brief": { "fr": "Sept écrans, génétique exacte et simple. Allèles, ségrégation, dominance, 25 % / 50 % / 25 % et 3 pour 1 idéalisé : Scitable (B) et Wikipedia hérédité mendélienne (C), sans refaire l'exemple du pois de « Génération F2 ». Piment : couleur du fruit mûr, gène Y rouge dominant puis trois gènes c1, c2, y (Wang et collègues 2023, A, texte lu) ; piquant, Pun1 récessif pun1/pun1 sans capsaïcinoïdes (Stewart 2005 et 2007, A, résumés lus), Pun2 inconnu et Pun3 récessif (Han 2019, A, résumé lu). Le « un doux pour trois piquants » est une attente de Mendel pour des parents purs et un seul gène, jamais un comptage sur piment : dit. Trait lisse puis ridé apparu en F3 : Gomes et collègues 2025 (A, texte lu). Aucun nombre de générations ici : voir « Stabiliser une variété »." },
+  "body": [],
+  "related": ["generation-f2", "generation-f1", "croiser-deux-varietes", "plante-mere-et-plante-pere", "couleurs-des-fruits", "pourquoi-deux-fruits-de-la-meme-variete-piquent-differemment", "capsaicine", "phenotype", "hybride-f1", "lignee-stable"],
+  "tags": ["génétique", "ségrégation", "dominant", "récessif", "F2"],
+  "screens": [
+    {
+      "id": "deux-versions",
+      "icon": "dna",
+      "title": { "fr": "Un gène, deux versions" },
+      "text": { "fr": "Un gène est une instruction de la plante, par exemple pour la couleur du fruit. Chaque plante en a deux versions, une reçue de chaque parent." },
+      "details": {
+        "text": { "fr": "Scitable (Nature Education, B) : les caractères sont déterminés par des « particules » que l'on appelle aujourd'hui des allèles. Wikipedia (C) : chaque caractère a des formes alternatives, héritées chacune d'un des deux parents. Le mot « allèle » désigne chacune de ces versions. Un gène réel se compose de bien plus qu'une phrase d'instruction : la page garde l'image la plus simple." },
+        "sources": [
+          { "label": "Nature Education, Gregor Mendel and the principles of inheritance (Scitable)", "url": "https://www.nature.com/scitable/topicpage/gregor-mendel-and-the-principles-of-inheritance-593/", "grade": "B" },
+          { "label": "Wikipedia, Mendelian inheritance", "url": "https://en.wikipedia.org/wiki/Mendelian_inheritance", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "tirage-au-hasard",
+      "icon": "science",
+      "title": { "fr": "Chaque graine tire une version" },
+      "text": { "fr": "Le pollen et l'ovule ne portent qu'une des deux versions de chaque gène, tirée au hasard. On appelle cela la ségrégation." },
+      "details": {
+        "text": { "fr": "Scitable (B), principe de ségrégation : les allèles se séparent dans les cellules reproductrices pendant la méiose, et la méiose produit en nombre égal des cellules portant chaque allèle. Wikipedia (C) : un individu qui a deux versions différentes produit des cellules reproductrices avec les deux versions en fréquences égales. Les gènes de caractères différents se trient en général séparément, sauf s'ils sont voisins sur un même chromosome (liaison) : la page ne traite qu'un gène à la fois." },
+        "sources": [
+          { "label": "Nature Education, Gregor Mendel and the principles of inheritance (Scitable)", "url": "https://www.nature.com/scitable/topicpage/gregor-mendel-and-the-principles-of-inheritance-593/", "grade": "B" },
+          { "label": "Wikipedia, Mendelian inheritance", "url": "https://en.wikipedia.org/wiki/Mendelian_inheritance", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "version-cachee",
+      "icon": "eye",
+      "title": { "fr": "Une version en cache une autre" },
+      "text": { "fr": "Quand les deux versions diffèrent, l'une peut cacher l'autre. Celle qui cache est dominante, celle qui est cachée est récessive." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Chez le piment, pour un des gènes de la couleur mûre, le rouge est dominant sur le jaune" },
+          { "fr": "Un plant à fruits rouges peut donc porter une version jaune cachée" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Wang et collègues (2023, revue, A) : des études anciennes ont attribué la couleur du fruit mûr à un seul gène, Y, dont l'allèle rouge domine l'allèle jaune. Le même texte décrit ensuite trois gènes pour la couleur mûre (voir l'écran sur plusieurs gènes) : le rouge dominant sur le jaune est donc vrai pour ce gène, pas pour toute la couleur. Wikipedia (C) : en hérédité dominant-récessif, les plants à deux versions différentes montrent le trait dominant et sont dits porteurs. La dernière ligne est une conséquence de cette définition." },
+        "sources": [
+          { "label": "Wang et al. 2023, Pigment Biosynthesis and Molecular Genetics of Fruit Color in Pepper, Plants 12(11)", "url": "https://doi.org/10.3390/plants12112156", "grade": "A" },
+          { "label": "Wikipedia, Mendelian inheritance", "url": "https://en.wikipedia.org/wiki/Mendelian_inheritance", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "carre-f2",
+      "icon": "lineage",
+      "figure": { "value": "3 pour 1", "label": { "fr": "en moyenne, pour un seul gène à deux versions, une dominante" } },
+      "title": { "fr": "Que sort-il en F2 ?" },
+      "text": { "fr": "Un plant F1 porte une version dominante R et une version récessive r. Ses graines donnent, au hasard, RR, Rr, rR ou rr." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "RR : montre le trait de R" },
+          { "fr": "Rr et rR : montrent le trait de R, et cachent r" },
+          { "fr": "rr : montre le trait de r" },
+          { "fr": "Soit en moyenne trois plants avec le trait de R pour un avec celui de r" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Wikipedia (C) : en hérédité dominant-récessif, entre deux plants à deux versions différentes (comme des F1), en moyenne 25 % des descendants ont deux versions dominantes, 50 % ont une version de chaque sorte et montrent le trait dominant, 25 % ont deux versions récessives. Le rapport 3 pour 1 est le cas idéalisé d'un seul gène. Scitable (B) : Mendel l'a obtenu pour la forme de la graine du pois (voir « Génération F2 »). Ce sont des moyennes sur beaucoup de plants : avec peu de plants, le compte peut s'écarter beaucoup." },
+        "sources": [
+          { "label": "Wikipedia, Mendelian inheritance", "url": "https://en.wikipedia.org/wiki/Mendelian_inheritance", "grade": "C" },
+          { "label": "Nature Education, Gregor Mendel and the principles of inheritance (Scitable)", "url": "https://www.nature.com/scitable/topicpage/gregor-mendel-and-the-principles-of-inheritance-593/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "exemple-piquant",
+      "icon": "flame",
+      "title": { "fr": "Exemple : piquant ou doux" },
+      "text": { "fr": "Chez le piment, un gène nommé Pun1 commande les molécules du piquant, les capsaïcinoïdes. Avec deux versions « sans piquant », le fruit n'en fabrique pas." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Deux parents purs pour ce seul gène, un piquant et un doux : on attend en F2 environ un fruit doux pour trois piquants" },
+          { "fr": "D'autres gènes peuvent aussi rendre un fruit doux : Pun2 et Pun3" },
+          { "fr": "La force d'un fruit piquant varie aussi avec le lieu : voir « Pourquoi deux fruits de la même variété piquent différemment »" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Stewart et collègues (2005, A, résumé lu) : le locus Pun1 est nécessaire à la présence de capsaïcinoïdes et code une acyltransférase supposée. L'allèle récessif contient une grande suppression chez tous les piments doux testés. Stewart et collègues (2007, A, résumé lu) : à l'état homozygote récessif, pun1/pun1, la plante ne produit pas de capsaïcinoïdes. Ils décrivent aussi un second allèle récessif, venu de Capsicum chinense. Han et collègues (2019, A, résumé lu) : Pun1 et Pun2 sont connus (l'identité de Pun2 ne l'est pas) et, chez l'annuum, l'absence de piquant d'une accession testée vient d'un seul gène récessif, nommé Pun3. L'attente d'un doux pour trois piquants est le rapport de Mendel appliqué à un seul gène récessif avec des parents purs : aucune de ces sources ne rapporte un comptage de ce type." },
+        "sources": [
+          { "label": "Stewart et al., The Pun1 gene for pungency in pepper encodes a putative acyltransferase, Plant J. 42(5), 2005", "url": "https://doi.org/10.1111/j.1365-313X.2005.02410.x", "grade": "A" },
+          { "label": "Stewart et al., Genetic control of pungency in C. chinense via the Pun1 locus, J. Exp. Bot. 58(5), 2007", "url": "https://doi.org/10.1093/jxb/erl243", "grade": "A" },
+          { "label": "Han et al., A MYB transcription factor is a candidate to control pungency in Capsicum annuum, Theor. Appl. Genet. 132(4), 2019", "url": "https://doi.org/10.1007/s00122-018-03275-z", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "trait-absent-des-parents",
+      "icon": "magnifier",
+      "title": { "fr": "Un trait absent des parents" },
+      "text": { "fr": "Dans un essai sur des piments d'ornement, les deux parents avaient un fruit lisse. Pourtant, des plants de la F3 avaient un fruit un peu ridé." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Les chercheurs en concluent que les parents n'étaient pas purs pour ce trait" },
+          { "fr": "Une version cachée peut revenir plusieurs générations plus tard" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Gomes et collègues (2025, A, texte lu) : l'apparition d'une texture de fruit un peu ridée chez des plants de la génération F3 indique, selon eux, que les parents n'étaient pas homozygotes pour ce caractère, alors que les deux avaient un fruit lisse. La population montrait une ségrégation du caractère. Essai sur Capsicum annuum d'ornement, cultivé en pots en serre au Brésil. La deuxième ligne du bloc généralise cet exemple, avec la définition d'un trait récessif (Wikipedia, C)." },
+        "sources": [
+          { "label": "Gomes et al. 2025, Selection Strategy for Breeding Pepper Lines with Ornamental Potential, Horticulturae 11(7), 789", "url": "https://www.mdpi.com/2311-7524/11/7/789/htm", "grade": "A" },
+          { "label": "Wikipedia, Mendelian inheritance", "url": "https://en.wikipedia.org/wiki/Mendelian_inheritance", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "plusieurs-genes",
+      "icon": "palette",
+      "title": { "fr": "Plusieurs gènes, plus de mélanges" },
+      "text": { "fr": "La couleur du fruit mûr dépend de trois gènes. Dans un croisement rouge par blanc, la F2 a montré huit types de couleur, pas deux." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Sème beaucoup de graines F2 pour voir les mélanges : voir « Génération F2 »." }
+        ],
+        "dont": [
+          { "fr": "N'annonce pas « 3 pour 1 » pour un trait qui dépend de plusieurs gènes." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Wang et collègues (2023, A) rapportent Hernandez et collègues (1985) : une F2 issue d'un croisement entre piments à fruit mûr rouge et blanc a montré huit types de couleur attendus, expliqués par trois gènes indépendants, c1, c2 et y. Rouge quand les trois sont dominants, blanc quand les trois sont récessifs. Smith et Thorup ont confirmé trois gènes, mais leurs résultats ne collaient pas exactement à ce modèle : l'hérédité de la couleur reste discutée. Wikipedia (C) : le 3 pour 1 est le cas idéalisé d'un seul gène, et des gènes voisins sur un même chromosome ne se trient pas séparément. Pour un trait à plusieurs gènes, aucun rapport simple n'est annoncé ici. Le conseil de semer beaucoup de graines vient de la page « Génération F2 »." },
+        "sources": [
+          { "label": "Wang et al. 2023, Pigment Biosynthesis and Molecular Genetics of Fruit Color in Pepper, Plants 12(11)", "url": "https://doi.org/10.3390/plants12112156", "grade": "A" },
+          { "label": "Wikipedia, Mendelian inheritance", "url": "https://en.wikipedia.org/wiki/Mendelian_inheritance", "grade": "C" }
+        ]
+      }
+    }
+  ]
+}

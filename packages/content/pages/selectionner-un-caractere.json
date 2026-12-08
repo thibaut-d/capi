@@ -1,0 +1,142 @@
+{
+  "id": "selectionner-un-caractere",
+  "domain": "26-reproduction-bouturage-hybridation",
+  "title": { "fr": "Sélectionner un caractère" },
+  "level": 3,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras choisir les plants qui portent le trait cherché, et ce que changent les gènes et le lieu." },
+  "brief": { "fr": "Sept écrans. Traits cherchés : Organic Seed Alliance (C, guide du poivron). Traits décrits ou mesurés, héritabilité 0,55 à 0,84, étapes 20 F1, 200 F2, 30 familles de 8 plants : Gomes et collègues 2025 (A, texte lu, piments d'ornement, pots en serre, Brésil). Gènes : piquant Pun1, Pun2, Pun3 (Stewart 2005 et 2007, Han 2019, A, résumés) ; couleur mûre, Y puis c1, c2, y (Wang 2023, A, texte lu). Trait récessif déjà fixé : conséquence de la définition (Wikipedia, C), dite comme telle. Le piquant varie avec le lieu et d'un fruit à l'autre : renvoi à la page publiée. Sécurité : goûter selon « Manger un piment frais », œil selon « Que faire en cas de contact avec les yeux ». Pas de nombre de générations ici : voir « Stabiliser une variété »." },
+  "body": [],
+  "related": ["segregation-genetique", "stabiliser-une-variete", "generation-f2", "croiser-deux-varietes", "pourquoi-deux-fruits-de-la-meme-variete-piquent-differemment", "stress-et-piquant", "manger-un-piment-frais", "manipuler-un-piment-tres-fort", "que-faire-en-cas-de-contact-avec-les-yeux", "comment-nait-une-variete", "phenotype"],
+  "tags": ["sélection", "caractère", "héritabilité", "piquant", "couleur"],
+  "screens": [
+    {
+      "id": "que-chercher",
+      "icon": "search",
+      "title": { "fr": "Choisir ce que tu cherches" },
+      "text": { "fr": "Des sélectionneurs de piment regardent la couleur, la saveur, la taille, la forme, la précocité ou le rendement. Décide de ton trait avant de commencer." },
+      "details": {
+        "text": { "fr": "Organic Seed Alliance (C, guide du poivron) : la sélection de masse est la méthode la plus courante chez les poivrons. On garde les graines des plants qui ont les traits voulus, et on évalue la couleur, la saveur, la taille, la forme, la précocité, le rendement, le port de la plante et la résistance aux maladies et aux stress. Gomes et collègues (2025, A) choisissent les plants F2 d'après des traits fixés d'avance. Le guide parle du poivron : les traits d'un piment fort à manger sont les mêmes pour la plupart." },
+        "sources": [
+          { "label": "Organic Seed Alliance, Sweet pepper breeding and seed saving guide (2022)", "url": "https://seedalliance.org/publications/sweet-pepper-breeding-and-seed-saving-guide/", "grade": "C" },
+          { "label": "Gomes et al. 2025, Selection Strategy for Breeding Pepper Lines with Ornamental Potential, Horticulturae 11(7), 789", "url": "https://www.mdpi.com/2311-7524/11/7/789/htm", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "voir-ou-mesurer",
+      "icon": "ruler",
+      "title": { "fr": "Ce qu'on voit, ce qu'on mesure" },
+      "text": { "fr": "Certains traits se décrivent avec des mots, comme la couleur ou la texture du fruit. D'autres se mesurent, comme la longueur, le poids ou le nombre de jours avant la floraison." },
+      "details": {
+        "text": { "fr": "Gomes et collègues (2025, A) séparent des descripteurs qualitatifs (décrits, par exemple la couleur du fruit mûr ou sa texture) et des descripteurs quantitatifs (mesurés : durée jusqu'à la floraison et jusqu'à la maturité, longueur, diamètre et poids du fruit). Ils les analysent avec des méthodes différentes. Les noter tous les deux aide à choisir : le chiffre est comparable d'un plant à l'autre." },
+        "sources": [
+          { "label": "Gomes et al. 2025, Selection Strategy for Breeding Pepper Lines with Ornamental Potential, Horticulturae 11(7), 789", "url": "https://www.mdpi.com/2311-7524/11/7/789/htm", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "un-ou-plusieurs-genes",
+      "icon": "dna",
+      "title": { "fr": "Un gène ou plusieurs ?" },
+      "text": { "fr": "Pour être piquant ou doux, trois gènes sont connus : Pun1, Pun2 et Pun3. La couleur du fruit mûr se joue sur trois autres." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Un trait à un seul gène donne des classes nettes en F2, comme piquant ou doux" },
+          { "fr": "Plus un trait dépend de gènes, plus la F2 est mélangée : voir « Ségrégation génétique »" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Han et collègues (2019, A, résumé lu) : Pun1 et Pun2 contrôlent la présence du piquant chez Capsicum, Pun3 est un troisième gène, récessif, trouvé chez une accession de C. annuum sans piquant. Wang et collègues (2023, A) : la couleur du fruit mûr dépend de trois gènes, c1, c2 et y. La première ligne du bloc est une conséquence de la page « Ségrégation génétique » (un trait à gène unique se range en deux ou trois classes nettes), pas un résultat d'essai sur le piment." },
+        "sources": [
+          { "label": "Han et al., A MYB transcription factor is a candidate to control pungency in Capsicum annuum, Theor. Appl. Genet. 132(4), 2019", "url": "https://doi.org/10.1007/s00122-018-03275-z", "grade": "A" },
+          { "label": "Wang et al. 2023, Pigment Biosynthesis and Molecular Genetics of Fruit Color in Pepper, Plants 12(11)", "url": "https://doi.org/10.3390/plants12112156", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "recessif-deja-fixe",
+      "icon": "eye",
+      "title": { "fr": "Un trait récessif est déjà fixé" },
+      "text": { "fr": "Un trait récessif se voit seulement quand la plante a deux versions du gène. Un plant qui le montre est donc déjà pur pour ce gène." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Un trait dominant, lui, peut cacher une version récessive" },
+          { "fr": "Seuls les plants nés de ses graines disent ce que porte un plant" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Wikipedia (hérédité mendélienne, C) : en hérédité dominant-récessif, les plants à deux versions différentes montrent le trait dominant (ils sont dits porteurs), et seuls les plants à deux versions récessives montrent le trait récessif. Il en suit qu'un plant qui montre un trait récessif a deux versions récessives pour ce gène : c'est la conséquence de la définition, pas un essai sur le piment. Un trait dominant caché doit être cherché dans la descendance, comme dans l'essai de Gomes et collègues (2025, A) où un trait absent des parents est apparu en F3." },
+        "sources": [
+          { "label": "Wikipedia, Mendelian inheritance", "url": "https://en.wikipedia.org/wiki/Mendelian_inheritance", "grade": "C" },
+          { "label": "Gomes et al. 2025, Selection Strategy for Breeding Pepper Lines with Ornamental Potential, Horticulturae 11(7), 789", "url": "https://www.mdpi.com/2311-7524/11/7/789/htm", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "genes-et-lieu",
+      "icon": "sun",
+      "figure": { "value": "0,55 à 0,84", "label": { "fr": "part des différences due aux gènes, selon la mesure, dans un essai sur piments d'ornement" } },
+      "title": { "fr": "Les gènes et le lieu" },
+      "text": { "fr": "Ce que tu vois sur un plant vient des gènes et du lieu où il pousse. Pour bien choisir, compare des plants cultivés au même endroit, de la même façon." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Le piquant change même d'un fruit à l'autre : voir « Pourquoi deux fruits de la même variété piquent différemment »" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Gomes et collègues (2025, A) : dans une population F2:3 de piments d'ornement en pots, en serre, l'héritabilité au sens strict individuel va de 0,55 (poids du fruit) à 0,84 (diamètre du fruit), pour l'ensemble des mesures. Une héritabilité de 0,55 veut dire que, dans cet essai, un peu plus de la moitié des différences entre plants vient des gènes, le reste du lieu ou du hasard. C'est la définition courante du mot, que la source n'explique pas. Elle vaut pour cette population, cette serre, ces années. La phrase sur la comparaison au même endroit est une prudence de la page, qui suit cette idée. Pour le piquant, la page citée montre des fruits différents sur un même plant et des plants très différents dans un même champ." },
+        "sources": [
+          { "label": "Gomes et al. 2025, Selection Strategy for Breeding Pepper Lines with Ornamental Potential, Horticulturae 11(7), 789", "url": "https://www.mdpi.com/2311-7524/11/7/789/htm", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "trier-semer-recommencer",
+      "icon": "lineage",
+      "title": { "fr": "Trier, semer, recommencer" },
+      "text": { "fr": "On garde les graines des plants qui ont le trait, on les sème, puis on trie de nouveau. Voici un essai sur des piments d'ornement." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "20 plants F1 se fécondent eux-mêmes." },
+          { "fr": "200 plants F2 sont cultivés en pots, en serre." },
+          { "fr": "30 familles sont gardées, pour des plants bas et tardifs." },
+          { "fr": "Chaque famille compte 8 plants, soit 240 plants à comparer." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Gomes et collègues (2025, A) : 20 plants F1 cultivés, graines F2 semées en pots en serre, 200 plants F2 cultivés jusqu'à la fruitaison, 30 progénitures choisies d'après la hauteur de plante la plus basse et les cycles de floraison et de fructification tardifs, chacune de huit plants (240 en tout). Ils ont ensuite retenu 48 plants d'après les mesures, puis 30 d'après mesures et descriptions réunies. L'essai s'arrête à cette génération : il ne montre pas de variété stabilisée. Pour la suite, voir « Stabiliser une variété »." },
+        "sources": [
+          { "label": "Gomes et al. 2025, Selection Strategy for Breeding Pepper Lines with Ornamental Potential, Horticulturae 11(7), 789", "url": "https://www.mdpi.com/2311-7524/11/7/789/htm", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "gouter-avec-prudence",
+      "icon": "glove",
+      "title": { "fr": "Goûter pour choisir, avec prudence" },
+      "text": { "fr": "Pour choisir sur le piquant, un adulte coupe un tout petit morceau. Pour un enfant, choisis plutôt sur la couleur, la forme ou la taille." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Un adulte coupe le piment, avec des gants." },
+          { "fr": "Goûte un petit bout, gants retirés et mains lavées." },
+          { "fr": "Si ça brûle dans l'œil, rince tout de suite à l'eau, et appelle un adulte en même temps." }
+        ],
+        "dont": [
+          { "fr": "Ne goûte jamais un piment très fort, même pour choisir." },
+          { "fr": "Ne frotte pas ton œil." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Ces gestes reprennent « Manger un piment frais », « Manipuler un piment très fort » et « Que faire en cas de contact avec les yeux ? », qui donnent leurs sources. Le conseil de choisir sur la couleur, la forme ou la taille pour un enfant est une prudence de la page : aucune source lue ne le dit." },
+        "sources": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "comment-se-forme-une-graine",
+  "domain": "26-reproduction-bouturage-hybridation",
+  "title": { "fr": "Comment se forme une graine" },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras comment une fleur de piment devient un fruit plein de graines." },
+  "brief": { "fr": "Sept écrans, du pollen à la graine mûre. Chaîne pollen, tube, ovule, embryon, fruit : Wikipedia « Pollen tube » (C, toutes plantes à fleurs) et OpenStax Biology 2e (B). Fleur de piment : World Vegetable Center 2025 (B). Moment du pollen et températures : même guide, qui cite Dhall 2011 sans le détailler. Graine mûre : UC Davis (B, repris par « Choisir les fruits porte-graines ») et Alan et Eser 2007 (A, résumé lu, un piment fort, deux ans). Aucune source lue ne compte les ovules d'un fruit de piment : la page ne donne aucun nombre. Renvois : anatomie de la fleur et de la graine, génération F2, fleur fécondée ou perdue." },
+  "body": [],
+  "related": ["anatomie-d-une-fleur-de-piment", "anatomie-d-une-graine", "de-la-fleur-au-fruit", "fleur-fecondee-ou-fleur-perdue", "polliniser-a-la-main", "choisir-les-fruits-porte-graines", "generation-f2", "pollinisation", "nouaison"],
+  "tags": ["graine", "fleur", "pollen", "fécondation", "fruit"],
+  "screens": [
+    {
+      "id": "de-la-fleur",
+      "icon": "flower",
+      "title": { "fr": "Tout part d'une fleur" },
+      "text": { "fr": "Dans une fleur de piment, deux parties comptent ici. Les étamines fabriquent le pollen, et le pistil garde les ovules dans son ovaire." },
+      "details": {
+        "text": { "fr": "World Vegetable Center (2025, B) : une fleur de piment typique est bisexuée. Elle a cinq étamines, parfois six, et un ovaire à deux, trois, quatre loges ou plus. OpenStax (B) : l'ovule mûr devient la graine. Les noms de chaque partie sont dans « Anatomie d'une fleur de piment ». Ce que dit le guide de la fleur vaut pour Capsicum annuum, la fleur d'autres espèces peut différer." },
+        "sources": [
+          { "label": "World Vegetable Center, Producing high quality pepper seed (2025)", "url": "https://worldveg.tind.io/record/76153/files/25-1099_Producing%20high%20quality%20pepper%20seed.pdf", "grade": "B" },
+          { "label": "OpenStax Biology 2e (via Lumen Learning), Development of seeds and fruit", "url": "https://courses.lumenlearning.com/wm-biology2/chapter/development-seeds-and-fruit/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-pollen-arrive",
+      "icon": "flower",
+      "title": { "fr": "Un grain de pollen arrive" },
+      "text": { "fr": "Le pollen se pose sur le stigmate, le bout du pistil. Le grain forme alors un tube très fin qui descend dans le pistil jusqu'à un ovule." },
+      "details": {
+        "text": { "fr": "Wikipedia (C, décrit les plantes à fleurs en général, pas le piment) : un grain de pollen peut germer sous l'effet d'un liquide sucré que sécrète le stigmate mûr. Le tube doit alors se frayer un chemin dans le style, la tige du pistil, jusqu'à l'ovule. Aucune source lue ne décrit ce trajet pour le piment en particulier." },
+        "sources": [
+          { "label": "Wikipedia, Pollen tube", "url": "https://en.wikipedia.org/wiki/Pollen_tube", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "la-fecondation",
+      "icon": "dna",
+      "title": { "fr": "L'ovule est fécondé" },
+      "text": { "fr": "Le tube apporte deux cellules du pollen à l'ovule. L'une s'unit à la cellule-œuf de l'ovule : c'est la fécondation, et elle lance l'embryon." },
+      "details": {
+        "text": { "fr": "Wikipedia (C) : arrivé à l'ovule, le tube éclate et libère deux cellules reproductrices mâles. L'une féconde la cellule-œuf et forme l'embryon. L'autre se joint à deux noyaux de la grande cellule centrale et forme l'albumen, la réserve de nourriture (on parle de double fécondation). OpenStax (B) cite lui aussi la double fécondation. Ces textes décrivent les plantes à fleurs en général, aucun ne traite le piment seul." },
+        "sources": [
+          { "label": "Wikipedia, Pollen tube", "url": "https://en.wikipedia.org/wiki/Pollen_tube", "grade": "C" },
+          { "label": "OpenStax Biology 2e (via Lumen Learning), Development of seeds and fruit", "url": "https://courses.lumenlearning.com/wm-biology2/chapter/development-seeds-and-fruit/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "devient-graine",
+      "icon": "leaf",
+      "title": { "fr": "L'ovule devient une graine" },
+      "text": { "fr": "L'ovule fécondé devient une graine, avec un embryon, une réserve de nourriture et une coque. La coque vient des couches qui entouraient l'ovule." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "L'embryon est la future plante : voir « Anatomie d'une graine »" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "OpenStax (B) : l'ovule mûr se développe en graine. Elle contient une coque, un embryon et une réserve, l'albumen. La coque se forme à partir des téguments de l'ovule. Chez le piment, la réserve reste dans l'albumen : cela est détaillé, avec ses sources, dans « Anatomie d'une graine »." },
+        "sources": [
+          { "label": "OpenStax Biology 2e (via Lumen Learning), Development of seeds and fruit", "url": "https://courses.lumenlearning.com/wm-biology2/chapter/development-seeds-and-fruit/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "devient-fruit",
+      "icon": "fruit",
+      "title": { "fr": "L'ovaire devient le fruit" },
+      "text": { "fr": "Après la fécondation, l'ovaire grossit et devient le fruit. Chaque graine vient d'un ovule différent, caché à l'intérieur." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Chaque graine reçoit un tirage différent des gènes : voir « Génération F2 »" },
+          { "fr": "Un fruit petit, avec peu de graines, peut venir d'une pollinisation incomplète : voir « Fleur fécondée ou fleur perdue ? »" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "OpenStax (B) : après la fécondation, l'ovaire de la fleur devient en général le fruit, qui enferme les graines. Wikipedia, hérédité mendélienne (C) : chaque cellule reproductrice ne garde qu'une version de chaque gène, ce qui rend les graines d'un même fruit différentes entre elles (voir « Génération F2 » pour ses sources). La phrase sur les fruits petits reprend « Fleur fécondée ou fleur perdue ? » : une pollinisation incomplète peut en être la cause. Aucune source lue ne donne le nombre d'ovules d'un fruit de piment, la page n'en donne pas." },
+        "sources": [
+          { "label": "OpenStax Biology 2e (via Lumen Learning), Development of seeds and fruit", "url": "https://courses.lumenlearning.com/wm-biology2/chapter/development-seeds-and-fruit/", "grade": "B" },
+          { "label": "Wikipedia, Mendelian inheritance", "url": "https://en.wikipedia.org/wiki/Mendelian_inheritance", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "le-bon-moment",
+      "icon": "clock",
+      "figure": { "value": "24", "unit": "h", "label": { "fr": "après l'ouverture de la fleur, les chances baissent beaucoup" } },
+      "title": { "fr": "Le pollen doit arriver à temps" },
+      "text": { "fr": "D'après un guide de production de graines, le fruit se forme le mieux si le pollen arrive le jour où la fleur s'ouvre. Après 24 heures, les chances baissent beaucoup." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Le fruit se forme mal si la température moyenne du jour passe sous 18 °C ou au-dessus de 32 °C" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "World Vegetable Center (2025, B) : le fruit se forme le mieux quand la pollinisation a lieu à l'ouverture de la fleur, puis les chances baissent beaucoup, surtout après 24 heures, parce que la surface du stigmate sèche (le guide cite Dhall et collègues, 2011, non relu). Il note aussi que la formation du fruit est gênée quand la température moyenne du jour passe sous 18 °C ou au-dessus de 32 °C, ce qui touche notamment la germination du pollen. Ce sont des repères d'un guide de production de graines, pas de mesures sur un piment en pot. Pour le geste de pollinisation, voir « Polliniser à la main »." },
+        "sources": [
+          { "label": "World Vegetable Center, Producing high quality pepper seed (2025)", "url": "https://worldveg.tind.io/record/76153/files/25-1099_Producing%20high%20quality%20pepper%20seed.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "murit-dans-le-fruit",
+      "icon": "hourglass",
+      "title": { "fr": "La graine mûrit dans le fruit" },
+      "text": { "fr": "La graine finit de se former pendant que le fruit mûrit. Les graines d'un fruit encore vert, en général, ne germent pas." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Dans un essai sur un piment fort, les graines des premiers fruits de la plante ont mieux germé que celles des derniers" },
+          { "fr": "Quel fruit garder : voir « Choisir les fruits porte-graines »" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UC Davis Asian Seed Institute (B) : la plupart des graines d'un fruit pas mûr ne germent pas, voir « Choisir les fruits porte-graines ». Alan et Eser (2007, A, résumé lu) ont récolté des fruits d'un piment fort à 65 jours après l'ouverture de la fleur, sur trois étages de la plante, pendant deux ans. Les graines du premier étage ont eu la meilleure germination et la meilleure vigueur, celles du troisième étage les moins bonnes. Un seul piment fort, un seul lieu : c'est un indice, pas une règle. La page n'écarte aucun fruit pour autant." },
+        "sources": [
+          { "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" },
+          { "label": "Alan et Eser, Pepper seed yield and quality in relation to fruit position on the mother plant, Pakistan J. Biol. Sci. 10(23), 2007", "url": "https://doi.org/10.3923/pjbs.2007.4251.4255", "grade": "A" }
+        ]
+      }
+    }
+  ]
+}

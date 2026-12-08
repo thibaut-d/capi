@@ -1,0 +1,151 @@
+{
+  "id": "stabiliser-une-variete",
+  "domain": "26-reproduction-bouturage-hybridation",
+  "title": { "fr": "Stabiliser une variété" },
+  "level": 3,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras ce qu'il faut pour qu'une variété redonne des plants semblables, et combien de temps cela peut prendre." },
+  "brief": { "fr": "Sept écrans, sans refaire « Comment naît une variété » (F6 ou F7 d'après Gomes 2025, déjà dit) : on ajoute les cas réels et le calcul. Méthode : Gomes et collègues 2025 (A, texte lu, F2 triés, rangées séparées, tri entre et dans les familles). Pourquoi des générations : Iowa State, Plant Breeding Methods, chapitre Inbreeding (B, tableau lu, calcul pour loci indépendants, toutes cultures, jamais mesuré sur piment). Cas NMSU : NuMex Joe E. Parker (HortScience 1993, trois générations en serre sans insectes), NuMex Mirasol (HortScience 1994, six ans, F7 réunies), NuMex Sunglo, Sunflare et Sunburst (rapport NMSU RR763, cinq générations), toutes lues. Retour en arrière : Garcia 1921 cité par NMSU. Aucune source lue ne teste cela sur un piment en pot : dit. Aucun « 5 à 8 générations » du plan n'est repris, la plage vient des cas lus." },
+  "body": [],
+  "related": ["segregation-genetique", "generation-f2", "isoler-une-fleur", "preserver-une-variete", "comment-nait-une-variete", "f1-lignee-stable-variete-population-ce-que-dit-le-sachet", "lignee-stable", "hybride-f1", "choisir-les-fruits-porte-graines"],
+  "tags": ["stabiliser", "lignée", "sélection", "autofécondation", "générations"],
+  "screens": [
+    {
+      "id": "variete-stable",
+      "icon": "lineage",
+      "title": { "fr": "Qu'est-ce qu'une variété stable ?" },
+      "text": { "fr": "Une variété est stable quand ses graines donnent des plants qui se ressemblent. Les sélectionneurs y arrivent en gardant le même tri, génération après génération." },
+      "details": {
+        "text": { "fr": "Glossaire : une lignée stable a des descendants qui restent semblables entre eux et à leurs parents. NMSU (Bosland et collègues, 1993, B) : le piment 'NuMex Joe E. Parker' montre moins de variabilité pour ses traits de culture que la variété dont il vient, 'New Mexico 6-4'. Iowa State (B) : les sélectionneurs arrêtent rarement à une pureté complète. Ils retiennent la génération où assez de plants donnent des descendants assez semblables pour les gènes qui comptent. Voir « F1, lignée stable, population » pour lire un sachet." },
+        "sources": [
+          { "label": "Bosland, Iglesias et Gonzalez, 'NuMex Joe E. Parker' chile, HortScience 28(4), 1993", "url": "https://cpi.nmsu.edu/_assets/documents/JoeEParker.full_.pdf", "grade": "B" },
+          { "label": "Iowa State University, Plant Breeding Methods, chapitre Inbreeding", "url": "https://iastate.pressbooks.pub/plantbreedingmethods/chapter/inbreeding/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "un-plant-a-la-fois",
+      "icon": "plant",
+      "title": { "fr": "Un plant à la fois" },
+      "text": { "fr": "On choisit un bon plant et on sème ses graines à part. On choisit de nouveau parmi ces plants, puis on recommence." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Choisis des plants F2 d'après des traits décidés d'avance." },
+          { "fr": "Sème les graines de chacun à part, en rangées." },
+          { "fr": "Choisis entre les rangées, puis dans chaque rangée." },
+          { "fr": "Recommence avec les graines des plants choisis." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Gomes et collègues (2025, A) décrivent la méthode généalogique chez Capsicum annuum, espèce qui se féconde elle-même : on choisit des plants F2 d'après des traits fixés d'avance, on sème leurs graines séparément en rangées (familles F2:3), on choisit entre et dans les familles, et on répète. Leur essai sur des piments d'ornement s'arrête à la F2:3 : 200 plants F2, 30 familles gardées, huit plants par famille. Aucune étape n'y est testée sur un piment fort à manger." },
+        "sources": [
+          { "label": "Gomes et al. 2025, Selection Strategy for Breeding Pepper Lines with Ornamental Potential, Horticulturae 11(7), 789", "url": "https://www.mdpi.com/2311-7524/11/7/789/htm", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "sans-autre-pollen",
+      "icon": "shield",
+      "title": { "fr": "Sans pollen venu d'ailleurs" },
+      "text": { "fr": "Le piment se croise souvent avec ses voisins. À l'université NMSU, des plants ont donc été autofécondés dans une serre fermée aux insectes." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Chez toi : un sachet sur la fleur avant son ouverture, voir « Isoler une fleur »" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "NMSU (Bosland et collègues, 1993, B) : le piment est classé comme plante qui se féconde seule, mais le taux élevé de croisement au Nouveau-Mexique (Tanksley, 1984) a créé de la variabilité dans la plupart des variétés locales. Les méthodes de lignée pure y ont réussi. Le tri de 'NuMex Joe E. Parker' s'est fait pendant trois générations dans une serre à l'abri des insectes. Pour les chiffres de croisement, voir « Hybridation accidentelle »." },
+        "sources": [
+          { "label": "Bosland, Iglesias et Gonzalez, 'NuMex Joe E. Parker' chile, HortScience 28(4), 1993", "url": "https://cpi.nmsu.edu/_assets/documents/JoeEParker.full_.pdf", "grade": "B" },
+          { "label": "Tanksley, High rates of cross-pollination in chile pepper, HortScience 19(4), 1984", "url": "https://doi.org/10.21273/hortsci.19.4.580", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "pourquoi-des-generations",
+      "icon": "hourglass",
+      "title": { "fr": "Pourquoi cela prend des générations" },
+      "text": { "fr": "À chaque génération autofécondée, plus de plants sont purs pour leurs gènes. Plus les parents différaient par beaucoup de gènes, plus il faut de générations." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "1 gène qui différait : 50 % de plants purs en F2, 87 % en F4, 97 % en F6" },
+          { "fr": "4 gènes : 6 % en F2, 59 % en F4, 88 % en F6" },
+          { "fr": "10 gènes : 26 % en F4, 73 % en F6, 92 % en F8" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Iowa State, Plant Breeding Methods (B), tableau de la fréquence des plants complètement homozygotes (purs pour tous les gènes qui différaient) selon le nombre de gènes qui ségrégent chez le F1 : 1 gène, 50,00 % en F2, 87,5 % en F4, 96,87 % en F6, 99,22 % en F8 ; 4 gènes, 6,25 %, 58,62 %, 88,07 %, 96,91 % ; 10 gènes, 0,01 %, 26,31 %, 72,79 %, 92,45 %. Le calcul suppose des gènes indépendants, une plante qui se féconde seule et aucun tri. C'est un calcul de génétique pour les plantes autogames en général : il n'a pas été vérifié sur des piments. Le nombre de gènes qui différaient entre deux variétés de piment n'est connu pour aucun cas lu, sauf la couleur du fruit mûr (trois gènes, voir « Ségrégation génétique »)." },
+        "sources": [
+          { "label": "Iowa State University, Plant Breeding Methods, chapitre Inbreeding", "url": "https://iastate.pressbooks.pub/plantbreedingmethods/chapter/inbreeding/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "cas-reels",
+      "icon": "calendar",
+      "title": { "fr": "Trois cas chez le piment" },
+      "text": { "fr": "Des piments de l'université NMSU ont été retenus après trois à sept générations de tri. Cela dépend du piment et de ce qu'on cherche." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "'NuMex Joe E. Parker' : trois générations en serre, puis quatre ans d'essais au champ" },
+          { "fr": "'NuMex Sunglo' et ses deux sœurs : cinq générations autofécondées en serre, puis deux ans au champ" },
+          { "fr": "'NuMex Mirasol' : six ans de tri après un croisement, graines de la F7 réunies" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "'Joe E. Parker' (HortScience, 1993, B) : tri par la méthode généalogique pendant trois générations, une seule plante de la troisième (S3) multipliée, puis quatre ans d'essais répétés au champ. 'Sunglo', 'Sunflare' et 'Sunburst' (rapport NMSU RR763, B) : sélection généalogique à partir de graines venues d'Inde, plantes autofécondées en serre pendant cinq générations, puis deux ans au champ. 'Mirasol' (HortScience, 1994, B) : six ans de tri avec croisement et choix répétés de plants isolés, graines d'une population F7 réunies. Ce sont des programmes professionnels de piment de type Nouveau-Mexique ou d'ornement, avec serre et champ. Les sources ne disent pas que trois à sept générations suffisent à toute variété." },
+        "sources": [
+          { "label": "Bosland, Iglesias et Gonzalez, 'NuMex Joe E. Parker' chile, HortScience 28(4), 1993", "url": "https://cpi.nmsu.edu/_assets/documents/JoeEParker.full_.pdf", "grade": "B" },
+          { "label": "Bosland et Gonzalez, 'NuMex Mirasol' chile, HortScience 29(9), 1994", "url": "https://cpi.nmsu.edu/_assets/documents/Mirasol.full_.pdf", "grade": "B" },
+          { "label": "NMSU, The chile cultivars of New Mexico State University released from 1913 to 2008 (RR763)", "url": "https://pubs.nmsu.edu/research/horticulture/RR763/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "revenir-en-arriere",
+      "icon": "eye",
+      "title": { "fr": "Même stable, il faut surveiller" },
+      "text": { "fr": "En 1921, un sélectionneur du Nouveau-Mexique notait que certains plants de sa variété revenaient en arrière. Il fallait donc choisir les graines dans le champ." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Pour garder une variété ensuite : « Préserver une variété »" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "NMSU (rapport RR763, B) cite Garcia (1921) à propos de 'New Mexico No. 9', retenue après neuf ans parmi 14 piments locaux : « La plupart des plants donnent les fruits voulus, mais il y a toujours des plants dans le champ qui tendent à revenir en arrière. Il est donc très nécessaire de choisir la graine dans le champ. » Traduction de la page. Le texte ne dit pas pourquoi (croisement, version cachée ou autre cause). Le tri des plants qui ne ressemblent pas à la variété est décrit dans « Préserver une variété »." },
+        "sources": [
+          { "label": "NMSU, The chile cultivars of New Mexico State University released from 1913 to 2008 (RR763)", "url": "https://pubs.nmsu.edu/research/horticulture/RR763/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "chez-toi",
+      "icon": "pot",
+      "title": { "fr": "Chez toi, avec quelques pots" },
+      "text": { "fr": "Aucune source lue ne teste cela en pot. Tu peux suivre le même principe : isoler les fleurs, étiqueter chaque plant et semer à part les graines de chacun." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Mets un sachet sur les fleurs avant leur ouverture." },
+          { "fr": "Écris une étiquette par plant, et un pot par famille." }
+        ],
+        "dont": [
+          { "fr": "Ne mélange pas les graines de plants différents." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Les sources lues décrivent des serres et des champs de sélectionneurs, aucune un piment en pot à la maison. Le principe (isoler, suivre chaque plant séparément, semer à part) vient des écrans précédents : Gomes et collègues (2025, A) sèment les graines de chaque plant à part, et NMSU (B) autoféconde en serre fermée aux insectes. Le sachet est détaillé dans « Isoler une fleur ». Étiqueter un pot par famille est une prudence de cette page, aucune source ne le dit. Combien de générations cela demandera chez toi, nous ne le savons pas." },
+        "sources": [
+          { "label": "Gomes et al. 2025, Selection Strategy for Breeding Pepper Lines with Ornamental Potential, Horticulturae 11(7), 789", "url": "https://www.mdpi.com/2311-7524/11/7/789/htm", "grade": "A" },
+          { "label": "Bosland, Iglesias et Gonzalez, 'NuMex Joe E. Parker' chile, HortScience 28(4), 1993", "url": "https://cpi.nmsu.edu/_assets/documents/JoeEParker.full_.pdf", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}
