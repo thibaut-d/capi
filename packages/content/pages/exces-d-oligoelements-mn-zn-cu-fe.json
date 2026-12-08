@@ -8,10 +8,10 @@
   "scope": "universel",
   "status": "published",
   "summary": {
-    "fr": "Tu sauras pourquoi un pH trop bas peut donner trop de fer, de manganèse ou de zinc, et quoi vérifier."
+    "fr": "Tu sauras pourquoi un pH trop bas peut donner trop de fer ou de manganèse, et quoi vérifier."
   },
   "brief": {
-    "fr": "Excès de Mn, Zn, Cu, Fe : le pH bas les rend plus solubles (Oklahoma State, MSU, Purdue, Cornell, UC IPM). Signes lus : manganèse et zinc sur concombre (NSW), fer sur piment jeune en eau (Xu 2026, A). Aucun signe lu pour le cuivre sur piment. Sosies : manque de fer, pH haut. Correction : pH d'abord (adulte), rinçage, source de zinc ou de tuyaux galvanisés. Aucune dose, aucun seuil de pot. Sources : sources/guide/10-nutrition/sources.md, section Pages du lot Nutrition, excès (2026-12-08)."
+    "fr": "Excès de Mn, Zn, Cu, Fe : le pH bas rend le fer et le manganèse plus solubles (Oklahoma State, MSU, Purdue, UC IPM : cuivre et manganèse) ; le zinc n'est lié qu'à un pH haut dans les sources lues. Signes lus : manganèse et zinc sur concombre (NSW), fer sur piment jeune en eau (Xu 2026, A). Aucun signe lu pour le cuivre sur piment. Sosies : manque de fer, pH haut. Correction : pH d'abord (adulte), rinçage, source de zinc ou de tuyaux galvanisés. Aucune dose, aucun seuil de pot. Sources : sources/guide/10-nutrition/sources.md, section Pages du lot Nutrition, excès (2026-12-08)."
   },
   "body": [],
   "related": [
@@ -67,14 +67,14 @@
       "id": "le-ph-trop-bas",
       "icon": "flask",
       "title": {
-        "fr": "Souvent, le pH est trop bas"
+        "fr": "Un pH bas en donne trop"
       },
       "text": {
-        "fr": "Quand le pH est trop bas, le fer, le manganèse et le zinc deviennent plus solubles. La plante peut alors en prendre trop."
+        "fr": "Le pH est l'acidité du terreau. Trop bas, il rend le fer et le manganèse plus faciles à prendre, chez certaines plantes de serre."
       },
       "details": {
         "text": {
-          "fr": "Oklahoma State (terreaux de serre) : quand le pH monte, la plupart des oligoéléments deviennent moins disponibles ; un pH haut peut donner des manques et un pH bas, sous 5,5, des toxicités ; garder le pH dans la plage est la meilleure parade. MSU : sous 5,0 pour beaucoup de cultures, le fer, le manganèse, le zinc et le bore se dissolvent mieux ; le géranium, qui absorbe très bien le fer, montre alors des bords jaunes, des taches brunes et des feuilles en coupe. Purdue : le même risque pour l'œillet d'Inde, le lisianthus ou le pentas. UC IPM (plantes de paysage) : sous environ 5,5, des toxicités au cuivre et au manganèse peuvent apparaître. Ces seuils viennent de plantes de serre et de jardin, pas du piment : la plage visée en pot est dans « Comprendre le pH ». La page ne chiffre pas un excès pour un piment en pot."
+          "fr": "Oklahoma State (terreaux de serre) : quand le pH monte, la plupart des oligoéléments deviennent moins disponibles ; un pH haut peut donner des manques et un pH bas, sous 5,5, des toxicités ; garder le pH dans la plage est la meilleure parade. MSU (géranium) : le géranium, qui absorbe très bien le fer, montre à pH bas des bords jaunes, des taches brunes et des feuilles en coupe. Purdue et MSU : le risque touche les plantes qui absorbent bien le fer (géranium, œillet d'Inde, lisianthus, pentas) ; on ne sait pas si le piment en fait partie. Le zinc n'est lié qu'à un pH haut (manque) dans les sources lues. UC IPM (plantes de paysage) : sous environ 5,5, des toxicités au cuivre et au manganèse peuvent apparaître. Ces seuils viennent de plantes de serre et de jardin, pas du piment : la plage visée en pot est dans « Comprendre le pH ». La page ne chiffre pas un excès pour un piment en pot."
         },
         "sources": [
           {
@@ -161,13 +161,13 @@
         "fr": "Ça ressemble à un manque"
       },
       "text": {
-        "fr": "Un excès de manganèse peut causer un manque de fer. Un pH trop haut gêne aussi le fer, le manganèse et le zinc."
+        "fr": "Chez le concombre, un excès de manganèse peut causer un manque de fer. Un pH trop haut gêne aussi le fer, le manganèse et le zinc."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Jeunes feuilles jaunes aux nervures vertes : manque de fer, ou excès de manganèse. Lis « Fer »."
+            "fr": "Jeunes feuilles jaunes aux nervures vertes : manque de fer. Un excès de manganèse peut le provoquer (concombre). Lis « Fer »."
           },
           {
             "fr": "Jaune ou taches après un changement de pH : lis « Carence ou problème de pH ? »."
@@ -216,7 +216,7 @@
         "kind": "stepFlow",
         "items": [
           {
-            "fr": "Le pH de l'eau qui sort du pot. Un adulte le mesure."
+            "fr": "Le pH, l'acidité de l'eau qui sort du pot. Un adulte le mesure."
           },
           {
             "fr": "L'EC de la même eau, la quantité de sels."
@@ -268,13 +268,13 @@
         "kind": "doDont",
         "do": [
           {
-            "fr": "Montre le chiffre du pH à un adulte, qui lit l'étiquette et porte des gants."
+            "fr": "Montre le chiffre du pH à un adulte, qui lit l'étiquette et porte gants et lunettes."
           },
           {
             "fr": "Fais rincer le terreau par le haut, avec un adulte, puis mesurer l'EC."
           },
           {
-            "fr": "Dans un petit pot, change le terreau avec un adulte."
+            "fr": "Dans un petit pot très chargé en sels, change le terreau avec un adulte, par prudence."
           }
         ],
         "dont": [
@@ -282,7 +282,7 @@
             "fr": "N'ajoute aucun oligoélément pour « compenser »."
           },
           {
-            "fr": "Ne mélange jamais deux produits."
+            "fr": "Ne mélange pas deux produits, sauf si l'étiquette le demande."
           }
         ]
       },
@@ -316,7 +316,7 @@
         "fr": "Engrais et sels en sécurité"
       },
       "text": {
-        "fr": "Range engrais, sels et produits de pH hors de portée des enfants et des animaux. Un adulte les dose et les manipule, avec des gants."
+        "fr": "Range engrais, sels et produits de pH hors de portée des enfants et des animaux. Un adulte les dose et les manipule, avec des gants et des lunettes."
       },
       "block": {
         "kind": "doDont",
@@ -330,13 +330,13 @@
         ],
         "dont": [
           {
-            "fr": "Ne mélange jamais deux produits."
+            "fr": "Ne mélange pas deux produits, sauf si l'étiquette le demande."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Poison Control : un engrais est irritant, on rince la peau et les yeux, et on appelle un centre antipoison en cas d'ingestion ; il se range hors de portée des enfants. Les gants pour un produit concentré, le dosage par un adulte et le non-mélange de deux produits sont des prudences de la page : aucune fiche lue ne les écrit pour cet engrais. Aucune dose n'est donnée ici : on suit l'étiquette."
+          "fr": "Poison Control : un engrais est irritant, on rince la peau et les yeux, et on appelle un centre antipoison en cas d'ingestion ; il se range hors de portée des enfants. Les gants et les lunettes pour un produit concentré, le dosage par un adulte et le non-mélange de deux produits (sauf si l'étiquette le demande, comme pour un engrais en deux parties) sont des prudences de la page, alignées sur les pages pH : aucune fiche lue ne les écrit pour cet engrais ; SDSU ne dit de ne pas mélanger que le sel d'Epsom avec un autre engrais soluble. Aucune dose n'est donnée ici : on suit l'étiquette."
         },
         "sources": [
           {
