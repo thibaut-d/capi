@@ -1,0 +1,259 @@
+{
+  "id": "associer-gout-et-force",
+  "domain": "21-cuisine",
+  "title": {
+    "fr": "Associer goût et force"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras choisir un piment pour son goût et pour sa force, comme deux choix séparés."
+  },
+  "brief": {
+    "fr": "Page du plan § 2.21 (plan : niveau 2, demande du lot : niveau 1). Sources lues : Wu 2026 (A, texte intégral via Europe PMC : capsaïcinoïdes dosés par HPLC, composés volatils par HS-SPME-GC-MS, huit accessions de trois espèces, trois stades, la maturité fait monter les capsaïcinoïdes de 24 à 73 % et passer l'arôme de l'herbe au sucré et fruité), Trovato 2022 (A, texte intégral : 17 piments de trois espèces, profils d'odeur par espèce, capsaïcinoïdes non étudiés), NMSU H-240 (B : groupes doux et piquant, types de piments et usages). Aucune source lue ne dit si l'arôme et la force vont ensemble ou non, ni ne donne d'accords plat-piment : la page dit deux mesures différentes et ne propose aucun accord. Pas de classement. Renvois : arômes, Scoville, doux, usage. Pas de photo libre : picto."
+  },
+  "body": [],
+  "related": [
+    "aromes-des-piments",
+    "echelle-de-scoville",
+    "le-piquant-n-est-pas-tout",
+    "quel-piment-pour-quel-usage",
+    "les-piments-doux-du-gout-sans-la-brulure",
+    "deguster-et-noter-un-piment",
+    "manger-un-piment-frais",
+    "doser-le-piment-dans-un-plat",
+    "vert-ou-mur",
+    "capsaicine"
+  ],
+  "tags": [
+    "cuisine",
+    "gout",
+    "piquant",
+    "choisir"
+  ],
+  "screens": [
+    {
+      "id": "deux-choses",
+      "icon": "scales",
+      "title": {
+        "fr": "Deux choses, deux questions"
+      },
+      "text": {
+        "fr": "Un piment a une force et un goût, et ce sont deux choses. La force vient de la capsaïcine, le goût et l'odeur d'autres molécules."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Force : « Échelle de Scoville »."
+          },
+          {
+            "fr": "Odeur : « Arômes des piments »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Wu et coll. 2026 (A, texte intégral lu) : les capsaïcinoïdes sont dosés par chromatographie en phase liquide (HPLC), les composés volatils de l'arôme par une méthode distincte (HS-SPME-GC-MS). Trovato et coll. 2022 (A, texte intégral lu) : étude des composés volatils et de l'odeur de 17 piments ; les capsaïcinoïdes n'y sont pas étudiés. Aucune des deux études ne dit si la force et l'arôme vont ensemble ou non : la page dit seulement que ce sont deux mesures de deux familles de molécules."
+        },
+        "sources": [
+          {
+            "label": "Wu et coll. 2026, Food Chemistry X 38 (texte intégral)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13544332/",
+            "grade": "A"
+          },
+          {
+            "label": "Trovato et coll. 2022, Molecules 27 (texte intégral)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9040714/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chiffre",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Le chiffre ignore le goût"
+      },
+      "text": {
+        "fr": "Le chiffre Scoville mesure la force, pas le goût. Les piments de différentes espèces n'ont pas les mêmes arômes."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Voir « Le piquant n'est pas tout » et « Échelle de Scoville »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Trovato et coll. 2022 (A) : les profils d'odeur diffèrent entre les trois espèces étudiées. Wu et coll. 2026 (A) : le génotype fixe la base des capsaïcinoïdes et de plusieurs familles de volatils. Le chiffre Scoville d'une variété est une fourchette et non la force de ton fruit (voir « Échelle de Scoville »)."
+        },
+        "sources": [
+          {
+            "label": "Trovato et coll. 2022, Molecules 27 (texte intégral)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9040714/",
+            "grade": "A"
+          },
+          {
+            "label": "Wu et coll. 2026, Food Chemistry X 38 (texte intégral)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13544332/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "especes",
+      "icon": "species",
+      "title": {
+        "fr": "L'odeur change avec l'espèce"
+      },
+      "text": {
+        "fr": "Dans une étude, des testeurs ont senti dix-sept piments. Les chinense sentaient le fruit exotique et le sucré, les baccatum un fruit léger."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Chinense : fruité exotique, sucré, odeur la plus forte."
+          },
+          {
+            "fr": "Annuum : fruité et végétal, odeur moyenne."
+          },
+          {
+            "fr": "Baccatum : fruité, odeur légère."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Trovato et coll. 2022 (A, texte intégral lu) : 17 piments de trois espèces (9 chinense, 5 annuum, 3 baccatum). Les chinense : « notes exotiques, fruitées et/ou sucrées », avec les arômes les plus intenses, et des notes de crème, beurre, vanille ou wintergreen chez certains. Les annuum : un mélange moyennement intense de notes fruitées et végétales, avec un fromage en finale. Les baccatum : notes fruitées dominantes, pomme verte et jaune, arôme généralement léger. Les descriptions sont données par espèce et illustrées par quelques variétés. L'article place deux variétés sous des espèces différentes selon qu'on lit son tableau ou son texte sensoriel. Ce n'est pas un classement : une odeur plus forte n'est pas un meilleur goût."
+        },
+        "sources": [
+          {
+            "label": "Trovato et coll. 2022, Molecules 27 (texte intégral)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9040714/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "maturite",
+      "icon": "clock",
+      "title": {
+        "fr": "Plus mûr, plus sucré, plus fort"
+      },
+      "text": {
+        "fr": "Dans huit piments étudiés, le fruit mûr sent plus le sucré et le fruité que le vert, qui sent l'herbe. Il était aussi plus fort."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Couleur et mûrissement : « Vert ou mûr ? »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Wu et coll. 2026 (A, texte intégral lu) : huit accessions de trois espèces (annuum, chinense, frutescens) échantillonnées vertes, en virage de couleur et rouges mûres ; la maturation a fait monter les capsaïcinoïdes dans toutes les accessions (de 24 à 73 % en valeur relative) et fait passer les composés volatils d'une note verte et herbacée (hexanal, pyrazines) à une note sucrée et fruitée. Le génotype fixe les niveaux de base. Huit accessions, un seul essai : on ne généralise pas à toutes les variétés."
+        },
+        "sources": [
+          {
+            "label": "Wu et coll. 2026, Food Chemistry X 38 (texte intégral)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13544332/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "choisir",
+      "icon": "chef",
+      "title": {
+        "fr": "Choisis le goût, puis la force"
+      },
+      "text": {
+        "fr": "Choisis d'abord le goût que tu veux dans ton plat. Ensuite, regarde si la force du piment te convient."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Du goût sans la brûlure : « Les piments doux : du goût sans la brûlure »."
+          },
+          {
+            "fr": "Un usage précis : « Quel piment pour quel usage ? »."
+          },
+          {
+            "fr": "Goûter et noter : « Déguster et noter un piment »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cet ordre est une proposition de la page : aucune source lue ne le teste, et aucune ne donne d'accord entre un plat et un profil de piment, donc la page n'en propose pas. NMSU H-240 (B) range les piments en deux groupes, au goût doux et au goût piquant, et dit que le niveau de piquant d'un type comme le New Mexican va de sans piquant (types paprika) à fort : la force se lit sur la fiche de la variété, puis se goûte. Les plages Scoville des fiches variétés viennent souvent de vendeurs (grade D) et ne servent jamais seules."
+        },
+        "sources": [
+          {
+            "label": "NMSU, H-240, Chile pepper culture",
+            "url": "https://pubs.nmsu.edu/_h/H240/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "glove",
+      "title": {
+        "fr": "Adulte, gants, yeux protégés"
+      },
+      "text": {
+        "fr": "Un adulte coupe et cuisine. Il met des gants pour les piments forts, et personne ne se touche les yeux."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un adulte goûte en premier : voir « Manger un piment frais »"
+          },
+          {
+            "fr": "Lave-toi les mains au savon avant de toucher ton visage."
+          },
+          {
+            "fr": "Si ça touche l'œil : rince tout de suite à l'eau, et appelle un adulte en même temps."
+          },
+          {
+            "fr": "Ne frotte pas ton œil."
+          },
+          {
+            "fr": "Voir « Que faire en cas de contact avec les yeux ? »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : gants en caoutchouc, latex ou nitrile pour travailler des piments forts, fenêtres ouvertes ou air frais pour les préparer ou les cuire, et rincer l'œil à l'eau tiède abondante pendant 15 minutes en premier geste. NCHFP (Cayenne Pepper Sauce) : gants en plastique ou en caoutchouc, ne pas se toucher le visage en coupant des piments forts. Qu'un adulte coupe, cuise et goûte en premier est une prudence de la page : aucune source lue ne traite des enfants. Même règle que « Manger un piment frais » et « Manipuler un piment très fort ». Pour goûter et noter un piment, voir « Déguster et noter un piment »."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          },
+          {
+            "label": "NCHFP, Cayenne Pepper Sauce",
+            "url": "https://nchfp.uga.edu/how/can/how-do-i-can-tomatoes/cayenne-pepper-sauce/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

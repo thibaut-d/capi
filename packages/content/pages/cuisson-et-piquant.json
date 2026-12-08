@@ -1,0 +1,229 @@
+{
+  "id": "cuisson-et-piquant",
+  "domain": "21-cuisine",
+  "title": {
+    "fr": "Cuisson et piquant"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que la cuisson change au piquant, ce qu'on ne sait pas, et comment te protéger des vapeurs."
+  },
+  "brief": {
+    "fr": "Page du plan § 2.21 (niveau 2). Sources lues : Bustamante 2022 (A, résumé : cinétique de dégradation de la capsaïcine, moins de 30 % perdus dans neuf scénarios de cuisson courants, eau plus protectrice que poudre sèche), Ornelas-Paz 2010 (A, résumé : huit piments mexicains, bouillis à 96 °C ou grillés à 210 °C, baisse modérée à l'ébullition, hausse mesurée au gril), Nolden 2019 (A, texte intégral : capsaïcine hydrophobe, répartition présumée dans le gras, mesurée en bouche), NMSU H-240 (B : les graines peuvent absorber un peu de capsaïcinoïdes à la cuisson), Poison Control (B : fenêtres ouvertes, capsaïcine inhalée, asthme). Le plan disait que la capsaïcine « se diffuse dans le plat » : aucune source A ou B lue ne mesure la répartition dans un plat, la page le dit. Aucune source lue ne dit que cuire adoucit un plat : elle ne le promet pas. « Ne te penche pas » est une prudence. Aucune photo libre : picto."
+  },
+  "body": [],
+  "related": [
+    "doser-le-piment-dans-un-plat",
+    "retirer-graines-et-placenta",
+    "manipuler-un-piment-tres-fort",
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "pourquoi-la-brulure-continue-apres-avoir-avale",
+    "manger-un-piment-frais",
+    "capsaicine",
+    "echelle-de-scoville",
+    "huile-pimentee",
+    "quel-piment-pour-quel-usage"
+  ],
+  "tags": [
+    "cuisine",
+    "cuisson",
+    "piquant",
+    "securite"
+  ],
+  "screens": [
+    {
+      "id": "reste",
+      "icon": "heat",
+      "title": {
+        "fr": "La cuisson ne l'enlève pas"
+      },
+      "text": {
+        "fr": "Cuire un piment n'enlève pas son piquant. La capsaïcine, la substance qui pique, résiste en grande partie à la chaleur."
+      },
+      "details": {
+        "text": {
+          "fr": "Bustamante et coll. 2022 (A, résumé lu) : des piments cuits à différentes températures et durées, de 100 à 210 °C ; la dégradation de la capsaïcine et de la dihydrocapsaïcine suit une cinétique d'ordre 1, et moins de 30 % des capsaïcinoïdes ont été dégradés dans neuf scénarios de cuisson courants. Ornelas-Paz et coll. 2010 (A, résumé lu) : huit piments mexicains crus, bouillis à 96 °C ou grillés à 210 °C ; l'ébullition a baissé modérément les capsaïcinoïdes, le gril les a fait monter dans la mesure, sans que le résumé explique pourquoi. Les auteurs concluent que la cuisine maison peut les baisser ou les augmenter. Ce sont des mesures de laboratoire sur des piments ou de la poudre, pas sur un plat : la part qui reste dans ton plat n'est pas connue."
+        },
+        "sources": [
+          {
+            "label": "Bustamante, Armendariz Guajardo et Cahill 2022, Journal of the Arizona-Nevada Academy of Science 49 : 99-108 (résumé)",
+            "url": "https://doi.org/10.2181/036.049.0207",
+            "grade": "A"
+          },
+          {
+            "label": "Ornelas-Paz et coll. 2010, Food Chemistry 119 : 1619-1625 (résumé)",
+            "url": "https://doi.org/10.1016/j.foodchem.2009.09.054",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chaleur-duree",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Plus de chaleur, plus de perte"
+      },
+      "text": {
+        "fr": "Plus la chaleur monte et dure, plus la capsaïcine se dégrade. Dans l'eau, elle tient plus longtemps que dans une poudre sèche."
+      },
+      "details": {
+        "text": {
+          "fr": "Bustamante et coll. 2022 (A, résumé lu) : les vitesses de dégradation augmentent avec la température, et les piments cuits dans l'eau ont des demi-vies plus longues que la poudre de piment sèche, ce qui laisse penser que l'hydrolyse n'est pas une voie de dégradation importante. Le résumé ne donne pas de durée à retenir pour un plat. La page ne fixe ni température ni temps de cuisson."
+        },
+        "sources": [
+          {
+            "label": "Bustamante, Armendariz Guajardo et Cahill 2022, Journal of the Arizona-Nevada Academy of Science 49 : 99-108 (résumé)",
+            "url": "https://doi.org/10.2181/036.049.0207",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gras",
+      "icon": "drop",
+      "title": {
+        "fr": "Elle aime le gras, pas l'eau"
+      },
+      "text": {
+        "fr": "La capsaïcine se mélange mal à l'eau et mieux au gras, comme l'huile. On ne sait pas comment elle se répartit dans un plat."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Les graines peuvent en absorber un peu pendant la cuisson."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Nolden et coll. 2019 (A, texte intégral lu) : la capsaïcine est connue pour son caractère hydrophobe, et elle pourrait se répartir dans la phase grasse ; cela a été étudié dans la bouche, avec des boissons, pas dans un plat qui mijote. NMSU H-240 (B) : les graines ne sont pas une source de piquant, mais elles peuvent absorber un peu de capsaïcinoïdes à la cuisson. Le plan de la page disait que la capsaïcine se diffuse dans le plat, dans l'huile ou le beurre : aucune source A ou B lue ne mesure cette diffusion dans un plat. La page ne la présente donc pas comme un fait mesuré."
+        },
+        "sources": [
+          {
+            "label": "Nolden, Lenart et Hayes 2019, Physiology & Behavior 208 : 112557 (texte intégral)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6620146/",
+            "grade": "A"
+          },
+          {
+            "label": "NMSU, H-240, Chile pepper culture",
+            "url": "https://pubs.nmsu.edu/_h/H240/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "doser",
+      "icon": "scales",
+      "title": {
+        "fr": "Cuire n'adoucit pas sûrement"
+      },
+      "text": {
+        "fr": "Cuire ne rend pas un plat sûrement moins fort. Mets le piment petit à petit, et un adulte goûte en premier."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Doser : « Doser le piment dans un plat »."
+          },
+          {
+            "fr": "Après un excès : « Que faire après avoir mangé trop fort ? »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Prudence de la page : aucune source lue n'a mesuré le piquant d'un plat avant et après cuisson, et les mesures de laboratoire vont dans les deux sens (baisse modérée à l'ébullition, hausse au gril chez Ornelas-Paz). Commencer petit s'appuie sur l'écart de force entre fruits, déjà dit dans « Doser le piment dans un plat ». Qu'un adulte goûte en premier est aligné sur « Manger un piment frais »."
+        },
+        "sources": [
+          {
+            "label": "Ornelas-Paz et coll. 2010, Food Chemistry 119 : 1619-1625 (résumé)",
+            "url": "https://doi.org/10.1016/j.foodchem.2009.09.054",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vapeurs",
+      "icon": "window",
+      "title": {
+        "fr": "Les vapeurs peuvent gêner"
+      },
+      "text": {
+        "fr": "Quand un piment fort cuit, ce qui s'en échappe peut gêner la respiration de certaines personnes. Ouvre la fenêtre et ne te penche pas sur la poêle."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Si respirer devient difficile ou si ta poitrine fait mal : dis-le tout de suite à un adulte, qui appelle les secours."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : ouvrir les fenêtres ou travailler à l'air frais pour préparer ou cuire des piments forts ; inhalée, la capsaïcine peut déclencher une crise d'asthme ou une gêne respiratoire chez des personnes sensibles ; en cas de gêne respiratoire ou de douleur à la poitrine, appeler les secours. Ne pas se pencher sur la poêle est une prudence de la page : la source ne le dit pas, et ne décrit pas les vapeurs d'une poêle en particulier."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "glove",
+      "title": {
+        "fr": "Adulte, gants, yeux protégés"
+      },
+      "text": {
+        "fr": "Un adulte coupe et cuisine. Il met des gants pour les piments forts, et personne ne se touche les yeux."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un adulte goûte en premier : voir « Manger un piment frais »"
+          },
+          {
+            "fr": "Lave-toi les mains au savon avant de toucher ton visage."
+          },
+          {
+            "fr": "Si ça touche l'œil : rince tout de suite à l'eau, et appelle un adulte en même temps."
+          },
+          {
+            "fr": "Ne frotte pas ton œil."
+          },
+          {
+            "fr": "Voir « Que faire en cas de contact avec les yeux ? »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : gants en caoutchouc, latex ou nitrile pour travailler des piments forts, fenêtres ouvertes ou air frais pour les préparer ou les cuire, et rincer l'œil à l'eau tiède abondante pendant 15 minutes en premier geste. NCHFP (Cayenne Pepper Sauce) : gants en plastique ou en caoutchouc, ne pas se toucher le visage en coupant des piments forts. Qu'un adulte coupe, cuise et goûte en premier est une prudence de la page : aucune source lue ne traite des enfants. Même règle que « Manger un piment frais » et « Manipuler un piment très fort ». Les gestes détaillés sont dans « Manipuler un piment très fort »."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          },
+          {
+            "label": "NCHFP, Cayenne Pepper Sauce",
+            "url": "https://nchfp.uga.edu/how/can/how-do-i-can-tomatoes/cayenne-pepper-sauce/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
