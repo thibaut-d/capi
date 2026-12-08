@@ -35,7 +35,7 @@
 - [Effect of Root Restriction on the Growth, Photosynthesis Rate, and Source and Sink Relationship of Chilli (Capsicum annuum L.) Grown in Soilless Culture](https://pmc.ncbi.nlm.nih.gov/articles/PMC7008264/) — étude, anglais, accès libre
   · Droits : **réutilisable avec attribution** (Creative Commons Attribution License, CC BY)
   · Pages : « Quel volume de pot ? », « Pot minimum ou pot recommandé ? », « Pot trop petit », « Volume partagé : plusieurs plants dans un bac »
-  · Ce qu'on y prend : sur du piment en pot (2 392 cm³ vs 9 570 cm³ sur 112 jours), un pot trop petit réduit la hauteur de 14 %, la surface foliaire de 25 %, la matière sèche de 24-26 % et le rendement de 23 % — la cause n'est pas un manque de sucres mais une « faible demande » des racines restreintes, qui accumulent le sucre dans la tige au lieu de pousser.
+  · Ce qu'on y prend : sur du piment en pot (2 392 cm³ vs 9 570 cm³ sur 112 jours), un pot trop petit réduit la hauteur de 14 %, la surface foliaire de 25 %, le poids sec des racines de 24 %, des feuilles de 24 % et des tiges de 26 %, et le rendement de 23 % — la cause n'est pas un manque de sucres mais une « faible demande » des racines restreintes, qui accumulent le sucre dans la tige au lieu de pousser.
 
 - [Growing Peppers: How to Sow, Transplant & Harvest](https://www.johnnyseeds.com/growers-library/vegetables/peppers/peppers-key-growing-information.html) — Johnny's Selected Seeds, anglais, fiche technique (grainetier professionnel), déjà citée dans `01-bases/sources.md`
   · Droits : **inspiration seule** (pas de licence ouverte affichée)
