@@ -54,7 +54,7 @@
             "fr": "LED horticole : faite pour les plantes, avec un PPF annoncé"
           },
           {
-            "fr": "HPS : une lampe au sodium, qui chauffe beaucoup"
+            "fr": "HPS : une grosse lampe à gaz de sodium, qui chauffe beaucoup"
           }
         ]
       },
@@ -110,7 +110,7 @@
         "fr": "Horticole : un mot vague"
       },
       "text": {
-        "fr": "Beaucoup de lampes horticoles sont elles-mêmes blanches. Ce qui compte, ce sont leurs nombres : le PPF et les µmol/J."
+        "fr": "Beaucoup de lampes horticoles sont elles-mêmes blanches. Ce qui compte, ce sont leurs nombres : le PPF, la lumière émise, et les µmol/J, la lumière par watt."
       },
       "block": {
         "kind": "infoRow",
@@ -119,7 +119,7 @@
             "fr": "LED blanche : une puce bleue, couverte d'une couche qui change une partie du bleu en d'autres couleurs"
           },
           {
-            "fr": "Bleu plus rouge : une lumière violette, au rendement un peu plus haut"
+            "fr": "Bleu plus rouge : une lumière rose-violet, au rendement un peu plus haut"
           },
           {
             "fr": "Blanc plus rouge : le blanc aide à bien voir les feuilles"
@@ -151,11 +151,11 @@
         "fr": "La HPS : puissante, chaude"
       },
       "text": {
-        "fr": "Une lampe HPS chauffe beaucoup. À la maison, il faut évacuer l'air chaud, et la tenir loin des feuilles."
+        "fr": "Une lampe HPS chauffe beaucoup plus qu'une LED. Un adulte l'installe loin des feuilles et de tout ce qui brûle, avec de l'air qui circule."
       },
       "details": {
         "text": {
-          "fr": "RHS : les lampes HID, qui comprennent le métal-halogénure et le sodium haute pression, dégagent énormément de chaleur ; leur usage à la maison est limité parce qu'il faut un équipement d'extraction, et on ne peut pas placer les ampoules près des plantes, ce qui demande plus de place. Kusuma et collègues 2020 : une HPS de forte puissance se monte plus haut au-dessus des plantes qu'une LED pour répartir la lumière de façon égale. OSU : durée de vie moyenne de 24 000 h pour une lampe HID, de 50 000 h pour une LED. Pour l'extraction, voir « Extraction d'air ». Aucune source lue ne mesure la chaleur d'une HPS dans une tente ou un placard."
+          "fr": "RHS : les lampes HID, qui comprennent le métal-halogénure et le sodium haute pression, dégagent énormément de chaleur ; leur usage à la maison est limité parce qu'il faut un équipement d'extraction, et on ne peut pas placer les ampoules près des plantes, ce qui demande plus de place. Kusuma et collègues 2020 : une HPS de forte puissance se monte plus haut au-dessus des plantes qu'une LED pour répartir la lumière de façon égale. OSU : durée de vie moyenne de 24 000 h pour une lampe HID, de 50 000 h pour une LED. Pour l'extraction, voir « Extraction d'air ». « Loin de tout ce qui brûle » vient de la U.S. Fire Administration (écran suivant), qui parle d'ampoules et de luminaires, non de HPS. Aucune source lue ne mesure la chaleur d'une HPS dans une tente ou un placard."
         },
         "sources": [
           {
@@ -172,6 +172,11 @@
             "label": "Oklahoma State University Extension, LED grow lights for plant production (HLA-6450)",
             "url": "https://extension.okstate.edu/fact-sheets/led-grow-lights-for-plant-production",
             "grade": "B"
+          },
+          {
+            "label": "U.S. Fire Administration, Appliance and electrical fire safety",
+            "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/appliance-and-electrical",
+            "grade": "B"
           }
         ]
       }
@@ -183,7 +188,7 @@
         "fr": "Les trois, côte à côte"
       },
       "text": {
-        "fr": "Voici des repères tirés de la recherche, pas des prix de magasin. Compare surtout les nombres de la fiche de chaque lampe."
+        "fr": "Ce sont des ordres de grandeur, pas des prix de magasin. Compare surtout les nombres de la fiche de chaque lampe."
       },
       "block": {
         "kind": "infoRow",
@@ -195,10 +200,10 @@
             "fr": "Électricité : une LED en consomme moins"
           },
           {
-            "fr": "Rendement mesuré : HPS 1,7 µmol/J, LED de 2,1 à 3,0"
+            "fr": "Lumière par watt, meilleures mesures : HPS de 1 000 W 1,7 µmol/J, LED de 2,1 à 3,0"
           },
           {
-            "fr": "Chaleur : faible pour une LED, très forte pour une HPS"
+            "fr": "Chaleur : plus faible pour une LED, très forte pour une HPS"
           },
           {
             "fr": "Durée : LED jusqu'à 50 000 h, HID 24 000 h"
@@ -235,7 +240,7 @@
         "fr": "Et pour un piment ?"
       },
       "text": {
-        "fr": "Aucune source lue ne compare ces lampes sur un piment. Demande un avis à une jardinerie, en disant que c'est pour un piment."
+        "fr": "On ne sait pas laquelle de ces lampes est la meilleure pour un piment. Demande un avis à une jardinerie, en disant que c'est pour un piment."
       },
       "details": {
         "text": {
@@ -268,7 +273,7 @@
         "kind": "doDont",
         "do": [
           {
-            "fr": "Une prise protégée, une multiprise peu chargée."
+            "fr": "Un adulte branche la lampe sur une prise protégée, sans trop charger la multiprise."
           },
           {
             "fr": "Débranche, puis attends que la lampe refroidisse avant de la bouger."
@@ -280,12 +285,15 @@
           },
           {
             "fr": "Ne mets pas de prise près de l'eau d'arrosage."
+          },
+          {
+            "fr": "Par prudence, ne regarde pas la LED de près."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "U.S. Fire Administration : ne pas surcharger les prises ni les multiprises, garder tout ce qui peut brûler loin des lampes. ESFI : ne jamais utiliser un cordon qui paraît chaud ou abîmé. Electrical Safety First : l'électricité et l'eau ne font pas bon ménage. OSU : certaines LED ont un dissipateur de chaleur lourd. Attendre que la lampe refroidisse est une prudence de la page, sans source lue. Voir « Sécurité électrique et eau »."
+          "fr": "U.S. Fire Administration : ne pas surcharger les prises ni les multiprises, garder tout ce qui peut brûler loin des lampes. ESFI : ne jamais utiliser un cordon qui paraît chaud ou abîmé. Electrical Safety First : l'électricité et l'eau ne font pas bon ménage. OSU : certaines LED ont un dissipateur de chaleur lourd. Attendre que la lampe refroidisse et ne pas regarder la LED de près sont des prudences de la page, reprises de « Quelle puissance de LED ? », sans source lue. Voir « Sécurité électrique et eau »."
         },
         "sources": [
           {
@@ -301,7 +309,7 @@
           {
             "label": "Electrical Safety First, Garden safety",
             "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety",
-            "grade": "B"
+            "grade": "C"
           },
           {
             "label": "Oklahoma State University Extension, LED grow lights for plant production (HLA-6450)",

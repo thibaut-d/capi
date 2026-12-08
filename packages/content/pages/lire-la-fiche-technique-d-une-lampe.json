@@ -60,7 +60,7 @@
             "fr": "La durée de vie, et comment elle est mesurée"
           },
           {
-            "fr": "La protection contre l'eau (indice IP)"
+            "fr": "La protection contre l'eau, l'indice IP"
           }
         ]
       },
@@ -84,7 +84,7 @@
         "fr": "Les watts du mur"
       },
       "text": {
-        "fr": "Le rendement se calcule avec les watts que la lampe prend au mur. L'alimentation de la lampe en perd une petite partie."
+        "fr": "Le rendement se calcule avec les watts que la lampe prend au mur. Le boîtier qui donne son courant à la lampe, l'alimentation, en perd une petite partie."
       },
       "block": {
         "kind": "infoRow",
@@ -120,7 +120,7 @@
         "fr": "Puce ou lampe entière ?"
       },
       "text": {
-        "fr": "Certaines fiches donnent le rendement de la puce seule, pas celui de la lampe finie. Cherche le chiffre qui parle de la lampe entière."
+        "fr": "Certaines fiches donnent le rendement de la puce seule, le petit morceau qui fait la lumière, pas celui de la lampe finie. Cherche le chiffre qui parle de la lampe entière."
       },
       "figure": {
         "value": "2 à 3",
@@ -149,7 +149,7 @@
         "fr": "À quelle température ?"
       },
       "text": {
-        "fr": "Le rendement d'une LED est annoncé à 25 °C ou à 85 °C, au niveau de la puce. À 85 °C il est plus bas, d'environ 10 %."
+        "fr": "Le rendement d'une LED est donné à 25 °C ou 85 °C, sur la puce, le petit morceau qui fait la lumière. À 85 °C, il baisse d'environ 10 %."
       },
       "details": {
         "text": {
@@ -210,13 +210,16 @@
         "fr": "L'indice IP"
       },
       "text": {
-        "fr": "Un indice comme IP65 dit si la lampe est protégée de la poussière et de l'eau. Le deuxième chiffre parle de l'eau."
+        "fr": "Une lampe de culture peut être protégée de l'eau et de l'humidité. Un adulte lit sur la fiche l'indice IP, la protection contre l'eau."
       },
       "block": {
         "kind": "doDont",
         "do": [
           {
-            "fr": "Un adulte lit l'indice et la marque d'un laboratoire sur l'étiquette."
+            "fr": "Un adulte installe la lampe et la branche."
+          },
+          {
+            "fr": "Un adulte lit l'indice IP et la marque d'un laboratoire sur l'étiquette."
           },
           {
             "fr": "Lampe mouillée ou câble qui chauffe : n'y touche plus et préviens un adulte."
@@ -225,12 +228,15 @@
         "dont": [
           {
             "fr": "N'arrose pas près d'une lampe branchée, même avec un bon indice."
+          },
+          {
+            "fr": "Par prudence, ne regarde pas la LED de près, et ne touche pas une lampe allumée."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Wikipédia (en, IP Code, grade C) : l'indice IP, défini par la norme IEC 60529, indique la protection d'un boîtier contre la poussière et l'eau, avec plus de précision que des mots vagues comme « étanche » ; le premier chiffre (0 à 6) concerne les corps solides, le second (0 à 9) l'eau ; un X dit « non précisé ». Que ce soit l'indice à chercher sur une lampe de culture est le choix de la page : aucune source lue ne traite des lampes de culture. Electrical Safety First : l'électricité et l'eau ne font pas bon ménage. ESFI : ne jamais utiliser un cordon qui paraît chaud ou abîmé. Un adulte installe, branche et vérifie : voir « Sécurité électrique et eau »."
+          "fr": "Kusuma et collègues 2020 : une protection optique contre l'eau et la forte humidité (verre de protection) laisse passer jusqu'à 92 % des photons (8 % de perte) mais améliore la durée de vie du luminaire ; des LED sans protection peuvent avoir un rendement optique de 99 % mais vivre moins longtemps en ambiance difficile, par exemple très humide. Wikipédia (en, IP Code, grade C, seule source sur l'indice) : l'indice IP, défini par la norme IEC 60529, indique la protection d'un boîtier contre la poussière et l'eau, avec plus de précision que des mots vagues comme « étanche » ; la page ne reprend pas le sens des chiffres, faute de source A ou B lue. Que ce soit l'indice à chercher sur une lampe de culture est le choix de la page. La marque d'un laboratoire de contrôle sur l'étiquette vient de « Sécurité électrique et eau ». « Ne regarde pas la LED de près » est une prudence reprise de « Quelle puissance de LED ? ». Electrical Safety First : l'électricité et l'eau ne font pas bon ménage. ESFI : ne jamais utiliser un cordon qui paraît chaud ou abîmé. Un adulte installe, branche et vérifie : voir « Sécurité électrique et eau »."
         },
         "sources": [
           {
@@ -241,7 +247,7 @@
           {
             "label": "Electrical Safety First, Garden safety",
             "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety",
-            "grade": "B"
+            "grade": "C"
           },
           {
             "label": "ESFI, Extension cord safety",
@@ -263,7 +269,7 @@
       "block": {
         "kind": "callout",
         "text": {
-          "fr": "Pour un piment, aucune source lue ne donne la lumière qu'il lui faut : demande un avis à une jardinerie, en disant que c'est pour un piment."
+          "fr": "Pour un piment, personne ne donne la lumière qu'il lui faut : demande un avis à une jardinerie, en disant que c'est pour un piment."
         }
       },
       "details": {
