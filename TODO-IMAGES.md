@@ -3311,3 +3311,126 @@ La photo de chlorose entre les nervures reste sur « Jaunissement entre les nerv
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Prompt : Photographie éditoriale réaliste, lumière naturelle douce, fond de feuillage flou. Deux feuilles de piment Capsicum annuum côte à côte : à gauche, une feuille uniformément vert clair, sans marbrure ni nervures plus foncées, à droite une feuille saine d'un vert franc. Aucun texte dans l'image.
+
+## Pages Environnements, lot espaces2 (2026-12-08)
+
+Aucune photo libre pour ces quatre pages : pictos, deux images seraient utiles.
+
+### guide/cultiver-sur-un-toit/pots-bas-et-ecran-a-lattes.webp
+- Statut : todo
+- Écran : cultiver-sur-un-toit / le-vent (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Sur un toit-terrasse, deux longs bacs bas avec des piments en pot, derrière un écran en lattes de bois espacées qui laisse passer la lumière, un garde-corps solide au fond. Aucun texte, aucun chiffre, aucune personne.
+
+### guide/jardiniere-suspendue-et-mur-vegetal/panier-suspendu-piment.webp
+- Statut : todo
+- Écran : jardiniere-suspendue-et-mur-vegetal / peu-de-terre (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Un panier suspendu en plastique accroché à un support solide, avec un petit piment compact en fruits, sur un balcon ensoleillé. Aucun texte, aucun chiffre, aucune personne.
+
+# Images à faire, lot fruits (2026-12-08)
+
+Pages : nouaison, charge-en-fruits, accelerer-la-maturation-en-fin-de-saison, liege-et-stries-sur-les-fruits-corking. Toutes n'ont que des pictos ; aucune photo libre trouvée pour le liège (recherche Commons sans résultat).
+
+### guide/liege-et-stries-sur-les-fruits-corking/fines-lignes.webp
+- Statut : todo
+- Taille : 1600 px de large, vertical 4:5
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (ambiance seulement)
+- Prompt : Macro photoréaliste d'un jalapeño vert foncé mûrissant, sur la plante, avec de fines lignes brun clair sèches et bouchonnées, longues et fines comme des vergetures, surtout autour de l'épaule près de la queue. La peau reste intacte et lisse entre les lignes, aucune fente ouverte, aucune moisissure. Lumière naturelle douce, fond de feuillage flou. Aucun texte dans l'image.
+
+### guide/nouaison/fleur-et-ovaire.webp
+- Statut : todo
+- Taille : 1600 px de large, vertical 4:5
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (ambiance seulement)
+- Prompt : Macro photoréaliste d'une fleur de piment blanche dont les pétales commencent à tomber, avec au centre un petit renflement vert, l'ovaire, qui grossit. À côté, sur la même branche, un jeune fruit vert de quelques millimètres dont les restes de pétales sont fanés. Lumière naturelle douce, fond de feuillage flou. Aucun texte dans l'image.
+
+### guide/charge-en-fruits/charge-legere-et-lourde.webp
+- Statut : todo
+- Taille : 1600 px de large, vertical 4:5
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (ambiance seulement)
+- Prompt : Deux plants de piment en pot côte à côte sur un rebord lumineux, de même taille : celui de gauche porte quelques fruits verts et rouges bien espacés, celui de droite est chargé de très nombreux fruits serrés qui font plier les branches. Même variété, mêmes pots. Lumière naturelle douce. Aucun texte dans l'image.
+
+## Pages Germination : humidité, supports, algues (2026-12-08)
+
+### guide/humidite-et-germination/trois-niveaux.webp
+- Statut : todo
+- Écran : humidite-et-germination / trop-ou-pas-assez (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Trois godets carrés de 7 cm côte à côte sur une table claire, remplis de terreau de semis fin : à gauche un terreau pâle, sec et craquelé en surface, au milieu un terreau sombre, humide et grumeleux, à droite un terreau luisant avec une petite flaque d'eau au pied du godet. Aucune graine, aucune plante. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
+
+### guide/algues-dans-un-germoir/couche-verte.webp
+- Statut : todo
+- Écran : algues-dans-un-germoir / ce-que-tu-vois (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie macro réaliste, lumière naturelle douce. La surface d'un godet de semis rempli de terreau sombre et humide, avec une fine couche verte, un peu poudreuse, par plaques sur le dessus. Le bord d'un plateau transparent est visible derrière. Aucune plantule, aucun duvet blanc. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
+
+## Pages Oligoéléments : manganèse, zinc, bore, cuivre (2026-12-08)
+
+Les quatre pages sont publiées avec des pictos. Une image serait utile pour « Bore » seulement ; la chlorose entre les nervures reste sur « Jaunissement entre les nervures ».
+
+### guide/bore/bout-de-pousse-tordu.webp
+- Statut : todo
+- Écran : bore / quand-il-manque (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce, fond de feuillage flou. Gros plan sur le sommet d'un plant de piment : à gauche, un bout de pousse sain avec de jeunes feuilles bien dépliées, à droite un bout de pousse court, tordu et un peu sombre avec de petites feuilles froissées. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
+
+## Pages Sol vivant, lot solvivant2 (2026-12-08)
+
+Aucune photo libre posée : les quatre pages sont publiées avec des pictos. Trois images seraient utiles.
+
+### guide/vie-biologique-du-sol/ver-et-cloporte-dans-la-terre.webp
+- Statut : todo
+- Écran : vie-biologique-du-sol / s-vers (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie macro éditoriale réaliste, lumière naturelle douce. Une motte de terre foncée et grumeleuse ouverte en deux, avec un ver de terre, un petit cloporte gris et de fines racines blanches bien visibles. Fond calme et flou. Aucun texte, aucun chiffre, aucune lettre, aucune marque.
+
+### guide/construire-un-living-soil/trois-matieres-melange.webp
+- Statut : todo
+- Écran : construire-un-living-soil / s-parts (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce, vue de dessus. Trois seaux identiques posés côte à côte sur une bâche : du compost mûr brun foncé, de la fibre de coco brune, de la perlite blanche. Aucune main, aucun texte, aucun chiffre, aucune lettre, aucune marque.
+
+### guide/arroser-un-living-soil/arrosage-doux.webp
+- Statut : todo
+- Écran : arroser-un-living-soil / s-lent (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Un arrosoir à pomme fine qui verse une pluie douce sur la terre couverte de paille d'un grand pot où pousse un piment. Aucune main, aucun texte, aucun chiffre, aucune lettre, aucune marque.
+
+## Pages Terreau et coco, lot terreau2 (2026-12-08)
+
+Aucune photo libre posée. Les quatre pages sont publiées avec des pictos. Une image serait utile pour deux écrans.
+
+### guide/cultiver-en-terreau/terreau-dans-un-pot.webp
+- Statut : todo
+- Écran : cultiver-en-terreau / c-est-quoi (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Un pot de culture en plastique sombre posé sur un plan clair, rempli d'un terreau brun clair, aéré, avec quelques grains blancs de perlite visibles en surface, sans plante. Un trou de drainage visible au bord du fond du pot. Fond calme. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
+
+### guide/culture-en-coco-par-meches/schema-pot-et-reservoir.webp
+- Statut : todo
+- Écran : culture-en-coco-par-meches / le-principe (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration éditoriale sobre en coupe, dans l'esprit de la charte § 2 (jamais enfantine)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Coupe verticale d'un pot bas posé au-dessus d'un réservoir d'eau couvert. Deux mèches souples plongent dans l'eau et remontent dans la coco mêlée de grains blancs de perlite. Un petit trou de trop-plein fixe le niveau de l'eau. Le pot est plus bas que large. Fond neutre, traits nets. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune prise ni lampe.
