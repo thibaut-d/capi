@@ -1,0 +1,144 @@
+{
+  "id": "quelle-puissance-de-led",
+  "domain": "06-lumiere",
+  "title": { "fr": "Quelle puissance de LED ?" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras pourquoi les watts d'une boîte ne disent pas la lumière reçue, et quels nombres regarder à la place." },
+  "brief": { "fr": "Page de chapitre Lumière, niveau 1. Message : les watts (électricité) et les watts « équivalents » ne disent pas la lumière utile ; ce qui compte : PPF (lumière émise, µmol/s), efficacité (µmol/J), surface éclairée, PPFD à la hauteur voulue. Ordres de grandeur sourcés : efficacité LED testées en laboratoire environ 2,1 à 3 µmol/J, sodium 1 000 W 1,72 (Kusuma 2020, A) ; PPF de LED de 13 à 2 000 µmol/s selon l'appareil (OSU, B). Exemple de calcul PPFD × surface, marqué notre calcul, avec PPFD d'exemple de Virginia Tech. Règle de 25 W/pied carré d'OSU non reprise (pas pour le piment). Aucune source lue ne donne la puissance qu'il faut à un piment : le texte le dit, et trop de lumière brûle. Chiffres de fabricant = grade D, jamais seuls. Sécurité : adulte, électricité, chaleur, ne pas regarder la LED. Aucune marque. Pas de photo libre : picto." },
+  "body": [],
+  "related": ["choisir-une-led-horticole", "lire-une-carte-ppfd", "lux-ou-ppfd", "dli", "distance-entre-lampe-et-plante", "cultiver-sous-led", "trop-de-lumiere", "pas-assez-de-lumiere", "securite-electrique-et-eau", "combien-ca-coute-de-cultiver-un-piment", "unites-et-conversions"],
+  "tags": ["lumière", "LED", "watts", "puissance", "PPF", "efficacité", "lampe"],
+  "screens": [
+    {
+      "id": "pas-les-watts",
+      "icon": "label",
+      "title": { "fr": "Les « watts équivalents »" },
+      "text": { "fr": "Les watts disent l'électricité que la lampe consomme, pas la lumière qu'elle donne. Un nombre de watts « équivalents » ne dit pas non plus la lumière reçue." },
+      "details": {
+        "text": { "fr": "Iowa State : le watt est la quantité d'énergie utilisée par la lampe, le lumen la lumière telle que l'œil la perçoit, le PPF la lumière utile aux plantes qu'elle émet ; lumens et PPF ne sont pas équivalents et il n'existe pas de facteur universel entre les deux. Kusuma et collègues 2020 : les fabricants de puces donnent souvent des lumens par watt, une unité qui ne convient pas à l'horticulture parce qu'elle pèse les couleurs selon l'œil humain. Aucune source lue ne définit un « watt équivalent » ni ne dit comment le calculer : la page ne s'appuie donc sur aucun de ces nombres." },
+        "sources": [
+          { "label": "Iowa State University Extension, How to determine how much supplemental light to provide for indoor plants", "url": "https://yardandgarden.extension.iastate.edu/how-to/how-determine-how-much-supplemental-light-provide-indoor-plants", "grade": "B" },
+          { "label": "Kusuma, Pattison et Bugbee 2020, From physics to fixtures to food: current and potential LED efficacy (Horticulture Research 7:56)", "url": "https://doi.org/10.1038/s41438-020-0283-7", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "le-ppf",
+      "icon": "sun",
+      "title": { "fr": "Ce qui compte : le PPF" },
+      "text": { "fr": "Le PPF est la lumière utile que la lampe émet chaque seconde, en µmol par seconde. Le PPFD est la part qui arrive sur une surface." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Watts : l'électricité consommée" },
+          { "fr": "PPF : la lumière utile émise par la lampe, par seconde" },
+          { "fr": "PPFD : la lumière reçue par mètre carré, à une hauteur donnée" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Oklahoma State : le PPF est la quantité totale de lumière produite chaque seconde par une source, le PPFD celle qui atteint une surface donnée ; le PPF d'une LED peut aller de 13 à 2 000 selon l'appareil. (La fiche écrit le PPF avec « par mètre carré » : c'est une erreur d'unité, le PPF se compte en µmol par seconde.) Iowa State : le PPF est la quantité de lumière utile émise par la source. Voir « Lux ou PPFD ? » et « Unités et conversions »." },
+        "sources": [
+          { "label": "Oklahoma State University Extension, LED grow lights for plant production (HLA-6450)", "url": "https://extension.okstate.edu/fact-sheets/led-grow-lights-for-plant-production", "grade": "B" },
+          { "label": "Iowa State University Extension, How to determine how much supplemental light to provide for indoor plants", "url": "https://yardandgarden.extension.iastate.edu/how-to/how-determine-how-much-supplemental-light-provide-indoor-plants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "l-efficacite",
+      "icon": "flask",
+      "title": { "fr": "L'efficacité : lumière par watt" },
+      "text": { "fr": "L'efficacité dit combien de lumière la lampe fait avec un watt, en µmol par joule. Parmi les meilleures LED testées en laboratoire, elle va d'environ 2,1 à 3." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Lampe au sodium de 1 000 W : 1,72" },
+          { "fr": "LED testées en laboratoire : de 2,13 à 3,0" },
+          { "fr": "À watts égaux, 2,5 donne environ 1,5 fois plus de lumière que 1,7" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Kusuma et collègues 2020 (revue en libre accès) : l'efficacité est le nombre de µmol de photons par seconde et par watt reçu, donc des µmol/J. Table 2, exemples des plus hautes valeurs de lampes testées de façon indépendante : LED bleu + rouge 2,55, 2,64 et 3,0 ; LED blanc + rouge 2,59, 2,78 et 2,61 ; deux lampes mesurées par un laboratoire accrédité, 2,13 (3 000 K) et 2,43 (5 000 K) ; sodium double culot de 1 000 W : 1,72. Ce sont les meilleurs exemples cités : une lampe du commerce peut rendre moins. Le rapport 2,5 / 1,7 est notre calcul. La revue précise que les fabricants doivent pouvoir fournir un test de laboratoire. Ce sont des mesures de lampes, pas une règle d'achat : aucune source lue ne dit quelle efficacité il faut pour un piment." },
+        "sources": [
+          { "label": "Kusuma, Pattison et Bugbee 2020, From physics to fixtures to food: current and potential LED efficacy (Horticulture Research 7:56)", "url": "https://doi.org/10.1038/s41438-020-0283-7", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "la-surface",
+      "icon": "width",
+      "title": { "fr": "La surface éclairée change tout" },
+      "text": { "fr": "Pour éclairer plus de place avec la même force, il faut plus de lumière au total. Le PPF nécessaire est le PPFD voulu multiplié par la surface." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Exemple de calcul : 0,5 mètre carré, un PPFD d'exemple de 200" },
+          { "fr": "200 × 0,5 = 100 µmol par seconde de lumière à poser sur la surface" },
+          { "fr": "À 2,5 µmol/J, c'est au mieux 40 watts, et en vrai plus, car de la lumière sort de la surface" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Oklahoma State : le nombre de watts nécessaires dépend du besoin de lumière de la plante et de la surface cultivée, et il augmente avec la surface ; certaines LED ne tournent pas à pleine capacité, et la zone de couverture d'une LED est parfois plus réduite que celle d'autres lampes. La fiche donne une règle de 25 W par pied carré pour des plantes à forte lumière et 16 W pour des plantes à faible lumière : elle est écrite pour la production de plantes en général, la page ne la reprend pas. Le calcul est le nôtre : PPF = PPFD × surface, puis watts = PPF / efficacité (2,5 µmol/J vient de Kusuma et collègues 2020 pour de bonnes LED). Le PPFD de 200 est l'exemple de Virginia Tech, qui juge ce niveau, sur 16 heures, insuffisant pour la plupart des cultures de fruits : ce n'est pas une cible pour un piment. « Au mieux 40 watts » suppose que toute la lumière tombe sur la surface, ce qui n'arrive pas. Aucune source lue ne donne la puissance qu'il faut à un piment." },
+        "sources": [
+          { "label": "Oklahoma State University Extension, LED grow lights for plant production (HLA-6450)", "url": "https://extension.okstate.edu/fact-sheets/led-grow-lights-for-plant-production", "grade": "B" },
+          { "label": "Kusuma, Pattison et Bugbee 2020 (Horticulture Research 7:56)", "url": "https://doi.org/10.1038/s41438-020-0283-7", "grade": "A" },
+          { "label": "Virginia Cooperative Extension, Calculating and using daily light integral (SPES-720)", "url": "https://www.pubs.ext.vt.edu/SPES/spes-720/spes-720.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-chiffre-de-la-boite",
+      "icon": "scales",
+      "title": { "fr": "Les chiffres de la boîte" },
+      "text": { "fr": "Les nombres de la boîte viennent du fabricant. Cherche le PPFD donné à la hauteur où tu poseras la lampe : voir « Lire une carte PPFD »." },
+      "details": {
+        "text": { "fr": "Les chiffres d'une étiquette ou d'une fiche de fabricant sont des chiffres de vendeur, grade D, et ne servent jamais seuls à une règle. Kusuma et collègues 2020 : un laboratoire de test accrédité caractérise la lampe en entier, et les fabricants devraient pouvoir en fournir le résultat ; les mesures indépendantes qu'ils citent vont de 2,13 à 3,0 µmol/J pour de bonnes LED, d'où l'écart possible entre deux boîtes. Les guides de fabricants de lampes lus pour « Lire une carte PPFD » disent que les fabricants rapportent souvent le PPFD maximal au centre. Chercher le PPFD à la hauteur voulue est une suggestion de bon sens. Aucune marque n'est nommée." },
+        "sources": [
+          { "label": "Kusuma, Pattison et Bugbee 2020 (Horticulture Research 7:56)", "url": "https://doi.org/10.1038/s41438-020-0283-7", "grade": "A" },
+          { "label": "LED Grow Lights Depot, Grow room light mapping: a grower's practical guide (vendeur)", "url": "https://www.ledgrowlightsdepot.com/blogs/blog/grow-room-light-mapping-a-growers-practical-guide", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "pour-un-piment",
+      "icon": "pepper",
+      "title": { "fr": "Des watts pour un piment ?" },
+      "text": { "fr": "Aucune source lue ne donne la puissance qu'il faut à un piment. Plus de watts ne veut pas dire mieux : trop de lumière brûle les feuilles." },
+      "block": {
+        "kind": "callout",
+        "text": { "fr": "Demande un avis à une jardinerie, en disant que c'est pour un piment. Voir aussi « Trop de lumière »." }
+      },
+      "details": {
+        "text": { "fr": "Aucune source lue ne donne de PPFD, de puissance ni de distance pour un piment adulte sous LED : voir « Pas assez de lumière » et « Choisir une LED horticole ». Extension du New Hampshire : un piment qui mûrit ses fruits a un besoin de lumière plus grand qu'une plantule. Les repères de DLI de serre se trouvent dans « DLI ». Le vendeur d'une lampe juge sa propre lampe : « Demande un avis » vise d'abord la jardinerie ou un conseiller d'extension." },
+        "sources": [
+          { "label": "UNH Extension, Growing seedlings under lights (fact sheet)", "url": "https://extension.unh.edu/resource/growing-seedlings-under-lights-fact-sheet", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "chaude-et-branchee",
+      "icon": "shield",
+      "title": { "fr": "Une lampe chaude et branchée" },
+      "text": { "fr": "Un adulte installe la lampe et la branche. Par prudence, ne regarde pas la LED de près, et ne touche pas une lampe allumée." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Un adulte lit sur la lampe sa puissance et la marque d'un laboratoire de contrôle." },
+          { "fr": "Débranche la lampe avant de la déplacer, puis attends qu'elle ait refroidi." }
+        ],
+        "dont": [
+          { "fr": "Ne mets pas de rallonge ou de prise près de l'eau d'arrosage." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Oklahoma State : une LED émet peu de chaleur, mais certaines ont un dissipateur de chaleur lourd, et une température élevée autour raccourcit la vie des LED et baisse leur rendement. RHS : les lampes à décharge chauffent beaucoup. Kusuma et collègues 2020 : la jonction de la puce tourne en général vers 85 °C. L'électricité, la prise protégée et la distance à l'eau viennent de « Sécurité électrique et eau ». Aucune source lue ne traite des yeux devant une LED : ne pas la regarder de près est une prudence de la page, et attendre que la lampe refroidisse aussi." },
+        "sources": [
+          { "label": "Oklahoma State University Extension, LED grow lights for plant production (HLA-6450)", "url": "https://extension.okstate.edu/fact-sheets/led-grow-lights-for-plant-production", "grade": "B" },
+          { "label": "Royal Horticultural Society, Artificial lighting for indoor plants", "url": "https://www.rhs.org.uk/plants/types/houseplants/artificial-lighting", "grade": "B" },
+          { "label": "Kusuma, Pattison et Bugbee 2020 (Horticulture Research 7:56)", "url": "https://doi.org/10.1038/s41438-020-0283-7", "grade": "A" }
+        ]
+      }
+    }
+  ]
+}

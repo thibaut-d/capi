@@ -2886,3 +2886,23 @@ Trois pages reprennent une photo libre déjà au manifeste (toile de tétranyque
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Prompt : Photographie éditoriale réaliste, objectif macro, lumière douce. Des feuilles de piment couvertes de gouttes d'eau après une arrosée par-dessus, avec une fleur fanée brune au milieu des feuilles serrées. Fond calme. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
+
+## Pages Lumière, troisième lot (2026-12-08)
+
+Aucune photo libre posée. Deux images seraient utiles.
+
+### guide/lire-une-carte-ppfd/carte-vue-de-dessus.webp
+- Statut : todo
+- Écran : lire-une-carte-ppfd / centre-et-bords
+- Taille : 1200 × 900, paysage 4:3
+- Style : schéma simple sur fond ivoire, pinceau (charte § 2), aucun texte ni chiffre dans l'image
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief : une grille de carrés vue de dessus sous une lampe rectangulaire, du doré chaud au centre vers un jaune pâle aux bords et aux quatre coins, en dégradé doux. Aucune échelle chiffrée, aucune marque, aucun logo.
+
+### guide/dli/lumiere-qui-s-additionne.webp
+- Statut : todo
+- Écran : dli / la-somme-du-jour
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration pinceau sur fond ivoire, aucun texte dans l'image
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief : une plante de piment sous une lampe, avec une pile de petits grains de lumière dorés qui s'accumulent comme des gouttes dans un verre du matin au soir. Pour montrer qu'un jour de lumière est une somme, sans chiffre ni unité.

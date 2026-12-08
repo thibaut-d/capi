@@ -1,0 +1,146 @@
+{
+  "id": "lire-une-carte-ppfd",
+  "domain": "06-lumiere",
+  "title": { "fr": "Lire la carte PPFD d'une lampe" },
+  "level": 3,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras lire la grille de chiffres qu'un fabricant donne sous sa lampe, et où elle peut te tromper." },
+  "brief": { "fr": "Page de chapitre Lumière, niveau 3. Une carte PPFD = grille de valeurs de PPFD à une hauteur donnée sous une lampe. À lire : la hauteur, le centre contre les bords (effet « bullseye » : plus fort au centre, plus faible aux bords et aux coins, Harbick et Mattson 2022, Cornell/USDA), la moyenne contre le pic, l'uniformité (min/moyenne, 0,75 repère de travail de vendeurs), les pièges : carte mesurée ou calculée dans une enceinte réfléchissante (parois blanches ou mylar : bords surestimés), hauteur choisie par le fabricant, pic annoncé au centre. Sources de vendeur grade D, une étude de laboratoire A, Virginia Tech B (rapprocher la lampe baisse l'uniformité). Aucune marque en exemple ; exemple de calcul inventé et dit tel. Aucune source lue ne dit quel PPFD vise un piment. Sécurité : adulte, ne pas regarder la LED de près. Image à produire : carte de chaleur vue de dessus (TODO-IMAGES)." },
+  "body": [],
+  "related": ["quelle-puissance-de-led", "choisir-une-led-horticole", "distance-entre-lampe-et-plante", "mesurer-le-ppfd-avec-son-telephone", "lux-ou-ppfd", "dli", "unites-et-conversions", "cultiver-sous-led", "trop-de-lumiere", "securite-electrique-et-eau"],
+  "tags": ["lumière", "PPFD", "carte PPFD", "uniformité", "fabricant", "lampe"],
+  "screens": [
+    {
+      "id": "une-grille",
+      "icon": "magnifier",
+      "title": { "fr": "Une grille sous la lampe" },
+      "text": { "fr": "Une carte PPFD donne la lumière reçue à plusieurs endroits sous une lampe, à une hauteur donnée. Chaque case est un PPFD, en µmol par mètre carré et par seconde." },
+      "details": {
+        "text": { "fr": "Harbick et Mattson 2022 (Cornell et USDA, Acta Horticulturae) : une carte de PPFD au niveau de la canopée peut être mesurée, ou calculée à partir du fichier de photométrie de la lampe (un fichier .ies, difficile à obtenir auprès des fabricants d'éclairage horticole) converti en unités de photosynthèse selon le spectre. Un guide d'un vendeur de lampes (grade D) recommande de mesurer sur une grille à hauteur des plantes, avec des cases d'environ 15 cm pour une tente ou un établi, en notant la hauteur de la lampe et son réglage de puissance. Une carte de fabricant n'a pas forcément été mesurée comme ça : voir plus loin." },
+        "sources": [
+          { "label": "Harbick et Mattson 2022, Optimization of spatial lighting uniformity using non-planar arrays and PPFD modulation (Acta Hort. 1337)", "url": "https://ars.usda.gov/ARSUserFiles/50820500/GPRG/2022PulicationsandSummaries/2022_Optimization of spatial lighting uniformity using nonplanar arrays and photosynthetic photon flux density.pdf", "grade": "A" },
+          { "label": "LED Grow Lights Depot, PAR map interpretation (vendeur)", "url": "https://www.ledgrowlightsdepot.com/blogs/blog/par-map-interpretation", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "la-hauteur",
+      "icon": "ruler",
+      "title": { "fr": "Regarde d'abord la hauteur" },
+      "text": { "fr": "Une carte ne vaut que pour la hauteur où elle a été prise. Plus la lampe monte, plus la lumière s'étale et plus elle baisse." },
+      "block": {
+        "kind": "callout",
+        "text": { "fr": "Compare la hauteur de la carte à celle où tu poseras ta lampe." }
+      },
+      "details": {
+        "text": { "fr": "Virginia Tech (B) : rapprocher les lampes augmente nettement le PPFD, mais l'uniformité de la lumière baisse et moins de plants sont bien éclairés. Harbick et Mattson : pour des lampes assez loin de la surface, le PPFD suit la loi de l'inverse du carré de la distance (la lumière baisse comme le carré de la distance) ; ils précisent que ce calcul vaut quand la distance est grande par rapport à la taille de la lampe, ce qui n'est pas le cas d'une lampe plate posée tout près des plantes. Deux guides de vendeurs (grade D) disent que monter la lampe élargit la zone éclairée et baisse le pic, et que quelques centimètres changent beaucoup le rapport entre le plus fort et le plus faible : à re-mesurer à chaque changement de hauteur. « Distance entre lampe et plante » donne les distances lues pour des plantules." },
+        "sources": [
+          { "label": "Virginia Cooperative Extension, Calculating and using daily light integral (SPES-720)", "url": "https://www.pubs.ext.vt.edu/SPES/spes-720/spes-720.html", "grade": "B" },
+          { "label": "Harbick et Mattson 2022 (Acta Hort. 1337)", "url": "https://ars.usda.gov/ARSUserFiles/50820500/GPRG/2022PulicationsandSummaries/2022_Optimization of spatial lighting uniformity using nonplanar arrays and photosynthetic photon flux density.pdf", "grade": "A" },
+          { "label": "LED Grow Lights Depot, PAR map interpretation (vendeur)", "url": "https://www.ledgrowlightsdepot.com/blogs/blog/par-map-interpretation", "grade": "D" },
+          { "label": "LED Grow Lights Depot, Canopy PPFD uniformity (vendeur)", "url": "https://www.ledgrowlightsdepot.com/blogs/blog/canopy-ppfd-uniformity", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "centre-et-bords",
+      "icon": "eye",
+      "title": { "fr": "Le centre contre les bords" },
+      "text": { "fr": "Sous des lampes en rangée, le centre reçoit en général plus de lumière que les bords et les coins. Les plants du bord peuvent donc recevoir moins." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Centre : plus proche de plusieurs lampes, donc plus fort" },
+          { "fr": "Bords et coins : plus faibles" },
+          { "fr": "Pour égaliser, des chercheurs font tourner les plants d'une place à l'autre" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Harbick et Mattson 2022 : les rangées de lampes régulières donnent un effet « bullseye » (cible), avec un PPFD plus haut au centre de la canopée et plus bas aux bords et aux coins, parce que le centre est plus près de plusieurs lampes ; dans de petits espaces ou en intérieur, l'effet touche une plus grande part des plantes, et les chercheurs peuvent ne garder que les plants qui reçoivent autant de lumière, ou les faire tourner d'une place à l'autre. Cela vaut pour des rangées de lampes ; pour une seule lampe, un guide de vendeur (grade D) place aussi les points chauds au centre ou là où les faisceaux se recoupent, et les points froids dans les coins d'une tente. La rotation des plants est un moyen des chercheurs, non testé sur un piment." },
+        "sources": [
+          { "label": "Harbick et Mattson 2022 (Acta Hort. 1337)", "url": "https://ars.usda.gov/ARSUserFiles/50820500/GPRG/2022PulicationsandSummaries/2022_Optimization of spatial lighting uniformity using nonplanar arrays and photosynthetic photon flux density.pdf", "grade": "A" },
+          { "label": "LED Grow Lights Depot, PAR map interpretation (vendeur)", "url": "https://www.ledgrowlightsdepot.com/blogs/blog/par-map-interpretation", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "moyenne-et-uniformite",
+      "icon": "scales",
+      "title": { "fr": "La moyenne et l'uniformité" },
+      "text": { "fr": "La moyenne dit la lumière typique, le plus fort chiffre non. L'uniformité compare la case la plus faible à la moyenne : plus elle est proche de 1, plus la lumière est égale." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Exemple de calcul inventé : trois cases à 150, 200 et 250" },
+          { "fr": "Moyenne : 200. Case la plus faible : 150" },
+          { "fr": "Uniformité : 150 / 200 = 0,75" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Harbick et Mattson : l'uniformité se mesure de plusieurs façons, par exemple le minimum divisé par la moyenne ou la moyenne divisée par le maximum. Un guide de vendeur (grade D) définit le minimum sur moyenne comme « la plus faible lecture divisée par la moyenne », un autre donne 0,75 ou plus comme objectif de travail courant et 0,9 comme excellent, en précisant qu'il n'existe pas de norme légale pour une pièce de culture ; un guide de vendeur note aussi que les fabricants rapportent souvent le PPFD maximal au centre, un chiffre de meilleur cas et non la moyenne que reçoivent les plants. Le seuil de 0,75 est un repère de vendeurs de lampes, pas une valeur établie pour un piment. Les trois cases de l'exemple sont inventées pour le calcul." },
+        "sources": [
+          { "label": "Harbick et Mattson 2022 (Acta Hort. 1337)", "url": "https://ars.usda.gov/ARSUserFiles/50820500/GPRG/2022PulicationsandSummaries/2022_Optimization of spatial lighting uniformity using nonplanar arrays and photosynthetic photon flux density.pdf", "grade": "A" },
+          { "label": "LED Grow Lights Depot, Canopy PPFD uniformity (vendeur)", "url": "https://www.ledgrowlightsdepot.com/blogs/blog/canopy-ppfd-uniformity", "grade": "D" },
+          { "label": "LED Grow Lights Depot, Grow room light mapping: a grower's practical guide (vendeur)", "url": "https://www.ledgrowlightsdepot.com/blogs/blog/grow-room-light-mapping-a-growers-practical-guide", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "piege-des-parois",
+      "icon": "window",
+      "title": { "fr": "Piège : une enceinte réfléchissante" },
+      "text": { "fr": "Une carte peut avoir été prise dans une tente aux parois qui renvoient la lumière. Chez toi, sans ces parois, les bords peuvent recevoir moins." },
+      "details": {
+        "text": { "fr": "Deux guides de vendeurs de lampes (grade D) : les cartes de fabricants sont produites dans des conditions d'essai précises, qui incluent des environnements réfléchissants et des hauteurs de montage contrôlées ; des parois blanches ou en mylar renvoient de la lumière vers le capteur et peuvent faire monter les valeurs des bords ; mesurer chez soi est donc recommandé. Aucune étude indépendante lue ne chiffre l'écart entre une tente réfléchissante et une pièce ouverte, : la page ne chiffre donc aucun gain." },
+        "sources": [
+          { "label": "LED Grow Lights Depot, Grow room light mapping: a grower's practical guide (vendeur)", "url": "https://www.ledgrowlightsdepot.com/blogs/blog/grow-room-light-mapping-a-growers-practical-guide", "grade": "D" },
+          { "label": "LED Grow Lights Depot, PAR map interpretation (vendeur)", "url": "https://www.ledgrowlightsdepot.com/blogs/blog/par-map-interpretation", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "hauteur-choisie",
+      "icon": "label",
+      "title": { "fr": "Piège : une hauteur choisie" },
+      "text": { "fr": "Le fabricant choisit la hauteur de sa carte, et met souvent en avant le centre. Vérifie que la hauteur correspond à la tienne, et regarde les bords." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Cherche la hauteur de la carte." },
+          { "fr": "Lis la moyenne, pas seulement le plus fort chiffre." },
+          { "fr": "Lis les cases du bord et des coins." },
+          { "fr": "Cherche si la carte parle d'une tente ou de parois réfléchissantes." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Un guide de vendeur (grade D) : les fabricants rapportent souvent le PPFD maximal au centre de la zone couverte, un chiffre de meilleur cas, et la carte dépend de la configuration d'essai ; sauter les points du bord fait surestimer l'uniformité. Ces guides sont écrits par un vendeur de lampes pour cultivateurs de plantes à fleurs de plein soleil : leurs seuils ne sont pas ceux d'un piment. Les étapes sont notre synthèse de ces conseils, non un test publié. Aucune marque de lampe n'est nommée en exemple : aucune carte de fabricant n'a été relue pour cette page." },
+        "sources": [
+          { "label": "LED Grow Lights Depot, Grow room light mapping: a grower's practical guide (vendeur)", "url": "https://www.ledgrowlightsdepot.com/blogs/blog/grow-room-light-mapping-a-growers-practical-guide", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "pour-ton-piment",
+      "icon": "pepper",
+      "title": { "fr": "Et pour ton piment ?" },
+      "text": { "fr": "Aucune source lue ne dit quel PPFD il faut à un piment. Une carte dit où la lumière tombe, pas combien il en faut." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Un adulte installe la lampe et la branche." },
+          { "fr": "Surveille tes feuilles : voir « Trop de lumière » et « Pas assez de lumière »." }
+        ],
+        "dont": [
+          { "fr": "Par prudence, ne regarde pas la LED de près, même pour lire la lumière." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Aucune source lue ne donne de PPFD, de distance ni de durée pour un piment adulte sous LED : voir « Pas assez de lumière » et « Choisir une LED horticole ». Extension du New Hampshire : un piment qui mûrit ses fruits a un besoin de lumière plus grand qu'une plantule. Un adulte installe la lampe : voir « Sécurité électrique et eau ». Ne pas regarder la LED de près est une prudence de la page : aucune source lue ne traite des yeux devant une LED. Pour mesurer chez soi, voir « Mesurer le PPFD avec son téléphone », dont la précision est limitée." },
+        "sources": [
+          { "label": "UNH Extension, Growing seedlings under lights (fact sheet)", "url": "https://extension.unh.edu/resource/growing-seedlings-under-lights-fact-sheet", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

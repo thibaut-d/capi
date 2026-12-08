@@ -1,0 +1,150 @@
+{
+  "id": "dli",
+  "domain": "06-lumiere",
+  "title": { "fr": "DLI : la lumière d'une journée entière" },
+  "level": 3,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras calculer la lumière reçue en un jour, et ce que les repères disent du piment." },
+  "brief": { "fr": "Page de chapitre Lumière, niveau 3. DLI = daily light integral, mol par m² et par jour. Formule : PPFD × heures × 0,0036 (Iowa State) = PPFD × 3 600 × heures / 1 000 000 (Virginia Tech). Exemple 200 µmol 16 h = 11,5. Repères : semis 5 à 10, tomate 20 à 30 (Virginia Tech, le piment n'y est pas) ; poivron de serre 12 à 30, sous 12 lumière limitante (Maier 2023, chiffres repris de seconde main) ; UNH 14 à 20 plantes de plein soleil, 4 à 6 plantes d'intérieur, rien sur le piment. Mêmes repères que « Survivre ou produire » ; aucune source lue ne donne un DLI pour un piment en pot ou derrière une vitre. DLI égal ne veut pas dire résultat égal (Shibaeva 2024). Renvoi à « Photopériode ». Aucune image libre : picto." },
+  "body": [],
+  "related": ["photoperiode", "lux-ou-ppfd", "unites-et-conversions", "mesurer-le-ppfd-avec-son-telephone", "survivre-ou-produire-ce-que-la-lumiere-permet", "lumiere-derriere-une-vitre", "duree-d-eclairage", "distance-entre-lampe-et-plante", "comment-la-plante-utilise-la-lumiere", "cultiver-sous-led", "securite-electrique-et-eau"],
+  "tags": ["lumière", "DLI", "PPFD", "calcul", "mol par mètre carré"],
+  "screens": [
+    {
+      "id": "la-somme-du-jour",
+      "icon": "sun",
+      "title": { "fr": "La somme de lumière d'un jour" },
+      "text": { "fr": "Le DLI est la quantité totale de lumière que reçoit une plante en un jour. On le compte en moles de grains de lumière par mètre carré et par jour." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "PPFD : la lumière à un instant, en µmol par mètre carré et par seconde" },
+          { "fr": "DLI : la somme de tous ces instants, sur la journée" },
+          { "fr": "Un µmol est un millionième de mole : voir « Unités et conversions »" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Apogee : le DLI est le total des photons utiles à la photosynthèse reçus par jour, en mol par mètre carré et par jour, et la croissance dépend de ce total plutôt que de l'intensité à un instant. Iowa State : le DLI est la quantité de lumière utile reçue sur une surface en 24 heures. Virginia Tech : le PPFD et le DLI sont les unités recommandées pour les plantes, parce qu'elles sont liées à leur croissance. Apogee est un fabricant de capteurs (grade D) : la phrase sur le total journalier est confirmée par les deux fiches d'extension." },
+        "sources": [
+          { "label": "Apogee Instruments, Daily light integral: measuring light for plants", "url": "https://www.apogeeinstruments.com/daily-light-integral-measuring-light-for-plants/", "grade": "D" },
+          { "label": "Iowa State University Extension, How to determine how much supplemental light to provide for indoor plants", "url": "https://yardandgarden.extension.iastate.edu/how-to/how-determine-how-much-supplemental-light-provide-indoor-plants", "grade": "B" },
+          { "label": "Virginia Cooperative Extension, Calculating and using daily light integral (SPES-720)", "url": "https://www.pubs.ext.vt.edu/SPES/spes-720/spes-720.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-calcul",
+      "icon": "scales",
+      "title": { "fr": "PPFD × heures × 0,0036" },
+      "text": { "fr": "Multiplie le PPFD par les heures de lampe, puis par 0,0036. Tu obtiens le DLI, en moles par mètre carré et par jour." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Prends le PPFD à hauteur des feuilles, lampe allumée." },
+          { "fr": "Multiplie par le nombre d'heures où la lampe reste allumée." },
+          { "fr": "Multiplie par 0,0036." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Iowa State : DLI = PPFD × nombre d'heures × 0,0036. Virginia Tech (SPES-720) : DLI = PPFD × 3 600 × heures de fonctionnement / 1 000 000, avec le PPFD au sommet des plantes ; 3 600 convertit les heures en secondes. 3 600 divisé par 1 000 000 donne 0,0036 : c'est notre calcul, qui relie les deux fiches. La formule suppose un PPFD constant pendant les heures d'éclairage. Apogee : pour une lumière qui varie, comme le soleil, aucun multiplicateur simple ne marche, il faut un capteur qui additionne la lumière au long du jour." },
+        "sources": [
+          { "label": "Iowa State University Extension, How to determine how much supplemental light to provide for indoor plants", "url": "https://yardandgarden.extension.iastate.edu/how-to/how-determine-how-much-supplemental-light-provide-indoor-plants", "grade": "B" },
+          { "label": "Virginia Cooperative Extension, Calculating and using daily light integral (SPES-720)", "url": "https://www.pubs.ext.vt.edu/SPES/spes-720/spes-720.html", "grade": "B" },
+          { "label": "Apogee Instruments, Daily light integral: measuring light for plants", "url": "https://www.apogeeinstruments.com/daily-light-integral-measuring-light-for-plants/", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "un-exemple",
+      "icon": "timer",
+      "title": { "fr": "Un exemple de calcul" },
+      "text": { "fr": "Une lampe qui donne 200 de PPFD pendant 16 heures apporte environ 11,5 de DLI. C'est un exemple de calcul, pas un réglage conseillé." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "200 × 16 × 0,0036 = 11,5" },
+          { "fr": "100 × 16 × 0,0036 = 5,8" },
+          { "fr": "200 × 8 × 0,0036 = 5,8, comme 100 pendant 16 heures" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Virginia Tech donne l'exemple de LED à 200 µmol par mètre carré et par seconde allumées 16 heures, soit 11,5 mol par mètre carré et par jour (11,52 au calcul exact), et juge ces lampes assez puissantes pour des semis et des plantes de massif mais insuffisantes pour la plupart des cultures de fruits. Les deux autres lignes sont notre calcul avec la même formule. Le PPFD baisse quand la lampe s'éloigne : voir « Distance entre lampe et plante »." },
+        "sources": [
+          { "label": "Virginia Cooperative Extension, Calculating and using daily light integral (SPES-720)", "url": "https://www.pubs.ext.vt.edu/SPES/spes-720/spes-720.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "heures-ou-force",
+      "icon": "hourglass",
+      "title": { "fr": "Les heures ne remplacent pas tout" },
+      "text": { "fr": "Une lampe deux fois plus forte, allumée deux fois moins longtemps, donne le même DLI. Les heures ont pourtant une limite : voir « Photopériode »." },
+      "details": {
+        "text": { "fr": "Le même DLI est atteint par plusieurs combinaisons de force et d'heures : c'est un calcul. Virginia Tech propose d'augmenter les heures de lampe, d'ajouter des lampes ou de les rapprocher pour monter le DLI, et note qu'en rapprochant les lampes l'uniformité de la lumière baisse, donc moins de plants sont bien éclairés. Shibaeva et collègues 2024 (poivron doux, texte lu) : à quantité de lumière égale, des cycles de lumière et d'obscurité différents ont donné des résultats différents, et les auteurs écrivent que cela ne s'explique pas par la lumière reçue. Un même DLI ne garantit donc pas un même résultat. « Photopériode » donne ce qu'on sait des jours longs et de la nuit." },
+        "sources": [
+          { "label": "Virginia Cooperative Extension, Calculating and using daily light integral (SPES-720)", "url": "https://www.pubs.ext.vt.edu/SPES/spes-720/spes-720.html", "grade": "B" },
+          { "label": "Shibaeva et al. 2024, Effects of extended light/dark cycles on Solanaceae plants (Plants 13:244)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10821415/", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "reperes",
+      "icon": "ruler",
+      "title": { "fr": "Quels repères pour un piment ?" },
+      "text": { "fr": "Pour un poivron de serre, des chercheurs donnent 12 à 30 de DLI pour bien produire. Ces repères ne valent pas pour un piment en pot." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Semis : 5 à 10 (fiche d'extension, plantes en général)" },
+          { "fr": "Tomate : 20 à 30 (même fiche)" },
+          { "fr": "Poivron de serre : 12 à 30, sous 12 la lumière limite la culture" },
+          { "fr": "Plantes d'intérieur : 4 à 6, plantes de plein soleil en maison : 14 à 20 (autre fiche, sans piment)" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Virginia Tech, tableau 3 : semis 5 à 10, tomate 20 à 30 ; les cultures de fruits demandent bien plus que les cultures de feuilles, parfois le double ou le triple, et le bon DLI n'est pas une valeur fixe ; le piment ne figure pas dans le tableau. Maier et collègues 2023 (Frontiers in Plant Science, texte lu) : poivrons Capsicum annuum en serre vitrée en Australie ; les auteurs écrivent que ces cultures ont de fortes exigences de 12 à 30 mol par mètre carré et par jour pour une bonne productivité, et que sous 12 elles sont limitées par la lumière ; ces seuils sont repris de deux autres travaux non relus : repère de seconde main, serre de recherche, poivron et non piment fort. UNH Extension : 4 à 6 pour les plantes d'intérieur, 14 à 20 pour les plantes de plein soleil, sans parler du piment. Ce sont les mêmes repères que dans « Survivre ou produire : ce que la lumière permet ». Aucune source lue ne donne un DLI pour un piment fort, ni pour un pot sous lampe ou derrière une vitre." },
+        "sources": [
+          { "label": "Virginia Cooperative Extension, Calculating and using daily light integral (SPES-720)", "url": "https://www.pubs.ext.vt.edu/SPES/spes-720/spes-720.html", "grade": "B" },
+          { "label": "Maier et al. 2023, Light blocking film in a glasshouse impacts Capsicum annuum L. yield differentially across planting season (Front. Plant Sci. 14:1277037)", "url": "https://www.frontiersin.org/articles/10.3389/fpls.2023.1277037/full", "grade": "A" },
+          { "label": "UNH Extension, Optimizing plant growth with indoor lighting Q&A (J. Ebba, 2021)", "url": "https://extension.unh.edu/blog/optimizing-plant-growth-indoor-lighting-qa", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "dehors-et-dedans",
+      "icon": "window",
+      "title": { "fr": "Dehors, dedans : le DLI varie" },
+      "text": { "fr": "À l'air libre en Virginie, le DLI moyen passe de 40 à 45 en été à 15 à 20 en hiver. Dans un logement, il peut être bien plus bas." },
+      "details": {
+        "text": { "fr": "Virginia Tech : cartes de DLI moyen pour la Virginie, de 40 à 45 au début de l'été à 15 à 20 à la fin de l'automne, pour des espaces dégagés sans arbres ni bâtiments ; le DLI dans un logement peut être bien plus bas dans la plupart des cas, et mesurer sur place donne toujours la meilleure information. Maier et collègues 2023 : dans leur essai d'automne en serre, les plants ont poussé en lumière limitée, sous 12, pendant 57 % de la saison. Une vitre retient aussi une part de la lumière : voir « Lumière derrière une vitre ». Une seule région américaine et une serre australienne : pas de chiffres pour ton climat." },
+        "sources": [
+          { "label": "Virginia Cooperative Extension, Calculating and using daily light integral (SPES-720)", "url": "https://www.pubs.ext.vt.edu/SPES/spes-720/spes-720.html", "grade": "B" },
+          { "label": "Maier et al. 2023 (Front. Plant Sci. 14:1277037)", "url": "https://www.frontiersin.org/articles/10.3389/fpls.2023.1277037/full", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "quoi-en-faire",
+      "icon": "check",
+      "title": { "fr": "Que faire de ce chiffre ?" },
+      "text": { "fr": "Utilise le DLI pour comparer deux montages, pas comme une consigne sûre. Aucune source lue ne donne le DLI qu'il faut à un piment en pot." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Mesure le PPFD à hauteur des feuilles : voir « Mesurer le PPFD avec son téléphone »." },
+          { "fr": "Fais calculer et brancher la lampe par un adulte." }
+        ],
+        "dont": [
+          { "fr": "Par prudence, ne regarde pas la LED de près pour mesurer, et ne touche pas une lampe allumée." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Virginia Tech : le PPFD se mesure au sommet des plantes ; le « bon » DLI est subjectif, pas une valeur fixe, et les conseillers d'extension donnent des repères locaux. Le PPFD d'un téléphone est approximatif : voir « Mesurer le PPFD avec son téléphone ». Un adulte pour la lampe : prudence de la page, voir « Sécurité électrique et eau ». Ne pas regarder la LED de près et ne pas toucher une lampe allumée sont des prudences de la page : aucune source lue ne traite des yeux devant une LED. Demande un avis à une jardinerie ou à un conseiller d'extension, en disant que c'est pour un piment." },
+        "sources": [
+          { "label": "Virginia Cooperative Extension, Calculating and using daily light integral (SPES-720)", "url": "https://www.pubs.ext.vt.edu/SPES/spes-720/spes-720.html", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}
