@@ -185,8 +185,20 @@ lecture et d'ergonomie ; faisons-le correctement avec Opus ».
 3. [x] *(2026-10-02 : 48 illustrations livrées et reliées aux écrans ; les 62 entrées de la liste
    d'images sont toutes terminées)* **Illustrations — pour Codex** : parcours « Commencer » complet,
    six images pour « Semer » et sept pour chacune des six autres pages.
-4. [ ] Plus tard : les autres parcours et les pages approfondies du guide, au même format
-   (`screens`) quand ils seront écrits.
+4. [~] Les pages approfondies du guide, au même format (`screens`). **En cours, en vagues parallèles**
+   (demande du propriétaire du 2026-12-08 : « augmente le nombre d'agents », « dispatche autant que
+   possible ») :
+   - méthode : lots de 4 pages, un rédacteur par chapitre (consignes `tmp/guide-pages-brief.md`,
+     `tmp/writer-template.md`, `tmp/parallel-rules.md`), relecture indépendante par lot, corrections,
+     puis gate complet sur une copie propre (`tmp/gate-worktree.sh`) et `bash scripts/deploy-local.sh` ;
+   - état au 2026-12-08 : 554 pages publiées ; environ 246 pages du plan
+     ([guide-plan.md](docs/content/guide-plan.md) § 2) restent à écrire (`node tmp/missing-plan-pages.mjs`,
+     liste approximative : certaines existent sous un autre id) ;
+   - 26 pages publiées sont encore à l'ancien format `body` sans écrans : réécriture en cours par lots
+     (`tmp/convert-template.md`) ;
+   - articles retirés : vérifier chaque DOI sur Crossref (`updated-by` de type `retraction`) ; Butt 2021
+     (PLoS ONE, salinité du piment) retiré le 2022-08-17, plus cité ;
+   - images à faire des nouvelles pages : [TODO-IMAGES.md](TODO-IMAGES.md) (entrées `Statut : todo`).
 
 ### P6 — Versement du nouveau corpus de fiches A4 dans les sources
 
