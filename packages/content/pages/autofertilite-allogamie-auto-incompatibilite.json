@@ -1,0 +1,113 @@
+{
+  "id": "autofertilite-allogamie-auto-incompatibilite",
+  "domain": "18-fleurs-et-pollinisation",
+  "title": { "fr": "Autofertilité, allogamie, auto-incompatibilité" },
+  "level": 3,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras la différence entre ces trois mots, et ce que les sources disent de chaque espèce de piment." },
+  "brief": { "fr": "Page de vocabulaire expert, six écrans : trois définitions (Barboza, WVC), le piment « allogame facultatif » (WVC, OSA), auto-incompatibilité rare (Barboza : seulement C. cardenasii et certains C. pubescens), un résumé par espèce (infoRow, pas de tableau dans les blocs), croisements entre espèces à sens unique (Barboza), conséquence pour un plant seul (déduction dite). Le plan disait « allogamie plus marquée chez C. pubescens » : aucune source lue ne le dit, seul l'auto-incompatibilité de certaines plantes est documentée ; écrit tel quel et signalé au rapport. Pas d'image : picto." },
+  "body": [],
+  "related": ["autopollinisation", "pollinisation-croisee", "isoler-une-fleur", "capsicum-pubescens", "les-especes-cultivees", "especes-sauvages-de-capsicum", "hybridation-accidentelle", "anatomie-d-une-fleur-de-piment", "pollinisation", "croisement"],
+  "tags": ["autofertilité", "allogamie", "auto-incompatibilité", "espèces", "pollinisation"],
+  "screens": [
+    {
+      "id": "trois-mots",
+      "icon": "book",
+      "title": { "fr": "Trois mots à ne pas mélanger" },
+      "text": { "fr": "Trois mots disent d'où vient le pollen qui féconde une fleur. Ne les mélange pas : les voici un par un." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Autofertile, ou autocompatible : le pollen d'une fleur peut féconder cette fleur." },
+          { "fr": "Allogame : la fécondation se fait en général entre deux plantes différentes." },
+          { "fr": "Auto-incompatible : le pistil rejette le pollen de la même plante." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Barboza et collègues (2022, monographie de tous les piments) emploient « self-compatible » pour une plante qui peut se féconder et « self-incompatibility » pour celle dont le pistil bloque son propre pollen. Le World Vegetable Center (guide de 2025) décrit le piment comme « facultativement allogame » : il s'autopollinise sans perte de vigueur due à la consanguinité, et se croise à des fréquences comparables. « Autofertile » et « autocompatible » sont ici pris pour des synonymes : les sources lues n'emploient pas toujours le même mot. Le mot « allogame » est celui de la page ; Barboza parle de croisement entre individus." },
+        "sources": [
+          { "label": "Barboza et al. 2022, Monograph of wild and cultivated chili peppers, PhytoKeys", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/", "grade": "A" },
+          { "label": "World Vegetable Center, Producing high quality pepper seed (2025)", "url": "https://worldveg.tind.io/record/76153/files/25-1099_Producing%20high%20quality%20pepper%20seed.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "allogame-facultatif",
+      "icon": "scales",
+      "title": { "fr": "Le piment fait les deux" },
+      "text": { "fr": "Le piment peut se féconder seul et se croiser aussi. On le dit « allogame facultatif » : le croisement est possible, pas obligatoire." },
+      "details": {
+        "text": { "fr": "World Vegetable Center : le piment était vu comme autopollinisé, jusqu'à ce que des croisements en plein champ, assez fréquents pour gêner la sélection et la production de graines, soient observés à partir des années 1940. Il est depuis classé « facultativement allogame ». Organic Seed Alliance (guide du poivron, 2022, C) : les poivrons sont des « pollinisateurs croisés facultatifs », autocompatibles mais capables de s'accoupler avec un autre plant si du pollen arrive ; le croisement est en général dû à des insectes. Gyalai et collègues (Planta, 2026) : de 7 à 65 % de croisement selon les études citées. Ces taux viennent de cultures, pas de pots : la part de croisement dépend du nombre d'insectes actifs (NMSU). Les gestes sont dans « Pollinisation croisée »." },
+        "sources": [
+          { "label": "World Vegetable Center, Producing high quality pepper seed (2025)", "url": "https://worldveg.tind.io/record/76153/files/25-1099_Producing%20high%20quality%20pepper%20seed.pdf", "grade": "B" },
+          { "label": "Organic Seed Alliance, Sweet pepper breeding and seed saving guide (2022)", "url": "https://seedalliance.org/publications/sweet-pepper-breeding-and-seed-saving-guide/", "grade": "C" },
+          { "label": "Gyalai et al., Planta 2026, hand pollination for hybrid pepper seed production (revue)", "url": "https://link.springer.com/article/10.1007/s00425-026-05012-z", "grade": "A" },
+          { "label": "NMSU, Guide H-262, Vegetable seed saving", "url": "https://pubs.nmsu.edu/_h/H262.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "auto-incompatibilite-rare",
+      "icon": "science",
+      "title": { "fr": "Refuser son propre pollen : rare" },
+      "text": { "fr": "Chez les piments, l'auto-incompatibilité est rare. On ne l'a décrite que chez un piment sauvage et chez certains rocotos." },
+      "details": {
+        "text": { "fr": "Barboza et collègues : les espèces de Capsicum sont en général décrites comme autocompatibles, mais les cas étudiés concernent surtout des espèces cultivées et quelques parentes sauvages. L'auto-incompatibilité n'est documentée que chez C. cardenasii et chez certaines accessions de C. pubescens (Yaqub et Smith 1971, cité par la monographie). Des autopollinisations ont aussi réussi chez C. cardenasii, ce qui suggère un degré variable. Le plan de la page annonçait une allogamie plus marquée chez C. pubescens : aucune source lue ne chiffre cela, seule l'auto-incompatibilité de certaines plantes y est décrite, et la page ne dit rien de plus." },
+        "sources": [
+          { "label": "Barboza et al. 2022, Monograph of wild and cultivated chili peppers, PhytoKeys", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "espece-par-espece",
+      "icon": "species",
+      "title": { "fr": "Espèce par espèce" },
+      "text": { "fr": "Les espèces les plus étudiées sont autocompatibles. Les deux cas d'auto-incompatibilité connus sont un piment sauvage et certains rocotos." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "C. annuum et C. baccatum : autocompatibles, cas étudiés." },
+          { "fr": "C. eximium, C. galapagoense, C. chacoense : autocompatibles, des piments sauvages." },
+          { "fr": "C. chinense et C. frutescens : pas cités un par un, mais le genre est décrit comme autocompatible en général." },
+          { "fr": "C. pubescens (rocoto) : certaines plantes sont auto-incompatibles." },
+          { "fr": "C. cardenasii (sauvage) : auto-incompatibilité décrite, degré variable." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Barboza et collègues : autocompatibilité étudiée chez C. annuum, C. galapagoense (Annuum), C. baccatum, C. chacoense (Baccatum) ; C. eximium est dit autocompatible (Eshbaugh 1979 ; Onus et Pickersgill 2004) ; C. galapagoense croisé avec C. annuum, C. chinense, C. frutescens, C. baccatum sauvage, C. rabenii et C. chacoense sans incompatibilité dans aucun sens. C. chinense et C. frutescens ne sont pas nommés dans la phrase sur l'autocompatibilité : la ligne de l'écran reprend la phrase générale du genre, ce qui est dit. C. cardenasii et certaines accessions de C. pubescens sont les seuls cas d'auto-incompatibilité documentés. Voir « Capsicum pubescens » pour la fiche de l'espèce." },
+        "sources": [
+          { "label": "Barboza et al. 2022, Monograph of wild and cultivated chili peppers, PhytoKeys", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "croisements-a-sens-unique",
+      "icon": "flag",
+      "title": { "fr": "Entre espèces : un seul sens" },
+      "text": { "fr": "Deux espèces proches peuvent se croiser, mais pas toujours dans les deux sens. Le pistil d'une espèce peut refuser le pollen d'une autre." },
+      "details": {
+        "text": { "fr": "Barboza et collègues : les espèces de Capsicum ont servi de modèle pour étudier l'incompatibilité unilatérale, avec des croisements réciproques entre espèces cultivées et leurs plus proches parentes (Tong et Bosland 2003). Des hybrides réussissent entre espèces proches, par exemple C. annuum × C. frutescens ou C. pubescens × C. eximium, mais pas toujours : C. chinense père × C. baccatum mère, ou C. annuum père × C. pubescens mère, ne marchent que dans un sens. Organic Seed Alliance (C) : toutes les espèces de Capsicum sont compatibles, mais les hybrides ne sont pas toujours viables. NMSU (B) : jalapeño et habanero, d'espèces différentes, très peu probablement. Les guides ne s'accordent pas sur la fréquence, comme dans « Isoler une fleur »." },
+        "sources": [
+          { "label": "Barboza et al. 2022, Monograph of wild and cultivated chili peppers, PhytoKeys", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/", "grade": "A" },
+          { "label": "Organic Seed Alliance, Sweet pepper breeding and seed saving guide (2022)", "url": "https://seedalliance.org/publications/sweet-pepper-breeding-and-seed-saving-guide/", "grade": "C" },
+          { "label": "NMSU, Guide H-262, Vegetable seed saving", "url": "https://pubs.nmsu.edu/_h/H262.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "pour-ton-plant",
+      "icon": "pot",
+      "title": { "fr": "Et pour ton plant ?" },
+      "text": { "fr": "Un seul plant de la plupart des piments peut donner des fruits. Pour un rocoto qui ne noue pas, un second plant à côté peut valoir un essai, sans garantie." },
+      "details": {
+        "text": { "fr": "Pour la première phrase : les piments cultivés sont autocompatibles (Barboza) et, d'après Iowa State et UC Davis, une fleur peut se féconder seule. Pour la seconde : c'est une déduction de la page, pas une mesure. Barboza dit que certaines plantes de C. pubescens sont auto-incompatibles, mais aucune source lue ne dit à quelle fréquence, ni qu'un rocoto isolé ne nouerait pas : un rocoto qui fleurit sans fruit peut aussi avoir un problème de chaleur ou de lumière, voir « Nouaison » et « Des fleurs, mais pas de fruits » d'abord. Le rocoto n'est qu'un exemple : aucun texte lu ne décrit un cas de piment cultivé en pot qui ne se féconde pas du tout." },
+        "sources": [
+          { "label": "Barboza et al. 2022, Monograph of wild and cultivated chili peppers, PhytoKeys", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/", "grade": "A" },
+          { "label": "Iowa State University Extension, Pollination and fertilization in the vegetable garden", "url": "https://yardandgarden.extension.iastate.edu/how-to/pollination-and-fertilization-vegetable-garden", "grade": "B" },
+          { "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

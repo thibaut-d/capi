@@ -1,0 +1,119 @@
+{
+  "id": "polliniser-sous-led",
+  "domain": "18-fleurs-et-pollinisation",
+  "title": { "fr": "Polliniser sous LED" },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras aider tes fleurs de piment sous une lampe, sans vent ni insecte, et ce qu'on ignore." },
+  "brief": { "fr": "Page d'action de six écrans pour une tente, une étagère ou une fenêtre sous lampe : pas de vent ni d'insecte (Seeds of Diversity, Arizona CEAC, Ask Extension), un courant d'air doux (Colorado State : un peu d'air ; aucun effet mesuré du ventilateur sur le piment, comme dans « Ventilation et brassage »), gestes renvoyés à « Polliniser à la main » et « Vibrer les fleurs » sans les répéter, chaleur de la lampe (Gyalai : au-dessus de 32 °C continu ; Aloni 2001 ; UC IPM : grade A ou B avec leur condition, cohérent avec « Nouaison » et « Fleurs qui tombent »), lumière faible et chute (Marcelis 2004, Wien 1989), limites (Freitas 2014, Kwon et Saeed 2003). Aucune source ne mesure un piment en pot sous lampe : dit. Humidité sur le pollen : aucune source lue, renvoi à « Humidité et floraison ». Sécurité électrique et mains dites. Pas d'image : picto." },
+  "body": [],
+  "related": ["polliniser-a-la-main", "vibrer-les-fleurs", "autopollinisation", "cultiver-en-tente", "cultiver-sous-led", "ventilation-et-brassage", "securite-electrique-et-eau", "nouaison", "fleurs-qui-tombent", "des-fleurs-mais-pas-de-fruits", "stress-du-a-la-chaleur", "lumiere-en-floraison", "humidite-et-floraison", "que-faire-en-cas-de-contact-avec-les-yeux", "pollinisation"],
+  "tags": ["pollinisation", "LED", "intérieur", "tente", "fleur"],
+  "screens": [
+    {
+      "id": "dedans-rien-ne-bouge",
+      "icon": "window",
+      "title": { "fr": "Sous la lampe, l'air stagne" },
+      "text": { "fr": "Dehors, le vent et les insectes secouent les fleurs. Sous une lampe, dans une tente ou à la fenêtre, il n'y en a presque pas." },
+      "details": {
+        "text": { "fr": "Seeds of Diversity Canada (fiche sur les piments de serre, C) : en serre sans vent, l'activité des insectes est en général nécessaire à l'auto- comme à la pollinisation croisée. Arizona CEAC (chapitre sur la pollinisation en serre, B) : comme il y a peu de vent en serre, les fleurs sont pollinisées en faisant claquer ou taper les tiges des fleurs ou avec un vibreur, brosse à dents électrique ou pollinisateur à pile ; le texte parle surtout de la tomate. Ask Extension (réponse d'un expert, Ohio, 2023, pour un piment à la fenêtre) : une fleur de piment n'a pas besoin d'abeille, on peut assurer la pollinisation en faisant claquer un doigt sur chaque fleur. Aucun de ces textes ne mesure une tente, une étagère ou un placard sous lampe : dire qu'ils manquent de vent « comme une serre » est un raisonnement, comme dans « Cultiver en tente »." },
+        "sources": [
+          { "label": "Seeds of Diversity Canada, Pollinator best practices, Greenhouse sweet and hot peppers", "url": "https://seeds.ca/pollinator/bestpractices/greenhouse_peppers.html", "grade": "C" },
+          { "label": "University of Arizona CEAC, Chapter 7, Pollination, fertilization and bee management", "url": "https://ceac.arizona.edu/sites/default/files/Ch7.pdf", "grade": "B" },
+          { "label": "Ask Extension, Indoor gardening pollination, réponse d'un expert, 2023", "url": "https://ask.extension.org/kb/faq.php?id=819812", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "un-peu-d-air",
+      "icon": "cube",
+      "title": { "fr": "Un peu d'air, doucement" },
+      "text": { "fr": "Un petit ventilateur peut faire bouger l'air autour des fleurs. Personne n'a mesuré si cela aide le pollen du piment, et un adulte doit l'installer." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Un adulte installe et branche le ventilateur, loin de l'eau." },
+          { "fr": "Un air doux qui fait à peine bouger les feuilles." }
+        ],
+        "dont": [
+          { "fr": "Pas de jet fort sur les fleurs." },
+          { "fr": "Ne touche jamais un ventilateur branché les mains mouillées." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Colorado State (comté de Pueblo, texte d'une apprentie maître jardinière, écrit surtout sur la tomate) : les plantes à fleurs parfaites n'ont besoin que d'un peu de mouvement d'air pour s'autopolliniser, et le vent aide en décrochant le pollen. Aucune source lue ne mesure l'effet d'un ventilateur sur le pollen du piment, ni la vitesse ou la durée utiles : « Ventilation et brassage » dit la même chose pour l'air d'une tente. « Un air doux, pas un jet » est une prudence de la page, non sourcée. Sécurité : un adulte pour tout branchement, l'eau loin des prises et des câbles, et si quelque chose se passe mal, n'y touche plus et préviens un adulte : voir « Sécurité électrique et eau »." },
+        "sources": [
+          { "label": "Colorado State University Extension (comté de Pueblo), Hand pollination, 2020", "url": "https://pueblo.extension.colostate.edu/?p=3014", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-gestes",
+      "icon": "pepper",
+      "title": { "fr": "Les gestes, sur plusieurs jours" },
+      "text": { "fr": "Tapote du doigt chaque fleur bien ouverte, ou touche son centre avec un pinceau propre. Recommence plusieurs jours de suite, car toutes les fleurs ne s'ouvrent pas le même jour." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Touche les fleurs bien ouvertes, doucement." },
+          { "fr": "Lave-toi les mains avant de toucher ton visage si tu as touché un piment fort." },
+          { "fr": "Œil qui brûle : rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil." }
+        ],
+        "dont": [
+          { "fr": "Ne force pas sur un bouton encore fermé." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Les gestes et leurs sources sont dans « Polliniser à la main » et « Vibrer les fleurs » : Ask Extension (faire claquer le doigt sur chaque fleur, secouer chaque plant tous les jours), Colorado State (tapoter, pinceau, coton-tige, brosse à dents électrique). « Plusieurs jours de suite » est un raisonnement de la page : Barboza et collègues (2022) disent que le stigmate reste réceptif toute la vie de la fleur et que le pollen est le plus vivant à l'ouverture des anthères puis perd de la vigueur, et les fleurs d'un plant s'ouvrent à des moments différents. Aucune source lue ne donne un nombre de jours ni d'heures. Pour l'œil, la page du guide « Que faire en cas de contact avec les yeux » détaille la conduite à tenir." },
+        "sources": [
+          { "label": "Ask Extension, Indoor gardening pollination, réponse d'un expert, 2023", "url": "https://ask.extension.org/kb/faq.php?id=819812", "grade": "B" },
+          { "label": "Colorado State University Extension (comté de Pueblo), Hand pollination, 2020", "url": "https://pueblo.extension.colostate.edu/?p=3014", "grade": "B" },
+          { "label": "Barboza et al. 2022, Monograph of wild and cultivated chili peppers, PhytoKeys", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "la-chaleur-de-la-lampe",
+      "icon": "thermometer",
+      "title": { "fr": "La chaleur près de la lampe" },
+      "text": { "fr": "Une lampe peut chauffer l'air près des fleurs. Au-dessus de 32 °C pendant longtemps, le pollen s'abîme : regarde un thermomètre à la hauteur des fleurs." },
+      "details": {
+        "text": { "fr": "Gyalai et collègues (Planta, 2026, revue sur le piment) : le pollen est le maillon le plus sensible au stress, et des températures élevées de façon continue, au-dessus de 32 °C, abîment sa formation, sa viabilité et la croissance du tube pollinique. Aloni et collègues (2001, poivron Mazurka) : 8 jours à 32 °C le jour et 26 °C la nuit avant l'ouverture des fleurs réduisent beaucoup la germination du pollen, par rapport à 28/22 °C. UC IPM (B) : pas de pollinisation ni de nouaison normales chez le piment quand le jour dépasse 85 °F (29 °C) ou quand la nuit passe sous 58 °F (14 °C). Ces seuils diffèrent, viennent de poivrons et de serres, avec leur condition (chaleur continue pour Gyalai et Aloni) : aucun n'est mesuré sous une lampe, et aucune source lue ne mesure la chaleur d'une LED près des fleurs. « Un thermomètre à la hauteur des fleurs » est une prudence de la page. Voir « Nouaison », « Fleurs qui tombent » et « Stress dû à la chaleur »." },
+        "sources": [
+          { "label": "Gyalai et al., Planta 2026, hand pollination for hybrid pepper seed production (revue)", "url": "https://link.springer.com/article/10.1007/s00425-026-05012-z", "grade": "A" },
+          { "label": "Aloni et al. 2001, Physiologia Plantarum 112 : 505-512, chaleur et pollen du poivron (résumé)", "url": "https://pubmed.ncbi.nlm.nih.gov/11473710/", "grade": "A" },
+          { "label": "UC IPM, Poor or incomplete pollination in eggplants and peppers", "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "la-lumiere-compte",
+      "icon": "sun",
+      "title": { "fr": "Trop peu de lumière, fleurs perdues" },
+      "text": { "fr": "Sous une lampe trop faible, des fleurs peuvent tomber même bien pollinisées. Le geste ne remplace pas la lumière." },
+      "details": {
+        "text": { "fr": "Marcelis et collègues (2004, poivron doux, résumé lu) : quand l'apport en sucres de la plante baisse, par ombrage, forte densité ou taille de feuilles, la chute des fleurs et des fruits augmente de façon régulière ; les fleurs et fruits sont les plus fragiles pendant la première semaine après l'ouverture. Wien, Turner et Yang (1989, résumé lu) : 80 % d'ombre pendant 6 jours ont augmenté de 38 % la chute des boutons et des fleurs du poivron, avec plus d'éthylène dans les boutons. Tiwari et collègues (2022, poivron en tunnel d'hiver, vallée du Jourdain, CC BY 4.0) : des lampes LED placées dans le feuillage ont augmenté la nouaison de 55 % (lampes de jour) et de 74 % (lampes de bord de journée) pendant l'hiver, par rapport à des plants sans lampe. Ce sont des poivrons de serre ou de tunnel, pas des piments en pot sous une étagère. « Même bien pollinisées » est une déduction de la page : ces études ne séparent pas la pollinisation de la lumière. Voir « La lumière quand le piment fleurit »." },
+        "sources": [
+          { "label": "Marcelis et al. 2004, Flower and fruit abortion in sweet pepper in relation to source and sink strength, J. Exp. Bot. 55 : 2261-2268", "url": "https://academic.oup.com/jxb/article/55/406/2261/585850", "grade": "A" },
+          { "label": "Wien, Turner et Yang 1989, Hormonal basis for low light intensity-induced flower bud abscission of pepper, JASHS 114", "url": "https://doi.org/10.21273/jashs.114.6.981", "grade": "A" },
+          { "label": "Tiwari et al. 2022, Plants 11 : 424, éclairage dans le feuillage et nouaison du poivron", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8838261/", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "sans-garantie",
+      "icon": "check",
+      "title": { "fr": "Ça peut aider, sans garantie" },
+      "text": { "fr": "Aucun essai ne mesure ces gestes sur un piment en pot sous lampe. Si tu as plusieurs variétés, change de pinceau entre elles." },
+      "details": {
+        "text": { "fr": "Freitas (thèse UNESP, 2014, résumé lu) : en culture protégée, secouer des plants de Capsicum 5 secondes, deux fois par jour, n'a pas changé le rendement, la longueur, le diamètre ni la masse moyenne des fruits ; une des trois variétés a eu une réponse favorable à côtés fermés, sans précision sur la mesure. Kwon et Saeed (2003, résumé lu) : en serre, sur un piment fort, des bourdons ont augmenté la masse des fruits de 27,2 % et le nombre de graines de 47,8 %, avec une activité maximale à 25,7 °C et en baisse de 69,7 % à 32,7 °C ; ce sont des insectes, pas un geste de la main. Colorado State : un pinceau ou un coton-tige propre par variété, sinon pollinisation croisée, et la méthode peut ne pas marcher quand l'air est très sec ou très humide (texte écrit surtout sur la tomate). Aucune source lue ne chiffre l'effet de l'humidité sur le pollen du piment : voir « Humidité et floraison »." },
+        "sources": [
+          { "label": "Freitas 2014, thèse UNESP, vibration de plants de Capsicum en culture protégée (résumé)", "url": "https://acervodigital.unesp.br/handle/11449/108863?mode=full", "grade": "A" },
+          { "label": "Kwon et Saeed 2003, Applied Entomology and Zoology, bourdons sur piment fort en serre (résumé)", "url": "https://www.jstage.jst.go.jp/article/aez/38/3/38_3_275/_article", "grade": "A" },
+          { "label": "Colorado State University Extension (comté de Pueblo), Hand pollination, 2020", "url": "https://pueblo.extension.colostate.edu/?p=3014", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}
