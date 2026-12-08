@@ -1,0 +1,270 @@
+{
+  "id": "passer-du-terreau-au-sol-vivant",
+  "domain": "13-living-soil-et-no-till",
+  "title": {
+    "fr": "Passer du terreau au sol vivant"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras les étapes des cultivateurs pour passer au sol vivant, et ce qui n’est pas prouvé."
+  },
+  "brief": {
+    "fr": "Page du chapitre Sol vivant et pleine terre, niveau 2. Message : aucun essai lu ne suit une transition terreau vers sol vivant sur piment ; les étapes viennent de cultivateurs (Jardinier paresseux, grade C ; Cannabis Fabric Pots, D ; Couple of Plants, D) et sont rapprochées des fiches B : terreau d’un plant sain seulement (page Réutiliser le terreau), compost mûr (BC), microbes lents dans un terreau sans terre et environ 10 % de compost (UNH), compost seul insuffisant (UNH). Retirer 10 à 30 % du vieux terreau et ajouter du compost (Jardinier paresseux, bacs de vivaces et potager) ; les pages sur le terreau réutilisé donnent 25 à 50 % de neuf : aucune proportion n’est mesurée. Divergence signalée : le sol vivant laisse les racines en place (Mejia Guerra 2018, Couple of Plants), alors que « Réutiliser le terreau » conseille de les trier ; aucun essai ne compare sur piment. Inoculants : aucun essai sur piment en pot (pages Trichoderma, mycorhizes). Attente : 1 à 4 semaines (Couple of Plants, pour un sol rechargé, D). Picto."
+  },
+  "body": [],
+  "related": [
+    "reutiliser-le-terreau",
+    "choisir-son-terreau",
+    "faire-son-melange",
+    "compost",
+    "vermicompost",
+    "qu-est-ce-que-le-living-soil",
+    "nourrir-le-sol-plutot-que-la-plante",
+    "trichoderma-et-bacteries-utiles",
+    "les-mycorhizes",
+    "pourquoi-pailler",
+    "les-bacteries-du-sol"
+  ],
+  "tags": [
+    "sol vivant",
+    "transition",
+    "terreau",
+    "compost",
+    "réutilisation"
+  ],
+  "screens": [
+    {
+      "id": "s-terreau-sain",
+      "icon": "check",
+      "title": {
+        "fr": "D’abord : un terreau sain ?"
+      },
+      "text": {
+        "fr": "Garde un terreau qui a porté un plant sain. Après une maladie, des insectes ou beaucoup de mauvaises herbes, prends du neuf."
+      },
+      "details": {
+        "text": {
+          "fr": "Voir « Réutiliser le terreau » : OSU Extension et LSU AgCenter déconseillent de réutiliser un terreau après une maladie, des insectes ou des mauvaises herbes, car virus, champignons et bactéries y restent longtemps. Cette page s’applique donc à un terreau issu d’un plant sain. Cannabis Fabric Pots (D) conseille aussi de faire analyser un sol réutilisé pour les résidus et les sels. Pour des sels visibles, voir « Accumulation de sels »."
+        },
+        "sources": [
+          {
+            "label": "Cannabis Fabric Pots, Converting to No-Till by the Experts (vendeur, 2018)",
+            "url": "https://www.cannabisfabricpots.com/blog/converting-to-no-till-by-the-experts/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-pas-d-essai",
+      "icon": "science",
+      "title": {
+        "fr": "Ce qu’on sait de la transition"
+      },
+      "text": {
+        "fr": "Aucun essai lu ne suit ce passage pour un piment en pot. Les étapes viennent de cultivateurs."
+      },
+      "details": {
+        "text": {
+          "fr": "Cannabis Fabric Pots (2018, trois cultivateurs) dit lui-même qu’il n’existe pas de méthode standard et ne donne ni durée de conversion ni quantité de vers. Jardinier paresseux (Québec, grade C) décrit le renouvellement du terreau des bacs de vivaces et de légumes. Le plus proche d’un essai : Mejia Guerra et coll. (2018), un substrat de lombricompost et de coco réutilisé quatre cultures en serre (melon, tomate, laitue). Aucune de ces sources ne traite d’un piment."
+        },
+        "sources": [
+          {
+            "label": "Cannabis Fabric Pots, Converting to No-Till by the Experts (vendeur, 2018)",
+            "url": "https://www.cannabisfabricpots.com/blog/converting-to-no-till-by-the-experts/",
+            "grade": "D"
+          },
+          {
+            "label": "Jardinier paresseux, Redonnez vie au terreau de vos bacs et contenants",
+            "url": "https://jardinierparesseux.com/redonnez-vie-au-terreau-de-vos-bacs-et-contenants/",
+            "grade": "C"
+          },
+          {
+            "label": "Mejia Guerra, Salas Sanjuán et López 2018, Food Science & Nutrition 6(8):2066-2078",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261231/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-etapes",
+      "icon": "timer",
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Vérifie que le terreau vient d’un plant sain"
+          },
+          {
+            "fr": "Retire une partie du vieux terreau"
+          },
+          {
+            "fr": "Mélange terreau neuf et compost mûr"
+          },
+          {
+            "fr": "Couvre la terre d’un paillis"
+          },
+          {
+            "fr": "Attends, puis surveille le plant"
+          }
+        ]
+      },
+      "title": {
+        "fr": "Cinq étapes, dans l’ordre"
+      },
+      "text": {
+        "fr": "Voici l’ordre que suivent des cultivateurs. Chaque étape est expliquée dans les écrans qui suivent."
+      },
+      "details": {
+        "text": {
+          "fr": "Ordre reconstitué à partir de Jardinier paresseux (diagnostiquer, retirer une partie du vieux terreau, ajouter terreau neuf et compost, pailler) et de Couple of Plants (laisser reposer, puis nourrir en surface). Les quantités sont celles des sources citées plus bas, aucune n’est mesurée sur piment. La page « Faire son mélange » donne une proportion de compost pour des mélanges de serre."
+        },
+        "sources": [
+          {
+            "label": "Jardinier paresseux, Redonnez vie au terreau de vos bacs et contenants",
+            "url": "https://jardinierparesseux.com/redonnez-vie-au-terreau-de-vos-bacs-et-contenants/",
+            "grade": "C"
+          },
+          {
+            "label": "Couple of Plants, Living Soil richtig anwenden (fabricant)",
+            "url": "https://www.couple-of-plants.de/post/living-soil-anleitung",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-retirer",
+      "icon": "pot",
+      "title": {
+        "fr": "Retire un peu de vieux terreau"
+      },
+      "text": {
+        "fr": "Remplace une partie du vieux terreau par du neuf et du compost. Des cultivateurs retirent entre un dixième et un tiers."
+      },
+      "details": {
+        "text": {
+          "fr": "Jardinier paresseux (C) : retirer 10 à 30 % du vieux terreau selon le tassement, ajouter environ une part de compost pour cinq de terreau, un engrais organique à libération lente, humidifier, puis pailler ; il vérifie d’abord la compaction, le drainage et une croûte de sels. Les pages sur le terreau réutilisé proposent 25 à 50 % de neuf, sans mesure : voir « Réutiliser le terreau ». UNH (B) : environ 10 % de compost suffisent à rendre un mélange sans terre plus actif pour les microbes. Les chiffres diffèrent : choisis dans la fourchette, rien ne prouve une proportion."
+        },
+        "sources": [
+          {
+            "label": "Jardinier paresseux, Redonnez vie au terreau de vos bacs et contenants",
+            "url": "https://jardinierparesseux.com/redonnez-vie-au-terreau-de-vos-bacs-et-contenants/",
+            "grade": "C"
+          },
+          {
+            "label": "UNH Extension, Using fertilizers and potting soil to grow plants",
+            "url": "https://extension.unh.edu/resource/using-fertilizers-potting-soil-grow-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-compost-mur",
+      "icon": "recycle",
+      "title": {
+        "fr": "Choisis un compost mûr"
+      },
+      "text": {
+        "fr": "Un compost mûr sent la terre et ne chauffe plus. S’il sent l’ammoniac ou l’aigre, laisse-le mûrir."
+      },
+      "details": {
+        "text": {
+          "fr": "BC Ministry of Agriculture : un compost mûr a une odeur neutre de terre ; un compost qui reprend de la chaleur quand on le remue est immature ; l’ammoniac, l’aigre ou le pourri indiquent un compost pas fini, qui peut brûler les racines et retenir l’azote, surtout pour les jeunes plants. Test de la fiche : fermer un peu de compost dans un sac ou un bocal 2 à 3 jours, puis le sentir. Dowding (E) : attendre deux à trois mois qu’un compost livré chaud se calme. Voir « Compost »."
+        },
+        "sources": [
+          {
+            "label": "BC Ministry of Agriculture and Food, Assessing Compost (fiche, 2025)",
+            "url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/agriculture-and-seafood/agricultural-land-and-environment/waste-management/compost-management/assessing_compost_-_factsheet.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Charles Dowding, No Dig FAQs",
+            "url": "https://charlesdowding.co.uk/blogs/no-dig-resources/faqs",
+            "grade": "E"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-inoculants",
+      "icon": "flask",
+      "title": {
+        "fr": "Des produits vivants ?"
+      },
+      "text": {
+        "fr": "Les produits vivants vendus pour réveiller le sol n’ont pas fait leurs preuves sur un piment en pot. Du compost est plus simple."
+      },
+      "details": {
+        "text": {
+          "fr": "Voir « Trichoderma et bactéries utiles » et « Les mycorhizes » : les essais sur piment ne portent pas sur un pot de particulier, et les mycorhizes du commerce ont souvent peu d’effet dans des études sur jardins. Cannabis Fabric Pots (D) cite quand même des vers rouges, un couvert et des farines parmi les ajouts des cultivateurs. Aucune source lue ne dit combien de temps une vie du sol met à s’installer dans un pot."
+        },
+        "sources": [
+          {
+            "label": "Cannabis Fabric Pots, Converting to No-Till by the Experts (vendeur, 2018)",
+            "url": "https://www.cannabisfabricpots.com/blog/converting-to-no-till-by-the-experts/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-racines",
+      "icon": "eye",
+      "title": {
+        "fr": "On laisse les racines ?"
+      },
+      "text": {
+        "fr": "Le sol vivant laisse les racines du plant précédent, mais d’autres conseils les trient. Aucun essai ne tranche sur piment."
+      },
+      "details": {
+        "text": {
+          "fr": "Mejia Guerra et coll. (2018) : les racines de la culture précédente restent dans le substrat, nourri de thé de lombricompost ; Couple of Plants (D) fait de même et attend ensuite. La page « Réutiliser le terreau » conseille au contraire de vider le pot et d’en retirer racines et gros morceaux, d’après LSU AgCenter. Ce sont deux pratiques différentes pour deux objectifs : aucune source lue ne les compare sur un piment."
+        },
+        "sources": [
+          {
+            "label": "Mejia Guerra, Salas Sanjuán et López 2018, Food Science & Nutrition 6(8):2066-2078",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261231/",
+            "grade": "A"
+          },
+          {
+            "label": "Couple of Plants, Living Soil richtig anwenden (fabricant)",
+            "url": "https://www.couple-of-plants.de/post/living-soil-anleitung",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-attendre",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Laisse du temps, puis nourris"
+      },
+      "text": {
+        "fr": "Des cultivateurs laissent reposer le sol une à quatre semaines. Le compost seul ne suffira sans doute pas à nourrir le plant."
+      },
+      "details": {
+        "text": {
+          "fr": "Couple of Plants (D) : après une recharge du sol, un repos de une à quatre semaines avant de replanter, puis de la terre légèrement humide, un paillis et un contrôle de l’odeur ; une odeur de terre fraîche veut dire prêt, une odeur forte demande plus de temps. Ce délai vise un sol rechargé, pas un terreau neuf : aucune source ne chiffre l’attente pour passer d’un terreau à un sol vivant. UNH (B) : le compost seul ne suffira probablement pas comme seule source de nourriture. Pour nourrir en surface, voir « Nourrir le sol plutôt que la plante » : une couche mince, par prudence."
+        },
+        "sources": [
+          {
+            "label": "Couple of Plants, Living Soil richtig anwenden (fabricant)",
+            "url": "https://www.couple-of-plants.de/post/living-soil-anleitung",
+            "grade": "D"
+          },
+          {
+            "label": "UNH Extension, Using fertilizers and potting soil to grow plants",
+            "url": "https://extension.unh.edu/resource/using-fertilizers-potting-soil-grow-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "id": "reconnaitre-un-sol-en-bonne-sante",
+  "domain": "13-living-soil-et-no-till",
+  "title": {
+    "fr": "Reconnaître un sol en bonne santé"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras repérer un sol sain à l’œil, au nez et au toucher, et ce qu’ils ne prouvent pas."
+  },
+  "brief": {
+    "fr": "Page du chapitre Sol vivant et pleine terre, niveau 1. Message : les fiches de l’USDA NRCS et de l’université du Maryland décrivent un sol sain par l’œil (foncé, grumeleux, poreux), le nez (odeur douce de sous-bois contre aigre ou métallique), le toucher (facile à creuser), la vie visible (vers et insectes dans les 15 premiers cm), l’eau (s’infiltre, trou de 30 cm vidé en 8 h) et les racines. Ces fiches parlent de sols de ferme et de jardin : aucune source lue ne vérifie ces signes sur un terreau de pot ni sur un piment. Ce que les signes ne disent pas : quel élément manque (test de sol, voir fertilite-du-sol). Pour le pot, la page renvoie aux pages existantes sur l’air et les racines. Pas d’image : picto (todo dans tmp/todo-images-solvivant.md)."
+  },
+  "body": [],
+  "related": [
+    "qu-est-ce-que-le-living-soil",
+    "qui-vit-dans-le-sol",
+    "fertilite-du-sol",
+    "connaitre-son-sol-le-test-du-trou-d-eau",
+    "racines-brunes",
+    "racines-asphyxiees",
+    "terreau-qui-reste-mouille",
+    "moucherons-du-terreau-sciarides",
+    "compost"
+  ],
+  "tags": [
+    "sol vivant",
+    "sol sain",
+    "structure",
+    "odeur",
+    "vers de terre",
+    "infiltration"
+  ],
+  "screens": [
+    {
+      "id": "s-emiette",
+      "icon": "texture",
+      "title": {
+        "fr": "Elle s’émiette dans la main"
+      },
+      "text": {
+        "fr": "Une bonne terre est plutôt foncée, souple et grumeleuse. Elle se creuse facilement et laisse passer l’air et l’eau."
+      },
+      "details": {
+        "text": {
+          "fr": "USDA NRCS : un sol sain est en général plus foncé, grumeleux et poreux ; il est facile à creuser, mou, humide et grumeleux, et sa structure poreuse garde l’eau que la plante utilisera. Un sol en mauvais état est tassé ou mal structuré, sec, croûteux ou en mottes qui ne s’émiettent pas, avec peu de racines et peu de vie, et il est en général plus clair. Maryland : le sol est grumeleux quand il est humide, et ses agrégats (petits grumeaux) gardent leur forme après une forte pluie ; la terre est assez meuble et profonde pour les racines. Ces fiches parlent de sols de ferme et de jardin. Aucune source lue ne dit quelle couleur ou quelle texture a un bon terreau de pot : un terreau du commerce est souvent foncé sans que cela prouve quoi que ce soit."
+        },
+        "sources": [
+          {
+            "label": "USDA NRCS, Dig a Little, Learn a Lot (fiche)",
+            "url": "https://www.nrcs.usda.gov/sites/default/files/2023-07/NRCS-Dig-a-Little-Learn-a-Lot-Factsheet.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Key points about soil health, drainage, and improving soil",
+            "url": "https://extension.umd.edu/resource/soil-health-drainage-and-improving-soil",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-odeur",
+      "icon": "nose",
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Douce, de terre ou de sous-bois"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Aigre, piquante ou d’œuf pourri"
+          }
+        ]
+      },
+      "title": {
+        "fr": "Elle sent le sous-bois"
+      },
+      "text": {
+        "fr": "Une terre en bonne santé a une odeur douce de forêt. Une odeur aigre, piquante ou d’œuf pourri est un mauvais signe."
+      },
+      "details": {
+        "text": {
+          "fr": "USDA NRCS : un sol sain a un parfum doux et terreux, celui de la géosmine, produite par des microbes du sol appelés actinomycètes ; un sol déséquilibré sent l’aigre, le métal ou le produit ménager. BC (compost) : un compost mûr sent la terre, un compost pas fini peut sentir l’ammoniac, l’aigre ou le pourri. Dowding (grade E, jardinier) relie une mauvaise odeur de soufre et de l’eau qui reste longtemps après la pluie à un sol tassé. Dans un pot, une odeur d’œuf pourri va avec un terreau qui manque d’air : voir « Racines asphyxiées » et « Terreau qui reste mouillé ». Aucune source lue ne compare l’odeur d’un terreau de pot sain et malade."
+        },
+        "sources": [
+          {
+            "label": "USDA NRCS, Dig a Little, Learn a Lot (fiche)",
+            "url": "https://www.nrcs.usda.gov/sites/default/files/2023-07/NRCS-Dig-a-Little-Learn-a-Lot-Factsheet.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "BC Ministry of Agriculture and Food, Assessing Compost (fiche, 2025)",
+            "url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/agriculture-and-seafood/agricultural-land-and-environment/waste-management/compost-management/assessing_compost_-_factsheet.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Charles Dowding, No Dig FAQs",
+            "url": "https://charlesdowding.co.uk/blogs/no-dig-resources/faqs",
+            "grade": "E"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-vie",
+      "icon": "eye",
+      "title": {
+        "fr": "Des vers et des petites bêtes"
+      },
+      "text": {
+        "fr": "Au jardin, on voit des vers et des insectes dans les 15 premiers centimètres de terre. Dans un pot, on n’a pas de repère."
+      },
+      "details": {
+        "text": {
+          "fr": "Maryland : dans un sol sain, vers de terre, coléoptères et fourmis se voient facilement dans les six premiers pouces de terre, soit environ 15 cm. USDA NRCS : un sol sain abrite des vers et d’autres organismes qui rampent, sautent ou creusent. Ces fiches décrivent le jardin. Un terreau du commerce sorti du sac n’a pas de vers, et aucune source lue ne dit combien de vie un pot sain contient : voir « Qui vit dans le sol ? ». Des moucherons dans un pot ne prouvent pas un sol en bonne santé : voir « Moucherons du terreau »."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Key points about soil health, drainage, and improving soil",
+            "url": "https://extension.umd.edu/resource/soil-health-drainage-and-improving-soil",
+            "grade": "B"
+          },
+          {
+            "label": "USDA NRCS, Dig a Little, Learn a Lot (fiche)",
+            "url": "https://www.nrcs.usda.gov/sites/default/files/2023-07/NRCS-Dig-a-Little-Learn-a-Lot-Factsheet.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-eau",
+      "icon": "drop",
+      "figure": {
+        "value": "8",
+        "unit": "h",
+        "label": {
+          "fr": "au plus pour vider un trou d’eau, au jardin"
+        }
+      },
+      "title": {
+        "fr": "L’eau entre sans rester en flaque"
+      },
+      "text": {
+        "fr": "Dans un bon sol, l’eau s’enfonce au lieu de stagner. Au jardin, un trou rempli d’eau se vide en moins de huit heures."
+      },
+      "details": {
+        "text": {
+          "fr": "Maryland : après la pluie, l’eau de surface disparaît en quelques heures. Test d’infiltration : creuser un trou de 12 pouces de profondeur et de large (environ 30 cm), le remplir d’eau, le remplir encore le lendemain ; toute l’eau doit partir en moins de huit heures. Plus de 4 pouces par heure : sol très sableux ; moins de 1 pouce par heure : trop lent, signe possible de tassement, d’argile, de débris enfouis, de nappe haute ou de couche dure. Le test est détaillé dans « Connaître son sol : le test du trou d’eau ». Ce test vise un sol de jardin : pour un pot, regarde si l’eau sort par le fond, voir « Drainage et eau stagnante »."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Key points about soil health, drainage, and improving soil",
+            "url": "https://extension.umd.edu/resource/soil-health-drainage-and-improving-soil",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-racines",
+      "icon": "plant",
+      "title": {
+        "fr": "Beaucoup de racines fortes"
+      },
+      "text": {
+        "fr": "Un sol en bonne santé est plein de racines de plantes vigoureuses. Dans un pot, sors le plant et regarde si ses racines sont fermes."
+      },
+      "details": {
+        "text": {
+          "fr": "USDA NRCS : un sol qui fonctionne bien est plein des racines de plantes saines et fortes ; un sol en mauvais état contient peu de racines et peu de vie. Pour juger les racines d’un plant en pot, des racines brunes ne sont pas toujours malades : voir « Racines brunes », qui compare fermeté et couleur. Sortir un plant du pot pour regarder est un geste de la page « Racines brunes », pas de NRCS."
+        },
+        "sources": [
+          {
+            "label": "USDA NRCS, Dig a Little, Learn a Lot (fiche)",
+            "url": "https://www.nrcs.usda.gov/sites/default/files/2023-07/NRCS-Dig-a-Little-Learn-a-Lot-Factsheet.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-limites",
+      "icon": "science",
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Décrit : sols de jardin et de ferme"
+          },
+          {
+            "fr": "Pas vérifié : terreau de pot, piment"
+          },
+          {
+            "fr": "Pas dit : quel élément manque"
+          }
+        ]
+      },
+      "title": {
+        "fr": "Ce que les signes taisent"
+      },
+      "text": {
+        "fr": "Ces signes viennent d’études de sols de jardin et de ferme. Aucune source lue ne les a vérifiés sur un piment en pot."
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune des fiches lues ne parle d’un terreau en pot ni d’un piment. Elles ne disent pas non plus quel élément manque à la terre : pour cela, un test de sol, voir « Fertilité du sol ». Un sol qui a l’air bon peut manquer d’un élément, et un sol sans signe de vie visible n’est pas forcément mauvais : ces signes sont des repères de la page, pas un diagnostic. Le plant lui-même reste le meilleur témoin : voir « Mon plant a un problème »."
+        },
+        "sources": [
+          {
+            "label": "USDA NRCS, Dig a Little, Learn a Lot (fiche)",
+            "url": "https://www.nrcs.usda.gov/sites/default/files/2023-07/NRCS-Dig-a-Little-Learn-a-Lot-Factsheet.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Key points about soil health, drainage, and improving soil",
+            "url": "https://extension.umd.edu/resource/soil-health-drainage-and-improving-soil",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

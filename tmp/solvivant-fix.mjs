@@ -1,0 +1,13 @@
+import fs from 'node:fs';
+const p = 'C:/code/capsicum/tmp/solvivant-build.mjs';
+let s = fs.readFileSync(p, 'utf8');
+const r = (a, b) => { if (!s.includes(a)) throw new Error(a); s = s.replace(a, b); };
+r("'Le chlore : pas une erreur prouvée'", "'Le chlore, erreur non prouvée'");
+r("'Tu sauras les étapes que suivent des cultivateurs pour passer d’un terreau à un sol vivant, et ce qui n’est pas prouvé.'", "'Tu sauras les étapes des cultivateurs pour passer au sol vivant, et ce qui n’est pas prouvé.'");
+r("'Les racines : on les laisse ?'", "'On laisse les racines ?'");
+r("'Le sol vivant laisse les racines du plant précédent. Pour un terreau réutilisé, d’autres conseils les trient. Aucun essai ne tranche sur piment.'", "'Le sol vivant laisse les racines du plant précédent, mais d’autres conseils les trient. Aucun essai ne tranche sur piment.'");
+r("'Tu sauras quels signes un sol en bonne santé montre à l’œil, au nez et au toucher, et ce que ces signes ne prouvent pas.'", "'Tu sauras repérer un sol sain à l’œil, au nez et au toucher, et ce que ces signes ne prouvent pas.'");
+r("'Ce que ces signes ne disent pas'", "'Ce que les signes taisent'");
+r("'Tu sauras ce qui change dans un petit pot, ce qu’on sait d’un piment à l’étroit et ce que disent les cultivateurs.'", "'Tu sauras ce qui change dans un petit pot, et ce que montrent les essais et les cultivateurs.'");
+r("'Des vers dans un petit pot ?'", "'Des vers en petit pot ?'");
+fs.writeFileSync(p, s);

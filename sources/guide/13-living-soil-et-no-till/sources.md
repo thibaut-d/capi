@@ -1150,3 +1150,37 @@ Quatre pages : « Trichoderma et bactéries utiles », « Extrait d'algues », �
 - MSU Extension, Rooting hormones improve uniformity among vegetative cuttings : page vide ; non citée.
 - UConn soiltesting, page Compost, compost tea and manure : redirection puis 404 ; remplacée par la fiche PDF de UConn Extension ci-dessus.
 - Recherche d'une étude de boutures de piment fort avec hormone, et de bactéries du commerce testées sur un piment en pot : aucune trouvée (PubMed et web).
+
+
+## Pages du chapitre Sol vivant et pleine terre, suite (2026-12-08)
+
+Quatre pages : « Reconnaître un sol en bonne santé », « Sol vivant en petit pot : possible ? », « Les erreurs du débutant en sol vivant », « Passer du terreau au sol vivant ». Mode de lecture : WebFetch (texte résumé par l'outil) sauf mention. **Aucune source lue ne traite du sol vivant du piment en pot** ; l'essai de Zakaria est sans terre, l'essai de Mejia Guerra porte sur melon, tomate et laitue. Les avis de vendeurs (grade D) et de cultivateurs (E) sont dits tels et ne servent jamais seuls de règle. Contrôle des rétractations (Crossref, champ `updated-by`) : Zakaria 2020 (10.1155/2020/2706937) et Mejia Guerra 2018 (10.1002/fsn3.757) ne sont pas retirés.
+
+### Lues
+
+- [USDA NRCS — Dig a Little, Learn a Lot](https://www.nrcs.usda.gov/sites/default/files/2023-07/NRCS-Dig-a-Little-Learn-a-Lot-Factsheet.pdf) — fiche ★★ (B) · WebFetch 403, puis `scripts/fetch-with-chrome.mjs` (PDF, texte extrait avec pdftotext : `tmp/solvivant/nrcs-dig.txt`) · pages : reconnaitre-un-sol-en-bonne-sante, les-erreurs-du-debutant-en-sol-vivant
+  · Ce qu'on y prend : sol sain foncé, grumeleux, poreux, odeur douce de géosmine ; sol déséquilibré aigre, métallique ou produit ménager ; facile à creuser ; plein de racines ; sol en mauvais état tassé, croûteux, clair, peu de racines et de vie.
+- [University of Maryland Extension — Key points about soil health, drainage, and improving soil](https://extension.umd.edu/resource/soil-health-drainage-and-improving-soil) — fiche ★★ (B) · WebFetch · page : reconnaitre-un-sol-en-bonne-sante
+  · Ce qu'on y prend : grumeleux humide, agrégats stables après forte pluie, vers et insectes visibles dans les 6 premiers pouces, eau de surface partie en quelques heures, test du trou de 12 pouces vidé en 8 heures. Rien sur l'odeur.
+- [BC Ministry of Agriculture and Food — Assessing Compost (2025)](https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/agriculture-and-seafood/agricultural-land-and-environment/waste-management/compost-management/assessing_compost_-_factsheet.pdf) — fiche ★★ (B) · WebFetch (PDF binaire) puis pdftotext (`tmp/solvivant/bc-assessing-compost.txt`) · pages : les-erreurs-du-debutant-en-sol-vivant, passer-du-terreau-au-sol-vivant, reconnaitre-un-sol-en-bonne-sante
+  · Ce qu'on y prend : compost immature (ammoniac, sels, acides, azote retenu, reprise de chaleur), odeur de terre contre ammoniac, aigre ou pourri, test du sac 2 à 3 jours, jeunes plants plus sensibles. Fiche d'agriculture, pas de pot.
+- [UNH Extension — Using fertilizers and potting soil to grow plants](https://extension.unh.edu/resource/using-fertilizers-potting-soil-grow-plants) — fiche ★★ (B) · WebFetch · pages : les-erreurs-du-debutant-en-sol-vivant, passer-du-terreau-au-sol-vivant
+  · Ce qu'on y prend : microbes lents à s'installer dans un mélange sans terre, environ 10 % de compost, le compost seul ne suffira probablement pas. Ni piment ni dose.
+- [University of Minnesota Extension — Living soil, healthy garden](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden) et [Growing peppers](https://extension.umn.edu/vegetables/growing-peppers) — fiches ★★ (B) · copies `tmp/sol-vivant/umn-living-soil.txt` et `umn-peppers.txt` relues · pages : les-erreurs-du-debutant-en-sol-vivant
+  · Ce qu'on y prend : tassement et travail du sol détruisent les micro-espaces ; trop d'azote donne des plants touffus et tardifs ; pas de fumier frais.
+- [Zakaria et coll. 2020 — Effect of root restriction on chilli grown in soilless culture](https://pmc.ncbi.nlm.nih.gov/articles/PMC7008264/) — étude ★★★ (A) · WebFetch (PMC) · page : sol-vivant-en-petit-pot-possible
+  · Ce qu'on y prend : 'Kulai', 2,4 L contre 9,6 L, poids de fruits −23 %, nombre −17 %. Limites des auteurs : deux volumes, deux diamètres, une saison, une variété, peu de plants.
+- [Mejia Guerra, Salas Sanjuán et López 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6261231/) — étude ★★★ (A) · WebFetch (PMC) · pages : sol-vivant-en-petit-pot-possible, passer-du-terreau-au-sol-vivant
+  · Relu : la taille des conteneurs n'est pas donnée, les apports organiques entre cycles ne sont pas précisés, les racines restent en place, nutrition par thé de lombricompost. Les pages disent ces limites.
+- [Ecothrive — Living Soil Pot Size Guide](https://ecothrive.co.uk/blogs/living-soil-academy/pots-and-beds-choosing-the-right-size) · [Couple of Plants — Living Soil richtig anwenden](https://www.couple-of-plants.de/post/living-soil-anleitung) · [BuildASoil — How To Water Living Soil](https://buildasoil.com/blogs/news/how-to-water-living-soil-over-water-vs-under-water) · [Cannabis Fabric Pots — Converting to No-Till by the Experts](https://www.cannabisfabricpots.com/blog/converting-to-no-till-by-the-experts/) — vendeurs et fabricants (D), WebFetch · pages : sol-vivant-en-petit-pot-possible, les-erreurs-du-debutant-en-sol-vivant, passer-du-terreau-au-sol-vivant
+  · Avis de cultivateurs de cannabis ou de vendeurs, non mesurés : petit pot qui sèche, volume 15-20 L ou plus, vers inutiles en petit pot, sur-arrosage, trop de produits, repos de 1 à 4 semaines. Chiffres de volume jamais repris comme règle.
+- [Charles Dowding — No Dig FAQs](https://charlesdowding.co.uk/blogs/no-dig-resources/faqs) — FAQ (E) · WebFetch · pages : les-erreurs-du-debutant-en-sol-vivant, passer-du-terreau-au-sol-vivant
+  · Ce qu'on y prend : compost livré chaud à 50-60 °C donne une mauvaise croissance, 2 à 3 mois pour le calmer, tassement et odeur de soufre. Essais personnels.
+- [Jardinier paresseux — Redonnez vie au terreau de vos bacs et contenants](https://jardinierparesseux.com/redonnez-vie-au-terreau-de-vos-bacs-et-contenants/) — article (C) · WebFetch · page : passer-du-terreau-au-sol-vivant
+  · Ce qu'on y prend : retirer 10 à 30 % du vieux terreau, une part de compost pour cinq de terreau, engrais organique lent, paillis. Pratique d'un jardinier, bacs de vivaces et de légumes.
+
+### Tentés sans succès
+
+- UC Marin Master Gardeners, What is healthy soil (https://ucanr.edu/sites/MarinMG/BASICS/SOIL_813/What_Is_Healthy_Soil/) : 403 par WebFetch et par Chrome ; non citée.
+- Jardinons Sol Vivant, Comment avoir un terreau vivant dans une jardinière (https://jardinonssolvivant.fr/comment-avoir-un-terreau-vivant-dans-une-jardiniere/) : 503 ; non citée.
+- Aucune fiche d'extension lue ne dit comment reconnaître à l'œil un bon terreau de pot ni un sol vivant de piment en pot.
