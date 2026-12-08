@@ -1,179 +1,370 @@
 {
   "id": "dft-et-radeau-flottant",
   "domain": "14-hydroponie",
-  "title": { "fr": "DFT et radeau flottant" },
+  "title": {
+    "fr": "DFT et radeau flottant"
+  },
   "level": 3,
   "scope": "universel",
   "status": "published",
-  "summary": { "fr": "Tu comprendras comment des plantes flottent sur un bassin profond de solution, et ce qu'on sait pour un piment." },
-  "brief": { "fr": "Flux profond (DFT) et radeau flottant : Virginia Cooperative Extension SPES-464 (radeau = DWC, bassin 4 à 12 pouces, radeaux en polystyrène 2 x 4 pieds, pompe en service continu, oxygénation, fuites difficiles à trouver, cultures de salades et herbes, piment « occasionnellement »), UF IFAS HS405 (radeau : cultures courtes à racines peu profondes, versions simples sur petites fermes), Oklahoma State (radeau flottant, pompe à air ; cultures longues ou fragiles aux maladies : plutôt support sans recirculation), e-GRO E706 (Pythium en bassins profonds, oxygène), Aji 2020 (15 piments annuum en DFT, 60 jours, chambre de culture, modèle non applicable tel quel). Aucune étude de rendement d'un piment fort en radeau. Sécurité électrique reprise de la page Sécurité électrique et eau. Sources : sources/guide/14-hydroponie/sources.md, section du 2026-12-08 (hydro4)." },
+  "summary": {
+    "fr": "Tu comprendras comment des plantes flottent sur un bassin profond de solution, et ce qu'on sait pour un piment."
+  },
+  "brief": {
+    "fr": "Flux profond (DFT) et radeau flottant : Virginia Cooperative Extension SPES-464 (radeau = DWC, bassin 4 à 12 pouces, radeaux en polystyrène 2 x 4 pieds, pompe en service continu, oxygénation, fuites difficiles à trouver, cultures de salades et herbes, piment « occasionnellement »), UF IFAS HS405 (radeau : cultures courtes à racines peu profondes, versions simples sur petites fermes), Oklahoma State (radeau flottant, pompe à air ; cultures longues ou fragiles aux maladies : plutôt support sans recirculation), e-GRO E706 (Pythium en bassins profonds, oxygène), Aji 2020 (15 piments annuum en DFT, 60 jours, chambre de culture, modèle non applicable tel quel). Aucune étude de rendement d'un piment fort en radeau. Sécurité électrique reprise de la page Sécurité électrique et eau. Sources : sources/guide/14-hydroponie/sources.md, section du 2026-12-08 (hydro4)."
+  },
   "body": [],
-  "related": ["les-systemes-hydroponiques", "dwc", "rdwc", "nft", "oxygenation-de-la-solution", "temperature-de-la-solution", "ph-en-hydroponie", "ec-en-hydroponie", "racines-brunes", "securite-electrique-et-eau", "pourquoi-choisir-l-hydroponie", "kratky"],
-  "tags": ["hydroponie", "DFT", "radeau flottant", "eau profonde"],
+  "related": [
+    "les-systemes-hydroponiques",
+    "dwc",
+    "rdwc",
+    "nft",
+    "oxygenation-de-la-solution",
+    "temperature-de-la-solution",
+    "ph-en-hydroponie",
+    "ec-en-hydroponie",
+    "racines-brunes",
+    "securite-electrique-et-eau",
+    "pourquoi-choisir-l-hydroponie",
+    "kratky"
+  ],
+  "tags": [
+    "hydroponie",
+    "DFT",
+    "radeau flottant",
+    "eau profonde"
+  ],
   "screens": [
     {
       "id": "le-principe",
       "icon": "drop",
-      "title": { "fr": "Des plantes sur un bassin" },
-      "text": { "fr": "Un radeau flotte sur un bassin profond de solution nutritive, l'eau avec l'engrais. Les plantes tiennent dans des trous du radeau, racines dans l'eau." },
+      "title": {
+        "fr": "Des plantes sur un bassin"
+      },
+      "text": {
+        "fr": "Un radeau est une plaque qui flotte sur un bassin profond de solution, l'eau avec l'engrais. DFT veut dire « flux profond » : les racines baignent dans cette eau."
+      },
       "block": {
         "kind": "stepFlow",
         "items": [
-          { "fr": "Le plant est posé dans un trou du radeau." },
-          { "fr": "Le radeau flotte sur le bassin de solution." },
-          { "fr": "Les racines pendent dans l'eau, sans arrêt." },
-          { "fr": "Une pompe brasse l'eau et lui apporte de l'air." }
+          {
+            "fr": "Le plant est posé dans un trou du radeau."
+          },
+          {
+            "fr": "Le radeau flotte sur le bassin de solution."
+          },
+          {
+            "fr": "Les racines pendent dans l'eau, sans arrêt."
+          },
+          {
+            "fr": "Une pompe brasse l'eau et lui apporte de l'air."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Virginia Cooperative Extension (SPES-464, B) : le système « eau profonde » est aussi appelé système flottant ou à radeaux. Il comprend un bassin de production, des radeaux ou supports de plantes, une pompe qui distribue la solution et une oxygénation. Oklahoma State (HLA-6442, B) : le radeau, en polystyrène, flotte directement sur la solution, et une pompe à air y fait des bulles. Les sources lues rangent le radeau parmi les montages en eau profonde, comme le DWC : aucune ne définit le DFT (Deep Flow Technique) à part. Aji, Hatou et Morimoto (2020) emploient « DFT » pour des bacs de piments en eau, sans le définir davantage. La page garde donc un seul principe pour les deux noms : des racines qui baignent en continu dans un bassin profond. Voir DWC pour le seau simple et RDWC pour des seaux reliés." },
+        "text": {
+          "fr": "Virginia Cooperative Extension (SPES-464, B) : le système « eau profonde » est aussi appelé système flottant ou à radeaux. Il comprend un bassin de production, des radeaux ou supports de plantes, une pompe qui distribue la solution et une oxygénation. Oklahoma State (HLA-6442, B) : le radeau, en polystyrène, flotte directement sur la solution, et une pompe à air y fait des bulles. Les sources lues rangent le radeau parmi les montages en eau profonde, comme le DWC : aucune ne définit le DFT (Deep Flow Technique) à part. Aji, Hatou et Morimoto (2020) emploient « DFT » pour des bacs de piments en eau, sans le définir davantage. Dans l'essai d'Aji, le DFT était un bac par lot de trois plants, alimenté par une pompe à intervalles réguliers, avec un générateur de bulles : ce n'est pas un radeau. La page garde donc un seul principe pour les deux noms : des racines qui baignent en continu dans un bassin profond. Voir DWC pour le seau simple et RDWC pour des seaux reliés."
+        },
         "sources": [
-          { "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: Deep Water Culture (DWC) Systems (SPES-464)", "url": "https://pubs.ext.vt.edu/SPES/spes-464/spes-464.html", "grade": "B" },
-          { "label": "Oklahoma State University Extension, Hydroponics (HLA-6442)", "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html", "grade": "B" },
-          { "label": "Aji, Hatou & Morimoto (2020), Modeling the dynamic response of plant growth to root zone temperature in hydroponic chili pepper, Agriculture 10:234", "url": "https://doi.org/10.3390/agriculture10060234", "grade": "B" }
+          {
+            "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: Deep Water Culture (DWC) Systems (SPES-464)",
+            "url": "https://pubs.ext.vt.edu/SPES/spes-464/spes-464.html",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Hydroponics (HLA-6442)",
+            "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Aji, Hatou & Morimoto (2020), Modeling the dynamic response of plant growth to root zone temperature in hydroponic chili pepper, Agriculture 10:234",
+            "url": "https://doi.org/10.3390/agriculture10060234",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "le-materiel",
       "icon": "container",
-      "title": { "fr": "Ce qu'il faut monter" },
-      "text": { "fr": "Il faut un bassin étanche, des radeaux, une pompe et de quoi aérer l'eau. Sur un grand bassin, la solution est plus stable : elle change moins vite." },
+      "title": {
+        "fr": "Ce qu'il faut monter"
+      },
+      "text": {
+        "fr": "Il faut un bassin étanche, des radeaux, une pompe et de quoi aérer l'eau. Un panneau isolant sous la bâche garde la température plus stable."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Bassin de 10 à 30 cm de profondeur environ, bâche en plastique" },
-          { "fr": "Radeaux en polystyrène, souvent de 60 sur 120 cm" },
-          { "fr": "Pompe faite pour tourner sans arrêt" },
-          { "fr": "Air : pompe à air et diffuseur pour un petit bassin" }
+          {
+            "fr": "Bassin de 10 à 30 cm de profondeur environ, bâche en plastique"
+          },
+          {
+            "fr": "Radeaux en polystyrène, une mousse blanche, souvent de 60 sur 120 cm"
+          },
+          {
+            "fr": "Pompe faite pour tourner sans arrêt"
+          },
+          {
+            "fr": "Air : pompe à air et diffuseur pour un petit bassin"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Virginia Cooperative Extension (SPES-464, B) : profondeur du bassin de 4 à 12 pouces (environ 10 à 30 cm) selon le volume voulu ; cadre en bois, bâche en polyéthylène, panneau isolant sous la bâche pour la protéger et amortir les écarts de température de la solution ; radeaux du commerce en résines de polystyrène scellées à chaud, de 2 sur 4 pieds (environ 60 sur 120 cm) ; pompe immergée ou de piscine, « prévue pour un service continu et dimensionnée pour bien circuler » ; oxygène par un venturi sur la sortie de la pompe, ou, pour un petit système, une pompe à air avec tuyau et diffuseur. La fiche ne donne aucun volume par plante ni cible d'oxygène. Que la solution d'un grand volume change moins vite est un raisonnement de la page, appuyé seulement sur l'isolant et la taille du bassin : aucune source lue ne le mesure." },
+        "text": {
+          "fr": "Virginia Cooperative Extension (SPES-464, B) : profondeur du bassin de 4 à 12 pouces (environ 10 à 30 cm) selon le volume voulu ; cadre en bois, bâche en polyéthylène, panneau isolant sous la bâche pour la protéger et amortir les écarts de température de la solution ; radeaux du commerce en résines de polystyrène scellées à chaud, de 2 sur 4 pieds (environ 60 sur 120 cm) ; pompe immergée ou de piscine, « prévue pour un service continu et dimensionnée pour bien circuler » ; oxygène par un venturi sur la sortie de la pompe, ou, pour un petit système, une pompe à air avec tuyau et diffuseur. La fiche ne donne aucun volume par plante ni cible d'oxygène. Seul l'isolant est dit amortir les écarts de température : aucune source lue ne mesure l'effet de la taille du bassin."
+        },
         "sources": [
-          { "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: Deep Water Culture (DWC) Systems (SPES-464)", "url": "https://pubs.ext.vt.edu/SPES/spes-464/spes-464.html", "grade": "B" }
+          {
+            "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: Deep Water Culture (DWC) Systems (SPES-464)",
+            "url": "https://pubs.ext.vt.edu/SPES/spes-464/spes-464.html",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "eau-et-courant",
       "icon": "shield",
-      "title": { "fr": "Pompe, bassin et courant" },
-      "text": { "fr": "La pompe et ses câbles sont tout près d'une grande masse d'eau. Un adulte branche et règle le matériel, sur une prise protégée : un différentiel coupe le courant en cas de fuite." },
+      "title": {
+        "fr": "Pompe, bassin et courant"
+      },
+      "text": {
+        "fr": "La pompe et ses câbles sont tout près d'une grande masse d'eau. Un adulte branche et règle le matériel, sur une prise protégée : un différentiel coupe le courant en cas de fuite."
+      },
       "block": {
         "kind": "doDont",
         "do": [
-          { "fr": "Demande à un adulte de débrancher avant de mettre les mains dans le bassin." },
-          { "fr": "Un adulte garde les câbles au-dessus de l'eau, loin des fuites possibles." },
-          { "fr": "Fais brancher tout sur une prise protégée par un différentiel, qui coupe le courant s'il passe là où il ne doit pas." },
-          { "fr": "Si l'eau coule près d'une prise, n'y touche pas : appelle un adulte, qui coupe le courant." }
+          {
+            "fr": "Demande à un adulte de débrancher avant de mettre les mains dans le bassin."
+          },
+          {
+            "fr": "Un adulte garde les câbles au-dessus de l'eau, loin des fuites possibles."
+          },
+          {
+            "fr": "Fais brancher tout sur une prise protégée par un différentiel, qui coupe le courant s'il passe là où il ne doit pas."
+          },
+          {
+            "fr": "Si l'eau coule près d'une prise, n'y touche pas : appelle un adulte, qui coupe le courant."
+          }
         ],
         "dont": [
-          { "fr": "Ne touche jamais une pompe branchée avec les mains mouillées." }
+          {
+            "fr": "Ne touche jamais une pompe branchée avec les mains mouillées."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Cet écran reprend la page Sécurité électrique et eau : Ohio State Extension (B) pour la protection par un différentiel, Electrical Safety First (C) pour l'eau et les prises dans un jardin. Aucune source lue ne traite du radeau flottant en particulier. Garder les câbles au-dessus de l'eau et loin des fuites est une prudence de la page : un bassin à bâche peut fuir (Virginia Cooperative Extension signale des petites fuites difficiles à trouver), mais aucune source lue ne relie fuite et câble. Que, si l'eau coule près d'une prise, il faille n'y pas toucher et appeler un adulte est aussi une prudence de la page, sans source lue. Le détail du test du différentiel et de la notice de la pompe est dans la page Sécurité électrique et eau." },
+        "text": {
+          "fr": "Cet écran reprend la page Sécurité électrique et eau : Ohio State Extension (B) pour la protection par un différentiel, Electrical Safety First (C) pour l'eau et les prises dans un jardin. Aucune source lue ne traite du radeau flottant en particulier. Garder les câbles au-dessus de l'eau et loin des fuites est une prudence de la page : un bassin à bâche peut fuir (Virginia Cooperative Extension signale des petites fuites difficiles à trouver), mais aucune source lue ne relie fuite et câble. Que, si l'eau coule près d'une prise, il faille n'y pas toucher et appeler un adulte est aussi une prudence de la page, sans source lue. Le détail du test du différentiel et de la notice de la pompe est dans la page Sécurité électrique et eau. Ces sources parlent de dehors et de jardin : les appliquer à un bassin d'intérieur est une prudence de la page."
+        },
         "sources": [
-          { "label": "Ohio State University Extension, Grounding and GFCI protection (AEX-790.21, 2015)", "url": "https://ohioline.osu.edu/factsheet/aex-79021", "grade": "B" },
-          { "label": "Electrical Safety First, Staying safe in the garden", "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety", "grade": "C" },
-          { "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: Deep Water Culture (DWC) Systems (SPES-464)", "url": "https://pubs.ext.vt.edu/SPES/spes-464/spes-464.html", "grade": "B" }
+          {
+            "label": "Ohio State University Extension, Grounding and GFCI protection (AEX-790.21, 2015)",
+            "url": "https://ohioline.osu.edu/factsheet/aex-79021",
+            "grade": "B"
+          },
+          {
+            "label": "Electrical Safety First, Staying safe in the garden",
+            "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety",
+            "grade": "C"
+          },
+          {
+            "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: Deep Water Culture (DWC) Systems (SPES-464)",
+            "url": "https://pubs.ext.vt.edu/SPES/spes-464/spes-464.html",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "les-pannes",
       "icon": "hourglass",
-      "title": { "fr": "Ce qui peut mal tourner" },
-      "text": { "fr": "Une pompe en panne coupe l'air des racines, qui sont toujours dans l'eau. Une petite fuite dans la bâche est difficile à trouver, et un radeau chargé devient lourd." },
+      "title": {
+        "fr": "Ce qui peut mal tourner"
+      },
+      "text": {
+        "fr": "Une pompe en panne coupe l'air des racines, qui sont toujours dans l'eau. Une petite fuite dans la bâche est difficile à trouver, et un radeau chargé devient lourd."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Air coupé : les racines manquent d'oxygène" },
-          { "fr": "Fuite : difficile à trouver quand le bassin est plein" },
-          { "fr": "Radeau lourd et parois sous pression : à renforcer" },
-          { "fr": "Une durée de panne sans danger pour un piment n'est pas connue" }
+          {
+            "fr": "Air coupé : les racines manquent d'oxygène"
+          },
+          {
+            "fr": "Fuite : difficile à trouver quand le bassin est plein"
+          },
+          {
+            "fr": "Radeau lourd et parois sous pression : à renforcer"
+          },
+          {
+            "fr": "Une durée de panne sans danger pour un piment n'est pas connue"
+          },
+          {
+            "fr": "Par prudence, garde une pompe à air de secours"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Virginia Cooperative Extension (SPES-464, B) : un trou fait dans la bâche pendant la construction peut donner de petites fuites, « difficiles à trouver en production » ; les grands radeaux portant des plantes adultes deviennent lourds et difficiles à manier ; la pression de l'eau pousse les côtés vers l'extérieur et demande des renforts. UF IFAS (HS405, B) : les versions sophistiquées du radeau peuvent coûter cher à construire et à faire fonctionner. Pour l'air coupé, voir Oxygénation de la solution (Oklahoma State et UF IFAS, B : la pompe à air doit tourner sans arrêt en eau profonde). Aucune source lue ne chiffre une durée de panne tolérée. Le conseil de garder un secours est une prudence de la page, alignée sur RDWC et sur Oxygénation de la solution." },
+        "text": {
+          "fr": "Virginia Cooperative Extension (SPES-464, B) : un trou fait dans la bâche pendant la construction peut donner de petites fuites, « difficiles à trouver en production » ; les grands radeaux portant des plantes adultes deviennent lourds et difficiles à manier ; la pression de l'eau pousse les côtés vers l'extérieur et demande des renforts. UF IFAS (HS405, B) : les versions sophistiquées du radeau peuvent coûter cher à construire et à faire fonctionner. Pour l'air coupé, voir Oxygénation de la solution (UF IFAS, B : les pompes à air doivent tourner en continu en DWC ; Oklahoma State décrit la pompe à air du radeau sans parler de marche continue). Aucune source lue ne chiffre une durée de panne tolérée. Le conseil de garder un secours est une prudence de la page, alignée sur RDWC et sur Oxygénation de la solution."
+        },
         "sources": [
-          { "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: Deep Water Culture (DWC) Systems (SPES-464)", "url": "https://pubs.ext.vt.edu/SPES/spes-464/spes-464.html", "grade": "B" },
-          { "label": "University of Florida IFAS Extension, Hydroponic Vegetable Production in Florida (HS405, Tyson, Hochmuth & Cantliffe)", "url": "https://ask.ifas.ufl.edu/publication/HS405", "grade": "B" }
+          {
+            "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: Deep Water Culture (DWC) Systems (SPES-464)",
+            "url": "https://pubs.ext.vt.edu/SPES/spes-464/spes-464.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Florida IFAS Extension, Hydroponic Vegetable Production in Florida (HS405, Tyson, Hochmuth & Cantliffe)",
+            "url": "https://ask.ifas.ufl.edu/publication/HS405",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "la-maladie",
       "icon": "magnifier",
-      "title": { "fr": "Une maladie qui se propage" },
-      "text": { "fr": "Dans un bassin commun, un microbe des racines peut gagner toutes les plantes. Un manque d'oxygène ou une EC trop haute abîme les bouts de racines, plus faciles à infecter." },
+      "title": {
+        "fr": "Une maladie qui se propage"
+      },
+      "text": {
+        "fr": "Dans un bassin commun, un microbe des racines peut gagner toutes les plantes. Trop d'engrais dans l'eau (EC haute) ou un manque d'oxygène abîme les bouts de racines, plus faciles à infecter."
+      },
       "details": {
-        "text": { "fr": "e-GRO Edible Alert E706 (Williams-Woodward, 2022, université de Géorgie, sur des bassins de laitue en eau profonde, B) : le Pythium, un « moisi d'eau », infecte surtout les bouts de racines abîmés par un oxygène bas ou une EC haute ; il libère des spores nageuses qui peuvent se répandre vite dans tout le système. Un oxygène élevé réduit la survie des spores. Le texte note aussi que des bassins âgés peuvent garder des racines saines tant qu'aucun agent n'y entre. La source parle de laitue, pas de piment, et ne donne ici aucun produit ni aucune dose. Pour reconnaître des racines malades, voir Racines brunes : brunes et molles est un signe, jamais une preuve." },
+        "text": {
+          "fr": "e-GRO Edible Alert E706 (Williams-Woodward, 2022, université de Géorgie, sur des bassins de laitue en eau profonde, B) : le Pythium, un « moisi d'eau », infecte surtout les bouts de racines abîmés par un oxygène bas ou une EC haute ; il libère des spores nageuses qui peuvent se répandre vite dans tout le système. Un oxygène élevé réduit la survie des spores. Le texte note aussi que des bassins âgés peuvent garder des racines saines tant qu'aucun agent n'y entre. La source parle de laitue, pas de piment, et ne donne ici aucun produit ni aucune dose. Pour reconnaître des racines malades, voir Racines brunes : brunes et molles est un signe, jamais une preuve."
+        },
         "sources": [
-          { "label": "e-GRO Edible Alert, Root disease management in hydroponic systems (Williams-Woodward, 2022, E706)", "url": "https://greenhousehort.mgcafe.uky.edu/sites/greenhousehort.ca.uky.edu/files/E706.pdf", "grade": "B" }
+          {
+            "label": "e-GRO Edible Alert, Root disease management in hydroponic systems (Williams-Woodward, 2022, E706)",
+            "url": "https://greenhousehort.mgcafe.uky.edu/sites/greenhousehort.ca.uky.edu/files/E706.pdf",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "les-salades",
       "icon": "leaf",
-      "title": { "fr": "Les salades s'y plaisent" },
-      "text": { "fr": "Le radeau sert surtout aux salades et aux herbes, qui poussent vite et ont des racines peu profondes. Les fruitières y sont rares." },
+      "title": {
+        "fr": "Les salades s'y plaisent"
+      },
+      "text": {
+        "fr": "Le radeau sert surtout aux salades et aux herbes, qui poussent vite et ont des racines peu profondes. Les fruitières y sont rares."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Salades, basilic, cresson : cultures courtes, racines peu profondes" },
-          { "fr": "Fraise, piment, tomate, concombre : « parfois » seulement" }
+          {
+            "fr": "Salades, basilic, cresson : cultures courtes, racines peu profondes"
+          },
+          {
+            "fr": "Fraise, piment, tomate, concombre : « parfois » seulement"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Virginia Cooperative Extension (SPES-464, B) : le système sert surtout aux salades et aux herbes ; « occasionnellement, des fruitières comme fraises, piments, tomates et concombres » y sont cultivées, sans autre détail. UF IFAS (HS405, B) : le radeau convient aux cultures de courte saison à racines peu profondes comme la laitue, le basilic et le cresson, qui aiment un milieu très humide autour des racines. Virginia Cooperative Extension (SPES-466, B) : épinard et persil ont donné leurs plus hauts rendements en radeau et en film d'eau, tomate et poivron en sac de support." },
+        "text": {
+          "fr": "Virginia Cooperative Extension (SPES-464, B) : le système sert surtout aux salades et aux herbes ; « occasionnellement, des fruitières comme fraises, piments, tomates et concombres » y sont cultivées, sans autre détail. UF IFAS (HS405, B) : le radeau convient aux cultures de courte saison à racines peu profondes comme la laitue, le basilic et le cresson, qui aiment un milieu très humide autour des racines. Virginia Cooperative Extension (SPES-466, B) : épinard et persil ont donné leurs plus hauts rendements en radeau et en film d'eau, tomate et poivron en sac de support."
+        },
         "sources": [
-          { "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: Deep Water Culture (DWC) Systems (SPES-464)", "url": "https://pubs.ext.vt.edu/SPES/spes-464/spes-464.html", "grade": "B" },
-          { "label": "University of Florida IFAS Extension, Hydroponic Vegetable Production in Florida (HS405, Tyson, Hochmuth & Cantliffe)", "url": "https://ask.ifas.ufl.edu/publication/HS405", "grade": "B" },
-          { "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: System and Crop Comparisons (SPES-466)", "url": "https://www.pubs.ext.vt.edu/SPES/spes-466/spes-466.html", "grade": "B" }
+          {
+            "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: Deep Water Culture (DWC) Systems (SPES-464)",
+            "url": "https://pubs.ext.vt.edu/SPES/spes-464/spes-464.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Florida IFAS Extension, Hydroponic Vegetable Production in Florida (HS405, Tyson, Hochmuth & Cantliffe)",
+            "url": "https://ask.ifas.ufl.edu/publication/HS405",
+            "grade": "B"
+          },
+          {
+            "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: System and Crop Comparisons (SPES-466)",
+            "url": "https://www.pubs.ext.vt.edu/SPES/spes-466/spes-466.html",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "pour-un-piment",
       "icon": "chili",
-      "title": { "fr": "Et pour un piment ?" },
-      "text": { "fr": "Un petit essai a élevé de jeunes piments en bac profond, mais pas jusqu'aux fruits. Pour un piment fort chargé de fruits, on ne sait pas." },
+      "title": {
+        "fr": "Et pour un piment ?"
+      },
+      "text": {
+        "fr": "Un petit essai a élevé de jeunes piments en bac profond, mais pas jusqu'aux fruits. Pour un piment fort chargé de fruits, on ne sait pas."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "15 piments annuum, 60 jours, en chambre de culture" },
-          { "fr": "Le meilleur ressort entre 24 et 26 °C d'eau, selon un modèle" },
-          { "fr": "Aucun essai de récolte d'un piment fort en radeau" },
-          { "fr": "Pour une culture longue, on choisit souvent un support sans recirculation" }
+          {
+            "fr": "15 piments annuum, 60 jours, en chambre de culture"
+          },
+          {
+            "fr": "Le meilleur ressort entre 24 et 26 °C d'eau, selon un modèle"
+          },
+          {
+            "fr": "Aucun essai de récolte d'un piment fort en radeau"
+          },
+          {
+            "fr": "Pour une culture longue, on choisit souvent un support sans recirculation"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Aji, Hatou et Morimoto (2020, Agriculture, B) : 15 piments annuum « Takanotsume Togarashi », trois plants par bac indépendant en flux profond (DFT), en chambre de culture, observés 60 jours à partir de 35 jours après le semis, donc des plants jeunes. L'oxygène était entretenu par un générateur de bulles. La croissance, estimée par un modèle que les auteurs disent non applicable tel quel, était la plus forte entre 24 et 26 °C d'eau. Aucun fruit, aucun rendement. Oklahoma State (HLA-6442, B) : pour les cultures longues ou très exposées aux maladies des racines, le choix courant est un support sans recirculation. Virginia Cooperative Extension (SPES-466, B) : poivron « Eros » et tomate ont mieux donné en sac de support qu'en film d'eau, sans radeau dans cet essai fruitier. Aucune source lue ne mesure un piment fort adulte en radeau." },
+        "text": {
+          "fr": "Aji, Hatou et Morimoto (2020, Agriculture, B) : 15 piments annuum « Takanotsume Togarashi », trois plants par bac indépendant en flux profond (DFT), en chambre de culture, observés 60 jours à partir de 35 jours après le semis, donc des plants jeunes. L'oxygène était entretenu par un générateur de bulles. La croissance, estimée par un modèle que les auteurs disent non applicable tel quel, était la plus forte entre 24 et 26 °C d'eau. Aucun fruit, aucun rendement. Oklahoma State (HLA-6442, B) : pour les cultures longues ou très exposées aux maladies des racines, le choix courant est un support sans recirculation. Virginia Cooperative Extension (SPES-466, B) : poivron « Eros » et tomate ont mieux donné en sac de support qu'en film d'eau, sans radeau dans cet essai fruitier. Aucune source lue ne mesure un piment fort adulte en radeau."
+        },
         "sources": [
-          { "label": "Aji, Hatou & Morimoto (2020), Modeling the dynamic response of plant growth to root zone temperature in hydroponic chili pepper, Agriculture 10:234", "url": "https://doi.org/10.3390/agriculture10060234", "grade": "B" },
-          { "label": "Oklahoma State University Extension, Hydroponics (HLA-6442)", "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html", "grade": "B" },
-          { "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: System and Crop Comparisons (SPES-466)", "url": "https://www.pubs.ext.vt.edu/SPES/spes-466/spes-466.html", "grade": "B" }
+          {
+            "label": "Aji, Hatou & Morimoto (2020), Modeling the dynamic response of plant growth to root zone temperature in hydroponic chili pepper, Agriculture 10:234",
+            "url": "https://doi.org/10.3390/agriculture10060234",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Hydroponics (HLA-6442)",
+            "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: System and Crop Comparisons (SPES-466)",
+            "url": "https://www.pubs.ext.vt.edu/SPES/spes-466/spes-466.html",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "pour-qui",
       "icon": "person",
-      "title": { "fr": "Pour qui ?" },
-      "text": { "fr": "C'est pour qui veut cultiver beaucoup de salades ou d'herbes et surveille air et eau tous les jours. Pour un seul piment, un seau ou un pot suffit." },
+      "title": {
+        "fr": "Pour qui ?"
+      },
+      "text": {
+        "fr": "C'est pour qui veut cultiver beaucoup de salades ou d'herbes et surveille air et eau tous les jours. Pour un seul piment, un seau (DWC) ou un pot est plus simple."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Pour : beaucoup de salades ou d'herbes, avec un matériel surveillé" },
-          { "fr": "Pas pour : un premier montage" },
-          { "fr": "Pas pour : un seul plant de piment" }
+          {
+            "fr": "Pour : beaucoup de salades ou d'herbes, avec un matériel surveillé"
+          },
+          {
+            "fr": "Pas pour : un premier montage de grande taille"
+          },
+          {
+            "fr": "Pas pour : un seul plant de piment"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Avis de la page, déduit des limites relevées (pompe et air sans arrêt, fuites, maladie qui se propage, aucun essai de récolte sur piment fort) et non d'une étude : aucune source ne dit pour qui un radeau convient. Pour un seul plant, le DWC en seau est le même principe en plus petit. Pour un montage sans pompe, voir Kratky. Pour commencer, voir Cultiver en hydroponie." },
+        "text": {
+          "fr": "Avis de la page, déduit des limites relevées (pompe et air sans arrêt, fuites, maladie qui se propage, aucun essai de récolte sur piment fort) et non d'une étude : aucune source ne dit pour qui un radeau convient. Pour un seul plant, le DWC en seau est le même principe en plus petit. Pour un montage sans pompe, voir Kratky. Pour commencer, voir Cultiver en hydroponie. Les fiches d'UF IFAS et d'Oklahoma State jugent le radeau facile à monter : l'avis de la page porte sur la surveillance de la pompe, du bassin et des fuites, non sur le montage lui-même."
+        },
         "sources": []
       }
     }

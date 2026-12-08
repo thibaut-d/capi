@@ -1,152 +1,305 @@
 {
   "id": "cultiver-en-hydroponie",
   "domain": "14-hydroponie",
-  "title": { "fr": "Cultiver en hydroponie" },
+  "title": {
+    "fr": "Cultiver en hydroponie"
+  },
   "level": 1,
   "scope": "universel",
   "status": "published",
-  "summary": { "fr": "Tu sauras ce qu'est l'hydroponie, ce qu'elle demande, et par quelle page du chapitre commencer." },
-  "brief": { "fr": "Page d'entrée du chapitre Hydroponie : définition (Oklahoma State HLA-6442 : culture dans une solution nutritive, avec ou sans support ; même absorption que dans la terre ; pas de preuve qu'un légume hydroponique soit plus nourrissant ; il faut une bonne raison de ne pas choisir la terre), ce que ça demande (savoir-faire, coût, électricité : OSU et UMass), repères à tenir (pH, EC, air, température : pages du chapitre), sécurité visible (eau et électricité, engrais et pH = adulte seul), par où commencer (avis de la page : systèmes simples d'abord), renvois vers les pages du chapitre. Piment : aucun essai de récolte d'un piment fort en hydroponie lu. Sources : sources/guide/14-hydroponie/sources.md, section du 2026-12-08 (hydro4)." },
+  "summary": {
+    "fr": "Tu sauras ce qu'est l'hydroponie, ce qu'elle demande, et par quelle page du chapitre commencer."
+  },
+  "brief": {
+    "fr": "Page d'entrée du chapitre Hydroponie : définition (Oklahoma State HLA-6442 : culture dans une solution nutritive, avec ou sans support ; même absorption que dans la terre ; pas de preuve qu'un légume hydroponique soit plus nourrissant ; il faut une bonne raison de ne pas choisir la terre), ce que ça demande (savoir-faire, coût, électricité : OSU et UMass), repères à tenir (pH, EC, air, température : pages du chapitre), sécurité visible (eau et électricité, engrais et pH = adulte seul), par où commencer (avis de la page : systèmes simples d'abord), renvois vers les pages du chapitre. Piment : aucun essai de récolte d'un piment fort en hydroponie lu. Sources : sources/guide/14-hydroponie/sources.md, section du 2026-12-08 (hydro4)."
+  },
   "body": [],
-  "related": ["pourquoi-choisir-l-hydroponie", "les-systemes-hydroponiques", "solution-nutritive", "kratky", "mini-hydroponie-de-comptoir", "hydroponie-dans-une-bouteille-recyclee", "dwc", "rdwc", "nft", "dft-et-radeau-flottant", "ebb-and-flow", "aeroponie", "tour-hydroponique", "dutch-bucket-seau-hollandais", "drain-to-waste", "cultiver-dans-des-billes-d-argile", "ph-en-hydroponie", "ec-en-hydroponie", "temperature-de-la-solution", "oxygenation-de-la-solution", "securite-electrique-et-eau", "produits-de-culture-et-securite"],
-  "tags": ["hydroponie", "sans terre", "débuter"],
+  "related": [
+    "pourquoi-choisir-l-hydroponie",
+    "les-systemes-hydroponiques",
+    "solution-nutritive",
+    "kratky",
+    "mini-hydroponie-de-comptoir",
+    "hydroponie-dans-une-bouteille-recyclee",
+    "dwc",
+    "rdwc",
+    "nft",
+    "dft-et-radeau-flottant",
+    "ebb-and-flow",
+    "aeroponie",
+    "tour-hydroponique",
+    "dutch-bucket-seau-hollandais",
+    "drain-to-waste",
+    "cultiver-dans-des-billes-d-argile",
+    "ph-en-hydroponie",
+    "ec-en-hydroponie",
+    "temperature-de-la-solution",
+    "oxygenation-de-la-solution",
+    "securite-electrique-et-eau",
+    "produits-de-culture-et-securite"
+  ],
+  "tags": [
+    "hydroponie",
+    "sans terre",
+    "débuter"
+  ],
   "screens": [
     {
       "id": "c-est-quoi",
       "icon": "drop",
-      "title": { "fr": "Cultiver sans terre" },
-      "text": { "fr": "En hydroponie, la plante boit son engrais dans l'eau, au lieu de le chercher dans la terre. Les racines baignent dans la solution ou tiennent dans un support sans terre." },
+      "title": {
+        "fr": "Cultiver sans terre"
+      },
+      "text": {
+        "fr": "En hydroponie, la plante boit son engrais dans l'eau, au lieu de le chercher dans la terre. Les racines baignent dans la solution, l'eau avec l'engrais, ou tiennent dans un support sans terre."
+      },
       "details": {
-        "text": { "fr": "Oklahoma State (HLA-6442, B) : l'hydroponie est la culture de plantes dans une solution nutritive liquide, avec ou sans support artificiel ; les supports courants sont l'argile expansée, la fibre de coco, la perlite, la vermiculite, les éclats de brique, les billes de polystyrène et la fibre de bois. Le mot vient du grec : « hydro », l'eau, et « ponos », le travail. La solution nutritive est de l'eau où l'on a dissous des engrais : voir Solution nutritive. Un « support » est la matière sans terre qui tient les racines : voir Les systèmes hydroponiques et Cultiver dans des billes d'argile." },
+        "text": {
+          "fr": "Oklahoma State (HLA-6442, B) : l'hydroponie est la culture de plantes dans une solution nutritive liquide, avec ou sans support artificiel ; les supports courants sont l'argile expansée, la fibre de coco, la perlite, la vermiculite, les éclats de brique, les billes de polystyrène et la fibre de bois. Le mot vient du grec : « hydro », l'eau, et « ponos », le travail. La solution nutritive est de l'eau où l'on a dissous des engrais : voir Solution nutritive. Un « support » est la matière sans terre qui tient les racines : voir Les systèmes hydroponiques et Cultiver dans des billes d'argile."
+        },
         "sources": [
-          { "label": "Oklahoma State University Extension, Hydroponics (HLA-6442)", "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html", "grade": "B" }
+          {
+            "label": "Oklahoma State University Extension, Hydroponics (HLA-6442)",
+            "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "meme-plante",
       "icon": "plant",
-      "title": { "fr": "La plante reste la même" },
-      "text": { "fr": "Un piment reste un piment. Il prend les mêmes éléments, mais dans l'eau, et c'est toi qui les doses." },
+      "title": {
+        "fr": "La plante reste la même"
+      },
+      "text": {
+        "fr": "Un piment reste un piment. Il prend les mêmes éléments, mais dans l'eau, et c'est toi qui les doses."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Même absorption des nutriments, dans l'eau ou dans la terre" },
-          { "fr": "Aucune preuve qu'un fruit hydroponique soit plus nourrissant" }
+          {
+            "fr": "Même absorption des nutriments, dans l'eau ou dans la terre"
+          },
+          {
+            "fr": "Pas de preuve solide qu'un fruit hydroponique soit plus nourrissant"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Oklahoma State (HLA-6442, B) : il n'y a pas de différence physiologique entre une plante cultivée en hydroponie et une plante cultivée en terre, et les processus d'absorption des minéraux sont les mêmes. Il n'existe pas de preuve concluante que les produits hydroponiques soient plus nourrissants ou plus sains, même si de petites études disent que c'est possible. La fiche note aussi que la qualité d'un produit hydroponique reste plus constante, car les plantes sont souvent moins stressées. Aucune de ces phrases ne porte sur un piment en particulier." },
+        "text": {
+          "fr": "Oklahoma State (HLA-6442, B) : il n'y a pas de différence physiologique entre une plante cultivée en hydroponie et une plante cultivée en terre, et les processus d'absorption des minéraux sont les mêmes. Il n'existe pas de preuve concluante que les produits hydroponiques soient plus nourrissants ou plus sains, même si de petites études disent que c'est possible. La fiche note aussi que la qualité d'un produit hydroponique a plus de chances de rester constante, car les plantes sont souvent moins stressées. Aucune de ces phrases ne porte sur un piment en particulier."
+        },
         "sources": [
-          { "label": "Oklahoma State University Extension, Hydroponics (HLA-6442)", "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html", "grade": "B" }
+          {
+            "label": "Oklahoma State University Extension, Hydroponics (HLA-6442)",
+            "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "ce-que-ca-demande",
       "icon": "scales",
-      "title": { "fr": "Ce que ça demande" },
-      "text": { "fr": "C'est plus de savoir-faire, de matériel et d'argent qu'avec de la terre. Sans terre pour amortir, une erreur se voit vite." },
+      "title": {
+        "fr": "Ce que ça demande"
+      },
+      "text": {
+        "fr": "C'est plus de savoir-faire, de matériel et d'argent qu'avec de la terre. Sans terre pour amortir, une erreur se voit vite."
+      },
       "block": {
         "kind": "keyPoints",
         "items": [
-          { "fr": "Mesurer l'EC : elle dit si l'eau est riche en engrais" },
-          { "fr": "Mesurer le pH : il dit si l'eau est acide ou non" },
-          { "fr": "Garder l'eau fraîche et pleine d'air" },
-          { "fr": "Un budget de départ et de l'électricité si une pompe tourne" }
+          {
+            "fr": "Mesurer l'EC : elle dit si l'eau est riche en engrais"
+          },
+          {
+            "fr": "Mesurer le pH : il dit si l'eau est acide ou non"
+          },
+          {
+            "fr": "Garder l'eau fraîche et pleine d'air"
+          },
+          {
+            "fr": "Un budget de départ et de l'électricité si une pompe tourne"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Oklahoma State (HLA-6442, B) : les coûts de départ et de fonctionnement sont plus hauts qu'en terre, et il faut des compétences et des connaissances pour bien conduire un système. UMass Extension (B) : pompes et lampes font monter la facture d'électricité. Pour un amateur, la fiche d'Oklahoma State la dit « très technique et spécialisée », mais ajoute que les jardins hydroponiques de maison sont devenus si simples que des personnes sans « main verte » y réussissent. Ces deux phrases se tiennent : tout dépend du système choisi. Voir Pourquoi choisir l'hydroponie, pH en hydroponie, EC en hydroponie, Température de la solution et Oxygénation de la solution." },
+        "text": {
+          "fr": "Oklahoma State (HLA-6442, B) : les coûts de départ et de fonctionnement sont plus hauts qu'en terre, et il faut des compétences et des connaissances pour bien conduire un système. UMass Extension (B) : pompes et lampes font monter la facture d'électricité. Pour un amateur, la fiche d'Oklahoma State la dit « très technique et spécialisée », mais ajoute que les jardins hydroponiques de maison sont devenus si simples que des personnes sans « main verte » y réussissent. Ces deux phrases se tiennent : tout dépend du système choisi. Voir Pourquoi choisir l'hydroponie, pH en hydroponie, EC en hydroponie, Température de la solution et Oxygénation de la solution."
+        },
         "sources": [
-          { "label": "Oklahoma State University Extension, Hydroponics (HLA-6442)", "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html", "grade": "B" },
-          { "label": "UMass Extension, Hydroponic Systems (Bartok, 2009)", "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/hydroponic-systems", "grade": "B" }
+          {
+            "label": "Oklahoma State University Extension, Hydroponics (HLA-6442)",
+            "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Extension, Hydroponic Systems (Bartok, 2009)",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/hydroponic-systems",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "securite",
       "icon": "shield",
-      "title": { "fr": "Eau, courant et produits : sécurité" },
-      "text": { "fr": "Une pompe, des câbles et de l'eau vont ensemble avec prudence. Un adulte branche le matériel, et seul un adulte manipule engrais et produits de pH." },
+      "title": {
+        "fr": "Eau, courant et produits : sécurité"
+      },
+      "text": {
+        "fr": "Une pompe, des câbles et de l'eau vont ensemble avec prudence. Un adulte branche le matériel, et seul un adulte manipule engrais et produits de pH."
+      },
       "block": {
         "kind": "doDont",
         "do": [
-          { "fr": "Fais brancher tout sur une prise protégée par un différentiel, qui coupe le courant s'il passe là où il ne doit pas." },
-          { "fr": "Un adulte garde les câbles au-dessus de l'eau, et tu débranches avant de mettre les mains dans l'eau." },
-          { "fr": "Un adulte prépare l'engrais et règle le pH, avec des gants." }
+          {
+            "fr": "Fais brancher tout sur une prise protégée par un différentiel, qui coupe le courant s'il passe là où il ne doit pas."
+          },
+          {
+            "fr": "Un adulte garde les câbles au-dessus de l'eau, et tu lui demandes de débrancher avant de mettre les mains dans l'eau."
+          },
+          {
+            "fr": "Si l'eau coule près d'une prise, n'y touche pas : appelle un adulte, qui coupe le courant."
+          },
+          {
+            "fr": "Un adulte prépare l'engrais et règle le pH, avec des gants et des lunettes."
+          }
         ],
         "dont": [
-          { "fr": "Ne touche jamais un appareil branché avec les mains mouillées." },
-          { "fr": "Ne manipule pas toi-même un engrais ou un produit de pH." }
+          {
+            "fr": "Ne touche jamais un appareil branché avec les mains mouillées."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Les règles sur l'eau et le courant sont celles de la page Sécurité électrique et eau (Ohio State Extension, B, pour le différentiel, Electrical Safety First, C, pour l'eau et les prises au jardin). Celles sur les engrais et les produits de pH viennent des pages Produits de culture et sécurité et pH en hydroponie (acides et bases qui brûlent la peau et les yeux). Aucune source lue ne traite de l'hydroponie en général sur ces points. Garder les câbles au-dessus de l'eau est une prudence de la page." },
+        "text": {
+          "fr": "Les règles sur l'eau et le courant sont celles de la page Sécurité électrique et eau (Ohio State Extension, B, pour le différentiel, Electrical Safety First, C, pour l'eau et les prises au jardin). Celles sur les engrais et les produits de pH viennent des pages Produits de culture et sécurité et pH en hydroponie (acides et bases qui brûlent la peau et les yeux). Aucune source lue ne traite de l'hydroponie en général sur ces points. Garder les câbles au-dessus de l'eau et ne pas toucher une prise près d'une eau qui coule sont des prudences de la page, sans source lue. Les lunettes viennent de la page pH en hydroponie."
+        },
         "sources": [
-          { "label": "Ohio State University Extension, Grounding and GFCI protection (AEX-790.21, 2015)", "url": "https://ohioline.osu.edu/factsheet/aex-79021", "grade": "B" },
-          { "label": "Electrical Safety First, Staying safe in the garden", "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety", "grade": "C" }
+          {
+            "label": "Ohio State University Extension, Grounding and GFCI protection (AEX-790.21, 2015)",
+            "url": "https://ohioline.osu.edu/factsheet/aex-79021",
+            "grade": "B"
+          },
+          {
+            "label": "Electrical Safety First, Staying safe in the garden",
+            "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety",
+            "grade": "C"
+          }
         ]
       }
     },
     {
       "id": "par-ou-commencer",
       "icon": "rocket",
-      "title": { "fr": "Par où commencer ?" },
-      "text": { "fr": "Commence par un système simple, avec peu de pièces qui peuvent tomber en panne. Les pages ci-dessous montrent trois façons d'essayer, avec un adulte." },
+      "title": {
+        "fr": "Par où commencer ?"
+      },
+      "text": {
+        "fr": "Commence par un système simple, avec peu de pièces qui peuvent tomber en panne. Les pages ci-dessous montrent trois façons d'essayer, avec un adulte."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Kratky : une cuve fermée, sans pompe" },
-          { "fr": "Mini-hydroponie de comptoir : un petit appareil tout prêt" },
-          { "fr": "Bouteille recyclée : une mèche et deux étages, avec un adulte" }
+          {
+            "fr": "Kratky : une cuve fermée, sans pompe"
+          },
+          {
+            "fr": "Mini-hydroponie de comptoir : un petit appareil tout prêt"
+          },
+          {
+            "fr": "Bouteille recyclée : une mèche et deux étages, avec un adulte"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Avis de la page, déduit des limites relevées dans les pages du chapitre (pompe qui peut tomber en panne, air à garder sans arrêt, réglages du pH et de l'EC) et non d'une étude : aucune source lue ne classe les systèmes par facilité pour un débutant. Oklahoma State (HLA-6442, B) appelle le système à mèche le plus simple des systèmes passifs, et le radeau flottant le plus simple des systèmes actifs. Un système simple n'est pas un système pour un grand piment : voir Kratky, qui demande une cuve énorme pour une grande plante, et Mini-hydroponie de comptoir." },
+        "text": {
+          "fr": "Avis de la page, déduit des limites relevées dans les pages du chapitre (pompe qui peut tomber en panne, air à garder sans arrêt, réglages du pH et de l'EC) et non d'une étude : aucune source lue ne classe les systèmes par facilité pour un débutant. Oklahoma State (HLA-6442, B) appelle le système à mèche le plus simple des systèmes passifs, et le radeau flottant le plus simple des systèmes actifs. Un système simple n'est pas un système pour un grand piment : voir Kratky, qui demande une cuve énorme pour une grande plante, et Mini-hydroponie de comptoir. Le Kratky est une cuve fermée sans pompe, non un système à mèche, et la bouteille recyclée est à mèche."
+        },
         "sources": [
-          { "label": "Oklahoma State University Extension, Hydroponics (HLA-6442)", "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html", "grade": "B" }
+          {
+            "label": "Oklahoma State University Extension, Hydroponics (HLA-6442)",
+            "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "les-systemes",
       "icon": "container",
-      "title": { "fr": "Les systèmes du chapitre" },
-      "text": { "fr": "Chaque système a sa page. Lis d'abord « Les systèmes hydroponiques », qui les compare, puis celle du système qui t'intéresse." },
+      "title": {
+        "fr": "Les systèmes du chapitre"
+      },
+      "text": {
+        "fr": "Chaque système a sa page. Lis d'abord « Les systèmes hydroponiques », qui les compare, puis celle du système qui t'intéresse."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Sans pompe : Kratky, bouteille recyclée" },
-          { "fr": "Eau profonde : DWC, RDWC, DFT et radeau flottant" },
-          { "fr": "Eau qui coule : NFT, tour hydroponique, marée (ebb and flow)" },
-          { "fr": "Support : Dutch bucket, drain-to-waste, billes d'argile" },
-          { "fr": "Dans l'air : aéroponie" }
+          {
+            "fr": "Sans pompe : Kratky, bouteille recyclée"
+          },
+          {
+            "fr": "Eau profonde : DWC, RDWC, DFT et radeau flottant"
+          },
+          {
+            "fr": "Eau qui coule : NFT, tour hydroponique, marée (ebb and flow)"
+          },
+          {
+            "fr": "Support : Dutch bucket, drain-to-waste, billes d'argile"
+          },
+          {
+            "fr": "Dans l'air : aéroponie"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Ce rangement est celui de la page, à partir de ce que décrivent les pages du chapitre. Oklahoma State (HLA-6442, B) sépare les systèmes à liquide, sans support, des systèmes à support, et les systèmes ouverts des systèmes fermés : la page Drain-to-waste explique cette dernière différence. Les pages Les systèmes hydroponiques et Pourquoi choisir l'hydroponie donnent le détail de chaque famille et de leurs limites pour un piment." },
+        "text": {
+          "fr": "Ce rangement est celui de la page, à partir de ce que décrivent les pages du chapitre. Oklahoma State (HLA-6442, B) sépare les systèmes à liquide, sans support, des systèmes à support, et les systèmes ouverts des systèmes fermés : la page Drain-to-waste explique cette dernière différence. Les pages Les systèmes hydroponiques et Pourquoi choisir l'hydroponie donnent le détail de chaque famille et de leurs limites pour un piment."
+        },
         "sources": [
-          { "label": "Oklahoma State University Extension, Hydroponics (HLA-6442)", "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html", "grade": "B" }
+          {
+            "label": "Oklahoma State University Extension, Hydroponics (HLA-6442)",
+            "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "et-pour-un-piment",
       "icon": "chili",
-      "title": { "fr": "Et pour un piment ?" },
-      "text": { "fr": "Aucune étude lue ne mesure la récolte d'un piment fort sans terre à la maison. Pour une longue culture, on choisit souvent un support, pot ou sac, plutôt qu'un canal d'eau." },
+      "title": {
+        "fr": "Et pour un piment ?"
+      },
+      "text": {
+        "fr": "Pour un piment fort sans terre à la maison, on ne sait pas encore. Pour une longue culture, les producteurs choisissent souvent un support, pot ou sac, plutôt qu'un canal d'eau."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Piment fort sans terre : on ne sait pas" },
-          { "fr": "Il faut une bonne raison de préférer l'eau à la terre" }
+          {
+            "fr": "Piment fort sans terre : on ne sait pas"
+          },
+          {
+            "fr": "Les producteurs demandent une bonne raison de préférer l'eau à la terre"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Oklahoma State (HLA-6442, B) : pour les cultures longues ou très exposées aux maladies des racines, le choix courant est un support sans recirculation ; dans son passage sur les projets de producteurs, elle dit qu'il faut une bonne raison de choisir l'hydroponie plutôt que la terre, et de ne pas oublier la culture en sol. Les essais proches lus dans le chapitre portent sur un poivron doux ou de jeunes piments (voir RDWC, DFT et radeau flottant et Dutch bucket). Aucune étude lue ne compare un piment fort en eau et en terre : voir Pourquoi choisir l'hydroponie." },
+        "text": {
+          "fr": "Oklahoma State (HLA-6442, B) : pour les cultures longues ou très exposées aux maladies des racines, le choix courant est un support sans recirculation ; dans son passage sur les projets de producteurs, elle dit qu'il faut une bonne raison de choisir l'hydroponie plutôt que la terre, et de ne pas oublier la culture en sol. Les essais proches lus dans le chapitre portent sur un poivron doux ou de jeunes piments (voir RDWC, DFT et radeau flottant et Dutch bucket). Aucune étude lue ne compare un piment fort en eau et en terre : voir Pourquoi choisir l'hydroponie."
+        },
         "sources": [
-          { "label": "Oklahoma State University Extension, Hydroponics (HLA-6442)", "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html", "grade": "B" }
+          {
+            "label": "Oklahoma State University Extension, Hydroponics (HLA-6442)",
+            "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html",
+            "grade": "B"
+          }
         ]
       }
     }
