@@ -1,0 +1,281 @@
+{
+  "id": "lumiere-derriere-une-vitre",
+  "domain": "06-lumiere",
+  "title": {
+    "fr": "Lumière derrière une vitre"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que le verre et la distance retirent à la lumière qui arrive sur ton piment."
+  },
+  "brief": {
+    "fr": "Ce que la vitre et la distance retirent. Part de lumière visible qui passe : Penn State EGEE 102 (B, intervalle typique 0,20 à 0,80). Fabricants Pilkington et Cardinal (D) seulement dans les détails, jamais seuls pour un chiffre visible. Vitre sale : NC State (B). Moustiquaire : Maryland Grows (B). Distance : NC State (8 pieds) et niveaux de l'Illinois (B), plantes d'intérieur, pas du piment. Aucune mesure derrière une vitre pour un piment : dit. Cohérent avec « Cultiver derrière une baie vitrée », « Orientation d'une fenêtre », « Pas assez de lumière » et « Trop de lumière ». Picto, pas de photo. Aucun nom de mois, aucun point-virgule."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "la-vitre-retient",
+      "icon": "window",
+      "title": {
+        "fr": "Une vitre retient de la lumière"
+      },
+      "text": {
+        "fr": "Selon la vitre, 20 à 80 % de la lumière visible passe."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Ce pourcentage s'appelle la transmission lumineuse, VT en anglais."
+          },
+          {
+            "fr": "Aux États-Unis, l'étiquette d'une fenêtre certifiée l'affiche."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State (cours EGEE 102, B) : la VT, visible transmittance, mesure la part de lumière visible qui traverse une fenêtre, de 0 à 1, et se situe en général entre 0,20 et 0,80 pour la plupart des fenêtres. Une plus haute VT laisse entrer plus de lumière du jour. Elle figure sur l'étiquette de performance des fenêtres certifiées aux États-Unis (exemples de la page : 0,46, 0,58 et 0,59). Les fabricants donnent des chiffres du même ordre pour un double vitrage de 3 mm : Pilkington (grade D) 81 % de lumière visible pour un vitrage clair, 75 % avec une couche basse émissivité, 59 % avec une couche de contrôle solaire. Cardinal (grade D) donne la part de photons de la bande de la photosynthèse : 83 % pour un double vitrage clair, de 45 % à 81 % selon la couche, et dit que les couches les plus sombres laissent passer autant qu'un jour couvert très lumineux. Les deux fabricants disent que la taille de la fenêtre et la distance de la plante comptent. La VT est une part de lumière visible, pas du PPFD. La page ne tire aucun chiffre de piment de ces valeurs."
+        },
+        "sources": [
+          {
+            "label": "Penn State EGEE 102, Understanding window performance labels",
+            "url": "https://courses.ems.psu.edu/egee102/node/2434",
+            "grade": "B"
+          },
+          {
+            "label": "Pilkington North America, Technical bulletin ATS-148, Plant growth behind low-E glass (fabricant)",
+            "url": "https://www.pilkington.com/-/media/pilkington/site-content/usa/window-manufacturers/technical-bulletins/ats148growingplantsbehindlowe20130114nsgformat.pdf",
+            "grade": "D"
+          },
+          {
+            "label": "Cardinal Glass, Glass glossary, Plant growth (fabricant)",
+            "url": "https://cardinalcorp.com/?p=34367",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "salete-et-moustiquaire",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Vitre sale, moustiquaire"
+      },
+      "text": {
+        "fr": "Une vitre sale retient une part importante de la lumière. Une moustiquaire à l'extérieur en retient encore plus."
+      },
+      "details": {
+        "text": {
+          "fr": "NC State Extension (plantes d'intérieur) : les fenêtres accumulent la saleté avec le temps, ce qui bloque une part importante de la lumière entrante. Université du Maryland (billet d'extension) : les fenêtres bloquent une part étonnante de l'intensité du soleil par rapport au même endroit juste dehors, et une moustiquaire posée à l'extérieur la réduit encore. Aucune des deux ne donne de pourcentage, ni pour la saleté ni pour la moustiquaire, et aucune ne parle du piment."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension, Richmond County, Light considerations for indoor plants",
+            "url": "https://richmond.ces.ncsu.edu/news/light-considerations-for-indoor-plants/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Why light levels are important for indoor plant growth",
+            "url": "https://marylandgrows.umd.edu/2021/12/29/why-light-levels-are-important-for-indoor-plant-growth/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plus-loin-moins-de-lumiere",
+      "icon": "ruler",
+      "title": {
+        "fr": "Plus loin, bien moins de lumière"
+      },
+      "text": {
+        "fr": "La lumière baisse vite quand on s'éloigne de la vitre. À 2,4 mètres d'une fenêtre sud très lumineuse, certaines plantes n'en ont déjà plus assez."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pour des plantes d'intérieur, on classe la lumière d'une fenêtre en niveaux."
+          },
+          {
+            "fr": "Devant une fenêtre sud, c'est le niveau le plus fort."
+          },
+          {
+            "fr": "À 5 mètres environ de cette fenêtre, c'est le niveau le plus faible."
+          },
+          {
+            "fr": "Entre les deux, la lumière est vingt fois plus faible."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NC State Extension : l'intensité baisse rapidement quand on s'éloigne d'une fenêtre, et une fenêtre sud à lumière directe forte peut devenir un coin trop sombre pour certaines plantes à environ 2,4 mètres (8 pieds). Université de l'Illinois (guide des plantes d'intérieur) : lumière directe, 1 500 foot-candles, devant une fenêtre sud. Lumière faible, 75 foot-candles, à 15 à 20 pieds (4,5 à 6 mètres) d'une fenêtre sud. 1 500 divisé par 75 donne vingt, c'est le calcul de la page. Ces niveaux sont des catégories de guide pour les plantes d'intérieur, pas des mesures, et les chiffres de pieds et de foot-candles sont ceux du guide. La même page donne l'extérieur à 10 000 à 12 000 foot-candles. Aucune de ces fiches ne parle du piment, et une fenêtre plus petite, un soleil bas ou un obstacle déplacent ces distances."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension, Richmond County, Light considerations for indoor plants",
+            "url": "https://richmond.ces.ncsu.edu/news/light-considerations-for-indoor-plants/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Illinois Extension, Houseplants, Lighting (sans auteur ni date)",
+            "url": "https://extension.illinois.edu/houseplants/lighting",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-soleil-direct-passe",
+      "icon": "sun",
+      "title": {
+        "fr": "Le soleil direct passe aussi"
+      },
+      "text": {
+        "fr": "Le soleil qui touche les feuilles à travers la vitre est du soleil direct. Une vitre le réduit, mais il peut encore brûler."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Si des feuilles brûlent, recule le plant. Voir « Trop de lumière »."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "NC State Extension : la lumière directe est le soleil qui touche les feuilles avec seulement la vitre entre le soleil et la plante, et certaines plantes peuvent brûler si la lumière est trop intense. La fiche ne parle pas du piment et ne dit pas à partir de quelle intensité. « Recule le plant » reprend le geste de « Trop de lumière ». Voir aussi « Orientation d'une fenêtre »."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension, Richmond County, Light considerations for indoor plants",
+            "url": "https://richmond.ces.ncsu.edu/news/light-considerations-for-indoor-plants/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mesurer-ce-qui-arrive",
+      "icon": "search",
+      "title": {
+        "fr": "Mesurer ce qui arrive vraiment"
+      },
+      "text": {
+        "fr": "Seule une mesure dit la lumière qui arrive vraiment derrière ta vitre. Elle se prend à hauteur des feuilles."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le lux est la lumière vue par l'œil : « Lux ou PPFD ? »."
+          },
+          {
+            "fr": "Un téléphone donne un ordre de grandeur : « Mesurer le PPFD avec son téléphone »."
+          },
+          {
+            "fr": "Le soleil change au fil de la journée et des saisons."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Iowa State : mesurer au niveau du feuillage, avec un luxmètre ou une application, puis convertir. Virginia Tech : les cartes de lumière moyenne ne valent que pour des espaces dégagés, la lumière dans un logement peut être bien plus basse, et mesurer sur place donne toujours la meilleure information. La dernière ligne du bloc est une évidence de la page : la hauteur du soleil change avec les heures et les saisons, ce que les cartes mensuelles de Virginia Tech montrent aussi."
+        },
+        "sources": [
+          {
+            "label": "Iowa State University Extension, How to determine how much supplemental light to provide for indoor plants",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/how-determine-how-much-supplemental-light-provide-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Virginia Cooperative Extension, SPES-720",
+            "url": "https://pubs.ext.vt.edu/SPES/spes-720/spes-720.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pour-compenser",
+      "icon": "check",
+      "title": {
+        "fr": "Pour compenser"
+      },
+      "text": {
+        "fr": "Rapproche le plant de la vitre et garde la vitre propre. Si cela ne suffit pas, une lampe peut compléter."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Rapproche le plant de la vitre."
+          },
+          {
+            "fr": "Nettoie la vitre : une vitre sale retient de la lumière."
+          },
+          {
+            "fr": "Si la lumière manque encore, un adulte branche une lampe : voir « Cultiver sous LED »."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Par prudence, ne laisse pas le plant contre une vitre froide la nuit."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Rapprocher le plant et nettoyer la vitre sont des déductions de la page à partir de NC State (la lumière baisse vite avec la distance, la saleté bloque une part importante de la lumière), aucune source lue ne les teste pour un piment. Université du Maryland : la lumière artificielle peut compléter la lumière du jour. Le froid de la vitre la nuit est une prudence de la page, reprise de « Cultiver derrière une baie vitrée ». La lampe se branche avec un adulte : voir « Sécurité électrique et eau »."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension, Richmond County, Light considerations for indoor plants",
+            "url": "https://richmond.ces.ncsu.edu/news/light-considerations-for-indoor-plants/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Why light levels are important for indoor plant growth",
+            "url": "https://marylandgrows.umd.edu/2021/12/29/why-light-levels-are-important-for-indoor-plant-growth/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Ce qu'on ne sait pas"
+      },
+      "text": {
+        "fr": "On ne connaît pas de mesure de la lumière derrière une vitre pour un piment. Les cas de piments qui fruitent à une fenêtre n'ont aucune mesure de lumière."
+      },
+      "details": {
+        "text": {
+          "fr": "Les fiches lues parlent de plantes d'intérieur en général, aux États-Unis, et les fabricants de verre donnent des valeurs de laboratoire pour le verre seul, pas pour une fenêtre de maison avec son cadre, sa saleté et ses obstacles. Les récits de cultivateurs relus pour « Produire des fruits derrière une baie vitrée » ne donnent aucune mesure de lumière. Voir « Survivre ou produire : ce que la lumière permet » pour ce que la lumière autorise."
+        },
+        "sources": []
+      }
+    }
+  ],
+  "related": [
+    "lux-ou-ppfd",
+    "mesurer-le-ppfd-avec-son-telephone",
+    "orientation-d-une-fenetre",
+    "cultiver-derriere-une-baie-vitree",
+    "produire-des-fruits-derriere-une-baie-vitree",
+    "pas-assez-de-lumiere",
+    "trop-de-lumiere",
+    "balcon-peu-ensoleille",
+    "cultiver-sous-led",
+    "survivre-ou-produire-ce-que-la-lumiere-permet"
+  ],
+  "tags": [
+    "lumière",
+    "vitre",
+    "fenêtre"
+  ]
+}

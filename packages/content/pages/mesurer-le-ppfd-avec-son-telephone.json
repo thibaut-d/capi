@@ -1,0 +1,289 @@
+{
+  "id": "mesurer-le-ppfd-avec-son-telephone",
+  "domain": "06-lumiere",
+  "title": {
+    "fr": "Mesurer le PPFD avec son téléphone"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qu'une application de téléphone peut mesurer de la lumière, et où elle se trompe."
+  },
+  "brief": {
+    "fr": "Précision des applis et des capteurs de téléphone, sans recommander aucune appli. Étude revue par des pairs sur le capteur de lumière de trois téléphones (Gutierrez-Martinez et coll. 2017, texte lu, A, mesures en lux sous une ampoule à incandescence). Essai du laboratoire d'éclairage DIAL (2022, C, lux, LED 3 000 K, anciens modèles de téléphone). Fiches d'extension : Virginia Tech (B) trouve utile une appli à 20 dollars pour un particulier, UNH (B) juge les applis « assez bonnes » sans donner de mesure, Iowa State (B) donne la méthode lux puis facteur. Désaccord dit. Aucun essai indépendant lu ne compare une appli de PPFD à un capteur quantique : dit dans les détails. Les essais de vendeurs de lampes ne sont pas cités (page de test introuvable). Picto, pas de photo. Aucun nom de mois, aucun point-virgule."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "ce-que-fait-l-appli",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Une appli lit le capteur"
+      },
+      "text": {
+        "fr": "Une appli lit le capteur de lumière du téléphone. Elle convertit ce nombre en PPFD, pour un type de lampe."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Elle part d'un nombre de lux, puis applique un facteur."
+          },
+          {
+            "fr": "Le facteur dépend du type de lampe que tu choisis dans l'appli."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UNH Extension (billet de questions et réponses) : ces applis utilisent le capteur de lumière du téléphone et convertissent la lecture en PAR selon le type de lampe, comme les calculateurs en ligne. Iowa State : mesurer les lux ou les foot-candles avec un luxmètre ou une application de téléphone, puis multiplier par un facteur de conversion réglé pour le type de lumière (LED, fluorescent). Virginia Tech : des applications utilisent la photodiode interne du téléphone pour mesurer le PPFD. Gutierrez-Martinez et coll. : ce capteur sert d'abord à régler la luminosité de l'écran. Les fiches ne disent pas comment chaque appli calcule son facteur."
+        },
+        "sources": [
+          {
+            "label": "UNH Extension, Optimizing plant growth with indoor lighting Q&A",
+            "url": "https://extension.unh.edu/blog/optimizing-plant-growth-indoor-lighting-qa",
+            "grade": "B"
+          },
+          {
+            "label": "Iowa State University Extension, How to determine how much supplemental light to provide for indoor plants",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/how-determine-how-much-supplemental-light-provide-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Virginia Cooperative Extension, SPES-720",
+            "url": "https://pubs.ext.vt.edu/SPES/spes-720/spes-720.html",
+            "grade": "B"
+          },
+          {
+            "label": "Gutierrez-Martinez et coll. 2017, Smartphones as a light measurement tool, Applied Sciences 7(6)",
+            "url": "https://www.mdpi.com/2076-3417/7/6/616",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-capteur-pas-fait-pour-ca",
+      "icon": "eye",
+      "title": {
+        "fr": "Un capteur pas fait pour ça"
+      },
+      "text": {
+        "fr": "Le capteur du téléphone sert d'abord à régler l'écran. Il n'a pas les réglages d'un vrai luxmètre."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Il lit surtout la lumière qui tombe droit dessus."
+          },
+          {
+            "fr": "Un luxmètre de laboratoire suit la sensibilité de l'œil et pèse la lumière selon son angle d'arrivée."
+          },
+          {
+            "fr": "Un téléphone ne fait ni l'un ni l'autre."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Gutierrez-Martinez et coll. (université d'Alcalá) : le capteur de lumière ambiante est placé au-dessus de l'écran, il sert à adapter la luminosité de l'écran, et les auteurs notent qu'il ne lit que la lumière qui tombe directement dessus, alors que le luxmètre de référence mesure aussi la lumière indirecte. DIAL (laboratoire d'éclairage accrédité) : un luxmètre professionnel a un capteur ajusté à la courbe de sensibilité de l'œil et une réponse selon l'angle d'incidence, que les téléphones n'ont pas, sinon leur fonction d'origine ne serait plus assurée. Les deux textes parlent de lux, la lumière vue par l'œil, pas du PPFD."
+        },
+        "sources": [
+          {
+            "label": "Gutierrez-Martinez et coll. 2017, Applied Sciences 7(6)",
+            "url": "https://www.mdpi.com/2076-3417/7/6/616",
+            "grade": "A"
+          },
+          {
+            "label": "DIAL, Luxmeter app vs. measuring device (2022)",
+            "url": "https://dial.de/en-GB/news/luxmeter-app-vs-measuring-device",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-essai-en-piece-noire",
+      "icon": "flask",
+      "title": {
+        "fr": "Un essai en pièce noire"
+      },
+      "text": {
+        "fr": "Dans un essai avec une ampoule à incandescence, un capteur de téléphone se trompait de 39 % avant réglage. Après réglage, trois téléphones se trompaient encore de 10 à 14 %."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le réglage est une correction calculée avec un vrai luxmètre."
+          },
+          {
+            "fr": "Les erreurs étaient plus fortes à faible lumière, sous 100 lux."
+          },
+          {
+            "fr": "L'essai mesurait des lux, avec une seule lampe à incandescence."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Gutierrez-Martinez et coll. 2017 (Applied Sciences, revue à comité de lecture) : pièce noire, ampoule à incandescence de 220 watts avec variateur, luxmètre de référence étalonné. Sur un LG Nexus 5, l'erreur absolue du capteur était de 39,08 % avant réglage et de 13,74 % après un facteur de correction. Sur un Sony Xperia M2 et un BQ Aquaris X5, l'erreur moyenne après ce facteur était de 10,33 % et 11,82 %. En séparant les mesures par plages, l'erreur du Nexus 5 était de 61,77 % sous 100 lux, 8,20 % de 100 à 500 lux et 4,75 % au-dessus de 500 lux (le texte ne dit pas à quelle étape du réglage ces trois erreurs se rapportent, la page n'en tire donc que « plus fortes à faible lumière »). Les auteurs concluent que les téléphones servent aux tâches où une grande précision n'est pas nécessaire, qu'ils sont moins précis que du matériel professionnel, et qu'il faudrait régler chaque appareil séparément, même entre modèles identiques. Trois téléphones seulement, des modèles anciens, une seule lampe : ce n'est pas une mesure de PPFD."
+        },
+        "sources": [
+          {
+            "label": "Gutierrez-Martinez et coll. 2017, Smartphones as a light measurement tool, Applied Sciences 7(6)",
+            "url": "https://www.mdpi.com/2076-3417/7/6/616",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sept-applis",
+      "icon": "search",
+      "title": {
+        "fr": "Sept applis, sept téléphones"
+      },
+      "text": {
+        "fr": "Un laboratoire d'éclairage a essayé sept applis sur sept téléphones, avec un luxmètre de référence. L'écart allait de 3 % à 113 %."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "En général, les iPhone lisaient environ 60 % trop bas, et les autres téléphones environ 60 % trop haut."
+          },
+          {
+            "fr": "Quatre iPhone identiques, avec les mêmes applis, donnaient des résultats différents."
+          },
+          {
+            "fr": "L'erreur d'une appli n'était pas la même à 10, à 100 ou à 10 000 lux."
+          },
+          {
+            "fr": "Les modèles essayés sont anciens, comme l'iPhone 5."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "DIAL (laboratoire d'éclairage accrédité, 2022) : sept téléphones (trois iPhone, deux Sony Xperia, un Samsung Galaxy S5, un Nokia Lumia 925), sept applis de lux (six gratuites, une payante), luxmètre de référence de classe A étalonné, trois sources de lumière dont une LED de 3 000 K (seuls les résultats LED sont publiés). Écarts à 100, 500 et 1 000 lux : jusqu'à 113 % (Galaxy S5), au plus bas 3 % (un iPhone 5 à 500 lux, mais 89 % à 100 lux avec la même appli). Médiane : environ 60 % au-dessus de la référence pour les Android et le Windows Phone, environ 60 % en dessous pour les iPhone. Deux applis différentes s'écartent jusqu'à 358 % l'une de l'autre. Sur un iPhone 5 à 10, 100, 1 000 et 10 000 lux, aucune régularité dans l'écart en pourcentage. Les auteurs concluent que seul un matériel professionnel mesure correctement, que les fonctions de réglage des applis sont souvent trop grossières, et que les applis « mènent l'utilisateur dans la mauvaise direction ». DIAL vend des logiciels d'éclairage (DIALux), ce qui n'enlève rien aux mesures publiées, mais l'essai date de modèles anciens et porte sur le lux, pas sur le PPFD."
+        },
+        "sources": [
+          {
+            "label": "DIAL, Luxmeter app vs. measuring device (2022)",
+            "url": "https://dial.de/en-GB/news/luxmeter-app-vs-measuring-device",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "et-pour-les-plantes",
+      "icon": "sun",
+      "title": {
+        "fr": "Et pour les plantes ?"
+      },
+      "text": {
+        "fr": "Pour le PPFD des plantes, la précision d'une appli n'est pas établie. Les avis divergent : utile à la maison pour les uns, trompeuse pour d'autres."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un capteur quantique mesure directement le PPFD. Son prix va de moins de 100 à plus de 1 000 dollars."
+          },
+          {
+            "fr": "Une appli peut donner une idée à la maison, sans valoir un capteur quantique."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Virginia Tech (B) : les capteurs quantiques coûtent de moins de 100 dollars à plus de 1 000, des applications utilisent la photodiode du téléphone et sont l'option la moins chère, et une appli à 20 dollars peut donner des informations utiles à un particulier alors qu'un producteur choisira des capteurs. UNH Extension (B) : l'auteur a essayé des applis de mesure de la lumière et écrit qu'elles lui semblent « assez bonnes », sans chiffre. DIAL (C, essai de lux) : elles ne donnent même pas une idée générale de l'éclairement et mènent l'utilisateur dans la mauvaise direction. Les deux fiches d'extension et le laboratoire ne s'accordent donc pas, et la page garde la prudence. Aucune des sources lues ne compare une appli de PPFD à un capteur quantique : les essais lus portent sur le lux. Des essais de vendeurs de lampes existent mais leur page n'a pas pu être rouverte, ils ne sont pas cités."
+        },
+        "sources": [
+          {
+            "label": "Virginia Cooperative Extension, SPES-720",
+            "url": "https://pubs.ext.vt.edu/SPES/spes-720/spes-720.html",
+            "grade": "B"
+          },
+          {
+            "label": "UNH Extension, Optimizing plant growth with indoor lighting Q&A",
+            "url": "https://extension.unh.edu/blog/optimizing-plant-growth-indoor-lighting-qa",
+            "grade": "B"
+          },
+          {
+            "label": "DIAL, Luxmeter app vs. measuring device (2022)",
+            "url": "https://dial.de/en-GB/news/luxmeter-app-vs-measuring-device",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "si-tu-mesures",
+      "icon": "check",
+      "title": {
+        "fr": "Si tu mesures quand même"
+      },
+      "text": {
+        "fr": "Prends un chiffre d'appli comme un ordre de grandeur. L'erreur change avec la lumière, donc une correction simple ne suffit pas."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Choisis dans l'appli le type de ta lampe, ou le soleil."
+          },
+          {
+            "fr": "Pose le capteur à hauteur des feuilles, face à la lumière."
+          },
+          {
+            "fr": "Ne compare pas des lumières très différentes avec la même appli."
+          },
+          {
+            "fr": "Avant de changer de lampe, demande un avis à une jardinerie ou au vendeur de la lampe."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Choisir le type de lampe : UNH et Iowa State (le facteur dépend de la lampe). Hauteur des feuilles : Iowa State (mesure au niveau du feuillage). Face à la lumière : déduction de la page à partir de Gutierrez-Martinez et coll. (le capteur lit surtout la lumière qui tombe droit dessus). Ne pas comparer des lumières très différentes : déduction de la page à partir de DIAL (pas de pourcentage d'erreur constant d'un niveau de lumière à l'autre). Demander un avis : prudence de la page, aucune source lue ne dit à qui s'adresser. Voir « Lux ou PPFD ? » pour le calcul et « Choisir une LED horticole » pour lire une étiquette."
+        },
+        "sources": [
+          {
+            "label": "Iowa State University Extension, How to determine how much supplemental light to provide for indoor plants",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/how-determine-how-much-supplemental-light-provide-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "UNH Extension, Optimizing plant growth with indoor lighting Q&A",
+            "url": "https://extension.unh.edu/blog/optimizing-plant-growth-indoor-lighting-qa",
+            "grade": "B"
+          },
+          {
+            "label": "DIAL, Luxmeter app vs. measuring device (2022)",
+            "url": "https://dial.de/en-GB/news/luxmeter-app-vs-measuring-device",
+            "grade": "C"
+          }
+        ]
+      }
+    }
+  ],
+  "related": [
+    "lux-ou-ppfd",
+    "unites-et-conversions",
+    "choisir-une-led-horticole",
+    "lumiere-derriere-une-vitre",
+    "distance-entre-lampe-et-plante",
+    "cultiver-sous-led",
+    "survivre-ou-produire-ce-que-la-lumiere-permet"
+  ],
+  "tags": [
+    "lumière",
+    "PPFD",
+    "mesure"
+  ]
+}

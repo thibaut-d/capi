@@ -2634,3 +2634,23 @@ Aucune photo libre posée. Deux images seraient utiles.
 - Taille : 1200 × 900, paysage 4:3
 - Source préférée : photo libre de la NASA (domaine public) des piments Hatch dans la chambre de culture, licence à lire sur la page du fichier. À défaut, illustration pinceau sur fond ivoire.
 - Brief : une chambre de culture fermée avec quelques piments rouges et verts, sans astronaute identifiable.
+
+## Pages Lumière, second lot (2026-12-08)
+
+Aucune photo libre posée. Deux images seraient utiles.
+
+### guide/lumiere-derriere-une-vitre/une-fenetre-et-ses-distances.webp
+- Statut : todo
+- Écran : lumiere-derriere-une-vitre / plus-loin-moins-de-lumiere
+- Taille : 1200 × 900, paysage 4:3
+- Style : coupe simple d'une pièce vue de côté, fond ivoire, pinceau (charte § 2), aucun texte ni chiffre dans l'image
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief : une grande fenêtre à gauche, le soleil derrière. Trois pots de piment à trois distances de la vitre, le plus proche en pleine lumière, le deuxième plus doux, le dernier dans une ombre légère. Aucun chiffre de distance : la page ne donne que des ordres de grandeur.
+
+### guide/lux-ou-ppfd/deux-facons-de-voir-la-lumiere.webp
+- Statut : todo
+- Écran : lux-ou-ppfd / deux-unites
+- Taille : 1200 × 900, paysage 4:3
+- Style : illustration pinceau sur fond ivoire, aucun texte dans l'image
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief : à gauche un œil sobre devant une lampe, à droite une feuille de piment devant la même lampe. Deux faisceaux de couleurs différentes qui arrivent sur chacun, pour montrer que l'œil et la feuille ne comptent pas la lumière de la même façon. Aucune unité écrite.

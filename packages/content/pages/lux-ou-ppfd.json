@@ -1,0 +1,318 @@
+{
+  "id": "lux-ou-ppfd",
+  "domain": "06-lumiere",
+  "title": {
+    "fr": "Lux ou PPFD ?"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras pourquoi le lux ne dit pas la lumière d'une plante, et ce qu'on peut en tirer."
+  },
+  "brief": {
+    "fr": "Lux contre PPFD. Définitions : fiche Virginia Tech SPES-720 (B), fiche Iowa State (B), UMN plantes d'intérieur (B). Facteurs de conversion par source de lumière : Thimijan et Heins 1983, HortScience (A, texte lu en entier, aucune LED dans le tableau, soleil d'été par ciel clair). Lumens vers PPF : Iowa State (B). Recoupement : Virginia Tech donne 5,01 foot-candles par µmol au soleil, soit 54 lux, comme Thimijan. Aucun facteur lu pour une LED horticole : dit. Ni chiffre de laitue, de cannabis ni de serre. Cohérent avec « Unités et conversions » (µmol, DLI) et « Choisir une LED horticole ». Picto, pas de photo. Aucun nom de mois, aucun point-virgule."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "deux-unites",
+      "icon": "eye",
+      "title": {
+        "fr": "Deux façons de mesurer la lumière"
+      },
+      "text": {
+        "fr": "Le lux mesure la lumière comme l'œil la voit. Le PPFD compte les grains de lumière que les feuilles peuvent utiliser, sur une surface, chaque seconde."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Lux : le nombre de lumens qui tombent sur un mètre carré. Un lumen, c'est la lumière telle que l'œil la voit."
+          },
+          {
+            "fr": "PPFD : des µmol de lumière par mètre carré et par seconde. Un µmol est une très petite quantité de grains de lumière."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Iowa State (fiche d'extension sur les lampes d'appoint) : le lux est le nombre de lumens par mètre carré, et le lumen est la lumière perçue par l'œil humain. Le PPFD est la quantité de lumière utile à la plante qui atteint les feuilles, en µmol par mètre carré et par seconde. Virginia Tech (SPES-720) range le lux, le lumen et le foot-candle parmi les unités fondées sur la vision humaine, et le PPFD parmi les unités liées à la photosynthèse (bande de 400 à 700 nanomètres). Thimijan et Heins (1983) donnent la même définition du lux (un lumen par mètre carré) et notent que le µmol par mètre carré et par seconde sert à décrire la lumière de photosynthèse de 400 à 700 nanomètres. Voir « Unités et conversions » pour le µmol."
+        },
+        "sources": [
+          {
+            "label": "Iowa State University Extension, How to determine how much supplemental light to provide for indoor plants",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/how-determine-how-much-supplemental-light-provide-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Virginia Cooperative Extension, Calculating and using daily light integral (SPES-720)",
+            "url": "https://pubs.ext.vt.edu/SPES/spes-720/spes-720.html",
+            "grade": "B"
+          },
+          {
+            "label": "Thimijan et Heins 1983, Photometric, radiometric, and quantum light units of measure, HortScience 18(6)",
+            "url": "https://journals.ashs.org/view/journals/hortsci/18/6/article-p818.xml",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-oeil-n-est-pas-la-plante",
+      "icon": "eye",
+      "title": {
+        "fr": "L'œil n'est pas la plante"
+      },
+      "text": {
+        "fr": "L'œil est le plus sensible au vert, et il s'adapte à la pénombre. Il ne peut donc pas juger la lumière qu'une plante reçoit."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Le lux compte surtout ce que l'œil voit bien, et il néglige des couleurs utiles à la plante."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Thimijan et Heins : le lumen est défini à partir de 683 lumens par watt à environ 555 nanomètres, près du maximum de la courbe de sensibilité de l'œil. Virginia Tech : dans une pièce sombre, la pupille se dilate et la pièce paraît plus claire alors que la lumière n'a pas changé, ce qui rend presque impossible de juger à l'œil la lumière reçue par une plante. La même fiche déconseille le lux, le lumen et le foot-candle pour mesurer la lumière des plantes. UMN (plantes d'intérieur) : les lumens disent la clarté pour l'œil et ne mesurent pas certaines longueurs d'onde dont les plantes ont besoin. La phrase du callout reprend ce point pour le lux, qui est un lumen par mètre carré. Ces fiches parlent des plantes en général, aucune ne traite du piment seul."
+        },
+        "sources": [
+          {
+            "label": "Thimijan et Heins 1983, HortScience 18(6)",
+            "url": "https://journals.ashs.org/view/journals/hortsci/18/6/article-p818.xml",
+            "grade": "A"
+          },
+          {
+            "label": "Virginia Cooperative Extension, SPES-720",
+            "url": "https://pubs.ext.vt.edu/SPES/spes-720/spes-720.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Lighting for indoor plants",
+            "url": "https://extension.umn.edu/houseplants/light-requirements-houseplants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "meme-lux-autre-lumiere",
+      "icon": "sun",
+      "title": {
+        "fr": "Même lux, autre lumière utile"
+      },
+      "text": {
+        "fr": "Un même nombre de lux ne donne pas le même PPFD. Cela dépend des couleurs de la lumière."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Exemple : 10 000 lux, avec trois lumières différentes."
+          },
+          {
+            "fr": "Au soleil : environ 185 µmol par mètre carré et par seconde."
+          },
+          {
+            "fr": "Sous un tube fluorescent blanc froid : environ 135."
+          },
+          {
+            "fr": "Sous une ampoule à incandescence : environ 200."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Thimijan et Heins, tableau 3 : nombre de lux pour 1 µmol par mètre carré et par seconde, sur la bande de 400 à 700 nanomètres. Soleil et ciel, lumière du jour : 54. Fluorescent blanc froid : 74. Incandescence : 50. Fluorescent blanc chaud : 76. Fluorescents pour plantes : 33 et 54 selon le type. Sodium haute pression : 82. Halogénure métallique : 71. Sodium basse pression : 106. Calculs de la page : 10 000 divisé par 54 donne 185, par 74 donne 135 (c'est l'exemple de l'article, 135,1) et par 50 donne 200. Le soleil du tableau est celui d'un jour d'été sans nuage, sur une surface horizontale, et le tableau date de 1983, il ne contient aucune LED. Il ne dit rien de la lumière après une vitre. Virginia Tech donne les mêmes facteurs en foot-candles (5,01 au soleil, 6,87 pour un fluorescent blanc froid), ce qui recoupe : 5,01 foot-candles font environ 54 lux."
+        },
+        "sources": [
+          {
+            "label": "Thimijan et Heins 1983, HortScience 18(6), tableau 3",
+            "url": "https://journals.ashs.org/view/journals/hortsci/18/6/article-p818.xml",
+            "grade": "A"
+          },
+          {
+            "label": "Virginia Cooperative Extension, SPES-720, tableau 2",
+            "url": "https://pubs.ext.vt.edu/SPES/spes-720/spes-720.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "une-conversion-approximative",
+      "icon": "scales",
+      "title": {
+        "fr": "Une conversion seulement approximative"
+      },
+      "text": {
+        "fr": "On peut estimer le PPFD à partir des lux, avec un facteur qui dépend de la lampe. Le résultat reste une estimation."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Mesure les lux à hauteur des feuilles."
+          },
+          {
+            "fr": "Cherche le facteur de ta lampe : le fabricant le donne, ou un tableau en ligne."
+          },
+          {
+            "fr": "Multiplie les lux par ce facteur pour estimer le PPFD."
+          },
+          {
+            "fr": "Au soleil, le facteur est d'environ 0,0185, soit un divisé par 54."
+          },
+          {
+            "fr": "Exemple : 5 400 lux au soleil font environ 100 µmol par mètre carré et par seconde."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Iowa State : mesurer les lux ou les foot-candles avec un luxmètre posé au niveau du feuillage, puis calculer le PPFD en multipliant par le facteur donné par le fabricant ou trouvé dans des tableaux et calculateurs en ligne. Le luxmètre doit être réglé pour le type de lumière (LED, fluorescent). Un foot-candle vaut 10,764 lux. Une autre voie est un appareil qui mesure directement le PPFD. Virginia Tech : on peut convertir entre foot-candles et PPFD, mais le facteur dépend de la source de lumière. Le facteur de 0,0185 est le calcul de la page : un divisé par 54, le nombre de Thimijan et Heins pour le soleil. Aucun des tableaux lus ne donne de facteur pour une LED horticole : le facteur d'une LED vient donc de son fabricant, et reste une estimation. Le calcul vaut pour la lumière du soleil à l'extérieur, la page n'a rien lu sur la lumière après une vitre."
+        },
+        "sources": [
+          {
+            "label": "Iowa State University Extension, How to determine how much supplemental light to provide for indoor plants",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/how-determine-how-much-supplemental-light-provide-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Virginia Cooperative Extension, SPES-720",
+            "url": "https://pubs.ext.vt.edu/SPES/spes-720/spes-720.html",
+            "grade": "B"
+          },
+          {
+            "label": "Thimijan et Heins 1983, HortScience 18(6)",
+            "url": "https://journals.ashs.org/view/journals/hortsci/18/6/article-p818.xml",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pour-une-led",
+      "icon": "flask",
+      "title": {
+        "fr": "Et pour une LED ?"
+      },
+      "text": {
+        "fr": "Un seul facteur ne convient pas à toutes les LED, car leurs couleurs diffèrent. Le chiffre estimé reste un ordre de grandeur."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Un capteur quantique mesure directement le PPFD. Voir « Mesurer le PPFD avec son téléphone »."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "UNH Extension : la part de lumière utile à la photosynthèse varie avec le spectre de la lampe, et les lumens et kelvins ne le disent pas en entier. Des calculateurs en ligne convertissent selon le type de LED (spectre complet, bleu et rouge) et donnent une bonne idée. Iowa State : il n'existe pas de facteur universel, car chaque lampe émet d'autres longueurs d'onde. Virginia Tech : les capteurs quantiques (ou capteurs PAR) mesurent le PPFD et coûtent de moins de 100 dollars à plus de 1 000. Aucune de ces fiches ne donne le facteur d'une LED précise."
+        },
+        "sources": [
+          {
+            "label": "UNH Extension, Optimizing plant growth with indoor lighting Q&A",
+            "url": "https://extension.unh.edu/blog/optimizing-plant-growth-indoor-lighting-qa",
+            "grade": "B"
+          },
+          {
+            "label": "Iowa State University Extension, How to determine how much supplemental light to provide for indoor plants",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/how-determine-how-much-supplemental-light-provide-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Virginia Cooperative Extension, SPES-720",
+            "url": "https://pubs.ext.vt.edu/SPES/spes-720/spes-720.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lumens-sur-la-boite",
+      "icon": "package",
+      "title": {
+        "fr": "Les lumens sur la boîte"
+      },
+      "text": {
+        "fr": "La boîte d'une lampe donne souvent des lumens, qui suivent l'œil. Voir « Choisir une LED horticole » pour lire une étiquette."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pour estimer la lumière utile qu'une lampe émet chaque seconde, on divise souvent ses lumens par 60."
+          },
+          {
+            "fr": "Ce nombre va de 40 à 80 selon la lampe : le résultat est un ordre de grandeur."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Iowa State : les lumens et le PPF ne sont pas équivalents, l'un mesure la lumière perçue par l'œil et l'autre la lumière utilisable par les plantes. Il n'existe pas de facteur universel, car chaque lampe émet d'autres longueurs d'onde. Pour estimer le PPF (la lumière utile émise par la lampe par seconde, en µmol par seconde) à partir des lumens, la fiche propose de diviser par 60, en précisant que le nombre varie de 40 à 75 ou 80 selon la source et que le résultat est grossier. Le PPF n'est pas le PPFD : le PPFD est la lumière qui arrive sur une surface, il baisse quand la lampe s'éloigne."
+        },
+        "sources": [
+          {
+            "label": "Iowa State University Extension, How to determine how much supplemental light to provide for indoor plants",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/how-determine-how-much-supplemental-light-provide-indoor-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "que-retenir",
+      "icon": "check",
+      "title": {
+        "fr": "Que retenir ?"
+      },
+      "text": {
+        "fr": "Pour une plante, le PPFD est la bonne unité. Un lux sert à comparer deux endroits éclairés par la même lampe."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Les unités et leurs calculs : « Unités et conversions »."
+          },
+          {
+            "fr": "Mesurer avec un téléphone : « Mesurer le PPFD avec son téléphone »."
+          },
+          {
+            "fr": "Mesurer derrière une fenêtre : « Lumière derrière une vitre »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Virginia Tech recommande le PPFD et le DLI pour les plantes, parce qu'ils sont liés à leur croissance. La seconde phrase est une déduction de la page : pour une même lampe, le facteur de conversion est le même, donc deux endroits se comparent en lux comme en PPFD. Elle ne vaut pas entre des lumières de couleurs différentes, ni avec un capteur de téléphone peu précis (voir « Mesurer le PPFD avec son téléphone »)."
+        },
+        "sources": [
+          {
+            "label": "Virginia Cooperative Extension, SPES-720",
+            "url": "https://pubs.ext.vt.edu/SPES/spes-720/spes-720.html",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ],
+  "related": [
+    "unites-et-conversions",
+    "mesurer-le-ppfd-avec-son-telephone",
+    "lumiere-derriere-une-vitre",
+    "choisir-une-led-horticole",
+    "comment-la-plante-utilise-la-lumiere",
+    "duree-d-eclairage",
+    "cultiver-sous-led",
+    "survivre-ou-produire-ce-que-la-lumiere-permet"
+  ],
+  "tags": [
+    "lumière",
+    "lux",
+    "PPFD"
+  ]
+}
