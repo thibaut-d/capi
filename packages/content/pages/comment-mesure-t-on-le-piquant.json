@@ -10,49 +10,286 @@
   "summary": {
     "fr": "Tu compareras le test historique de Scoville et l'analyse moderne des capsaïcinoïdes."
   },
-  "body": [
-    {
-      "kind": "infoRow",
-      "items": [
-        {
-          "fr": "Dégustation : impression personnelle"
-        },
-        {
-          "fr": "Test de Scoville : extrait dilué jusqu'au seuil de perception"
-        },
-        {
-          "fr": "HPLC : molécules séparées et quantifiées en laboratoire"
-        }
-      ]
-    },
-    {
-      "kind": "keyPoints",
-      "items": [
-        {
-          "fr": "Le test historique dépendait d'un panel humain."
-        },
-        {
-          "fr": "L'HPLC donne une mesure instrumentale."
-        },
-        {
-          "fr": "La conversion en SHU dépend de la méthode."
-        },
-        {
-          "fr": "Deux fruits d'une même variété peuvent différer."
-        }
-      ]
-    },
-    {
-      "kind": "callout",
-      "text": {
-        "fr": "Une estimation au goût ne remplace pas une analyse de laboratoire et ne doit pas être publiée comme une valeur SHU."
-      }
-    }
+  "brief": {
+    "fr": "Comparaison des trois façons de mesurer (dégustation, test de Scoville, HPLC) en écrans. Sources lues : NMSU H-237 (B, texte), Bosland et Baral 2007 (A, texte intégral : fruits secs et broyés, ppm fois 16, trois laboratoires), Bosland, Coon et Reeves 2012 (A, texte intégral), Chile Pepper Institute (B, pas de test pour le public). Aucune dose, aucun geste de laboratoire à reproduire. Sécurité goût visible."
+  },
+  "body": [],
+  "related": [
+    "echelle-de-scoville",
+    "pourquoi-deux-fruits-de-la-meme-variete-piquent-differemment",
+    "pourquoi-le-chiffre-shu-d-un-superhot-est-toujours-flou",
+    "unites-et-conversions",
+    "la-course-au-record-de-red-savina-a-pepper-x",
+    "manger-un-piment-frais",
+    "capsaicine",
+    "scoville",
+    "hplc"
   ],
-  "related": [],
   "tags": [
     "scoville",
     "hplc",
     "piquant"
+  ],
+  "screens": [
+    {
+      "id": "trois-facons",
+      "icon": "science",
+      "title": {
+        "fr": "Trois façons de mesurer"
+      },
+      "text": {
+        "fr": "On peut goûter un fruit, faire goûter un extrait dilué, ou doser les molécules en laboratoire. Goûter seul ne donne qu'une idée approximative."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Dégustation : une impression personnelle."
+          },
+          {
+            "fr": "Test de Scoville : un extrait dilué, jugé par des goûteurs."
+          },
+          {
+            "fr": "HPLC : les molécules sont séparées et comptées par un appareil."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU H-237 (B) compare trois méthodes : le test du piment goûté, le test organoleptique de Scoville et la HPLC. La dégustation simple « ne donne qu'une approximation de la chaleur du fruit goûté »."
+        },
+        "sources": [
+          {
+            "label": "NMSU, Bosland et Walker, H-237, How hot is that pepper? Measuring pungency",
+            "url": "https://pubs.nmsu.edu/_h/H237/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "test-des-gouteurs",
+      "icon": "taste",
+      "title": {
+        "fr": "Le test des goûteurs"
+      },
+      "text": {
+        "fr": "Des goûteurs reçoivent un extrait de piment de plus en plus dilué. La dernière dilution où ils sentent encore la chaleur donne le nombre."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le résultat dépend du palais du goûteur."
+          },
+          {
+            "fr": "Un goûteur ne peut pas goûter beaucoup d'échantillons à la suite."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Bosland, Coon et Reeves 2012 (A) : le SHU est la plus grande dilution à laquelle la chaleur est détectée par un panel humain, selon Scoville (1912). NMSU H-237 (B) : méthode plus précise que de croquer le fruit et moins chère que les méthodes instrumentales, mais subjective, et limitée par le nombre d'échantillons qu'un goûteur traite en un temps raisonnable."
+        },
+        "sources": [
+          {
+            "label": "Bosland, Coon et Reeves 2012, HortTechnology 22(4)",
+            "url": "https://journals.ashs.org/horttech/view/journals/horttech/22/4/article-p534.xml",
+            "grade": "A"
+          },
+          {
+            "label": "NMSU, Bosland et Walker, H-237, How hot is that pepper? Measuring pungency",
+            "url": "https://pubs.nmsu.edu/_h/H237/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-appareil",
+      "icon": "flask",
+      "title": {
+        "fr": "Compter avec un appareil"
+      },
+      "text": {
+        "fr": "Le laboratoire sèche et broie les fruits, en extrait les molécules du piquant, puis un appareil les sépare et les mesure. La méthode s'appelle HPLC."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Les fruits sont séchés puis broyés."
+          },
+          {
+            "fr": "Les molécules du piquant sont extraites."
+          },
+          {
+            "fr": "L'appareil sépare chaque molécule et la mesure."
+          },
+          {
+            "fr": "Un calcul donne les unités Scoville."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "HPLC signifie chromatographie liquide haute performance. NMSU H-237 (B) : la méthode est « la plus précise », objective, traite beaucoup d'échantillons en peu de temps et coûte plus cher que le test de Scoville ; le programme de sélection de NMSU dit avoir analysé plus de 5 000 échantillons de cette façon. Bosland et Baral 2007 (A) : extraction et dosage selon la méthode courte de Collins et coll. 1995, sur 25 fruits mûrs pris au hasard sur au moins 10 plants par répétition, réunis, séchés et broyés. La page ne détaille aucun réglage de l'appareil."
+        },
+        "sources": [
+          {
+            "label": "NMSU, Bosland et Walker, H-237, How hot is that pepper? Measuring pungency",
+            "url": "https://pubs.nmsu.edu/_h/H237/",
+            "grade": "B"
+          },
+          {
+            "label": "Bosland et Baral 2007, HortScience 42(2), copie UC Davis",
+            "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-bhutjolokiahortsciart_0.pdf",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "du-dosage-aux-shu",
+      "icon": "scales",
+      "title": {
+        "fr": "Du dosage aux unités"
+      },
+      "text": {
+        "fr": "Le laboratoire multiplie la quantité mesurée, en parties par million, par 16. Ainsi 1 000 parties par million font 16 000 SHU."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Une partie par million, c'est un millionième du poids."
+          },
+          {
+            "fr": "Le calcul vaut pour un fruit séché et broyé."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Bosland et Baral 2007 (A) : « les données HPLC ont été converties de parties par million en SHU en multipliant par 16 ». Le calcul avec 1 000 est un exemple de la page, aussi dans « Unités et conversions ». La page ne dit pas que tous les laboratoires utilisent ce facteur : les sources lues ne le disent pas."
+        },
+        "sources": [
+          {
+            "label": "Bosland et Baral 2007, HortScience 42(2), copie UC Davis",
+            "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-bhutjolokiahortsciart_0.pdf",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trois-laboratoires",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Trois laboratoires, trois chiffres"
+      },
+      "text": {
+        "fr": "Pour les mêmes fruits de Bhut Jolokia, trois laboratoires ont donné environ 1 001 000, 927 000 et 880 000. Aucun chiffre n'est identique."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le résultat dépend du laboratoire, pas seulement du piment."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Bosland et Baral 2007 (A) : 1 001 304 SHU pour le laboratoire de l'université, 927 199 et 879 953 pour deux laboratoires commerciaux sur des échantillons des mêmes fruits broyés. Les auteurs y voient une confirmation du niveau très élevé du piment, pas un désaccord. La page n'explique pas l'écart : les sources lues ne le font pas."
+        },
+        "sources": [
+          {
+            "label": "Bosland et Baral 2007, HortScience 42(2), copie UC Davis",
+            "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-bhutjolokiahortsciart_0.pdf",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-fruit-ou-la-moyenne",
+      "icon": "chili",
+      "title": {
+        "fr": "Un fruit, ou la moyenne ?"
+      },
+      "text": {
+        "fr": "Une mesure peut porter sur un seul fruit, un seul plant ou une moyenne. Pour certains records, Guinness accepte un seul fruit."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Deux fruits d'une même variété peuvent différer."
+          },
+          {
+            "fr": "Voir « Pourquoi deux fruits de la même variété piquent différemment ? »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Bosland, Coon et Reeves 2012 (A) : « les affirmations peuvent reposer sur un seul fruit, un seul plant ou la moyenne de la variété ; pour Guinness, un seul fruit suffit pour certaines plantes ; pour l'industrie, une moyenne est plus informative ». Leur essai : 25 fruits mûrs au hasard sur chacun de quatre plants dans chacune de quatre répétitions."
+        },
+        "sources": [
+          {
+            "label": "Bosland, Coon et Reeves 2012, HortTechnology 22(4)",
+            "url": "https://journals.ashs.org/horttech/view/journals/horttech/22/4/article-p534.xml",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-a-la-maison",
+      "icon": "shield",
+      "title": {
+        "fr": "À la maison, pas de SHU"
+      },
+      "text": {
+        "fr": "Une estimation au goût n'est pas une valeur SHU et ne se publie pas comme telle. Il faut un laboratoire pour un vrai chiffre."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pour goûter, un adulte coupe un tout petit morceau. Retire les gants et lave-toi les mains avant."
+          },
+          {
+            "fr": "Un enfant ne goûte jamais un piment très fort."
+          },
+          {
+            "fr": "Si ça touche l'œil : rince tout de suite à l'eau, et appelle un adulte en même temps."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Chile Pepper Institute (B) : l'institut ne fait pas de tests HPLC ou SHU pour le grand public et renvoie vers des entreprises extérieures. NMSU H-237 (B) : goûter ne donne qu'une approximation du fruit goûté. La règle de dégustation est celle de « Manger un piment frais ». Le geste pour l'œil est celui de « Que faire en cas de contact avec les yeux ? »."
+        },
+        "sources": [
+          {
+            "label": "Chile Pepper Institute (NMSU), Heat",
+            "url": "https://cpi.nmsu.edu/chile-info/heat.html",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Bosland et Walker, H-237, How hot is that pepper? Measuring pungency",
+            "url": "https://pubs.nmsu.edu/_h/H237/",
+            "grade": "B"
+          },
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          }
+        ]
+      }
+    }
   ]
 }

@@ -10,49 +10,225 @@
   "summary": {
     "fr": "Tu comprendras comment la capsaïcine ouvre le même canal sensoriel qu'une chaleur nocive."
   },
-  "body": [
-    {
-      "kind": "stepFlow",
-      "items": [
-        {
-          "fr": "La capsaïcine atteint une terminaison nerveuse."
-        },
-        {
-          "fr": "Elle se lie au canal TRPV1."
-        },
-        {
-          "fr": "Le canal s'ouvre et laisse passer des ions."
-        },
-        {
-          "fr": "Le neurone envoie un signal de douleur et de chaleur."
-        }
-      ]
-    },
-    {
-      "kind": "infoRow",
-      "items": [
-        {
-          "fr": "TRPV1 répond normalement à une chaleur supérieure à environ 43 °C."
-        },
-        {
-          "fr": "Une exposition prolongée peut désensibiliser temporairement le système."
-        },
-        {
-          "fr": "Des traitements médicaux exploitent ce mécanisme sous contrôle professionnel."
-        }
-      ]
-    },
-    {
-      "kind": "callout",
-      "text": {
-        "fr": "La sensation vient d'un vrai signal nerveux. Cela ne rend pas inoffensive toute exposition à une forte quantité de capsaïcine."
-      }
-    }
+  "brief": {
+    "fr": "Page niveau 3 en écrans : mécanisme (Caterina 1997, A, résumé PubMed), seuil d'environ 43 °C (Tominaga 2005 et Spicarová 2008, A, revues, résumés), désensibilisation (revue systématique 2026, texte intégral, A ; Green 1989, A, résumé), usage médical dit sans geste. Pas de schéma de site de liaison : la revue détaillée (PMC5326624) n'a pas pu être lue. Les oiseaux et la plante sont dans « Pourquoi un piment pique ». Sécurité œil et goût visible."
+  },
+  "body": [],
+  "related": [
+    "pourquoi-un-piment-pique",
+    "capsaicine",
+    "pourquoi-la-brulure-continue-apres-avoir-avale",
+    "que-faire-apres-avoir-mange-trop-fort",
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "manger-un-piment-frais",
+    "echelle-de-scoville",
+    "utiliser-des-gants"
   ],
-  "related": [],
   "tags": [
     "trpv1",
     "capsaicine",
     "science"
+  ],
+  "screens": [
+    {
+      "id": "une-porte",
+      "icon": "science",
+      "title": {
+        "fr": "Une porte sur le nerf"
+      },
+      "text": {
+        "fr": "Le récepteur TRPV1 est un canal, une petite porte, sur certains nerfs. La capsaïcine peut l'ouvrir."
+      },
+      "details": {
+        "text": {
+          "fr": "Caterina et coll. 1997 (A, résumé) : la capsaïcine, ingrédient piquant principal, provoque une douleur brûlante en activant sélectivement des neurones sensoriels qui signalent les stimulus nocifs. Le récepteur cloné est un canal à cations non sélectif, proche de la famille TRP. Le résumé seul est lu : la page ne décrit pas la structure du canal."
+        },
+        "sources": [
+          {
+            "label": "Caterina et coll. 1997, The capsaicin receptor, Nature 389 (résumé, PubMed 9349813)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/9349813/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "du-piment-au-cerveau",
+      "icon": "fire",
+      "title": {
+        "fr": "Du piment au cerveau"
+      },
+      "text": {
+        "fr": "Quand la porte s'ouvre, le nerf envoie un message de brûlure. La capsaïcine ne chauffe pas la bouche."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "La capsaïcine touche un nerf sensible à la douleur."
+          },
+          {
+            "fr": "Elle ouvre le canal TRPV1."
+          },
+          {
+            "fr": "Le canal laisse passer des particules chargées, les ions."
+          },
+          {
+            "fr": "Le nerf envoie un message de douleur."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Caterina et coll. 1997 (A) : canal à cations, activé par la capsaïcine, qui transmet un signal de douleur. La page reprend la formulation de « Pourquoi la brûlure continue après avoir avalé ? » : la molécule active un récepteur, elle ne chauffe pas. Les étapes ne sont qu'un résumé simplifié."
+        },
+        "sources": [
+          {
+            "label": "Caterina et coll. 1997, The capsaicin receptor, Nature 389 (résumé, PubMed 9349813)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/9349813/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deux-cles",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Une porte, deux clés"
+      },
+      "text": {
+        "fr": "Le récepteur s'ouvre aussi quand il fait trop chaud, au-dessus d'environ 43 °C. Il sert donc de capteur de chaleur qui fait mal."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "La capsaïcine fait croire au nerf qu'il y a une chaleur dangereuse."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Tominaga et Tominaga 2005 (A, revue) : TRPV1 est activé par la capsaïcine et par la chaleur supérieure à 43 °C, l'acide et divers lipides. Spicarová et Palecek 2008 (A, revue) donnent aussi le seuil de 43 °C. Caterina et coll. 1997 (A) : activé par des températures « dans la gamme nocive ». Le seuil vient d'expériences sur des cellules et des nerfs, non mesuré dans une bouche."
+        },
+        "sources": [
+          {
+            "label": "Tominaga et Tominaga 2005, Structure and function of TRPV1, Pflügers Archiv 451 (revue, résumé, PubMed 15971082)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/15971082/",
+            "grade": "A"
+          },
+          {
+            "label": "Spicarová et Palecek 2008, Physiological Research 57 (revue, résumé, PubMed 18481913)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18481913/",
+            "grade": "A"
+          },
+          {
+            "label": "Caterina et coll. 1997, The capsaicin receptor, Nature 389 (résumé, PubMed 9349813)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/9349813/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-porte-se-fatigue",
+      "icon": "hourglass",
+      "title": {
+        "fr": "La porte se fatigue"
+      },
+      "text": {
+        "fr": "Après une ouverture, le récepteur peut devenir moins sensible un temps. On parle de désensibilisation."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Sur la langue, une pause de quelques minutes a rendu la touche suivante moins brûlante."
+          },
+          {
+            "fr": "Cela ne rend pas un piment très fort inoffensif."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Revue systématique 2026 (A) : après une réponse initiale, un long temps réfractaire à sensibilité réduite suit l'activation de TRPV1 par la capsaïcine. Green 1989 (A, résumé) : sur une petite zone de la langue, des touches répétées de capsaïcine à 3 parties par million faisaient grandir la brûlure, puis une pause de 15 minutes la faisait baisser, avec un délai minimal entre 2,5 et 5 minutes. Les sources lues ne montrent pas qu'on puisse s'entraîner sans risque à manger plus fort : la page ne le dit pas."
+        },
+        "sources": [
+          {
+            "label": "Capsaicin for orofacial pain management, revue systématique, Int J Mol Sci 27(16), 2026 (texte intégral)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13513309/",
+            "grade": "A"
+          },
+          {
+            "label": "Green 1989, Neuroscience Letters 107 (résumé, PubMed 2616028)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/2616028/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "des-soins",
+      "icon": "heart",
+      "title": {
+        "fr": "Des soins médicaux l'utilisent"
+      },
+      "text": {
+        "fr": "Des études médicales testent la capsaïcine contre certaines douleurs du visage. Ne l'essaie jamais toi-même : cela regarde les soignants."
+      },
+      "details": {
+        "text": {
+          "fr": "Revue systématique et méta-analyse 2026 (A, texte intégral) : la capsaïcine, agoniste très sélectif de TRPV1, est étudiée pour la prise en charge de douleurs orofaciales. La page lue ne parle pas de contrôle médical : la consigne de laisser cela aux soignants est dite par prudence, et la page ne donne aucun produit ni aucune dose."
+        },
+        "sources": [
+          {
+            "label": "Capsaicin for orofacial pain management, revue systématique, Int J Mol Sci 27(16), 2026 (texte intégral)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13513309/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-vrai-signal",
+      "icon": "shield",
+      "title": {
+        "fr": "Un vrai signal, des gestes sûrs"
+      },
+      "text": {
+        "fr": "La douleur est un vrai signal des nerfs. Beaucoup de capsaïcine n'est jamais sans risque : mets des gants et ne frotte pas ton œil."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Ne frotte pas ton œil."
+          },
+          {
+            "fr": "Si ça touche l'œil : rince tout de suite à l'eau, et appelle un adulte en même temps."
+          },
+          {
+            "fr": "Pour goûter, un adulte coupe un tout petit morceau. Retire les gants et lave-toi les mains avant."
+          },
+          {
+            "fr": "Voir « Que faire en cas de contact avec les yeux ? » et « Manger un piment frais »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control (B) : la capsaïcine peut irriter la peau et les yeux. Les gestes sont ceux de « Que faire en cas de contact avec les yeux ? », de « Utiliser des gants » et de « Manger un piment frais »."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          }
+        ]
+      }
+    }
   ]
 }

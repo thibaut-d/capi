@@ -10,44 +10,284 @@
   "summary": {
     "fr": "Tu liras une valeur Scoville comme un ordre de grandeur, pas comme une promesse identique dans chaque fruit."
   },
-  "body": [
-    {
-      "kind": "text",
-      "text": {
-        "fr": "Wilbur Scoville a proposé un test par dilution au début du vingtième siècle. Aujourd'hui, les laboratoires mesurent les capsaïcinoïdes puis expriment souvent le résultat en unités Scoville."
-      }
-    },
-    {
-      "kind": "infoRow",
-      "items": [
-        {
-          "fr": "0 SHU : aucun piquant mesurable"
-        },
-        {
-          "fr": "Quelques milliers : piquant perceptible"
-        },
-        {
-          "fr": "Centaines de milliers : très brûlant"
-        },
-        {
-          "fr": "Au-delà du million : superhot"
-        }
-      ]
-    },
-    {
-      "kind": "callout",
-      "text": {
-        "fr": "La variété donne une fourchette, jamais la force exacte du fruit que tu tiens. Génotype, environnement et maturité font varier le résultat."
-      }
-    }
-  ],
+  "brief": {
+    "fr": "Page en écrans réécrite depuis un ancien body. Faits visibles : Bosland et Baral 2007 (A, texte intégral lu, SHU = dilution par goûteurs, HPLC, ppm fois 16, trois essais), Bosland, Coon et Reeves 2012 (A, texte intégral lu, plage d'un plant à l'autre, un seul fruit pour Guinness), NMSU H-237 et Chile Pepper Institute (B), González-Zamora 2013 (A, résumé : poivron non détectable). Records Guinness dits comme annoncés (B). Fiches brouillon de l'ancien dossier non reprises : le nombre double donne une douleur double n'est sourcé nulle part. Aucun défi. Sécurité goût et œil visible."
+  },
+  "body": [],
   "related": [
+    "comment-mesure-t-on-le-piquant",
+    "pourquoi-deux-fruits-de-la-meme-variete-piquent-differemment",
+    "la-course-au-record-de-red-savina-a-pepper-x",
+    "pourquoi-le-chiffre-shu-d-un-superhot-est-toujours-flou",
+    "capsaicine",
+    "pourquoi-un-piment-pique",
+    "manger-un-piment-frais",
     "unites-et-conversions",
     "qu-est-ce-qu-un-superhot",
-    "pourquoi-le-chiffre-shu-d-un-superhot-est-toujours-flou"
+    "scoville",
+    "hplc"
   ],
   "tags": [
     "scoville",
     "piquant"
+  ],
+  "screens": [
+    {
+      "id": "une-unite",
+      "icon": "scales",
+      "title": {
+        "fr": "Une unité de piquant"
+      },
+      "text": {
+        "fr": "Les unités Scoville, écrites SHU, disent la force du piquant d'un piment. Plus le nombre est grand, plus le piment contient de molécules du piquant."
+      },
+      "details": {
+        "text": {
+          "fr": "Bosland, Coon et Reeves 2012 (A) : le SHU (Scoville, 1912) est la plus grande dilution d'un extrait de piment où un panel humain détecte encore la chaleur. NMSU H-237 (B) : « une unité de dilution s'appelle une unité Scoville ». Bosland et Baral 2007 (A) : en laboratoire, la mesure en parties par million est multipliée par 16 pour donner des SHU. La page ne dit pas qui était Scoville au-delà de sa date de publication, faute de source lue."
+        },
+        "sources": [
+          {
+            "label": "Bosland, Coon et Reeves 2012, HortTechnology 22(4)",
+            "url": "https://journals.ashs.org/horttech/view/journals/horttech/22/4/article-p534.xml",
+            "grade": "A"
+          },
+          {
+            "label": "NMSU, Bosland et Walker, H-237, How hot is that pepper? Measuring pungency",
+            "url": "https://pubs.nmsu.edu/_h/H237/",
+            "grade": "B"
+          },
+          {
+            "label": "Bosland et Baral 2007, HortScience 42(2), copie UC Davis",
+            "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-bhutjolokiahortsciart_0.pdf",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-test-de-gouteurs",
+      "icon": "taste",
+      "title": {
+        "fr": "Un test avec des goûteurs"
+      },
+      "text": {
+        "fr": "Le test d'origine dilue un extrait de piment jusqu'à ce que des goûteurs ne sentent plus la chaleur. Le nombre de dilutions donne les unités."
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU H-237 (B) : les échantillons sont dilués « jusqu'à ce que la chaleur ne soit plus détectée par les goûteurs » ; le résultat dépend du palais du goûteur et de sa sensibilité, et un goûteur ne peut traiter qu'un nombre limité d'échantillons. Le nombre de goûteurs et les rapports de dilution ne sont pas donnés par cette source : la page ne les cite pas."
+        },
+        "sources": [
+          {
+            "label": "NMSU, Bosland et Walker, H-237, How hot is that pepper? Measuring pungency",
+            "url": "https://pubs.nmsu.edu/_h/H237/",
+            "grade": "B"
+          },
+          {
+            "label": "Bosland, Coon et Reeves 2012, HortTechnology 22(4)",
+            "url": "https://journals.ashs.org/horttech/view/journals/horttech/22/4/article-p534.xml",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-appareil",
+      "icon": "flask",
+      "title": {
+        "fr": "Aujourd'hui, un appareil"
+      },
+      "text": {
+        "fr": "Un laboratoire dose les molécules du piquant avec un appareil, puis calcule les SHU. Le chiffre ne dépend plus de la langue d'un goûteur."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le détail de la méthode : « Comment mesure-t-on le piquant ? »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Bosland et Baral 2007 et Bosland, Coon et Reeves 2012 (A) : la chromatographie liquide haute performance (HPLC) est la méthode la plus précise et la plus efficace ; le résultat en parties par million est multiplié par 16. NMSU H-237 (B) : la méthode donne une mesure objective de la chaleur totale et de chaque molécule."
+        },
+        "sources": [
+          {
+            "label": "Bosland et Baral 2007, HortScience 42(2), copie UC Davis",
+            "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-bhutjolokiahortsciart_0.pdf",
+            "grade": "A"
+          },
+          {
+            "label": "Bosland, Coon et Reeves 2012, HortTechnology 22(4)",
+            "url": "https://journals.ashs.org/horttech/view/journals/horttech/22/4/article-p534.xml",
+            "grade": "A"
+          },
+          {
+            "label": "NMSU, Bosland et Walker, H-237, How hot is that pepper? Measuring pungency",
+            "url": "https://pubs.nmsu.edu/_h/H237/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "des-reperes",
+      "icon": "ruler",
+      "title": {
+        "fr": "Quelques repères"
+      },
+      "text": {
+        "fr": "Dans une étude, le poivron n'avait aucune molécule du piquant mesurable. Dans un même essai en champ, l'habanero et le Bhut Jolokia ont donné des chiffres très différents."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Poivron : rien de mesurable dans une étude."
+          },
+          {
+            "fr": "Habanero orange : environ 360 000 dans un essai."
+          },
+          {
+            "fr": "Bhut Jolokia : environ un million dans le même essai."
+          },
+          {
+            "fr": "Trinidad Moruga Scorpion : environ 1,2 million en moyenne dans un autre essai."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Bosland et Baral 2007 (A), tableau 2, essai répété à Las Cruces : Orange Habanero 357 729, Red Savina 248 556, Bhut Jolokia 1 001 304 SHU en moyenne. Bosland, Coon et Reeves 2012 (A) : Trinidad Moruga Scorpion 1 207 764 SHU en moyenne, Bhut Jolokia 1 019 687 la même année. González-Zamora et coll. 2013 (A) : sur huit variétés d'annuum, le poivron avait des capsaïcinoïdes non détectables. Ce sont des mesures d'un lieu et d'une année, pas des valeurs fixes pour la variété."
+        },
+        "sources": [
+          {
+            "label": "Bosland et Baral 2007, HortScience 42(2), copie UC Davis",
+            "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-bhutjolokiahortsciart_0.pdf",
+            "grade": "A"
+          },
+          {
+            "label": "Bosland, Coon et Reeves 2012, HortTechnology 22(4)",
+            "url": "https://journals.ashs.org/horttech/view/journals/horttech/22/4/article-p534.xml",
+            "grade": "A"
+          },
+          {
+            "label": "González-Zamora et coll. 2013, Molecules 18(11) (résumé, PubMed 24184818)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/24184818/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-records",
+      "icon": "trophy",
+      "title": {
+        "fr": "Les records annoncés"
+      },
+      "text": {
+        "fr": "Guinness annonce 2 693 000 en moyenne pour Pepper X, mesuré par une seule université. C'est un record annoncé, pas ce que tu récolteras."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Voir « La course au record, de Red Savina à Pepper X »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Guinness World Records 2023 (B) : Pepper X, 2 693 000 SHU en moyenne, mesurés par Winthrop University sur des fruits des quatre dernières années. Guinness 2013 (B) : Carolina Reaper, 1 569 300 SHU en moyenne, sans laboratoire nommé sur la page lue. Bosland, Coon et Reeves 2012 (A) : pour Guinness, un seul fruit suffit à établir un record pour certaines plantes. Les débats sur ces chiffres sont dans « La course au record » et « Pourquoi le chiffre SHU d'un superhot est toujours flou »."
+        },
+        "sources": [
+          {
+            "label": "Guinness World Records, Pepper X dethrones Carolina Reaper (2023)",
+            "url": "https://www.guinnessworldrecords.com/news/2023/10/pepper-x-dethrones-carolina-reaper-as-worlds-hottest-chilli-pepper-759706",
+            "grade": "B"
+          },
+          {
+            "label": "Guinness World Records, Smokin Ed's Carolina Reaper sets new record (2013)",
+            "url": "https://www.guinnessworldrecords.com/news/2013/11/confirmed-smokin-eds-carolina-reaper-sets-new-record-for-hottest-chilli-53033",
+            "grade": "B"
+          },
+          {
+            "label": "Bosland, Coon et Reeves 2012, HortTechnology 22(4)",
+            "url": "https://journals.ashs.org/horttech/view/journals/horttech/22/4/article-p534.xml",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ordre-de-grandeur",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Un ordre de grandeur"
+      },
+      "text": {
+        "fr": "Lis un nombre SHU comme un ordre de grandeur, du genre « autour du million ». Un fruit précis peut s'en écarter beaucoup."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le détail : « Pourquoi deux fruits de la même variété piquent différemment ? »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Bosland, Coon et Reeves 2012 (A) : dans un essai répété, des plants de Bhut Jolokia allaient de 279 315 à 1 578 548 SHU, et deux plants de Moruga dépassaient 2 millions pour une moyenne de 1,2 million. Les auteurs parlent d'une variabilité « dramatique » entre plants. Le chiffre d'un vendeur de graines sans laboratoire ni méthode nommés reste une annonce (grade D)."
+        },
+        "sources": [
+          {
+            "label": "Bosland, Coon et Reeves 2012, HortTechnology 22(4)",
+            "url": "https://journals.ashs.org/horttech/view/journals/horttech/22/4/article-p534.xml",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gouter-avec-prudence",
+      "icon": "shield",
+      "title": {
+        "fr": "Goûter : un adulte d'abord"
+      },
+      "text": {
+        "fr": "Un nombre ne remplace pas la prudence. Tu ne goûtes jamais un piment très fort, et un adulte coupe un tout petit morceau."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pour goûter, un adulte coupe un tout petit morceau. Retire les gants et lave-toi les mains avant."
+          },
+          {
+            "fr": "Ne frotte pas ton œil."
+          },
+          {
+            "fr": "Si ça touche l'œil : rince tout de suite à l'eau, et appelle un adulte en même temps."
+          },
+          {
+            "fr": "Voir « Manger un piment frais » et « Que faire en cas de contact avec les yeux ? »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "La règle est celle de « Manger un piment frais » : petit morceau coupé par un adulte, gants retirés et mains lavées pour goûter. Poison Control (B) : la capsaïcine irrite la peau et les yeux. Le geste pour l'œil est celui de « Que faire en cas de contact avec les yeux ? »."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          }
+        ]
+      }
+    }
   ]
 }

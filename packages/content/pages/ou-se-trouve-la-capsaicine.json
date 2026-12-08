@@ -1,22 +1,175 @@
 {
   "id": "ou-se-trouve-la-capsaicine",
   "domain": "27-science-du-piquant",
-  "title": { "fr": "Où se trouve la capsaïcine ?" },
+  "title": {
+    "fr": "Où se trouve la capsaïcine ?"
+  },
   "level": 1,
   "scope": "piment",
   "status": "published",
-  "summary": { "fr": "Tu localiseras le piquant surtout dans le placenta, pas au cœur de la graine." },
-  "body": [
-    { "kind": "infoRow", "items": [
-      { "fr": "PLACENTA · Principal lieu de synthèse et de concentration" },
-      { "fr": "GRAINES · Peuvent être couvertes de capsaïcinoïdes au contact" },
-      { "fr": "PÉRICARPE · Généralement moins concentré, avec des exceptions documentées" }
-    ] },
-    { "kind": "text", "text": { "fr": "Le placenta est le tissu clair qui porte les graines à l’intérieur du fruit. Retirer seulement les graines laisse donc une grande partie du tissu le plus piquant." } },
-    { "kind": "callout", "text": { "fr": "Dire « le piquant est dans les graines » est un raccourci trompeur. Il se trouve principalement dans le placenta qui les entoure." } }
-  ],
+  "summary": {
+    "fr": "Tu localiseras le piquant surtout dans le placenta, pas au cœur de la graine."
+  },
+  "brief": {
+    "fr": "Page niveau 1 en écrans. Placenta : Tanaka 2021 (A, résumé), Plants 2021 PMC8309139 (A, texte intégral), NMSU Circular 706 (B). Exceptions : pericarpe de quelques variétés très fortes (Tanaka 2021). Pas de pourcentage de répartition : celui de « Retirer graines et placenta » n'est pas redit. Sécurité gants, œil et goût visible."
+  },
+  "body": [],
   "related": [
-    "retirer-graines-et-placenta"
+    "retirer-graines-et-placenta",
+    "capsaicine",
+    "pourquoi-un-piment-pique",
+    "pourquoi-deux-fruits-de-la-meme-variete-piquent-differemment",
+    "utiliser-des-gants",
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "manger-un-piment-frais",
+    "placenta"
   ],
-  "tags": ["capsaicine", "piquant", "anatomie"]
+  "tags": [
+    "capsaicine",
+    "piquant",
+    "anatomie"
+  ],
+  "screens": [
+    {
+      "id": "le-placenta",
+      "icon": "pepper",
+      "title": {
+        "fr": "Le blanc qui porte les graines"
+      },
+      "text": {
+        "fr": "Ouvre un piment : le placenta est la partie blanche qui porte les graines. La plante y fabrique surtout sa capsaïcine."
+      },
+      "details": {
+        "text": {
+          "fr": "Plants 2021 (A, texte intégral) : le placenta est la région principale de synthèse de la capsaïcine. Tanaka et coll. 2021 (A, résumé) : la synthèse des capsaïcinoïdes est généralement limitée au septum placentaire. NMSU Circular 706 (B) : les capsaïcinoïdes sont produits dans des glandes ou vésicules du placenta du fruit."
+        },
+        "sources": [
+          {
+            "label": "Effect of Drought Stress on Capsaicin and Antioxidant Contents in Pepper Genotypes at Reproductive Stage, Plants 10(7), 2021 (texte intégral)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8309139/",
+            "grade": "A"
+          },
+          {
+            "label": "Tanaka et coll. 2021, Plant Cell Reports 40(10) (résumé, PubMed 34283265)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/34283265/",
+            "grade": "A"
+          },
+          {
+            "label": "NMSU, Circular 706, The chile cultivars of New Mexico State University, 1913-2022",
+            "url": "https://pubs.nmsu.edu/_circulars/CR706/index.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-graines",
+      "icon": "plant",
+      "title": {
+        "fr": "Les graines ne fabriquent rien"
+      },
+      "text": {
+        "fr": "Les graines ne fabriquent pas le piquant. Elles peuvent en porter un peu, parce qu'elles touchent le placenta."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "« Le piquant est dans les graines » est un raccourci trompeur."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU Circular 706 (B) : « les graines ne sont pas la source de la chaleur, mais elles peuvent entrer en contact avec les capsaïcinoïdes à cause de leur proximité avec le placenta ». Plants 2021 (A) : de la capsaïcine a aussi été extraite du péricarpe et de la graine, à cause de leur proximité avec la zone placentaire."
+        },
+        "sources": [
+          {
+            "label": "NMSU, Circular 706, The chile cultivars of New Mexico State University, 1913-2022",
+            "url": "https://pubs.nmsu.edu/_circulars/CR706/index.html",
+            "grade": "B"
+          },
+          {
+            "label": "Effect of Drought Stress on Capsaicin and Antioxidant Contents in Pepper Genotypes at Reproductive Stage, Plants 10(7), 2021 (texte intégral)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8309139/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-chair",
+      "icon": "fruit",
+      "title": {
+        "fr": "Et la chair du fruit ?"
+      },
+      "text": {
+        "fr": "Chez la plupart des piments, la chair n'en fabrique pas. Chez quelques variétés très fortes, elle en fabrique aussi."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Voir « Retirer graines et placenta »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Tanaka et coll. 2021 (A, résumé) : la synthèse est limitée au septum placentaire chez la plupart des accessions, mais elle a lieu aussi dans le péricarpe chez certaines variétés extrêmement piquantes, où la limite entre placenta et péricarpe est floue. Cette étude compare deux variétés : la page ne dit pas lesquelles sont concernées."
+        },
+        "sources": [
+          {
+            "label": "Tanaka et coll. 2021, Plant Cell Reports 40(10) (résumé, PubMed 34283265)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/34283265/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ouvrir-avec-prudence",
+      "icon": "glove",
+      "title": {
+        "fr": "Ouvrir un piment avec prudence"
+      },
+      "text": {
+        "fr": "Le blanc est la partie où le piquant est le plus concentré. Mets des gants pour ouvrir un piment, et laisse le couteau à un adulte."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Ne frotte pas ton œil."
+          },
+          {
+            "fr": "Si ça touche l'œil : rince tout de suite à l'eau, et appelle un adulte en même temps."
+          },
+          {
+            "fr": "Lave-toi les mains avant de toucher ton visage."
+          },
+          {
+            "fr": "Pour goûter, un adulte coupe un tout petit morceau. Retire les gants et lave-toi les mains avant."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Plants 2021 (A) : le placenta est la région principale de synthèse. Poison Control (B) : la capsaïcine peut irriter la peau et les yeux. Les gestes sont ceux de « Utiliser des gants », « Que faire en cas de contact avec les yeux ? » et « Manger un piment frais ». La part de piquant que garde la chair après retrait du blanc est dans « Retirer graines et placenta »."
+        },
+        "sources": [
+          {
+            "label": "Effect of Drought Stress on Capsaicin and Antioxidant Contents in Pepper Genotypes at Reproductive Stage, Plants 10(7), 2021 (texte intégral)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8309139/",
+            "grade": "A"
+          },
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
 }

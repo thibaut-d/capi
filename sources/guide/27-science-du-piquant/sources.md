@@ -113,3 +113,27 @@ Tentés sans succès : aucune source lue ne mesure combien de temps la capsaïci
 ## Pages « Stress et piquant » et « Capsaïcine » réécrites en écrans (2026-12-06)
 
 Lectures et copies dans `tmp/pq/` ; détail des sources dans `sources/guide/33-superhots/sources.md` (section « Lot de quatre pages : YouTube et TikTok… »). Études lues : Jeeatid 2018, Plants 2021 (PMC8309139, texte intégral), González-Zamora 2013, Zhang 2020, Uarrota 2021, Antonious et Jarret 2006, Caterina 1997 (résumés), Gavilán 2018. Aucune dose ni recette donnée comme sûre.
+
+## Cinq pages réécrites en écrans : Échelle de Scoville, Comment mesure-t-on le piquant, TRPV1, Où se trouve la capsaïcine, Deux fruits (2026-12-08)
+
+Lot « conv-piquant ». Copies de lecture dans `tmp/` (préfixe `conv-piquant-`).
+
+- [Bosland et Baral 2007, HortScience 42(2), copie UC Davis](https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-bhutjolokiahortsciart_0.pdf) (A) · **texte intégral** lu (PDF, extraction locale) : SHU de Scoville 1912, HPLC, ppm fois 16, 25 fruits mûrs sur au moins 10 plants, tableau 2 (Bhut Jolokia 1 001 304, Orange Habanero 357 729, Red Savina 248 556), deux autres laboratoires 927 199 et 879 953. Pages : Échelle, Comment mesure-t-on.
+- [Bosland, Coon et Reeves 2012, HortTechnology 22(4)](https://journals.ashs.org/horttech/view/journals/horttech/22/4/article-p534.xml) (A) · **texte intégral** lu par `scripts/fetch-with-chrome.mjs` (WebFetch : 403) : définition du SHU, HPLC, plage des plants (Bhut Jolokia 279 315 à 1 578 548, Moruga moyenne 1 207 764), 78 % (Harvell et Bosland 1997, cité), fruits d'un même plant (Zewdie et Bosland 2000, cité), un seul fruit pour Guinness. Zewdie et Bosland 2000 et Harvell et Bosland 1997 ne sont pas lus eux-mêmes. Pages : Échelle, Comment mesure-t-on, Deux fruits.
+- [NMSU H-237, How hot is that pepper? Measuring pungency](https://pubs.nmsu.edu/_h/H237/) (B) · texte lu par WebFetch : trois méthodes, limites du test des goûteurs, HPLC, plus de 5 000 échantillons. La page ne donne ni date, ni nombre de goûteurs, ni facteur ppm vers SHU. Pages : Échelle, Comment mesure-t-on.
+- [Chile Pepper Institute, Heat](https://cpi.nmsu.edu/chile-info/heat.html) (B) · lu par WebFetch : pas de test HPLC ou SHU pour le public. Page : Comment mesure-t-on.
+- [Guinness 2023, Pepper X](https://www.guinnessworldrecords.com/news/2023/10/pepper-x-dethrones-carolina-reaper-as-worlds-hottest-chilli-pepper-759706) et [Guinness 2013, Carolina Reaper](https://www.guinnessworldrecords.com/news/2013/11/confirmed-smokin-eds-carolina-reaper-sets-new-record-for-hottest-chilli-53033) (B) · lus par WebFetch : 2 693 000 (Winthrop University, quatre dernières années) et 1 569 300, dits en moyennes annoncées. Page : Échelle.
+- [González-Zamora et coll. 2013, Molecules 18(11)](https://pubmed.ncbi.nlm.nih.gov/24184818/) (A) · résumé PubMed : poivron non détectable, chiltepín 31,84 mg par gramme sec, chaleur plus ou moins selon la variété. Pages : Échelle, Deux fruits.
+- [Caterina et coll. 1997](https://pubmed.ncbi.nlm.nih.gov/9349813/), [Tominaga et Tominaga 2005](https://pubmed.ncbi.nlm.nih.gov/15971082/), [Spicarová et Palecek 2008](https://pubmed.ncbi.nlm.nih.gov/18481913/) (A) · résumés PubMed : canal à cations activé par la capsaïcine, seuil de chaleur supérieur à 43 °C (les deux revues). Page : TRPV1.
+- [Revue systématique 2026, capsaïcine et douleurs orofaciales, Int J Mol Sci 27(16)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13513309/) (A, CC BY) · texte intégral lu par WebFetch sur les 100 000 premiers caractères : agoniste sélectif de TRPV1, période réfractaire après activation. Le texte ne parle pas de contrôle médical. Page : TRPV1.
+- [Green 1989, Neuroscience Letters 107](https://pubmed.ncbi.nlm.nih.gov/2616028/) (A) · résumé PubMed : sensibilisation puis désensibilisation sur la langue à 3 ppm. Page : TRPV1.
+- [Tanaka et coll. 2021, Plant Cell Reports 40(10)](https://pubmed.ncbi.nlm.nih.gov/34283265/) (A) · résumé PubMed : synthèse limitée au septum placentaire, sauf quelques variétés très piquantes où elle a lieu dans le péricarpe. Page : Où se trouve.
+- [Plants 10(7), 2021, PMC8309139](https://pmc.ncbi.nlm.nih.gov/articles/PMC8309139/) (A, CC BY) · texte intégral (copie `tmp/pq/epmc-PMC8309139.xml`) : placenta, région principale de synthèse, graines et péricarpe par proximité. Pages : Où se trouve, Deux fruits.
+- [NMSU Circular 706](https://pubs.nmsu.edu/_circulars/CR706/index.html) (B) · copie `tmp/cu/nmsu-cr706.txt` : les graines ne sont pas la source de chaleur. Page : Où se trouve.
+- [Fayos et coll. 2017, Molecules 22(5)](https://pubmed.ncbi.nlm.nih.gov/28467391/) (A, CC BY) · résumé PubMed : malagueta, hausse entre les jours 12 et 33, baisse de 3,3 % entre 33 et 40. Page : Deux fruits.
+- Poison Control (B), gestes de sécurité : déjà lu, voir les sections précédentes.
+
+Tentés sans succès :
+- Revue sur le site de liaison de la capsaïcine (PMC5326624) : protégée par un contrôle anti-robot, non lue : la page TRPV1 ne décrit pas le site de liaison.
+- Scoville 1912, Note on Capsicum, J. Am. Pharm. Assoc. : article ni lu ni trouvé, cité seulement comme référence de Bosland 2012. La page ne dit rien de plus sur Scoville que sa date.
+- Les fiches brouillon de l'ancien dossier Échelle de Scoville (« 10 000 SHU n'est pas deux fois plus douloureux que 5 000 SHU », « petit piment plus fort qu'un gros ») : aucune source lue, non reprises.

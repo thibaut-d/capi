@@ -10,47 +10,238 @@
   "summary": {
     "fr": "Tu verras pourquoi le nom d'une variété ne suffit pas à prédire la force exacte d'un fruit."
   },
-  "body": [
-    {
-      "kind": "keyPoints",
-      "items": [
-        {
-          "fr": "Gènes du plant"
-        },
-        {
-          "fr": "Température et lumière"
-        },
-        {
-          "fr": "Disponibilité en eau"
-        },
-        {
-          "fr": "Stade du fruit"
-        },
-        {
-          "fr": "Interaction entre variété et environnement"
-        }
-      ]
-    },
-    {
-      "kind": "text",
-      "text": {
-        "fr": "Les capsaïcinoïdes peuvent augmenter pendant une partie du développement puis se stabiliser ou diminuer. Un stress hydrique n'a pas le même effet sur tous les cultivars."
-      }
-    },
-    {
-      "kind": "callout",
-      "text": {
-        "fr": "Deux fruits du même plant peuvent différer. Une fourchette Scoville décrit une population, pas chaque bouchée."
-      }
-    }
-  ],
+  "brief": {
+    "fr": "Page niveau 2 en écrans. Plage entre plants : Bosland, Coon et Reeves 2012 (A, texte intégral, essai répété avec témoins). Gènes et environnement et 78 % : même article citant Harvell et Bosland 1997 et Zewdie et Bosland 2000 (non lus eux-mêmes, dit). Âge du fruit : Fayos 2017 (A, résumé, un seul cultivar frutescens). Eau et chaleur : renvoi à « Stress et piquant ». La lumière n'est pas citée faute de source lue. Sécurité goût visible."
+  },
+  "body": [],
   "related": [
+    "stress-et-piquant",
     "pourquoi-le-chiffre-shu-d-un-superhot-est-toujours-flou",
-    "stress-et-piquant"
+    "echelle-de-scoville",
+    "comment-mesure-t-on-le-piquant",
+    "capsaicine",
+    "ou-se-trouve-la-capsaicine",
+    "manger-un-piment-frais",
+    "pourquoi-un-piment-pique"
   ],
   "tags": [
     "capsaicine",
     "variabilite",
     "piquant"
+  ],
+  "screens": [
+    {
+      "id": "un-nom-ne-suffit-pas",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Un nom ne dit pas tout"
+      },
+      "text": {
+        "fr": "Deux fruits de la même variété peuvent piquer très différemment. Le nom d'une variété donne une fourchette, pas la force d'un fruit."
+      },
+      "details": {
+        "text": {
+          "fr": "Bosland, Coon et Reeves 2012 (A) : le piquant dépend du patrimoine génétique du plant et de l'environnement, et il peut varier beaucoup entre plants d'une même variété cultivés dans un même champ la même année."
+        },
+        "sources": [
+          {
+            "label": "Bosland, Coon et Reeves 2012, HortTechnology 22(4)",
+            "url": "https://journals.ashs.org/horttech/view/journals/horttech/22/4/article-p534.xml",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plants-tres-differents",
+      "icon": "chili",
+      "title": {
+        "fr": "Même variété, plants très différents"
+      },
+      "text": {
+        "fr": "Dans un essai en champ, le Bhut Jolokia allait d'environ 280 000 à 1 580 000 selon le plant. Tous poussaient dans le même champ."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le Trinidad Moruga Scorpion avait une moyenne de 1,2 million."
+          },
+          {
+            "fr": "Deux de ses plants dépassaient 2 millions."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Bosland, Coon et Reeves 2012 (A), essai répété avec témoin, 2011, Las Cruces : Bhut Jolokia de 279 315 à 1 578 548 SHU par plant, Moruga 1 207 764 en moyenne, de 1 084 762 à 2 009 231 selon le plant. Un effet significatif du bloc de la parcelle est aussi observé (P = 0,0003)."
+        },
+        "sources": [
+          {
+            "label": "Bosland, Coon et Reeves 2012, HortTechnology 22(4)",
+            "url": "https://journals.ashs.org/horttech/view/journals/horttech/22/4/article-p534.xml",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "genes-et-lieu",
+      "icon": "dna",
+      "title": {
+        "fr": "Les gènes et le lieu"
+      },
+      "text": {
+        "fr": "Le piquant dépend des gènes du plant et du lieu où il pousse. Des plants identiques peuvent piquer plus que la moyenne du champ."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Des plants génétiquement identiques ont donné des fruits jusqu'à 78 % plus forts que la moyenne du champ."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Bosland, Coon et Reeves 2012 (A) rapportent, d'après Harvell et Bosland 1997, que des plants génétiquement identiques avaient des niveaux jusqu'à 78 % supérieurs à la moyenne du champ, ce qui indique une contribution importante de l'environnement. Harvell et Bosland 1997 et Zewdie et Bosland 2000 n'ont pas été lus eux-mêmes : la page ne reprend que ce que l'article de 2012 en dit."
+        },
+        "sources": [
+          {
+            "label": "Bosland, Coon et Reeves 2012, HortTechnology 22(4)",
+            "url": "https://journals.ashs.org/horttech/view/journals/horttech/22/4/article-p534.xml",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sur-le-meme-plant",
+      "icon": "plant",
+      "title": {
+        "fr": "Sur le même plant"
+      },
+      "text": {
+        "fr": "Des fruits pris à des endroits différents du même plant ont montré des piquants significativement différents."
+      },
+      "details": {
+        "text": {
+          "fr": "Bosland, Coon et Reeves 2012 (A) : d'après Zewdie et Bosland 2000, les fruits de différentes zones d'un même plant avaient des niveaux de chaleur significativement différents. Zewdie et Bosland 2000 n'est lu que par cette citation. Le sens de la différence (haut ou bas du plant) n'est pas donné : la page ne le dit pas."
+        },
+        "sources": [
+          {
+            "label": "Bosland, Coon et Reeves 2012, HortTechnology 22(4)",
+            "url": "https://journals.ashs.org/horttech/view/journals/horttech/22/4/article-p534.xml",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-age-du-fruit",
+      "icon": "hourglass",
+      "title": {
+        "fr": "L'âge du fruit"
+      },
+      "text": {
+        "fr": "Chez le malagueta, une variété de piment, les molécules du piquant ont monté entre les jours 12 et 33, puis un peu baissé."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "C'est une seule variété, cultivée en serre à température contrôlée."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Fayos et coll. 2017 (A, résumé) : malagueta (Capsicum frutescens), serre à température et humidité contrôlées ; forte hausse de la teneur totale en capsaïcinoïdes entre les jours 12 et 33, puis baisse de 3,3 % entre les jours 33 et 40. Le résumé lu n'indique pas le point de départ du comptage des jours. Résultat d'une variété : la page ne le généralise pas."
+        },
+        "sources": [
+          {
+            "label": "Fayos et coll. 2017, Molecules 22(5) (résumé, PubMed 28467391)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/28467391/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eau-et-chaleur",
+      "icon": "drop",
+      "title": {
+        "fr": "L'eau et la chaleur"
+      },
+      "text": {
+        "fr": "L'eau et la chaleur peuvent jouer, mais pas de la même façon pour toutes les variétés. Le détail est dans « Stress et piquant »."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le moment du manque d'eau compte aussi."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Plants 2021 (A) : l'effet d'un stress hydrique sur la capsaïcine dépend du stade (floraison ou formation du fruit) et du génotype. González-Zamora et coll. 2013 (A) : sur huit variétés d'annuum, une température élevée a fait monter la teneur de certaines et baisser celle d'autres. Aucune de ces études ne donne un geste sûr pour faire piquer plus."
+        },
+        "sources": [
+          {
+            "label": "Effect of Drought Stress on Capsaicin and Antioxidant Contents in Pepper Genotypes at Reproductive Stage, Plants 10(7), 2021 (texte intégral)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8309139/",
+            "grade": "A"
+          },
+          {
+            "label": "González-Zamora et coll. 2013, Molecules 18(11) (résumé, PubMed 24184818)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/24184818/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lire-une-fourchette",
+      "icon": "scales",
+      "title": {
+        "fr": "Lire une fourchette"
+      },
+      "text": {
+        "fr": "Une fourchette Scoville décrit un groupe de fruits, pas chaque bouchée. Goûte toujours un petit bout avant de t'en servir."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pour goûter, un adulte coupe un tout petit morceau. Retire les gants et lave-toi les mains avant."
+          },
+          {
+            "fr": "Un enfant ne goûte jamais un piment très fort."
+          },
+          {
+            "fr": "Voir « Manger un piment frais »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Bosland, Coon et Reeves 2012 (A) : les chiffres de chaleur peuvent porter sur un fruit, un plant ou une moyenne. La règle de dégustation est celle de « Manger un piment frais ». Pour lire un chiffre de superhot : « Pourquoi le chiffre SHU d'un superhot est toujours flou »."
+        },
+        "sources": [
+          {
+            "label": "Bosland, Coon et Reeves 2012, HortTechnology 22(4)",
+            "url": "https://journals.ashs.org/horttech/view/journals/horttech/22/4/article-p534.xml",
+            "grade": "A"
+          },
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          }
+        ]
+      }
+    }
   ]
 }
