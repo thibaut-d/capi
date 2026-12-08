@@ -11,7 +11,7 @@
     "fr": "Tu sauras pourquoi une graine veut un terreau humide, jamais détrempé, et comment le régler."
   },
   "brief": {
-    "fr": "Rôle de l'humidité dans la germination : l'eau entre dans la graine, mais un terreau détrempé la prive d'air et la fait pourrir. Message : humide et constant, jamais détrempé. Sources : Penn State (B), Zaghdoud 2023 (A), Watkins et Cantliffe 1983 (A), Iowa State, Utah State, Minnesota, Alabama (B). Aucun pourcentage d'humidité du terreau n'existe dans les sources lues : la page donne le geste de l'éponge essorée. L'infographie du dossier source n'est pas utilisée. Pas de photo libre : picto."
+    "fr": "Rôle de l'humidité dans la germination : l'eau entre dans la graine, mais un terreau détrempé la prive d'air et la fait pourrir. Message : humide et constant, jamais détrempé. Sources : Penn State (B), Zaghdoud 2023 (A), Watkins et Cantliffe 1983 (A), Iowa State, Utah State, Minnesota, Alabama (B). Aucun pourcentage valable pour un godet : Penn State donne 50 à 75 % de la capacité au champ pour un sol de jardin, non repris. La page donne le geste de l'éponge essorée. L'infographie du dossier source n'est pas utilisée. Pas de photo libre : picto."
   },
   "body": [],
   "related": [
@@ -32,17 +32,17 @@
   ],
   "screens": [
     {
-      "id": "l-eau-reveille",
-      "icon": "droplet",
+      "id": "elle-respire",
+      "icon": "leaf",
       "title": {
-        "fr": "L'eau réveille la graine"
+        "fr": "Elle a aussi besoin d'air"
       },
       "text": {
-        "fr": "Une graine sèche doit d'abord boire. En buvant, elle gonfle, sa coque s'amollit et la germination démarre."
+        "fr": "Une graine qui boit s'éveille et respire. Dans un terreau détrempé, l'eau remplit les petits vides et l'air ne passe plus."
       },
       "details": {
         "text": {
-          "fr": "Penn State : la graine absorbe l'eau, sa coque gonfle et s'amollit, puis la racine sort. Zaghdoud et coll. 2023 décrivent trois temps d'absorption d'eau : une entrée rapide, un palier où la graine se prépare, puis une nouvelle absorption quand la racine sort. Watkins et Cantliffe 1983, sur le poivron : l'endosperme, le tissu de réserve qui retient la racine, devient moins résistant à mesure que la graine reste imbibée. Ces trois textes décrivent la graine, pas un taux d'humidité du terreau."
+          "fr": "L'entrée de l'eau est décrite dans « Comment germe une graine ? ». Penn State : la graine absorbe l'eau, sa coque gonfle et s'amollit, puis la racine sort, et elle respire : si le milieu est mal aéré par un arrosage excessif ou un tassement, le gaz carbonique ne s'éloigne pas de la graine. Zaghdoud et coll. 2023 décrivent trois temps d'absorption d'eau : une entrée rapide, un palier, puis une nouvelle absorption quand la racine sort. Watkins et Cantliffe 1983, sur le poivron : l'endosperme, le tissu de réserve qui retient la racine, devient moins résistant à mesure que la graine reste imbibée. Iowa State : les graines ont besoin d'oxygène et peuvent pourrir si elles baignent dans l'eau. Alabama (production de plants) : les petits pores d'un substrat retiennent l'eau, les grands laissent passer l'air, et un substrat plus tassé a moins de pores. Penn State parle d'un risque d'asphyxie de la graine, sans mesure sur le piment dans un godet. Ce sont des textes généraux sur les graines et les substrats. Watkins et Cantliffe 1983 : en laboratoire, un air très riche en oxygène hâte la levée du poivron à 25 °C et la ralentit à 15 °C. Ce n'est pas un réglage de germoir. Sallaku et coll. 2020 : les auteurs citent un manque d'oxygène possible après un trempage très long chez d'autres plantes (soja, pois chiche) et ne trouvent rien de plus au-delà de 48 heures sur le poivron."
         },
         "sources": [
           {
@@ -55,28 +55,6 @@
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10002511/",
             "grade": "A"
           },
-          {
-            "label": "Watkins et Cantliffe 1983, Plant Physiology 72 (résumé)",
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1066184/",
-            "grade": "A"
-          }
-        ]
-      }
-    },
-    {
-      "id": "elle-respire",
-      "icon": "leaf",
-      "title": {
-        "fr": "Elle a aussi besoin d'air"
-      },
-      "text": {
-        "fr": "Une graine qui germe respire. Dans un terreau détrempé, l'eau remplit les petits vides et l'air ne passe plus."
-      },
-      "details": {
-        "text": {
-          "fr": "Iowa State : les graines ont besoin d'oxygène et peuvent pourrir si elles baignent dans l'eau. Alabama (production de plants) : les petits pores d'un substrat retiennent l'eau, les grands laissent passer l'air, et un substrat plus tassé a moins de pores. Ce sont des textes généraux sur les graines et les substrats, aucun ne mesure l'oxygène autour d'une graine de piment dans un godet. Watkins et Cantliffe 1983 : en laboratoire, un air très riche en oxygène hâte la levée du poivron à 25 °C et la ralentit à 15 °C. Ce n'est pas un réglage de germoir. Sallaku et coll. 2020 : les auteurs citent un manque d'oxygène possible après un trempage très long chez d'autres plantes (soja, pois chiche) et ne trouvent rien de plus au-delà de 48 heures sur le poivron."
-        },
-        "sources": [
           {
             "label": "Iowa State University Extension, How to successfully start seed indoors",
             "url": "https://yardandgarden.extension.iastate.edu/how-to/how-successfully-start-seed-indoors",
@@ -130,7 +108,7 @@
       },
       "details": {
         "text": {
-          "fr": "Iowa State : si le milieu sèche, la graine perd l'eau qu'elle avait bue et meurt. Utah State : mélange semblable à une éponge essorée, trop mouillé si l'on peut en presser de l'eau, et pas de zones sèches avant la levée. Penn State (fonte des semis) : le risque est le plus fort avec un terreau très humide et un air très humide. Les deux colonnes viennent de ces fiches écrites pour les légumes en général. Aucune ne chiffre le « trop » en pourcentage d'eau."
+          "fr": "Iowa State : si le milieu sèche, la graine perd l'eau qu'elle avait bue et meurt. Utah State : mélange semblable à une éponge essorée, trop mouillé si l'on peut en presser de l'eau, et pas de zones sèches avant la levée. Penn State (fonte des semis) : le risque est le plus fort avec un terreau très humide et un air très humide. Les deux colonnes viennent de ces fiches écrites pour les légumes en général. Aucune ne chiffre le « trop » en pourcentage d'eau. Penn State donne 50 à 75 % de la capacité au champ pour un sol de jardin : ce n'est pas un chiffre pour un godet, il n'est pas repris."
         },
         "sources": [
           {
@@ -146,6 +124,11 @@
           {
             "label": "University of Minnesota Extension, Starting seeds indoors",
             "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Seed and seedling biology",
+            "url": "https://extension.psu.edu/seed-and-seedling-biology",
             "grade": "B"
           }
         ]
@@ -164,22 +147,16 @@
         "kind": "stepFlow",
         "items": [
           {
-            "fr": "Mouille et mélange le terreau dans un bac."
-          },
-          {
             "fr": "Serre une poignée : elle reste humide et ne coule pas."
           },
           {
             "fr": "Remplis les godets sans tasser le terreau."
-          },
-          {
-            "fr": "Vide l'eau qui reste sous les godets."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Utah State : un mélange déjà mouillé rend l'arrosage plus facile et empêche les graines d'être emportées. Minnesota : trous de drainage au fond, eau en trop vidée du plateau. Alabama : plus un substrat est tassé, moins il garde d'air. « Sans tasser » est la lecture de cette dernière phrase. La page « Semer » dit pourtant de tasser doucement du bout du doigt la graine posée : les deux gestes ne portent pas sur la même chose, ici le remplissage des godets. Pour l'arrosage après le semis, voir « Arroser pendant la germination »."
+          "fr": "Utah State : un mélange déjà mouillé rend l'arrosage plus facile et empêche les graines d'être emportées, et il ne faut pas compresser le mélange avec les mains. Minnesota : trous de drainage au fond, eau en trop vidée du plateau. Alabama : plus un substrat est tassé, moins il garde d'air. La page « Semer » dit pourtant de tasser doucement du bout du doigt la graine posée : les deux gestes ne portent pas sur la même chose, ici le remplissage des godets. Les gestes d'arrosage sont dans « Arroser pendant la germination »."
         },
         "sources": [
           {
@@ -204,10 +181,10 @@
       "id": "couvercle-et-tapis",
       "icon": "heat",
       "title": {
-        "fr": "Couvercle et tapis changent tout"
+        "fr": "La buée dit trop d'humidité"
       },
       "text": {
-        "fr": "Un couvercle garde l'humidité, un tapis chauffant assèche le terreau plus vite. De la buée sous le couvercle dit qu'il fait très humide."
+        "fr": "Un couvercle garde l'humidité. De la buée dessous dit qu'il fait très humide."
       },
       "block": {
         "kind": "doDont",
@@ -224,7 +201,7 @@
       },
       "details": {
         "text": {
-          "fr": "Minnesota : un dôme garde l'humidité et la chaleur, les tapis assèchent le mélange plus vite. UVM : de la buée invite à aérer, car trop d'humidité peut faire pourrir les graines. Clemson : les graines sont très sensibles au dessèchement. Le détail des gestes est dans « Arroser pendant la germination » et « Cultiver sous mini-serre »."
+          "fr": "Minnesota : un dôme garde l'humidité et aide à garder la chaleur. UVM : s'il y a de la condensation, ôter ou aérer le couvercle, car trop d'humidité peut faire pourrir les graines. Clemson : les graines sont très sensibles au dessèchement. Par prudence, la page invite à regarder le godet plus souvent avec un tapis chauffant : aucune source lue ne le dit. Le détail des gestes est dans « Arroser pendant la germination » et « Cultiver sous mini-serre »."
         },
         "sources": [
           {
