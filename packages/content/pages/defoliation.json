@@ -23,7 +23,10 @@
     "humidite-et-maladies",
     "pas-assez-de-lumiere",
     "hygiene-du-materiel",
-    "taille-de-formation"
+    "taille-de-formation",
+    "nouaison",
+    "pincement",
+    "topping"
   ],
   "tags": [
     "defoliation",
@@ -98,7 +101,7 @@
         "fr": "Les feuilles du bas"
       },
       "text": {
-        "fr": "Des guides retirent les feuilles du bas, pour que la terre ne les éclabousse pas. Ils laissent la tige nue sur 15 à 20 cm."
+        "fr": "Des guides retirent les feuilles du bas d'un plant déjà grand. Ils laissent la tige nue sur 15 à 20 cm."
       },
       "block": {
         "kind": "infoRow",
@@ -111,12 +114,15 @@
           },
           {
             "fr": "Sur un chinense très fort : seulement 15 à 20 cm."
+          },
+          {
+            "fr": "Pas pour un petit plant d'étagère : à 30 cm de haut, cela retirerait presque toute la plante."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Pepper Geek (E) : garder les 6 à 8 premiers pouces de tige sans feuilles, pour limiter les éclaboussures de terre, qui peut porter des microbes. Seules les feuilles partent, jamais les branches. Savvy Gardening (D) : même hauteur, aussi contre les limaces et les escargots qui montent sur les feuilles proches du sol. Illinois Extension (C) : sur un plant annuum établi d'environ 60 cm, retirer les feuilles des 30 premiers cm, et seulement 15 à 20 cm sur un chinense très fort, comme l'habanero, le scorpion ou le Reaper. Aucun essai ne mesure ce geste."
+          "fr": "Pepper Geek (E) : garder les 6 à 8 premiers pouces de tige sans feuilles, pour limiter les éclaboussures de terre, qui peut porter des microbes. Seules les feuilles partent, jamais les branches. Savvy Gardening (D) : même hauteur, aussi contre les limaces et les escargots qui montent sur les feuilles proches du sol. Illinois Extension (C) : sur un plant annuum établi d'environ 60 cm, retirer les feuilles des 30 premiers cm, et seulement 15 à 20 cm sur un chinense très fort, comme l'habanero, le scorpion ou le Reaper. Aucun essai ne mesure ce geste. Un piment tenu à 30 cm sur une étagère ne s'y prête pas : voir « Taille pour limiter la hauteur »."
         },
         "sources": [
           {
@@ -173,28 +179,31 @@
       "id": "moins-de-feuilles",
       "icon": "fruit",
       "title": {
-        "fr": "Moins de feuilles, moins de fruits"
+        "fr": "Les feuilles nourrissent les fruits"
       },
       "text": {
-        "fr": "Les feuilles fabriquent le sucre dont les fruits ont besoin. Dans un essai sur des poivrons, enlever beaucoup de feuilles a fait nouer moins de fleurs."
+        "fr": "Les feuilles fabriquent le sucre dont les fruits ont besoin. Dans un essai en serre sur des poivrons, enlever des feuilles a réduit le nombre de fleurs qui deviennent un fruit."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Sans retrait : 78 % des fleurs ont noué."
+            "fr": "Poivrons de serre : quatre fleurs suivies par plant, aux étages 4 et 5."
           },
           {
-            "fr": "20 et 40 % des feuilles retirées : 69 et 67 %."
+            "fr": "Sans feuille retirée : 78 fleurs sur 100 ont donné un fruit."
           },
           {
-            "fr": "60 et 80 % des feuilles retirées : 50 % dans les deux cas."
+            "fr": "20 et 40 % des feuilles du bas retirées : 69 et 67 sur 100."
+          },
+          {
+            "fr": "60 et 80 % retirées : 50 sur 100 dans les deux cas."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Heuvelink et coll. 2004 (A) : poivron Mazurka en serre vitrée, une tige principale par plant, 0, 20, 40, 60 ou 80 % des feuilles retirées sous le quatrième nœud. Ils ont mesuré la nouaison de quelques fleurs aux nœuds 4 et 5 : 78, 69, 67, 50 et 50 %. Le résumé de l'article dit seulement que le retrait de feuilles baisse la nouaison, les chiffres viennent de l'extrait du texte. Epic Gardening (D) : moins de feuilles, c'est moins de sucres et moins d'énergie, et un effeuillage large peut nuire à la récolte en fin de saison. Poivron de serre : à ne pas transposer sans réserve à un piment en pot."
+          "fr": "Heuvelink et coll. 2004 (A) : poivron Mazurka en serre vitrée, une tige principale par plant, 0, 20, 40, 60 ou 80 % des feuilles retirées sous le quatrième nœud. Ils ont mesuré la nouaison de quelques fleurs aux nœuds 4 et 5 : 78, 69, 67, 50 et 50 %. Le résumé de l'article dit seulement que le retrait de feuilles baisse la nouaison, les chiffres viennent de l'extrait du texte. Epic Gardening (D) : moins de feuilles, c'est moins de sucres et moins d'énergie, et un effeuillage large peut nuire à la récolte en fin de saison. Poivron de serre : à ne pas transposer sans réserve à un piment en pot. La nouaison est la part des fleurs qui deviennent un fruit. Seules quatre fleurs aux nœuds 4 et 5 de chaque plant ont été suivies : le résultat ne dit pas ce qui se passe pour toutes les fleurs. Dès 20 % de feuilles retirées, la nouaison baissait de 78 à 69 %."
         },
         "sources": [
           {
@@ -223,7 +232,7 @@
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Fin de saison : des guides retirent les feuilles qui couvrent les fruits, pour qu'ils prennent leur couleur."
+            "fr": "Fin de saison : un guide américain retire les feuilles qui couvrent les fruits, pour qu'ils prennent leur couleur."
           },
           {
             "fr": "Fruits jeunes : la peau peut brûler au plein soleil."
@@ -260,13 +269,13 @@
         "fr": "Combien en retirer ?"
       },
       "text": {
-        "fr": "Des guides disent de ne jamais retirer plus d'un tiers des feuilles d'un coup. Un guide allemand dit de retirer peu, et au bon endroit."
+        "fr": "Un guide américain dit de ne pas retirer plus d'un tiers des feuilles. Un guide allemand dit d'en retirer peu, au bon endroit."
       },
       "block": {
         "kind": "doDont",
         "do": [
           {
-            "fr": "Retire les feuilles mortes ou malades."
+            "fr": "Avec un adulte, retire les feuilles mortes ou malades."
           },
           {
             "fr": "Retire les feuilles du bas qui touchent la terre."
@@ -274,7 +283,7 @@
         ],
         "dont": [
           {
-            "fr": "Ne retire pas plus d'un tiers des feuilles d'un coup."
+            "fr": "Un guide américain conseille de ne pas retirer plus d'un tiers des feuilles."
           },
           {
             "fr": "Par prudence, ne retire pas les feuilles qui ombragent un jeune fruit."
@@ -286,7 +295,7 @@
       },
       "details": {
         "text": {
-          "fr": "Epic Gardening (D) : ne pas retirer plus d'un tiers du total des feuilles. Beetliebe (D) : des gestes ciblés valent mieux qu'un éclaircissage radical, et le bon moment est quand le plant pousse bien, sans stress de chaleur. Ces repères viennent de guides, pas d'essais. « Par prudence » : ne pas effeuiller un plant fatigué, en forte chaleur ou juste rempoté, et ne pas retirer les feuilles qui ombragent un jeune fruit."
+          "fr": "Epic Gardening (D) : ne pas retirer plus d'un tiers du total des feuilles. Beetliebe (D) : des gestes ciblés valent mieux qu'un éclaircissage radical, et le bon moment est quand le plant pousse bien, sans stress de chaleur. Ces repères viennent de guides, pas d'essais. « Par prudence » : ne pas effeuiller un plant fatigué, en forte chaleur ou juste rempoté, et ne pas retirer les feuilles qui ombragent un jeune fruit. Le tiers n'est pas une limite démontrée : dans l'essai de Heuvelink, 20 % de feuilles retirées baissaient déjà la nouaison."
         },
         "sources": [
           {

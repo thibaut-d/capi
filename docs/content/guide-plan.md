@@ -666,10 +666,10 @@ deviennent aussi une porte d'entrée, à côté des parcours.
 - Pincement ✎ · 1 · ★
 - Topping · 2 · ★
 - Taille de formation · 2 · 🌶
-- Taille pour limiter la hauteur ✎ ✂ · 1 · 🌶 — *le piment pousse par fourches ; trois leviers avant les ciseaux (variété, pot, lumière) ; méthode en huit gestes et coût de chaque pincement ; par espèce : annuum petits fruits facile, chinense lent, baccatum à plier ; synthèse et données dans [compact-pruning-notes.md](compact-pruning-notes.md) et [compact-pruning-evidence.json](compact-pruning-evidence.json)*
-- Taille et rendement · 2 · 🌶
+- Taille pour limiter la hauteur ✎ ✂ · 2 · 🌶 — *le piment pousse par fourches ; trois leviers avant les ciseaux (variété, pot, lumière) ; méthode en huit gestes et coût de chaque pincement ; par espèce : annuum petits fruits facile, chinense lent, baccatum à plier ; synthèse et données dans [compact-pruning-notes.md](compact-pruning-notes.md) et [compact-pruning-evidence.json](compact-pruning-evidence.json)*
+- Taille et rendement · 3 · 🌶
 - Taille et précocité · 2 · 🌶
-- Défoliation · 3 · ★
+- Défoliation · 2 · ★
 - Tuteurage · 1 · ★
 - Palissage · 2 · ★
 - LST : plier plutôt que couper ◆ · 1 · ★
