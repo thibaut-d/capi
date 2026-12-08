@@ -2673,3 +2673,10 @@ Trois photos libres posées (chiltepin de Sonora, chacoense en pot, cardenasii d
 - Taille : 1200 × 900, paysage 4:3
 - Source préférée : photo libre d'un oiseau sur un piment sauvage (Commons), licence à lire sur la page du fichier. À défaut, photoréaliste généré et signalé.
 - Brief : un petit oiseau posé près de minuscules fruits rouges ronds sur un arbuste sauvage, fond de broussaille douce.
+
+### guide/autres-especes-rustiques-eximium-cardenasii-chacoense/un-cardenasii-de-la-paz.webp
+- Statut : todo
+- Écran : autres-especes-rustiques-eximium-cardenasii-chacoense / cardenasii
+- Taille : 1200 × 900, paysage 4:3
+- Source préférée : photo libre d'un Capsicum cardenasii identifié avec certitude (fleur campanulée violette, feuilles petites), licence à lire sur la page du fichier. À défaut, photoréaliste généré et signalé.
+- Brief : un arbuste dressé de piment sauvage sur une pente sèche, entre des cactus, avec de petits fruits rouges pendants et une fleur violette en cloche. Aucun texte, aucune personne. La photo posée à Tarija sur la page est à l'identification non confirmée : elle illustre l'eximium.
