@@ -197,3 +197,17 @@ Pages écrites : `pot-trop-petit`, `le-premier-rempotage`, `bac-auto-irrigant-si
 
 - [The Science Behind the EarthBox Gardening System](https://earthbox.com/blog/how-the-earthbox-works) — éditeur : 403 par WebFetch ; non lue, non citée (aucun détail du produit EarthBox n'est repris).
 - Redalyc, article mexicain sur la sub-irrigation du poivron (PDF) : contenu binaire illisible par WebFetch ; non cité. Les résumés d'essais de piment sub-irrigué (Hernández-Pérez 2017, ornemental 'Treasures Red') ne sont connus que par des moteurs de recherche : non cités.
+
+## Page du lot pots2 (2026-12-08)
+
+Page écrite : `calculer-le-volume-d-un-pot`. Calculs vérifiés par script (`tmp/pots2-calc.mjs`, hors git). Droits : inspiration seule (texte réécrit). Les pages du plan « Pot minimum ou pot recommandé ? » et « Pots textiles : quand oui, quand non » ne sont pas écrites : la première répète « Quel volume de pot ? » (mêmes sources, aucun volume « minimum » distinct n'est sourcé), la seconde est déjà couverte par « Pots textiles ou plastique ? » (son brief le dit).
+
+- [Wikipedia, Frustum](https://en.wikipedia.org/wiki/Frustum) — encyclopédie (C), WebFetch, texte lu. Lu : tronc de cône V = πh/3 (r1² + r1r2 + r2²) ; tronc de pyramide carré V = h/3 (a² + ab + b²). Formules exactes, recalculées à la main et par script.
+- [Wikipedia, Gallon](https://en.wikipedia.org/wiki/Gallon) — (C), WebFetch. Lu : gallon américain = 231 pouces cubes = 3,785411784 litres.
+- [Wikipedia, Trade gallon](https://en.wikipedia.org/wiki/Trade_gallon) — (C), WebFetch. Lu : gallon du commerce = 3 quarts américains, 0,75 gallon, environ 2,8 L (2,7 selon d'autres sources). La norme américaine des conteneurs (ANSI Z60.1) n'a pas été lue.
+- [Penn State Extension, Repotting houseplants](https://extension.psu.edu/repotting-houseplants) — (B), relue (copie `tmp/gp2/psu-repot.txt`). Lu : laisser environ un pouce (2,5 cm) entre le terreau et le haut du contenant.
+- Relus : Maryland (Growing peppers in a home garden) pour 5 gallons, RHS (chilli) pour 22 cm.
+
+### Tentés sans succès (lot pots2)
+
+- Pages de pépiniéristes et forums sur les tailles « #1, #3 » : retrouvées par moteur de recherche seulement, non ouvertes, non citées. La norme ANSI Z60.1 : non lue.

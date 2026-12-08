@@ -1,0 +1,278 @@
+{
+  "id": "calculer-le-volume-d-un-pot",
+  "domain": "05-contenants-et-rempotage",
+  "title": {
+    "fr": "Calculer le volume d'un pot"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras trouver les litres d'un pot sans étiquette, rond ou carré, droit ou évasé, avec une règle."
+  },
+  "brief": {
+    "fr": "Page de calcul : formules exactes (cylindre, tronc de cône, pavé, tronc de pyramide carré), exemples recalculés par script (tmp/pots2-calc.mjs). Les repères en litres restent ceux de quel-volume-de-pot (19 L du Maryland, contenance du pot ; 22 cm de la RHS sans hauteur) : la page ne donne aucun volume conseillé nouveau. Sources : sources/guide/05-contenants-et-rempotage/sources.md, section du lot pots2 (2026-12-08). Les pages pot-minimum-ou-pot-recommande et pots-textiles-quand-oui-quand-non du plan ne sont pas écrites : doublons de quel-volume-de-pot et de pots-textiles-ou-plastique."
+  },
+  "body": [],
+  "related": [
+    "quel-volume-de-pot",
+    "choisir-son-pot",
+    "volume-partage-plusieurs-plants-dans-un-bac",
+    "pot-trop-petit",
+    "pots-textiles-ou-plastique",
+    "le-test-du-poids-du-pot"
+  ],
+  "tags": [
+    "pot",
+    "volume",
+    "calcul",
+    "contenant"
+  ],
+  "screens": [
+    {
+      "id": "pourquoi",
+      "icon": "ruler",
+      "title": {
+        "fr": "Un pot sans étiquette ?"
+      },
+      "text": {
+        "fr": "Les guides parlent en litres ou en gallons, mais beaucoup de pots n'ont aucune étiquette. Avec une règle et un peu de calcul, tu trouves ses litres."
+      },
+      "details": {
+        "text": {
+          "fr": "Les repères de la page « Quel volume de pot ? » sont en gallons (Maryland : au moins 5 gallons, soit environ 19 litres) ou en largeur seule (RHS : 22 cm, sans litres). Pour comparer, il faut les litres du pot : cette page donne les formules, pas un volume à viser. Une autre méthode, sans calcul, est de remplir le pot d'eau mesurée : elle est décrite dans « Quel volume de pot ? » (conseil pratique, sans source)."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Growing peppers in a home garden (2024)",
+            "url": "https://extension.umd.edu/resource/growing-peppers-home-garden",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mesurer",
+      "icon": "size",
+      "title": {
+        "fr": "Mesure à l'intérieur"
+      },
+      "text": {
+        "fr": "Prends une règle et mesure dans le pot, en centimètres. Le dehors est plus grand que le dedans, car les parois ont une épaisseur."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "La largeur en haut, d'un bord intérieur à l'autre (le diamètre)."
+          },
+          {
+            "fr": "La largeur en bas, si le pot rétrécit vers le fond."
+          },
+          {
+            "fr": "La hauteur, du fond intérieur jusqu'au bord."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "C'est un raisonnement de géométrie, pas une source : la place offerte au terreau est limitée par la face intérieure des parois, donc les dimensions extérieures donnent un volume trop grand, surtout pour un pot épais. Une étiquette « 5 gallons » ou une largeur de catalogue est parfois prise à l'extérieur : on ne le sait pas pour chaque pot. Un litre vaut 1 000 cm³ (un cube de 10 cm de côté), d'où la division par 1 000 dans les pages suivantes."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "pot-rond-droit",
+      "icon": "pot",
+      "figure": {
+        "value": "21",
+        "unit": "L",
+        "label": {
+          "fr": "pour un pot rond de 30 cm de large et 30 cm de haut"
+        }
+      },
+      "title": {
+        "fr": "Un pot rond aux côtés droits"
+      },
+      "text": {
+        "fr": "Multiplie 3,14 par le rayon, par le rayon encore, puis par la hauteur. Divise par 1 000 : tu as des litres."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Largeur 30 cm : le rayon, la moitié, vaut 15 cm."
+          },
+          {
+            "fr": "15 × 15 × 30 × 3,14 donne environ 21 200 cm³."
+          },
+          {
+            "fr": "21 200 ÷ 1 000 donne environ 21 litres."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cylindre : V = π × r² × h, avec π = 3,14159 (3,14 donne 21 195 cm³ au lieu de 21 206 cm³, soit 21,2 L dans les deux cas). Exemple recalculé par script. Autre exemple, pour lire la RHS : un pot droit de 22 cm de large et de 20 cm de haut (hauteur supposée, la RHS ne la donne pas) tient 7,6 litres, bien moins que les 19 litres du Maryland. La largeur seule ne dit donc pas les litres, et les deux guides ne se comparent pas sans la hauteur."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Growing peppers in a home garden (2024)",
+            "url": "https://extension.umd.edu/resource/growing-peppers-home-garden",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pot-evase",
+      "icon": "shape",
+      "figure": {
+        "value": "11",
+        "unit": "L",
+        "label": {
+          "fr": "pour un pot de 28 cm en haut, 20 cm en bas, 25 cm de haut"
+        }
+      },
+      "title": {
+        "fr": "Un pot qui rétrécit en bas"
+      },
+      "text": {
+        "fr": "Prends la largeur du milieu et calcule comme pour un pot droit. Dans l'exemple, l'erreur est de moins de 1 %."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Largeur du milieu : (28 + 20) ÷ 2 donne 24 cm, donc un rayon de 12 cm."
+          },
+          {
+            "fr": "12 × 12 × 25 × 3,14 donne environ 11 300 cm³."
+          },
+          {
+            "fr": "11 300 ÷ 1 000 donne environ 11 litres."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Formule exacte du tronc de cône, avec R le rayon du haut, r celui du bas et h la hauteur : V = π × h ÷ 3 × (R² + R×r + r²). Ici : 3,14159 × 25 ÷ 3 × (196 + 140 + 100) = 11 414 cm³, soit 11,4 litres. Le raccourci du rayon moyen donne 11 310 cm³, soit 0,9 % de moins : il donne toujours un peu moins que la formule exacte, et l'écart grandit si le pot rétrécit beaucoup (calcul de la page, vérifié par script). Dans cet exemple, les deux largeurs diffèrent de 8 cm : mesure bien les deux."
+        },
+        "sources": [
+          {
+            "label": "Wikipedia, Frustum",
+            "url": "https://en.wikipedia.org/wiki/Frustum",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pot-carre",
+      "icon": "cube",
+      "figure": {
+        "value": "27",
+        "unit": "L",
+        "label": {
+          "fr": "pour un bac carré de 30 cm de côté et 30 cm de haut"
+        }
+      },
+      "title": {
+        "fr": "Un pot carré ou un bac"
+      },
+      "text": {
+        "fr": "Multiplie le côté par le côté, puis par la hauteur, en centimètres. Divise par 1 000 pour avoir des litres."
+      },
+      "details": {
+        "text": {
+          "fr": "Pavé : V = côté × côté × hauteur, soit 30 × 30 × 30 = 27 000 cm³ = 27 L. Pour un bac rectangle : longueur × largeur × hauteur. Un pot carré qui rétrécit vers le bas : tronc de pyramide, V = h ÷ 3 × (a² + a×b + b²), avec a le côté du haut et b celui du bas. Exemple : 30 cm en haut, 22 cm en bas, 28 cm de haut donnent 19 077 cm³, soit 19,1 L ; le côté moyen (26 cm) donne 18 928 cm³, soit 0,8 % de moins. Pour plusieurs plants dans un bac, voir « Volume partagé : plusieurs plants dans un bac »."
+        },
+        "sources": [
+          {
+            "label": "Wikipedia, Frustum",
+            "url": "https://en.wikipedia.org/wiki/Frustum",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "terre-utile",
+      "icon": "container",
+      "figure": {
+        "value": "19",
+        "unit": "L",
+        "label": {
+          "fr": "de terre dans le pot de 21 litres, avec 2,5 cm de vide en haut"
+        }
+      },
+      "title": {
+        "fr": "Compte seulement la terre"
+      },
+      "text": {
+        "fr": "On laisse du vide en haut du pot, pour que l'eau ne déborde pas. Pour le volume de terre, mesure la hauteur de terre, pas celle du pot."
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State (plantes d'intérieur) : laisser environ un pouce (2,5 cm) entre le terreau et le haut du contenant, pour l'eau et la croissance. Exemple : le pot rond de 30 cm de large et 30 cm de haut garde 27,5 cm de terre, soit 19,4 litres de terre au lieu de 21,2 litres de pot. Pour un pot qui rétrécit, prends comme largeur du haut celle qu'a le pot à la surface de la terre. Les guides ne disent pas s'ils comptent le pot ou la terre : « Quel volume de pot ? » lit le chiffre comme la contenance du pot. Par prudence, et sans source, compare aussi le volume de terre au chiffre du guide."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Repotting houseplants (2026)",
+            "url": "https://extension.psu.edu/repotting-houseplants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gallons",
+      "icon": "label",
+      "figure": {
+        "value": "3,8",
+        "unit": "L",
+        "label": {
+          "fr": "dans un gallon américain"
+        }
+      },
+      "title": {
+        "fr": "Litres et gallons"
+      },
+      "text": {
+        "fr": "Un gallon américain fait environ 3,8 litres, donc 5 gallons font à peu près 19 litres. Un pot vendu « en gallons » peut tenir moins."
+      },
+      "details": {
+        "text": {
+          "fr": "Un gallon américain est défini comme exactement 231 pouces cubes, soit 3,785411784 litres : 5 gallons font 18,9 litres. Le « gallon du commerce » (trade gallon) des pépinières est un usage : 3 quarts américains, soit 0,75 gallon ou environ 2,8 litres (2,7 selon d'autres sources). Avec ce gallon, un pot de « 5 gallons » tiendrait environ 14 litres. Nous n'avons lu aucune norme ni aucun fabricant : on ne sait pas quels pots suivent quelle mesure. Les 5 gallons du Maryland ne précisent pas non plus leur sens. Mesure le pot, ou remplis-le d'eau, plutôt que de te fier au chiffre vendu."
+        },
+        "sources": [
+          {
+            "label": "Wikipedia, Gallon",
+            "url": "https://en.wikipedia.org/wiki/Gallon",
+            "grade": "C"
+          },
+          {
+            "label": "Wikipedia, Trade gallon",
+            "url": "https://en.wikipedia.org/wiki/Trade_gallon",
+            "grade": "C"
+          },
+          {
+            "label": "University of Maryland Extension, Growing peppers in a home garden (2024)",
+            "url": "https://extension.umd.edu/resource/growing-peppers-home-garden",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
