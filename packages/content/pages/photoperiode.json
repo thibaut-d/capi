@@ -6,7 +6,7 @@
   "scope": "universel",
   "status": "published",
   "summary": { "fr": "Tu sauras si la durée du jour change la floraison du piment, et si la nuit compte." },
-  "brief": { "fr": "Page de chapitre Lumière, niveau 2. Photopériode = durée du jour et de la nuit perçue par la plante. Annuum testé : fleurit et noue sous jours courts et longs, mieux sous jour long (Yamamoto 2008, 6 à 24 h), température et non durée du jour pour le nombre de feuilles avant la première fleur (Rylski 1972, résumé), jour de 20 h avance les premiers fruits en chambre de culture (Choi 2023) mais 24 h sans nuit abîme les feuilles. Deux lignées de frutescens d'îles : jour long gêne les boutons (Yamamoto 2007 et 2008). Aucune source lue sur chinense, baccatum ni sauvages. Nuit : une seule affirmation (UNH, piment n'a pas besoin de nuit, tomate oui), non reprise comme règle ; par prudence on garde une nuit, comme « Durée d'éclairage ». Heures pour plantules et minuterie : renvoi à « Durée d'éclairage » ; la page ne les répète pas en détail. Aucune image libre trouvée : picto." },
+  "brief": { "fr": "Page de chapitre Lumière, niveau 2. Photopériode = durée du jour et de la nuit perçue par la plante. Annuum testé : fleurit et noue sous jours courts et longs, mieux sous jour long (Yamamoto 2008, 6 à 24 h), température et non durée du jour pour le nombre de feuilles avant la première fleur (Rylski 1972, résumé), jour de 20 h avance la première fleur d'environ 6 jours en chambre de culture (Choi 2023, tableau 2 : le bouton à 24 h seulement, aucun premier fruit donné) mais 24 h sans nuit abîme les feuilles. Deux lignées de frutescens d'îles : jour long gêne les boutons (Yamamoto 2007 et 2008). Chinense : un seul essai de Choi 2023 sur un habanero (floraison avancée par jour long + rouge lointain, figure non lue) ; rien sur baccatum ni sauvages. Nuit : une seule affirmation (UNH, piment n'a pas besoin de nuit, tomate oui), non reprise comme règle ; par prudence on garde une nuit, comme « Durée d'éclairage ». Heures pour plantules et minuterie : renvoi à « Durée d'éclairage » ; la page ne les répète pas en détail. Aucune image libre trouvée : picto." },
   "body": [],
   "related": ["duree-d-eclairage", "dli", "cultiver-sous-led", "minuterie-et-programmateur", "securite-electrique-et-eau", "floraison", "comment-la-plante-utilise-la-lumiere", "capsicum-frutescens", "pas-assez-de-lumiere", "temperature-ideale-du-piment"],
   "tags": ["lumière", "photopériode", "durée du jour", "nuit", "minuterie", "floraison"],
@@ -27,13 +27,13 @@
       "id": "le-piment-cultive",
       "icon": "pepper",
       "title": { "fr": "Le jour long laisse fleurir" },
-      "text": { "fr": "Dans un essai japonais, un piment annuum a fait plus de fleurs et de fruits quand le jour s'allongeait, de 6 à 24 heures. Le jour long ne l'a donc pas bloqué." },
+      "text": { "fr": "Un piment de l'espèce annuum a fait plus de fleurs et de fruits quand le jour s'allongeait, de 6 à 24 heures. Le jour long ne l'a donc pas bloqué." },
       "block": {
         "kind": "infoRow",
         "items": [
           { "fr": "Jours testés : 6, 9, 12 et 24 heures" },
           { "fr": "Plus le jour était long, plus il y avait de fleurs et de fruits, et de meilleure nouaison" },
-          { "fr": "Le froid retarde la première fleur, quelle que soit la durée du jour" }
+          { "fr": "Le froid retarde la première fleur" }
         ]
       },
       "details": {
@@ -48,13 +48,13 @@
       "id": "jour-long-plus-vite",
       "icon": "hourglass",
       "title": { "fr": "Un jour long peut accélérer" },
-      "text": { "fr": "En chambre de culture, un jour de 20 heures a fait venir les premiers fruits plus tôt. Avec 24 heures sans nuit, des feuilles se sont froissées et ont jauni." },
+      "text": { "fr": "Dans une chambre de culture (pièce à lumière réglée), un jour de 20 heures a avancé la première fleur de 6 jours. Avec 24 heures sans nuit, des feuilles se sont froissées et ont jauni." },
       "block": {
         "kind": "callout",
-        "text": { "fr": "Ce sont des essais de laboratoire. Ils ne donnent pas un réglage pour ta lampe." }
+        "text": { "fr": "Ce sont des essais de laboratoire, pas un réglage pour ta lampe : pour des plantules, garde 16 heures au plus (voir « Durée d'éclairage »)." }
       },
       "details": {
-        "text": { "fr": "Choi et collègues 2023 (Frontiers in Plant Science, texte intégral lu) : chambre de culture, lampes fluorescentes à 66 µmol par mètre carré et par seconde, 26 °C le jour et 20 °C la nuit, cycles jour/nuit de 12/12, 16/8, 20/4 et 24/0 heures sur un piment annuum. Première fleur : environ 29 jours après repiquage à 12/12 et 16/8, 28 à 20/4 (écart non significatif) et 23,6 à 24/0 ; premier fruit : environ 43 jours à 12/12 et 16/8, 37,5 à 20/4 et 36,5 à 24/0. À 24 heures, les plants avaient des feuilles froissées et jaunies : les auteurs retiennent donc 20 heures. Dans leur protocole de sélection accélérée, 20 heures avec un rapport rouge sur rouge lointain de 0,3 ont avancé la première récolte de 75 jours (95 jours contre 170 pour le témoin). Les auteurs rattachent leur méthode aux plantes de jour long ou neutres. Un essai, une variété, un matériel de chambre de culture. Shibaeva et collègues 2024 (texte lu) : de jeunes plants de poivron doux ont reçu des cycles de lumière et d'obscurité plus longs que 16/8 heures à quantité de lumière égale, sans dégât visible, et les auteurs écrivent que les Solanacées sont pourtant très sensibles à la lumière continue ; les cycles de 48/24 à 120/60 heures ont donné plus de fruits. Curiosité de recherche : « Durée d'éclairage » ne la reprend pas comme règle." },
+        "text": { "fr": "Choi et collègues 2023 (Frontiers in Plant Science, texte intégral lu) : chambre de culture, lampes fluorescentes à 66 µmol par mètre carré et par seconde, 26 °C le jour et 20 °C la nuit, cycles jour/nuit de 12/12, 16/8, 20/4 et 24/0 heures sur un piment annuum. Premier bouton visible : environ 29 jours après repiquage à 12/12 et 16/8, 28 à 20/4 (écart non significatif) et 23,6 à 24/0 ; première fleur ouverte : 43,6 et 43,1 jours à 12/12 et 16/8, 37,5 à 20/4 et 36,5 à 24/0, soit 6 à 7 jours plus tôt. L'article ne donne pas de premier fruit pour cette expérience. La variété est l'annuum 'MicroPep Red'. À 24 heures, les plants avaient des feuilles froissées et jaunies : les auteurs retiennent donc 20 heures. Dans leur protocole de sélection accélérée, 20 heures avec un rapport rouge sur rouge lointain de 0,3 ont avancé la première récolte de 75 jours (95 jours contre 170 pour le témoin). Les auteurs partent des méthodes de sélection accélérée des plantes de jour long ou neutre ; ils n'y classent pas le piment. Un essai, une variété, un matériel de chambre de culture. Shibaeva et collègues 2024 (texte lu) : de jeunes plants de poivron doux ont reçu des cycles de lumière et d'obscurité plus longs que 16/8 heures à quantité de lumière égale, sans dégât visible, et les auteurs écrivent que les Solanacées sont pourtant très sensibles à la lumière continue ; les cycles de 48/24 à 120/60 heures ont donné plus de fruits. Curiosité de recherche : « Durée d'éclairage » ne la reprend pas comme règle." },
         "sources": [
           { "label": "Choi et al. 2023, Development of a speed breeding protocol with flowering gene investigation in pepper (Front. Plant Sci. 14:1151765)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10569693/", "grade": "A" },
           { "label": "Shibaeva et al. 2024, Effects of extended light/dark cycles on Solanaceae plants (Plants 13:244)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10821415/", "grade": "A" }
@@ -65,19 +65,21 @@
       "id": "des-piments-sensibles",
       "icon": "species",
       "title": { "fr": "Mais pas tous les piments" },
-      "text": { "fr": "Deux lignées de piment frutescens, venues d'îles, ont mal fleuri sous des jours longs. Au-delà de 14 heures, l'une n'a jamais fleuri." },
+      "text": { "fr": "Deux lignées de l'espèce frutescens, venues d'îles, ont mal fleuri sous des jours longs. Au-delà de 14 heures, l'une n'a jamais fleuri." },
       "block": {
         "kind": "infoRow",
         "items": [
           { "fr": "Annuum testé : il fleurit sous jour long" },
           { "fr": "Frutescens de deux îles : un jour long gêne les boutons de fleurs" },
-          { "fr": "Chinense, baccatum, piments sauvages : aucun essai lu" }
+          { "fr": "Chinense : un seul essai de laboratoire sur un habanero, trop mince pour conclure. Baccatum, piments sauvages : aucun essai lu" }
         ]
       },
       "details": {
-        "text": { "fr": "Yamamoto, Misumi et Nawata 2007 (Environmental Control in Biology 45:133-142, résumé lu) : lignées de Capsicum frutescens des îles Bonin (BON) et Ryukyu (RYU) contre Capsicum annuum 'Takanotsume' ; les différences sont les plus grandes sous jours longs ; l'annuum fleurit normalement au-delà de 15 heures, alors que BON et RYU n'ont d'abord pas fleuri parce que leurs boutons ne se développaient pas ; BON a fleuri à 24 heures, beaucoup plus tard que l'annuum ; RYU n'a fleuri sous aucune photopériode de plus de 14 heures. Le résumé de 2008 dit aussi que les deux lignées de frutescens ont un comportement plus strict que l'annuum. Deux lignées, une variété d'annuum : ce n'est pas une règle sur tous les frutescens. Aucune source lue ne teste le chinense, le baccatum ni les piments sauvages ; la page ne dit donc rien d'eux. Le profil de culture de l'Illinois qui range le habanero à la fois en jour long, en jour court et en jour neutre n'a pas été rouvert et n'est pas cité." },
+        "text": { "fr": "Yamamoto, Misumi et Nawata 2007 (Environmental Control in Biology 45:133-142, résumé lu) : lignées de Capsicum frutescens des îles Bonin (BON) et Ryukyu (RYU) contre Capsicum annuum 'Takanotsume' ; les différences sont les plus grandes sous jours longs ; l'annuum fleurit normalement au-delà de 15 heures, alors que BON et RYU n'ont d'abord pas fleuri parce que leurs boutons ne se développaient pas ; BON a fleuri à 24 heures, beaucoup plus tard que l'annuum ; RYU n'a fleuri sous aucune photopériode de plus de 14 heures. Le résumé de 2008 dit aussi que les deux lignées de frutescens ont un comportement plus strict que l'annuum. Deux lignées, une variété d'annuum : ce n'est pas une règle sur tous les frutescens. Choi et collègues 2023 mentionnent un seul essai sur un chinense 'Habanero' (figure supplémentaire non lue) : la floraison n'est avancée que par un jour long avec lumière rouge lointain, par rapport au témoin et au jour long seul. Maier et collègues 2023 écrivent que le Capsicum est connu pour ne pas être sensible à la photopériode pour la floraison : phrase de discussion, sans essai propre, sur le poivron de serre. Aucune source lue ne teste le baccatum ni les piments sauvages. Le profil de culture de l'Illinois qui range le habanero à la fois en jour long, en jour court et en jour neutre n'a pas été rouvert et n'est pas cité." },
         "sources": [
           { "label": "Yamamoto, Misumi et Nawata 2007, Effects of various photoperiods on flowering in Capsicum frutescens and C. annuum (Environmental Control in Biology 45:133-142)", "url": "https://www.jstage.jst.go.jp/article/ecb/45/3/45_3_133/_article", "grade": "A" },
+          { "label": "Choi et al. 2023 (Front. Plant Sci. 14:1151765)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10569693/", "grade": "A" },
+          { "label": "Maier et al. 2023 (Front. Plant Sci. 14:1277037)", "url": "https://www.frontiersin.org/articles/10.3389/fpls.2023.1277037/full", "grade": "A" },
           { "label": "Yamamoto, Misumi et Nawata 2008 (Environmental Control in Biology 46:39-47)", "url": "https://www.jstage.jst.go.jp/article/ecb/46/1/46_1_39/_article", "grade": "A" }
         ]
       }
@@ -86,7 +88,7 @@
       "id": "la-nuit",
       "icon": "leaf",
       "title": { "fr": "Faut-il une nuit sans lampe ?" },
-      "text": { "fr": "Une seule source dit que le piment, à la différence de la tomate, n'a pas besoin d'obscurité pour fruiter. Par prudence, garde une nuit sans lampe." },
+      "text": { "fr": "On lit que le piment, à la différence de la tomate, n'a pas besoin d'obscurité pour fruiter. Par prudence, garde une nuit sans lampe." },
       "details": {
         "text": { "fr": "Extension du New Hampshire (billet issu d'un webinaire, grade B) : les tomates auraient besoin d'environ 6 heures d'obscurité pour fruiter, les piments non ; c'est une phrase isolée, sans mesure, que nous ne reprenons pas comme règle. Université du Minnesota (semis) : ne pas laisser les lampes allumées en continu, car beaucoup de plantes ont besoin d'une période d'obscurité chaque nuit. Choi et collègues : à 24 heures sans nuit, des feuilles de piment froissées et jaunies. Garder une nuit est la prudence de « Durée d'éclairage » : ce n'est pas la preuve que le piment en a besoin." },
         "sources": [
@@ -143,7 +145,7 @@
         "items": [
           { "fr": "Même lampe, 8 heures : environ 3 de DLI" },
           { "fr": "Même lampe, 16 heures : environ 6 de DLI" },
-          { "fr": "Exemple d'une lampe donnant 100 de PPFD" }
+          { "fr": "Exemple d'une lampe qui donne 100 de PPFD (la lumière reçue à un instant)" }
         ]
       },
       "details": {

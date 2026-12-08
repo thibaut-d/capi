@@ -92,14 +92,14 @@
       "id": "reperes",
       "icon": "ruler",
       "title": { "fr": "Quels repères pour un piment ?" },
-      "text": { "fr": "Pour un poivron de serre, des chercheurs donnent 12 à 30 de DLI pour bien produire. Ces repères ne valent pas pour un piment en pot." },
+      "text": { "fr": "Pour un poivron de serre, des chercheurs donnent 12 à 30 de DLI pour bien produire. On ne sait pas s'ils valent pour un piment en pot." },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Semis : 5 à 10 (fiche d'extension, plantes en général)" },
-          { "fr": "Tomate : 20 à 30 (même fiche)" },
+          { "fr": "Semis, plantes en général : 5 à 10" },
+          { "fr": "Tomate : 20 à 30" },
           { "fr": "Poivron de serre : 12 à 30, sous 12 la lumière limite la culture" },
-          { "fr": "Plantes d'intérieur : 4 à 6, plantes de plein soleil en maison : 14 à 20 (autre fiche, sans piment)" }
+          { "fr": "Plantes d'intérieur : 4 à 6, plantes de plein soleil : 14 à 20" }
         ]
       },
       "details": {
@@ -117,7 +117,7 @@
       "title": { "fr": "Dehors, dedans : le DLI varie" },
       "text": { "fr": "À l'air libre en Virginie, le DLI moyen passe de 40 à 45 en été à 15 à 20 en hiver. Dans un logement, il peut être bien plus bas." },
       "details": {
-        "text": { "fr": "Virginia Tech : cartes de DLI moyen pour la Virginie, de 40 à 45 au début de l'été à 15 à 20 à la fin de l'automne, pour des espaces dégagés sans arbres ni bâtiments ; le DLI dans un logement peut être bien plus bas dans la plupart des cas, et mesurer sur place donne toujours la meilleure information. Maier et collègues 2023 : dans leur essai d'automne en serre, les plants ont poussé en lumière limitée, sous 12, pendant 57 % de la saison. Une vitre retient aussi une part de la lumière : voir « Lumière derrière une vitre ». Une seule région américaine et une serre australienne : pas de chiffres pour ton climat." },
+        "text": { "fr": "Virginia Tech : cartes de DLI moyen pour la Virginie, de 40 à 45 au cœur de l'été à 15 à 20 au début de l'hiver (hémisphère nord), en moyennes mensuelles, pour des espaces dégagés sans arbres ni bâtiments ; le DLI dans un logement peut être bien plus bas dans la plupart des cas, et mesurer sur place donne toujours la meilleure information. Maier et collègues 2023 : dans leur essai d'automne en serre, les plants ont poussé en lumière limitée, sous 12, pendant 57 % de la saison. Une vitre retient aussi une part de la lumière : voir « Lumière derrière une vitre ». Une seule région américaine et une serre australienne : pas de chiffres pour ton climat." },
         "sources": [
           { "label": "Virginia Cooperative Extension, Calculating and using daily light integral (SPES-720)", "url": "https://www.pubs.ext.vt.edu/SPES/spes-720/spes-720.html", "grade": "B" },
           { "label": "Maier et al. 2023 (Front. Plant Sci. 14:1277037)", "url": "https://www.frontiersin.org/articles/10.3389/fpls.2023.1277037/full", "grade": "A" }
@@ -133,7 +133,7 @@
         "kind": "doDont",
         "do": [
           { "fr": "Mesure le PPFD à hauteur des feuilles : voir « Mesurer le PPFD avec son téléphone »." },
-          { "fr": "Fais calculer et brancher la lampe par un adulte." }
+          { "fr": "Fais brancher la lampe par un adulte." }
         ],
         "dont": [
           { "fr": "Par prudence, ne regarde pas la LED de près pour mesurer, et ne touche pas une lampe allumée." }

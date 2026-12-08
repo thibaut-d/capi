@@ -14,7 +14,7 @@
     {
       "id": "pas-les-watts",
       "icon": "label",
-      "title": { "fr": "Les « watts équivalents »" },
+      "title": { "fr": "Watts et lumière, pas pareil" },
       "text": { "fr": "Les watts disent l'électricité que la lampe consomme, pas la lumière qu'elle donne. Un nombre de watts « équivalents » ne dit pas non plus la lumière reçue." },
       "details": {
         "text": { "fr": "Iowa State : le watt est la quantité d'énergie utilisée par la lampe, le lumen la lumière telle que l'œil la perçoit, le PPF la lumière utile aux plantes qu'elle émet ; lumens et PPF ne sont pas équivalents et il n'existe pas de facteur universel entre les deux. Kusuma et collègues 2020 : les fabricants de puces donnent souvent des lumens par watt, une unité qui ne convient pas à l'horticulture parce qu'elle pèse les couleurs selon l'œil humain. Aucune source lue ne définit un « watt équivalent » ni ne dit comment le calculer : la page ne s'appuie donc sur aucun de ces nombres." },
@@ -33,7 +33,7 @@
         "kind": "infoRow",
         "items": [
           { "fr": "Watts : l'électricité consommée" },
-          { "fr": "PPF : la lumière utile émise par la lampe, par seconde" },
+          { "fr": "PPF : la lumière utile émise par la lampe, en µmol (de tout petits grains de lumière) par seconde" },
           { "fr": "PPFD : la lumière reçue par mètre carré, à une hauteur donnée" }
         ]
       },
@@ -53,6 +53,7 @@
       "block": {
         "kind": "infoRow",
         "items": [
+          { "fr": "1 µmol : une toute petite quantité de grains de lumière. 1 joule : un peu d'électricité, un watt en consomme un par seconde" },
           { "fr": "Lampe au sodium de 1 000 W : 1,72" },
           { "fr": "LED testées en laboratoire : de 2,13 à 3,0" },
           { "fr": "À watts égaux, 2,5 donne environ 1,5 fois plus de lumière que 1,7" }
@@ -75,7 +76,7 @@
         "items": [
           { "fr": "Exemple de calcul : 0,5 mètre carré, un PPFD d'exemple de 200" },
           { "fr": "200 × 0,5 = 100 µmol par seconde de lumière à poser sur la surface" },
-          { "fr": "À 2,5 µmol/J, c'est au mieux 40 watts, et en vrai plus, car de la lumière sort de la surface" }
+          { "fr": "À 2,5 µmol/J, c'est au mieux 40 watts. En vrai c'est plus : de la lumière sort de la surface, et beaucoup de lampes rendent moins" }
         ]
       },
       "details": {
@@ -132,7 +133,7 @@
         ]
       },
       "details": {
-        "text": { "fr": "Oklahoma State : une LED émet peu de chaleur, mais certaines ont un dissipateur de chaleur lourd, et une température élevée autour raccourcit la vie des LED et baisse leur rendement. RHS : les lampes à décharge chauffent beaucoup. Kusuma et collègues 2020 : la jonction de la puce tourne en général vers 85 °C. L'électricité, la prise protégée et la distance à l'eau viennent de « Sécurité électrique et eau ». Aucune source lue ne traite des yeux devant une LED : ne pas la regarder de près est une prudence de la page, et attendre que la lampe refroidisse aussi." },
+        "text": { "fr": "Oklahoma State : une LED émet peu de chaleur, mais certaines ont un dissipateur de chaleur lourd, et une température élevée autour raccourcit la vie des LED et baisse leur rendement. RHS : les lampes à décharge chauffent beaucoup. Kusuma et collègues 2020 : l'efficacité d'une LED est annoncée à 25 ou à 85 °C de jonction (la puce), et elle baisse d'environ 10 % entre les deux. L'électricité, la prise protégée et la distance à l'eau viennent de « Sécurité électrique et eau ». La marque d'un laboratoire de contrôle est la règle de « Choisir une LED horticole » ; Kusuma parle d'un test de performance, pas de sécurité. Aucune source lue ne traite des yeux devant une LED : ne pas la regarder de près est une prudence de la page, et attendre que la lampe refroidisse aussi." },
         "sources": [
           { "label": "Oklahoma State University Extension, LED grow lights for plant production (HLA-6450)", "url": "https://extension.okstate.edu/fact-sheets/led-grow-lights-for-plant-production", "grade": "B" },
           { "label": "Royal Horticultural Society, Artificial lighting for indoor plants", "url": "https://www.rhs.org.uk/plants/types/houseplants/artificial-lighting", "grade": "B" },
