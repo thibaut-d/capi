@@ -1,0 +1,288 @@
+{
+  "id": "fertiliser-en-fructification",
+  "domain": "10-nutrition",
+  "title": {
+    "fr": "Fertiliser en fructification"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que disent les essais sur le potassium et le calcium, et pourquoi ne pas surdoser."
+  },
+  "brief": {
+    "fr": "Le brouillon disait « le potassium devient prioritaire, c'est le stade de l'EC la plus haute » : les sources lues sont partagées. Botella 2017 (A, hydroponie) : rendement maximal à 7 mM de potassium, fruits plus fermes et plus sucrés avec plus de potassium sans perte de rendement ; Wamser 2017 (A, coco sans écoulement) : aucun effet du potassium de 3 à 9 mmol/L. Calcium : fruit noir au bout, cause d'abord l'arrosage irrégulier puis l'excès d'azote et de sels, calcium de la terre en général suffisant, sprays foliaires inefficaces (UF/IFAS). Rubio 2011 : plus de fruits noirs à pleine force. Surdoser : sels qui montent sans écoulement (Wamser). Aucune dose, aucun EC cible de pot. Renvoi vers Fruit noir au bout. Pas de photo libre : picto."
+  },
+  "body": [],
+  "related": [
+    "fertiliser-en-floraison",
+    "fertiliser-en-croissance",
+    "fruit-noir-au-bout",
+    "calcium",
+    "potassium",
+    "magnesium",
+    "azote",
+    "exces-d-engrais",
+    "exces-de-potassium-de-magnesium-de-calcium-de-phosphore",
+    "ec-trop-elevee",
+    "ec-trop-basse",
+    "comprendre-l-ec",
+    "accumulation-de-sels",
+    "lire-une-etiquette-d-engrais"
+  ],
+  "tags": [
+    "engrais",
+    "fructification",
+    "potassium",
+    "calcium",
+    "pourriture apicale"
+  ],
+  "screens": [
+    {
+      "id": "potassium",
+      "icon": "fruit",
+      "title": {
+        "fr": "Potassium : les essais divergent"
+      },
+      "text": {
+        "fr": "En hydroponie, plus de potassium a donné des fruits plus fermes et plus sucrés. En coco, la même plage n'a rien changé au rendement."
+      },
+      "details": {
+        "text": {
+          "fr": "Botella et al. 2017 (A, piment, hydroponie en serre contrôlée, solutions de Hoagland modifiées) : rendement maximal à 7 mM de potassium dans la solution ; un apport plus élevé améliorait fermeté, sucres solubles et vitamine C des fruits sans baisser le rendement. Wamser et al. 2017 (A, poivron en coco, serre, Brésil, sans écoulement) : de 3 à 9 mmol/L de potassium, aucun effet sur la production ni sur la pourriture apicale. Les deux essais ne se recoupent pas : substrat, climat et mesures diffèrent. La page ne choisit pas, et ne donne aucun chiffre de pot. Elle ne reprend pas l'idée du brouillon d'un potassium « prioritaire » à ce stade : aucune source lue ne la prouve. Le rôle du potassium est dans « Potassium »."
+        },
+        "sources": [
+          {
+            "label": "Botella et al. 2017, Potassium fertilization enhances pepper fruit quality, J. Plant Nutr. 40(2):145-155",
+            "url": "https://doi.org/10.1080/01904167.2016.1201501",
+            "grade": "A"
+          },
+          {
+            "label": "Wamser et al. 2017, Influence of drainage and nutrient-solution nitrogen and potassium concentrations on bell-pepper plants cultivated in a substrate, PLoS ONE 12(7)",
+            "url": "https://doi.org/10.1371/journal.pone.0180529",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-trop-de-potassium",
+      "icon": "scales",
+      "title": {
+        "fr": "Le potassium ne fait pas tout"
+      },
+      "text": {
+        "fr": "Un engrais très riche en potassium n'est pas sans risque : l'excès d'un élément peut en gêner un autre. Lis l'étiquette avant d'ajouter un produit."
+      },
+      "details": {
+        "text": {
+          "fr": "Que l'excès de potassium gêne l'entrée du magnésium et peut ajouter des sels vient des pages « Potassium » et « Excès de potassium, de magnésium, de calcium, de phosphore », qui donnent leurs sources ; cette page ne les rouvre pas. Botella et al. 2017 (A) ne teste que des solutions sans terre, et le rendement n'y baissait pas avec plus de potassium. Lire l'étiquette avant d'ajouter un produit à part est une prudence de la page, comme dans « Fertiliser en coco »."
+        },
+        "sources": [
+          {
+            "label": "Botella et al. 2017, Potassium fertilization enhances pepper fruit quality, J. Plant Nutr. 40(2):145-155",
+            "url": "https://doi.org/10.1080/01904167.2016.1201501",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fruit-noir",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Fruit noir : l'eau d'abord"
+      },
+      "text": {
+        "fr": "Un fruit noir au bout manque de calcium dans sa chair. Le plus souvent, c'est l'eau qui manque ou varie, pas la terre qui est pauvre."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Garde le terreau un peu humide, jamais sec ni trempé."
+          },
+          {
+            "fr": "Ne donne pas trop d'azote ni trop d'engrais."
+          },
+          {
+            "fr": "Rince le terreau si une croûte blanche apparaît."
+          },
+          {
+            "fr": "Fais tester le terreau avant de verser du calcium."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UF/IFAS (SL 284, poivron, Floride) : la pourriture apicale vient d'un manque de calcium dans les jeunes fruits qui grossissent vite ; les sols cultivés en contiennent en général assez, et d'autres facteurs sont en cause. Le calcium monte avec l'eau qui s'évapore par les feuilles, et les feuilles en reçoivent plus que les fruits. La lutte commence par l'irrigation et l'azote ; viser une humidité du sol uniforme de jour comme de nuit, car la pression des racines aide le calcium à monter. Les fruits les plus précoces sont les plus touchés. La liste de quatre gestes suit cette fiche, sans classement par fréquence. Tout est détaillé dans « Fruit noir au bout » ; la fiche ne parle pas d'un pot."
+        },
+        "sources": [
+          {
+            "label": "UF/IFAS, SL 284, Blossom-end rot in bell pepper: causes and prevention",
+            "url": "https://ask.ifas.ufl.edu/publication/SS497",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "moins-d-azote",
+      "icon": "leaf",
+      "title": {
+        "fr": "Moins d'azote pour les fruits"
+      },
+      "text": {
+        "fr": "Trop d'azote fait pousser des feuilles qui prennent le calcium. Il en reste moins pour les fruits."
+      },
+      "details": {
+        "text": {
+          "fr": "UF/IFAS : un excès d'azote donne une croissance rapide des pousses ; si elle coïncide avec la nouaison, le calcium va de préférence vers les feuilles qui grandissent, et les fruits en reçoivent moins ; l'excès d'engrais augmente aussi les sels, qui gênent l'entrée de l'eau et du calcium. Wamser et al. 2017 (A, coco, serre) : plus d'azote dans la solution, plus de pourriture apicale à partir de 9 mmol/L. Ces deux sources ne donnent pas de limite pour un pot. Pour l'azote en général : « Fertiliser en croissance » et « Azote »."
+        },
+        "sources": [
+          {
+            "label": "UF/IFAS, SL 284, Blossom-end rot in bell pepper: causes and prevention",
+            "url": "https://ask.ifas.ufl.edu/publication/SS497",
+            "grade": "B"
+          },
+          {
+            "label": "Wamser et al. 2017, Influence of drainage and nutrient-solution nitrogen and potassium concentrations on bell-pepper plants cultivated in a substrate, PLoS ONE 12(7)",
+            "url": "https://doi.org/10.1371/journal.pone.0180529",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "force-de-la-solution",
+      "icon": "droplet",
+      "title": {
+        "fr": "Solution forte, fruits noirs ?"
+      },
+      "text": {
+        "fr": "Dans un essai de serre, une solution à demi-force a donné moins de fruits noirs au bout qu'une solution pleine. Pour un pot, on ne connaît pas de chiffre."
+      },
+      "details": {
+        "text": {
+          "fr": "Rubio et al. 2011 (A, poivron doux sur coco, serre, Espagne) : la pourriture apicale augmentait avec la salinité ou avec la solution de Hoagland pleine (EC 2,3 mS/cm, quatre fois par jour) ; elle baissait avec la demi-force (EC 1,7, huit fois par jour) combinée à trois tiges par plant. La force et le rythme changeaient ensemble, et la même eau arrivait par jour : on ne sait pas lequel des deux compte. Pimentel-Pujols et al. 2026 (A) a mesuré autre chose, le rendement, et va dans l'autre sens : le programme le plus faible (1,2 à 1,4 dS/m) était le moins bon. Les valeurs sont celles de « Fertiliser en coco » ; ce sont des solutions de serre, pas l'EC d'un pot : voir « EC trop élevée » et « EC trop basse »."
+        },
+        "sources": [
+          {
+            "label": "Rubio et al. 2011, Sweet pepper production in substrate in response to salinity, nutrient solution management and training system, Hort. Bras. 29(3)",
+            "url": "https://doi.org/10.1590/s0102-05362011000300003",
+            "grade": "A"
+          },
+          {
+            "label": "Pimentel-Pujols et al. 2026, Effects of fertigation programs and substrates on bell pepper in greenhouse, Foods 15(3):505",
+            "url": "https://doi.org/10.3390/foods15030505",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "produit-calcium",
+      "icon": "flask",
+      "title": {
+        "fr": "Un produit au calcium ?"
+      },
+      "text": {
+        "fr": "N'ajoute pas de calcium avant d'avoir contrôlé l'eau. Les sprays de calcium sur les feuilles ne corrigent en général pas le problème."
+      },
+      "details": {
+        "text": {
+          "fr": "UF/IFAS : un test de sol confirme un calcium insuffisant ; les engrais de calcium solubles coûtent cher ; les engrais de calcium sur les feuilles ne corrigent ni ne préviennent en général la pourriture apicale, car le calcium ne redescend pas des feuilles vers les fruits. Le test est un test de sol de champ ; la page « Fruit noir au bout » détaille le reste, dont la position de Clemson et de l'Université du Maryland sur les sprays."
+        },
+        "sources": [
+          {
+            "label": "UF/IFAS, SL 284, Blossom-end rot in bell pepper: causes and prevention",
+            "url": "https://ask.ifas.ufl.edu/publication/SS497",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ne-pas-surdoser",
+      "icon": "shield",
+      "title": {
+        "fr": "Ne dépasse jamais l'étiquette"
+      },
+      "text": {
+        "fr": "Dans un essai en coco sans écoulement, les sels ont fini par monter trop haut. Plus d'engrais ne donne pas plus de fruits."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Laisse l'eau sortir par les trous du fond du pot."
+          },
+          {
+            "fr": "Si un doute apparaît sur les sels, fais mesurer l'EC."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne donne pas plus fort ni plus souvent que l'étiquette."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Wamser et al. 2017 (A, coco, serre, 252 jours) : l'EC du substrat montait au fil de la culture ; sans écoulement, toutes les solutions dépassaient la limite de 1,5 dS/m dès 181 jours après plantation, et la production était plus basse qu'avec un écoulement de 10 à 20 % de la solution (environ 8,0 contre 9,35 kg/m²). Baisser la concentration ou drainer contrôle l'EC. Xiang et al. 2018 (A) : un apport d'azote plus faible a donné autant ou plus. Xiang et Wamser sont des essais de serre, pas de pot. Pour ce qu'on fait en cas d'excès, voir « Excès d'engrais » et « EC trop élevée ». UMN Extension : suivre l'étiquette pour ne pas trop fertiliser."
+        },
+        "sources": [
+          {
+            "label": "Wamser et al. 2017, Influence of drainage and nutrient-solution nitrogen and potassium concentrations on bell-pepper plants cultivated in a substrate, PLoS ONE 12(7)",
+            "url": "https://doi.org/10.1371/journal.pone.0180529",
+            "grade": "A"
+          },
+          {
+            "label": "Xiang et al. 2018, Optimization of controlled water and nitrogen fertigation on greenhouse culture of Capsicum annuum, Sci. World J.",
+            "url": "https://doi.org/10.1155/2018/9207181",
+            "grade": "A"
+          },
+          {
+            "label": "UMN Extension, Fertilizing and watering container plants",
+            "url": "https://extension.umn.edu/managing-soil-and-nutrients/fertilizing-and-watering-container-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "glove",
+      "title": {
+        "fr": "Un adulte dose les engrais"
+      },
+      "text": {
+        "fr": "Un adulte lit l'étiquette, mesure la dose et prépare le mélange. L'engrais reste hors de portée des enfants et des animaux."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte lit l'étiquette et mesure la dose."
+          },
+          {
+            "fr": "Range l'engrais fermé, hors de portée des enfants et des animaux."
+          },
+          {
+            "fr": "Par prudence, mets des gants pour un produit concentré."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne mélange pas deux produits, sauf si l'étiquette le demande."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le rangement hors de portée, le dosage par un adulte, les gants pour un concentré et le non-mélange de deux produits sont des prudences de la page, comme dans « Lire une étiquette d'engrais » et « Excès d'azote : feuilles en griffe », où se trouvent les gestes en cas de contact avec la peau ou les yeux et la source de sécurité (Poison Control)."
+        }
+      }
+    }
+  ]
+}

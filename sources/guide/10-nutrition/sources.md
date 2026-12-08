@@ -335,3 +335,32 @@ Mode de lecture : pages HTML par script (`tmp/ex-get.mjs`, `tmp/ex-get2.mjs`), p
 - Aucune source lue ne décrit un excès de calcium, de potassium ou de cuivre sur piment, ni un excès de manganèse ou de zinc : dit comme tel.
 - Aucun seuil d'EC, de pH ou de concentration pour un piment en pot ; les chiffres de poivron (Ropokis, Yermiyahu) restent dans les détails, signalés comme hydroponie ou perlite.
 - Le port de gants, le dosage par un adulte et le non-mélange de deux produits sont donnés « par prudence » : aucune fiche lue ne les établit pour ces produits.
+
+## Lot Fertiliser par stade (2026-12-08) : quand commencer, croissance, floraison, fructification
+
+Pages : `quand-commencer-a-fertiliser`, `fertiliser-en-croissance`, `fertiliser-en-floraison`, `fertiliser-en-fructification`. Sources lues pour ce lot, avec le mode de lecture. Les articles à DOI ont été vérifiés dans Crossref (champ `updated-by`) : aucun n'est retiré.
+
+- [UMN Extension, Fertilizing and watering container plants](https://extension.umn.edu/managing-soil-and-nutrients/fertilizing-and-watering-container-plants) — **B** · WebFetch en 403 ; lue par `fetch-with-chrome.mjs`, page entière (`tmp/umn-container.txt`) · engrais général pour commencer, apports réguliers de deux à six semaines après la mise en pot, engrais lent entraîné par l'arrosage, demi-dose chaque semaine au lieu de dose pleine tous les quinze jours, suivre l'étiquette ; conseille un engrais plus riche en phosphore ou potassium « pour les fleurs et fruits » (plantes en pot en général, aucun essai cité, pas le piment).
+- [UMN Extension, Starting seeds indoors](https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors) — **B** · Chrome, page entière (`tmp/umn-seeds.txt`) · pas d'engrais avant plusieurs paires de vraies feuilles, un quart de force une fois par semaine en mélange sans terre.
+- [UNH Extension, Using fertilizers and potting soil to grow plants](https://extension.unh.edu/resource/using-fertilizers-potting-soil-grow-plants) — **B** · Chrome, page entière (`tmp/unh-pot.txt`) · sacs à engrais lent « nourrit jusqu'à 6 mois », engrais de jardin en granulés inadapté à un pot, étiquette avec doses pour conteneurs.
+- [NMSU, H-240, Growing chile peppers in gardens](https://pubs.nmsu.edu/_h/H240/index.html) — **B** · WebFetch, page entière · phosphore avant plantation (racines, fruits), azote léger avant plantation, complément d'azote une semaine après le début de la floraison, sans excès, dose fondée sur une analyse de sol ; chiffres de champ, non repris.
+- [Penn State, laboratoire d'analyse, Hot peppers (fresh market), code 3025](https://agsci.psu.edu/aasl/soil-testing/fertility/handbooks/vegetables/recommendations/3025-pepper-hot) — **B** · PDF récupéré par WebFetch puis converti (`tmp/psu-3025.txt`) · phosphore et potassium selon l'analyse (P₂O₅ de 300 à 75 lb/acre de 5 à 70 ppm), 120 lb N/acre dont 10 à 15 en complément deux à trois semaines après une bonne nouaison ; plein champ, paillage plastique, pH visé 7,0.
+- [UF/IFAS, SL 284, Blossom-end rot in bell pepper](https://ask.ifas.ufl.edu/publication/SS497) — **B** · WebFetch en redirections sans fin ; lue par Chrome, DOM complet (`tmp/ss497.txt`) · cause hydrique et azote d'abord, humidité uniforme jour et nuit, sels, calcium du sol en général suffisant, test Mehlich-1 de 300 ppm, sprays foliaires inefficaces.
+- [Ropokis et al. 2018, Front. Plant Sci. 9:1244](https://doi.org/10.3389/fpls.2018.01244) — **A** · WebFetch, texte intégral PMC · rapports d'absorption sur la culture entière (N 11,7-13,7, K 6,2-9,0, Ca 2,4-3,7, Mg 1,0-1,5, P 0,7-1,1 mmol/L) ; les valeurs par stade ne sont que dans les figures, non lues.
+- [Xiang et al. 2018, Sci. World J.](https://doi.org/10.1155/2018/9207181) — **A** · WebFetch, texte intégral PMC · azote à 50 à 75 % du témoin meilleur que 100 %, serre en Chine.
+- [Wamser et al. 2017, PLoS ONE 12(7)](https://doi.org/10.1371/journal.pone.0180529) — **A** · WebFetch, texte intégral · azote de 6 à 15 et potassium de 3 à 9 mmol/L en coco : rendement maximal estimé vers 10,7 d'azote, pourriture apicale en hausse dès 9, aucun effet du potassium, EC au-dessus de 1,5 dS/m dès 181 jours sans écoulement.
+- [Botella et al. 2017, J. Plant Nutr. 40(2):145-155](https://doi.org/10.1080/01904167.2016.1201501) — **A** · résumé lu par Chrome sur la page de l'éditeur (`tmp/botella.html`), texte intégral non lu · rendement maximal à 7 mM de potassium en hydroponie ; plus de potassium améliore fermeté, sucres et vitamine C sans baisser le rendement.
+- [Rubio et al. 2011, Hort. Bras. 29(3)](https://doi.org/10.1590/s0102-05362011000300003) et [Pimentel-Pujols et al. 2026, Foods 15(3):505](https://doi.org/10.3390/foods15030505) — **A** · WebFetch, textes intégraux · demi-force à 1,7 mS/cm et pourriture apicale ; programmes de 1,2 à 2,2 dS/m et rendement.
+
+### Tentés sans succès (lot Fertiliser par stade)
+
+- Bar-Tal et al. 2001 (HortScience 36(7):1244, azote du poivron de serre et pourriture apicale) — ASHS en 403 par WebFetch, PDF non capturé par `fetch-with-chrome.mjs`. Non citée.
+- `https://extension.umd.edu/resource/maintaining-container-grown-vegetables` (Maryland, légumes en conteneur) — 403 par WebFetch, « Access denied » par Chrome. Non citée.
+- `https://ucanr.edu/media/305314` (UC, fiche phosphore du piment, vue dans un moteur de recherche) — 403. Non citée ; la seule mention lue d'un seuil de phosphore pour le piment vient de Penn State.
+- Frontiers in Agronomy 2025 (10.3389/fagro.2025.1628083) — PDF illisible par WebFetch et sujet hors lot (souche bactérienne). Non citée.
+
+### Limites (lot Fertiliser par stade)
+
+- Aucune source lue ne donne un rapport N-P-K, une dose ou une EC propre à un stade pour un piment en pot : les pages le disent. Les chiffres de NMSU et de Penn State sont des doses de champ, ceux des essais des solutions de serre ; aucun n'est repris comme dose.
+- Aucun essai lu ne teste un engrais « floraison » très riche en phosphore sur piment ; le seul conseil trouvé en sa faveur (UMN conteneurs) concerne les plantes en pot en général, et la page « Fertiliser en floraison » le dit.
+- Le brouillon des pages disait « réduire l'azote, augmenter phosphore et potassium en floraison » et « potassium prioritaire, EC la plus haute en fructification » : les sources lues ne les confirment pas (NMSU donne de l'azote après le début de la floraison ; Wamser ne trouve aucun effet du potassium en coco).

@@ -1,0 +1,254 @@
+{
+  "id": "fertiliser-en-croissance",
+  "domain": "10-nutrition",
+  "title": {
+    "fr": "Fertiliser en croissance"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que demande un piment qui fait surtout des feuilles, et pourquoi donner assez d'azote sans en abuser."
+  },
+  "brief": {
+    "fr": "Stade des feuilles et des tiges, avant les fleurs. Ropokis 2018 (A, poivron, hydroponie fermée) : l'azote est l'élément le plus absorbé par litre d'eau, puis le potassium, très peu de phosphore. Xiang 2018 (A, serre, Chine) et Wamser 2017 (A, coco, Brésil) : un excès d'azote ne paie pas ; NMSU : ne pas trop stimuler au feuillage. Aucun rapport N-P-K de pot sourcé : étiquette, engrais général (UMN conteneurs). Fréquence : UMN (moitié de dose deux fois plus souvent donne le même total, moins de pertes). Coco et hydro : deux essais de serre, forces différentes, aucun chiffre de pot (même texte que Fertiliser en coco). Aucune dose en grammes. Pas de photo libre : picto."
+  },
+  "body": [],
+  "related": [
+    "quand-commencer-a-fertiliser",
+    "nourrir-une-plantule",
+    "fertiliser-en-terreau",
+    "fertiliser-en-coco",
+    "fertiliser-en-floraison",
+    "azote",
+    "macroelements",
+    "comprendre-npk",
+    "lire-une-etiquette-d-engrais",
+    "exces-d-engrais",
+    "exces-d-azote-feuilles-en-griffe",
+    "comprendre-l-ec"
+  ],
+  "tags": [
+    "engrais",
+    "croissance",
+    "azote",
+    "fréquence"
+  ],
+  "screens": [
+    {
+      "id": "des-feuilles",
+      "icon": "leaf",
+      "title": {
+        "fr": "Un plant qui fabrique des feuilles"
+      },
+      "text": {
+        "fr": "Avant les fleurs, ton piment fait surtout des feuilles et des tiges. Pour cela, il a besoin de beaucoup d'azote."
+      },
+      "details": {
+        "text": {
+          "fr": "Ropokis et al. 2018 (A, poivron doux, hydroponie fermée en serre chauffée, Grèce) : mesurés sur toute la culture, les rapports entre ce que la plante absorbe d'un élément et l'eau qu'elle absorbe sont de 11,7 à 13,7 mmol/L pour l'azote, 6,2 à 9,0 pour le potassium, 2,4 à 3,7 pour le calcium, 1,0 à 1,5 pour le magnésium et 0,7 à 1,1 pour le phosphore. L'azote est donc le plus absorbé, puis le potassium. L'essai porte sur le poivron, sans terre, sur la culture entière et pas sur le seul stade de croissance ; ces chiffres ne sont pas une dose pour un pot. La fonction de l'azote dans la plante est détaillée dans « Azote »."
+        },
+        "sources": [
+          {
+            "label": "Ropokis et al. 2018, Impact of cultivar and grafting on nutrient and water uptake by sweet pepper grown hydroponically, Front. Plant Sci. 9:1244",
+            "url": "https://doi.org/10.3389/fpls.2018.01244",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "assez-pas-trop",
+      "icon": "scales",
+      "title": {
+        "fr": "Assez d'azote, pas trop"
+      },
+      "text": {
+        "fr": "Trop d'azote donne beaucoup de feuilles et peu de fruits. Dans un essai de serre, la moitié ou les trois quarts de l'apport complet ont donné mieux."
+      },
+      "figure": {
+        "value": "50 à 75 %",
+        "label": {
+          "fr": "de l'apport complet : les meilleurs résultats, en serre"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Xiang et al. 2018 (A, poivron en serre, Chine, une seule saison) : quatre apports d'azote, de 25 à 100 % de 300 kg/ha, croisés avec quatre niveaux d'eau ; à même arrosage, le rendement baissait avec l'apport complet, qui donnait aussi beaucoup de petits fruits et un feuillage très vert, et les meilleurs compromis étaient à 50 à 75 % de l'azote. Wamser et al. 2017 (A, poivron en coco, serre, Brésil) : de 6 à 15 mmol/L d'azote dans la solution, le rendement vendable le plus haut était estimé vers 10,7 mmol/L. NMSU (B) : ne pas trop stimuler la plante avec l'azote, ce qui donne trop de feuillage. Ces chiffres sont des doses de champ ou des solutions de serre : aucun n'est une dose de pot. « Un peu moins que le maximum » ne veut pas dire « moins qu'il en faut » : le manque d'azote pâlit aussi le plant (voir « Azote »)."
+        },
+        "sources": [
+          {
+            "label": "Xiang et al. 2018, Optimization of controlled water and nitrogen fertigation on greenhouse culture of Capsicum annuum, Sci. World J.",
+            "url": "https://doi.org/10.1155/2018/9207181",
+            "grade": "A"
+          },
+          {
+            "label": "Wamser et al. 2017, Influence of drainage and nutrient-solution nitrogen and potassium concentrations on bell-pepper plants cultivated in a substrate, PLoS ONE 12(7)",
+            "url": "https://doi.org/10.1371/journal.pone.0180529",
+            "grade": "A"
+          },
+          {
+            "label": "NMSU, Guide H-240, Growing chile peppers in gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/index.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-de-rapport",
+      "icon": "label",
+      "title": {
+        "fr": "Quel rapport N-P-K ?"
+      },
+      "text": {
+        "fr": "Pour un piment en pot, on ne connaît pas de bon rapport N-P-K pour ce stade. Un engrais général, avec la dose de l'étiquette, est le point de départ."
+      },
+      "details": {
+        "text": {
+          "fr": "UMN Extension (plantes en conteneur) : un engrais général, qui contient azote, potassium et phosphore plus d'autres éléments, est la meilleure option pour commencer, en suivant l'étiquette. UNH : un engrais granulé de jardin comme un 10-10-10 ne convient pas à un pot, et l'étiquette doit donner des doses pour la culture en conteneur. Aucune source lue ne donne un rapport N-P-K propre au stade de croissance d'un piment en pot : « Lire une étiquette d'engrais » et « Comprendre NPK » expliquent les trois chiffres, sans en conseiller un."
+        },
+        "sources": [
+          {
+            "label": "UMN Extension, Fertilizing and watering container plants",
+            "url": "https://extension.umn.edu/managing-soil-and-nutrients/fertilizing-and-watering-container-plants",
+            "grade": "B"
+          },
+          {
+            "label": "University of New Hampshire Extension, Using fertilizers and potting soil to grow plants",
+            "url": "https://extension.unh.edu/resource/using-fertilizers-potting-soil-grow-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rythme-en-pot",
+      "icon": "clock",
+      "title": {
+        "fr": "Le rythme en pot"
+      },
+      "text": {
+        "fr": "L'arrosage emporte l'engrais du terreau. Donner moitié moins, deux fois plus souvent, donne le même total avec moins de pertes."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le rythme et la dose sont ceux de l'étiquette de ton engrais."
+          },
+          {
+            "fr": "Un engrais lent, dans le terreau, s'épuise aussi avec l'arrosage."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMN Extension (conteneurs) : l'arrosage répété entraîne les nutriments, même avec un engrais lent ; elle suggère des apports plus fréquents à plus faible dose pour limiter les pertes, avec cet exemple : si l'étiquette dit une mesure par gallon toutes les deux semaines, une demi-mesure par gallon chaque semaine revient au même total. Les grandes plantes à croissance rapide peuvent demander plus qu'un engrais lent. La fiche ne parle pas du piment et ne donne aucun calendrier par stade : le rythme exact reste celui de l'étiquette. Pour un jeune plant, voir « Nourrir une plantule »."
+        },
+        "sources": [
+          {
+            "label": "UMN Extension, Fertilizing and watering container plants",
+            "url": "https://extension.umn.edu/managing-soil-and-nutrients/fertilizing-and-watering-container-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "coco-et-eau",
+      "icon": "droplet",
+      "title": {
+        "fr": "En coco ou sans terre"
+      },
+      "text": {
+        "fr": "Deux essais de serre sur le poivron, en coco, n'ont pas trouvé la même force idéale. Pour ton pot, aucun chiffre n'est sûr."
+      },
+      "details": {
+        "text": {
+          "fr": "Rubio et al. 2011 (A, poivron doux sur coco, serre, Espagne) : une solution à demi-force, EC 1,7 mS/cm, donnée huit fois par jour, a donné plus de fruits vendables qu'une solution pleine, EC 2,3, donnée quatre fois par jour ; la force et le rythme changeaient ensemble. Pimentel-Pujols et al. 2026 (A, poivron, serre, 141 jours) : trois programmes de 1,2 à 2,2 dS/m selon les semaines ; le plus faible, de 1,2 à 1,4, a donné le plus petit rendement, surtout en coco seule. Les deux résultats ne se contredisent pas : chez Rubio, la force et le rythme changeaient ensemble, et sa solution à 1,7 tombe dans le programme moyen de l'autre essai. Ce sont des solutions de serre, pas l'EC d'un pot : voir « Fertiliser en coco » et « Comprendre l'EC », qui donnent les mêmes essais."
+        },
+        "sources": [
+          {
+            "label": "Rubio et al. 2011, Sweet pepper production in substrate in response to salinity, nutrient solution management and training system, Hort. Bras. 29(3)",
+            "url": "https://doi.org/10.1590/s0102-05362011000300003",
+            "grade": "A"
+          },
+          {
+            "label": "Pimentel-Pujols et al. 2026, Effects of fertigation programs and substrates on bell pepper in greenhouse, Foods 15(3):505",
+            "url": "https://doi.org/10.3390/foods15030505",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trop-ou-pas-assez",
+      "icon": "search",
+      "title": {
+        "fr": "Trop ou pas assez ?"
+      },
+      "text": {
+        "fr": "Un plant très vert et feuillu peut avoir trop d'azote. Un plant pâle et lent peut en manquer : regarde-le avant de changer l'engrais."
+      },
+      "details": {
+        "text": {
+          "fr": "Un feuillage très vert, des fruits petits et nombreux, en serre, sous un apport complet d'azote : Xiang et al. 2018 (A). Un trop d'azote donne des feuilles aux dépens des fruits : NMSU (B). Les signes d'un manque, d'un excès, et ce qui leur ressemble (eau, racines, froid) sont détaillés dans « Manque d'engrais », « Excès d'engrais » et « Excès d'azote : feuilles en griffe », dont la page ne rouvre pas les sources. Aucun signe n'est sûr à lui seul, et regarder le plant avant de changer l'engrais est une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "Xiang et al. 2018, Optimization of controlled water and nitrogen fertigation on greenhouse culture of Capsicum annuum, Sci. World J.",
+            "url": "https://doi.org/10.1155/2018/9207181",
+            "grade": "A"
+          },
+          {
+            "label": "NMSU, Guide H-240, Growing chile peppers in gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/index.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "glove",
+      "title": {
+        "fr": "Un adulte dose les engrais"
+      },
+      "text": {
+        "fr": "Un adulte lit l'étiquette, mesure la dose et prépare le mélange. L'engrais reste hors de portée des enfants et des animaux."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte lit l'étiquette et mesure la dose."
+          },
+          {
+            "fr": "Range l'engrais fermé, hors de portée des enfants et des animaux."
+          },
+          {
+            "fr": "Par prudence, mets des gants pour un produit concentré."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne dépasse jamais la dose de l'étiquette."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMN Extension : suivre l'étiquette pour ne pas trop fertiliser, ce qui peut abîmer les plantes. Le rangement hors de portée, le dosage par un adulte et les gants pour un concentré sont des prudences de la page ; les gestes en cas de contact avec la peau ou les yeux sont dans « Lire une étiquette d'engrais »."
+        },
+        "sources": [
+          {
+            "label": "UMN Extension, Fertilizing and watering container plants",
+            "url": "https://extension.umn.edu/managing-soil-and-nutrients/fertilizing-and-watering-container-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
