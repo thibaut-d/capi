@@ -1,0 +1,303 @@
+{
+  "id": "feuilles-pales",
+  "domain": "23-diagnostic-lire-la-plante",
+  "status": "published",
+  "body": [],
+  "title": {
+    "fr": "Feuilles pâles"
+  },
+  "level": 1,
+  "scope": "piment",
+  "summary": {
+    "fr": "Tu sauras pourquoi un plant pâlit et comment départager les causes avant d'ajouter un engrais."
+  },
+  "brief": {
+    "fr": "Symptôme : vert affaibli sans jaune franc. Six causes citées par les sources lues : manque de lumière (Minnesota), azote (Cornell, UC IPM, Montana), racines abîmées ou mal drainées (UC IPM), froid (Montana), pH haut pour le fer (Maryland, UC IPM), excès d'eau (Maryland). Aucune source lue ne sépare pâle de jaune ni ne classe les causes par fréquence : dit dans les détails. L'ordre de contrôle suit la facilité. Vérifier avant d'agir, aucun produit, aucune dose."
+  },
+  "related": [
+    "feuilles-jaunes",
+    "pas-assez-de-lumiere",
+    "azote",
+    "fer",
+    "ph-trop-haut",
+    "comprendre-le-ph",
+    "mesurer-le-ph",
+    "le-test-du-poids-du-pot",
+    "carence-ou-exces-d-eau",
+    "carence-ou-probleme-racinaire",
+    "carence-ou-stress-thermique",
+    "corriger-une-carence-verifier-avant-d-agir",
+    "lire-les-feuilles-d-un-piment"
+  ],
+  "tags": [
+    "diagnostic",
+    "feuilles pâles",
+    "chlorose",
+    "plant doctor"
+  ],
+  "screens": [
+    {
+      "id": "pale",
+      "icon": "leaf",
+      "image": "guide/plant-doctor/feuilles-jaunes/feuille-pale.webp",
+      "title": {
+        "fr": "Pâle, ce n'est pas jaune"
+      },
+      "text": {
+        "fr": "Un plant pâle a un vert affaibli, sans être franchement jaune. Plusieurs causes donnent ce signe, alors cherche celle qui va avec ton plant."
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune source lue ne sépare le pâle du jaune : les pages décrivent un feuillage qui passe du vert pâle au jaune. Minnesota : sans lumière, la plante fabrique moins de chlorophylle et peut passer du vert pâle au jaune, voire au blanc. La photo montre un piment, une feuille pâle aux nervures vertes à gauche et une feuille saine à droite : elle illustre le signe, pas une cause."
+        },
+        "sources": [
+          {
+            "label": "Université du Minnesota, Lighting for indoor plants and starting seeds",
+            "url": "https://extension.umn.edu/houseplants/light-requirements-houseplants",
+            "grade": "B"
+          },
+          {
+            "label": "Wikimedia Commons, Capsicum annuum clorosis.jpg (Dacnoh, CC BY-SA 3.0)",
+            "url": "https://commons.wikimedia.org/wiki/File:Capsicum_annuum_clorosis.jpg",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "six-causes",
+      "icon": "search",
+      "title": {
+        "fr": "Cinq pistes à départager"
+      },
+      "text": {
+        "fr": "Chacune de ces pistes peut rendre les feuilles pâles. Aucune ne se reconnaît à l'œil seul."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pas assez de lumière"
+          },
+          {
+            "fr": "Pas assez d'azote"
+          },
+          {
+            "fr": "Des racines abîmées, ou trop d'eau"
+          },
+          {
+            "fr": "Du froid"
+          },
+          {
+            "fr": "Un pH trop haut, qui gêne la prise du fer"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Minnesota : le manque de lumière fait pâlir. Cornell : l'azote manquant jaunit les vieilles feuilles, et l'humidité, la température et le pH du substrat doivent convenir. UC IPM : racines abîmées, mauvais drainage et pH haut font imiter des carences, et le manque de fer est plus courant en sol froid ou gorgé d'eau. Montana State : le froid freine la prise du phosphore et du fer, et les signes passent quand le sol se réchauffe. Maryland : l'excès d'eau jaunit les feuilles du bas, et le fer manque souvent à pH supérieur à 7,0 en sol de jardin. Aucune source lue ne chiffre la fréquence de ces causes, ni ne les étudie sur un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Université du Minnesota, Lighting for indoor plants and starting seeds",
+            "url": "https://extension.umn.edu/houseplants/light-requirements-houseplants",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Nutrient deficiencies (plantes de paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/nutrient-deficiencies/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Iron deficiency",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/iron-deficiency/",
+            "grade": "B"
+          },
+          {
+            "label": "Montana State University Extension, Plant nutrient deficiency symptoms",
+            "url": "https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Houseplant dieback (excès d'eau)",
+            "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Nutrient deficiency in vegetable plants",
+            "url": "https://extension.umd.edu/resource/nutrient-deficiency-vegetable-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ou-pale",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Regarde où ça pâlit"
+      },
+      "text": {
+        "fr": "L'endroit du pâle et l'allure du plant orientent. Ils ne tranchent jamais seuls."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Plant pâle, tige longue et fine qui se penche : la lumière manque peut-être"
+          },
+          {
+            "fr": "Feuilles du bas pâles puis jaunes, pousse lente : l'azote peut manquer"
+          },
+          {
+            "fr": "Jeunes feuilles pâles aux nervures vertes : voir « Jaunissement entre les nervures »"
+          },
+          {
+            "fr": "Feuilles du bas et du centre pâles, pot lourd : trop d'eau, peut-être"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Minnesota : sans lumière, les tiges deviennent longues et minces, tendent vers la source, et la plante peut perdre ses vieilles feuilles. Cornell : l'azote se voit d'abord sur les vieilles feuilles, le fer sur les jeunes. Maryland : le signe principal de l'excès d'eau est le jaunissement ou le flétrissement des feuilles du bas et de l'intérieur. Le lien entre un pot lourd et l'excès d'eau est la lecture de la page : voir « Le test du poids du pot »."
+        },
+        "sources": [
+          {
+            "label": "Université du Minnesota, Lighting for indoor plants and starting seeds",
+            "url": "https://extension.umn.edu/houseplants/light-requirements-houseplants",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Houseplant dieback (excès d'eau)",
+            "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verifie",
+      "icon": "check",
+      "title": {
+        "fr": "Vérifie dans cet ordre"
+      },
+      "text": {
+        "fr": "Du plus simple au plus long à contrôler. Ne saute pas les premiers points pour passer à l'engrais."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Lumière : le plant se penche-t-il, avec de grands écarts entre les feuilles ?"
+          },
+          {
+            "fr": "Eau : soupèse le pot, lourd et mouillé ou léger et sec ?"
+          },
+          {
+            "fr": "Froid : le plant a-t-il passé des nuits ou des journées fraîches ?"
+          },
+          {
+            "fr": "pH : mesure l'eau qui sort du terreau."
+          },
+          {
+            "fr": "Racines : regarde si elles sont blanches et fermes, ou brunes et molles."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L'ordre suit la facilité du contrôle, non une fréquence : aucune source lue ne classe ces causes. Minnesota : tiges longues et grands espaces entre les nœuds signent le manque de lumière. Maryland : soupeser le pot, un terreau sec est plus léger. Montana State : le froid freine la prise du fer et du phosphore. Comment mesurer le pH : voir « Mesurer le pH ». Regarder les racines est une prudence de la page : voir « Carence ou problème racinaire ? »."
+        },
+        "sources": [
+          {
+            "label": "Université du Minnesota, Lighting for indoor plants and starting seeds",
+            "url": "https://extension.umn.edu/houseplants/light-requirements-houseplants",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Houseplant dieback (excès d'eau)",
+            "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Montana State University Extension, Plant nutrient deficiency symptoms",
+            "url": "https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "azote-en-dernier",
+      "icon": "flask",
+      "title": {
+        "fr": "L'engrais passe en dernier"
+      },
+      "text": {
+        "fr": "Si la lumière, l'eau, la chaleur, le pH et les racines vont bien, et que le bas pâlit, l'azote manque peut-être. Lis la page « Azote » avant d'en ajouter."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Ne change qu'une chose à la fois, puis regarde les nouvelles feuilles."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N'ajoute pas d'engrais ou de produit de pH sans avoir mesuré."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : ajouter des éléments ne répare pas un feuillage abîmé par une autre cause et peut détourner de la vraie cause. Cornell : un test de sol confirme un manque. Ne changer qu'une chose à la fois est une prudence de la page, pour savoir ce qui a agi. Aucune dose n'est donnée : aucune source lue n'en donne pour un piment en pot. Un produit de pH se manie par un adulte : voir « Carence ou problème de pH ? »."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Nutrient deficiencies (plantes de paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/nutrient-deficiencies/",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "doute",
+      "icon": "person",
+      "title": {
+        "fr": "Un doute ? Demande un avis"
+      },
+      "text": {
+        "fr": "Prends des photos du plant entier et de ses feuilles. Montre-les à un adulte, puis à un service de conseil de jardinage."
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State : certains problèmes demandent un laboratoire, qui peut recevoir des photos de plantes malades et saines. Sa clinique ne sert que les habitants de son État : cherche le service d'extension agricole ou le laboratoire de diagnostic de ton pays. Ne jette pas le plant sans confirmation : prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Your plants look sick, now what?",
+            "url": "https://extension.psu.edu/your-plants-look-sick-now-what",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

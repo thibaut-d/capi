@@ -88,3 +88,20 @@ donc **pas listées** ci-dessous (URL non lue = pas de source), à retenter plus
   · **Licence : variable par fichier** (photos de plants sains, gros plans fruits/fleurs/feuilles, illustrations botaniques anciennes du domaine public)
   · Pages : illustrations générales de référence pour « Lire les feuilles d'un piment »
   · Usage : repère visuel pour distinguer un plant sain d'un plant symptomatique ; vérifier la licence fichier par fichier avant tout usage dans l'app.
+
+## Lot « diag » : pages de symptômes de feuilles (2026-12-08)
+
+Pages : « Lire les feuilles d'un piment », « Feuilles pâles », « Jaunissement entre les nervures », « Vieilles feuilles jaunes ». Toutes les URL ci-dessous ont été ouvertes et lues le 2026-12-08, aucune ne porte sur le piment en pot (une légende de photo de l'Université du Maryland montre un piment).
+
+- [Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms](https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms) — grade B, lue par WebFetch. Éléments mobiles (vieilles feuilles) et peu mobiles (jeunes) ; le magnésium figure dans les deux listes ; cinq types de signes dont le jaune entre les nervures.
+- [Université du Maryland, Nutrient deficiency in vegetable plants](https://extension.umd.edu/resource/nutrient-deficiency-vegetable-plants) — grade B, WebFetch. Chlorose du fer : nervures vertes, pH du sol supérieur à 7,0 ; légende de photo « sur piment ».
+- [UC IPM, Nutrient deficiencies](https://ipm.ucanr.edu/home-and-landscape/nutrient-deficiencies/) — grade B, WebFetch. Fer ou manganèse entre les nervures ; azote sur les vieilles feuilles ; racines, drainage et pH imitent une carence ; un engrais ne répare pas une feuille abîmée.
+- [UC IPM, Iron deficiency](https://ipm.ucanr.edu/home-and-landscape/iron-deficiency/) — grade B, WebFetch. Jeunes feuilles pâles entre des nervures vertes ; sol froid, mal drainé, racines abîmées ; herbicide et manganèse ressemblent.
+- [Montana State University Extension, Plant nutrient deficiency symptoms](https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html) — grade B, WebFetch. Azote et phosphore sur les vieilles feuilles, fer sur la croissance nouvelle, froid, analyse des tissus.
+- [Université du Maryland, Houseplant dieback (excès d'eau)](https://extension.umd.edu/resource/overwatered-indoor-plants) — grade B, WebFetch. Jaunissement des feuilles du bas et de l'intérieur ; soupeser le pot.
+- [UC IPM, Spider mites](https://ipm.ucanr.edu/home-and-landscape/spider-mites/) — grade B, WebFetch. Dessous des feuilles, points clairs, loupe, papier blanc.
+- [Université du Minnesota, Lighting for indoor plants and starting seeds](https://extension.umn.edu/houseplants/light-requirements-houseplants) — grade B. WebFetch 403 ; lue avec `scripts/fetch-with-chrome.mjs` (texte dans `tmp/diag-umn-light.txt`). Manque de lumière : vert pâle à jaune à blanc, tiges longues.
+- [Penn State Extension, Your plants look sick, now what?](https://extension.psu.edu/your-plants-look-sick-now-what) — grade B, WebFetch. Causes autres que les microbes, envoi de photos à une clinique (habitants de l'État).
+- [Wikimedia Commons, Capsicum annuum clorosis.jpg](https://commons.wikimedia.org/wiki/File:Capsicum_annuum_clorosis.jpg) et [Spint (Tetranychus urticae) op paprika](https://commons.wikimedia.org/wiki/File:Spint_(Tetranychus_urticae)_op_paprika.jpg) — images déjà au manifeste.
+
+Tentée sans succès : WSU, Gardeners' Handbook, chap. 18 Plant problem diagnosis (403, non citée).

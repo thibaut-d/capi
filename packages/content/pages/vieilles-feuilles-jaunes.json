@@ -1,0 +1,273 @@
+{
+  "id": "vieilles-feuilles-jaunes",
+  "domain": "23-diagnostic-lire-la-plante",
+  "status": "published",
+  "body": [],
+  "title": {
+    "fr": "Vieilles feuilles jaunes"
+  },
+  "level": 1,
+  "scope": "piment",
+  "summary": {
+    "fr": "Tu sauras pourquoi le bas du plant jaunit en premier et quoi vérifier avant d'ajouter un engrais."
+  },
+  "brief": {
+    "fr": "Symptôme localisé : le bas jaunit. Éléments mobiles repris des vieilles feuilles (Cornell : azote, phosphore, potassium, magnésium). Montana State : phosphore, vert foncé avec teintes violettes. Maryland : excès d'eau jaunit le bas et l'intérieur. UC IPM : racines, drainage, pH. Sources non portées sur le piment en pot, dit. Aucune fréquence. Complète « Feuilles jaunes » sans la recopier. Vérifier avant d'agir, aucune dose."
+  },
+  "related": [
+    "feuilles-jaunes",
+    "azote",
+    "potassium",
+    "phosphore",
+    "magnesium",
+    "carence-ou-exces-d-eau",
+    "carence-ou-probleme-racinaire",
+    "carence-ou-probleme-de-ph",
+    "le-test-du-poids-du-pot",
+    "corriger-une-carence-verifier-avant-d-agir",
+    "lire-les-feuilles-d-un-piment"
+  ],
+  "tags": [
+    "diagnostic",
+    "vieilles feuilles",
+    "jaunissement",
+    "plant doctor"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "plant",
+      "image": "guide/plant-doctor/feuilles-jaunes/vieilles-feuilles-jaunes.webp",
+      "title": {
+        "fr": "Ce que tu vois"
+      },
+      "text": {
+        "fr": "Les feuilles du bas, les plus vieilles, jaunissent. Celles du haut restent vertes."
+      },
+      "details": {
+        "text": {
+          "fr": "L'image est une illustration réaliste générée, qui montre le signe. Elle ne prouve aucune cause. Les sources de la page portent sur les plantes en général, sans étude du piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pourquoi-le-bas",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Pourquoi le bas en premier ?"
+      },
+      "text": {
+        "fr": "Certains éléments se déplacent dans la plante. S'ils manquent, elle les reprend dans les vieilles feuilles pour nourrir les jeunes."
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell : les éléments mobiles, azote, phosphore, potassium, magnésium, chlorure et molybdène, se voient d'abord sur les vieilles feuilles, car la plante les déplace vers la croissance nouvelle. Pour le magnésium, la même page le cite aussi dans la liste des jeunes feuilles : voir « Jaunissement entre les nervures ». UC IPM : le jaune surtout sur les vieilles feuilles marque un manque d'azote."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Nutrient deficiencies (plantes de paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/nutrient-deficiencies/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quatre-pistes",
+      "icon": "search",
+      "title": {
+        "fr": "Quatre pistes, pas une"
+      },
+      "text": {
+        "fr": "L'allure du jaune oriente vers un élément. Elle ne le prouve pas."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Jaune clair partout sur la feuille : azote"
+          },
+          {
+            "fr": "Jaune entre les nervures restées vertes : magnésium"
+          },
+          {
+            "fr": "Vert foncé avec des teintes violettes : phosphore"
+          },
+          {
+            "fr": "Bords qui brunissent : potassium, entre autres"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Montana State : le manque d'azote paraît sur les vieilles feuilles, avec un jaune uniforme ou vert clair, et le phosphore sur les vieilles feuilles, vert foncé avec des teintes violettes, parfois plus visibles sous la feuille. Cornell : le potassium figure parmi les causes de jaune étendu et de brunissement des feuilles âgées, et le magnésium parmi celles du jaune entre les nervures. Ces associations viennent de cultures en général. Aucune source lue ne classe ces causes par fréquence chez le piment. Voir les pages « Azote », « Phosphore », « Potassium » et « Magnésium »."
+        },
+        "sources": [
+          {
+            "label": "Montana State University Extension, Plant nutrient deficiency symptoms",
+            "url": "https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-eau-aussi",
+      "icon": "droplet",
+      "title": {
+        "fr": "L'eau peut faire pareil"
+      },
+      "text": {
+        "fr": "Trop d'eau jaunit aussi les feuilles du bas. Les racines étouffent et ne peuvent plus boire."
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Maryland : le signe principal de l'excès d'eau est le jaunissement ou le flétrissement des feuilles du bas et de l'intérieur. L'eau en excès prive d'oxygène les racines fines, qui n'absorbent plus l'eau, et peut causer des pourritures. La page porte sur les plantes d'intérieur. Voir « Carence ou excès d'eau ? »."
+        },
+        "sources": [
+          {
+            "label": "Université du Maryland, Houseplant dieback (excès d'eau)",
+            "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verifie",
+      "icon": "ruler",
+      "title": {
+        "fr": "Vérifie dans cet ordre"
+      },
+      "text": {
+        "fr": "Contrôle ces points un par un avant tout engrais. Le plus simple vient en premier."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Soupèse le pot : lourd et mouillé, ou léger et sec ?"
+          },
+          {
+            "fr": "Regarde l'eau de la soucoupe et les racines."
+          },
+          {
+            "fr": "Mesure le pH de l'eau qui sort du terreau."
+          },
+          {
+            "fr": "Regarde le dessous des feuilles, pour exclure de petites bêtes."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L'ordre suit la facilité de contrôle, non une fréquence. Maryland : soulever le pot juge l'eau. UC IPM : racines abîmées, mauvais drainage et pH haut produisent des signes de carence, et le manque d'azote peut ressembler aux dégâts de racines, de tassement ou de mauvais drainage. Regarder le dessous des feuilles : UC IPM, acariens. Regarder les racines est une prudence de la page : voir « Carence ou problème racinaire ? »."
+        },
+        "sources": [
+          {
+            "label": "Université du Maryland, Houseplant dieback (excès d'eau)",
+            "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Nutrient deficiencies (plantes de paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/nutrient-deficiencies/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Spider mites",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/spider-mites/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "si-ca-manque",
+      "icon": "flask",
+      "title": {
+        "fr": "Si un élément manque vraiment"
+      },
+      "text": {
+        "fr": "Un test de sol ou de feuille confirme un manque. Ajoute ensuite seulement ce qui manque, en suivant l'étiquette."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Fais confirmer par un test, ou demande un avis à une jardinerie."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N'ajoute pas d'engrais pour un jaune en bas avant d'avoir contrôlé l'eau et les racines."
+          },
+          {
+            "fr": "Ne jette pas le plant sans confirmation."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell : un test de sol vérifie ce qui se passe. Montana State : une analyse des tissus confirme un manque, car stress d'eau, maladie ou insectes imitent une carence. UC IPM : un engrais ne répare pas une feuille abîmée par une autre cause. Aucune dose n'est donnée : aucune source lue n'en donne pour un piment en pot, suis l'étiquette du produit. Ne pas jeter le plant sans confirmation : prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          },
+          {
+            "label": "Montana State University Extension, Plant nutrient deficiency symptoms",
+            "url": "https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Nutrient deficiencies (plantes de paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/nutrient-deficiencies/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "doute",
+      "icon": "person",
+      "title": {
+        "fr": "Un doute ? Demande un avis"
+      },
+      "text": {
+        "fr": "Prends des photos du plant entier et des feuilles du bas. Montre-les à un adulte, puis à un service de conseil de jardinage."
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State : certains problèmes demandent un laboratoire, qui peut recevoir des photos de plantes malades et saines. Sa clinique ne sert que les habitants de son État : cherche le service d'extension agricole ou le laboratoire de diagnostic de ton pays."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Your plants look sick, now what?",
+            "url": "https://extension.psu.edu/your-plants-look-sick-now-what",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

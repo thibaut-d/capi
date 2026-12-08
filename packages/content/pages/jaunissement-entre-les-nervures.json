@@ -1,0 +1,333 @@
+{
+  "id": "jaunissement-entre-les-nervures",
+  "domain": "23-diagnostic-lire-la-plante",
+  "status": "published",
+  "body": [],
+  "title": {
+    "fr": "Jaunissement entre les nervures"
+  },
+  "level": 2,
+  "scope": "piment",
+  "summary": {
+    "fr": "Tu sauras départager un jaune entre les nervures, jeunes ou vieilles feuilles, et vérifier avant d'agir."
+  },
+  "brief": {
+    "fr": "Niveau 2. Motif : nervures vertes, tissu entre elles jaune. Jeunes feuilles : fer (Maryland, UC IPM, Montana, pH haut, froid, drainage, racines), manganèse (Cornell, UC IPM, jeunes feuilles). Vieilles feuilles : magnésium, mais Cornell le classe dans les deux listes : dit visiblement. Les pages lues ne portent pas sur le piment en pot, sauf une légende de photo Maryland. Imitations : racines, eau, froid, herbicide (UC IPM). Vérifier avant d'agir, aucun produit, aucune dose. Renvoie vers fer, magnesium, ph-trop-haut."
+  },
+  "related": [
+    "fer",
+    "magnesium",
+    "ph-trop-haut",
+    "carence-ou-probleme-de-ph",
+    "carence-ou-probleme-racinaire",
+    "carence-ou-stress-thermique",
+    "comprendre-le-ph",
+    "mesurer-le-ph",
+    "feuilles-jaunes",
+    "feuilles-pales",
+    "corriger-une-carence-verifier-avant-d-agir",
+    "lire-les-feuilles-d-un-piment"
+  ],
+  "tags": [
+    "diagnostic",
+    "chlorose",
+    "nervures",
+    "fer",
+    "magnésium",
+    "plant doctor"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "leaf",
+      "image": "guide/plant-doctor/feuilles-jaunes/feuille-pale.webp",
+      "title": {
+        "fr": "Ce que tu vois"
+      },
+      "text": {
+        "fr": "Les nervures restent vertes, mais le tissu entre elles jaunit. Ce motif a plusieurs causes : il faut les départager."
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell : le jaunissement entre les nervures, nervures vertes, concerne notamment le nickel, le manganèse, le zinc, le magnésium et le fer. La photo montre un piment, à gauche une feuille jaunie entre les nervures, à droite une feuille saine. Elle illustre le motif, pas une cause. Université du Maryland : une photo de piment atteint de chlorose due au fer."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Nutrient deficiency in vegetable plants",
+            "url": "https://extension.umd.edu/resource/nutrient-deficiency-vegetable-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Wikimedia Commons, Capsicum annuum clorosis.jpg (Dacnoh, CC BY-SA 3.0)",
+            "url": "https://commons.wikimedia.org/wiki/File:Capsicum_annuum_clorosis.jpg",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "jeunes-ou-vieilles",
+      "icon": "plant",
+      "title": {
+        "fr": "Jeunes ou vieilles feuilles ?"
+      },
+      "text": {
+        "fr": "Regarde quelles feuilles jaunissent d'abord. Les jeunes en haut orientent vers le fer ou le manganèse, les vieilles en bas vers le magnésium."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Jeunes feuilles du haut : fer, ou manganèse"
+          },
+          {
+            "fr": "Vieilles feuilles du bas : magnésium"
+          },
+          {
+            "fr": "Les deux, ou on ne sait pas : mesure avant de conclure"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell classe le fer et le manganèse parmi les éléments qui se voient d'abord sur les jeunes feuilles. Pour le magnésium, la page est ambiguë : elle le range parmi les éléments mobiles, donc les vieilles feuilles, et le cite aussi parmi les peu mobiles. La page « Magnésium » de Capi le place sur les vieilles feuilles. L'âge des feuilles oriente donc sans trancher. UC IPM : le jaune entre les nervures vient d'un manque de fer ou de manganèse, sans les séparer. Montana State décrit le motif avec netteté pour le fer, sur la croissance nouvelle. Ces pages ne portent pas sur le piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Nutrient deficiencies (plantes de paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/nutrient-deficiencies/",
+            "grade": "B"
+          },
+          {
+            "label": "Montana State University Extension, Plant nutrient deficiency symptoms",
+            "url": "https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fer-ou-manganese",
+      "icon": "flask",
+      "title": {
+        "fr": "Jeunes feuilles : fer ou pH"
+      },
+      "text": {
+        "fr": "Un pH trop haut gêne la prise du fer, même s'il est dans le terreau. Le froid, l'eau en trop et les racines abîmées font pareil."
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Maryland : la chlorose du fer est un jaunissement avec le tissu près des nervures resté vert, causé en général par un manque de fer dû à un pH du sol supérieur à 7,0 en légumes de jardin. UC IPM : le manque de fer, qui blanchit les jeunes feuilles entre des nervures bien vertes, est plus courant en sol froid, riche en calcium, mal drainé ou gorgé d'eau, ou quand les racines sont abîmées. Montana State : le froid freine le fer, et les signes passent quand le sol se réchauffe. Ces chiffres de pH sont ceux du sol de jardin, pas d'un pot : voir « Comprendre le pH ». Voir aussi « Fer » et « pH trop haut »."
+        },
+        "sources": [
+          {
+            "label": "Université du Maryland, Nutrient deficiency in vegetable plants",
+            "url": "https://extension.umd.edu/resource/nutrient-deficiency-vegetable-plants",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Iron deficiency",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/iron-deficiency/",
+            "grade": "B"
+          },
+          {
+            "label": "Montana State University Extension, Plant nutrient deficiency symptoms",
+            "url": "https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "magnesium",
+      "icon": "leaf",
+      "title": {
+        "fr": "Vieilles feuilles : magnésium"
+      },
+      "text": {
+        "fr": "Si le jaune entre les nervures touche le bas du plant, le magnésium est une piste. Elle ne prouve rien avant une vérification."
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell classe le magnésium parmi les éléments mobiles, visibles d'abord sur les vieilles feuilles, et parmi les causes du jaune entre les nervures, tout en le citant aussi dans la liste des jeunes feuilles. UC IPM décrit pour le magnésium un brunissement large des bords, centre resté vert. Les sources ne s'accordent donc pas sur un motif unique : voir la page « Magnésium » avant d'agir. Aucune source lue ne mesure un manque de magnésium chez un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Nutrient deficiencies (plantes de paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/nutrient-deficiencies/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fausses-pistes",
+      "icon": "search",
+      "title": {
+        "fr": "Ce qui imite ce motif"
+      },
+      "text": {
+        "fr": "D'autres choses donnent le même jaune. Les racines, l'eau, le froid et certains produits peuvent le copier."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Racines abîmées ou mal aérées"
+          },
+          {
+            "fr": "Trop d'eau, terreau détrempé"
+          },
+          {
+            "fr": "Terreau froid"
+          },
+          {
+            "fr": "Dégât d'un herbicide, un produit contre les herbes"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : racines abîmées, mauvais drainage, irrigation inadaptée et pH haut causent des signes de carence sans manque dans le sol, et un herbicide appliqué avant la levée peut ressembler à un manque de fer. Maryland : l'excès d'eau prive les racines d'oxygène. Montana State : le froid freine la prise du fer."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Nutrient deficiencies (plantes de paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/nutrient-deficiencies/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Iron deficiency",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/iron-deficiency/",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Houseplant dieback (excès d'eau)",
+            "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Montana State University Extension, Plant nutrient deficiency symptoms",
+            "url": "https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verifie",
+      "icon": "ruler",
+      "title": {
+        "fr": "Vérifie avant d'agir"
+      },
+      "text": {
+        "fr": "Contrôle ces points un par un avant tout ajout. Le pH se mesure sur l'eau qui sort du terreau."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Soupèse le pot : lourd et mouillé, ou léger et sec ?"
+          },
+          {
+            "fr": "Mesure le pH de l'eau qui sort du terreau."
+          },
+          {
+            "fr": "Regarde les racines : blanches et fermes, ou brunes et molles ?"
+          },
+          {
+            "fr": "Pense au froid des derniers jours."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Maryland : soulever le pot juge l'eau. Cornell et Montana State : un test de sol ou de tissu confirme un manque, car beaucoup de problèmes en imitent un. UC IPM : tester le sol aide à trouver un pH haut. Regarder les racines et penser au froid sont des prudences de la page. Mesure du pH : « Mesurer le pH »."
+        },
+        "sources": [
+          {
+            "label": "Université du Maryland, Houseplant dieback (excès d'eau)",
+            "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          },
+          {
+            "label": "Montana State University Extension, Plant nutrient deficiency symptoms",
+            "url": "https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Iron deficiency",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/iron-deficiency/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ne-pas-faire",
+      "icon": "shield",
+      "title": {
+        "fr": "Ce que tu ne fais pas"
+      },
+      "text": {
+        "fr": "Un jaune entre les nervures ne justifie pas un produit tout de suite. Si une mesure sort de la plage, un adulte décide."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Change une seule chose à la fois, puis regarde les nouvelles feuilles."
+          },
+          {
+            "fr": "Prends une photo avant et après pour comparer."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N'ajoute pas de fer, de magnésium ou de produit de pH avant d'avoir mesuré."
+          },
+          {
+            "fr": "Ne jette pas le plant sans confirmation."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : le fer chélaté, appliqué par exemple en pulvérisation sur les feuilles, ne remplace pas l'amélioration du sol et des conditions de culture. Aucune dose n'est donnée : aucune source lue n'en donne pour un piment en pot. Les produits de pH sont des acides ou des bases forts : voir « Carence ou problème de pH ? ». Changer une chose à la fois, comparer par photo et ne pas jeter sans confirmation sont des prudences de la page. En cas de doute, photo à un adulte puis à un service d'extension agricole ou un laboratoire de diagnostic : Penn State en offre un pour ses habitants, cherche l'équivalent dans ton pays."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Iron deficiency",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/iron-deficiency/",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Your plants look sick, now what?",
+            "url": "https://extension.psu.edu/your-plants-look-sick-now-what",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
