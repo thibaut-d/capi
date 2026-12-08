@@ -43,7 +43,7 @@
         "fr": "Soustrais l'entrée de la sortie"
       },
       "text": {
-        "fr": "L'EC d'entrée est celle de l'eau que tu verses. L'EC de sortie est celle du liquide qui ressort par le fond du pot."
+        "fr": "L'EC dit combien de sels sont dissous. L'entrée est celle de l'eau que tu verses, la sortie celle du liquide qui ressort par le fond."
       },
       "block": {
         "kind": "infoRow",
@@ -52,7 +52,7 @@
             "fr": "Écart = EC de sortie moins EC d’entrée"
           },
           {
-            "fr": "Exemple de calcul : 1,2 mS/cm à l’entrée et 1,8 à la sortie font un écart de +0,6"
+            "fr": "Exemple de calcul, pas un repère : 1,2 mS/cm à l’entrée et 1,6 à la sortie font un écart de +0,4"
           },
           {
             "fr": "Mesure l’eau juste avant qu’elle entre dans le pot"
@@ -61,7 +61,7 @@
       },
       "details": {
         "text": {
-          "fr": "NC State (pépinière, grade B) : on retire l'EC de l'eau d'irrigation de celle du liquide recueilli pour isoler les sels venus de l'engrais et du substrat, et l'eau d'irrigation s'échantillonne à la buse, juste avant l'application, plutôt qu'à la pompe ou dans un bassin. Cornell (B) : l'EC du liquide recueilli dépend de ce que le terreau, l'engrais et l'eau ont apporté. Les chiffres 1,2 et 1,8 sont un exemple de calcul de la page, pas des valeurs à viser. Si tu verses une solution d'engrais, l'EC d'entrée est celle de cette solution telle que tu la verses : la page « Mesurer le runoff » décrit la récolte du liquide."
+          "fr": "NC State (pépinière, grade B) : on retire l'EC de l'eau d'irrigation de celle du liquide recueilli pour isoler les sels venus de l'engrais et du substrat, et l'eau d'irrigation s'échantillonne à la buse, juste avant l'application, plutôt qu'à la pompe ou dans un bassin. Cornell (B) : l'EC du liquide recueilli dépend de ce que le terreau, l'engrais et l'eau ont apporté. Les chiffres 1,2 et 1,6 sont un exemple de calcul de la page, pas des valeurs à viser. Si tu verses une solution d'engrais, l'EC d'entrée est celle de cette solution telle que tu la verses : la page « Mesurer le runoff » décrit la récolte du liquide."
         },
         "sources": [
           {
@@ -102,7 +102,7 @@
       },
       "details": {
         "text": {
-          "fr": "Cornell : les sels s'accumulent quand on apporte plus d'engrais que la plante n'en demande, quand le terreau est salé au départ ou quand le lessivage est insuffisant ; l'EC change aussi avec l'absorption d'eau et de nutriments par la plante, et avec le lessivage. Wamser (A, poivron en coco, serre) : sans drainage, l'EC du substrat monte ; on augmente le drainage quand l'EC de l'eau drainée dépasse de plus de 1,0 dS/m celle de l'eau apportée. Ce repère de serre n'est pas une cible pour un pot. La ligne « proche » est une déduction de la page, pas une phrase de source, et une seule mesure ne dit rien sur la suite : voir « Une tendance, pas un chiffre »."
+          "fr": "Cornell : les sels s'accumulent quand on apporte plus d'engrais que la plante n'en demande, quand le terreau est salé au départ ou quand le lessivage est insuffisant ; l'EC change aussi avec l'absorption d'eau et de nutriments par la plante, et avec le lessivage. Wamser (A, poivron en coco, serre) : sans drainage, l'EC du substrat monte, résultat de l'essai. Les auteurs suggèrent aussi, en citant un autre travail, d'augmenter le drainage quand l'EC de l'eau drainée dépasse de plus de 1,0 dS/m celle de la solution apportée : ce repère n'a pas été testé et n'est pas une cible pour un pot. La ligne « proche » est une déduction de la page, pas une phrase de source, et une seule mesure ne dit rien sur la suite : voir « Une tendance, pas un chiffre »."
         },
         "sources": [
           {
@@ -134,7 +134,7 @@
             "fr": "Runoff : arrose comme d’habitude et recueille ce qui sort"
           },
           {
-            "fr": "Pour-through : attends après l’arrosage, verse un peu d’eau, recueille environ 50 mL"
+            "fr": "Pour-through : attends après l’arrosage, verse un peu d’eau, recueille un peu de liquide, 50 mL en pépinière"
           },
           {
             "fr": "Pencher le pot, 30 à 60 minutes après l’arrosage, donne aussi du liquide"
@@ -233,7 +233,7 @@
       },
       "details": {
         "text": {
-          "fr": "NC State : si les EC de contenants représentatifs sont hautes, par exemple 1,8 à 2,0 mS/cm en fin de semaine, on augmente le volume d'arrosage la semaine suivante pour lessiver davantage ; si elles sont basses, par exemple 0,2 à 0,3 mS/cm, on le réduit pour lessiver moins. Wamser (A, poivron en coco, serre) : on contrôle l'EC avec plus de drainage ou moins d'engrais dans la solution. Ces chiffres de pépinière et de serre ne sont pas des cibles pour un pot de piment. Doser l'engrais reste un travail d'adulte (prudence de la page)."
+          "fr": "NC State : si les EC de contenants représentatifs sont hautes, par exemple 1,8 à 2,0 mS/cm en fin de semaine, on augmente le volume d'arrosage la semaine suivante pour lessiver davantage ; si elles sont basses, par exemple 0,2 à 0,3 mS/cm, on le réduit pour lessiver moins. Wamser (A, poivron en coco, serre) : les auteurs notent qu'on peut contrôler l'EC avec plus de drainage ou moins d'engrais dans la solution. Ces chiffres de pépinière et de serre ne sont pas des cibles pour un pot de piment. Doser l'engrais reste un travail d'adulte (prudence de la page)."
         },
         "sources": [
           {
@@ -268,10 +268,10 @@
             "fr": "Coco : un essai sur poivron, en serre, avec drainage"
           },
           {
-            "fr": "Sans terre : on mesure l’eau du bac, aucune fiche lue ne compare entrée et sortie"
+            "fr": "Sans terre : on mesure l’eau du bac, la comparaison n’est pas étudiée"
           },
           {
-            "fr": "Sol vivant : aucune fiche lue ne teste la méthode"
+            "fr": "Sol vivant : méthode non étudiée"
           }
         ]
       },
@@ -310,7 +310,7 @@
         "fr": "Les pièges"
       },
       "text": {
-        "fr": "L'EC totale ne dit pas quels sels sont là. Par temps chaud et sec, l'EC de l'eau d'arrosage peut monter à cause de sels qui ne nourrissent pas."
+        "fr": "L'EC totale ne dit pas quels sels sont là. En pépinière, par temps chaud et sec, l'EC de l'eau d'arrosage peut monter à cause de sels qui ne nourrissent pas."
       },
       "block": {
         "kind": "doDont",

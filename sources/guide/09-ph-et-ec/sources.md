@@ -126,6 +126,8 @@ Pages : « mS/cm, ppm 500, ppm 700 : les unités de l'EC », « EC trop élevée
 
 ### Tentés sans succès
 
+- Butt et al. 2021 (PLoS ONE 16:e0257893) : page rouverte le 2026-12-08, **article retiré par la revue le 2022-08-17** (avis PMC9385019 : doutes sur la paternité, les conflits d'intérêts et la relecture ; une partie des auteurs conteste). Non repris dans « EC trop élevée ». Les pages déjà publiées qui le citent (« Comprendre l'EC ») sont à revoir par la session qui en a la charge.
+- Wamser 2017 : le repère « drainage si l'EC drainée dépasse de 1,0 dS/m » est une suggestion des auteurs citant un autre travail (« relative to »), non testée dans l'essai ; de même « 0,6 à 1,5 dS/m convenable ». Les pages le disent ainsi.
 - Coco For Cannabis, « How to Manage Run-off EC » : site de culture de cannabis (grade E), seuils d'écart en µS jamais repris comme règle ; la page « EC entrée et EC sortie » n'en donne aucun.
 - Aucune source de grade A à C lue ne compare l'EC d'entrée et de sortie en hydroponie (y compris en circuit perdu) ni en sol vivant : les pages le disent.
 - Aucune source lue ne donne de seuil d'EC, de dose ou de volume de rinçage pour un piment en pot de terreau ; aucune ne rattache une échelle de ppm à une marque d'appareil.

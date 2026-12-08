@@ -28,6 +28,7 @@
     "nourrir-une-plantule",
     "lire-une-etiquette-d-engrais",
     "ec-en-hydroponie",
+    "ms-cm-ppm-500-ppm-700-les-unites-de-l-ec",
     "produits-de-culture-et-securite",
     "que-faire-en-cas-de-contact-avec-les-yeux"
   ],
@@ -44,7 +45,7 @@
         "fr": "Peu de sels dans le pot"
       },
       "text": {
-        "fr": "Une EC trop basse veut dire peu de sels d'engrais dans l'eau du pot. La plante peut alors manquer de nourriture."
+        "fr": "L'EC dit combien de sels sont dissous dans l'eau du pot. Trop basse, elle veut dire peu de sels d'engrais : la plante peut manquer de nourriture."
       },
       "details": {
         "text": {
@@ -122,11 +123,11 @@
         "fr": "Basse ne veut pas dire carence"
       },
       "text": {
-        "fr": "L'EC compte tous les sels ensemble, sans dire lesquels. Une EC basse ne dit donc pas quel élément manque, et une jeune plante en demande moins."
+        "fr": "L'EC compte tous les sels ensemble, sans dire lesquels. Une EC basse ne dit donc pas quel élément manque, et une jeune plante supporte moins de sels."
       },
       "details": {
         "text": {
-          "fr": "Oklahoma State : l'EC ne couvre que la concentration totale en sels, pas le pH, l'alcalinité ni le rapport entre les nutriments. La page « Mesurer l'EC » dit que l'EC indique la quantité totale d'ions, pas leur identité. UMass (dilution 1:2, plantes de serre) : de 0,25 à 0,75 dS/m convient aux semis et aux plantes sensibles aux sels, et ce niveau n'est donc pas forcément un manque. Aucune source lue ne donne la valeur d'un semis de piment. La plante jeune qui demande moins est la lecture de la page, appuyée sur ce tableau."
+          "fr": "Oklahoma State : l'EC ne couvre que la concentration totale en sels, pas le pH, l'alcalinité ni le rapport entre les nutriments. La page « Mesurer l'EC » dit que l'EC indique la quantité totale d'ions, pas leur identité. UMass (dilution 1:2, plantes de serre) : de 0,25 à 0,75 dS/m convient aux semis et aux plantes sensibles aux sels, et ce niveau n'est donc pas forcément un manque. Aucune source lue ne donne la valeur d'un semis de piment. UMass dit aussi que les semis et les jeunes plants supportent moins bien l'excès de sels."
         },
         "sources": [
           {
@@ -190,26 +191,19 @@
         "fr": "Quel chiffre est trop bas ?"
       },
       "text": {
-        "fr": "Pour un piment en pot, aucun chiffre sûr n'existe. Les repères lus viennent de la serre, et chacun vaut pour sa méthode de mesure seulement."
-      },
-      "figure": {
-        "value": "0 – 0,25",
-        "unit": "dS/m",
-        "label": {
-          "fr": "dilution 1:2 en serre : carence probable"
-        }
+        "fr": "Pour un piment en pot, aucun chiffre sûr n'existe. Les repères connus viennent de la serre, et chacun vaut pour sa méthode de mesure seulement."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Mélange de pot en serre, dilution 1:2 : de 0 à 0,25 dS/m, carence probable"
+            "fr": "Mélange de pot en serre, dilution 1:2, un volume de terreau pour deux d’eau : de 0 à 0,25 dS/m, carence probable"
           },
           {
             "fr": "Même méthode : de 0,25 à 0,75 dS/m, convient aux semis et aux plantes sensibles aux sels"
           },
           {
-            "fr": "Piment sans terre : 0,8 à 1,8 mS/cm, une seule fiche"
+            "fr": "Poivrons ou piments sans terre : 0,8 à 1,8 mS/cm, une seule fiche"
           },
           {
             "fr": "Jeunes poivrons doux sans terre : 0,72 dS/m a donné une pousse près d’un quart plus légère qu’à 2,9"
@@ -218,7 +212,7 @@
       },
       "details": {
         "text": {
-          "fr": "UMass (tableau 3, dilution 1:2, plantes de serre) : 0 à 0,25 dS/m très bas, carence probable ; 0,25 à 0,75 convenable pour les semis. Oklahoma State : 0,8 à 1,8 mS/cm pour des piments sans terre, une seule fiche. Ding et ses collègues (2022, grade A, poivron doux Stayer RZ, serre, 25 jours, solution sans terre) : à 0,72 dS/m, comparé à 2,9, la hauteur baissait de 8,7 %, le diamètre de la tige de 6,2 %, le poids frais de 24,6 % et le poids sec de 16,5 %. Ce n'est pas un seuil pour un piment fort. Les séries n'ont pas la même méthode et ne se comparent pas."
+          "fr": "UMass (tableau 3, dilution 1:2, plantes de serre) : 0 à 0,25 dS/m très bas, carence probable ; 0,25 à 0,75 convenable pour les semis. Oklahoma State : 0,8 à 1,8 mS/cm pour « peppers » sans terre, une seule fiche qui ne précise ni l'espèce ni le stade. Ding et ses collègues (2022, grade A, poivron doux Stayer RZ, serre, 25 jours, solution sans terre) : à 0,72 dS/m, comparé à 2,9, la hauteur baissait de 8,7 %, le diamètre de la tige de 6,2 %, le poids frais de 24,6 % et le poids sec de 16,5 %. Ce n'est pas un seuil pour un piment fort. Les séries n'ont pas la même méthode et ne se comparent pas."
         },
         "sources": [
           {
@@ -295,7 +289,7 @@
         "fr": "Ajoute peu, puis remesure"
       },
       "text": {
-        "fr": "Si tout le reste va bien, un adulte peut donner un peu plus d'engrais, comme l'étiquette le dit. Fais remesurer ensuite : ne double jamais la dose."
+        "fr": "Si tout le reste va bien, un adulte peut donner l'engrais comme l'étiquette le dit, pas plus. Fais remesurer ensuite."
       },
       "block": {
         "kind": "doDont",
@@ -321,7 +315,7 @@
       },
       "details": {
         "text": {
-          "fr": "MSU (serre, grade B) : en cas d'EC basse, on relève la fertilisation pendant quelques apports avant de revenir au taux conseillé pour la culture. Le taux de serre (en ppm d'azote) n'est pas repris : aucune source lue ne donne de dose pour un piment en pot. « Ne double jamais la dose » et « remesure après l'ajout » sont des prudences de la page. Pour une jeune plante, « Nourrir une plantule » donne un quart de la dose. Les consignes de sécurité sont celles de « Produits de culture et sécurité » et de « Que faire en cas de contact avec les yeux ? ». Si l'EC reste basse alors que l'eau, les racines et le pH vont bien, demande un avis à un adulte ou à une pépinière."
+          "fr": "MSU (serre, grade B) : en cas d'EC basse, on relève la fertilisation au-dessus du taux conseillé pendant quelques apports, avant de revenir au taux conseillé pour la culture. La page ne le reprend pas, par prudence : le texte visible ne dépasse jamais l'étiquette, et le taux de serre (en ppm d'azote) n'est pas repris. Aucune source lue ne donne de dose pour un piment en pot. « Pas plus que l'étiquette » et « remesure après l'ajout » sont des prudences de la page. Pour une jeune plante, « Nourrir une plantule » donne un quart de la dose. Les consignes de sécurité sont celles de « Produits de culture et sécurité » et de « Que faire en cas de contact avec les yeux ? ». Si l'EC reste basse alors que l'eau, les racines et le pH vont bien, demande un avis à un adulte ou à une pépinière."
         },
         "sources": [
           {

@@ -74,7 +74,7 @@
         "fr": "mS/cm, l'unité de référence"
       },
       "text": {
-        "fr": "L'EC se mesure en mS/cm, des millisiemens par centimètre. C'est la mesure directe de l'appareil, et les ppm en sont un calcul."
+        "fr": "L'EC se lit surtout en mS/cm, des millisiemens par centimètre. C'est la mesure directe de l'appareil, et les ppm en sont un calcul."
       },
       "block": {
         "kind": "infoRow",
@@ -122,10 +122,10 @@
       "id": "ppm-500-700",
       "icon": "droplet",
       "title": {
-        "fr": "ppm 500 et ppm 700"
+        "fr": "ppm 500 et 700 : exemples"
       },
       "text": {
-        "fr": "Beaucoup d'appareils affichent des ppm, des parties par million. Ils les calculent en multipliant l'EC par 500 ou par 700, selon leur échelle."
+        "fr": "Beaucoup d'appareils affichent des ppm, des parties par million. Ils multiplient l'EC par un nombre propre à leur échelle, souvent 500 ou 700."
       },
       "block": {
         "kind": "infoRow",
@@ -149,13 +149,18 @@
       },
       "details": {
         "text": {
-          "fr": "Bluelab (grade D) : ppm500 = EC × 500 et ppm700 = EC × 700 ; l'échelle 500 serait fondée sur le chlorure de sodium (le sel de cuisine) et s'appelle aussi TDS (solides dissous totaux), l'échelle 700 sur le chlorure de potassium. Il ajoute que l'appareil mesure la conductivité de tous les ions et pas seulement du sel nommé : les conversions ne sont qu'un guide. C'est l'explication du fabricant, aucune fiche de grade A à C lue ne la reprend. Les lignes du tableau sont de l'arithmétique (0,5 × 500 = 250, 0,5 × 700 = 350, et ainsi de suite). Ce ne sont pas des cibles : aucune ligne ne dit quelle EC donner à un piment. Les repères d'EC sont dans « Comprendre l'EC »."
+          "fr": "Bluelab (grade D) : ppm500 = EC × 500 et ppm700 = EC × 700 ; l'échelle 500 serait fondée sur le chlorure de sodium (le sel de cuisine) et s'appelle aussi TDS (solides dissous totaux), l'échelle 700 sur le chlorure de potassium. Il ajoute que l'appareil mesure la conductivité de tous les ions et pas seulement du sel nommé : les conversions ne sont qu'un guide. C'est l'explication du fabricant, aucune fiche de grade A à C lue ne la reprend. Les lignes du tableau sont de l'arithmétique (0,5 × 500 = 250, 0,5 × 700 = 350, et ainsi de suite). Ce ne sont pas des cibles : aucune ligne ne dit quelle EC donner à un piment. Les repères d'EC sont dans « Comprendre l'EC ». Les facteurs 500 et 700 ne reposent que sur ce fabricant (grade D) ; le principe « EC × un facteur » est confirmé par la FAO (grade B) avec le facteur 640 pour l'eau d'irrigation, ce qui explique le « souvent » du texte."
         },
         "sources": [
           {
             "label": "Bluelab, What are the different conductivity scales? (fabricant)",
             "url": "https://support.bluelab.com/hc/en-us/articles/205237090-what-are-the-different-conductivity-scales-what-do-they-mean-",
             "grade": "D"
+          },
+          {
+            "label": "FAO, Irrigation and Drainage Paper 29, Water quality for agriculture, chapitre 2 (facteurs de conversion)",
+            "url": "http://www.fao.org/4/t0667e/t0667e02.htm",
+            "grade": "B"
           }
         ]
       }
@@ -164,10 +169,10 @@
       "id": "une-troisieme-echelle",
       "icon": "scales",
       "title": {
-        "fr": "Une troisième échelle : 640"
+        "fr": "Un autre facteur : 640"
       },
       "text": {
-        "fr": "Il existe d'autres échelles. Un document de la FAO sur l'eau d'irrigation estime les sels dissous en multipliant l'EC par 640."
+        "fr": "Un autre facteur existe : l'eau d'irrigation se juge en multipliant l'EC par 640. On ne sait pas si un appareil l'emploie."
       },
       "block": {
         "kind": "infoRow",
@@ -176,13 +181,13 @@
             "fr": "1,0 mS/cm donne 500 ppm sur l’échelle 500"
           },
           {
-            "fr": "1,0 mS/cm donne 640 mg/L avec le facteur de la FAO"
+            "fr": "1,0 mS/cm donne 640 mg/L pour une eau d’irrigation"
           },
           {
             "fr": "1,0 mS/cm donne 700 ppm sur l’échelle 700"
           },
           {
-            "fr": "Bluelab cite aussi une échelle 650"
+            "fr": "Une échelle 650 existe aussi"
           }
         ]
       },
@@ -211,7 +216,7 @@
         "fr": "Un guide en ppm sans échelle"
       },
       "text": {
-        "fr": "Un guide qui dit 800 ppm sans préciser l'échelle est ambigu. Cela fait 1,6 mS/cm sur l'échelle 500, 1,25 sur la 640 et environ 1,14 sur la 700."
+        "fr": "Un guide qui dit 800 ppm sans préciser l'échelle est ambigu. Cela fait 1,6 mS/cm sur l'échelle 500, 1,25 avec le facteur 640 et environ 1,14 sur la 700."
       },
       "block": {
         "kind": "doDont",
@@ -223,7 +228,7 @@
             "fr": "Passe tout en mS/cm avant de comparer."
           },
           {
-            "fr": "Fais doser l’engrais par un adulte, qui lit l’étiquette."
+            "fr": "Demande à un adulte de relire la notice avec toi."
           }
         ],
         "dont": [
@@ -274,7 +279,7 @@
             "fr": "Lis l’unité affichée : mS/cm, µS/cm ou ppm."
           },
           {
-            "fr": "En ppm, trouve l’échelle dans la notice : 500, 640 ou 700."
+            "fr": "En ppm, trouve l’échelle dans la notice. Les plus citées sont 500, 650 et 700."
           },
           {
             "fr": "Divise par l’échelle : 1 200 ppm sur l’échelle 500 font 2,4 mS/cm."
