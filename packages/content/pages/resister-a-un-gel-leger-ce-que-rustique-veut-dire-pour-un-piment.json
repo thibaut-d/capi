@@ -1,0 +1,316 @@
+{
+  "id": "resister-a-un-gel-leger-ce-que-rustique-veut-dire-pour-un-piment",
+  "domain": "07-temperature-humidite-et-climat",
+  "title": {
+    "fr": "Rustique, ça veut dire quoi ?"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras quels piments ont survécu au gel, avec quelle preuve, et pourquoi « rustique » n’est pas sûr."
+  },
+  "brief": {
+    "fr": "Page pivot de l’axe gel (plan 2.7), niveau 2. Règles du propriétaire : seul Capsicum flexuosum a une tolérance au gel documentée (grade A, observations répétées), rocoto et chiltepin une nuit au mieux (grade B), eximium, cardenasii et chacoense sans preuve, jamais de seuil de pépinière ni de « rustique jusqu’à −X °C », un piment ordinaire ne supporte pas le gel, altitude n’est pas rusticité. Matériau : docs/content/frost-tolerance-notes.md (observations, grades, réserves) et la feuille de sources du dossier. La page résume et renvoie : le détail du flexuosum, du rocoto et des autres espèces est dans leurs pages publiées. Aucune étude ne mesure le gel sur un Capsicum entier (vérifié PubMed, Consensus, OpenAlex, Plazi le 2026-09-19). Pas de nom de mois. Pas d’image : pictos, entrée TODO-IMAGES dans tmp/todo-images-gel.md."
+  },
+  "body": [],
+  "related": [
+    "capsicum-flexuosum-le-piment-qui-supporte-le-gel",
+    "le-rocoto-lent-frileux-de-la-chaleur-increvable-en-automne",
+    "autres-especes-rustiques-eximium-cardenasii-chacoense",
+    "les-piments-increvables-qui-resiste-a-quoi",
+    "premieres-gelees",
+    "proteger-un-piment-d-un-gel-leger-voile-paillage-mur-pot-rentre-une-nuit",
+    "apres-un-gel-la-plante-est-elle-perdue",
+    "temperature-minimale",
+    "stress-du-au-froid",
+    "hiverner-un-piment",
+    "altitude-et-saison",
+    "capsicum-pubescens"
+  ],
+  "tags": [
+    "gel",
+    "rustique",
+    "flexuosum",
+    "rocoto",
+    "chiltepin",
+    "preuve"
+  ],
+  "screens": [
+    {
+      "id": "la-regle",
+      "icon": "snowflake",
+      "title": {
+        "fr": "Un piment ordinaire craint 0 °C"
+      },
+      "text": {
+        "fr": "Les piments cultivés, comme le jalapeño ou l’habanero, ne supportent pas le gel. Dès 0 °C, ils sont abîmés et la plante peut mourir."
+      },
+      "details": {
+        "text": {
+          "fr": "SDSU Extension classe le piment parmi les légumes sans tolérance au gel : à couvrir ou à récolter avant même un gel léger. Sandia Seed (pépinière, grade C) écrit qu’un gel léger tue probablement le plant ou abîme fortement ses feuilles. Sur le forum Chili-Pepper.de (2023), des plants d’annuum et de baccatum sont morts vers −7 °C dans une serre froide : un récit, classé B dans la grille de l’axe gel. C’est la référence de toute la page : tout ce qui suit sont des exceptions, chacune avec sa preuve et sa réserve. Les mots « piment cultivé » couvrent ici annuum, baccatum, chinense et frutescens, les quatre espèces du jalapeño, de l’aji, de l’habanero et du tabasco."
+        },
+        "sources": [
+          {
+            "label": "SDSU Extension, Fall frost tolerance of common vegetables",
+            "url": "https://extension.sdstate.edu/fall-frost-tolerance-common-vegetables",
+            "grade": "B"
+          },
+          {
+            "label": "Sandia Seed Company, Can peppers withstand a light frost? (2024)",
+            "url": "https://www.sandiaseed.com/blogs/news/can-peppers-withstand-a-light-frost",
+            "grade": "C"
+          },
+          {
+            "label": "Chili-Pepper.de, forum, Sind Chilis winterhart ? (2023)",
+            "url": "https://chili-pepper.de/threads/sind-chilis-winterhart.3514/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "frais-gel",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Frais n’est pas gelé"
+      },
+      "text": {
+        "fr": "Produire par des nuits fraîches et survivre à un gel sont deux choses différentes. Le rocoto est bon pour la première, presque aucun piment pour la seconde."
+      },
+      "details": {
+        "text": {
+          "fr": "Le guide sépare deux traits : la tolérance au froid (la plante continue de pousser à 5-12 °C) et la tolérance au gel (elle survit à un passage sous 0 °C). Gao et collègues 2022 : de jeunes rocotos n’ont pas flétri après 12 heures à 4 °C, alors que les feuilles d’un chinense ont flétri, mais l’étude ne teste aucun gel. Rajametov et collègues 2022 rappellent la même frontière : « chilling stress (0–20 °C) » d’un côté, « freezing stress (< 0 °C) » de l’autre. Une recherche menée le 2026-09-19 sur PubMed, Consensus, OpenAlex et Plazi n’a trouvé aucun essai de congélation sur un Capsicum entier : les articles qui parlent de gel testent un gène de piment dans une autre plante. Toute la preuve de survie au gel vient donc de cultivateurs."
+        },
+        "sources": [
+          {
+            "label": "Gao et al. 2022, Int. J. Mol. Sci. 23(12)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9224482/",
+            "grade": "A"
+          },
+          {
+            "label": "Rajametov et al. 2022, Vegetable Crops of Russia 2022(1)",
+            "url": "https://doi.org/10.18619/2072-9146-2022-1-5-11",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "flexuosum",
+      "icon": "species",
+      "title": {
+        "fr": "Flexuosum : le cas documenté"
+      },
+      "text": {
+        "fr": "Capsicum flexuosum est le seul piment dont on a vu la survie au gel, plusieurs fois et chez des cultivateurs différents. Elle va de −5 à −12 °C."
+      },
+      "details": {
+        "text": {
+          "fr": "Grade A dans la grille de l’axe gel du guide : survies datées, avec une issue au printemps, répétées par des cultivateurs indépendants (Allemagne, Italie, île de Vancouver, Aquitaine). Ce n’est pas une étude publiée : la science décrit l’habitat, elle ne mesure pas le gel. Le cas le plus froid est celui d’un cultivateur de Hesse : près de quatre jours sous −20 °C, 22 plants dehors, un seul survivant, repoussé par la base. Réserves à garder avec le chiffre : la lignée change d’une origine de graines à l’autre, l’âge et le sol comptent, et aucune survie en pot sous −10 °C n’est documentée. Détail dans « Capsicum flexuosum : le piment qui supporte le gel »."
+        },
+        "sources": [
+          {
+            "label": "Hot-Pain.de, forum, Wie winterhart ist C. flexuosum ? Das Experiment",
+            "url": "https://chiliforum.hot-pain.de/threads/wie-winterhart-ist-c-flexuosum-das-experiment.34346/",
+            "grade": "A"
+          },
+          {
+            "label": "Cicada Seeds, fiche produit Capsicum flexuosum",
+            "url": "https://cicadaseeds.ca/products/cold-hardy-chili-pepper-seeds-capsicum-01802",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rocoto",
+      "icon": "pepper",
+      "title": {
+        "fr": "Rocoto : une nuit seulement"
+      },
+      "text": {
+        "fr": "Un rocoto dont la tige est devenue dure comme du bois passe parfois une nuit de gel léger. Deux ou trois nuits le tuent, selon un cultivateur."
+      },
+      "details": {
+        "text": {
+          "fr": "Grade B : un cultivateur, une nuit, température approximative. Hot-Pain (2017) : une nuit passe souvent, deux ou trois nuits gèlent les plants. Le « −5 °C » qui circule vient de « certaines publications » d’après le semencier Pikantista, qui annonce −0,8 °C d’après ses propres expériences, sans détail : le guide ne s’appuie ni sur l’un ni sur l’autre. Sandia Seed (manzano) : « they still do not tolerate frost ». Hernández-Hernández et collègues 2025 (Chapingo) : le manzano « no es tolerante a heladas ». Au Mexique, les gelées précoces sont une contrainte de production qu’on combat au voile. La page « Le rocoto » donne le détail."
+        },
+        "sources": [
+          {
+            "label": "Hot-Pain.de, forum, Rocotos / Locotos, wieviel Kälte vertragen sie ? (2017)",
+            "url": "https://chiliforum.hot-pain.de/threads/rocotos-locotos-wieviel-kaelte-vertragen-sie.32599/",
+            "grade": "B"
+          },
+          {
+            "label": "Pikantista, Plantas de chile : temperatura",
+            "url": "https://pikantista.com/es/pages/plantas-de-chile-temperatura",
+            "grade": "C"
+          },
+          {
+            "label": "Hernández-Hernández et al. 2025, Reynolito, nueva variedad de chile manzano",
+            "url": "https://doi.org/10.35196/rfm.2025.1.93",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chiltepin",
+      "icon": "plant",
+      "title": {
+        "fr": "Chiltepin : la souche repart"
+      },
+      "text": {
+        "fr": "Chez le chiltepin, un petit piment sauvage, les feuilles gèlent. La souche, la base du plant, peut repartir si le sol ne gèle pas."
+      },
+      "details": {
+        "text": {
+          "fr": "Grade B. Un cultivateur allemand (Hot-Pain) a vu un tepin en pot passer une nuit à −4 °C en perdant la plupart de ses feuilles, puis repousser. Un autre cultivateur du même forum a perdu ses chiltepins pendant que le flexuosum repartait. Native Seeds/SEARCH : « very drought tolerant, but not frost tolerant ». Growing in the Garden (Arizona) : vivace seulement dans les zones sans gel fort, les racines repoussent au printemps après un gel du feuillage. En climat tempéré d’Europe, un hiver entier dehors n’est documenté nulle part."
+        },
+        "sources": [
+          {
+            "label": "Native Seeds/SEARCH, Del Rio Chiltepin",
+            "url": "https://www.nativeseeds.org/pages/del-rio-chiltepin",
+            "grade": "C"
+          },
+          {
+            "label": "Growing in the Garden, How to grow chiltepin",
+            "url": "https://growinginthegarden.com/how-to-grow-chiltepin-arizonas-native-wild-pepper/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sans-preuve",
+      "icon": "mountain",
+      "title": {
+        "fr": "Trois sauvages sans preuve"
+      },
+      "text": {
+        "fr": "Eximium, cardenasii et chacoense sont des piments sauvages d’Amérique du Sud. Aucun plant n’est connu pour avoir survécu à un gel."
+      },
+      "details": {
+        "text": {
+          "fr": "Grade D : plausibilité écologique seulement, aucune observation. Barboza et collègues 2022 : eximium dans des vallées sèches de 1 000 à 3 000 m, cardenasii à 2 400-3 000 m sur des versants chauds et secs, chacoense de 50 à 2 700 m en sous-bois. Le seul texte qui parle de gel pour l’eximium (Agrihortico, sans source) dit qu’il n’y est pas tolérant. L’altitude où une espèce vit ne dit rien de son gel : le flexuosum vit dès 30 m et c’est lui qu’on a vu survivre. Voir « Altitude et saison » et « Autres espèces rustiques »."
+        },
+        "sources": [
+          {
+            "label": "Barboza et al. 2022, Monograph of wild and cultivated chili peppers, PhytoKeys 200",
+            "url": "https://doi.org/10.3897/phytokeys.200.71667",
+            "grade": "A"
+          },
+          {
+            "label": "Agrihortico, Capsicum eximium, a wild chile pepper species",
+            "url": "https://www.agrihortico.com/capsicum-eximium-a-wild-chile-pepper-species/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "une-nuit",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Une nuit n’est pas un hiver"
+      },
+      "text": {
+        "fr": "Passer une nuit de gel ne prouve pas qu’on passe l’hiver. Un rocoto a survécu aux premières nuits, puis est mort après des semaines de froid."
+      },
+      "details": {
+        "text": {
+          "fr": "Chili-Pepper.de (2023) : un rocoto en serre froide survit aux premières nuits de gel avec des dégâts, puis meurt après des semaines autour de 10 °C. Le cultivateur conclut que cela ne prouve pas que les rocotos supportent particulièrement bien le froid. Chez le flexuosum, quatre jours sous −20 °C ont tué 21 plants sur 22. La durée compte autant que le minimum : une même température peut être survivable une nuit et mortelle trois jours de suite. Ce sont des récits (grade B), sans mesure répétée."
+        },
+        "sources": [
+          {
+            "label": "Chili-Pepper.de, forum, Sind Chilis winterhart ? (2023)",
+            "url": "https://chili-pepper.de/threads/sind-chilis-winterhart.3514/",
+            "grade": "B"
+          },
+          {
+            "label": "Hot-Pain.de, forum, Wie winterhart ist C. flexuosum ? Das Experiment",
+            "url": "https://chiliforum.hot-pain.de/threads/wie-winterhart-ist-c-flexuosum-das-experiment.34346/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sol-et-age",
+      "icon": "leaf",
+      "title": {
+        "fr": "Sol sec, tige dure"
+      },
+      "text": {
+        "fr": "Presque toutes les survies citent un sol sec et un abri de la pluie. Les tiges dures comme du bois résistent mieux que les jeunes pousses."
+      },
+      "details": {
+        "text": {
+          "fr": "Observations de cultivateurs (grade B), sans mesure comparée. Vancouver : une serre non chauffée où « the soil stayed pretty dry ». Hesse : les survivants étaient sous un sapin, à l’abri de la pluie, et l’organisateur de l’essai pense que l’eau gelée dans un sol trempé peut écraser les racines : c’est son avis, non mesuré. Les jeunes flexuosum meurent jusqu’au sol et repartent des racines (Cicada Seeds, grade C). Lors du grand froid de Hesse, tous les plants en pot sont morts et le seul survivant était en massif. Dire qu’un pot gèle de toutes parts est une déduction du guide, donnée par prudence."
+        },
+        "sources": [
+          {
+            "label": "Hot-Pain.de, forum, Wie winterhart ist C. flexuosum ? Das Experiment",
+            "url": "https://chiliforum.hot-pain.de/threads/wie-winterhart-ist-c-flexuosum-das-experiment.34346/",
+            "grade": "A"
+          },
+          {
+            "label": "Cicada Seeds, fiche produit Capsicum flexuosum",
+            "url": "https://cicadaseeds.ca/products/cold-hardy-chili-pepper-seeds-capsicum-01802",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-de-chiffre",
+      "icon": "shield",
+      "title": {
+        "fr": "Pas de chiffre magique"
+      },
+      "text": {
+        "fr": "Les chiffres de vendeurs, comme « −15 °C », sont des affirmations, pas des mesures. Les survies observées vont de −5 à −12 °C, et −22 °C une seule fois."
+      },
+      "details": {
+        "text": {
+          "fr": "Des pépinières écrivent −9, −12, −15 ou −20 °C pour le flexuosum (Cicada Seeds, Small Island Seed, HR Seeds, Saveurs Vivaces, grade C). Ces chiffres sont au-dessus de ce que les observations répétées établissent et en dessous du cas unique de Hesse, un plant sur 22. Un « −25 °C en Finlande » est une rumeur dans l’article même qui la popularise. Le guide n’écrit donc jamais « rustique jusqu’à −X °C » : il écrit ce qui a été vu, avec sa preuve et sa réserve. Les faux amis restent des piments ordinaires : le Siberian Indoor Pepper est un annuum compact d’intérieur, le Bulgarian Carrot aime les étés frais, pas le gel."
+        },
+        "sources": [
+          {
+            "label": "Cicada Seeds, fiche produit Capsicum flexuosum",
+            "url": "https://cicadaseeds.ca/products/cold-hardy-chili-pepper-seeds-capsicum-01802",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "et-le-tien",
+      "icon": "shield",
+      "title": {
+        "fr": "Et pour ton piment ?"
+      },
+      "text": {
+        "fr": "Sans abri, ton piment craint le gel. Avant une nuit de gel, lis « Protéger d’un gel léger », puis « Après un gel » s’il est trop tard."
+      },
+      "details": {
+        "text": {
+          "fr": "La règle de la page tient en trois lignes : un piment cultivé ne supporte pas le gel, une exception documentée (le flexuosum), deux demi-exceptions d’une nuit (le rocoto, le chiltepin). Le reste est du plausible, pas du prouvé. Ce qu’il manque : un essai de congélation contrôlé (−2, −5, −10 °C, plants dures et jeunes) sur flexuosum, rocoto et chiltepin, que personne n’a fait, et un flexuosum en pot sous −10 °C."
+        },
+        "sources": [
+          {
+            "label": "SDSU Extension, Fall frost tolerance of common vegetables",
+            "url": "https://extension.sdstate.edu/fall-frost-tolerance-common-vegetables",
+            "grade": "B"
+          },
+          {
+            "label": "Hot-Pain.de, forum, Wie winterhart ist C. flexuosum ? Das Experiment",
+            "url": "https://chiliforum.hot-pain.de/threads/wie-winterhart-ist-c-flexuosum-das-experiment.34346/",
+            "grade": "A"
+          }
+        ]
+      }
+    }
+  ]
+}

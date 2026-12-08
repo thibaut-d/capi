@@ -1427,3 +1427,32 @@ Aucun article cité n'a de mention de rétractation dans Crossref (`updated-by` 
 - [Oregon State EC 1227](https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/EC1227.pdf) — niveau B. PDF lu le 2026-12-08 (journée sèche, chaude ou venteuse ; protéger les repiquages du vent).
 - [Wehrbein et Wortman 2025, HortScience 60(11)](https://doi.org/10.21273/hortsci18857-25) — niveau A. Résumé lu via OpenAlex le 2026-12-08 (`tmp/humid/wehrbein-abstract.txt`). Prend : conductance stomatique de 27 à 29 % plus haute à l'abri, sol de 0,9 °C plus chaud, rendement de 24 % en plus l'année ventée seulement.
 - Arizona Cooperative Extension, Flower and fruit drop (document général) : le mouvement des fleurs fait passer le pollen chez les plantes qui se fécondent seules, dont le piment.
+
+## Lot « gel » : Rustique, Protéger d'un gel léger, Miser sur l'automne, Altitude et saison (2026-12-08)
+
+Pages écrites : `resister-a-un-gel-leger-ce-que-rustique-veut-dire-pour-un-piment`, `proteger-un-piment-d-un-gel-leger-voile-paillage-mur-pot-rentre-une-nuit`, `miser-sur-l-automne-rocotos-et-varietes-tardives-mais-resistantes`, `altitude-et-saison`. Aucun article cité n'a de mention de rétractation dans Crossref (`updated-by` absent : Gao 2022, Salas-Zeta 2026, Hernández-Hernández 2025, Serna-Lagunes 2020, Rajametov 2022, Ou 2011, Barboza 2022). Les observations de cultivateurs, leurs grades et leurs réserves viennent de `docs/content/frost-tolerance-notes.md` et de la feuille de `resister-a-un-gel-leger-…/sources.md` (sources lues le 2026-09-19, non relues ici). Textes gardés dans `tmp/` (non suivi par git).
+
+### Rustique, ça veut dire quoi ? (`resister-a-un-gel-leger-…`)
+- Sources de la feuille du dossier, citées : SDSU Extension, Sandia Seed, Chili-Pepper.de, Hot-Pain.de (fils flexuosum et rocotos), Pikantista, Native Seeds/SEARCH, Growing in the Garden, Cicada Seeds, Agrihortico, Gao 2022, Rajametov 2022, Barboza 2022. Lecture : voir la feuille du dossier (campagne « gel » du 2026-09-19). Le −5 °C du rocoto est signalé comme affirmation de publication et le −0,8 °C de Pikantista comme affirmation de semencier, jamais comme observation.
+
+### Protéger d'un gel léger (`proteger-un-piment-d-un-gel-leger-…`)
+- [University of Maryland Extension, Row covers](https://extension.umd.edu/resource/row-covers) — niveau B. Lu en entier le 2026-12-08 (`tmp/mc/umd-rowcovers.txt`). Prend : voile léger 2 °F, moyen 4 à 6 °F, lourd jusqu'à 8 °F de protection ; supports recommandés pour les voiles moyens et lourds ; fixation.
+- [UNH Extension, Using row covers in the garden](https://extension.unh.edu/blog/2020/10/using-row-covers-garden) — niveau B. Lu en entier le 2026-12-08 (`tmp/mc/unh-rowcovers.txt`). Prend : léger 2 °F, lourd 6 à 10 °F ; bâches et plastiques la nuit seulement ; plastique qui ne touche pas les feuilles ; double couche sous 28 °F ; jusqu'à 15 °F de plus sous voile en été.
+- [Auburn University, Principles of freeze protection for fruit crops](https://ssl.acesag.auburn.edu/department/peaches/frzmicro.html) — niveau B. Lu le 2026-12-08 (`tmp/mc/auburn-frz.txt`). Prend : sol nu, ferme et humide plus chaud la nuit ; sol couvert plus froid (environ 4 °F pour un paillis d'écorce épais, myrtilles) ; air froid vers les creux. Verger, pas piment.
+- [RHS, Microclimates: assessing your garden](https://www.rhs.org.uk/garden-design/microclimates-assessing-garden) — niveau B. Lu le 2026-12-08 (`tmp/mc/rhs-micro.txt`). Prend : mur au sud qui libère sa chaleur la nuit, poches de gel.
+- [Jardiner Malin, Protection hivernale des plantes](https://www.jardiner-malin.fr/fiche/protection-hivernal-des-plantes.html) — niveau C. Lu le 2026-12-08 (WebFetch). Prend : un bon paillage protège les racines du gel ; protections lourdes à l'approche des premières gelées annoncées. Ne dit rien des limaces ni de la pose trop tôt (non repris).
+- NC State, SDSU, University of Maryland (frost dates) : déjà cités dans « Premières gelées » et « Dernières gelées ».
+
+### Miser sur l'automne (`miser-sur-l-automne-…`)
+- [Ou et al. 2011, Responses of pepper to waterlogging stress, Photosynthetica 49(3)](https://doi.org/10.1007/s11099-011-0043-x) — niveau A. PDF lu le 2026-12-08 (`tmp/gel-ou2011.txt`) : plants en pleine floraison, parties aériennes noyées 1 à 3 jours, trois ans, cinq espèces et un sauvage ; C. pubescens la plus tolérante, C. chinense la moins.
+- [Hernández-Hernández et al. 2025, Reynolito](https://doi.org/10.35196/rfm.2025.1.93) — niveau A. PDF lu le 2026-12-08 (`tmp/gel-hernandez.txt`) : floraison 121 jours et maturité du fruit 230 jours après le repiquage ; Reynolito tardive, Mayito précoce ; « no es tolerante a heladas ».
+- Gao 2022, Salas-Zeta 2026, Serna-Lagunes 2020, Palombo 2026, Rajametov 2022, Wubs 2010 (88 jours de la nouaison au mûr à 18 °C, poivron doux), RHS (12 °C), Hot-Pain rocotos : voir la feuille du dossier et les pages « Le rocoto » et « Température minimale ».
+
+### Altitude et saison (`altitude-et-saison`)
+- [Colorado State University Extension, Vegetable gardening in the mountains](https://extension.colostate.edu/resource/vegetable-gardening-in-the-mountains) — niveau B. Lu le 2026-12-08 (WebFetch). Prend : 3,5 °F de moins par 1 000 pieds ; moins de 90 jours sans gel en montagne ; Gilpin à 9 300 pieds (dernière et première gelée moyennes séparées d'environ 97 jours) ; vallées plus froides que les versants ; piment dans la liste des cultures chaudes difficiles ; tunnels bas : environ un mois à chaque bout.
+- [Penn State METEO 3, Earth as a temperature controller, part II](https://courses.ems.psu.edu/meteo3/node/1968) — niveau B. Lu le 2026-12-08 (WebFetch). Prend : gradient moyen d'environ 6,5 °C par kilomètre.
+- [Météo-France, fiches climatologiques 1991-2020 de Clermont-Ferrand (331 m) et d'Aurillac (632 m)](https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_63113001.pdf) — niveau B. PDF lus le 2026-12-08 (pdftotext, tableau « Tn <= 0 °C » additionné : 55,6 et 70,5, annuels 55,7 et 70,6). Le Puy-en-Velay (source secondaire, bassin) volontairement écarté.
+- Au Jardin (forum), Terra Potager, Gerbeaud : déjà lus (fiche du dossier), inspiration seule, grades E et D.
+- Barboza et al. 2022, Hernández-Hernández 2025, Serna-Lagunes 2020, Salas-Zeta 2026 : altitude du rocoto, sans gel.
+- Écartés : FAO EcoCrop pubescens (1 500 à 2 900 m, aucun gel), non nécessaire.
+- Tentés sans succès : aucune source par tranche d'altitude chiffrant la saison sans gel en jours par 100 m (non trouvée ; la page ne donne donc pas de règle par centaine de mètres).
