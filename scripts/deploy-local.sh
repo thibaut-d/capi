@@ -10,6 +10,7 @@
 #
 # Usage : bash scripts/deploy-local.sh                        (construit puis envoie origin/main)
 #         ROLLBACK_TO=<horodatage> bash scripts/deploy-local.sh   (retour arrière, sans construire)
+# SKIP_BUILD=1 renvoie le dernier build de tmp/deploy-worktree sans reconstruire (envoi interrompu).
 # DEPLOY_SHA=<commit> construit ce commit (déjà poussé) au lieu de origin/main, par exemple le commit du dernier gate vert.
 # Variables facultatives : DEPLOY_HOST (brindilo.com), DEPLOY_KEY (~/.ssh/brindilo_deploy),
 # DEPLOY_KNOWN_HOSTS (~/.ssh/brindilo_known_hosts), SITE, STAGE (absente : préversion).
@@ -25,7 +26,11 @@ WT="$ROOT/tmp/deploy-worktree"
 [ -f "$DEPLOY_KNOWN_HOSTS" ] || { echo "Empreinte du serveur introuvable : $DEPLOY_KNOWN_HOSTS" >&2; exit 1; }
 docker info >/dev/null 2>&1 || { echo "Docker ne répond pas : lancer Docker Desktop." >&2; exit 1; }
 
-if [ -z "${ROLLBACK_TO:-}" ]; then
+if [ -n "${SKIP_BUILD:-}" ] && [ -z "${ROLLBACK_TO:-}" ]; then
+  # SKIP_BUILD=1 : renvoie tmp/deploy-worktree déjà construit (envoi interrompu), sans reconstruire.
+  [ -d "$WT/apps/web/dist" ] || { echo "Rien à renvoyer : $WT/apps/web/dist absent." >&2; exit 1; }
+  echo "Envoi du build existant de tmp/deploy-worktree ($(git -C "$WT" rev-parse --short HEAD))"
+elif [ -z "${ROLLBACK_TO:-}" ]; then
   git fetch -q origin main
   SHA="${DEPLOY_SHA:-$(git rev-parse origin/main)}"
   if [ -d "$WT" ]; then
