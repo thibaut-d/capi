@@ -132,7 +132,7 @@
         "kind": "stepFlow",
         "items": [
           {
-            "fr": "Un adulte allume la lampe, comme d'habitude."
+            "fr": "Un adulte allume la lampe, loin de l'eau, comme d'habitude."
           },
           {
             "fr": "Place le capteur à la hauteur des feuilles du haut."
@@ -184,7 +184,7 @@
             "fr": "Plein soleil : environ 2 000"
           },
           {
-            "fr": "10 000 lux au soleil : environ 185 de PPFD (voir « Lux ou PPFD ? »)"
+            "fr": "10 000 lux au soleil : environ 185 de PPFD. Voir « Lux ou PPFD ? »"
           },
           {
             "fr": "Beaucoup de plantes : la feuille ne profite plus de plus de lumière entre 500 et 1 000"
@@ -240,7 +240,7 @@
       },
       "details": {
         "text": {
-          "fr": "Si et Heins 1996 (poivron doux 'Resistant Giant no. 4', plaquettes de semis, chambre de culture) : 250 µmol/m²/s pendant 11 heures par jour, soit 9,9 mol/m²/j, par des fluorescents blanc froid et des ampoules à incandescence. Cruz-Huerta 2010 (plants de poivron doux de variétés commerciales, chambre de culture à 22/20 °C) : 450 à 500 au-dessus du feuillage pour 14 heures, 400 à 500 dans l'essai suivant, avec fluorescents et incandescence. Choi et coll. 2023 (piment annuum nain 'MicroPep Red', chambre de culture, protocole de sélection accélérée) : 66,2 sous fluorescents pour comparer les durées de jour, 45 sous LED blanches dans les essais de rouge lointain. Tiwari et coll. 2022 (poivron 'Cannon', tunnel non chauffé en hiver) : dans le feuillage sous 1,5 m, en général moins de 50 et souvent moins de 20 sans lampe, et 225 en moyenne près des tubes blanc froid de 32 W par mètre. Ce sont des conditions de recherche, des variétés précises, parfois des poivrons doux : aucun de ces essais ne dit quel PPFD vise un piment fort en pot."
+          "fr": "Si et Heins 1996 (poivron doux 'Resistant Giant no. 4', plaquettes de semis, chambre de culture) : 250 µmol/m²/s pendant 11 heures par jour, soit 9,9 mol/m²/j, par des fluorescents blanc froid et des ampoules à incandescence. Cruz-Huerta 2010 (plants de poivron doux de variétés commerciales, chambre de culture à 22/20 °C) : 450 à 500 au-dessus du feuillage pour 14 heures, 400 à 500 dans l'essai suivant, avec fluorescents et incandescence ; les mêmes plants sont restés à ce PPFD après le stade de six feuilles pour des essais de fleurs et de fruits, donc ce n'est pas qu'un chiffre de semis. Choi et coll. 2023 (piment annuum nain 'MicroPep Red', chambre de culture, protocole de sélection accélérée) : 66,2 sous fluorescents pour comparer les durées de jour, 45 sous LED blanches dans les essais de rouge lointain. Tiwari et coll. 2022 (poivron 'Cannon', tunnel non chauffé en hiver) : dans le feuillage sous 1,5 m, en général moins de 50 et souvent moins de 20 sans lampe, et 225 en moyenne près des tubes blanc froid de 32 W par mètre, sans que la source dise si la lumière du jour est comprise. Ce sont des conditions de recherche, des variétés précises, parfois des poivrons doux : aucun de ces essais ne dit quel PPFD vise un piment fort en pot."
         },
         "sources": [
           {
@@ -286,6 +286,9 @@
           },
           {
             "fr": "12 à 30, ce sont des chiffres de poivron de serre. On ne sait pas s'ils valent pour un piment en pot"
+          },
+          {
+            "fr": "Une lampe de maison donne souvent bien moins"
           }
         ]
       },
@@ -339,9 +342,14 @@
       },
       "details": {
         "text": {
-          "fr": "Aucune source lue ne donne le PPFD d'un piment adulte sous LED, ni pour un piment fort en pot : voir « Pas assez de lumière » et « Quelle puissance de LED ? ». Les cibles de PPFD de guides de vendeurs écrits pour d'autres plantes ne sont pas reprises : aucune source lue ne les relie au piment. Extension du New Hampshire : un piment qui mûrit ses fruits a un besoin de lumière plus grand qu'une plantule. Ne pas regarder la LED de près, et attendre que la lampe refroidisse, sont des prudences de la page : aucune source lue ne traite des yeux devant une LED."
+          "fr": "Aucune source lue ne donne le PPFD d'un piment adulte sous LED, ni pour un piment fort en pot : voir « Pas assez de lumière » et « Quelle puissance de LED ? ». Les cibles de PPFD de guides de vendeurs écrits pour d'autres plantes ne sont pas reprises : aucune source lue ne les relie au piment. UNH (fiche sur les semis sous lampes) : un semis de piment a un « seau de lumière » plus petit qu'un plant de piment qui mûrit ses fruits, sans chiffre ; UNH (Q&R) : 14 à 20 de DLI pour des plantes de plein soleil, 8 à 14 pour des semis. Ne pas regarder la LED de près, et attendre que la lampe refroidisse, sont des prudences de la page : aucune source lue ne traite des yeux devant une LED."
         },
         "sources": [
+          {
+            "label": "University of New Hampshire Extension, Growing seedlings under lights (fiche, J. Ebba)",
+            "url": "https://extension.unh.edu/resource/growing-seedlings-under-lights-fact-sheet",
+            "grade": "B"
+          },
           {
             "label": "University of New Hampshire Extension, Optimizing plant growth with indoor lighting Q&A (2021)",
             "url": "https://extension.unh.edu/blog/optimizing-plant-growth-indoor-lighting-qa",
