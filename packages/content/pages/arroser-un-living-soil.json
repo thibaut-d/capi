@@ -135,19 +135,24 @@
       "id": "s-ecoulement",
       "icon": "pot",
       "title": {
-        "fr": "Le trop-plein n’est pas le but"
+        "fr": "Pas toujours jusqu’au trop-plein"
       },
       "text": {
-        "fr": "Pas besoin que l’eau coule par le fond à chaque arrosage. Un petit écoulement est acceptable."
+        "fr": "Des cultivateurs de sol vivant n’arrosent pas jusqu’à l’écoulement à chaque fois. Un petit écoulement leur paraît acceptable."
       },
       "details": {
         "text": {
-          "fr": "Ecothrive (D) : au pic de croissance, saturer la terre au moins une fois par semaine ne demande pas d’écoulement régulier, mais en avoir un peu est acceptable. Pavlis (C) : toute terre en pot garde au fond une zone saturée, quelle que soit la forme du pot. Elle monte plus haut avec la tourbe, le compost ou la coco, et un petit pot aggrave le problème. Si on ne donne que de petites quantités d’eau, elle ne se forme pas. Le guide du terreau (« Combien arroser ? ») dit d’arrêter aux premières gouttes."
+          "fr": "Ecothrive (D) : au pic de croissance, saturer la terre au moins une fois par semaine ne demande pas d’écoulement régulier, mais en avoir un peu est acceptable. Couple of Plants (D) dit au contraire de ne pas arroser jusqu’à l’écoulement : les cultivateurs ne vont pas tous dans le même sens. Pavlis (C) : toute terre en pot garde au fond une zone saturée, quelle que soit la forme du pot. Elle monte plus haut avec la tourbe, le compost ou la coco, et un petit pot aggrave le problème. Si on ne donne que de petites quantités d’eau, elle ne se forme pas. Le guide du terreau (« Combien arroser ? », grade B) dit d’arrêter aux premières gouttes."
         },
         "sources": [
           {
             "label": "Ecothrive, Watering in Living Soil: Getting It Right (vendeur, 2026)",
             "url": "https://ecothrive.co.uk/blogs/living-soil-academy/watering-in-living-soil-getting-it-right",
+            "grade": "D"
+          },
+          {
+            "label": "Couple of Plants, Living Soil richtig anwenden (fabricant)",
+            "url": "https://www.couple-of-plants.de/post/living-soil-anleitung",
             "grade": "D"
           },
           {
@@ -161,27 +166,39 @@
     {
       "id": "s-quantite",
       "icon": "ruler",
-      "figure": {
-        "value": "5-10",
-        "unit": "%",
-        "label": {
-          "fr": "du volume du pot par arrosage, avis d’un fabricant, pots de 40 litres et plus"
-        }
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un fabricant : 5 à 10 % du volume, pots de 40 litres et plus"
+          },
+          {
+            "fr": "Un autre fabricant : environ 5 % d’un pot de 20 litres, sans écoulement"
+          },
+          {
+            "fr": "Aucune mesure sur un piment"
+          }
+        ]
       },
       "title": {
         "fr": "Pas de chiffre universel"
       },
       "text": {
-        "fr": "Un fabricant propose 5 à 10 % du volume du pot par arrosage, pour des pots de 40 litres et plus. Aucun chiffre n’est mesuré sur un piment."
+        "fr": "Deux fabricants proposent un pourcentage du volume du pot par arrosage, et ils ne sont pas d’accord. Aucun chiffre n’est mesuré sur un piment."
       },
       "details": {
         "text": {
-          "fr": "Ecothrive (D) : pour des pots de 40 litres et plus, 5 à 10 % du volume par arrosage (2,5 à 5 litres pour 50 litres de terre), jusqu’à 20 % en petit pot où la terre sèche plus. BuildASoil (D) : un pot de 10 gallons (environ 38 litres) reçoit à peu près un demi-gallon (environ 1,9 litre), et un petit pot avec une grande plante demande de l’eau tous les jours. Ces textes parlent de pots de 38 litres ou plus : aucun chiffre n’est transposable à un pot de piment. Un des trois cultivateurs de Cannabis Fabric Pots (D) dit qu’il est facile de trop arroser et conseille d’arroser peu."
+          "fr": "Ecothrive (D) : pour des pots de 40 litres et plus, 5 à 10 % du volume par arrosage (2,5 à 5 litres pour 50 litres de terre), jusqu’à 20 % en petit pot où la terre sèche plus. Couple of Plants (D) : 5 à 10 % du volume par arrosage, soit 1 à 2 litres pour un pot de 20 litres, et jamais assez pour que l’eau ressorte par le dessous. BuildASoil (D) : un pot de 10 gallons (environ 38 litres) reçoit à peu près un demi-gallon (environ 1,9 litre), et un petit pot avec une grande plante demande de l’eau tous les jours. Aucun de ces chiffres n’est mesuré sur un piment. Un des trois cultivateurs de Cannabis Fabric Pots (D) dit qu’il est facile de trop arroser et conseille d’arroser peu."
         },
         "sources": [
           {
             "label": "Ecothrive, Watering in Living Soil: Getting It Right (vendeur, 2026)",
             "url": "https://ecothrive.co.uk/blogs/living-soil-academy/watering-in-living-soil-getting-it-right",
+            "grade": "D"
+          },
+          {
+            "label": "Couple of Plants, Living Soil richtig anwenden (fabricant)",
+            "url": "https://www.couple-of-plants.de/post/living-soil-anleitung",
             "grade": "D"
           },
           {
@@ -208,12 +225,17 @@
       },
       "details": {
         "text": {
-          "fr": "BuildASoil (D) conseille de soulever ou incliner le pot avant et après l’arrosage, et de taper sur la paroi pour écouter si elle sonne creux. Ecothrive (D) juge que peser ou toucher le dessus est moins fiable en sol vivant et en grand pot, et recommande un tensiomètre, un instrument qui mesure l’effort des racines pour prendre l’eau. Cet avis vient d’un vendeur de sol vivant, non mesuré. Voir « Le test du poids du pot » et « Le test du doigt »."
+          "fr": "BuildASoil et Couple of Plants (D) conseillent de soulever le pot avant et après l’arrosage pour apprendre son poids, BuildASoil aussi de taper sur la paroi pour écouter si elle sonne creux. Ecothrive (D) juge que peser ou toucher le dessus est moins fiable en sol vivant et en grand pot, et recommande un tensiomètre, un instrument qui mesure l’effort des racines pour prendre l’eau. Cet avis vient d’un vendeur de sol vivant, non mesuré, et vise des pots de grande taille. Le désaccord entre vendeurs est réel. Voir « Le test du poids du pot » et « Le test du doigt »."
         },
         "sources": [
           {
             "label": "BuildASoil, How To Water Living Soil, Over Water vs. Under Water (vendeur)",
             "url": "https://buildasoil.com/blogs/news/how-to-water-living-soil-over-water-vs-under-water",
+            "grade": "D"
+          },
+          {
+            "label": "Couple of Plants, Living Soil richtig anwenden (fabricant)",
+            "url": "https://www.couple-of-plants.de/post/living-soil-anleitung",
             "grade": "D"
           },
           {
@@ -235,7 +257,7 @@
       },
       "details": {
         "text": {
-          "fr": "Hernández-Aranda et coll. (Agronomy 2021, A) : poivrons doux en terre argileuse, avec ou sans un tapis de paillis de fibre de bananier et de paille de riz, arrosés de 251 ou de 129 mm d’eau. Les plants paillés ont donné environ le double de récolte, quelle que soit l’eau. Un seul essai de saison sèche, trois répétitions, avec engrais chimiques, au champ : pas un pot ni un sol vivant. Voir « Pourquoi pailler ? »."
+          "fr": "Hernández-Aranda et coll. (Agronomy 2021, A) : poivrons doux en terre argileuse, avec ou sans un tapis de paillis cousu, commercial, de fibre de bananier (70 %) et de paille de riz (30 %), pas de la paille en vrac, arrosés de 251 ou de 129 mm d’eau. Les plants paillés ont donné environ le double de récolte, quelle que soit l’eau. Le modèle sur le nombre de fleurs est faible (p de 0,063) : seule la récolte par plant est nette. Un seul essai de saison sèche, trois répétitions, avec engrais chimiques, au champ : pas un pot ni un sol vivant. Voir « Pourquoi pailler ? »."
         },
         "sources": [
           {
@@ -250,30 +272,14 @@
       "id": "s-eau",
       "icon": "drop",
       "title": {
-        "fr": "L’eau du robinet"
+        "fr": "Eau du robinet et arroseurs"
       },
       "text": {
-        "fr": "Certains craignent le chlore du robinet pour la vie du sol. Les pages du guide disent ce qu’on en sait vraiment."
+        "fr": "Des cultivateurs craignent le chlore du robinet, et des arroseurs automatiques existent. Personne n’a testé ces arroseurs en sol vivant sur un piment."
       },
       "details": {
         "text": {
-          "fr": "Voir « Les erreurs du débutant en sol vivant » et « Chlore et chloramine » : à la dose du robinet, les microbes d’un sol de jardin reviennent vite, et la crainte n’est pas prouvée. Cette page ne l’affirme pas non plus pour un pot."
-        },
-        "sources": []
-      }
-    },
-    {
-      "id": "s-automatique",
-      "icon": "timer",
-      "title": {
-        "fr": "Des arroseurs automatiques ?"
-      },
-      "text": {
-        "fr": "Mèches, ollas, goutte-à-goutte et sondes existent. Aucune étude lue ne les teste en sol vivant sur un piment."
-      },
-      "details": {
-        "text": {
-          "fr": "Ces systèmes ont leurs propres pages. Un adulte installe tout ce qui contient une pompe ou une prise, et garde l’eau loin des prises : voir « Sécurité électrique et eau ». Aucune source lue ne chiffre ce qu’ils changent pour un piment en sol vivant."
+          "fr": "Chlore : voir « Les erreurs du débutant en sol vivant » et « Chlore et chloramine » : à la dose du robinet, les microbes d’un sol de jardin reviennent vite, et la crainte n’est pas prouvée. Cette page ne l’affirme pas non plus pour un pot. Arroseurs (mèches, ollas, goutte-à-goutte, sondes) : ils ont leurs propres pages. Un adulte installe tout ce qui contient une pompe ou une prise, et garde l’eau loin des prises : voir « Sécurité électrique et eau ». Aucune source lue ne chiffre ce qu’ils changent pour un piment en sol vivant."
         },
         "sources": []
       }
