@@ -548,3 +548,10 @@ grade A à C lue ne décrit les signes d'une coco trop sèche, et aucune étude 
   · Ce qu'on y prend : douze semaines d'arrosage régulier avant de se fier au réservoir (racines qui descendent dans le réservoir, test par le niveau) ; un conduit de remplissage pour l'eau et l'engrais. Ce n'est pas un système à mèche.
 
 **Tentés sans succès (2026-12-08)** : `cocoforcannabis.com/guide-to-automatic-watering-systems-for-indoor-cannabis/` (502 en `curl` et avec `scripts/fetch-with-chrome.mjs`) : non citée, la section précédente de ce fichier qui la résume n'a pas pu être revérifiée ; `smallspace.garden/self-watering-planter-not-working-step-step-wicking-fix-guide/` (aucune réponse) ; `posiepot.com/post/do-self-watering-planters-cause-root-rot` (page de vérification anti-robot) ; `elho.com/en/faq/product-questions/how-to-use/self-watering-insert-how-do-i-use-it/` (ouverte, mais ne contient pas la phase de dix semaines relevée dans la section précédente : non citée). `extension.illinois.edu/container-gardens/problems-algae-and-mosquitoes` : ouverte, elle traite les bassins d'eau et non les réservoirs de pots à mèches, non citée malgré la description donnée plus haut dans ce fichier.
+
+### Complément après relecture (2026-12-08)
+
+- [Subirrigated Containers for the Mississippi Gardener](https://extension.msstate.edu/publications/subirrigated-containers-for-the-mississippi-gardener) — Mississippi State University Extension — niveau **B**
+  · Droits : **inspiration seule** · Lu (HTML, `curl`, `tmp/terreau2-src/ms.txt`) · Pages : « Culture en coco par mèches »
+  · Ce qu'on y prend : pas d'engrais soluble dans le réservoir d'un bac sub-irrigué, il peut faire monter les sels solubles et brûler les racines ; engrais granulé en bande sur le dessus. Bac en terreau, pas une coco à mèches.
+- Pujara et Sonkusare 2025 : grade ramené de A à E dans les pages (préimpression incohérente). Mashhor et al. 2020 : le substrat de 25 cm est recommandé plutôt que celui de 15 cm, la page « Culture en coco par mèches » ne conseille donc plus de pot bas.
