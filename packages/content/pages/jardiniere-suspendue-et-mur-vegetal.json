@@ -1,0 +1,125 @@
+{
+  "id": "jardiniere-suspendue-et-mur-vegetal",
+  "domain": "16-environnements",
+  "title": { "fr": "Jardinière suspendue et mur végétal" },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras pourquoi un panier suspendu sèche vite, comment l'arroser, et qui fixe ce qui est lourd." },
+  "brief": { "fr": "Jardinière suspendue et mur végétal (plan 2.16, niveau 2). Page prise à la place de « Cultiver en pot sur une terrasse », déjà couverte par « Cultiver en pot extérieur » (sa brief le dit). Sources lues le 2026-12-08 dans tmp/espaces2-*.txt : Illinois Extension (paniers : plastique, bois ou fil garni de mousse ou de coco ; un panier garni perd beaucoup d'eau par les côtés, un plastique à l'intérieur réduit la perte), Iowa State (arroser quand le dessus est sec au toucher, une fois par jour les jours chauds et ensoleillés, jusqu'à ce que l'eau sorte ; mélange très sec qui se décolle du bord : l'eau file, bassine 1 à 2 h, pas plus de 2 h : pourriture des racines), RHS paniers (sèchent plus vite que les autres contenants, regarder chaque jour en été, soulever pour juger le poids, terreau avec terre plus lourd), RHS toits et balcons (poids limité, fixations solides, conteneurs fixés contre le vent). Tous B. Aucune source lue ne teste un piment en panier suspendu ni en mur végétal : dit, deux fois. Aucun chiffre de volume inventé : renvoi vers « Quel volume de pot ? ». Sécurité : chute d'un objet lourd, adulte pour fixer, accord du propriétaire ou du syndic. Pas d'image : pictos, entrée TODO-IMAGES dans tmp/todo-images-espaces2.md." },
+  "body": [],
+  "related": ["cultiver-en-pot-exterieur", "quel-volume-de-pot", "le-test-du-poids-du-pot", "quand-arroser", "combien-arroser", "drainage-et-eau-stagnante", "le-pot-qui-chauffe-au-soleil", "proteger-du-vent", "balcon-peu-ensoleille", "cultiver-sur-un-toit", "choisir-son-pot"],
+  "tags": ["panier suspendu", "mur végétal", "pot", "arrosage", "poids", "balcon"],
+  "screens": [
+    {
+      "id": "peu-de-terre",
+      "icon": "basket",
+      "title": { "fr": "Un panier, c'est peu de terre" },
+      "text": { "fr": "Une jardinière suspendue ou un mur végétal met la terre en hauteur. Cette terre est souvent peu abondante : c'est le point faible pour un piment." },
+      "details": {
+        "text": { "fr": "Iowa State : les mélanges de rempotage sont légers, drainants et sèchent vite, et un panier peut contenir plusieurs plantes. RHS : les paniers suspendus sèchent plus vite que les autres contenants. « Peu de terre » est une déduction de la page à partir de ces textes : aucune source lue ne donne le volume d'un panier ni d'un mur végétal. Pour comparer à ce qu'un piment demande, voir « Quel volume de pot ? »." },
+        "sources": [
+          { "label": "Iowa State University Extension, How often should I water plants in hanging baskets?", "url": "https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-water-plants-hanging-baskets", "grade": "B" },
+          { "label": "Royal Horticultural Society, Hanging baskets", "url": "https://www.rhs.org.uk/container-gardening/hanging-baskets", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "compare-le-volume",
+      "icon": "ruler",
+      "title": { "fr": "Compare avec le pot d'un piment" },
+      "text": { "fr": "Un piment a besoin de place pour ses racines. Compare le volume de ton panier à celui qu'on conseille : voir « Quel volume de pot ? »." },
+      "details": {
+        "text": { "fr": "Le volume conseillé pour un piment est dans « Quel volume de pot ? » (grade B, plusieurs universités). Aucune source lue ne dit quel piment tient dans un panier suspendu ou une poche de mur végétal, ni avec quelle récolte. Si ton panier est bien plus petit que ce volume, la page ne sait pas ce que ça donne : une variété naine est une piste logique, non testée ici. Voir « Choisir son pot »." },
+        "sources": [
+          { "label": "University of Maryland Extension, Growing peppers in a home garden (2024)", "url": "https://extension.umd.edu/resource/growing-peppers-home-garden", "grade": "B" },
+          { "label": "Royal Horticultural Society, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "il-seche-vite",
+      "icon": "droplet",
+      "title": { "fr": "Regarde-le chaque jour" },
+      "text": { "fr": "Touche la terre : si le dessus est sec, arrose jusqu'à ce que l'eau sorte par le fond. Les jours chauds et ensoleillés, il peut falloir arroser chaque jour." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Soulève ou pousse doucement le panier : s'il est très léger, il a soif." },
+          { "fr": "Un adulte aide si le panier est trop haut pour toi." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Iowa State : arroser un panier quand le dessus du mélange est sec au toucher, une fois par jour les jours chauds et ensoleillés, jusqu'à ce que l'eau sorte par le bas, ce qui mouille toute la motte. RHS : regarder les paniers chaque jour en été, et soulever ou pousser doucement le panier pour juger son poids, très léger voulant dire qu'il faut arroser. Ces conseils portent sur des plantes à fleurs en panier, pas sur un piment. « Un adulte aide » est une prudence de la page : un panier haut demande une chaise ou une échelle. Illinois : un panier garni de mousse ou de coco perd beaucoup d'eau par les côtés. Pour la fréquence au pot, voir « Quand arroser ? »." },
+        "sources": [
+          { "label": "Iowa State University Extension, How often should I water plants in hanging baskets?", "url": "https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-water-plants-hanging-baskets", "grade": "B" },
+          { "label": "Royal Horticultural Society, Hanging baskets", "url": "https://www.rhs.org.uk/container-gardening/hanging-baskets", "grade": "B" },
+          { "label": "University of Illinois Extension, Hanging baskets (Container gardens)", "url": "https://extension.illinois.edu/container-gardens/hanging-baskets", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "pas-completement-sec",
+      "icon": "hourglass",
+      "title": { "fr": "Ne le laisse jamais sécher" },
+      "text": { "fr": "Une terre très sèche se décolle du bord, et l'eau file sans la mouiller. Pose alors le panier dans une bassine d'eau, 1 à 2 heures au plus." },
+      "details": {
+        "text": { "fr": "Iowa State : si le mélange devient extrêmement sec, il se décolle des bords et l'eau versée par le haut coule entre la motte et le contenant sans la mouiller ; on place alors le panier dans un bac d'eau 1 ou 2 heures, pas plus de 2 heures, au risque de pourrir les racines. Illinois : un plastique glissé dans un panier garni de mousse réduit la perte d'eau, avec quelques trous au fond pour l'écoulement. Ces textes parlent de plantes de panier en général. « Un adulte aide » à porter un panier plein d'eau est une prudence de la page. Voir « Drainage et eau stagnante »." },
+        "sources": [
+          { "label": "Iowa State University Extension, How often should I water plants in hanging baskets?", "url": "https://yardandgarden.extension.iastate.edu/faq/how-often-should-i-water-plants-hanging-baskets", "grade": "B" },
+          { "label": "University of Illinois Extension, Hanging baskets (Container gardens)", "url": "https://extension.illinois.edu/container-gardens/hanging-baskets", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "lourd-et-fixe",
+      "icon": "scales",
+      "title": { "fr": "Lourd, donc bien fixé" },
+      "text": { "fr": "Un panier plein de terre mouillée est lourd, et il peut tomber sur quelqu'un. Un adulte le fixe solidement, avec l'accord du propriétaire ou du syndic." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Fais fixer le crochet ou le support par un adulte, sur un point solide." },
+          { "fr": "Choisis un endroit où personne ne passe dessous." }
+        ],
+        "dont": [
+          { "fr": "N'accroche pas un panier plein à une barrière ou à un support fragile." },
+          { "fr": "Ne perce pas un mur ou un balcon sans l'accord du propriétaire." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "RHS (toits et balcons) : un balcon ne porte qu'un poids limité, une terre à base de terre franche est plus lourde, et les fixations d'un treillis ou d'un écran doivent être bien soutenues ; un conteneur léger peut devoir être fixé pour ne pas être emporté par le vent. RHS (paniers) : un compost avec de la terre ajoute du poids au panier. Aucune source lue ne donne le poids d'un panier plein ni la charge qu'un crochet supporte : « un adulte fixe » et « personne dessous » sont des prudences de la page, par prudence. Pour juger un poids, voir « Le test du poids du pot »." },
+        "sources": [
+          { "label": "Royal Horticultural Society, Roof gardens and balconies", "url": "https://www.rhs.org.uk/advice/profile?PID=674", "grade": "B" },
+          { "label": "Royal Horticultural Society, Hanging baskets", "url": "https://www.rhs.org.uk/container-gardening/hanging-baskets", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-soleil",
+      "icon": "sun",
+      "title": { "fr": "Cherche le coin le plus ensoleillé" },
+      "text": { "fr": "Un piment veut au moins 6 heures de soleil direct par jour. Accroche le panier là où le soleil frappe, et pas derrière un rebord ou un mur." },
+      "details": {
+        "text": { "fr": "Les 6 heures et les 8 à 10 heures préférables viennent de « Cultiver en pot extérieur » (Maryland, Penn State, Clemson, grade B). Dans l'hémisphère nord, le mur qui reçoit le plus de soleil est celui qui regarde le sud, dans l'hémisphère sud celui qui regarde le nord : c'est une déduction de la page, la RHS (climat britannique) ne parlant que du mur exposé au sud. Aucune source lue ne mesure la chaleur d'un panier ou d'un mur végétal au soleil. Voir « Le pot qui chauffe au soleil »." },
+        "sources": [
+          { "label": "Royal Horticultural Society, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" },
+          { "label": "Penn State Extension, Container vegetable gardening: four keys to success", "url": "https://extension.psu.edu/container-vegetable-gardening-four-keys-to-success", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "magnifier",
+      "title": { "fr": "Ce qu'on ne sait pas" },
+      "text": { "fr": "On ne sait pas si un piment donne bien dans un panier suspendu. On ne sait rien non plus d'un piment dans un mur végétal." },
+      "details": {
+        "text": { "fr": "Les sources lues portent sur des paniers de fleurs (Illinois, Iowa State, RHS) et sur des balcons et toits en général. Aucune ne teste un piment en panier suspendu, en poche de mur végétal ou en jardinière murale, ni leur récolte. La page ne peut pas dire à l'avance si le piment s'y plaira. L'eau qui goutte sur le voisin du dessous est dite dans « Cultiver en pot extérieur »." },
+        "sources": [
+          { "label": "Royal Horticultural Society, Hanging baskets", "url": "https://www.rhs.org.uk/container-gardening/hanging-baskets", "grade": "B" },
+          { "label": "University of Illinois Extension, Hanging baskets (Container gardens)", "url": "https://extension.illinois.edu/container-gardens/hanging-baskets", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

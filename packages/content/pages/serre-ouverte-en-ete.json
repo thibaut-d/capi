@@ -1,0 +1,126 @@
+{
+  "id": "serre-ouverte-en-ete",
+  "domain": "16-environnements",
+  "title": { "fr": "Serre ouverte en été" },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras ouvrir une serre en été, ombrer un peu, et aider les fleurs." },
+  "brief": { "fr": "Serre ouverte en été (plan 2.16, niveau 2). Complète « Aérer une serre » (quand ouvrir, thermomètre, porte et toit) sans le répéter : ici, l'été, la nuit chaude, l'ombrage, la chaleur et les fleurs, les insectes, l'eau. Sources lues : RHS (aération et ombrage : ouvrir toutes les portes et aérations, de nuit aussi si la chaleur reste ; ombrer au minimum, 25-27 °C ; 30 °C et plus : moins de fruits sur piment), Minnesota (tunnel : ombrage 30 % de 6 à 9 °F de moins, 50 % peut trop assombrir, coups de soleil réduits dans un essai de l'Iowa), UNH (filet à distance), eXtension (quelques minutes sans aération : plus de 100 °F), UC IPM (nouaison : pas au-dessus de 85 °F le jour ni sous 58 °F la nuit), Ontario (serre sans vent : activité d'insectes en général nécessaire ; bourdons : fruits plus lourds, plus gros, plus de graines), Gyalai 2026 (pollen sensible au-dessus de 32 °C), Arizona CEAC, Iowa State. Tous B sauf Ontario (C) et Gyalai (A, résumé). Aucune source ne mesure une serre ouverte d'amateur avec un piment en pot, ni si des insectes sauvages entrés par la porte pollinisent un piment : dit. Sécurité : chaleur avant d'entrer, vitres, eau et prises, ouvertures du toit par un adulte. Pas d'image : pictos." },
+  "body": [],
+  "related": ["aerer-une-serre", "cultiver-sous-serre", "serre-non-chauffee", "stress-du-a-la-chaleur", "temperature-ideale-du-piment", "polliniser-a-la-main", "vibrer-les-fleurs", "humidite-de-l-air", "thermo-hygrometre", "securite-electrique-et-eau", "fleurs-qui-tombent", "coup-de-soleil-sur-les-fruits"],
+  "tags": ["serre", "été", "chaleur", "ombrage", "aération", "pollinisation"],
+  "screens": [
+    {
+      "id": "ouvre-largement",
+      "icon": "sun",
+      "title": { "fr": "En été, ouvre largement" },
+      "text": { "fr": "Au soleil, une serre fermée devient très chaude en quelques minutes. En été, ouvre la porte et toutes les aérations, celles du toit comme celles des côtés." },
+      "details": {
+        "text": { "fr": "RHS : une serre, de verre ou de plastique, peut surchauffer du printemps à l'automne, et il faut ouvrir toutes les portes et aérations les jours de soleil ; les aérations de toit sont plus efficaces que celles des côtés, et la porte compense en partie le manque d'aération du toit dans les petites serres. eXtension (génie agricole, serres de production) : par une journée chaude d'été, quelques minutes sans aération suffisent pour dépasser 100 °F (environ 38 °C). Ces textes parlent de serres de production ou de jardin, pas d'un piment en particulier. Le quand, le thermomètre et les ouvre-fenêtres sont dans « Aérer une serre »." },
+        "sources": [
+          { "label": "Royal Horticultural Society, Greenhouse: ventilation and shading", "url": "https://www.rhs.org.uk/garden-features/ventilation-and-shading-greenhouses", "grade": "B" },
+          { "label": "eXtension Farm Energy (J. Bartok, V. Grubinger), Greenhouse ventilation", "url": "https://farm-energy.extension.org/greenhouse-ventilation/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "la-nuit",
+      "icon": "snowflake",
+      "title": { "fr": "Et la nuit ?" },
+      "text": { "fr": "Si la chaleur reste forte la nuit, laisse la porte et les aérations ouvertes. Si la nuit annoncée passe sous 12 °C, ferme-les le soir et rouvre-les le matin." },
+      "details": {
+        "text": { "fr": "RHS : les portes et aérations peuvent rester ouvertes la nuit si la température reste élevée. Université du Maryland : des fleurs et de petits fruits tombent quand la nuit dépasse 75 °F (environ 24 °C). Le repère de 12 °C vient de « Température minimale » et de la RHS (un piment supporte en général une nuit à 12 °C environ) : il n'est pas donné par la page de la RHS sur l'aération, c'est le choix du guide d'ajouter une borne de froid. Aucune source lue ne dit à partir de quelle chaleur de nuit laisser ouvert pour un piment : « si la chaleur reste forte » suit la RHS, sans chiffre. Sur fermer ou aérer le soir, les avis diffèrent : voir « Aérer une serre »." },
+        "sources": [
+          { "label": "Royal Horticultural Society, Greenhouse: ventilation and shading", "url": "https://www.rhs.org.uk/garden-features/ventilation-and-shading-greenhouses", "grade": "B" },
+          { "label": "University of Maryland Extension, Poor blossom and fruit set in vegetables", "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables", "grade": "B" },
+          { "label": "Royal Horticultural Society, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "un-ombrage-leger",
+      "icon": "shield",
+      "title": { "fr": "Un ombrage léger, si besoin" },
+      "text": { "fr": "Un filet d'ombrage est un tissu à trous qui coupe une part du soleil. Mets-en le moins possible, et garde-le à distance des feuilles." },
+      "figure": { "value": "30", "unit": "%", "label": { "fr": "d'ombre : souvent choisie en tunnel de culture, jamais mesurée sur un piment en pot" } },
+      "details": {
+        "text": { "fr": "RHS : l'ombrage est souvent nécessaire du début du printemps à l'automne, mais il retire de la lumière : on en met le minimum pour rester vers 25-27 °C, et un filet intérieur rafraîchit moins qu'un store extérieur. Université du Minnesota (tunnels) : un ombrage de 30 % baisse l'air de 6 à 9 °F (environ 3 à 5 °C) ; dans un essai de l'Iowa, 30 % a réduit les coups de soleil sur les fruits sans baisser le rendement, alors que 50 % peut trop assombrir ; sa page dit que les coups de soleil sont fréquents sur piment. Université du New Hampshire : garder le filet à distance des feuilles pour qu'il ne leur passe pas la chaleur. Aucune source lue ne donne la part d'ombre pour un piment en pot sous une petite serre. Voir « Stress dû à la chaleur » et « Coup de soleil sur les fruits »." },
+        "sources": [
+          { "label": "Royal Horticultural Society, Greenhouse: ventilation and shading", "url": "https://www.rhs.org.uk/garden-features/ventilation-and-shading-greenhouses", "grade": "B" },
+          { "label": "University of Minnesota Extension (N. Hoidal), Prepare your high tunnel for a hot summer (2024)", "url": "https://blog-fruit-vegetable-ipm.extension.umn.edu/2024/04/prepare-your-high-tunnel-for-hot-summer.html", "grade": "B" },
+          { "label": "University of New Hampshire Extension, Using row covers in the garden (2020)", "url": "https://extension.unh.edu/blog/2020/10/using-row-covers-garden", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "chaleur-et-fleurs",
+      "icon": "flower",
+      "title": { "fr": "Trop chaud pour les fleurs" },
+      "text": { "fr": "Quand il fait plus de 29 °C le jour, un piment noue mal. Ouvrir la serre protège donc aussi tes futurs fruits." },
+      "details": {
+        "text": { "fr": "UC IPM (piment) : la pollinisation et la nouaison normales n'ont pas lieu au-dessus de 85 °F (environ 29 °C) le jour, ni sous 58 °F (environ 14 °C) la nuit ; les fruits sont alors petits ou aplatis, avec peu de graines. RHS (piment) : au-dessus de 30 °C, la fructification peut baisser. Gyalai et collègues (Planta, 2026, revue sur le piment) : le pollen est le maillon le plus sensible, et une chaleur continue au-dessus de 32 °C environ abîme sa formation et sa viabilité. Aucune source lue ne mesure ces effets dans une serre ouverte d'amateur : « ouvrir protège les fruits » est le raisonnement du guide, d'après ces seuils." },
+        "sources": [
+          { "label": "UC IPM, Poor or incomplete pollination in eggplants and peppers", "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html", "grade": "B" },
+          { "label": "Royal Horticultural Society, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" },
+          { "label": "Gyalai et al., Planta 2026, hand pollination for hybrid pepper seed production (revue)", "url": "https://link.springer.com/article/10.1007/s00425-026-05012-z", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "les-insectes",
+      "icon": "flower",
+      "title": { "fr": "Des insectes par la porte" },
+      "text": { "fr": "Un piment se pollinise souvent seul, mais dans une serre il y a peu de vent. On ne sait pas si les insectes entrés par la porte l'aident : tapote aussi les fleurs." },
+      "block": {
+        "kind": "callout",
+        "text": { "fr": "Les gestes sont dans « Polliniser à la main » et « Vibrer les fleurs »." }
+      },
+      "details": {
+        "text": { "fr": "Iowa State : le piment est autopollinisé, sa fleur porte étamines et pistil. Université d'Arizona (serres) : il y a peu de vent en serre, donc on tapote ou on fait vibrer les tiges de fleurs ; le passage décrit surtout la tomate. Ontario (serre de piment, grade C) : dans une serre sans vent, l'activité des insectes est en général nécessaire ; des chercheurs, dont ceux d'Ontario, ont trouvé un fruit plus lourd, plus gros et plus de graines sur des piments forts de serre pollinisés par des bourdons. Ce sont des bourdons élevés pour cela : aucune source lue ne dit si des insectes sauvages entrés par une porte ouverte pollinisent un piment, ni de combien. La page ne promet donc rien." },
+        "sources": [
+          { "label": "Iowa State University Extension, Pollination and fertilization in the vegetable garden", "url": "https://yardandgarden.extension.iastate.edu/how-to/pollination-and-fertilization-vegetable-garden", "grade": "B" },
+          { "label": "University of Arizona CEAC, Chapter 7, Pollination, fertilization and bee management", "url": "https://ceac.arizona.edu/sites/default/files/Ch7.pdf", "grade": "B" },
+          { "label": "Pollinator best practices, Greenhouse sweet and hot peppers (Ontario)", "url": "https://seeds.ca/pollinator/bestpractices/greenhouse_peppers.html", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "arrose-et-sois-prudent",
+      "icon": "droplet",
+      "title": { "fr": "Arrose plus, et reste prudent" },
+      "text": { "fr": "Un pot sèche vite dans la chaleur : regarde-le chaque jour. Une serre chaude est dure pour toi aussi, alors ouvre avant d'entrer." },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          { "fr": "Ouvre la porte avant d'entrer, et ne reste pas longtemps dans la chaleur." },
+          { "fr": "Une vitre cassée coupe : demande à un adulte de ramasser les éclats." },
+          { "fr": "Les aérations du toit se règlent avec un adulte : pas de chaise ni d'échelle seul." },
+          { "fr": "Si tu mouilles le sol, garde l'eau loin des prises : voir « Sécurité électrique et eau »." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "RHS (piment) : les plantes en pot sèchent très vite en été, il faut vérifier le terreau et arroser chaque jour par temps chaud et sec, et les boutons de fleurs peuvent tomber si le plant est trop sec ; RHS (serre) : une plante sèche aux racines risque plus de dégâts, car l'eau qui sort des feuilles les refroidit. La RHS conseille de mouiller le sol de la serre par temps chaud pour garder l'air humide, alors que l'université du Kentucky veut garder l'humidité de jour sous 70 % pour limiter les maladies : les avis diffèrent, voir « Humidité de l'air ». Chaleur pour les personnes : prudence de bon sens, l'université du Minnesota note seulement que travailler dans un tunnel en plein été peut être pénible. Les gestes d'eau sont dans « Quand arroser ? »." },
+        "sources": [
+          { "label": "Royal Horticultural Society, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" },
+          { "label": "Royal Horticultural Society, Greenhouse: ventilation and shading", "url": "https://www.rhs.org.uk/garden-features/ventilation-and-shading-greenhouses", "grade": "B" },
+          { "label": "University of Kentucky Extension, Managing greenhouse and high tunnel environmental conditions to reduce plant diseases (PPFS-GH-01)", "url": "https://plantpathology.ca.uky.edu/sites/plantpathology.ca.uky.edu/files/ppfs-gh-01.pdf", "grade": "B" },
+          { "label": "University of Minnesota Extension (N. Hoidal), Prepare your high tunnel for a hot summer (2024)", "url": "https://blog-fruit-vegetable-ipm.extension.umn.edu/2024/04/prepare-your-high-tunnel-for-hot-summer.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "magnifier",
+      "title": { "fr": "Ce qu'on ne sait pas" },
+      "text": { "fr": "On ne sait pas de combien une serre ouverte refroidit un piment en pot. On ne sait pas non plus quelle part d'ombre lui convient." },
+      "details": {
+        "text": { "fr": "Les sources lues portent sur des serres et des tunnels de production (RHS, Minnesota, Utah State, eXtension), pas sur une petite serre d'amateur avec un piment fort en pot. Aucune ne mesure une serre ouverte pour un piment, ni l'ombre idéale, ni l'effet d'insectes sauvages sur la nouaison. Les repères de chaleur varient : 27 °C pour les plantes de serre en général, 29 °C pour la nouaison, 30 °C pour le piment. Demande conseil à une jardinerie, en précisant la taille de ta serre." },
+        "sources": [
+          { "label": "Royal Horticultural Society, Greenhouse: ventilation and shading", "url": "https://www.rhs.org.uk/garden-features/ventilation-and-shading-greenhouses", "grade": "B" },
+          { "label": "University of Minnesota Extension (N. Hoidal), Prepare your high tunnel for a hot summer (2024)", "url": "https://blog-fruit-vegetable-ipm.extension.umn.edu/2024/04/prepare-your-high-tunnel-for-hot-summer.html", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

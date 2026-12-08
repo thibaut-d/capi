@@ -1,0 +1,127 @@
+{
+  "id": "cultiver-sur-un-toit",
+  "domain": "16-environnements",
+  "title": { "fr": "Cultiver sur un toit" },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras quoi demander avant de monter des pots sur un toit, et comment gérer le vent." },
+  "brief": { "fr": "Cultiver sur un toit (plan 2.16, niveau 2, ◇). Sources lues : RHS « Roof gardens and balconies » (deux pages, tmp/jd/rhs-roof.txt et rhs-balconies.txt : poids de la toiture, ingénieur de structure ou expert, autorisation, étanchéité, poids près des murs porteurs, vent et soleil premières limites, écrans à lattes ou en filet, fixations solides, pots bas, arrosage deux fois par jour en été, brûlures même arrosé, point d'eau, garde-corps de 1,1 m au Royaume-Uni), RHS brise-vent (50-60 % de porosité, mur plein : remous), UNL EC1779 (voir « Protéger du vent »), UMD (ombre de fin d'après-midi), Kentucky HO-119 (voir « Le pot qui chauffe au soleil »). Tous B. Aucune source lue ne donne la charge d'un toit, ni la vitesse du vent à une hauteur donnée, ni un piment en pot sur un toit : dit. Charge et chute : renvoyer à un adulte et au propriétaire ou syndic ; jamais un chiffre de charge. Chute : l'enfant ne va pas sur un toit seul ; garde-corps vérifié par un adulte ; pots loin du bord (prudence, dite dans les détails). Hémisphère sud : orientation par raisonnement, dit. Pas d'image : pictos, entrée dans tmp/todo-images-espaces2.md." },
+  "body": [],
+  "related": ["cultiver-en-pot-exterieur", "proteger-du-vent", "vent", "acclimater-au-vent", "le-pot-qui-chauffe-au-soleil", "stress-du-a-la-chaleur", "microclimats", "balcon-peu-ensoleille", "combien-arroser", "le-test-du-poids-du-pot", "quel-volume-de-pot", "jardiniere-suspendue-et-mur-vegetal"],
+  "tags": ["toit", "toit-terrasse", "vent", "poids", "sécurité", "chaleur"],
+  "screens": [
+    {
+      "id": "un-lieu-expose",
+      "icon": "mountain",
+      "title": { "fr": "Soleil et vent sur un toit" },
+      "text": { "fr": "Sur un toit, le soleil et le vent sont les deux grandes difficultés. Les pots y sont plus exposés que dans un jardin." },
+      "details": {
+        "text": { "fr": "RHS (toits et balcons) : les principales limites d'un toit-jardin ou d'un balcon sont les vents forts et le soleil ; on profite des murs ou des clôtures qui donnent abri et ombre. Quand on est haut perché, on est plus exposé au vent. La RHS ne chiffre ni la vitesse ni la hauteur. Aucune source lue ne parle d'un piment sur un toit : la page applique ces textes par prudence." },
+        "sources": [
+          { "label": "Royal Horticultural Society, Roof gardens and balconies", "url": "https://www.rhs.org.uk/advice/profile?PID=674", "grade": "B" },
+          { "label": "Royal Horticultural Society, Greening balconies and roof gardens", "url": "https://rhs.org.uk/garden-inspiration/garden-types/balconies-roof-gardens", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-poids",
+      "icon": "scales",
+      "title": { "fr": "D'abord, le poids" },
+      "text": { "fr": "Un pot plein de terre mouillée est très lourd, et un toit ne porte qu'un poids limité. Demande à un adulte de poser la question au propriétaire ou au syndic." },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          { "fr": "Le propriétaire ou le syndic dit si le toit peut porter des pots, et où." },
+          { "fr": "S'il y a un doute, un ingénieur ou un expert du bâtiment peut vérifier." },
+          { "fr": "Les pots lourds se posent près des murs porteurs, si le propriétaire est d'accord." },
+          { "fr": "Un terreau léger et un pot léger réduisent le poids." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "RHS : avant de monter un projet, vérifier s'il faut une autorisation, combien de poids la toiture peut porter (de grands pots pleins de terreau et de plantes pèsent beaucoup, comme les personnes qui utilisent le jardin), et si le toit est étanche ; il y a des limites de poids strictes sur les balcons suspendus ; en cas de doute, un ingénieur de structure ou un expert du bâtiment peut confirmer ce qui est possible. Les conteneurs lourds se placent près des murs porteurs ou au-dessus d'une poutre, qui supportent plus de poids que les zones sans appui. Pour alléger : conteneurs en fibre de verre, plastique ou métal léger, polystyrène au fond, terreau sans terre franche, qui est plus léger que celui avec terre. Aucune source lue ne donne de charge en kilos : la page n'en cite aucune, c'est la réponse de l'immeuble qui compte." },
+        "sources": [
+          { "label": "Royal Horticultural Society, Roof gardens and balconies", "url": "https://www.rhs.org.uk/advice/profile?PID=674", "grade": "B" },
+          { "label": "Royal Horticultural Society, Greening balconies and roof gardens", "url": "https://rhs.org.uk/garden-inspiration/garden-types/balconies-roof-gardens", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-bord",
+      "icon": "shield",
+      "title": { "fr": "Le bord du toit est dangereux" },
+      "text": { "fr": "Va sur le toit seulement avec un adulte, et reste loin du bord. Un pot qui tombe de là-haut peut blesser quelqu'un en bas." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Demande à un adulte de vérifier qu'il y a un garde-corps solide." },
+          { "fr": "Pose les pots loin du bord, bien calés ou fixés." }
+        ],
+        "dont": [
+          { "fr": "Ne monte pas seul sur le toit." },
+          { "fr": "Ne te penche pas, ne grimpe pas sur un rebord, même pour arroser." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "RHS : un toit-jardin demande une autorisation, surtout s'il n'y a ni mur périmétrique ni garde-corps et qu'il faut en installer un ; la hauteur minimale d'un garde-corps est de 1,10 m au Royaume-Uni (la règle varie selon le pays). Aucune source lue ne parle d'un enfant sur un toit ni de la chute d'un pot : « pas seul », « loin du bord » et « personne dessous » sont des prudences de la page, par prudence. Pour que les pots ne se renversent pas : voir l'écran sur le vent." },
+        "sources": [
+          { "label": "Royal Horticultural Society, Greening balconies and roof gardens", "url": "https://rhs.org.uk/garden-inspiration/garden-types/balconies-roof-gardens", "grade": "B" },
+          { "label": "Royal Horticultural Society, Roof gardens and balconies", "url": "https://www.rhs.org.uk/advice/profile?PID=674", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-vent",
+      "icon": "width",
+      "title": { "fr": "Un écran percé, des pots bas" },
+      "text": { "fr": "Pour freiner le vent, un écran à lattes ou en filet marche mieux qu'un mur plein, qui crée des tourbillons. Garde les pots bas, et fais fixer écrans et pots par un adulte." },
+      "details": {
+        "text": { "fr": "RHS (toits et balcons) : si on peut, des écrans à lattes ou en filet filtrent et ralentissent le vent au lieu de créer de la turbulence comme les écrans pleins ; les contenants sur un toit exposé doivent avoir un centre de gravité bas pour ne pas être renversés, les longs bacs bas marchant bien ; les fixations d'un treillis ou d'un écran doivent être solides ; avec un terreau léger, le contenant peut devoir être fixé. RHS (brise-vent) : un écran doit laisser passer 50 à 60 % du vent ; un mur plein fait des remous de chaque côté. Les gestes sont dans « Protéger du vent » et l'effet du vent sur le piment dans « Vent ». Aucune source lue ne donne la vitesse de vent qu'un piment en pot supporte sur un toit." },
+        "sources": [
+          { "label": "Royal Horticultural Society, Roof gardens and balconies", "url": "https://www.rhs.org.uk/advice/profile?PID=674", "grade": "B" },
+          { "label": "Royal Horticultural Society, Greening balconies and roof gardens", "url": "https://rhs.org.uk/garden-inspiration/garden-types/balconies-roof-gardens", "grade": "B" },
+          { "label": "Royal Horticultural Society, Windbreaks and shelterbelts", "url": "https://www.rhs.org.uk/plants/types/hedges/windbreaks-shelterbelts", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-soleil-et-la-chaleur",
+      "icon": "sun",
+      "title": { "fr": "Chaud, mais sans cuire le pot" },
+      "text": { "fr": "Un piment veut un coin ensoleillé. Si la chaleur est forte, une ombre en fin d'après-midi aide." },
+      "details": {
+        "text": { "fr": "RHS (piment) : le coin le plus chaud et le plus ensoleillé, idéalement près d'un mur exposé au sud en climat frais. Dans l'hémisphère nord, la face au soleil est le sud ; dans l'hémisphère sud, c'est le nord : c'est une déduction de la page. Université du Maryland : de l'ombre en fin d'après-midi améliore le rendement des piments en pleine chaleur. Le soleil sur la paroi du pot est la cause principale de chaleur (Kentucky, voir « Le pot qui chauffe au soleil »). Aucune source lue ne mesure la chaleur d'un pot sur un toit." },
+        "sources": [
+          { "label": "Royal Horticultural Society, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" },
+          { "label": "University of Maryland Extension, Poor blossom and fruit set in vegetables", "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables", "grade": "B" },
+          { "label": "University of Kentucky Extension, HO-119, Reducing heat stress to container-grown plants", "url": "https://publications.mgcafe.uky.edu/files/HO119.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "l-eau",
+      "icon": "droplet",
+      "title": { "fr": "L'eau : près et facile" },
+      "text": { "fr": "Au vent et au soleil, les pots sèchent très vite. Prévois une arrivée d'eau facile, et un endroit où l'eau en trop s'écoule." },
+      "details": {
+        "text": { "fr": "RHS : les contenants sèchent vite par temps chaud et venteux, d'où des contenants assez larges et profonds ; en été, les plantes ont souvent besoin d'eau deux fois par jour, voire plus, et des brûlures de feuilles peuvent arriver même bien arrosées ; l'eau en trop doit pouvoir s'écouler par un trou prévu, et les contenants se surélèvent pour que les racines ne baignent pas ; la RHS conseille aussi un robinet extérieur ou des récupérateurs d'eau de pluie. Ces textes parlent de plantes de toit en général : pour un piment en pot, la fréquence est dans « Combien arroser ? » et « Quand arroser ? ». Le poids de l'eau compte aussi dans la charge." },
+        "sources": [
+          { "label": "Royal Horticultural Society, Roof gardens and balconies", "url": "https://www.rhs.org.uk/advice/profile?PID=674", "grade": "B" },
+          { "label": "Royal Horticultural Society, Greening balconies and roof gardens", "url": "https://rhs.org.uk/garden-inspiration/garden-types/balconies-roof-gardens", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "magnifier",
+      "title": { "fr": "Ce qu'on ne sait pas" },
+      "text": { "fr": "On ne sait pas ce que le vent d'un toit fait à un piment en pot. On ne connaît pas non plus le poids que ton toit peut porter." },
+      "details": {
+        "text": { "fr": "Les sources lues sont des conseils de jardin de toit et de balcon pour toutes plantes, avec des repères britanniques (garde-corps de 1,10 m, autorisation). Aucune ne mesure un piment sur un toit, ni la vitesse du vent selon la hauteur. La charge d'un toit dépend du bâtiment : seul le propriétaire, le syndic ou un expert peut la donner." },
+        "sources": [
+          { "label": "Royal Horticultural Society, Roof gardens and balconies", "url": "https://www.rhs.org.uk/advice/profile?PID=674", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "id": "cave-ou-piece-sans-fenetre-sous-led",
+  "domain": "16-environnements",
+  "title": { "fr": "Cave ou pièce sans fenêtre sous LED" },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras ce qu'il faut régler dans une pièce sans fenêtre : la lumière, l'air, l'humidité, la température et l'électricité." },
+  "brief": { "fr": "Cave ou pièce sans fenêtre sous LED (plan 2.16, niveau 2 demandé par le coordinateur, ◇). Aucune source lue ne décrit un piment dans une cave : tout vient de sources voisines et le dit. Lumière : UMD, RHS, Minnesota, Iowa State, UNH, Saskatchewan (voir « Cultiver sous LED », même renvois). Heures : 12 à 16 h pour des plantules, avec une nuit ; rien de sûr pour l'adulte. Air et humidité : UKY (renouveler l'air, humidité de jour sous 70 % contre les maladies), UGA (milieu fermé), EPA (eau qui s'infiltre par le sol d'un sous-sol, condensation sur surfaces froides, dessous 60 % en maison). Température : RHS (12 °C nuit, 30 °C), UC IPM (14 et 29 °C pour la nouaison) ; on ne sait pas d'avance si une cave est fraîche : « mesure ». Électricité : « Sécurité électrique et eau », « Armoire ou placard de culture » (détecteur de fumée, inflammable). Sol mouillé : rien de branché, prévenir un adulte. Pollinisation : peu d'air, geste à la main. Radon, monoxyde de carbone, chauffages d'appoint : aucune source lue, non traités. Pas d'image : pictos, entrée dans tmp/todo-images-espaces2.md." },
+  "body": [],
+  "related": ["cultiver-sous-led", "choisir-une-led-horticole", "duree-d-eclairage", "distance-entre-lampe-et-plante", "cultiver-en-tente", "ventilation-et-brassage", "extraction-d-air", "humidite-de-l-air", "humidite-et-maladies", "thermo-hygrometre", "temperature-minimale", "securite-electrique-et-eau", "armoire-ou-placard-de-culture", "polliniser-a-la-main", "minuterie-et-programmateur"],
+  "tags": ["cave", "sous-sol", "sans fenêtre", "led", "humidité", "ventilation", "sécurité électrique"],
+  "screens": [
+    {
+      "id": "la-lampe-seule",
+      "icon": "sun",
+      "title": { "fr": "La lampe est ton seul soleil" },
+      "text": { "fr": "Sans fenêtre, la plante n'a que la lumière de ta lampe. Une lampe de maison ne suffit pas : il faut une lampe faite pour les plantes." },
+      "details": {
+        "text": { "fr": "Université du Maryland : la lumière artificielle peut compléter la lumière naturelle ou être la seule source ; la plupart des lampes de maison ou de bureau ne donnent pas assez d'énergie pour qu'une plante survive ou prospère longtemps. RHS : les ampoules ordinaires sont trop faibles. Ces textes parlent de plantes d'intérieur en général ; aucune source lue ne dit quelle lampe suffit pour un piment adulte, ni sa puissance. Voir « Cultiver sous LED » et « Choisir une LED horticole »." },
+        "sources": [
+          { "label": "University of Maryland Extension (Maryland Grows), Why light levels are important for indoor plant growth (2021)", "url": "https://marylandgrows.umd.edu/2021/12/29/why-light-levels-are-important-for-indoor-plant-growth/", "grade": "B" },
+          { "label": "Royal Horticultural Society, Artificial lighting for indoor plants", "url": "https://www.rhs.org.uk/plants/types/houseplants/artificial-lighting", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-heures",
+      "icon": "timer",
+      "title": { "fr": "Une minuterie, et une vraie nuit" },
+      "text": { "fr": "Pour les jeunes plants, compte 12 à 16 heures de lampe par jour, puis une nuit sans lumière. Une minuterie allume et éteint la lampe aux mêmes heures." },
+      "details": {
+        "text": { "fr": "Université du Minnesota (semis) : 12 à 16 heures de lumière par jour, sans laisser les lampes allumées en continu, car beaucoup de plantes ont besoin d'obscurité chaque nuit. Iowa State : 14 heures, que la minuterie garde entre 8 et 16 heures. Une pièce sans fenêtre évite les lumières parasites, mais aucune source lue ne le dit : c'est un avantage de bon sens. Aucune source lue ne donne la durée d'éclairage d'un piment adulte : voir « Durée d'éclairage » et demande conseil à une jardinerie, en disant que c'est pour un piment." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
+          { "label": "Iowa State University Extension, How to determine how much supplemental light to provide for indoor plants", "url": "https://yardandgarden.extension.iastate.edu/how-to/how-determine-how-much-supplemental-light-provide-indoor-plants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "l-air",
+      "icon": "window",
+      "title": { "fr": "Fais bouger l'air" },
+      "text": { "fr": "Dans une pièce fermée, l'air humide reste sur place et les moisissures s'y plaisent. Par prudence, prévois un petit ventilateur, et une façon de renouveler l'air." },
+      "details": {
+        "text": { "fr": "Université du Kentucky (serres et tunnels) : renouveler l'air avec celui du dehors et faire tourner des ventilateurs aux heures humides limite les maladies de moisissure. Université de Géorgie : un milieu fermé demande une gestion active de la ventilation et de l'humidité. Ces textes portent sur des serres : aucune source lue ne décrit l'air d'une cave ou d'une pièce sans fenêtre avec un piment. Le choix d'un ventilateur ou d'un extracteur est dans « Ventilation et brassage » et « Extraction d'air »." },
+        "sources": [
+          { "label": "University of Kentucky Extension, Managing greenhouse and high tunnel environmental conditions to reduce plant diseases (PPFS-GH-01)", "url": "https://plantpathology.ca.uky.edu/sites/plantpathology.ca.uky.edu/files/ppfs-gh-01.pdf", "grade": "B" },
+          { "label": "University of Georgia Extension, Controlled environment agriculture basics (B1595)", "url": "https://fieldreport.caes.uga.edu/publications/B1595/controlled-environment-agriculture-basics/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "l-humidite",
+      "icon": "droplet",
+      "title": { "fr": "Une cave peut être humide" },
+      "text": { "fr": "L'eau peut suinter par le sol ou les murs d'une cave, et les pots arrosés ajoutent de l'humidité. Un thermo-hygromètre te dit ce qui se passe." },
+      "block": {
+        "kind": "callout",
+        "text": { "fr": "Un mur ou un sol qui suinte, ou des moisissures sur les murs : préviens un adulte avant d'installer quoi que ce soit." }
+      },
+      "details": {
+        "text": { "fr": "EPA (logement) : l'eau peut entrer par infiltration à travers les sols de sous-sol, et en saison froide l'humidité se condense sur les surfaces froides, ce qui peut aider des moisissures à pousser ; réparer les fuites, aérer, et utiliser un déshumidificateur ou un climatiseur sont les gestes cités. Université du Kentucky : au-dessus de 70 % d'humidité de jour, les maladies à champignons peuvent augmenter en serre ; la RHS dit au contraire que le piment aime un air plutôt humide : voir « Humidité de l'air » et « Humidité et maladies ». Un adulte règle l'eau d'un mur qui suinte : c'est un travail de bâtiment, aucune source lue ne le détaille pour une culture. Voir « Thermo-hygromètre »." },
+        "sources": [
+          { "label": "US EPA, What are the main ways to control moisture in your home?", "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home", "grade": "B" },
+          { "label": "University of Kentucky Extension, Managing greenhouse and high tunnel environmental conditions to reduce plant diseases (PPFS-GH-01)", "url": "https://plantpathology.ca.uky.edu/sites/plantpathology.ca.uky.edu/files/ppfs-gh-01.pdf", "grade": "B" },
+          { "label": "Royal Horticultural Society, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "la-temperature",
+      "icon": "thermometer",
+      "title": { "fr": "Mesure la température" },
+      "text": { "fr": "On ne sait pas d'avance si ta pièce est fraîche ou chaude. Pose un thermomètre près des feuilles, lampe allumée, puis lis-le à plusieurs moments." },
+      "figure": { "value": "14 à 29", "unit": "°C", "label": { "fr": "entre ces repères, un piment noue mieux : sous 14 la nuit ou au-dessus de 29 le jour, la nouaison se passe mal" } },
+      "details": {
+        "text": { "fr": "UC IPM (piment) : la pollinisation et la nouaison normales n'ont pas lieu sous 58 °F (environ 14 °C) la nuit ni au-dessus de 85 °F (environ 29 °C) le jour. RHS : un piment supporte en général une nuit à 12 °C environ, pousse mieux au-dessus de 15 °C, et fructifie moins au-dessus de 30 °C. Université du Minnesota et Oklahoma State : une LED émet peu de chaleur, mais son boîtier chauffe. Aucune source lue ne mesure la température d'une cave ou d'une pièce sans fenêtre avec une LED. Le thermomètre près des feuilles est une suggestion de bon sens. Voir « Température minimale » et « Thermo-hygromètre »." },
+        "sources": [
+          { "label": "UC IPM, Poor pollination (peppers)", "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html", "grade": "B" },
+          { "label": "Royal Horticultural Society, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" },
+          { "label": "Oklahoma State University Extension, LED grow lights for plant production (HLA-6450, 2017)", "url": "https://extension.okstate.edu/fact-sheets/led-grow-lights-for-plant-production", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "l-electricite",
+      "icon": "flame",
+      "title": { "fr": "Un adulte pour l'électricité" },
+      "text": { "fr": "Un adulte installe et branche la lampe, la minuterie et le ventilateur. Si le sol de la cave est mouillé, rien ne se branche : préviens un adulte." },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          { "fr": "Prise protégée par un différentiel, et prises et câbles loin de l'eau." },
+          { "fr": "Rien d'inflammable contre la lampe." },
+          { "fr": "Un détecteur de fumée qui marche, avant d'allumer la lampe." },
+          { "fr": "Un câble qui chauffe : n'y touche plus et préviens un adulte." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Les règles sont celles de « Sécurité électrique et eau » (Electrical Safety First, Maine, Ohio State, RHS) et d'« Armoire ou placard de culture » (U.S. Fire Administration, Service-Public pour le détecteur de fumée). EPA : l'eau peut entrer par le sol d'un sous-sol, d'où « sol mouillé : rien de branché », qui est une prudence de la page : aucune source lue ne traite d'un sol de cave mouillé avec du matériel de culture. Radon, monoxyde de carbone et chauffages d'appoint : aucune source lue, non traités ici." },
+        "sources": [
+          { "label": "Electrical Safety First, Staying safe in the garden", "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety", "grade": "C" },
+          { "label": "Ohio State University Extension, Grounding and GFCI protection (AEX-790.21, 2015)", "url": "https://ohioline.osu.edu/factsheet/aex-79021", "grade": "B" },
+          { "label": "U.S. Fire Administration, Appliance and electrical fires", "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/appliance-and-electrical", "grade": "B" },
+          { "label": "US EPA, What are the main ways to control moisture in your home?", "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-fleurs",
+      "icon": "flower",
+      "title": { "fr": "Sans vent, aide les fleurs" },
+      "text": { "fr": "Dans une pièce fermée, rien ne secoue les fleurs. Tapote-les doucement : voir « Polliniser à la main »." },
+      "details": {
+        "text": { "fr": "Ontario (serre, grade C) : dans une serre sans vent, l'activité des insectes est en général nécessaire ; Colorado State et Ask Extension : tapoter la fleur d'un piment est un geste possible. Aucune source lue ne compare ces gestes dans une cave ou une pièce sans fenêtre. Voir « Polliniser à la main »." },
+        "sources": [
+          { "label": "Pollinator best practices, Greenhouse sweet and hot peppers (Ontario)", "url": "https://seeds.ca/pollinator/bestpractices/greenhouse_peppers.html", "grade": "C" },
+          { "label": "Colorado State University Extension (comté de Pueblo), Hand pollination, 2020", "url": "https://pueblo.extension.colostate.edu/?p=3014", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "magnifier",
+      "title": { "fr": "Ce qu'on ne sait pas" },
+      "text": { "fr": "On ne sait pas comment un piment adulte se comporte dans une cave. Demande conseil à une jardinerie, et à un adulte pour l'électricité." },
+      "details": {
+        "text": { "fr": "Aucune source lue ne décrit un piment dans une cave, un sous-sol ou une pièce sans fenêtre : tout vient de sources sur les plantes d'intérieur, les serres, la sécurité électrique et l'humidité des logements. Les heures d'éclairage, la puissance de la lampe et le débit d'air d'un piment adulte ne sont pas établis par les sources lues." },
+        "sources": [
+          { "label": "University of Maryland Extension (Maryland Grows), Why light levels are important for indoor plant growth (2021)", "url": "https://marylandgrows.umd.edu/2021/12/29/why-light-levels-are-important-for-indoor-plant-growth/", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}
