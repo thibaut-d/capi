@@ -15,9 +15,9 @@
       "id": "deux-versions",
       "icon": "dna",
       "title": { "fr": "Un gène, deux versions" },
-      "text": { "fr": "Un gène est une instruction de la plante, par exemple pour la couleur du fruit. Chaque plante en a deux versions, une reçue de chaque parent." },
+      "text": { "fr": "Un gène est une instruction de la plante. Chaque plante en a deux versions, une par parent, identiques ou différentes." },
       "details": {
-        "text": { "fr": "Scitable (Nature Education, B) : les caractères sont déterminés par des « particules » que l'on appelle aujourd'hui des allèles. Wikipedia (C) : chaque caractère a des formes alternatives, héritées chacune d'un des deux parents. Le mot « allèle » désigne chacune de ces versions. Un gène réel se compose de bien plus qu'une phrase d'instruction : la page garde l'image la plus simple." },
+        "text": { "fr": "Scitable (Nature Education, B) : les caractères sont déterminés par des « particules » que l'on appelle aujourd'hui des allèles. Wikipedia (C) : chaque caractère a des formes alternatives, héritées chacune d'un des deux parents. Le mot « allèle » désigne chacune de ces versions. Un gène réel se compose de bien plus qu'une phrase d'instruction : la page garde l'image la plus simple. Une plante a deux versions identiques quand ses deux parents lui ont transmis la même." },
         "sources": [
           { "label": "Nature Education, Gregor Mendel and the principles of inheritance (Scitable)", "url": "https://www.nature.com/scitable/topicpage/gregor-mendel-and-the-principles-of-inheritance-593/", "grade": "B" },
           { "label": "Wikipedia, Mendelian inheritance", "url": "https://en.wikipedia.org/wiki/Mendelian_inheritance", "grade": "C" }
@@ -46,7 +46,8 @@
         "kind": "infoRow",
         "items": [
           { "fr": "Chez le piment, pour un des gènes de la couleur mûre, le rouge est dominant sur le jaune" },
-          { "fr": "Un plant à fruits rouges peut donc porter une version jaune cachée" }
+          { "fr": "Un plant à fruits rouges peut donc porter une version jaune cachée" },
+          { "fr": "Un plant pur a deux versions identiques" }
         ]
       },
       "details": {
@@ -62,7 +63,7 @@
       "icon": "lineage",
       "figure": { "value": "3 pour 1", "label": { "fr": "en moyenne, pour un seul gène à deux versions, une dominante" } },
       "title": { "fr": "Que sort-il en F2 ?" },
-      "text": { "fr": "Un plant F1 porte une version dominante R et une version récessive r. Ses graines donnent, au hasard, RR, Rr, rR ou rr." },
+      "text": { "fr": "Un F1 de deux parents purs porte une version dominante R et une récessive r. En se fécondant seul, il donne au hasard RR, Rr, rR ou rr." },
       "block": {
         "kind": "infoRow",
         "items": [
@@ -110,12 +111,12 @@
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Les chercheurs en concluent que les parents n'étaient pas purs pour ce trait" },
-          { "fr": "Une version cachée peut revenir plusieurs générations plus tard" }
+          { "fr": "On en conclut que les parents n'étaient pas purs pour ce trait" },
+          { "fr": "Une version cachée peut réapparaître deux générations plus tard" }
         ]
       },
       "details": {
-        "text": { "fr": "Gomes et collègues (2025, A, texte lu) : l'apparition d'une texture de fruit un peu ridée chez des plants de la génération F3 indique, selon eux, que les parents n'étaient pas homozygotes pour ce caractère, alors que les deux avaient un fruit lisse. La population montrait une ségrégation du caractère. Essai sur Capsicum annuum d'ornement, cultivé en pots en serre au Brésil. La deuxième ligne du bloc généralise cet exemple, avec la définition d'un trait récessif (Wikipedia, C)." },
+        "text": { "fr": "Gomes et collègues (2025, A, texte lu) : l'apparition d'une texture de fruit un peu ridée chez des plants de la génération F3 indique, selon eux, que les parents n'étaient pas homozygotes pour ce caractère, alors que les deux avaient un fruit lisse. La population montrait une ségrégation du caractère. Essai sur Capsicum annuum d'ornement, cultivé en pots en serre au Brésil. Le texte ne décrit aucun isolement des fleurs et ne discute pas un croisement accidentel : il conclut à des parents non purs. La deuxième ligne du bloc généralise cet exemple, avec la définition d'un trait récessif (Wikipedia, C)." },
         "sources": [
           { "label": "Gomes et al. 2025, Selection Strategy for Breeding Pepper Lines with Ornamental Potential, Horticulturae 11(7), 789", "url": "https://www.mdpi.com/2311-7524/11/7/789/htm", "grade": "A" },
           { "label": "Wikipedia, Mendelian inheritance", "url": "https://en.wikipedia.org/wiki/Mendelian_inheritance", "grade": "C" }
@@ -126,7 +127,7 @@
       "id": "plusieurs-genes",
       "icon": "palette",
       "title": { "fr": "Plusieurs gènes, plus de mélanges" },
-      "text": { "fr": "La couleur du fruit mûr dépend de trois gènes. Dans un croisement rouge par blanc, la F2 a montré huit types de couleur, pas deux." },
+      "text": { "fr": "La couleur du fruit mûr dépend d'au moins trois gènes. Dans un croisement rouge par blanc, la F2 a montré huit types de couleur, pas deux." },
       "block": {
         "kind": "doDont",
         "do": [

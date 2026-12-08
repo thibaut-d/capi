@@ -291,3 +291,8 @@ Pages écrites : « Comment se forme une graine » (`comment-se-forme-une-graine
 - Penn State Extension (« Seed and seedling biology ») : lue, ne décrit ni la fécondation ni la formation de la graine : non citée pour cela. PMC (pmc.ncbi.nlm.nih.gov) : reCAPTCHA pour les robots, lu par Europe PMC. Springer (Han 2019, Stewart 2005 et 2007) : seuls les résumés PubMed sont lus. Université du Nebraska (passel2) : citée dans le dossier « segregation-genetique » du 2026-10-16, non relue.
 - Colombari et coll. 2022 (maturation et graines de poivron, Plants 11(16)) : résumé lu, rien sur le moment où la graine germe : non citée. Wikipedia « Self-pollination » et « Inbreeding » : lues, ne donnent pas la règle de la moitié : non citées.
 - Aucune source lue ne compte les ovules ou les graines d'un fruit de piment, ni ne teste une stabilisation de variété sur piment en pot. Le « 5 à 8 générations » du plan n'a pas de source : non repris. Hybridation « un doux pour trois piquants » : attente mendélienne, jamais un comptage sur piment.
+
+### Complément après relecture (2026-12-09)
+
+- [Reproductive development and structure (32.1)](https://openstax.org/books/biology-2e/pages/32-1-reproductive-development-and-structure) — OpenStax Biology 2e · B · page lue (WebFetch). Pris : tube pollinique, cellule génératrice divisée en deux cellules mâles, zygote puis embryon, albumen, entrée par le micropyle. Ne décrit pas le passage dans le style : ce point reste porté par Wikipedia « Pollen tube » (C), dit dans les détails.
+- Iowa State, tableau des plants homozygotes : la ligne « 10 gènes » imprime 0,01 % en F2, le calcul 0,5 puissance 10 donne 0,098 % : erreur de la source, signalée dans les détails de « Stabiliser une variété ».

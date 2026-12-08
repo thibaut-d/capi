@@ -28,10 +28,11 @@
       "id": "le-pollen-arrive",
       "icon": "flower",
       "title": { "fr": "Un grain de pollen arrive" },
-      "text": { "fr": "Le pollen se pose sur le stigmate, le bout du pistil. Le grain forme alors un tube très fin qui descend dans le pistil jusqu'à un ovule." },
+      "text": { "fr": "Le pollen se pose sur le stigmate, le bout du pistil. Le grain forme alors un tube très fin qui mène jusqu'à un ovule." },
       "details": {
-        "text": { "fr": "Wikipedia (C, décrit les plantes à fleurs en général, pas le piment) : un grain de pollen peut germer sous l'effet d'un liquide sucré que sécrète le stigmate mûr. Le tube doit alors se frayer un chemin dans le style, la tige du pistil, jusqu'à l'ovule. Aucune source lue ne décrit ce trajet pour le piment en particulier." },
+        "text": { "fr": "OpenStax Biology 2e, chapitre 32.1 (B) : à la germination, le tube du grain de pollen se forme, et la cellule génératrice y migre pour entrer dans l'ovaire. L'entrée dans l'ovule se fait par un petit orifice, le micropyle. Wikipedia (C, plantes à fleurs en général) ajoute que le grain peut germer grâce à un liquide sucré que sécrète le stigmate mûr, et que le tube doit se frayer un chemin dans le style, la tige du pistil. Seul ce passage dans le style repose sur Wikipedia, d'où l'absence du mot dans le texte de l'écran. Aucune source lue ne décrit ce trajet pour le piment en particulier." },
         "sources": [
+          { "label": "OpenStax Biology 2e, 32.1 Reproductive development and structure", "url": "https://openstax.org/books/biology-2e/pages/32-1-reproductive-development-and-structure", "grade": "B" },
           { "label": "Wikipedia, Pollen tube", "url": "https://en.wikipedia.org/wiki/Pollen_tube", "grade": "C" }
         ]
       }
@@ -40,12 +41,12 @@
       "id": "la-fecondation",
       "icon": "dna",
       "title": { "fr": "L'ovule est fécondé" },
-      "text": { "fr": "Le tube apporte deux cellules du pollen à l'ovule. L'une s'unit à la cellule-œuf de l'ovule : c'est la fécondation, et elle lance l'embryon." },
+      "text": { "fr": "Le tube apporte deux cellules du pollen à l'ovule. L'une s'unit à la cellule-œuf de l'ovule : c'est la fécondation, et elle lance l'embryon, la future plante." },
       "details": {
-        "text": { "fr": "Wikipedia (C) : arrivé à l'ovule, le tube éclate et libère deux cellules reproductrices mâles. L'une féconde la cellule-œuf et forme l'embryon. L'autre se joint à deux noyaux de la grande cellule centrale et forme l'albumen, la réserve de nourriture (on parle de double fécondation). OpenStax (B) cite lui aussi la double fécondation. Ces textes décrivent les plantes à fleurs en général, aucun ne traite le piment seul." },
+        "text": { "fr": "OpenStax Biology 2e, chapitre 32.1 (B) : pendant son trajet dans le tube, la cellule génératrice se divise en deux cellules mâles. Une fécondation produit un zygote, qui devient l'embryon, et la grande cellule centrale fusionne avec l'autre cellule mâle pour former l'albumen, la réserve de nourriture. C'est la double fécondation. Wikipedia (C) décrit le même schéma. Ces textes décrivent les plantes à fleurs en général, aucun ne traite le piment seul." },
         "sources": [
-          { "label": "Wikipedia, Pollen tube", "url": "https://en.wikipedia.org/wiki/Pollen_tube", "grade": "C" },
-          { "label": "OpenStax Biology 2e (via Lumen Learning), Development of seeds and fruit", "url": "https://courses.lumenlearning.com/wm-biology2/chapter/development-seeds-and-fruit/", "grade": "B" }
+          { "label": "OpenStax Biology 2e, 32.1 Reproductive development and structure", "url": "https://openstax.org/books/biology-2e/pages/32-1-reproductive-development-and-structure", "grade": "B" },
+          { "label": "Wikipedia, Pollen tube", "url": "https://en.wikipedia.org/wiki/Pollen_tube", "grade": "C" }
         ]
       }
     },
@@ -57,7 +58,7 @@
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "L'embryon est la future plante : voir « Anatomie d'une graine »" }
+          { "fr": "Les trois parties de la graine : voir « Anatomie d'une graine »" }
         ]
       },
       "details": {
@@ -92,15 +93,15 @@
       "icon": "clock",
       "figure": { "value": "24", "unit": "h", "label": { "fr": "après l'ouverture de la fleur, les chances baissent beaucoup" } },
       "title": { "fr": "Le pollen doit arriver à temps" },
-      "text": { "fr": "D'après un guide de production de graines, le fruit se forme le mieux si le pollen arrive le jour où la fleur s'ouvre. Après 24 heures, les chances baissent beaucoup." },
+      "text": { "fr": "Le fruit se forme le mieux si le pollen arrive le jour où la fleur s'ouvre. Après 24 heures, les chances baissent beaucoup." },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Le fruit se forme mal si la température moyenne du jour passe sous 18 °C ou au-dessus de 32 °C" }
+          { "fr": "Le fruit se forme mal si la journée est trop fraîche, vers 18 °C, ou chaude, vers 32 °C : voir « Nouaison »" }
         ]
       },
       "details": {
-        "text": { "fr": "World Vegetable Center (2025, B) : le fruit se forme le mieux quand la pollinisation a lieu à l'ouverture de la fleur, puis les chances baissent beaucoup, surtout après 24 heures, parce que la surface du stigmate sèche (le guide cite Dhall et collègues, 2011, non relu). Il note aussi que la formation du fruit est gênée quand la température moyenne du jour passe sous 18 °C ou au-dessus de 32 °C, ce qui touche notamment la germination du pollen. Ce sont des repères d'un guide de production de graines, pas de mesures sur un piment en pot. Pour le geste de pollinisation, voir « Polliniser à la main »." },
+        "text": { "fr": "World Vegetable Center (2025, B) : le fruit se forme le mieux quand la pollinisation a lieu à l'ouverture de la fleur, puis les chances baissent beaucoup, surtout après 24 heures, parce que la surface du stigmate sèche (le guide cite Dhall et collègues, 2011, non relu). Il note aussi que la formation du fruit est gênée quand la température moyenne du jour passe sous 18 °C ou au-dessus de 32 °C, ce qui touche notamment la germination du pollen. Ce sont des repères de ce guide de production de graines, pas de mesures sur un piment en pot. La page « Nouaison » donne d'autres seuils selon d'autres sources, d'où le « vers ». Pour le geste de pollinisation, voir « Polliniser à la main »." },
         "sources": [
           { "label": "World Vegetable Center, Producing high quality pepper seed (2025)", "url": "https://worldveg.tind.io/record/76153/files/25-1099_Producing%20high%20quality%20pepper%20seed.pdf", "grade": "B" }
         ]
@@ -110,7 +111,7 @@
       "id": "murit-dans-le-fruit",
       "icon": "hourglass",
       "title": { "fr": "La graine mûrit dans le fruit" },
-      "text": { "fr": "La graine finit de se former pendant que le fruit mûrit. Les graines d'un fruit encore vert, en général, ne germent pas." },
+      "text": { "fr": "La graine finit de se former pendant que le fruit mûrit. Les graines d'un fruit pas encore mûr, en général, ne germent pas." },
       "block": {
         "kind": "infoRow",
         "items": [
