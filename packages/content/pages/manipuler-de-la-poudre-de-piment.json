@@ -1,0 +1,322 @@
+{
+  "id": "manipuler-de-la-poudre-de-piment",
+  "domain": "22-securite",
+  "title": {
+    "fr": "Manipuler de la poudre de piment"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras pourquoi la poudre de piment pique le nez et les yeux, et comment t’en protéger."
+  },
+  "brief": {
+    "fr": "Poussière de piment : irrite yeux, nez et gorge. Sources B : Poison Control (capsaïcine inhalée : crise d'asthme possible, fenêtres ouvertes, gants), NPIC (toux, gêne respiratoire, résistance des voies aériennes ; fiche sur des sprays, pas sur la poudre), CNESST (poussière irritante, protection des yeux, appareil respiratoire si ventilation insuffisante, air frais en cas d'inhalation), NIOSH (atelier d'épices : poussière maximale au broyage, gants nitrile, lunettes serrées, N95, ventilation locale). Aucune source lue ne traite de la maison, des enfants, du souffle sur la poudre, du nettoyage : prudences dites. Pas de photo libre : picto."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "irrite",
+      "icon": "nose",
+      "title": {
+        "fr": "La poudre irrite"
+      },
+      "text": {
+        "fr": "La poussière de piment pique les yeux, le nez et la gorge. Elle peut gêner la respiration de certaines personnes."
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : la capsaïcine peut être très irritante pour la peau, les yeux, le ventre et, respirée, les voies respiratoires, avec un risque de crise d'asthme chez les personnes sensibles. CNESST : l'inhalation des poussières peut causer de la toux, et la capsaïcine peut irriter les voies respiratoires. NPIC : respirer de la capsaïcine peut causer toux, gêne respiratoire et larmes, les personnes asthmatiques étant peut-être plus sensibles ; la fiche parle de sprays, pas de poudre de cuisine. Aucune fiche lue ne mesure la poussière de poudre moulue à la maison."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          },
+          {
+            "label": "CNESST (Québec), fiche complète Capsaïcine",
+            "url": "https://reptox.cnesst.gouv.qc.ca/Pages/fiche-complete.aspx?no_produit=149591",
+            "grade": "B"
+          },
+          {
+            "label": "NPIC (Oregon State University / EPA), Capsaicin general fact sheet",
+            "url": "http://www.npic.orst.edu/factsheets/capgen.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "adulte-dehors",
+      "icon": "window",
+      "title": {
+        "fr": "Dehors, ou fenêtre grande ouverte"
+      },
+      "text": {
+        "fr": "Un adulte moud la poudre dehors ou près d'une fenêtre grande ouverte. Les enfants et les personnes asthmatiques restent loin."
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : ouvrir les fenêtres ou travailler à l'air frais avec des piments forts. NIOSH : l'aspiration à la source est la meilleure protection, le masque sert en attendant ; la poussière est maximale chez les employés qui broient (7 à 9 mg/m³, contre moins de 1 chez ceux qui ne broient pas). Que seul un adulte moud et que les enfants restent loin est une prudence de la page : aucune source lue ne traite des enfants ni du broyage à la maison. Le détail du broyage : « Faire de la poudre »."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          },
+          {
+            "label": "NIOSH, Health Hazard Evaluation Report 2016-0098-3288, Evaluation of Dust Exposures in a Spice Shop",
+            "url": "https://stacks.cdc.gov/view/cdc/172382",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "protections",
+      "icon": "shield",
+      "title": {
+        "fr": "Gants, lunettes, masque"
+      },
+      "text": {
+        "fr": "Les ateliers d'épices utilisent des gants en nitrile, des lunettes fermées et un masque N95. Par prudence, l'adulte fait de même à la maison."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Lunettes fermées qui collent au visage."
+          },
+          {
+            "fr": "Masque N95 bien ajusté."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Pas de lunettes qui ne collent pas : elles laissent passer la poussière."
+          },
+          {
+            "fr": "Avec une barbe, le masque ferme mal : laisse moudre quelqu’un d’autre."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NIOSH recommande, en atelier d'épices : gants en nitrile, lunettes bien ajustées, masque filtrant N95 ; les lunettes de sécurité non serrées ne protégeaient pas les yeux de la poussière, et une barbe empêche le masque d'être étanche. CNESST : protection des yeux, et appareil respiratoire si la ventilation est insuffisante. Poison Control : gants en caoutchouc, latex ou nitrile. Ces consignes visent des adultes au travail, pas une cuisine : aucune source lue ne les teste pour une personne seule à la maison."
+        },
+        "sources": [
+          {
+            "label": "NIOSH, Health Hazard Evaluation Report 2016-0098-3288, Evaluation of Dust Exposures in a Spice Shop",
+            "url": "https://stacks.cdc.gov/view/cdc/172382",
+            "grade": "B"
+          },
+          {
+            "label": "CNESST (Québec), fiche complète Capsaïcine",
+            "url": "https://reptox.cnesst.gouv.qc.ca/Pages/fiche-complete.aspx?no_produit=149591",
+            "grade": "B"
+          },
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ne-souffle-pas",
+      "icon": "nose",
+      "title": {
+        "fr": "Ne souffle jamais dessus"
+      },
+      "text": {
+        "fr": "Ne souffle jamais sur la poudre et ne la secoue pas en l'air. Verse-la doucement, tout près du bol."
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune source lue ne parle de souffler sur la poudre : c'est une prudence de la page. Elle s'appuie sur le fait que la poudre fine se disperse dans l'air (NIOSH : la poussière monte au broyage) et que la capsaïcine respirée irrite (Poison Control, CNESST)."
+        },
+        "sources": [
+          {
+            "label": "NIOSH, Health Hazard Evaluation Report 2016-0098-3288, Evaluation of Dust Exposures in a Spice Shop",
+            "url": "https://stacks.cdc.gov/view/cdc/172382",
+            "grade": "B"
+          },
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          },
+          {
+            "label": "CNESST (Québec), fiche complète Capsaïcine",
+            "url": "https://reptox.cnesst.gouv.qc.ca/Pages/fiche-complete.aspx?no_produit=149591",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nettoyer",
+      "icon": "droplet",
+      "title": {
+        "fr": "Nettoie avec un chiffon humide"
+      },
+      "text": {
+        "fr": "Essuie la poudre tombée avec un chiffon humide, jamais avec un balai ni un jet d'air. Lave le chiffon, puis tes mains."
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune source lue ne dit comment nettoyer de la poudre de piment : c'est une prudence de la page, pour ne pas remettre la poussière en l'air. Le lavage des mains après est repris de « Manipuler un piment très fort » (Poison Control, Minnesota)."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          },
+          {
+            "label": "NIOSH, Health Hazard Evaluation Report 2016-0098-3288, Evaluation of Dust Exposures in a Spice Shop",
+            "url": "https://stacks.cdc.gov/view/cdc/172382",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mains-yeux",
+      "icon": "eye",
+      "title": {
+        "fr": "Mains lavées, yeux tranquilles"
+      },
+      "text": {
+        "fr": "Ne te touche pas les yeux. Lave-toi les mains au savon avant de toucher ton visage."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Rince tout de suite à l'eau, et appelle un adulte en même temps."
+          },
+          {
+            "fr": "Ne frotte pas ton œil."
+          },
+          {
+            "fr": "Tous les gestes : « Que faire en cas de contact avec les yeux ? »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : ne pas toucher le visage ni les yeux après avoir préparé des piments forts. CNESST : rincer abondamment les yeux pendant au moins 20 minutes, puis consulter un médecin. La formule « Rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil. » est celle de « Que faire en cas de contact avec les yeux ? » : Poison Control (rincer abondamment à l'eau tiède, 15 minutes), NHS (ne pas frotter), CNESST (au moins 20 minutes, puis un médecin). Appeler un adulte pendant le rinçage est une prudence de la page : aucune source lue ne traite des enfants."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          },
+          {
+            "label": "CNESST (Québec), fiche complète Capsaïcine",
+            "url": "https://reptox.cnesst.gouv.qc.ca/Pages/fiche-complete.aspx?no_produit=149591",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "respirer",
+      "icon": "heart",
+      "title": {
+        "fr": "Ça gêne pour respirer ?"
+      },
+      "text": {
+        "fr": "Si tu tousses fort ou respires mal, sors à l'air frais et dis-le à un adulte. Si ça continue, il appelle les secours."
+      },
+      "details": {
+        "text": {
+          "fr": "CNESST : en cas d'inhalation des poussières, amener la personne dans un endroit aéré, appeler un médecin. Poison Control : en cas de gêne pour respirer ou de douleur dans la poitrine, appeler les secours. NPIC : les personnes asthmatiques ou avec une maladie respiratoire sont peut-être plus sensibles. Les numéros dépendent du pays : la page n'en donne aucun. Sortir à l'air frais sans attendre est repris de la CNESST."
+        },
+        "sources": [
+          {
+            "label": "CNESST (Québec), fiche complète Capsaïcine",
+            "url": "https://reptox.cnesst.gouv.qc.ca/Pages/fiche-complete.aspx?no_produit=149591",
+            "grade": "B"
+          },
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          },
+          {
+            "label": "NPIC (Oregon State University / EPA), Capsaicin general fact sheet",
+            "url": "http://www.npic.orst.edu/factsheets/capgen.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ranger",
+      "icon": "container",
+      "title": {
+        "fr": "Range hors de portée"
+      },
+      "text": {
+        "fr": "Mets la poudre dans un bocal bien fermé, marqué « piment fort », en hauteur, hors de portée des petits. Un adulte goûte en premier."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Ranger : « Stocker les piments séchés »"
+          },
+          {
+            "fr": "Goûter : « Manger un piment frais »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NCHFP : contenants propres, secs et bien fermés, endroit frais, sec et sombre ; CSU : étiqueter. CNESST : conserver dans un récipient hermétique, dans un endroit bien ventilé. « Hors de portée des petits » est une prudence reprise de « Stocker les piments séchés » : aucune source lue ne traite des enfants. « Un adulte goûte en premier » est repris de « Manger un piment frais ». Aucune durée de conservation de la poudre n'est donnée : voir « Stocker les piments séchés »."
+        },
+        "sources": [
+          {
+            "label": "NCHFP (Université de Géorgie), Packaging and storing dried foods",
+            "url": "https://nchfp.uga.edu/how/dry/drying-general/packaging-and-storing-dried-foods",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, Preserve Smart: Drying hot peppers",
+            "url": "https://apps.chhs.colostate.edu/preservesmart/produce/drying/peppers-hot",
+            "grade": "B"
+          },
+          {
+            "label": "CNESST (Québec), fiche complète Capsaïcine",
+            "url": "https://reptox.cnesst.gouv.qc.ca/Pages/fiche-complete.aspx?no_produit=149591",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ],
+  "related": [
+    "faire-de-la-poudre",
+    "faire-des-flocons",
+    "faire-un-moulin-a-piment",
+    "sel-pimente",
+    "manipuler-un-piment-tres-fort",
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "utiliser-des-gants",
+    "stocker-les-piments-seches",
+    "manger-un-piment-frais",
+    "capsaicine"
+  ],
+  "tags": [
+    "poudre",
+    "poussiere",
+    "securite",
+    "capsaicine"
+  ]
+}

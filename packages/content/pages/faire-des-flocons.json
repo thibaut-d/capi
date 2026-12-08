@@ -1,0 +1,326 @@
+{
+  "id": "faire-des-flocons",
+  "domain": "20-recolte-et-conservation",
+  "title": {
+    "fr": "Faire des flocons"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras faire des flocons de piment avec des piments bien secs, sans te brûler."
+  },
+  "brief": {
+    "fr": "Flocons de piment : piments secs émiettés. Sources B : University of Illinois Extension 2025 (queues retirées, mixeur ou robot par petits coups, graines au choix, bocal étiqueté, température ambiante, six mois pour le meilleur goût), NMSU H-236 (les flocons gardent mieux la couleur que la poudre, lumière et oxygène blanchissent, chaleur accélère la perte ; contexte commercial), CSU et NCHFP (séchage cassant, rangement sec), NIOSH et Poison Control (poussière au broyage). Tamisage : Pepper Geek (C) seul. Aucune source B lue sur le tamis, le temps d'attente, ni la durée en bocal au-delà d'Illinois : prudences dites. Pas de photo libre : picto."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "quoi",
+      "icon": "texture",
+      "title": {
+        "fr": "Des piments secs, émiettés"
+      },
+      "text": {
+        "fr": "Des flocons sont des piments secs cassés en petits morceaux. Ils gardent leur couleur plus longtemps que la poudre."
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU (H-236, contexte commercial) : la poudre perd sa couleur plus vite que les gousses entières ; les flocons occupent moins de place que les gousses et gardent mieux leur couleur que la poudre. Pour la couleur seulement : aucune source lue ne mesure le goût ni le piquant des flocons. Illinois : on pulse les morceaux secs dans un mixeur ou un robot pour obtenir de petits morceaux."
+        },
+        "sources": [
+          {
+            "label": "NMSU, H-236, Postharvest handling of dehydrated chiles",
+            "url": "https://pubs.nmsu.edu/_h/H236.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Illinois Extension, Make your own red pepper flakes (2025)",
+            "url": "https://extension.illinois.edu/blogs/live-well-eat-well/2025-08-20-make-your-own-red-pepper-flakes",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "adulte",
+      "icon": "glove",
+      "title": {
+        "fr": "Un adulte broie"
+      },
+      "text": {
+        "fr": "Seul un adulte prépare et broie les piments. Il met des gants et ne se touche pas les yeux."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Rince tout de suite à l'eau, et appelle un adulte en même temps."
+          },
+          {
+            "fr": "Ne frotte pas ton œil."
+          },
+          {
+            "fr": "Tous les gestes de protection : « Faire de la poudre »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : gants en caoutchouc, latex ou nitrile, fenêtres ouvertes, ne pas toucher le visage ni les yeux ; la capsaïcine respirée peut déclencher une crise d'asthme. Illinois : porter des gants, car les composés du piment peuvent irriter la peau. NIOSH : poussière maximale au broyage. Qu'un adulte broie seul est une prudence reprise de « Faire de la poudre » : aucune source lue ne traite des enfants. Tout le détail (lunettes fermées, masque) est dans cette page. La formule « Rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil. » est celle de « Que faire en cas de contact avec les yeux ? » : Poison Control (rincer abondamment à l'eau tiède, 15 minutes), NHS (ne pas frotter), CNESST (au moins 20 minutes, puis un médecin). Appeler un adulte pendant le rinçage est une prudence de la page : aucune source lue ne traite des enfants."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          },
+          {
+            "label": "University of Illinois Extension, Make your own red pepper flakes (2025)",
+            "url": "https://extension.illinois.edu/blogs/live-well-eat-well/2025-08-20-make-your-own-red-pepper-flakes",
+            "grade": "B"
+          },
+          {
+            "label": "NIOSH, Health Hazard Evaluation Report 2016-0098-3288, Evaluation of Dust Exposures in a Spice Shop",
+            "url": "https://stacks.cdc.gov/view/cdc/172382",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sec",
+      "icon": "check",
+      "title": {
+        "fr": "D'abord, bien secs"
+      },
+      "text": {
+        "fr": "Ne broie que des piments durs ou cassants, bien refroidis. L'eau qui reste peut faire moisir tes flocons."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pas encore sec ? « Sécher des piments »"
+          },
+          {
+            "fr": "Le test : « Reconnaître un piment parfaitement sec »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "CSU : les piments séchés sont « tough to brittle » ; NCHFP : un aliment encore chaud transpire et peut moisir, un aliment séché qui reprend l'eau peut s'abîmer. NMSU (H-236) : l'humidité des chiles se réduit à environ 10 à 11 % pour le stockage (contexte commercial). Aucune fiche lue ne dit ce qui arrive si l'on broie un piment humide : exiger des piments secs est une prudence de la page. Comment le vérifier : « Reconnaître un piment parfaitement sec »."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, Preserve Smart: Drying hot peppers",
+            "url": "https://apps.chhs.colostate.edu/preservesmart/produce/drying/peppers-hot",
+            "grade": "B"
+          },
+          {
+            "label": "NCHFP (Université de Géorgie), Packaging and storing dried foods",
+            "url": "https://nchfp.uga.edu/how/dry/drying-general/packaging-and-storing-dried-foods",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, H-236, Postharvest handling of dehydrated chiles",
+            "url": "https://pubs.nmsu.edu/_h/H236.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "preparer",
+      "icon": "pepper",
+      "title": {
+        "fr": "Queues, graines ?"
+      },
+      "text": {
+        "fr": "Retire les queues. Les graines, tu choisis de les garder ou de les retirer."
+      },
+      "details": {
+        "text": {
+          "fr": "Illinois : retirer les queues, secouer ou retirer les graines, puis les remettre à la fin si on veut. Pour un piquant plus doux, retirer les graines et le blanc : voir « Retirer graines et placenta », qui donne les chiffres et leurs limites. NMSU (H-236) : la présence de graines dans le piment moulu baisse la couleur de départ mais ralentit la perte de couleur au stockage."
+        },
+        "sources": [
+          {
+            "label": "University of Illinois Extension, Make your own red pepper flakes (2025)",
+            "url": "https://extension.illinois.edu/blogs/live-well-eat-well/2025-08-20-make-your-own-red-pepper-flakes",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, H-236, Postharvest handling of dehydrated chiles",
+            "url": "https://pubs.nmsu.edu/_h/H236.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "broyer",
+      "icon": "pot",
+      "title": {
+        "fr": "Par petits coups"
+      },
+      "text": {
+        "fr": "Un adulte met quelques piments dans un mixeur, ferme le couvercle et donne de courts coups. Il attend que la poussière retombe avant d'ouvrir."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Vérifie que les piments sont durs ou cassants."
+          },
+          {
+            "fr": "Mets gants, lunettes fermées et masque."
+          },
+          {
+            "fr": "Ouvre la fenêtre, mets un peu de piments, ferme le couvercle."
+          },
+          {
+            "fr": "Donne de courts coups, puis attends que la poussière retombe."
+          },
+          {
+            "fr": "Retire les gants sans toucher le dehors, puis lave-toi les mains."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Illinois : mettre les morceaux secs dans un mixeur ou un robot et pulser jusqu'à de petits morceaux. USU : un piment séché peut être réduit en poudre au mixeur ou émietté. Pepper Geek (C) : trop longtemps, on obtient de la poudre plutôt que des flocons. « Petites quantités », « attendre que la poussière retombe » et la fenêtre ouverte sont des prudences de la page, reprises de « Faire de la poudre » : aucune fiche ne donne de quantité ni de temps d'attente."
+        },
+        "sources": [
+          {
+            "label": "University of Illinois Extension, Make your own red pepper flakes (2025)",
+            "url": "https://extension.illinois.edu/blogs/live-well-eat-well/2025-08-20-make-your-own-red-pepper-flakes",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, How to preserve chiles",
+            "url": "https://extension.usu.edu/preserve-the-harvest/research/chiles",
+            "grade": "B"
+          },
+          {
+            "label": "Pepper Geek, How to make red pepper flakes",
+            "url": "https://peppergeek.com/how-to-make-red-pepper-flakes/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tamiser",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Tamiser, si tu veux"
+      },
+      "text": {
+        "fr": "Pour des flocons plus nets, un adulte peut tamiser. La poudre fine passe, les flocons restent."
+      },
+      "details": {
+        "text": {
+          "fr": "Seule une source de blog le dit : Pepper Geek (C) tamise dans une passoire fine, ce qui donne des flocons plus purs et laisse une poudre fine de type cayenne. Aucune source de rang B lue ne parle de tamis. Tamiser lève de la poussière : la page demande le même adulte, la même protection et la même pièce aérée que pour le broyage, par prudence."
+        },
+        "sources": [
+          {
+            "label": "Pepper Geek, How to make red pepper flakes",
+            "url": "https://peppergeek.com/how-to-make-red-pepper-flakes/",
+            "grade": "C"
+          },
+          {
+            "label": "NIOSH, Health Hazard Evaluation Report 2016-0098-3288, Evaluation of Dust Exposures in a Spice Shop",
+            "url": "https://stacks.cdc.gov/view/cdc/172382",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ranger",
+      "icon": "container",
+      "title": {
+        "fr": "Au sec, loin de la lumière"
+      },
+      "text": {
+        "fr": "Mets les flocons dans un bocal propre, sec et bien fermé, loin de la lumière. Pour le meilleur goût, finis-les en six mois."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Duvet, taches ou mauvaise odeur : jette tout le bocal, sans le respirer de près."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Illinois : mettre dans un bocal couvert, étiqueter nom et date, ranger à température ambiante, utiliser sous 6 mois pour le meilleur goût. NCHFP : contenants propres et secs, petites quantités, endroit frais, sec et sombre ; vérifier souvent. NMSU (H-236) : lumière et oxygène blanchissent le pigment, la chaleur accélère la perte de couleur. Penn State : la lumière fait pâlir les piments séchés. Les six mois valent pour le goût, pas pour la sécurité : un bocal moisi se jette quelle que soit sa date. Pour les autres durées : « Stocker les piments séchés »."
+        },
+        "sources": [
+          {
+            "label": "University of Illinois Extension, Make your own red pepper flakes (2025)",
+            "url": "https://extension.illinois.edu/blogs/live-well-eat-well/2025-08-20-make-your-own-red-pepper-flakes",
+            "grade": "B"
+          },
+          {
+            "label": "NCHFP (Université de Géorgie), Packaging and storing dried foods",
+            "url": "https://nchfp.uga.edu/how/dry/drying-general/packaging-and-storing-dried-foods",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, H-236, Postharvest handling of dehydrated chiles",
+            "url": "https://pubs.nmsu.edu/_h/H236.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Preserving those colorful garden peppers",
+            "url": "https://extension.psu.edu/preserving-those-colorful-garden-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gouter",
+      "icon": "taste",
+      "title": {
+        "fr": "Goûter : un adulte d’abord"
+      },
+      "text": {
+        "fr": "Un adulte goûte en premier, une pincée seulement. Ensuite, il dose les flocons dans le plat."
+      },
+      "details": {
+        "text": {
+          "fr": "Même règle que « Manger un piment frais » : un adulte goûte en premier, après avoir retiré les gants et s'être lavé les mains. Aucune source lue ne traite des enfants : prudence de la page. Pour doser dans un plat : « Doser le piment dans un plat »."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ],
+  "related": [
+    "faire-de-la-poudre",
+    "reconnaitre-un-piment-parfaitement-sec",
+    "secher-des-piments",
+    "stocker-les-piments-seches",
+    "sel-pimente",
+    "manipuler-un-piment-tres-fort",
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "manger-un-piment-frais",
+    "retirer-graines-et-placenta",
+    "doser-le-piment-dans-un-plat",
+    "manipuler-de-la-poudre-de-piment",
+    "deshydrateur"
+  ],
+  "tags": [
+    "flocons",
+    "poudre",
+    "securite",
+    "conservation"
+  ]
+}

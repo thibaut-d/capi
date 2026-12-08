@@ -1,0 +1,319 @@
+{
+  "id": "faire-un-moulin-a-piment",
+  "domain": "20-recolte-et-conservation",
+  "title": {
+    "fr": "Faire un moulin à piment"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras remplir un moulin de piments secs, et le garder au sec en sécurité."
+  },
+  "brief": {
+    "fr": "Moulin de table rempli de piments secs. Aucune source lue ne traite du moulin lui-même (type, matériau, réglage) : le choix est une prudence de la page, dite visiblement. Sources B sur ce qui s'applique : NMSU H-236 (la poudre perd sa couleur plus vite que les gousses entières : moudre au dernier moment), CSU et NCHFP (séchage cassant, rangement sec, buée), Illinois (queues retirées, bocal étiqueté), NIOSH (poussière maximale au broyage), Poison Control et NPIC (capsaïcine irritante, asthme). Aucune marque. Aucune durée de conservation écrite. Sécurité : un adulte remplit et tourne, gants, formule yeux, un adulte goûte en premier. Pas de photo libre : picto."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "quoi",
+      "icon": "pepper",
+      "title": {
+        "fr": "Un moulin rempli de piments secs"
+      },
+      "text": {
+        "fr": "C'est un moulin de table rempli de piments secs. Un adulte le tourne au-dessus du plat, juste avant de manger."
+      },
+      "details": {
+        "text": {
+          "fr": "Définition de la page : aucune source lue ne décrit un moulin à piment. Moudre au dernier moment s'appuie sur NMSU (H-236, contexte commercial) : la poudre perd sa couleur plus vite que les gousses entières, et les flocons la gardent mieux que la poudre. Cela vaut pour la couleur, pas pour le goût ni le piquant, que les sources lues ne mesurent pas."
+        },
+        "sources": [
+          {
+            "label": "NMSU, H-236, Postharvest handling of dehydrated chiles",
+            "url": "https://pubs.nmsu.edu/_h/H236.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "adulte",
+      "icon": "glove",
+      "title": {
+        "fr": "Un adulte remplit et tourne"
+      },
+      "text": {
+        "fr": "Seul un adulte remplit le moulin et le tourne. Il met des gants et ne se touche pas les yeux."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Rince tout de suite à l'eau, et appelle un adulte en même temps."
+          },
+          {
+            "fr": "Ne frotte pas ton œil."
+          },
+          {
+            "fr": "Les protections complètes : « Manipuler de la poudre de piment »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : gants en caoutchouc, latex ou nitrile, ne pas toucher le visage ni les yeux. NIOSH : la poussière est maximale quand on broie des épices, et un masque N95 et des lunettes serrées sont recommandés en atelier. Qu'un adulte tourne le moulin est une prudence de la page, reprise de « Faire de la poudre » : aucune source lue ne traite des enfants ni du moulin de table. La formule « Rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil. » est celle de « Que faire en cas de contact avec les yeux ? » : Poison Control (rincer abondamment à l'eau tiède, 15 minutes), NHS (ne pas frotter), CNESST (au moins 20 minutes, puis un médecin). Appeler un adulte pendant le rinçage est une prudence de la page : aucune source lue ne traite des enfants."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          },
+          {
+            "label": "NIOSH, Health Hazard Evaluation Report 2016-0098-3288, Evaluation of Dust Exposures in a Spice Shop",
+            "url": "https://stacks.cdc.gov/view/cdc/172382",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sechage",
+      "icon": "check",
+      "title": {
+        "fr": "Quel séchage ?"
+      },
+      "text": {
+        "fr": "Remplis le moulin de piments durs ou cassants, bien refroidis. Un piment encore souple peut moisir dans le moulin."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Sécher : « Sécher des piments »"
+          },
+          {
+            "fr": "Vérifier : « Reconnaître un piment parfaitement sec »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "CSU : piments séchés « tough to brittle », 8 à 12 heures au déshydrateur à 140 °F (60 °C) ; NCHFP : refroidir complètement avant de ranger, un aliment chaud transpire et peut moisir. Que l'humidité puisse aussi coller les piments dans le mécanisme est une prudence de la page : aucune source lue n'en parle. Le détail du séchage est dans « Sécher des piments » et « Déshydrateur »."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, Preserve Smart: Drying hot peppers",
+            "url": "https://apps.chhs.colostate.edu/preservesmart/produce/drying/peppers-hot",
+            "grade": "B"
+          },
+          {
+            "label": "NCHFP (Université de Géorgie), Packaging and storing dried foods",
+            "url": "https://nchfp.uga.edu/how/dry/drying-general/packaging-and-storing-dried-foods",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quel-moulin",
+      "icon": "cube",
+      "title": {
+        "fr": "Quel moulin ?"
+      },
+      "text": {
+        "fr": "Prends un moulin qui se ferme bien, réservé au piment. Écris « piment » dessus, pour que personne ne s'en serve sans le savoir."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un moulin réservé au piment, étiqueté."
+          },
+          {
+            "fr": "Un réservoir qui ferme bien."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Pas le moulin du poivre."
+          },
+          {
+            "fr": "Pas un moulin resté humide."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune source lue ne compare les moulins (matériau, mécanisme, réglage) : la page ne recommande ni type ni marque. Un moulin réservé au piment, étiqueté, est une prudence de la page : le piment resté dans un moulin à poivre irait dans le plat de quelqu'un sans qu'il le sache. Séparer les arômes est aussi un argument courant, mais aucune source lue ne le mesure. CSU demande d'étiqueter les contenants de piments séchés."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, Preserve Smart: Drying hot peppers",
+            "url": "https://apps.chhs.colostate.edu/preservesmart/produce/drying/peppers-hot",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "remplir",
+      "icon": "pot",
+      "title": {
+        "fr": "Remplir sans tasser"
+      },
+      "text": {
+        "fr": "Un adulte casse les piments secs en morceaux et remplit le moulin sans tasser. Il le ferme, puis essuie le dehors."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Mets des gants et ouvre la fenêtre."
+          },
+          {
+            "fr": "Retire les queues et casse les piments secs."
+          },
+          {
+            "fr": "Remplis le moulin sans tasser, puis ferme-le."
+          },
+          {
+            "fr": "Essuie le dehors avec un chiffon humide."
+          },
+          {
+            "fr": "Retire les gants sans toucher le dehors, puis lave-toi les mains."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Illinois : retirer les queues des piments secs avant de les broyer. CSU et NCHFP : remplir les contenants sans tasser, en petites quantités. Casser en morceaux, « essuyer le dehors » et fermer avant de tourner sont des prudences de la page ; aucune source ne dit combien de piments mettre ni quelle taille."
+        },
+        "sources": [
+          {
+            "label": "University of Illinois Extension, Make your own red pepper flakes (2025)",
+            "url": "https://extension.illinois.edu/blogs/live-well-eat-well/2025-08-20-make-your-own-red-pepper-flakes",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, Preserve Smart: Drying hot peppers",
+            "url": "https://apps.chhs.colostate.edu/preservesmart/produce/drying/peppers-hot",
+            "grade": "B"
+          },
+          {
+            "label": "NCHFP (Université de Géorgie), Packaging and storing dried foods",
+            "url": "https://nchfp.uga.edu/how/dry/drying-general/packaging-and-storing-dried-foods",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tourner",
+      "icon": "nose",
+      "title": {
+        "fr": "Au-dessus du plat, loin des visages"
+      },
+      "text": {
+        "fr": "L'adulte tourne le moulin au-dessus du plat, loin des visages. La poussière pique les yeux, le nez et la gorge."
+      },
+      "details": {
+        "text": {
+          "fr": "NIOSH : la poussière monte le plus quand on broie, et quatre employés sur sept d'un atelier d'épices ont décrit une brève irritation du nez et de la gorge au contact de piments. Poison Control et NPIC : la capsaïcine respirée irrite les voies respiratoires et peut déclencher une crise d'asthme chez les personnes sensibles. Aucune source lue ne mesure la poussière d'un moulin de table : « loin des visages » est une prudence de la page. Une personne asthmatique reste loin, comme dans « Faire de la poudre »."
+        },
+        "sources": [
+          {
+            "label": "NIOSH, Health Hazard Evaluation Report 2016-0098-3288, Evaluation of Dust Exposures in a Spice Shop",
+            "url": "https://stacks.cdc.gov/view/cdc/172382",
+            "grade": "B"
+          },
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          },
+          {
+            "label": "NPIC (Oregon State University / EPA), Capsaicin general fact sheet",
+            "url": "http://www.npic.orst.edu/factsheets/capgen.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "conserver",
+      "icon": "container",
+      "title": {
+        "fr": "Garde-le au sec"
+      },
+      "text": {
+        "fr": "Range le moulin fermé, au sec, au frais et loin de la lumière, hors de portée des petits. Mets peu de piments à la fois."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "De la buée, des taches ou une mauvaise odeur ? Vide le moulin et jette les piments."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "NCHFP : contenants propres et secs, quantités qu'on utilisera d'un coup, endroit frais, sec et sombre ; l'air humide qui entre à chaque ouverture abîme l'aliment ; vérifier souvent. NMSU (H-236) : lumière et oxygène blanchissent la couleur. Aucune source lue ne donne de durée pour un moulin rempli : la page n'en écrit pas. Hors de portée des petits et loin de la cuisinière : prudences reprises de « Stocker les piments séchés »."
+        },
+        "sources": [
+          {
+            "label": "NCHFP (Université de Géorgie), Packaging and storing dried foods",
+            "url": "https://nchfp.uga.edu/how/dry/drying-general/packaging-and-storing-dried-foods",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, H-236, Postharvest handling of dehydrated chiles",
+            "url": "https://pubs.nmsu.edu/_h/H236.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gouter",
+      "icon": "taste",
+      "title": {
+        "fr": "Goûter : un adulte d’abord"
+      },
+      "text": {
+        "fr": "Un adulte goûte en premier, avec une très petite mouture. Il dose ensuite dans le plat."
+      },
+      "details": {
+        "text": {
+          "fr": "Même règle que « Manger un piment frais » : un adulte goûte en premier, après avoir retiré les gants et lavé ses mains. Aucune source lue ne traite des enfants : prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ],
+  "related": [
+    "faire-de-la-poudre",
+    "faire-des-flocons",
+    "secher-des-piments",
+    "deshydrateur",
+    "reconnaitre-un-piment-parfaitement-sec",
+    "stocker-les-piments-seches",
+    "manipuler-de-la-poudre-de-piment",
+    "manipuler-un-piment-tres-fort",
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "manger-un-piment-frais",
+    "doser-le-piment-dans-un-plat"
+  ],
+  "tags": [
+    "moulin",
+    "poudre",
+    "securite",
+    "conservation"
+  ]
+}
