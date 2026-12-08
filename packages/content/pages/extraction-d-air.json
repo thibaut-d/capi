@@ -1,0 +1,231 @@
+{
+  "id": "extraction-d-air",
+  "domain": "16-environnements",
+  "title": {
+    "fr": "Extraction d'air"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras à quoi sert un extracteur dans une tente ou un placard, et ce qu'on sait de son débit."
+  },
+  "brief": {
+    "fr": "Extracteur : sortir l'air chaud et humide et faire entrer de l'air du dehors (UVM, UKY). Aucun débit n'est donné au visiteur : le seul chiffre lu (UVM d'après Bartok et Aldrich, 8 et 2 CFM par pied carré) vaut pour des serres de production chauffées par le soleil, il reste dans les détails. Les règles de vendeurs sont D, jamais seules. Bruit : aucune source lue, dit comme tel. Renvoie à ventilation-et-brassage. Sécurité visible. Sources : sources/guide/16-environnements/sources.md, section Lots du 2026-12-08. Pas d'image : picto."
+  },
+  "body": [],
+  "related": [
+    "ventilation-et-brassage",
+    "cultiver-en-tente",
+    "armoire-ou-placard-de-culture",
+    "humidite-de-l-air",
+    "humidite-et-maladies",
+    "securite-electrique-et-eau",
+    "cultiver-sous-led",
+    "stress-du-a-la-chaleur",
+    "temperature-ideale-du-piment",
+    "thermo-hygrometre",
+    "aerer-une-serre"
+  ],
+  "tags": [
+    "extraction",
+    "ventilation",
+    "tente",
+    "culture d'intérieur",
+    "humidité",
+    "chaleur"
+  ],
+  "screens": [
+    {
+      "id": "a-quoi-ca-sert",
+      "icon": "cube",
+      "title": {
+        "fr": "À quoi sert un extracteur ?"
+      },
+      "text": {
+        "fr": "Un extracteur sort l'air chaud et humide de la tente. De l'air du dehors entre à la place."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "L'air chaud et humide sort"
+          },
+          {
+            "fr": "L'air plus frais du dehors entre"
+          },
+          {
+            "fr": "Il faut une ouverture pour que l'air entre"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Vermont (serres et tunnels) : la seule façon de retirer chaleur ou humidité est de retirer l'air de l'espace et d'y faire entrer de l'air extérieur. Kentucky : renouveler l'air avec l'air extérieur réduit l'humidité relative ; en serre chauffée, ventiler à la fin de l'après-midi sort l'air chaud et humide, et l'air frais réchauffé est plus sec. Une ouverture d'entrée est la suite logique de « remplacer l'air » ; aucune source lue ne décrit l'entrée d'une tente."
+        },
+        "sources": [
+          {
+            "label": "Université du Vermont, Improved ventilation for high tunnels (2017)",
+            "url": "https://blog.uvm.edu/cwcallah/2017/03/24/improved-ventilation-for-high-tunnels/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky Extension, Managing greenhouse and high tunnel environmental conditions to reduce plant diseases (PPFS-GH-01)",
+            "url": "https://plantpathology.ca.uky.edu/sites/plantpathology.ca.uky.edu/files/ppfs-gh-01.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-comme-le-brassage",
+      "icon": "width",
+      "title": {
+        "fr": "Pas la même chose que brasser"
+      },
+      "text": {
+        "fr": "Le brassage mélange l'air dedans. L'extraction le remplace : ce sont deux gestes, et un ventilateur ne fait pas toujours les deux."
+      },
+      "details": {
+        "text": {
+          "fr": "Voir « Ventilation et brassage ». Université du Vermont : les ventilateurs de circulation mélangent l'air sans améliorer beaucoup la ventilation ; les ventilateurs d'extraction font l'échange avec l'extérieur."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "combien",
+      "icon": "ruler",
+      "title": {
+        "fr": "Combien d'air ?"
+      },
+      "text": {
+        "fr": "On compte le débit d'air par minute, selon la taille de l'espace et la chaleur. Pour un piment en tente, aucune source lue ne donne de chiffre."
+      },
+      "details": {
+        "text": {
+          "fr": "Le seul repère chiffré lu vient de l'université du Vermont, qui cite Bartok et Aldrich (1994, Greenhouse Engineering) : environ 8 pieds cubes par minute par pied carré de culture pour refroidir une serre en été, et 2 pour les mois frais, soit environ 146 et 37 m³ par heure par m² de sol. Ce sont des règles de serre, que le soleil chauffe : elles ne valent pas pour une tente éclairée par une LED, et aucune source lue ne les adapte. Vivosun (fabricant, grade D) dit seulement que la chaleur des lampes augmente le débit demandé, sans chiffre repris. Les calculateurs et règles des vendeurs sont du grade D, jamais seuls. Pour un volume précis, demande à une jardinerie en donnant la taille de l'espace et la puissance de la lampe."
+        },
+        "sources": [
+          {
+            "label": "Université du Vermont, Improved ventilation for high tunnels (2017)",
+            "url": "https://blog.uvm.edu/cwcallah/2017/03/24/improved-ventilation-for-high-tunnels/",
+            "grade": "B"
+          },
+          {
+            "label": "Guide d'un fabricant sur l'accord tente et ventilation (Vivosun)",
+            "url": "https://vivosun.com/growing_guide/a-quick-guide-to-matching-tents-and-ventilation/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-bruit",
+      "icon": "eye",
+      "title": {
+        "fr": "Le bruit"
+      },
+      "text": {
+        "fr": "Un extracteur fait du bruit et des vibrations. Écoute-le allumé dans la pièce où il restera."
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune source lue ne mesure le bruit d'un extracteur de tente. Cette phrase est un conseil de bon sens de la page : le bruit dépend de l'appareil et de sa fixation, et une pièce où l'on dort peut en souffrir."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "le-froid",
+      "icon": "snowflake",
+      "title": {
+        "fr": "Quand il fait froid dehors"
+      },
+      "text": {
+        "fr": "En saison froide, l'air qui entre est froid. Un piment noue mal quand la nuit passe sous environ 14 °C."
+      },
+      "figure": {
+        "value": "14",
+        "unit": "°C",
+        "label": {
+          "fr": "seuil de nuit pour la nouaison"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM (guide de jardin américain sur le piment) : la pollinisation et la nouaison normales n'ont pas lieu sous 58 °F la nuit (environ 14 °C) ni au-dessus de 85 °F le jour (environ 29 °C). Qu'un extracteur fasse passer une tente sous ce seuil la nuit est notre déduction : aucune source lue ne le mesure. Un thermomètre dans la tente le dit : voir « Thermo-hygromètre »."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Poor pollination (peppers)",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "shield",
+      "title": {
+        "fr": "Extracteur : électricité et chaleur"
+      },
+      "text": {
+        "fr": "Un adulte installe et branche l'extracteur. Rien d'inflammable ne reste contre la lampe, et les câbles restent loin de l'eau."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Une prise protégée, une multiprise non surchargée, des câbles dégagés."
+          },
+          {
+            "fr": "Un détecteur de fumée qui marche dans le logement."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Rien qui brûle contre la lampe : tissu, carton, papier."
+          },
+          {
+            "fr": "Pas de multiprise branchée sur une autre multiprise."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "U.S. Fire Administration : ne pas surcharger les prises ni les multiprises, utiliser des multiprises à protection contre la surcharge, garder tout ce qui peut brûler loin des lampes et des ampoules. ESFI : ne pas chaîner les multiprises ; ne pas passer un cordon dans une porte ou un mur, la chaleur ne s'échappe pas. Ces conseils sont généraux : aucune source lue ne traite d'une tente de culture. Voir « Sécurité électrique et eau »."
+        },
+        "sources": [
+          {
+            "label": "U.S. Fire Administration, Appliance and electrical fires",
+            "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/appliance-and-electrical",
+            "grade": "B"
+          },
+          {
+            "label": "ESFI, Extension cord safety tips",
+            "url": "https://www.esfi.org/extension-cord-safety/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "search",
+      "title": {
+        "fr": "Ce qu'on ne sait pas"
+      },
+      "text": {
+        "fr": "Aucune source lue ne dit quel extracteur il faut pour un piment en tente. Demande conseil à une jardinerie, en précisant la taille et la lampe."
+      },
+      "details": {
+        "text": {
+          "fr": "Les repères lus (serres de production, grades B) ne s'adaptent pas à une tente ; les guides de vendeurs (grade D) ne fondent aucune règle ici. L'effet d'une extraction sur la nouaison, la chaleur ou les maladies d'un piment en tente n'est mesuré par aucune source lue."
+        },
+        "sources": []
+      }
+    }
+  ]
+}

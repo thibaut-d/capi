@@ -1,0 +1,309 @@
+{
+  "id": "grow-box-du-commerce",
+  "domain": "16-environnements",
+  "title": {
+    "fr": "Grow box du commerce"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qu'apporte une tente ou une boîte de culture du commerce, ce qu'il faut ajouter, et pour qui."
+  },
+  "brief": {
+    "fr": "Tentes et boîtes du commerce, sans marque : ce qu'elles apportent (structure, tissu réfléchissant, passages de câbles : fiches de fabricant et guides de vendeur, grade D ; UGA pour l'idée de milieu fermé géré), ce qu'il faut ajouter (thermo-hygromètre, minuterie UMN B, ventilation à choisir), taille (RHS : 20 à 60 cm ou plus). Aucune source lue ne montre qu'une boîte donne de meilleurs piments ni un prix : dit. Sécurité visible. Les sources D portent le nom de leur éditeur dans l'adresse, pas dans le texte visible. Sources : sources/guide/16-environnements/sources.md, section Lots du 2026-12-08. Pas d'image : picto."
+  },
+  "body": [],
+  "related": [
+    "cultiver-en-tente",
+    "cultiver-sous-led",
+    "choisir-une-led-horticole",
+    "ventilation-et-brassage",
+    "extraction-d-air",
+    "armoire-ou-placard-de-culture",
+    "securite-electrique-et-eau",
+    "minuterie-et-programmateur",
+    "thermo-hygrometre",
+    "le-kit-de-depart"
+  ],
+  "tags": [
+    "grow box",
+    "tente",
+    "culture d'intérieur",
+    "achat",
+    "sécurité"
+  ],
+  "screens": [
+    {
+      "id": "c-est-quoi",
+      "icon": "cube",
+      "title": {
+        "fr": "Une boîte prête à monter"
+      },
+      "text": {
+        "fr": "Une grow box est un espace fermé à monter, avec l'intérieur réfléchissant. Certaines viennent avec lampe et ventilateur, d'autres vides."
+      },
+      "details": {
+        "text": {
+          "fr": "Un guide d'achat de vendeur (grade D) décrit la tente comme un espace de culture fermé sur une armature rigide, à toile extérieure sombre et parois intérieures réfléchissantes. Une fiche de fabricant (grade D) liste une toile doublée d'une couche réfléchissante, une armature en acier, des passages de câbles, une fenêtre d'observation et un bac de sol amovible. Que certaines boîtes soient vendues avec lampe et ventilateur et d'autres sans est une lecture de ces guides : aucune source lue ne compare les contenus. Lis ce que contient chaque boîte avant de l'acheter."
+        },
+        "sources": [
+          {
+            "label": "Guide d'achat de tentes de culture d'un vendeur (Hydrobuilder)",
+            "url": "https://learn.hydrobuilder.com/grow-tent-buying-guide",
+            "grade": "D"
+          },
+          {
+            "label": "Page produit d'un fabricant de tentes de 1,2 m (Spider Farmer)",
+            "url": "https://www.spider-farmer.com/products/4x4-grow-tent/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-que-ca-apporte",
+      "icon": "check",
+      "title": {
+        "fr": "Ce que ça t'apporte"
+      },
+      "text": {
+        "fr": "La boîte garde la lumière sur les plants et donne une structure pour accrocher lampe et ventilateur."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Un espace fermé, réfléchissant"
+          },
+          {
+            "fr": "Des points d'accroche pour lampe et ventilateur"
+          },
+          {
+            "fr": "Des passages pour les câbles"
+          },
+          {
+            "fr": "Une fenêtre pour regarder sans ouvrir"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Fiches de vendeur et de fabricant (grade D) : lumière contenue, espace où l'on gère température, humidité et air, accroches, passages de câbles, fenêtre. UGA (grade B) décrit la culture en milieu fermé ou semi-fermé géré activement, pour de grandes installations. Aucune source lue ne montre qu'un piment pousse mieux en boîte que sous une lampe sur une étagère : la page décrit ce que l'objet permet, pas un gain de récolte."
+        },
+        "sources": [
+          {
+            "label": "Guide d'achat de tentes de culture d'un vendeur (Hydrobuilder)",
+            "url": "https://learn.hydrobuilder.com/grow-tent-buying-guide",
+            "grade": "D"
+          },
+          {
+            "label": "Page produit d'un fabricant de tentes de 1,2 m (Spider Farmer)",
+            "url": "https://www.spider-farmer.com/products/4x4-grow-tent/",
+            "grade": "D"
+          },
+          {
+            "label": "University of Georgia Extension, Controlled environment agriculture basics (B1595)",
+            "url": "https://fieldreport.caes.uga.edu/publications/B1595/controlled-environment-agriculture-basics/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a-ajouter",
+      "icon": "pot",
+      "title": {
+        "fr": "Ce qu'il faut ajouter"
+      },
+      "text": {
+        "fr": "Une boîte vide ne fait pas pousser un piment. Il manque souvent une lampe, de l'air qui bouge, un thermomètre et une minuterie."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Une lampe faite pour les plantes"
+          },
+          {
+            "fr": "Un ventilateur, et parfois un extracteur"
+          },
+          {
+            "fr": "Un thermo-hygromètre"
+          },
+          {
+            "fr": "Une minuterie, sur la prise protégée"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Minnesota : une simple minuterie allume et éteint les lampes. Vendeur (grade D) : thermo-hygromètres pour surveiller l'espace, taille choisie selon les plants. Un fabricant (grade D) dit que l'extraction se choisit avec la tente et que la chaleur des lampes augmente le débit demandé. Voir « Choisir une LED horticole », « Ventilation et brassage », « Extraction d'air », « Minuterie et programmateur »."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "Guide d'achat de tentes de culture d'un vendeur (Hydrobuilder)",
+            "url": "https://learn.hydrobuilder.com/grow-tent-buying-guide",
+            "grade": "D"
+          },
+          {
+            "label": "Guide d'un fabricant sur l'accord tente et ventilation (Vivosun)",
+            "url": "https://vivosun.com/growing_guide/a-quick-guide-to-matching-tents-and-ventilation/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-taille",
+      "icon": "ruler",
+      "title": {
+        "fr": "Choisis la taille pour ton piment"
+      },
+      "text": {
+        "fr": "Un piment adulte mesure de 20 cm à 60 cm ou plus. Prends une boîte assez haute, avec de la place pour la lampe et l'air."
+      },
+      "figure": {
+        "value": "20 à 60+",
+        "unit": "cm",
+        "label": {
+          "fr": "un piment adulte"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : un plant de piment va de 20 cm à 60 cm ou plus selon la variété. Vendeur (grade D) : choisir la taille selon le nombre de plants et la surface éclairée, laisser de la place autour de la tente pour les gaines et les câbles. Kentucky (serres) : des plants serrés créent des microclimats humides, laisser l'air circuler à tous les stades. Aucune source lue ne dit combien de plants de piment tiennent dans une boîte d'une taille donnée."
+        },
+        "sources": [
+          {
+            "label": "RHS, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "Guide d'achat de tentes de culture d'un vendeur (Hydrobuilder)",
+            "url": "https://learn.hydrobuilder.com/grow-tent-buying-guide",
+            "grade": "D"
+          },
+          {
+            "label": "University of Kentucky Extension, Managing greenhouse and high tunnel environmental conditions to reduce plant diseases (PPFS-GH-01)",
+            "url": "https://plantpathology.ca.uky.edu/sites/plantpathology.ca.uky.edu/files/ppfs-gh-01.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pour-qui",
+      "icon": "person",
+      "title": {
+        "fr": "Pour qui ?"
+      },
+      "text": {
+        "fr": "Une boîte du commerce convient à qui veut peu bricoler et cultive à l'abri de la pièce. Une fenêtre ou une étagère suffit parfois."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Elle te sert si tu veux un espace prêt, peu de bricolage, quelques plants."
+          },
+          {
+            "fr": "Compare ce que contient chaque boîte avec ce qu'il te manque."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne compte pas sur elle pour faire mieux qu'un montage simple : rien ne le montre."
+          },
+          {
+            "fr": "Ne choisis pas sur le seul prix : lis ce qui est fourni."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune source lue ne compare une boîte du commerce à un montage maison, ni pour le prix, ni pour la récolte. « Pour qui » est le jugement de cette page, tiré des descriptions de vendeurs (grade D), et ne fonde aucune règle. Voir « Cultiver en tente », « Cultiver sur une étagère » et « Armoire ou placard de culture »."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "shield",
+      "title": {
+        "fr": "Un adulte installe et branche"
+      },
+      "text": {
+        "fr": "Un adulte monte et branche la boîte. Prises protégées, multiprise non surchargée, rien d'inflammable contre la lampe, eau loin des prises."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Suis la notice, branche sur une prise protégée par un différentiel."
+          },
+          {
+            "fr": "Garde un détecteur de fumée qui marche dans le logement."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne branche pas lampe, ventilateur et chauffage sur une multiprise déjà pleine."
+          },
+          {
+            "fr": "Ne laisse ni tissu ni papier contre la lampe, ni eau près des prises."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "U.S. Fire Administration : ne pas surcharger les prises ni les multiprises ; garder tout ce qui peut brûler loin des lampes. ESFI : une rallonge est provisoire, jamais chaînée, assortie à la puissance. Electrical Safety First : l'électricité et l'eau ne font pas bon ménage, un différentiel pour le matériel branché, la notice du fabricant suivie, un électricien en cas de problème. Service-Public (France) : au moins un détecteur de fumée par logement, norme NF EN 14604. Ces conseils sont généraux : aucune source lue ne traite d'une tente de culture. Voir « Sécurité électrique et eau »."
+        },
+        "sources": [
+          {
+            "label": "U.S. Fire Administration, Appliance and electrical fires",
+            "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/appliance-and-electrical",
+            "grade": "B"
+          },
+          {
+            "label": "ESFI, Extension cord safety tips",
+            "url": "https://www.esfi.org/extension-cord-safety/",
+            "grade": "C"
+          },
+          {
+            "label": "Electrical Safety First, Staying safe in the garden",
+            "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety",
+            "grade": "C"
+          },
+          {
+            "label": "Service-Public, Détecteur de fumée : sécurité incendie dans le logement",
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19950",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "search",
+      "title": {
+        "fr": "Ce qu'on ne sait pas"
+      },
+      "text": {
+        "fr": "On ne sait pas combien de plants de piment tiennent dans une boîte, ni si la récolte est meilleure. Demande conseil à une jardinerie."
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune source universitaire lue ne décrit une tente du commerce ni ne chiffre la récolte d'un piment en boîte. Les guides de vendeurs et de fabricants (grade D) décrivent leurs produits : ils ne fondent aucune règle ici, et aucune marque n'est recommandée."
+        },
+        "sources": []
+      }
+    }
+  ]
+}

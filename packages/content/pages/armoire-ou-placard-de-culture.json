@@ -1,0 +1,295 @@
+{
+  "id": "armoire-ou-placard-de-culture",
+  "domain": "16-environnements",
+  "title": {
+    "fr": "Armoire ou placard de culture"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qu'un piment demande dans un meuble fermé : lumière, chaleur, air, et sécurité incendie."
+  },
+  "brief": {
+    "fr": "Cultiver un piment dans un meuble fermé. Aucune source lue ne décrit un placard de culture : tout vient de sources voisines (tente D, serre B, sécurité électrique B/C, incendie B) et le dit. Chaleur : D (Vivosun, Hydrobuilder) + OSU pour la LED ; air et humidité : UKY, UGA (serres) ; incendie : USFA ; détecteur : Service-Public. Sécurité visible. Taille : RHS 20 à 60 cm ou plus. Sources : sources/guide/16-environnements/sources.md, section Lots du 2026-12-08. Pas d'image : picto."
+  },
+  "body": [],
+  "related": [
+    "cultiver-sous-led",
+    "choisir-une-led-horticole",
+    "distance-entre-lampe-et-plante",
+    "quelle-puissance-de-led",
+    "trop-de-lumiere",
+    "cultiver-en-tente",
+    "cultiver-sur-une-etagere",
+    "ventilation-et-brassage",
+    "extraction-d-air",
+    "securite-electrique-et-eau",
+    "humidite-et-maladies",
+    "temperature-ideale-du-piment",
+    "stress-du-a-la-chaleur",
+    "thermo-hygrometre"
+  ],
+  "tags": [
+    "armoire",
+    "placard",
+    "culture d'intérieur",
+    "sécurité",
+    "lampe"
+  ],
+  "screens": [
+    {
+      "id": "un-petit-volume",
+      "icon": "cube",
+      "title": {
+        "fr": "Un petit volume fermé"
+      },
+      "text": {
+        "fr": "Un meuble fermé garde la lumière dedans, mais aussi la chaleur de la lampe. Un thermomètre dedans te dit ce qui se passe."
+      },
+      "details": {
+        "text": {
+          "fr": "Des guides de vendeurs (grade D) disent qu'une tente est un espace isolé où la température peut monter plus qu'à l'extérieur. Oklahoma State : une température ambiante élevée autour d'une LED raccourcit sa vie et baisse son rendement. Aucune source lue ne mesure la chaleur d'un placard de culture : c'est une raison de lire le thermomètre, non une constatation. Voir « Cultiver sous LED » et « Stress dû à la chaleur »."
+        },
+        "sources": [
+          {
+            "label": "Guide d'un fabricant sur l'accord tente et ventilation (Vivosun)",
+            "url": "https://vivosun.com/growing_guide/a-quick-guide-to-matching-tents-and-ventilation/",
+            "grade": "D"
+          },
+          {
+            "label": "Guide d'achat de tentes de culture d'un vendeur (Hydrobuilder)",
+            "url": "https://learn.hydrobuilder.com/grow-tent-buying-guide",
+            "grade": "D"
+          },
+          {
+            "label": "Oklahoma State University Extension, LED grow lights for plant production (HLA-6450)",
+            "url": "https://extension.okstate.edu/fact-sheets/led-grow-lights-for-plant-production",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-hauteur",
+      "icon": "ruler",
+      "title": {
+        "fr": "Mesure la hauteur du meuble"
+      },
+      "text": {
+        "fr": "Un piment mesure de 20 cm à 60 cm ou plus. Compte la place du pot, du plant et de la lampe."
+      },
+      "figure": {
+        "value": "20 à 60+",
+        "unit": "cm",
+        "label": {
+          "fr": "un piment adulte"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : un plant de piment va de 20 cm à 60 cm ou plus selon la variété. Aucune source lue ne donne la hauteur à prévoir sous une lampe pour un piment adulte, ni la distance sûre : voir « Distance entre lampe et plante ». Un meuble bas ne convient qu'à une variété compacte : c'est une déduction de cette page."
+        },
+        "sources": [
+          {
+            "label": "RHS, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-lumiere",
+      "icon": "sun",
+      "title": {
+        "fr": "Une lampe pour plantes"
+      },
+      "text": {
+        "fr": "Une lampe de maison ne suffit pas à un piment. Il faut une lampe faite pour les plantes, bien placée."
+      },
+      "details": {
+        "text": {
+          "fr": "Voir « Cultiver sous LED », « Choisir une LED horticole » et « Quelle puissance de LED ? ». Ces pages portent la règle et ses limites : le meuble n'en change aucune."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "l-air",
+      "icon": "droplet",
+      "title": {
+        "fr": "De l'air qui circule"
+      },
+      "text": {
+        "fr": "Dans un petit espace fermé, l'air humide s'installe. Prévois une entrée et une sortie d'air, et un petit ventilateur dedans."
+      },
+      "details": {
+        "text": {
+          "fr": "Kentucky (serres et tunnels) : la forte humidité favorise beaucoup de maladies, des plants serrés créent des microclimats humides, les ventilateurs fonctionnent en continu quand l'humidité est haute, et renouveler l'air avec l'extérieur la réduit. Repère de serre : sous 70 % le jour, souvent suffisant ; au-dessus de 70 % longtemps, les champignons progressent. UGA décrit une culture en milieu fermé géré activement. Rien de cela ne mesure un placard : « une entrée et une sortie d'air » est une déduction de cette page. Voir « Ventilation et brassage » et « Extraction d'air »."
+        },
+        "sources": [
+          {
+            "label": "University of Kentucky Extension, Managing greenhouse and high tunnel environmental conditions to reduce plant diseases (PPFS-GH-01)",
+            "url": "https://plantpathology.ca.uky.edu/sites/plantpathology.ca.uky.edu/files/ppfs-gh-01.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Georgia Extension, Controlled environment agriculture basics (B1595)",
+            "url": "https://fieldreport.caes.uga.edu/publications/B1595/controlled-environment-agriculture-basics/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-eau",
+      "icon": "pot",
+      "title": {
+        "fr": "L'eau des pots"
+      },
+      "text": {
+        "fr": "Les pots arrosés rendent de l'eau à l'air du meuble. Garde les prises, les câbles et la lampe loin de l'eau."
+      },
+      "details": {
+        "text": {
+          "fr": "Electrical Safety First : l'électricité et l'eau ne font pas bon ménage. Que l'eau d'un pot arrosé coule ou s'évapore dans un meuble fermé est un risque de bon sens, dit par prudence : aucune source lue ne traite d'un placard de culture. Voir « Sécurité électrique et eau »."
+        },
+        "sources": [
+          {
+            "label": "Electrical Safety First, Staying safe in the garden",
+            "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "incendie",
+      "icon": "heat",
+      "title": {
+        "fr": "Rien d'inflammable contre la lampe"
+      },
+      "text": {
+        "fr": "Une lampe allumée dans un meuble chauffe. Rien qui brûle ne doit la toucher ni rester près d'elle."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Laisse de la place autour de la lampe, et branche-la sur une prise protégée."
+          },
+          {
+            "fr": "Choisis une lampe de la puissance permise."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne laisse ni tissu, ni carton, ni papier contre la lampe."
+          },
+          {
+            "fr": "Ne couvre pas un câble et ne le coince pas dans une porte."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "U.S. Fire Administration : garder tout ce qui peut brûler loin des lampes, des appareils d'éclairage et des ampoules ; utiliser des ampoules de la puissance recommandée pour la lampe. ESFI : ne pas passer un cordon dans un mur, une porte, un plafond ou un sol, car la chaleur ne s'échappe pas. Ces conseils sont généraux : aucune source lue ne traite d'un placard de culture ni de la température d'une LED dans un meuble."
+        },
+        "sources": [
+          {
+            "label": "U.S. Fire Administration, Appliance and electrical fires",
+            "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/appliance-and-electrical",
+            "grade": "B"
+          },
+          {
+            "label": "ESFI, Extension cord safety tips",
+            "url": "https://www.esfi.org/extension-cord-safety/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "prises",
+      "icon": "shield",
+      "title": {
+        "fr": "Un adulte installe et branche"
+      },
+      "text": {
+        "fr": "Un adulte installe et branche tout. Une seule multiprise non surchargée, jamais deux l'une sur l'autre, loin de l'eau."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Prise protégée par un différentiel"
+          },
+          {
+            "fr": "Multiprise non surchargée, jamais chaînée"
+          },
+          {
+            "fr": "Si tu manques de prises, un électricien en ajoute"
+          },
+          {
+            "fr": "Un câble qui chauffe : débranche et préviens un adulte"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "U.S. Fire Administration : ne pas surcharger les prises ni les multiprises, remplacer tout de suite un cordon usé. ESFI : une rallonge est provisoire, jamais chaînée, assortie à la puissance de l'appareil ; faire poser des prises plutôt que multiplier les rallonges ; ne jamais utiliser un cordon qui paraît chaud. Electrical Safety First : différentiel. Voir « Sécurité électrique et eau »."
+        },
+        "sources": [
+          {
+            "label": "U.S. Fire Administration, Appliance and electrical fires",
+            "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/appliance-and-electrical",
+            "grade": "B"
+          },
+          {
+            "label": "ESFI, Extension cord safety tips",
+            "url": "https://www.esfi.org/extension-cord-safety/",
+            "grade": "C"
+          },
+          {
+            "label": "Electrical Safety First, Staying safe in the garden",
+            "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "detecteur",
+      "icon": "eye",
+      "title": {
+        "fr": "Un détecteur de fumée"
+      },
+      "text": {
+        "fr": "Où la loi l'impose, un logement a un détecteur de fumée. Par prudence, vérifie qu'il marche avant d'allumer une lampe dans un meuble."
+      },
+      "details": {
+        "text": {
+          "fr": "Service-Public (France) : chaque logement doit avoir au moins un détecteur de fumée, avec le marquage CE et la norme NF EN 14604 ; idéalement dans le couloir ou le palier qui dessert les chambres ; un par étage recommandé. La page ne donne ni fréquence de test ni calendrier de piles. « Vérifie qu'il marche avant d'allumer une lampe dans un meuble » est une prudence de cette page : aucune source lue ne parle d'un placard de culture. Hors de France, la règle peut être différente : renseigne-toi."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "search",
+      "title": {
+        "fr": "Ce qu'on ne sait pas"
+      },
+      "text": {
+        "fr": "Aucune source lue ne décrit un piment adulte dans un placard. Demande conseil à une jardinerie, et à un adulte pour l'électricité."
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune source lue ne donne, pour un piment dans un meuble fermé, la hauteur, la distance de lampe, la température atteinte, le renouvellement d'air ni la durée d'éclairage. Les repères de « Cultiver sur une étagère » et « Distance entre lampe et plante » valent pour des plantules. Les blogs (grade E) et guides de vendeurs (grade D) ne fondent aucune règle ici."
+        },
+        "sources": []
+      }
+    }
+  ]
+}

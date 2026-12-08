@@ -1,0 +1,259 @@
+{
+  "id": "ventilation-et-brassage",
+  "domain": "16-environnements",
+  "title": {
+    "fr": "Ventilation et brassage"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras pourquoi on fait bouger l'air autour d'un piment en intérieur, et ce qu'on sait vraiment."
+  },
+  "brief": {
+    "fr": "Brassage (faire bouger l'air d'un espace fermé) distingué de l'extraction (renouveler l'air). Sources : UMass (HAF, serre), UVM (circulation et ventilation, tunnels), UKY (fiche maladies, serres et tunnels), UGA (milieu fermé), eXtension Farm Energy. Aucune source lue ne mesure un ventilateur de brassage sur un piment en pot ni dans une tente : dit dans les détails et à l'écran « Ce qu'on ne sait pas ». Renvoie à un-ventilateur-pour-renforcer-les-tiges pour les tiges, à extraction-d-air pour le renouvellement. Sécurité électrique visible. Sources : sources/guide/16-environnements/sources.md, section Lots du 2026-12-08. Pas d'image : picto."
+  },
+  "body": [],
+  "related": [
+    "un-ventilateur-pour-renforcer-les-tiges",
+    "extraction-d-air",
+    "humidite-de-l-air",
+    "humidite-et-maladies",
+    "securite-electrique-et-eau",
+    "cultiver-en-tente",
+    "cultiver-sous-led",
+    "stress-du-a-la-chaleur",
+    "thermo-hygrometre",
+    "aerer-une-serre"
+  ],
+  "tags": [
+    "ventilation",
+    "brassage",
+    "culture d'intérieur",
+    "humidité",
+    "ventilateur"
+  ],
+  "screens": [
+    {
+      "id": "brasser-ou-renouveler",
+      "icon": "cube",
+      "title": {
+        "fr": "Brasser, ce n'est pas renouveler"
+      },
+      "text": {
+        "fr": "Brasser, c'est faire bouger l'air d'un espace. Renouveler, c'est sortir l'air et en faire entrer du nouveau."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un ventilateur de brassage mélange l'air de la tente ou de la pièce."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Il ne retire pas la chaleur ni l'humidité : il les déplace."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Un ingénieur de l'université du Vermont, pour des serres et des tunnels : les ventilateurs de circulation (HAF) mélangent l'air et uniformisent les conditions, mais n'améliorent pas beaucoup la ventilation. Le seul moyen de retirer chaleur ou humidité est de remplacer l'air par de l'air extérieur. Même idée dans la fiche de l'université du Kentucky. Ces sources parlent de serres et de tunnels, pas de tentes ni de placards."
+        },
+        "sources": [
+          {
+            "label": "Université du Vermont, Improved ventilation for high tunnels (2017)",
+            "url": "https://blog.uvm.edu/cwcallah/2017/03/24/improved-ventilation-for-high-tunnels/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky Extension, Managing greenhouse and high tunnel environmental conditions to reduce plant diseases (PPFS-GH-01)",
+            "url": "https://plantpathology.ca.uky.edu/sites/plantpathology.ca.uky.edu/files/ppfs-gh-01.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "air-immobile",
+      "icon": "droplet",
+      "title": {
+        "fr": "Un air qui ne bouge pas"
+      },
+      "text": {
+        "fr": "Près des feuilles, l'air humide peut rester sur place. Les moisissures aiment cet air calme et humide."
+      },
+      "details": {
+        "text": {
+          "fr": "Kentucky (serres et tunnels) : des plants serrés créent des microclimats plus humides que l'air autour, et les plantations serrées sont en général les premières touchées par la maladie. UMass : l'air en mouvement retire l'humidité du feuillage et laisse un microclimat plus sec ; quand les feuilles se refroidissent bien sous la température de l'air, le point de rosée est atteint et la condensation abrite des organismes de maladie. Ce sont des serres : aucune source lue ne mesure l'effet sur un piment en pot ni en tente."
+        },
+        "sources": [
+          {
+            "label": "University of Kentucky Extension, Managing greenhouse and high tunnel environmental conditions to reduce plant diseases (PPFS-GH-01)",
+            "url": "https://plantpathology.ca.uky.edu/sites/plantpathology.ca.uky.edu/files/ppfs-gh-01.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Extension, Horizontal air flow is best for greenhouse air circulation",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/horizontal-air-flow-is-best-for-greenhouse-air-circulation",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quand-ca-compte",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Surtout quand l'air est humide"
+      },
+      "text": {
+        "fr": "Quand l'air est humide, par exemple les nuits fraîches, laisse tourner le ventilateur. L'air calme et humide aide les moisissures."
+      },
+      "details": {
+        "text": {
+          "fr": "Kentucky : les ventilateurs fonctionnent en continu pendant les périodes de forte humidité, souvent les nuits fraîches ou les jours nuageux et pluvieux. Repère de serre : garder l'humidité de jour sous 70 % suffit souvent à freiner la maladie, et au-dessus de 70 % longtemps les champignons progressent. Aucun seuil d'humidité n'est connu pour un piment en pot : voir « Humidité et maladies »."
+        },
+        "sources": [
+          {
+            "label": "University of Kentucky Extension, Managing greenhouse and high tunnel environmental conditions to reduce plant diseases (PPFS-GH-01)",
+            "url": "https://plantpathology.ca.uky.edu/sites/plantpathology.ca.uky.edu/files/ppfs-gh-01.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chaleur-sous-la-lampe",
+      "icon": "heat",
+      "title": {
+        "fr": "Mélanger l'air chaud et l'air frais"
+      },
+      "text": {
+        "fr": "Sous une lampe, l'air chaud peut s'installer en haut. Un ventilateur le mélange avec l'air plus frais du bas."
+      },
+      "details": {
+        "text": {
+          "fr": "UMass (serre) : avant les ventilateurs de circulation, des écarts de 10 à 15 °F (environ 6 à 8 °C) entre les deux bouts d'une serre étaient courants la nuit ; avec un système bien installé, il ne devrait pas y avoir plus de 2 °F (environ 1 °C) d'écart. Que l'air chaud d'une lampe s'amasse en haut d'une tente ou d'un placard est notre lecture : aucune source lue ne mesure un espace de culture sous LED. Voir « Cultiver sous LED » et « Stress dû à la chaleur »."
+        },
+        "sources": [
+          {
+            "label": "UMass Extension, Horizontal air flow is best for greenhouse air circulation",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/horizontal-air-flow-is-best-for-greenhouse-air-circulation",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-tiges",
+      "icon": "plant",
+      "title": {
+        "fr": "Et les tiges ?"
+      },
+      "text": {
+        "fr": "Un ventilateur est parfois conseillé pour des tiges plus solides. Chez le piment, on n'a pas mesuré son effet."
+      },
+      "details": {
+        "text": {
+          "fr": "Cette idée est détaillée, avec ses sources et ses limites, dans « Un ventilateur pour renforcer les tiges » : l'effet est montré pour d'autres plantes (stress mécanique du vent ou du brossage), pas mesuré sur le piment. Cette page n'en dit pas plus."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "un-air-doux",
+      "icon": "width",
+      "title": {
+        "fr": "Un air doux, pas un jet"
+      },
+      "text": {
+        "fr": "Un petit ventilateur suffit pour mélanger l'air. Par prudence, ne dirige pas un jet fort droit sur les feuilles."
+      },
+      "details": {
+        "text": {
+          "fr": "UMass (serre) : de petits ventilateurs de circulation de 1/10 à 1/15 de cheval suffisent ; un air qui se déplace de 50 à 100 pieds par minute (environ 0,25 à 0,5 m/s) dans une serre de 30 x 100 pieds, avec des ventilateurs qui totalisent environ deux fois la surface au sol en pieds cubes par minute. Ce sont des chiffres de serre : aucune source lue ne donne une vitesse ni un débit pour un piment en pot, une tente ou un placard. « Par prudence, pas de jet fort sur les feuilles » est un conseil de bon sens de cette page, sans source. eXtension Farm Energy (serre à ventilation naturelle) : l'air chaud monte au-dessus des plants et les ventilateurs de circulation sont alors coupés pour ne pas le rabattre ; ne s'applique pas à une tente."
+        },
+        "sources": [
+          {
+            "label": "UMass Extension, Horizontal air flow is best for greenhouse air circulation",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/horizontal-air-flow-is-best-for-greenhouse-air-circulation",
+            "grade": "B"
+          },
+          {
+            "label": "eXtension Farm Energy, Greenhouse ventilation",
+            "url": "https://farm-energy.extension.org/greenhouse-ventilation/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "shield",
+      "title": {
+        "fr": "Ventilateur branché : sécurité"
+      },
+      "text": {
+        "fr": "Un adulte installe et branche le ventilateur. Garde les prises et les câbles loin de l'eau et de la lampe."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Branche sur une prise protégée par un différentiel, avec une multiprise non surchargée."
+          },
+          {
+            "fr": "Garde l'arrosage et les gouttes de condensation loin des prises."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne touche jamais un ventilateur branché les mains mouillées."
+          },
+          {
+            "fr": "Ne chaîne pas des multiprises et ne couvre pas un câble."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Electrical Safety First : l'électricité et l'eau ne font pas bon ménage, un différentiel (RCD) pour tout matériel branché. Ohio State : des mains mouillées conduisent mieux le courant, un disjoncteur différentiel coupe vite le courant en cas de défaut. ESFI : une rallonge est provisoire, jamais chaînée ni surchargée. Ces conseils viennent du jardin et de la maison, pas d'une tente. Détails dans « Sécurité électrique et eau »."
+        },
+        "sources": [
+          {
+            "label": "Electrical Safety First, Staying safe in the garden",
+            "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety",
+            "grade": "C"
+          },
+          {
+            "label": "Ohio State University Extension, Grounding and GFCI protection (AEX-790.21)",
+            "url": "https://ohioline.osu.edu/factsheet/aex-79021",
+            "grade": "B"
+          },
+          {
+            "label": "ESFI, Extension cord safety tips",
+            "url": "https://www.esfi.org/extension-cord-safety/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "search",
+      "title": {
+        "fr": "Ce qu'on ne sait pas"
+      },
+      "text": {
+        "fr": "Pour un piment en pot, on ne connaît ni la bonne vitesse d'air, ni le nombre de ventilateurs. Demande conseil à une jardinerie."
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune source lue ne mesure un ventilateur de brassage sur un piment en pot, dans une tente ou dans un placard : taille, vitesse, durée, heures. Les chiffres cités viennent de serres de production. Les blogs de cultivateurs (grade E) et les guides de vendeurs (grade D) donnent des règles d'achat, jamais retenues seules ici."
+        },
+        "sources": []
+      }
+    }
+  ]
+}
