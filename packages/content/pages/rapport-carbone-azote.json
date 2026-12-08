@@ -38,7 +38,7 @@
         "fr": "Du carbone et de l’azote"
       },
       "text": {
-        "fr": "Les petits êtres qui décomposent ont besoin de carbone pour l’énergie et d’azote pour grandir. Le rapport C/N compare ces deux éléments dans une matière."
+        "fr": "Les petits êtres qui décomposent ont besoin de carbone, pour l’énergie, et d’azote, pour grandir. Le rapport C/N, c’est combien de carbone pour 1 d’azote dans une matière."
       },
       "details": {
         "text": {
@@ -172,7 +172,7 @@
       },
       "details": {
         "text": {
-          "fr": "UGA : dans leurs essais, beaucoup de composts ont d’abord immobilisé l’azote, c’est-à-dire que les microbes en gardaient une part pour eux au lieu de la rendre à la plante. Geisseler et coll. (2021) modélisent à la fois la libération et l’immobilisation de l’azote pour 113 jeux de données. Clemson : de petits copeaux de bois se décomposent vite en utilisant l’azote du sol, qu’il faut alors remplacer par un engrais azoté. USask : mélanger copeaux et écorce au sol bloque beaucoup d’azote, ce qui n’est pas recommandé."
+          "fr": "UGA : dans leurs essais, beaucoup de composts ont d’abord immobilisé l’azote, c’est-à-dire que les microbes en gardaient une part pour eux au lieu de la rendre à la plante. Geisseler et coll. (2021) modélisent à la fois la libération et l’immobilisation de l’azote pour 113 jeux de données, mais jugent leur modèle insatisfaisant pour la plupart des amendements autres que la farine de plumes et le guano. Clemson, pour des copeaux posés en paillis : de petits copeaux de bois se décomposent vite en utilisant l’azote du sol, qu’il faut alors remplacer par un engrais azoté. USask : mélanger copeaux et écorce au sol bloque beaucoup d’azote, ce qui n’est pas recommandé."
         },
         "sources": [
           {
@@ -183,7 +183,7 @@
           {
             "label": "Geisseler et coll. 2021, Nitrogen mineralization from organic fertilizers and composts: literature survey and model fitting, Journal of Environmental Quality",
             "url": "https://doi.org/10.1002/jeq2.20295",
-            "grade": "A"
+            "grade": "B"
           },
           {
             "label": "Clemson Cooperative Extension (HGIC), Mulch, fiche HGIC 1604",
@@ -205,7 +205,7 @@
         "fr": "En surface, le blocage reste mince"
       },
       "text": {
-        "fr": "Un paillis carboné posé sur la terre ne prend l’azote que dans une couche très mince, juste dessous. Mélangé à la terre, il en prend bien plus."
+        "fr": "Selon un avis, un paillis carboné posé sur la terre ne prend l’azote que dans une couche très mince, juste dessous. Mélangé à la terre, il en prend bien plus."
       },
       "block": {
         "kind": "doDont",
@@ -225,7 +225,7 @@
       },
       "details": {
         "text": {
-          "fr": "USask (2022) : le manque d’azote ne touche que la couche la plus haute du sol, sous le paillis, et ne gagne pas les racines. La fiche y voit même un avantage, car il freine la levée des mauvaises herbes. Elle conseille de ne jamais mélanger le paillis au sol. Cette page est un avis d’extension, sans mesure citée. Pour la sciure fraîche, très pauvre en azote, la page conseille par prudence de ne pas en enfouir beaucoup près des racines. Voir « Choisir son paillage »."
+          "fr": "USask (2022) : le manque d’azote ne touche que la couche la plus haute du sol, sous le paillis, et ne gagne pas les racines. La fiche y voit même un avantage, car il freine la levée des mauvaises herbes. Elle conseille de ne jamais mélanger le paillis au sol. Cette page est un avis d’extension, sans mesure citée. Pour la sciure fraîche, très pauvre en azote, la page conseille par prudence de ne pas en enfouir beaucoup près des racines. Voir « Choisir son paillage ». Clemson dit au contraire que de petits copeaux posés en paillis prennent l’azote du sol et demandent un engrais azoté : les deux fiches ne s’accordent pas, aucune ne mesure."
         },
         "sources": [
           {
@@ -236,6 +236,11 @@
           {
             "label": "Richard (Cornell Cooperative Extension), Composting Ingredients, fiche 2 du compostage des déchets verts",
             "url": "https://www.compost.css.cornell.edu/Factsheets/FS2.html",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson Cooperative Extension (HGIC), Mulch, fiche HGIC 1604",
+            "url": "https://hgic.clemson.edu/factsheet/mulch/",
             "grade": "B"
           }
         ]
@@ -252,7 +257,7 @@
       },
       "details": {
         "text": {
-          "fr": "Cornell : la lignine est difficile à dégrader et diminue la part de carbone que les microbes peuvent utiliser. Moudre les matières peut doubler la vitesse de décomposition, avec une taille conseillée de 1,3 à 7,6 cm. Mikkelsen (diapositives) : la libération d’azote d’un amendement ralentit sous 10 °C, double environ par 8 °C de plus et est freinée par un sol trop sec ou trop mouillé. UGA : la vitesse dépend aussi de l’humidité et de la température."
+          "fr": "Cornell : la lignine est difficile à dégrader et diminue la part de carbone que les microbes peuvent utiliser. Moudre les matières peut doubler la vitesse de décomposition, avec une taille conseillée de 1,3 à 7,6 cm. Mikkelsen (diapositives) : la libération d’azote d’un amendement ralentit sous 10 °C, s’accélère avec la chaleur et est freinée par un sol trop sec ou trop mouillé. UGA : la vitesse dépend aussi de l’humidité et de la température."
         },
         "sources": [
           {
@@ -290,7 +295,7 @@
         "fr": "Pour ton piment ?"
       },
       "text": {
-        "fr": "Aucune étude lue ne mesure l’effet du rapport C/N sur un piment en pot. Ces repères viennent des composts et des jardins."
+        "fr": "On n’a pas mesuré l’effet du rapport C/N sur un piment en pot. Ces repères viennent des composts et des jardins."
       },
       "details": {
         "text": {
