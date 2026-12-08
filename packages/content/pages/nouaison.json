@@ -1,0 +1,326 @@
+{
+  "id": "nouaison",
+  "domain": "19-fructification-et-maturation",
+  "title": {
+    "fr": "Nouaison"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qu’est la nouaison et ce qui l’aide ou la bloque chez le piment."
+  },
+  "brief": {
+    "fr": "Page de niveau 2. Définition courte, signe visible, puis les causes d’échec dans l’ordre de contrôle (chaleur, froid, eau et lumière, fruits déjà présents). Seuils de température dits avec leur écart entre sources : NMSU H-230 (moyenne 13 à 35 °C ; nuit au-dessus de 24 °C), NMSU H-240 (16 à 32 °C), UC IPM (14 et 29 °C), Maryland (nuit sous 16 ou au-dessus de 24 °C, jour au-dessus de 35 °C). Aloni 2001 pour le pollen, Cruz-Huerta 2010 pour les nuits à 12 °C, Tiwari 2022 pour la lumière d’hiver, Marcelis 2004 et Wubs 2010 pour la compétition des fruits. Aucune étude lue sur un piment en pot : dit. Pas de nom de mois. Les pages « Fleur fécondée ou fleur perdue ? », « Fleurs qui tombent » et « Des fleurs mais pas de fruits » restent la référence du diagnostic."
+  },
+  "body": [],
+  "related": [
+    "fleur-fecondee-ou-fleur-perdue",
+    "fleurs-qui-tombent",
+    "des-fleurs-mais-pas-de-fruits",
+    "chute-des-jeunes-fruits",
+    "charge-en-fruits",
+    "de-la-fleur-au-fruit",
+    "polliniser-a-la-main",
+    "vibrer-les-fleurs",
+    "temperature-ideale-du-piment",
+    "temperature-minimale",
+    "stress-du-a-la-chaleur",
+    "humidite-et-floraison",
+    "lumiere-en-floraison",
+    "pollinisation",
+    "floraison",
+    "fructification"
+  ],
+  "tags": [
+    "nouaison",
+    "fleurs",
+    "fruit",
+    "pollen",
+    "température"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-c-est",
+      "icon": "flower",
+      "title": {
+        "fr": "Qu’est-ce que la nouaison ?"
+      },
+      "text": {
+        "fr": "La nouaison, c’est quand une fleur fécondée garde son ovaire, qui grossit en petit fruit. Sinon, la fleur se détache et tombe."
+      },
+      "details": {
+        "text": {
+          "fr": "Wubs (thèse de Wageningen, 2010, texte intégral lu) : chez le poivron doux cultivé en serre, seules 20 à 30 % des fleurs donnent un fruit récoltable, chiffre de Marcelis et coll. (2004) repris par Wubs. Une des causes principales est la compétition entre les fleurs et les fruits d’une même plante. Ce chiffre vient du poivron doux de serre : aucune source lue ne le donne pour un piment en pot. « Fleur fécondée ou fleur perdue ? » dit comment reconnaître les deux cas ; cette page-ci ajoute ce qui les provoque."
+        },
+        "sources": [
+          {
+            "label": "Wubs 2010, thèse de Wageningen sur la nouaison du poivron doux (texte intégral lu)",
+            "url": "https://edepot.wur.nl/150654",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-signe",
+      "icon": "fruit",
+      "title": {
+        "fr": "Le signe d’une réussite"
+      },
+      "text": {
+        "fr": "Les pétales tombent, mais l’ovaire, le renflement vert derrière la fleur, reste et grossit. Chez le poivron doux étudié, les pétales tombent trois à quatre jours après l’ouverture."
+      },
+      "details": {
+        "text": {
+          "fr": "Cruz-Huerta (thèse, University of Florida, 2010) : sur des poivrons doux en chambre de culture, la chute des pétales a lieu environ 3 à 4 jours après l’ouverture de la fleur, et l’auteur retient la poursuite du développement après la chute des pétales comme indicateur de nouaison. C’est un repère tiré d’un essai sur poivron doux. Tant que les pétales sont là, on ne peut pas encore savoir : par prudence, regarde la même fleur quelques jours plus tard."
+        },
+        "sources": [
+          {
+            "label": "Cruz-Huerta 2010, thèse University of Florida, Temperature effects on ovary swelling in sweet pepper",
+            "url": "https://ufdcimages.uflib.ufl.edu/uf/e0/04/12/06/00001/cruzhuerta_n.pdf",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-pollen",
+      "icon": "flower",
+      "title": {
+        "fr": "Il faut du pollen"
+      },
+      "text": {
+        "fr": "Pour nouer, le pollen, la poudre jaune de la fleur, doit arriver sur le pistil, la partie qui le reçoit. Le piment se pollinise souvent tout seul."
+      },
+      "details": {
+        "text": {
+          "fr": "Iowa State classe le piment parmi les légumes autopollinisés ; UC IPM écrit que la pollinisation est mauvaise à faible lumière ou à basse température. Dans une pièce ou une serre, l’air bouge peu : les gestes pour aider le pollen sont décrits dans « Polliniser à la main » et « Vibrer les fleurs », avec leurs limites. Aucune de ces fiches ne mesure un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Iowa State Extension, Pollination and fertilization in the vegetable garden",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/pollination-and-fertilization-vegetable-garden",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Poor or incomplete pollination in eggplants and peppers",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-chaleur",
+      "icon": "heat",
+      "title": {
+        "fr": "Quand il fait trop chaud"
+      },
+      "text": {
+        "fr": "Le jour, le seuil se situe entre 29 et 35 °C selon les avis. La nuit, des fleurs tombent au-dessus de 24 °C."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pollen abîmé : après 8 jours à 32 °C le jour et 26 °C la nuit, le pollen d’un poivron germait très mal."
+          },
+          {
+            "fr": "Production coupée en deux : une chaleur forte après les premiers fruits arrête les suivants."
+          },
+          {
+            "fr": "La production reprend quand la chaleur baisse, sur un plant en bonne santé."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Aloni et coll. (2001, poivron Mazurka) : 8 jours à 32/26 °C (jour/nuit) avant l’ouverture des fleurs ne changent pas la quantité de pollen mais réduisent beaucoup sa germination et le nombre de graines par fruit, par rapport à 28/22 °C ; un air à 800 ppm de CO₂ a ramené la germination près de la normale (résumé lu). NMSU H-230 : pas de nouaison quand la moyenne passe sous 55 °F (13 °C) ou au-dessus de 95 °F (35 °C), fleurs qui tombent quand les nuits dépassent 75 °F (24 °C) ; si la chaleur dépasse 95 °F après les premières fleurs nouées, la nouaison s’arrête : c’est le « split-set » (nouaison en deux temps), et les fruits des premières fleurs décident du début de récolte. NMSU H-240 : les fleurs peuvent ne pas nouer au-dessus de 90 °F (32 °C). UC IPM : pas de pollinisation ni de nouaison normales quand le jour dépasse 85 °F (29 °C). Maryland : fleurs et petits fruits tombent quand la nuit dépasse 75 °F (24 °C) ou que le jour passe 95 °F (35 °C), et la production reprend à la fin de l’été sur des plants sains. Les seuils diffèrent d’une source à l’autre : ce sont des repères, pas des règles, et aucun n’a été mesuré sur un piment en pot. Voir « Stress dû à la chaleur »."
+        },
+        "sources": [
+          {
+            "label": "Aloni et al. 2001, Physiologia Plantarum 112 : 505-512, effet de la chaleur sur le pollen du poivron (résumé lu)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11473710/",
+            "grade": "A"
+          },
+          {
+            "label": "NMSU, Guide H-230, Growing chiles in New Mexico",
+            "url": "https://pubs.nmsu.edu/_h/H230/",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Guide H-240, Growing chile peppers in gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Poor or incomplete pollination in eggplants and peppers",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Poor blossom and fruit set of vegetables",
+            "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-froid",
+      "icon": "snowflake",
+      "title": {
+        "fr": "Quand il fait trop frais"
+      },
+      "text": {
+        "fr": "Des nuits fraîches gênent aussi la nouaison : le seuil se situe entre 13 et 16 °C. Chez des poivrons doux, trois à quatre semaines de nuits à 12 °C ont gonflé des ovaires."
+      },
+      "details": {
+        "text": {
+          "fr": "Cruz-Huerta (2010) : des nuits à 12 °C ont gonflé les ovaires de trois types de poivrons doux, surtout le poivron en bloc ; trois à quatre semaines continues étaient nécessaires, ce qui coïncide avec la formation du bouton floral ; un ovaire gonflé est anormalement grand et donne un fruit de moindre qualité. NMSU H-230 : pas de nouaison sous 55 °F (13 °C) de moyenne ; NMSU H-240 : les fleurs peuvent ne pas nouer sous 60 °F (16 °C) ; Maryland : fleurs et petits fruits tombent quand la nuit passe sous 60 °F (16 °C) ; UC IPM : pas de nouaison normale quand la nuit passe sous 58 °F (14 °C) ; Oregon State : des variétés ne fleurissent même pas sous 60 °F (16 °C). Voir « Température minimale » et « Fruits déformés »."
+        },
+        "sources": [
+          {
+            "label": "Cruz-Huerta 2010, thèse University of Florida, Temperature effects on ovary swelling in sweet pepper",
+            "url": "https://ufdcimages.uflib.ufl.edu/uf/e0/04/12/06/00001/cruzhuerta_n.pdf",
+            "grade": "A"
+          },
+          {
+            "label": "NMSU, Guide H-230, Growing chiles in New Mexico",
+            "url": "https://pubs.nmsu.edu/_h/H230/",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Guide H-240, Growing chile peppers in gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Poor blossom and fruit set of vegetables",
+            "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Poor or incomplete pollination in eggplants and peppers",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University, EC 1227, Grow your own peppers",
+            "url": "https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eau-lumiere",
+      "icon": "droplet",
+      "title": {
+        "fr": "L’eau et la lumière aussi"
+      },
+      "text": {
+        "fr": "Un terreau très sec peut empêcher les fleurs de nouer. Peu de lumière réduit aussi le nombre de fruits noués."
+      },
+      "details": {
+        "text": {
+          "fr": "Oregon State : les fleurs peuvent ne pas nouer quand le sol est trop sec ; NMSU H-240 : un manque d’eau fait tomber des fleurs ; Illinois : un sol sec et des vents chauds et secs peuvent empêcher la nouaison ou faire avorter de petits fruits. Tiwari et coll. (2022, poivron en tunnel d’hiver, vallée du Jourdain, CC BY 4.0) : des lampes LED placées dans le feuillage ont augmenté la nouaison de 55 % (lampes de jour) et 74 % (lampes de bord de journée) pendant la partie la plus froide de l’hiver. Wubs : le rayonnement fait partie de l’offre en sucre de la plante. Voir « La lumière quand le piment fleurit » et « Le test du doigt ». Aucune de ces sources ne chiffre l’eau ou la lumière pour un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University, EC 1227, Grow your own peppers",
+            "url": "https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Guide H-240, Growing chile peppers in gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Illinois Extension, Peppers",
+            "url": "https://extension.illinois.edu/gardening/peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Tiwari et al. 2022, Plants 11 : 424, éclairage dans le feuillage et nouaison du poivron (CC BY 4.0)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8838261/",
+            "grade": "A"
+          },
+          {
+            "label": "Wubs 2010, thèse de Wageningen sur la nouaison du poivron doux (texte intégral lu)",
+            "url": "https://edepot.wur.nl/150654",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trop-de-fruits",
+      "icon": "scales",
+      "title": {
+        "fr": "Les fruits déjà là freinent"
+      },
+      "text": {
+        "fr": "Un fruit qui grossit réclame du sucre à la plante. Chez le poivron doux, cela peut faire tomber les fleurs suivantes."
+      },
+      "details": {
+        "text": {
+          "fr": "Marcelis et coll. (2004, poivron Mazurka, serre néerlandaise à 21 °C) : plus on gardait de fruits âgés, plus les quatre fleurs suivantes avortaient, sans que la croissance totale du plant change (résultat repris de « Fruits qui ne mûrissent pas » ; texte intégral lu lors d’une session précédente, la page de l’éditeur refuse aujourd’hui les robots). Wubs (2010) : la compétition entre organes d’âges différents sur une même tige cause l’avortement de boutons, de fleurs et de jeunes fruits. Voir « Charge en fruits »."
+        },
+        "sources": [
+          {
+            "label": "Marcelis et al. 2004, Flower and fruit abortion in sweet pepper in relation to source and sink strength, J. Exp. Bot. 55 : 2261-2268",
+            "url": "https://academic.oup.com/jxb/article/55/406/2261/585850",
+            "grade": "A"
+          },
+          {
+            "label": "Wubs 2010, thèse de Wageningen sur la nouaison du poivron doux (texte intégral lu)",
+            "url": "https://edepot.wur.nl/150654",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "si-rien-ne-noue",
+      "icon": "search",
+      "title": {
+        "fr": "Si rien ne noue"
+      },
+      "text": {
+        "fr": "Voici quatre contrôles, du plus simple au plus compliqué : ce n’est pas un classement des causes. Une fleur met quelques jours à montrer si elle a noué."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Température. Note le jour et la nuit près du plant."
+          },
+          {
+            "fr": "Eau. Enfonce un doigt : le terreau est-il resté sec ?"
+          },
+          {
+            "fr": "Lumière. Le plant reçoit-il du soleil une bonne partie de la journée ?"
+          },
+          {
+            "fr": "Fruits. Le plant porte-t-il déjà beaucoup de fruits ?"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’ordre suit la facilité du contrôle : aucune source lue ne classe ces causes par fréquence. Maryland cite aussi un excès d’azote parmi les causes d’une mauvaise nouaison ; les avis sur l’engrais se contredisent, voir « Des fleurs mais pas de fruits ». Pour reconnaître une fleur perdue, voir « Fleur fécondée ou fleur perdue ? » ; pour les fleurs qui tombent, « Fleurs qui tombent »."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Poor blossom and fruit set of vegetables",
+            "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

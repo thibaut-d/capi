@@ -1,0 +1,220 @@
+{
+  "id": "charge-en-fruits",
+  "domain": "19-fructification-et-maturation",
+  "title": {
+    "fr": "Charge en fruits"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras pourquoi un plant lâche des fleurs quand il porte beaucoup de fruits, et si éclaircir aide."
+  },
+  "brief": {
+    "fr": "Page de niveau 2. La plante a un budget de sucre (offre des feuilles contre demande des fruits, Wubs 2010) ; l’avortement des fleurs et jeunes fruits est normal (20 à 30 % de fleurs récoltables en serre) ; essai Marcelis 2004 chez le poivron doux (0, 1, 2, 4 fruits gardés : 8, 58, 88, 100 % de fleurs avortées) ; éclaircissage : un seul essai (Moosavi 2024, poivron, 30 % de fruits retirés, avec pulvérisations d’hormones : chair plus épaisse, moins de graines, maturité avancée, mais fruit le plus léger sans hormone), deux conseils d’experts sans chiffre (Maryland, Minnesota). Aucun essai sur un piment fort ni en pot : dit. La fiche visuelle « La plante équilibrée nourrit ses fruits » sert de matériau, aucune valeur n’en est reprise. Pas de nom de mois."
+  },
+  "body": [],
+  "related": [
+    "nouaison",
+    "fleurs-qui-tombent",
+    "chute-des-jeunes-fruits",
+    "recolter-regulierement",
+    "premieres-fleurs-les-garder-ou-les-retirer",
+    "pourquoi-un-fruit-tarde-a-murir",
+    "fruits-qui-ne-murissent-pas",
+    "accelerer-la-maturation-en-fin-de-saison",
+    "fructification",
+    "taille-et-rendement",
+    "defoliation",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
+  ],
+  "tags": [
+    "charge",
+    "fruits",
+    "avortement",
+    "éclaircissage",
+    "récolte"
+  ],
+  "screens": [
+    {
+      "id": "un-budget-de-sucre",
+      "icon": "scales",
+      "title": {
+        "fr": "Un plant, un budget de sucre"
+      },
+      "text": {
+        "fr": "Les feuilles fabriquent le sucre, et chaque fruit qui grossit en prend une part. Quand la demande dépasse ce que les feuilles fabriquent, la plante doit choisir."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Charge légère : peu de fruits, que la plante nourrit sans mal."
+          },
+          {
+            "fr": "Charge lourde : beaucoup de fruits, des fleurs et de jeunes fruits tombent."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Wubs (thèse, 2010, poivron doux) : l’offre en assimilats (« source ») dépend de la surface des feuilles, du rayonnement, du CO₂ et de la température ; la demande (« puits ») est celle des fruits et des parties vertes, qui dépend de leur nombre, de leur âge et du cultivar. Quand la demande totale des fruits est faible, la nouaison est élevée. Ces mesures viennent du poivron doux cultivé en serre : aucune source lue ne les donne pour un piment en pot, et une charge « légère » ou « lourde » n’a pas de seuil chiffré pour un piment."
+        },
+        "sources": [
+          {
+            "label": "Wubs 2010, thèse de Wageningen sur la nouaison du poivron doux (texte intégral lu)",
+            "url": "https://edepot.wur.nl/150654",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lacher-des-fleurs",
+      "icon": "flower",
+      "title": {
+        "fr": "Lâcher des fleurs est normal"
+      },
+      "text": {
+        "fr": "Le plant laisse tomber des boutons, des fleurs et de très jeunes fruits. Chez le poivron de serre, seules 20 à 30 % des fleurs deviennent un fruit récoltable."
+      },
+      "details": {
+        "text": {
+          "fr": "Wubs (2010) : les plus fragiles sont les très petits boutons, les boutons près de l’ouverture, les fleurs et les jeunes fruits jusqu’à 14 jours après l’ouverture ; la plupart tombent environ 100 °C-jours après l’ouverture, une durée qui dépend de la température ; les fleurs des rameaux latéraux tombent plus souvent que celles de la tige principale. Le chiffre de 20 à 30 % vient de Marcelis et coll. (2004) cité par Wubs. Un « plant qui lâche des fleurs » n’est donc pas forcément malade : voir « Fleurs qui tombent » pour chercher une cause."
+        },
+        "sources": [
+          {
+            "label": "Wubs 2010, thèse de Wageningen sur la nouaison du poivron doux (texte intégral lu)",
+            "url": "https://edepot.wur.nl/150654",
+            "grade": "A"
+          },
+          {
+            "label": "Marcelis et al. 2004, Flower and fruit abortion in sweet pepper in relation to source and sink strength, J. Exp. Bot. 55 : 2261-2268",
+            "url": "https://academic.oup.com/jxb/article/55/406/2261/585850",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-fruit-de-plus",
+      "icon": "fruit",
+      "title": {
+        "fr": "Plus de fruits, moins de fleurs"
+      },
+      "text": {
+        "fr": "Dans un essai en serre, plus on gardait de fruits âgés sur le plant, plus les fleurs suivantes tombaient. Avec quatre fruits gardés, toutes sont tombées."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Aucun fruit gardé : 8 fleurs sur 100 tombent."
+          },
+          {
+            "fr": "Un fruit gardé : 58 sur 100."
+          },
+          {
+            "fr": "Deux fruits gardés : 88 sur 100."
+          },
+          {
+            "fr": "Quatre fruits gardés : 100 sur 100."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Marcelis et coll. (2004) : poivron Mazurka, serre néerlandaise à 21 °C, quatre fleurs par plant aux nœuds 4 et 5, comptées quatre semaines après l’ouverture (tableau 2, expérience 4 ; résultat repris de « Fruits qui ne mûrissent pas » et « Premières fleurs : les garder ou les retirer ? », texte intégral lu lors d’une session précédente). La croissance totale du plant n’a pas changé. L’essai porte sur la chute des fleurs d’un poivron doux de serre, pas sur la taille ni la couleur du fruit, et pas sur un piment fort."
+        },
+        "sources": [
+          {
+            "label": "Marcelis et al. 2004, Flower and fruit abortion in sweet pepper in relation to source and sink strength, J. Exp. Bot. 55 : 2261-2268",
+            "url": "https://academic.oup.com/jxb/article/55/406/2261/585850",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "des-vagues",
+      "icon": "timer",
+      "title": {
+        "fr": "Des fruits par vagues"
+      },
+      "text": {
+        "fr": "Chez le poivron doux de serre, la nouaison monte et descend par périodes. La récolte suit le même rythme, avec le retard d’un fruit pour grandir."
+      },
+      "details": {
+        "text": {
+          "fr": "Wubs (2010) : la compétition avec des fruits à croissance rapide cause des périodes de nouaison forte et faible, donc des périodes de récolte forte et faible ; sur six cultivars de Capsicum (fruits de 20 à 205 g), la récolte de chaque semaine suit la nouaison avec un décalage égal à la durée moyenne de croissance du fruit. Tiwari et coll. (2022) décrivent aussi des « vagues » de production chez le poivron en tunnel. Aucune source lue ne mesure ces vagues sur un piment en pot ; « Récolter régulièrement » dit ce qu’on sait de l’effet de la cueillette."
+        },
+        "sources": [
+          {
+            "label": "Wubs 2010, thèse de Wageningen sur la nouaison du poivron doux (texte intégral lu)",
+            "url": "https://edepot.wur.nl/150654",
+            "grade": "A"
+          },
+          {
+            "label": "Tiwari et al. 2022, Plants 11 : 424, éclairage dans le feuillage et nouaison du poivron (CC BY 4.0)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8838261/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eclaircir",
+      "icon": "scissors",
+      "title": {
+        "fr": "Faut-il éclaircir ?"
+      },
+      "text": {
+        "fr": "On ne sait pas pour le piment en pot. Dans un essai, retirer 30 % des fruits d’un poivron a donné une chair plus épaisse et des fruits mûrs plus tôt."
+      },
+      "details": {
+        "text": {
+          "fr": "Moosavi et Haghighi (2024, Scientific Reports) : poivron jaune Lumos, serre plastique, 0, 10 ou 30 % des fruits retirés, avec ou sans pulvérisations de deux hormones (auxine et gibbérelline). Le résumé dit que 30 % a donné la chair la plus épaisse et le plus de vitamine C, moins de graines, et une maturation avancée. Nuance : le fruit le plus léger et le plus étroit était celui de 30 % sans hormone, et le plus lourd celui de 30 % avec auxine et gibbérelline ; l’effet de l’éclaircissage seul n’est donc pas simple. Un conseil d’expert du Maryland dit qu’alléger le plant pourrait hâter la maturation, sans quantité ; un expert du Minnesota dit que retirer quelques petites fleurs pourrait grossir les piments restants. Ce sont des avis, sans mesure. Aucun essai lu sur un piment fort ni en pot."
+        },
+        "sources": [
+          {
+            "label": "Moosavi et Haghighi 2024, Scientific Reports 14, éclaircissage des fruits du poivron (CC BY 4.0)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11208527/",
+            "grade": "A"
+          },
+          {
+            "label": "Université du Maryland via Ask Extension, réponse d’expert sur un fruit qui reste vert",
+            "url": "https://ask.extension.org/kb/faq.php?id=923572",
+            "grade": "C"
+          },
+          {
+            "label": "Ask Extension (Minnesota), réponse d’expert : étêter les piments ?",
+            "url": "https://ask.extension.org/kb/faq.php?id=333053",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "que-faire",
+      "icon": "check",
+      "title": {
+        "fr": "Que faire chez toi ?"
+      },
+      "text": {
+        "fr": "Par prudence, cueille les fruits mûrs dès qu’ils sont prêts. Pour alléger un plant très chargé, un adulte retire quelques fruits verts avec des ciseaux propres, gants aux mains."
+      },
+      "details": {
+        "text": {
+          "fr": "Cueillir tôt est un conseil courant sans mesure sur le piment : voir « Récolter régulièrement ». Retirer quelques fruits verts est la conséquence des conseils lus, pas une consigne chiffrée : aucune source ne dit combien. Un adulte coupe et porte des gants, surtout avec un piment fort ; en cas de contact avec l’œil, rince tout de suite à l’eau, appelle un adulte en même temps, ne frotte pas ton œil : voir « Que faire en cas de contact avec les yeux ? ». Pour la fin de saison, voir « Accélérer la maturation en fin de saison »."
+        },
+        "sources": [
+          {
+            "label": "Université du Maryland via Ask Extension, réponse d’expert sur un fruit qui reste vert",
+            "url": "https://ask.extension.org/kb/faq.php?id=923572",
+            "grade": "C"
+          }
+        ]
+      }
+    }
+  ]
+}
