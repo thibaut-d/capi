@@ -1,0 +1,395 @@
+{
+  "id": "ameliorer-un-terreau",
+  "domain": "11-terreau",
+  "title": {
+    "fr": "Améliorer un terreau"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que disent les sources sur la perlite, la vermiculite et le compost, et leurs limites."
+  },
+  "brief": {
+    "fr": "Page de niveau 2 du chapitre Terreau et coco. Ce que les sources disent de trois ajouts à un terreau (perlite pour l'air, vermiculite pour garder l'eau, compost mûr pour nourrir), avec leurs limites : toutes décrivent des mélanges de serre faits de zéro, aucune ne dit quelle part ajouter à un terreau du commerce déjà dans un pot de piment. Pas de recette, pas de dose inventée. Sécurité : poussière de perlite et de vermiculite (mouiller avant, masque, adulte ; source NCAT, UMass, OSU, EPA). Guano non couvert par les sources lues."
+  },
+  "body": [],
+  "related": [
+    "faire-son-melange",
+    "perlite-pouzzolane-ou-pierre-ponce",
+    "perlite",
+    "vermiculite",
+    "pouzzolane",
+    "pierre-ponce",
+    "compost",
+    "vermicompost",
+    "lombricompost",
+    "choisir-son-terreau",
+    "terreau-qui-reste-mouille",
+    "reutiliser-le-terreau",
+    "rempoter-sans-stresser-la-plante",
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "substrat"
+  ],
+  "tags": [
+    "terreau",
+    "perlite",
+    "vermiculite",
+    "compost",
+    "amendement"
+  ],
+  "screens": [
+    {
+      "id": "avant-d-ajouter",
+      "icon": "search",
+      "title": {
+        "fr": "Avant d'ajouter quoi que ce soit"
+      },
+      "text": {
+        "fr": "Un terreau du commerce est déjà un mélange : lis son sac avant d'y ajouter quoi que ce soit. Pour un pot de piment, aucune part à ajouter n'est prouvée."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "De l'air en plus : la perlite"
+          },
+          {
+            "fr": "De l'eau gardée : la vermiculite"
+          },
+          {
+            "fr": "De la nourriture : le compost mûr"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NCAT : au lieu de composer un mélange de zéro, on peut acheter un mélange de base du commerce de type tourbe-perlite et l'enrichir, par exemple avec du compost de qualité ou du lombricompost, qui augmentent la rétention d'eau et apportent des éléments nutritifs et des microbes. Rutgers : les propriétés physiques changent quand on mêle plusieurs composants, donc on évalue le mélange après l'avoir formulé, et seul un laboratoire confirme sa qualité. Ces textes décrivent des mélanges de serre et de pépinière. Aucun ne dit combien ajouter à un terreau du commerce pour un piment en pot. Pour composer un mélange de base, voir « Faire son mélange ». Le guano n'est traité par aucune source lue ici."
+        },
+        "sources": [
+          {
+            "label": "NCAT / ATTRA, Potting Mixes for Certified Organic Production",
+            "url": "https://www.ncat.org/publication/potting-mixes-for-certified-organic-production/",
+            "grade": "C"
+          },
+          {
+            "label": "Rutgers NJAES, Fundamentals of Container Media Management (FS812)",
+            "url": "https://njaes.rutgers.edu/fs812/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "perlite",
+      "icon": "cube",
+      "title": {
+        "fr": "Perlite : plus d'air"
+      },
+      "text": {
+        "fr": "La perlite, ce sont des grains blancs et légers de roche chauffée. Mêlée au terreau, elle l'allège et l'aide à laisser passer l'air et l'eau."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Elle allège le pot"
+          },
+          {
+            "fr": "Elle aère et aide l'eau à s'écouler"
+          },
+          {
+            "fr": "Elle remonte à la surface et peut partir à l'arrosage"
+          },
+          {
+            "fr": "Elle ne nourrit pas la plante"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UVM : la perlite est une roche volcanique chauffée et gonflée, légère, stérile, au pH neutre, qui allège le mélange et améliore l'aération et le drainage. NCAT : elle ne nourrit presque pas la plante, et elle entre dans la plupart des mélanges jusqu'à la moitié. Purdue : elle tend à remonter vers le dessus du substrat. OSU : très légère, elle se laisse entraîner par l'eau, et elle est sujette aux algues, ce qui peut gêner l'irrigation et attirer des moucherons. Les sources ne disent pas la même chose sur l'eau gardée : NCAT écrit qu'elle n'absorbe ni ne retient l'eau, OSU qu'elle peut en tenir trois à quatre fois son poids. La page ne retient que ce sur quoi elles s'accordent : elle allège, aère et draine. Aucune ne mesure l'effet sur un piment en pot. Voir aussi « Perlite, pouzzolane ou pierre ponce »."
+        },
+        "sources": [
+          {
+            "label": "University of Vermont Extension, Potting mixes for organic growers (Grubinger)",
+            "url": "https://www.uvm.edu/vtvegandberry/factsheets/pottingmix.html",
+            "grade": "B"
+          },
+          {
+            "label": "NCAT / ATTRA, Potting Mixes for Certified Organic Production",
+            "url": "https://www.ncat.org/publication/potting-mixes-for-certified-organic-production/",
+            "grade": "C"
+          },
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Soilless Growing Mediums (HLA-6728, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/soilless-growing-mediums.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vermiculite",
+      "icon": "drop",
+      "title": {
+        "fr": "Vermiculite : garde l'eau"
+      },
+      "text": {
+        "fr": "La vermiculite, ce sont des paillettes de roche chauffée qui gardent l'eau et des éléments nutritifs. Seule, elle retient trop d'eau pour les racines."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Elle garde l'eau et la nourriture près des racines"
+          },
+          {
+            "fr": "Elle apporte un peu de calcium et de magnésium"
+          },
+          {
+            "fr": "Seule, elle garde trop d'eau"
+          },
+          {
+            "fr": "Elle s'écrase si on la remue trop"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UVM : la vermiculite aide à garder l'eau et l'engrais dans le mélange, et contient un peu de calcium et de magnésium. NCAT : contrairement à la perlite, elle retient l'eau et les nutriments, et elle apporte un peu de calcium, de magnésium et de potassium. UMass : ne pas trop remuer un mélange qui contient de la vermiculite. OSU : seule, elle peut retenir trop d'humidité et créer un milieu détrempé favorable aux bactéries et aux champignons. Purdue : elle est appréciée pour son contenu en potassium, magnésium et calcium, sa rétention d'eau, son aération et sa légèreté. Qu'elle ne règle pas un terreau déjà trop mouillé est une déduction de la page : aucune source ne teste ce cas. Voir aussi la fiche « Vermiculite »."
+        },
+        "sources": [
+          {
+            "label": "University of Vermont Extension, Potting mixes for organic growers (Grubinger)",
+            "url": "https://www.uvm.edu/vtvegandberry/factsheets/pottingmix.html",
+            "grade": "B"
+          },
+          {
+            "label": "NCAT / ATTRA, Potting Mixes for Certified Organic Production",
+            "url": "https://www.ncat.org/publication/potting-mixes-for-certified-organic-production/",
+            "grade": "C"
+          },
+          {
+            "label": "UMass Amherst, page sur les milieux de culture de serre",
+            "url": "https://www.umass.edu/agriculture-food-environment/book/export/html/9862",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Soilless Growing Mediums (HLA-6728, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/soilless-growing-mediums.html",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "poussiere",
+      "icon": "shield",
+      "title": {
+        "fr": "Poussière : mouille d'abord"
+      },
+      "text": {
+        "fr": "La perlite et la vermiculite sèches font une poussière qui irrite. Mouille-les avant de les verser, et mets un masque anti-poussière."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Mouille la perlite ou la vermiculite avant de la verser"
+          },
+          {
+            "fr": "Mets un masque anti-poussière, et des lunettes pour la perlite"
+          },
+          {
+            "fr": "Travaille dehors ou près d'une fenêtre ouverte"
+          },
+          {
+            "fr": "Fais verser et mélanger par un adulte"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne frotte pas ton œil si la poussière y entre : rince tout de suite à l'eau, et appelle un adulte en même temps"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NCAT : porter un masque pour ne pas respirer la poussière de perlite ou de tourbe sèche, et un masque aussi pour la vermiculite. UMass : masque anti-poussière pour la tourbe sèche ou la vermiculite. OSU : la poussière de perlite peut causer des problèmes respiratoires et une irritation des yeux, d'où lunettes et masque. OSU note aussi que la vermiculite peut contenir un peu d'amiante. EPA : le risque pour un usage à la maison ou au jardin est minimal, et elle recommande de travailler dehors ou dans un lieu bien aéré, de garder la vermiculite humide, et de ne pas rapporter la poussière dans la maison sur ses vêtements. Les mélanges prêts du commerce font moins de poussière que la vermiculite pure. Faire verser et mélanger par un adulte est une prudence de la page, sans source lue. Pour les yeux, voir « Que faire en cas de contact avec les yeux ? »."
+        },
+        "sources": [
+          {
+            "label": "NCAT / ATTRA, Potting Mixes for Certified Organic Production",
+            "url": "https://www.ncat.org/publication/potting-mixes-for-certified-organic-production/",
+            "grade": "C"
+          },
+          {
+            "label": "UMass Amherst, page sur les milieux de culture de serre",
+            "url": "https://www.umass.edu/agriculture-food-environment/book/export/html/9862",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Soilless Growing Mediums (HLA-6728, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/soilless-growing-mediums.html",
+            "grade": "B"
+          },
+          {
+            "label": "EPA, I used vermiculite to enhance my potting soil, should I be concerned?",
+            "url": "https://www.epa.gov/asbestos/i-useused-vermiculite-enhance-my-potting-soil-should-i-be-concerned",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "compost",
+      "icon": "recycle",
+      "title": {
+        "fr": "Compost : mûr, en petite part"
+      },
+      "text": {
+        "fr": "Le compost apporte de la nourriture et de la structure. Il doit être mûr : un compost jeune peut abîmer les jeunes plantes."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Prends un compost mûr, à l'odeur douce"
+          },
+          {
+            "fr": "Mêle-le à d'autres ingrédients, en petite part"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne prends pas un compost jeune, qui sent l'aigre"
+          },
+          {
+            "fr": "N'en remplis pas le pot à lui seul"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UVM : un compost jeune peut abîmer les semis en dégageant de l'ammoniac, en bloquant l'azote ou par des acides organiques non décomposés. Un compost seul garde mal l'eau et peut contenir plus de sels qu'il ne faut. Les mélanges bio en contiennent en général de 20 à 50 pour cent du volume, et il est conseillé de les garder chauds et humides une à deux semaines avant de planter. Penn State : un compost fini sent doux, une odeur aigre ou putride est suspecte, et les mélanges au compost peuvent être riches en sels. NCAT : de 20 à 33 pour cent du volume est la règle courante. Rutgers : une matière pas tout à fait compostée prend de l'azote au plant. Ces repères viennent de mélanges bio de serre. Aucune source lue ne donne de dose de compost, de guano ou de lombricompost pour un pot de piment."
+        },
+        "sources": [
+          {
+            "label": "University of Vermont Extension, Potting mixes for organic growers (Grubinger)",
+            "url": "https://www.uvm.edu/vtvegandberry/factsheets/pottingmix.html",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Potting Media and Plant Propagation (2025)",
+            "url": "https://extension.psu.edu/potting-media-and-plant-propagation",
+            "grade": "B"
+          },
+          {
+            "label": "NCAT / ATTRA, Potting Mixes for Certified Organic Production",
+            "url": "https://www.ncat.org/publication/potting-mixes-for-certified-organic-production/",
+            "grade": "C"
+          },
+          {
+            "label": "Rutgers NJAES, Fundamentals of Container Media Management (FS812)",
+            "url": "https://njaes.rutgers.edu/fs812/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quelle-part",
+      "icon": "scales",
+      "title": {
+        "fr": "Quelle part ajouter ?"
+      },
+      "text": {
+        "fr": "Les recettes de départ des serres mettent d'un quart à la moitié de perlite. Pour un pot de piment, aucune part n'est prouvée : essaie dans un seul pot."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Perlite : d'un quart à la moitié, dans des mélanges de départ"
+          },
+          {
+            "fr": "Vermiculite : d'un cinquième à deux cinquièmes, selon la recette"
+          },
+          {
+            "fr": "Compost : d'un cinquième à la moitié, dans des mélanges bio"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue : des recettes de serre à deux parts de tourbe pour une de perlite (un tiers), ou à deux parts de tourbe, une de perlite et une de vermiculite (un quart de chacune des deux). UMass : le mélange bio de John Biernbaum (Université d'État du Michigan) compte 30 à 40 pour cent de vermiculite ou de perlite pour 60 à 70 pour cent de tourbe, et la recommandation courante pour le compost est d'environ 30 à 40 pour cent du volume. NCAT : la perlite peut faire jusqu'à la moitié d'un mélange, et le mélange de base « peat-lite » de Cornell est moitié tourbe, moitié perlite ou vermiculite. UVM : de 20 à 50 pour cent de compost. Rutgers : pour changer vraiment les propriétés physiques avec un amendement organique, il y a peu d'intérêt à en ajouter moins de 40 pour cent. Ce dernier chiffre vise des amendements organiques de pépinière, pas la perlite. Toutes ces parts valent pour des mélanges faits de zéro. Aucune ne dit combien ajouter à un terreau du commerce déjà équilibré. Pour un test de germination du mélange, voir « Faire son mélange »."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, page sur les milieux de culture de serre",
+            "url": "https://www.umass.edu/agriculture-food-environment/book/export/html/9862",
+            "grade": "B"
+          },
+          {
+            "label": "NCAT / ATTRA, Potting Mixes for Certified Organic Production",
+            "url": "https://www.ncat.org/publication/potting-mixes-for-certified-organic-production/",
+            "grade": "C"
+          },
+          {
+            "label": "University of Vermont Extension, Potting mixes for organic growers (Grubinger)",
+            "url": "https://www.uvm.edu/vtvegandberry/factsheets/pottingmix.html",
+            "grade": "B"
+          },
+          {
+            "label": "Rutgers NJAES, Fundamentals of Container Media Management (FS812)",
+            "url": "https://njaes.rutgers.edu/fs812/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dans-un-pot-plante",
+      "icon": "pot",
+      "title": {
+        "fr": "Dans un pot déjà planté"
+      },
+      "text": {
+        "fr": "On mélange les ajouts avant de planter, pas dans un pot déjà occupé. Pour un plant installé, rempote plutôt dans un mélange neuf."
+      },
+      "details": {
+        "text": {
+          "fr": "UVM : rempoter dans un mélange neuf est une façon de garder des plants en croissance quand le mélange n'a plus d'azote disponible. Les gestes et les précautions du rempotage sont dans « Rempoter sans stresser la plante » et « Quand rempoter ? ». BuildASoil (E, guide d'un vendeur de sol vivant) conseille une couche de compost ajoutée en surface après la plantation. Ses quantités visent un sol et un volume précis, pas un pot de piment, et la page n'en reprend aucune. Aucune source lue n'évalue l'ajout de perlite ou de compost dans un pot déjà occupé par un piment."
+        },
+        "sources": [
+          {
+            "label": "University of Vermont Extension, Potting mixes for organic growers (Grubinger)",
+            "url": "https://www.uvm.edu/vtvegandberry/factsheets/pottingmix.html",
+            "grade": "B"
+          },
+          {
+            "label": "BuildASoil, Classic Living Soil Container Guide (guide d'un vendeur de sol vivant)",
+            "url": "https://buildasoil.com/pages/classic-living-soil-container-guide",
+            "grade": "E"
+          }
+        ]
+      }
+    }
+  ]
+}

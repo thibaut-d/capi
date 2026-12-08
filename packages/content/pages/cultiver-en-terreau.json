@@ -1,0 +1,396 @@
+{
+  "id": "cultiver-en-terreau",
+  "domain": "11-terreau",
+  "title": {
+    "fr": "Cultiver en terreau"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras comment démarrer un piment en terreau, et vers quelle page aller pour chaque geste."
+  },
+  "brief": {
+    "fr": "Page d'entrée du terreau, chapitre Terreau et coco. Dit ce qu'est un terreau du commerce, pourquoi c'est le milieu le plus simple pour démarrer (choix du guide : sac prêt, acidité réglée, engrais de départ, aucune source ne compare la facilité du piment en terreau et en coco), puis renvoie vers Choisir son terreau, Arroser, Fertiliser, Réutiliser et les pages de problèmes. Comparaison en une phrase avec la coco et l'hydroponie. Aucune dose, aucune marque. Sécurité : poussière du terreau sec (masque, mouiller), engrais préparé par un adulte."
+  },
+  "body": [],
+  "related": [
+    "choisir-son-terreau",
+    "terreau-horticole-aere-ou-riche-lequel",
+    "arroser-en-terreau",
+    "fertiliser-en-terreau",
+    "reutiliser-le-terreau",
+    "ameliorer-un-terreau",
+    "faire-son-melange",
+    "terreau-qui-reste-mouille",
+    "croute-dure-ou-blanche-sur-le-terreau",
+    "moucherons-du-terreau-sciarides",
+    "du-vert-sur-le-terreau",
+    "petits-champignons-dans-le-terreau",
+    "cultiver-en-coco",
+    "cultiver-en-hydroponie",
+    "choisir-son-mode-de-culture",
+    "combien-arroser",
+    "quand-rempoter",
+    "les-racines-ont-besoin-d-oxygene",
+    "substrat"
+  ],
+  "tags": [
+    "terreau",
+    "débuter",
+    "substrat",
+    "arrosage"
+  ],
+  "screens": [
+    {
+      "id": "c-est-quoi",
+      "icon": "pot",
+      "title": {
+        "fr": "Le terreau, c'est quoi ?"
+      },
+      "text": {
+        "fr": "Un terreau du commerce est un mélange prêt à remplir un pot. Il tient les racines, garde de l'eau, laisse passer l'air et apporte souvent un peu d'engrais."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Il tient les racines"
+          },
+          {
+            "fr": "Il garde de l'eau"
+          },
+          {
+            "fr": "Il laisse passer l'air"
+          },
+          {
+            "fr": "Il contient souvent un peu d'engrais"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UVM : un terreau du commerce sans terre a une base, le plus souvent de la tourbe ou parfois de la coco. On y ajoute de la perlite, de la vermiculite ou du sable pour le drainage et le poids, de la chaux pour l'acidité, et des engrais. Purdue : l'espace d'air dépend de la hauteur du pot, car plus il est haut, plus l'eau draine. Rutgers : un bon mélange garde 10 pour cent ou plus d'air après égouttage. Ces textes viennent de la production de plants et de plantes en conteneur : aucun ne parle du piment en pot en particulier. La lecture du sac est détaillée dans « Choisir son terreau »."
+        },
+        "sources": [
+          {
+            "label": "University of Vermont Extension, Potting mixes for organic growers (Grubinger)",
+            "url": "https://www.uvm.edu/vtvegandberry/factsheets/pottingmix.html",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Rutgers NJAES, Fundamentals of Container Media Management (FS812)",
+            "url": "https://njaes.rutgers.edu/fs812/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "presque-pret",
+      "icon": "package",
+      "title": {
+        "fr": "Un sac presque prêt"
+      },
+      "text": {
+        "fr": "Un sac de terreau contient en général de quoi démarrer : l'acidité est réglée et il y a souvent un peu d'engrais. On ne sait pas s'il donne de meilleurs piments qu'une coco."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Terreau : le sac est prêt, il nourrit un temps"
+          },
+          {
+            "fr": "Coco : à nourrir dès le départ, voir « Cultiver en coco »"
+          },
+          {
+            "fr": "Hydroponie : sans terreau, voir « Cultiver en hydroponie »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NCAT (C, mélanges bio du commerce) : un mélange de base de type tourbe-perlite a déjà un pH équilibré et un agent mouillant, et il contient en général un engrais de départ. UVM : de la chaux peut être nécessaire pour monter le pH, et des engrais sont ajoutés pour que des nutriments soient disponibles. UMass : un terreau acheté en sac n'a pas besoin d'être pasteurisé. Aucune source lue ne compare la facilité de culture du piment en terreau et en coco : dire que le terreau est le plus simple pour démarrer est le choix du guide, appuyé sur ces points. Un sac sans engrais de départ existe aussi, et c'est l'emballage qui le dit : voir « Fertiliser en terreau »."
+        },
+        "sources": [
+          {
+            "label": "NCAT / ATTRA, Potting Mixes for Certified Organic Production",
+            "url": "https://www.ncat.org/publication/potting-mixes-for-certified-organic-production/",
+            "grade": "C"
+          },
+          {
+            "label": "University of Vermont Extension, Potting mixes for organic growers (Grubinger)",
+            "url": "https://www.uvm.edu/vtvegandberry/factsheets/pottingmix.html",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, New England Vegetable Management Guide, Growing Media and Nutrition",
+            "url": "https://nevegetable.org/vegetable-transplant-production/growing-media-and-nutrition",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "choisis-ton-sac",
+      "icon": "label",
+      "title": {
+        "fr": "Choisis ton sac"
+      },
+      "text": {
+        "fr": "Lis le sac : l'usage prévu, les ingrédients, l'engrais ajouté. Évite la terre du jardin dans un pot, car elle est lourde et draine mal."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Lis l'usage prévu : semis, ou plantes en pot"
+          },
+          {
+            "fr": "Cherche de la perlite, de l'écorce ou de la fibre de coco"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne mets pas de terre du jardin dans un pot"
+          },
+          {
+            "fr": "Ne garde pas un terreau de semis, pauvre, toute la saison"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le détail est dans « Choisir son terreau » et « Terreau horticole, aéré ou riche : lequel ? ». RHS : lire sur l'emballage l'usage prévu et l'engrais recommandé. Rutgers et UVM : la terre minérale n'est pas recommandée dans un mélange en conteneur, car elle est lourde et draine mal. NCAT : un mélange pour semis est fin et pauvre en engrais, puis les plantules sont rempotées dans un mélange de croissance peu après l'apparition des vraies feuilles. Aucune de ces sources ne compare des terreaux sur un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "RHS, Peat-free compost choices",
+            "url": "https://www.rhs.org.uk/soil-composts-mulches/peat-free",
+            "grade": "B"
+          },
+          {
+            "label": "Rutgers NJAES, Fundamentals of Container Media Management (FS812)",
+            "url": "https://njaes.rutgers.edu/fs812/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Vermont Extension, Potting mixes for organic growers (Grubinger)",
+            "url": "https://www.uvm.edu/vtvegandberry/factsheets/pottingmix.html",
+            "grade": "B"
+          },
+          {
+            "label": "NCAT / ATTRA, Potting Mixes for Certified Organic Production",
+            "url": "https://www.ncat.org/publication/potting-mixes-for-certified-organic-production/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "remplir-le-pot",
+      "icon": "pot",
+      "title": {
+        "fr": "Remplis sans tasser"
+      },
+      "text": {
+        "fr": "Le pot doit avoir des trous au fond. Remplis-le de terreau sans le tasser, pour que l'eau et l'air passent."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Vérifie que le pot a des trous au fond"
+          },
+          {
+            "fr": "Remplis sans tasser"
+          },
+          {
+            "fr": "Mouille un terreau très sec avant de le verser"
+          },
+          {
+            "fr": "Mets un masque anti-poussière si le terreau en fait"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne secoue pas le sac dans une pièce fermée"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NCAT : porter un masque pour ne pas respirer la poussière de tourbe sèche ou de perlite, et partir d'une tourbe humidifiée, parce qu'elle est très poussiéreuse et difficile à mouiller quand elle est complètement sèche. UMass : porter un masque anti-poussière pour manipuler de la tourbe sèche ou de la vermiculite. Les trous du fond et le terreau non tassé sont expliqués, avec leurs sources, dans « Terreau qui reste mouillé ». Ouvrir le sac dehors ou près d'une fenêtre et se laver les mains ensuite sont des prudences de la page, sans source lue. Aucune de ces sources ne parle du piment."
+        },
+        "sources": [
+          {
+            "label": "NCAT / ATTRA, Potting Mixes for Certified Organic Production",
+            "url": "https://www.ncat.org/publication/potting-mixes-for-certified-organic-production/",
+            "grade": "C"
+          },
+          {
+            "label": "UMass Amherst, page sur les milieux de culture de serre",
+            "url": "https://www.umass.edu/agriculture-food-environment/book/export/html/9862",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arroser",
+      "icon": "droplet",
+      "title": {
+        "fr": "Arrose sans noyer"
+      },
+      "text": {
+        "fr": "Touche le terreau ou soupèse le pot avant d'arroser. Arrose jusqu'aux premières gouttes au fond, puis vide la soucoupe."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Touche le terreau, ou soupèse le pot"
+          },
+          {
+            "fr": "Arrose jusqu'aux premières gouttes au fond"
+          },
+          {
+            "fr": "Vide la soucoupe"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne laisse pas le pot dans l'eau"
+          },
+          {
+            "fr": "N'attends pas que le terreau se décolle du bord"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue : une tourbe séchée rétrécit et se décolle du bord du pot, l'eau descend alors le long de la paroi. Iowa State : soulever les plantes avant et après l'arrosage donne une idée de leur poids quand elles ont besoin d'eau, et dans un pot haut la couleur du dessus est un mauvais indicateur, car le fond reste plus humide. Ask Extension 886084 (réponse d'une conseillère d'université) : ne pas laisser le terreau sécher complètement parce qu'il se remouille mal, et si le sac reste léger après un arrosage jusqu'à l'écoulement, il faut tremper davantage. Le détail est dans « Arroser en terreau », « Combien arroser ? » et « Le test du poids du pot ». Aucune source lue ne donne un rythme pour un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Iowa State University Extension, Watering plants in containers and plug trays (2025)",
+            "url": "https://yardandgarden.extension.iastate.edu/article/2025/04/watering-plants-containers-and-plug-trays",
+            "grade": "B"
+          },
+          {
+            "label": "Ask Extension, Dry soil (question 886084, réponse d'une conseillère d'université)",
+            "url": "https://ask.extension.org/kb/faq.php?id=886084",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nourrir",
+      "icon": "flask",
+      "title": {
+        "fr": "Nourris quand le sac s'épuise"
+      },
+      "text": {
+        "fr": "Le terreau neuf nourrit le plant un temps, puis il s'épuise. Un adulte lit l'étiquette et prépare l'engrais quand il faut en donner."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Note la date du rempotage sur une étiquette du pot"
+          },
+          {
+            "fr": "Regarde les feuilles du bas : voir « Manque d'engrais »"
+          },
+          {
+            "fr": "Fais lire l'étiquette et mesurer la dose par un adulte"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N'ajoute pas d'engrais sans savoir ce que le sac contient déjà"
+          },
+          {
+            "fr": "Ne dépasse jamais la dose de l'étiquette"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "OSU Extension (article de presse d'un horticulteur) : les engrais d'un sac neuf durent en général trois à six mois. NCAT : l'engrais de départ des mélanges bio du commerce ne suffit en général pas pour toute la durée d'élevage d'un plant en serre. UMass : un mélange chargé en engrais de départ peut abîmer de très jeunes plantes, surtout si un engrais soluble s'y ajoute. Ces durées ne se ramènent pas à un chiffre pour un piment en pot : « Fertiliser en terreau » les compare et « Quand commencer l'engrais ? » donne le repère. Écrire la date, laisser un adulte mesurer la dose et ranger l'engrais hors de portée des enfants et des animaux sont des prudences de la page : voir « Lire une étiquette d'engrais »."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Reusing potting soil (2023)",
+            "url": "https://extension.okstate.edu/articles/2023/reusing_potting_soil",
+            "grade": "B"
+          },
+          {
+            "label": "NCAT / ATTRA, Potting Mixes for Certified Organic Production",
+            "url": "https://www.ncat.org/publication/potting-mixes-for-certified-organic-production/",
+            "grade": "C"
+          },
+          {
+            "label": "UMass Amherst, New England Vegetable Management Guide, Growing Media and Nutrition",
+            "url": "https://nevegetable.org/vegetable-transplant-production/growing-media-and-nutrition",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ca-va-mal",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Quand ça se passe mal"
+      },
+      "text": {
+        "fr": "Chaque problème courant du terreau a sa page. Regarde l'eau et le pot avant d'ajouter un produit."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Il reste mouillé : « Terreau qui reste mouillé »"
+          },
+          {
+            "fr": "Une croûte à la surface : « Croûte dure ou blanche sur le terreau »"
+          },
+          {
+            "fr": "Des moucherons : « Moucherons du terreau »"
+          },
+          {
+            "fr": "Les racines manquent de place : « Quand rempoter ? »"
+          },
+          {
+            "fr": "Un vieux terreau : « Réutiliser le terreau »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Chacune de ces pages cite ses sources. Pour un terreau qui reste mouillé, on vérifie l'arrosage, les trous, la taille et la matière du pot, puis le mélange, sans engrais ni produit. Un terreau qui a porté un plant sain peut parfois resservir : OSU Extension le dit pour des plantes qui n'ont pas besoin d'un sol riche, et aucune source lue ne dit si c'est le cas du piment. Du vert à la surface et de petits champignons ont aussi leurs pages : « Du vert sur le terreau » et « Petits champignons dans le terreau »."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Reusing potting soil (2023)",
+            "url": "https://extension.okstate.edu/articles/2023/reusing_potting_soil",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

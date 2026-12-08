@@ -203,3 +203,48 @@ Pages écrites : « Terreau horticole, terreau aéré, terreau riche : lequel ? 
 **Relues sans être citées** : Cornell (notes de cours sur les milieux de culture, `courses.cit.cornell.edu/hort494`) : la tourbe est « difficile à réhumidifier » et la coco « se réhumidifie facilement », lu mais redondant avec Purdue et l'INC.
 
 **Tentés sans succès (2026-12-06)** : `extension.umn.edu/houseplants/choosing-potting-mix` (403) ; `airnursery.ucdavis.edu/4-clean-potting-media` (403) ; `ucanr.edu/sites/mgscc2016/garden-help/watering-hydrophobic-soil/` (403) ; `extension.umn.edu/yard-and-garden-insects/reusing-potting-soil` (404). Aucun n'est cité.
+
+
+## Pages Cultiver en terreau et Améliorer un terreau (2026-12-08)
+
+Pages écrites : « Cultiver en terreau » (`cultiver-en-terreau`) et « Améliorer un terreau » (`ameliorer-un-terreau`). Chaque URL
+ci-dessous a été ouverte et lue le 2026-12-08 ; le texte est gardé dans `tmp/terreau2-src/` ou `tmp/tc/` (hors git). Mode de lecture :
+`curl` puis extraction du texte (HTML) ou `pdftotext` (PDF). Aucune de ces sources ne dit quelle part de perlite, de vermiculite ou de
+compost ajouter à un terreau du commerce déjà dans un pot de piment : les parts citées viennent de recettes de mélanges de serre faits de zéro.
+
+- [Potting mixes for organic growers](https://www.uvm.edu/vtvegandberry/factsheets/pottingmix.html) — University of Vermont Extension — niveau **B**
+  · Droits : **inspiration seule** · Relue (copie `tmp/tc/uvm.txt`) · Pages : « Cultiver en terreau », « Améliorer un terreau »
+  · Ce qu'on y prend : base du mélange (tourbe ou coco) et ajouts (perlite, vermiculite, sable, chaux, engrais) ; perlite stérile qui allège et aère ; vermiculite qui garde eau et engrais, avec un peu de calcium et de magnésium ; compost mûr seulement, un compost jeune abîme les semis, 20 à 50 % du volume, mélange tenu chaud et humide une à deux semaines ; rempoter dans un mélange neuf quand l'azote manque.
+- [Potting Mixes for Certified Organic Production](https://www.ncat.org/publication/potting-mixes-for-certified-organic-production/) — NCAT / ATTRA — niveau **C**
+  · Droits : **inspiration seule** · Relue (copie `tmp/tc/ncat.txt`) · Pages : « Cultiver en terreau », « Améliorer un terreau »
+  · Ce qu'on y prend : mélange de base du commerce à enrichir de compost ou de lombricompost ; pH équilibré et engrais de départ dans les mélanges de type tourbe-perlite ; perlite qui ne retient pas l'eau, jusqu'à la moitié d'un mélange ; vermiculite qui retient eau et nutriments ; masque contre la poussière de perlite, de tourbe sèche et de vermiculite ; compost de 20 à 33 % du volume, mûr ; mélange de semis pauvre, rempotage ensuite.
+- [Growing Media and Nutrition](https://nevegetable.org/vegetable-transplant-production/growing-media-and-nutrition) — UMass Amherst, New England Vegetable Management Guide — niveau **B**
+  · Droits : **inspiration seule** · Relue (copie `tmp/tc/umass.txt`) · Pages : « Cultiver en terreau »
+  · Ce qu'on y prend : un terreau en sac n'a pas besoin d'être pasteurisé ; mélanges de serre avec engrais de départ ; plantules plus sensibles aux sels.
+- [Greenhouse growing media (page du réseau UMass)](https://www.umass.edu/agriculture-food-environment/book/export/html/9862) — UMass Amherst — niveau **B**
+  · Droits : **inspiration seule** · Relue (copie `tmp/te/umassmedia.txt`) · Pages : « Cultiver en terreau », « Améliorer un terreau »
+  · Ce qu'on y prend : masque anti-poussière pour la tourbe sèche et la vermiculite ; ne pas trop remuer un mélange à la vermiculite ; mélange bio à 30-40 % de vermiculite ou de perlite ; compost autour de 30 à 40 % du volume.
+- [HO-255-W, Evaluating Container Substrates and Their Components](https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf) — Purdue Extension — niveau **B**
+  · Droits : **inspiration seule** · Relue (copie `tmp/tc/purdue.txt`) · Pages : « Cultiver en terreau », « Améliorer un terreau »
+  · Ce qu'on y prend : espace d'air qui dépend de la hauteur du pot ; tourbe séchée qui rétrécit et se décolle du bord ; perlite qui remonte vers le dessus ; vermiculite appréciée pour sa rétention d'eau et ses éléments ; recettes de serre 2:1 tourbe-perlite et 2:1:1 avec vermiculite.
+- [Fundamentals of Container Media Management (FS812)](https://njaes.rutgers.edu/fs812/) — Rutgers NJAES — niveau **B**
+  · Droits : **inspiration seule** · Relue (copie `tmp/tc/rutgers.txt`) · Pages : « Cultiver en terreau », « Améliorer un terreau »
+  · Ce qu'on y prend : 10 % d'air ou plus après égouttage ; terre minérale non recommandée ; évaluer le mélange après l'avoir formulé ; peu d'intérêt à ajouter moins de 40 % d'un amendement organique (chiffre de pépinière, pas pour la perlite) ; matière non compostée qui prend l'azote.
+- [Soilless Growing Mediums (HLA-6728)](https://extension.okstate.edu/fact-sheets/soilless-growing-mediums.html) — Oklahoma State University Extension — niveau **B**
+  · Droits : **inspiration seule** · Relue (copie `tmp/tc/okstate.txt` ; l'accès direct par `curl` est refusé par un contrôle anti-robot) · Pages : « Améliorer un terreau »
+  · Ce qu'on y prend : perlite qui se laisse entraîner par l'eau, sujette aux algues, poussière à protéger par masque et lunettes ; vermiculite qui retient trop d'eau seule et peut contenir un peu d'amiante.
+- [I use/used vermiculite to enhance my potting soil. Should I be concerned?](https://www.epa.gov/asbestos/i-useused-vermiculite-enhance-my-potting-soil-should-i-be-concerned) — EPA — niveau **B**
+  · Droits : **inspiration seule** · Lu en entier (HTML, `curl`) · Pages : « Améliorer un terreau »
+  · Ce qu'on y prend : risque minimal à la maison et au jardin ; travailler dehors ou bien aéré, garder la vermiculite humide, ne pas rapporter la poussière dans la maison ; les mélanges prêts font moins de poussière.
+- [Potting Media and Plant Propagation](https://extension.psu.edu/potting-media-and-plant-propagation) — Penn State Extension — niveau **B**
+  · Droits : **inspiration seule** · Relue (copie `tmp/tc/pennstate.txt`) · Pages : « Améliorer un terreau »
+  · Ce qu'on y prend : un compost fini sent doux, une odeur aigre ou putride est suspecte ; les mélanges au compost peuvent être riches en sels.
+- [Peat-free compost choices](https://www.rhs.org.uk/soil-composts-mulches/peat-free) — RHS — niveau **B** · Pages : « Cultiver en terreau » (lire l'usage et l'engrais sur l'emballage) · Relue (copie `tmp/tc/rhs.txt`).
+- [Watering plants in containers and plug trays](https://yardandgarden.extension.iastate.edu/article/2025/04/watering-plants-containers-and-plug-trays) — Iowa State University Extension — niveau **B** · Pages : « Cultiver en terreau » (soulever le pot, couleur du dessus peu fiable dans un pot haut) · Relue (copie `tmp/te/iastwater.txt`).
+- [Dry soil (question 886084)](https://ask.extension.org/kb/faq.php?id=886084) — Ask Extension — niveau **C** · Pages : « Cultiver en terreau » (ne pas laisser sécher, sac léger après écoulement) · Relue (copie `tmp/te/ask886084.txt`).
+- [Reusing potting soil](https://extension.okstate.edu/articles/2023/reusing_potting_soil) — Oklahoma State University Extension (article de presse) — niveau **B** · Pages : « Cultiver en terreau » (engrais d'un sac neuf, réemploi) · Relue (copie `tmp/te/okreuse.txt`).
+- [Classic Living Soil Container Guide](https://buildasoil.com/pages/classic-living-soil-container-guide) — BuildASoil (vendeur de sol vivant) — niveau **E**
+  · Droits : **inspiration seule** · Lu en entier (HTML, `curl`, `tmp/terreau2-src/bas.txt`) · Pages : « Améliorer un terreau »
+  · Ce qu'on y prend : l'idée d'une couche de compost ajoutée en surface après la plantation ; ses quantités visent un sol et un volume précis, aucune n'est reprise.
+
+**Tentés sans succès (2026-12-08)** : aucun pour ces deux pages. Aucune source lue ne traite le guano.

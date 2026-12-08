@@ -497,3 +497,54 @@ Correctif (relecture du lot coco, 2026-12-08) :
 - Yeo 2023 : le pH de la zone racinaire (6,5 à 7,3 puis 6,0 à 6,2) et l'EC de la zone racinaire visée (5,0 dS/m) sont des valeurs de serre en circuit fermé, pas des cibles de pot.
 - CANNA AQUA : seuils de pH (sous 5,0, au-dessus de 6,4) non retenus, aucune copie du texte gardée.
 - RHS : « dans la plupart des cas les plantes n'ont pas besoin de coco tamponnée » ; les conseils d'achat de coco tamponnée viennent de fabricants (grade D) et ne fondent aucun geste.
+
+
+## Pages Coco trop sèche et Culture en coco par mèches (2026-12-08)
+
+Pages écrites : « Coco trop sèche » (`coco-trop-seche`) et « Culture en coco par mèches » (`culture-en-coco-par-meches`). Chaque URL
+ci-dessous a été ouverte et lue le 2026-12-08 ; le texte est gardé dans `tmp/terreau2-src/` (hors git). Mode de lecture : `curl` puis
+extraction du texte (HTML), `pdftotext` pour les PDF, ou la copie locale du PDF déjà rangée dans le dossier de la page. Aucune source de
+grade A à C lue ne décrit les signes d'une coco trop sèche, et aucune étude lue ne teste des mèches avec de la coco pour un piment.
+
+### Coco trop sèche
+
+- [Overwatering vs. Underwatering Cannabis](https://weedseedsexpress.com/us/blog/overwatering-vs-underwatering-cannabis) — WeedSeedsExpress, article de blog sur le cannabis — niveau **E**
+  · Droits : **inspiration seule** · Lu en entier (HTML, `curl`, `tmp/terreau2-src/wse.txt`)
+  · Ce qu'on y prend : signes d'une plante qui a soif (substrat clair et dur qui se décolle du bord, pot léger, feuilles minces) ; arroser lentement par étapes jusqu'à l'écoulement, eau claire avant tout engrais ; reprise en quelques heures ; racines serrées qui absorbent mal.
+- [How Often to Water Cannabis in Coco Coir](https://www.growweedeasy.com/how-often-to-water-coco-coir) — Grow Weed Easy, article de blog sur le cannabis — niveau **E**
+  · Droits : **inspiration seule** · Lu en entier (HTML, `curl`, `tmp/terreau2-src/gwe.txt`)
+  · Ce qu'on y prend : le dessus ne doit jamais être clair et poussiéreux ; pot léger quand l'eau manque ; les pots en tissu sèchent plus vite.
+- [Fonteno, Fields et Jackson 2013, A pragmatic approach to wettability and hydration of horticultural substrates](https://doi.org/10.17660/actahortic.2013.1013.15) — Acta Horticulturae 1013 — niveau **A** (résumé)
+  · Droits : **inspiration seule** · Résumé lu (`tmp/terreau2-src/fonteno.txt`) ; le texte complet n'est pas ouvert, la page n'utilise que ce que dit le résumé : coco et tourbe à 30 % d'humidité de départ captent moins de la moitié de leur maximum au premier arrosage.
+- [Michel, Jackson et Fonteno 2021, The use of coir for reducing risks of peat-based substrate hydrophobicity](https://doi.org/10.17660/actahortic.2021.1305.59) — Acta Horticulturae 1305 — niveau **A** (résumé)
+  · Droits : **inspiration seule** · Résumé lu (`tmp/terreau2-src/michel.txt`) : la tourbe devient hydrophobe en séchant, la coco reste hydrophile.
+- Quesada Roldán 2015 (PDF local du dossier `arroser-en-coco`, relu par `pdftotext`) et Betancourt-Flores et Soto-Bravo 2026 (PDF local du dossier `frequence-d-arrosage-en-coco`, résumé relu) : voir ces dossiers ; la page n'en reprend que le coût d'une coco trop sèche en serre (fruits noirs au bout, rendement). Pimentel-Pujols et al. 2026 (copie `tmp/tc/foods2026.txt`) : coco seule grossière, drainage rapide. NCAT et Iowa State : voir le domaine 11.
+- Non reprises : l'ordre de grandeur « 15 à 30 % d'humidité » et le « 20 % du volume au premier passage » de la section précédente de ce fichier viennent d'un texte partiel de Fonteno lu par un autre outil, que cette session n'a pas pu rouvrir : la page n'en retient aucun chiffre. Choi et al. 2013 (tomate) n'est pas citée sur cette page, voir « Fréquence d'arrosage en coco ».
+
+### Culture en coco par mèches
+
+- [AEN-157, Self-Watering Wicking Container](https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/AEN-157-Self-Watering-Wicking-Container--Remediated.pdf) — University of Kentucky Extension (Higgins) — niveau **B**
+  · Droits : **inspiration seule** · Lu en entier (PDF, `pdftotext`, `tmp/terreau2-src/aen157.txt`)
+  · Ce qu'on y prend : l'eau monte par capillarité d'environ quatre pouces (dix centimètres) au-dessus du trou d'écoulement, dans de la terre ; le trou d'écoulement fixe le niveau et limite l'excès d'eau.
+- [Capillary irrigation of container grown nursery stock](https://projectblue.blob.core.windows.net/media/Default/Horticulture/Publications/Capillary%20irrigation%20of%20container%20grown%20nursery%20stock.pdf) — AHDB / ADAS, fiche 01/06 — niveau **B**
+  · Droits : **inspiration seule** · Lu (PDF local du dossier de la page, `pdftotext`, `tmp/terreau2-src/ahdb-raw.txt`)
+  · Ce qu'on y prend : équilibre petits pores pleins d'eau et grands pores pleins d'air ; sans lien capillaire (gravier), le bas du substrat reste saturé et les racines meurent.
+- [Capillary Mats Are Back](https://www.greenhousegrower.com/production/plant-culture/special-series/capillary-mats-are-back/) — Greenhouse Grower — niveau **C**
+  · Droits : **inspiration seule** · Lu en entier (HTML, `curl`, `tmp/terreau2-src/gg.txt`)
+  · Ce qu'on y prend : au moins 25 % d'un composant aérant comme la perlite dans le mélange sur tapis capillaire ; arrosage par le dessus avant de poser le pot.
+- [Mashhor et al. 2020, Pepper in Sub-Irrigated Planter Systems](https://doi.org/10.3390/su12031100) — Sustainability 12(3):1100 — niveau **A**
+  · Droits : **inspiration seule** · Lu (HTML, `curl`, `tmp/terreau2-src/mash.txt`)
+  · Ce qu'on y prend : piment en serre, pots à réserve de gravier, mélange coco-perlite 3:1, 24 % d'eau en moins, sels accumulés dans les couches du dessus, rinçage si besoin. Ce n'est pas un montage à mèches.
+- [Montesano et al. 2015, Tensiometer-Based Irrigation Management of Subirrigated Soilless Tomato](https://doi.org/10.3389/fpls.2015.01150) — Frontiers in Plant Science 6:1150 — niveau **A**
+  · Droits : **réutilisable** (CC BY 4.0) · Lu (HTML, `curl`, `tmp/terreau2-src/mont.txt`) · Ce qu'on y prend : la salinité monte du bas vers le haut du substrat en sub-irrigation (tomate).
+- [Kinoshita et al. 2012, Effect of controlled release fertilizers versus liquid fertilizers…](https://doi.org/10.17660/actahortic.2012.927.123) — Acta Horticulturae 927 — niveau **A** (résumé)
+  · Droits : **inspiration seule** · Résumé lu (`tmp/tc/kinoshita.txt`). **Correction des notes préparatoires** : le résumé ne dit pas que l'engrais par la mèche provoque la pourriture apicale (ce que reprenaient `wick-irrigation-notes.md` et le readme de la page) ; il compare un engrais liquide et un engrais à libération lente dans l'eau d'un système à mèche capillaire, et le poids de fruits commercialisables est plus élevé avec l'engrais liquide. La page ne reprend donc pas cette affirmation.
+- [Pujara et Sonkusare 2025, Material Suitability of Wick Irrigation…](https://doi.org/10.21203/rs.3.rs-7137361/v1) — préimpression, CC BY 4.0 — niveau **A** (préimpression, non relue par des pairs)
+  · Droits : **réutilisable** · Lue en entier (PDF local du dossier, `pdftotext`). Incohérente : le résumé désigne le coton non tissé comme meilleure matière et jusqu'à 55 % d'eau en moins, le texte conclut que le polyester est la meilleure matière, et le tableau montre un rendement du piment à mèche de 15 à 20 % plus bas ; la page n'en retient aucun chiffre.
+- [Wick Watering: A Self-Watering System for Indoor or Outdoor Plants](https://www.motherearthnews.com/organic-gardening/gardening-techniques/wick-watering-zm0z22aszawar/) — Mother Earth News — niveau **E**
+  · Droits : **inspiration seule** · Lu (HTML, `curl`, `tmp/terreau2-src/men.txt`) · Ce qu'on y prend : cordes de nylon ou de polyester moins sujettes à moisir et à se boucher que le coton ; polypropylène déconseillé ; un seul essai personnel.
+- [The secret to beautiful plants, self watering system](https://media.lechuza.com/lechuza-info-selfwateringsystem_en.pdf) — LECHUZA, brochure de fabricant — niveau **D**
+  · Droits : **inspiration seule** · Lu en entier (PDF, `pdftotext`, `tmp/terreau2-src/lechuza.txt`)
+  · Ce qu'on y prend : douze semaines d'arrosage régulier avant de se fier au réservoir (racines qui descendent dans le réservoir, test par le niveau) ; un conduit de remplissage pour l'eau et l'engrais. Ce n'est pas un système à mèche.
+
+**Tentés sans succès (2026-12-08)** : `cocoforcannabis.com/guide-to-automatic-watering-systems-for-indoor-cannabis/` (502 en `curl` et avec `scripts/fetch-with-chrome.mjs`) : non citée, la section précédente de ce fichier qui la résume n'a pas pu être revérifiée ; `smallspace.garden/self-watering-planter-not-working-step-step-wicking-fix-guide/` (aucune réponse) ; `posiepot.com/post/do-self-watering-planters-cause-root-rot` (page de vérification anti-robot) ; `elho.com/en/faq/product-questions/how-to-use/self-watering-insert-how-do-i-use-it/` (ouverte, mais ne contient pas la phase de dix semaines relevée dans la section précédente : non citée). `extension.illinois.edu/container-gardens/problems-algae-and-mosquitoes` : ouverte, elle traite les bassins d'eau et non les réservoirs de pots à mèches, non citée malgré la description donnée plus haut dans ce fichier.
