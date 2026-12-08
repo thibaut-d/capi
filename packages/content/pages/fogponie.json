@@ -1,0 +1,307 @@
+{
+  "id": "fogponie",
+  "domain": "14-hydroponie",
+  "title": {
+    "fr": "Fogponie : le brouillard très fin"
+  },
+  "level": 3,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu comprendras la fogponie, en quoi elle diffère de l'aéroponie, et ce qu'on en sait vraiment."
+  },
+  "brief": {
+    "fr": "Fogponie : variante de l'aéroponie à gouttes beaucoup plus fines (5 à 30 µm selon Wikipédia E ; moins de 10 µm en « brouillard sec » dans un essai japonais sur laitue, A, résumé seul). Presque rien d'étudié ; aucun essai sur piment. Pannes : mêmes risques que l'aéroponie (IFAS B), rien de spécifique lu. Aérosol : prudence légionelle (HSE, B). Technique de niche, réservée aux experts."
+  },
+  "body": [],
+  "related": [
+    "aeroponie",
+    "les-systemes-hydroponiques",
+    "dwc",
+    "securite-electrique-et-eau",
+    "oxygenation-de-la-solution",
+    "cultiver-en-hydroponie",
+    "ph-en-hydroponie",
+    "ec-en-hydroponie"
+  ],
+  "tags": [
+    "fogponie",
+    "aéroponie",
+    "brouillard",
+    "hydroponie"
+  ],
+  "screens": [
+    {
+      "id": "le-principe",
+      "icon": "droplet",
+      "title": {
+        "fr": "Un brouillard, pas une pluie"
+      },
+      "text": {
+        "fr": "En fogponie, les racines baignent dans un brouillard d'eau et d'engrais aux gouttes minuscules. Une goutte y mesure quelques micromètres, des millièmes de millimètre."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Les racines pendent dans une chambre fermée"
+          },
+          {
+            "fr": "Un appareil fabrique un brouillard très fin"
+          },
+          {
+            "fr": "Le brouillard flotte et se dépose sur les racines"
+          },
+          {
+            "fr": "Le surplus retourne à la cuve"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Wikipédia (anglais, E ; page signalée comme peu sourcée) : la fogponie est une branche de l'aéroponie, où un mécanisme (ultrasons, air comprimé, élément chauffant) forme une suspension de particules d'eau beaucoup plus petites (5 à 30 µm) que le jet de l'aéroponie. Hikosaka et coll. 2017 (A, résumé seul) : le « brouillard sec » a des gouttes de moins de 10 µm en moyenne, le « semi-sec » 20 µm. Li et coll. 2018 (A, laitue ; passage cité d'une autre étude) classent les systèmes par taille de goutte : jet de buse plus de 100 µm, atomiseur à gaz comprimé de 1 à 100 µm (brouillard), ultrasons de 1 à 35 µm. Le rythme et le matériel d'un montage amateur ne sont donnés par aucune source lue."
+        },
+        "sources": [
+          {
+            "label": "Wikipédia (anglais), Fogponics",
+            "url": "https://en.wikipedia.org/wiki/Fogponics",
+            "grade": "E"
+          },
+          {
+            "label": "Hikosaka et coll. 2017, laitue en aéroponie à brouillard sec, Acta Horticulturae 1176:45-52 (résumé)",
+            "url": "https://doi.org/10.17660/ActaHortic.2017.1176.7",
+            "grade": "A"
+          },
+          {
+            "label": "Li, Li, Tang et Gu 2018, laitue en aéroponie, en hydroponie et en substrat, Horticulturae 4(4):35",
+            "url": "https://doi.org/10.3390/horticulturae4040035",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "difference",
+      "icon": "search",
+      "title": {
+        "fr": "Ce qui la distingue de l'aéroponie"
+      },
+      "text": {
+        "fr": "L'aéroponie arrose par jets de gouttes plus grosses, par à-coups. La fogponie fait un brouillard qui flotte autour des racines."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Aéroponie : un jet de gouttes, par à-coups"
+          },
+          {
+            "fr": "Fogponie : un brouillard de gouttes beaucoup plus fines"
+          },
+          {
+            "fr": "Gouttes trop grosses : moins d'oxygène pour les racines"
+          },
+          {
+            "fr": "Gouttes trop fines : beaucoup de poils racinaires, peu de racines latérales"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Wikipédia (E) : la différence entre fogponie et autres aéroponies est la taille des particules, bien plus petites. L'affirmation « les plantes absorbent le mieux les particules de 1 à 50 µm » y est marquée « citation nécessaire » : elle n'est pas reprise. Li et coll. 2018 (A) rapportent, d'après une autre étude, que de grosses gouttes laissent moins d'oxygène aux racines, tandis que des gouttes fines produisent beaucoup de poils racinaires sans racines latérales pour une croissance durable. C'est une affirmation citée, non mesurée dans cet essai, et sur la laitue. Voir la page Aéroponie pour le principe commun."
+        },
+        "sources": [
+          {
+            "label": "Wikipédia (anglais), Fogponics",
+            "url": "https://en.wikipedia.org/wiki/Fogponics",
+            "grade": "E"
+          },
+          {
+            "label": "Li, Li, Tang et Gu 2018, laitue en aéroponie, en hydroponie et en substrat, Horticulturae 4(4):35",
+            "url": "https://doi.org/10.3390/horticulturae4040035",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-sait",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Ce qu'on sait, c'est peu"
+      },
+      "text": {
+        "fr": "Un petit essai japonais a fait pousser de la laitue en brouillard sec. Aucun essai lu ne porte sur un piment."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Laitue : plus de feuilles qu'en eau profonde, en trois semaines"
+          },
+          {
+            "fr": "Brouillard plus lent : plus de croissance"
+          },
+          {
+            "fr": "Piment : aucun essai lu"
+          },
+          {
+            "fr": "Aéroponie du piment : seulement des boutures"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Hikosaka et coll. 2017 (A, résumé lu seulement, texte intégral non lu) : laitue à feuilles en brouillard sec (moins de 10 µm) ou semi-sec (20 µm) contre la culture en eau profonde (DFT), sur trois semaines ; la croissance des feuilles augmentait quand le débit de brouillard baissait, et les deux brouillards ont donné plus de feuilles que l'eau profonde ; le semi-sec lent a aussi augmenté la croissance des racines et la photosynthèse. Ni rendement final ni coût ne sont donnés dans le résumé. Pour le piment, la page Aéroponie ne compte qu'un essai de bouturage (Del Valle-Echevarria 2019). Aucune source lue ne compare la fogponie à l'aéroponie pour un piment."
+        },
+        "sources": [
+          {
+            "label": "Hikosaka et coll. 2017, laitue en aéroponie à brouillard sec, Acta Horticulturae 1176:45-52 (résumé)",
+            "url": "https://doi.org/10.17660/ActaHortic.2017.1176.7",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pannes",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Les pannes"
+      },
+      "text": {
+        "fr": "Si le brouillard s'arrête, les racines n'ont plus d'eau autour d'elles. On peut s'attendre aux mêmes risques qu'en aéroponie."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Coupure de courant : le brouillard s'arrête"
+          },
+          {
+            "fr": "Appareil ou pompe en panne : plus d'eau pour les racines"
+          },
+          {
+            "fr": "Buses ou pièces bouchées par des dépôts"
+          },
+          {
+            "fr": "Aucune durée de panne sans danger n'est connue"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "IFAS (B, sur l'aéroponie en général) : les racines peuvent sécher vite si la brumisation échoue ; il faut surveiller les intervalles, filtrer l'eau contre les buses bouchées, stériliser régulièrement les chambres contre le biofilm, avoir un courant de secours. Aucune source lue ne décrit les pannes propres à la fogponie, ni la durée qu'un piment supporte : transposer les risques de l'aéroponie est une déduction de la page, signalée comme telle. Le matériel de brouillard par ultrasons n'est pas décrit par une source lue."
+        },
+        "sources": [
+          {
+            "label": "University of Florida IFAS Extension, Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "aerosol",
+      "icon": "nose",
+      "title": {
+        "fr": "Un brouillard qu'on peut respirer"
+      },
+      "text": {
+        "fr": "Un brouillard d'eau stockée peut porter des microbes que l'on respire. Garde la cuve propre et ne respire pas le brouillard de près."
+      },
+      "details": {
+        "text": {
+          "fr": "Prudence de la page, non issue d'un essai de fogponie. HSE (Royaume-Uni, B) : un système d'eau qui crée des gouttelettes respirables (aérosol), qui stocke ou fait recirculer l'eau, dont l'eau est entre 20 et 45 °C, est un risque connu de légionelle ; il faut le garder propre et le contrôler régulièrement ; la page cite les humidificateurs comme exemples et ne parle pas de fogponie. Un brouillard fin d'une solution nutritive à 20 à 26 °C correspond à cette description, d'où la prudence. Public Health Ontario (document sur les humidificateurs) n'a pas pu être ouvert : non cité."
+        },
+        "sources": [
+          {
+            "label": "HSE (Royaume-Uni), Other systems that can create a risk of legionella",
+            "url": "https://www.hse.gov.uk/Legionnaires/other-risk-systems.htm",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pour-qui",
+      "icon": "person",
+      "title": {
+        "fr": "Pour qui ?"
+      },
+      "text": {
+        "fr": "C'est une technique de niche, fragile et peu étudiée, pour un expert qui surveille son matériel. Ce n'est pas un premier système."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pour : tu veux tester, tu surveilles le matériel et tu as un secours de courant"
+          },
+          {
+            "fr": "Pas pour : un premier système"
+          },
+          {
+            "fr": "Pas pour : un lieu où le courant est souvent coupé"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Avis de la page, déduit des limites relevées (très peu d'études, aucune sur le piment, panne grave comme en aéroponie, aérosol) et non d'une étude : aucune source ne dit pour qui la fogponie convient. Pour un montage plus simple, voir Les systèmes hydroponiques, DWC ou Kratky."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "eau-et-courant",
+      "icon": "shield",
+      "title": {
+        "fr": "Pompe, eau et courant"
+      },
+      "text": {
+        "fr": "La pompe et les prises sont tout près de l'eau. Un adulte branche et règle le matériel, sur une prise protégée : un différentiel coupe le courant en cas de fuite."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Demande à un adulte de débrancher avant de mettre les mains dans l'eau ou de nettoyer une pièce."
+          },
+          {
+            "fr": "Un adulte garde les câbles et les prises au sec, loin des éclaboussures."
+          },
+          {
+            "fr": "Fais brancher tout sur une prise protégée par un différentiel, qui coupe le courant s'il passe là où il ne doit pas."
+          },
+          {
+            "fr": "Si l'eau coule près d'une prise, n'y touche pas : appelle un adulte, qui coupe le courant."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne touche pas le matériel branché avec les mains mouillées, et ne pose pas de rallonge par terre près de l'eau."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cet écran reprend la page Sécurité électrique et eau : Ohio State Extension (B) pour la protection par un différentiel, Electrical Safety First (C) pour l'eau et les prises au jardin. Aucune source lue ne traite de la sécurité électrique de la fogponie. Un appareil à brouillard branché près de l'eau demande le même soin qu'une pompe. Garder les câbles au sec et débrancher avant de toucher l'eau sont aussi des prudences de la page. Que, si l'eau coule près d'une prise, il faille n'y pas toucher et appeler un adulte est une prudence de la page, sans source lue. L'enfant regarde ou aide sans toucher aux prises."
+        },
+        "sources": [
+          {
+            "label": "Ohio State University Extension, Grounding and GFCI protection (AEX-790.21, 2015)",
+            "url": "https://ohioline.osu.edu/factsheet/aex-79021",
+            "grade": "B"
+          },
+          {
+            "label": "Electrical Safety First, Staying safe in the garden",
+            "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety",
+            "grade": "C"
+          }
+        ]
+      }
+    }
+  ]
+}

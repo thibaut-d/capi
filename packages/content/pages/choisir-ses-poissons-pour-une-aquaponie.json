@@ -1,0 +1,349 @@
+{
+  "id": "choisir-ses-poissons-pour-une-aquaponie",
+  "domain": "14-hydroponie",
+  "title": {
+    "fr": "Choisir ses poissons pour une aquaponie"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras quels poissons choisir selon l'eau, ce que dit la loi en général, et comment les ménager."
+  },
+  "brief": {
+    "fr": "Choix des poissons : critères (résistance, température, croissance, règles locales), eau chaude (tilapia, poisson-chat, perche noire) ou fraîche (truite, carpe), carpes et poissons d'ornement, bien-être (signes de stress), hygiène. Source principale : FAO (B). Aucune loi nationale citée : la FAO dit seulement de se renseigner sur les règles locales d'importation et de ne jamais relâcher une espèce exotique. Écart signalé : la FAO donne 15 à 20 °C à la racine du piment, la page Température de la solution 24 à 26 °C (essai en eau)."
+  },
+  "body": [],
+  "related": [
+    "aquaponie-cultiver-avec-des-poissons",
+    "aquaponie-et-piment-potassium-calcium-ph",
+    "temperature-de-la-solution",
+    "oxygenation-de-la-solution",
+    "securite-electrique-et-eau",
+    "les-systemes-hydroponiques"
+  ],
+  "tags": [
+    "aquaponie",
+    "poissons",
+    "tilapia",
+    "carpe"
+  ],
+  "screens": [
+    {
+      "id": "quatre-criteres",
+      "icon": "check",
+      "title": {
+        "fr": "Quatre critères de choix"
+      },
+      "text": {
+        "fr": "Choisis ton poisson selon la température de ton eau, sa résistance, sa vitesse de croissance et les règles de ton pays."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Résistance : supporte-t-il un manque d'oxygène ou une eau moyenne ?"
+          },
+          {
+            "fr": "Température : celle de ton eau toute l'année, pas seulement l'été"
+          },
+          {
+            "fr": "Croissance : combien de mois avant une taille de récolte"
+          },
+          {
+            "fr": "Règles locales : espèce autorisée, interdite ou à déclarer"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "FAO (B), section 7.4 : l'aquaponie compte beaucoup d'espèces (tilapia, carpe, poisson-chat, truite, perche noire, barramundi, perche de jade), avec des croissances très différentes (tableau 7.1) ; la FAO insiste sur la disponibilité de poissons sains chez un fournisseur local reconnu, et sur la température adaptée au site, car chauffer l'eau coûte cher en énergie. Les quatre critères sont la lecture de la page, pas une liste de la FAO."
+        },
+        "sources": [
+          {
+            "label": "FAO, Small-scale aquaponic food production (Fisheries and Aquaculture Technical Paper 589, 2014)",
+            "url": "https://openknowledge.fao.org/handle/20.500.14283/i4021e",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eau-chaude-ou-fraiche",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Eau chaude ou eau fraîche"
+      },
+      "text": {
+        "fr": "Le tilapia veut une eau chaude, de 27 à 30 °C. La truite veut une eau fraîche, de 10 à 18 °C, et la carpe supporte presque tout."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Tilapia : idéal 27 à 30 °C, ne mange plus sous 17 °C, meurt sous 12 °C"
+          },
+          {
+            "fr": "Poisson-chat africain : grandit mal sous 20 à 22 °C"
+          },
+          {
+            "fr": "Carpe commune : de 4 à 34 °C, croît mieux de 25 à 30 °C"
+          },
+          {
+            "fr": "Truite arc-en-ciel : de 10 à 18 °C, optimum 15 °C"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "FAO (B), section 7.4 : tilapia : 14 et 36 °C tolérés brièvement, pas d'alimentation ni de croissance sous 17 °C, mort sous 12 °C, idéal 27 à 30 °C ; carpe : survit de 4 à 34 °C, meilleure croissance de 25 à 30 °C, croissance très réduite sous 12 °C ; poisson-chat : préfère 26 °C, croissance du poisson-chat africain arrêtée sous 20 à 22 °C ; truite : 10 à 18 °C, optimum 15 °C, croissance réduite au-dessus de 21 °C ; perche noire : 24 à 30 °C optimaux. Plage de compromis générale de l'aquaponie : 18 à 30 °C (section 3.2.3)."
+        },
+        "sources": [
+          {
+            "label": "FAO, Small-scale aquaponic food production (Fisheries and Aquaculture Technical Paper 589, 2014)",
+            "url": "https://openknowledge.fao.org/handle/20.500.14283/i4021e",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pour-debuter",
+      "icon": "easy",
+      "title": {
+        "fr": "Les plus indulgents"
+      },
+      "text": {
+        "fr": "Le poisson-chat et la carpe pardonnent le plus d'erreurs. Le poisson-chat respire l'air, une baisse d'oxygène le tue donc moins vite."
+      },
+      "details": {
+        "text": {
+          "fr": "FAO (B) : le poisson-chat est très résistant aux écarts d'oxygène, de température et de pH ; le poisson-chat africain respire l'air, si bien qu'une chute d'oxygène ne provoque pas de mort ; la FAO le dit le plus facile pour un débutant ou là où le courant est peu fiable. Dans un bac trop plein, ses épines peuvent blesser les autres poissons. La carpe supporte un manque d'oxygène et une eau médiocre, et une plage de température large. La truite demande une meilleure eau, un suivi fréquent et des pompes de secours : à réserver à un expert. Le tilapia est résistant, mais territorial et agressif quand il est à faible densité ; il se reproduit facilement."
+        },
+        "sources": [
+          {
+            "label": "FAO, Small-scale aquaponic food production (Fisheries and Aquaculture Technical Paper 589, 2014)",
+            "url": "https://openknowledge.fao.org/handle/20.500.14283/i4021e",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "selon-le-climat",
+      "icon": "snowflake",
+      "title": {
+        "fr": "Selon ton climat"
+      },
+      "text": {
+        "fr": "Chauffer l'eau coûte cher en énergie. Dans un climat frais, on prend un poisson d'eau fraîche, ou on change d'espèce selon la saison."
+      },
+      "details": {
+        "text": {
+          "fr": "FAO (B) : changer la température de l'eau peut être très coûteux en énergie ; il vaut mieux choisir les plantes et les poissons adaptés au climat du lieu ; dans un climat tempéré, le tilapia peut être élevé en saison chaude puis remplacé par la carpe ou la truite en hiver ; la truite convient bien aux régions nordiques ou tempérées, surtout en hiver. Aucune distinction intérieur ou extérieur n'est faite par la FAO : à l'intérieur, la température de la pièce guide le choix."
+        },
+        "sources": [
+          {
+            "label": "FAO, Small-scale aquaponic food production (Fisheries and Aquaculture Technical Paper 589, 2014)",
+            "url": "https://openknowledge.fao.org/handle/20.500.14283/i4021e",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regles-locales",
+      "icon": "flag",
+      "title": {
+        "fr": "Les règles de ton pays"
+      },
+      "text": {
+        "fr": "Certaines espèces sont interdites, à déclarer ou à autoriser selon le pays. Renseigne-toi avant d'acheter, car les règles changent."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Demande à l'administration de l'agriculture ou de la pêche de ton pays quelles espèces sont permises."
+          },
+          {
+            "fr": "Achète tes poissons chez un fournisseur local reconnu."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne relâche jamais un poisson dans une rivière, un étang ou un égout."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "FAO (B), section 7.4 : il faut connaître les règles locales d'importation d'une nouvelle espèce ; les espèces exotiques (non indigènes) ne doivent jamais être relâchées dans les eaux locales ; les agents locaux de vulgarisation renseignent sur les espèces envahissantes et sur les espèces indigènes d'élevage. La page ne cite aucune loi : aucune source lue ne liste les espèces interdites ou à déclarer par pays, et les règles changent d'un pays à l'autre."
+        },
+        "sources": [
+          {
+            "label": "FAO, Small-scale aquaponic food production (Fisheries and Aquaculture Technical Paper 589, 2014)",
+            "url": "https://openknowledge.fao.org/handle/20.500.14283/i4021e",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bien-etre",
+      "icon": "heart",
+      "title": {
+        "fr": "Des poissons à ménager"
+      },
+      "text": {
+        "fr": "Un poisson stressé mange mal, respire vite et reste près de la surface. Un stress qui dure le rend malade."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Causes : eau trop chaude ou trop froide, trop de poissons, manque d'oxygène, bruit"
+          },
+          {
+            "fr": "Signes : il mange peu, respire vite, nage de façon étrange"
+          },
+          {
+            "fr": "Signes : il reste à la surface ou au fond, il se gratte"
+          },
+          {
+            "fr": "Que faire : teste l'eau, regarde la température et l'air, et demande conseil"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "FAO (B), section 7.6.2 : températures hors plage ou changements rapides, pH hors plage ou variation de plus de 0,3 par jour, ammoniac, nitrite ou toxiques, oxygène bas, sous-alimentation ou surpopulation, mauvaise manipulation, bruit ou lumière, congénères agressifs ; signes : perte d'appétit, nage inhabituelle, repos au fond ou en surface, frottement, respiration rapide, nageoires collées, blessures. Le stress seul ne tue pas, mais un stress prolongé ouvre la porte aux maladies. La FAO précise que la plupart des morts viennent de la qualité de l'eau et non d'un microbe, et que, sans circulation d'eau, les poissons peuvent souffrir et mourir en quelques heures. « Demande conseil » est une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "FAO, Small-scale aquaponic food production (Fisheries and Aquaculture Technical Paper 589, 2014)",
+            "url": "https://openknowledge.fao.org/handle/20.500.14283/i4021e",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pour-le-piment",
+      "icon": "pepper",
+      "title": {
+        "fr": "Et pour un piment ?"
+      },
+      "text": {
+        "fr": "Un tilapia veut une eau à 27 à 30 °C. Pour les racines d'un piment, les repères lus vont de 15 à 26 °C : vérifie avant de t'engager."
+      },
+      "details": {
+        "text": {
+          "fr": "FAO (B), fiche poivron et piment de l'annexe 1 : température optimale à la racine de 15 à 20 °C, air de 22 à 28 °C le jour et 14 à 16 °C la nuit ; la fiche recommande les lits de substrat. La page Température de la solution donne 24 à 26 °C d'après un modèle sur 15 piments en eau. L'écart n'est pas tranché par une source lue : un essai en eau et une fiche d'aquaponie ne mesurent pas la même chose. Ce n'est pas une contradiction avec la page publiée, seulement une limite à connaître : un piment en aquaponie chaude (tilapia) est une combinaison qu'aucune source lue ne teste."
+        },
+        "sources": [
+          {
+            "label": "FAO, Small-scale aquaponic food production (Fisheries and Aquaculture Technical Paper 589, 2014)",
+            "url": "https://openknowledge.fao.org/handle/20.500.14283/i4021e",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hygiene",
+      "icon": "glove",
+      "title": {
+        "fr": "Mains propres, poissons manipulés avec soin"
+      },
+      "text": {
+        "fr": "Lave-toi les mains après chaque contact avec l'eau ou les poissons. Rince la récolte avant de la manger."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Mets des gants pour prendre un poisson, car certaines épines blessent."
+          },
+          {
+            "fr": "Lave-toi les mains, et rince les légumes après la récolte puis avant de les manger."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne mets pas les mains nues dans l'eau si tu as une plaie."
+          },
+          {
+            "fr": "Ne laisse pas chiens, chats ou oiseaux s'approcher du bassin."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "FAO (B), sections 5.3.3 et 8.6 : hygiène des mains, gants pour manipuler les poissons et éviter les épines, mains nues dans l'eau à éviter, plaie à désinfecter et à protéger, produits lavés après la récolte et avant de les manger ; les excréments d'animaux à sang chaud (E. coli) et d'oiseaux (Salmonella) sont à tenir hors du système."
+        },
+        "sources": [
+          {
+            "label": "FAO, Small-scale aquaponic food production (Fisheries and Aquaculture Technical Paper 589, 2014)",
+            "url": "https://openknowledge.fao.org/handle/20.500.14283/i4021e",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eau-et-courant",
+      "icon": "shield",
+      "title": {
+        "fr": "Pompe, eau et courant"
+      },
+      "text": {
+        "fr": "La pompe et les prises sont tout près de l'eau. Un adulte branche et règle le matériel, sur une prise protégée : un différentiel coupe le courant en cas de fuite."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Demande à un adulte de débrancher avant de mettre les mains dans l'eau ou de nettoyer une pièce."
+          },
+          {
+            "fr": "Un adulte garde les câbles et les prises au sec, loin des éclaboussures."
+          },
+          {
+            "fr": "Fais brancher tout sur une prise protégée par un différentiel, qui coupe le courant s'il passe là où il ne doit pas."
+          },
+          {
+            "fr": "Si l'eau coule près d'une prise, n'y touche pas : appelle un adulte, qui coupe le courant."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne touche pas le matériel branché avec les mains mouillées, et ne pose pas de rallonge par terre près de l'eau."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cet écran reprend la page Sécurité électrique et eau : Ohio State Extension (B) pour la protection par un différentiel, Electrical Safety First (C) pour l'eau et les prises au jardin. Un chauffage d'eau pour poissons ou une pompe à air se branche aussi sur une prise protégée. La FAO (B), section 8.6.1, demande un disjoncteur différentiel pour toute l'installation. Garder les câbles au sec et débrancher avant de toucher l'eau sont aussi des prudences de la page. Que, si l'eau coule près d'une prise, il faille n'y pas toucher et appeler un adulte est une prudence de la page, sans source lue. L'enfant regarde ou aide sans toucher aux prises."
+        },
+        "sources": [
+          {
+            "label": "FAO, Small-scale aquaponic food production (Fisheries and Aquaculture Technical Paper 589, 2014)",
+            "url": "https://openknowledge.fao.org/handle/20.500.14283/i4021e",
+            "grade": "B"
+          },
+          {
+            "label": "Ohio State University Extension, Grounding and GFCI protection (AEX-790.21, 2015)",
+            "url": "https://ohioline.osu.edu/factsheet/aex-79021",
+            "grade": "B"
+          },
+          {
+            "label": "Electrical Safety First, Staying safe in the garden",
+            "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety",
+            "grade": "C"
+          }
+        ]
+      }
+    }
+  ]
+}

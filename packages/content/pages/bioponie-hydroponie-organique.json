@@ -1,0 +1,392 @@
+{
+  "id": "bioponie-hydroponie-organique",
+  "domain": "14-hydroponie",
+  "title": {
+    "fr": "Bioponie : hydroponie organique"
+  },
+  "level": 3,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu comprendras la bioponie, ce que les essais en disent, et pourquoi elle demande plus de suivi qu'une solution minérale."
+  },
+  "brief": {
+    "fr": "Bioponie : engrais organique (digestat, compost) dans un système d'hydroponie, avec une vie microbienne (biofiltre) qui transforme l'ammonium en nitrate. Sources A : Gartmann 2023 (laitue, rendement ~72 % de l'hydro), Kechasov 2021 (tomate), Tong 2021 (poivron doux, bokashi en substrat). Limites dites : pH, sels, EC insuffisant, bouchons ; odeur non mesurée par les sources lues ; aucun essai sur piment fort."
+  },
+  "body": [],
+  "related": [
+    "solution-nutritive",
+    "ph-en-hydroponie",
+    "ec-en-hydroponie",
+    "aquaponie-cultiver-avec-des-poissons",
+    "les-systemes-hydroponiques",
+    "securite-electrique-et-eau",
+    "racines-brunes",
+    "oxygenation-de-la-solution"
+  ],
+  "tags": [
+    "bioponie",
+    "hydroponie organique",
+    "biofiltre",
+    "microbes"
+  ],
+  "screens": [
+    {
+      "id": "le-principe",
+      "icon": "recycle",
+      "title": {
+        "fr": "Nourrir avec du vivant"
+      },
+      "text": {
+        "fr": "En bioponie, on nourrit la plante avec de la matière organique, pas avec des sels minéraux. Des microbes la transforment d'abord en nutriments que les racines peuvent prendre."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Matière organique (digestat, compost) dans la cuve"
+          },
+          {
+            "fr": "Des bactéries la transforment en nutriments"
+          },
+          {
+            "fr": "Le biofiltre change l'ammonium en nitrate"
+          },
+          {
+            "fr": "Les racines prennent le nitrate"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Gartmann et coll. 2023 (A) : les systèmes bioponiques utilisent des sources de nutriments issues de déchets organiques et s'appuient sur les microbes qui libèrent les nutriments de la matière organique ; un biofiltre, dans le circuit ou à part, aide à convertir vite l'engrais riche en ammonium en formes disponibles pour la plante. Kechasov et coll. 2021 (A) : le digestat de lisier de porc était nitrifié dans un bioréacteur à lit mobile avant d'arriver aux racines. Les deux essais portent sur la laitue et la tomate, pas sur le piment."
+        },
+        "sources": [
+          {
+            "label": "Gartmann et coll. 2023, Bioponics, Agronomy 13(6):1436",
+            "url": "https://doi.org/10.3390/agronomy13061436",
+            "grade": "A"
+          },
+          {
+            "label": "Kechasov et coll. 2021, engrais organique en hydroponie (tomate), Frontiers in Plant Science 12:680030",
+            "url": "https://doi.org/10.3389/fpls.2021.680030",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "entre-deux",
+      "icon": "plant",
+      "title": {
+        "fr": "Entre hydro et sol vivant"
+      },
+      "text": {
+        "fr": "La bioponie est à mi-chemin entre l'hydroponie et le sol vivant. Comme dans un sol, c'est la vie microbienne qui fait le travail, mais sans terre."
+      },
+      "details": {
+        "text": {
+          "fr": "Gartmann et coll. 2023 (A) : la différence clé avec l'hydroponie classique est la promotion active des microbes pour minéraliser la matière ; les fonctions écologiques (nitrification, transformation des nutriments, suppression de maladies) sont décrites comme semblables à celles d'un système sur sol, alors que l'hydroponie commerciale s'appuie sur les engrais minéraux et utilise couramment des produits qui limitent le biofilm. La comparaison au sol vivant est celle de la page, pas celle des auteurs. Voir Solution nutritive pour la voie minérale."
+        },
+        "sources": [
+          {
+            "label": "Gartmann et coll. 2023, Bioponics, Agronomy 13(6):1436",
+            "url": "https://doi.org/10.3390/agronomy13061436",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-biofiltre",
+      "icon": "flask",
+      "title": {
+        "fr": "Le biofiltre fait le travail"
+      },
+      "text": {
+        "fr": "Un biofiltre est un bac aéré où vivent des bactéries. Il change l'ammonium en nitrate, que la plante prend mieux."
+      },
+      "details": {
+        "text": {
+          "fr": "Gartmann et coll. 2023 (A) : le biofiltre est jugé essentiel pour réduire le risque d'effet toxique et la perte d'azote par volatilisation ; l'engrais était apporté en trois fois pour éviter un pic d'ammonium toxique pour les racines ; la nitrification a lieu en conditions aérobies, il faut donc garder l'eau oxygénée et le pH vers 7. Des pics de nitrite après chaque apport ont été vus. Ce suivi par apports fractionnés est celui de l'essai, pas une règle de dose."
+        },
+        "sources": [
+          {
+            "label": "Gartmann et coll. 2023, Bioponics, Agronomy 13(6):1436",
+            "url": "https://doi.org/10.3390/agronomy13061436",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-que-disent-les-essais",
+      "icon": "search",
+      "title": {
+        "fr": "Ce que disent les essais"
+      },
+      "text": {
+        "fr": "Les essais donnent de bons légumes, mais souvent moins que la solution minérale. Aucun ne porte sur un piment fort."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Laitue : la récolte atteint environ 72 % de celle de la solution minérale"
+          },
+          {
+            "fr": "Tomate : fruits plus gros, mais moins nombreux et moins sucrés"
+          },
+          {
+            "fr": "Poivron doux avec un compost fermenté, le bokashi : 2,6 fruits par plant contre 8,4"
+          },
+          {
+            "fr": "Piment fort : aucun essai lu"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Gartmann 2023 (A, laitue) : rendement de 3,09 kg/m² en bioponie contre 4,26 en hydroponie (environ 72 %) et 2,83 en sol, soit entre les deux ; salinité en hausse avec le concentré de digestat. Kechasov 2021 (A, tomate, un seul essai, 10 plants par traitement) : 38,7 fruits par plant contre 54,4 ; fruits de 94 g contre 86 g ; récolte par plant de 3,7 kg contre 4,7, écart non significatif ; sucres de 4,1 °Brix contre 5,0 ; les auteurs jugent l'engrais organique moins faisable que le minéral. Tong 2021 (A, poivron « King Arthur », 5 plants par réplique, une saison) : bokashi mélangé au substrat, pas une solution recirculée ; 2,6 fruits par plant contre 8,4, mais poids de récolte par plant de 0,76 kg contre 1,02, non significatif ; moins de calcium, nitrate et magnésium dans l'eau de drainage ; texte et tableaux parfois contradictoires. Aucun de ces essais n'est un piment fort."
+        },
+        "sources": [
+          {
+            "label": "Gartmann et coll. 2023, Bioponics, Agronomy 13(6):1436",
+            "url": "https://doi.org/10.3390/agronomy13061436",
+            "grade": "A"
+          },
+          {
+            "label": "Kechasov et coll. 2021, engrais organique en hydroponie (tomate), Frontiers in Plant Science 12:680030",
+            "url": "https://doi.org/10.3389/fpls.2021.680030",
+            "grade": "A"
+          },
+          {
+            "label": "Tong, Whitehead et Fawole 2021, hydroponie bokashi et conventionnelle (poivron), Plants 10(7):1281",
+            "url": "https://doi.org/10.3390/plants10071281",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-ph",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Le pH, entre bactéries et plantes"
+      },
+      "text": {
+        "fr": "Les bactéries aiment un pH autour de 7, la plante un peu plus bas. Dans un essai, le pH est passé de 8 à 4,5 en une semaine."
+      },
+      "details": {
+        "text": {
+          "fr": "Gartmann et coll. 2023 (A) : les bactéries nitrifiantes visent 7 à 9, la laitue 5,5 à 5,8 ; la bioponie a été tenue à 7,0 ± 0,5 et l'hydroponie à 6,5 ± 0,5. Le pH de départ était de 8 et ne baissait pas vite, à cause du biochar (alcalin et tampon) ; après un apport d'engrais le pH a chuté jusqu'à environ 4,5 en une semaine, une chute que les auteurs relient à l'activité microbienne. Les auteurs relient aussi un rendement plus faible à un pH plus haut qui gêne les micronutriments. Kechasov 2021 (A) : pH moyen de 6,3 ± 1,0 en organique, avec le plus de variation, dû à l'apport par lots d'un déchet à pH 9,7. Le pH du piment en eau est de 5,5 à 6 (Oklahoma State, B) : voir pH en hydroponie."
+        },
+        "sources": [
+          {
+            "label": "Gartmann et coll. 2023, Bioponics, Agronomy 13(6):1436",
+            "url": "https://doi.org/10.3390/agronomy13061436",
+            "grade": "A"
+          },
+          {
+            "label": "Kechasov et coll. 2021, engrais organique en hydroponie (tomate), Frontiers in Plant Science 12:680030",
+            "url": "https://doi.org/10.3389/fpls.2021.680030",
+            "grade": "A"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mesurer",
+      "icon": "ruler",
+      "title": {
+        "fr": "Un EC-mètre ne voit pas tout"
+      },
+      "text": {
+        "fr": "Une solution organique contient des molécules que l'EC-mètre ne compte pas. Il faut aussi doser l'ammonium, le nitrate, le phosphate et le potassium."
+      },
+      "details": {
+        "text": {
+          "fr": "Gartmann et coll. 2023 (A) : contrairement à l'hydroponie minérale, la bioponie ne peut pas se fier seulement à l'EC, parce que les composants sans charge ne comptent pas dans la mesure, et beaucoup de molécules organiques n'ont de charge qu'après dégradation par les microbes ; un suivi de NH4+, NO3−, PO4³− et K+ est nécessaire. L'EC grimpait nettement après chaque apport d'engrais. Un amateur n'a pas toujours ces tests : aucune source lue ne donne de méthode simple pour lui. Voir EC en hydroponie."
+        },
+        "sources": [
+          {
+            "label": "Gartmann et coll. 2023, Bioponics, Agronomy 13(6):1436",
+            "url": "https://doi.org/10.3390/agronomy13061436",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "limites",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Bouchons, sels et odeurs"
+      },
+      "text": {
+        "fr": "La matière organique laisse des boues et des sels. Elle peut boucher les tuyaux et demande un suivi serré."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Boues et particules : elles peuvent boucher tuyaux et supports"
+          },
+          {
+            "fr": "Sels : ils montent dans la solution avec le digestat"
+          },
+          {
+            "fr": "Odeur : aucune source lue ne la mesure"
+          },
+          {
+            "fr": "Il faut un suivi continu et des apports fractionnés"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Kechasov 2021 (A) : le choix d'un système à basse pression visait à éliminer les bouchons dus aux boues et particules dans les tuyaux et la laine de roche ; chlorure et sodium se sont accumulés dans les feuilles et les fruits ; le pH a fluctué ; chlorose des feuilles du haut. Gartmann 2023 (A) : accumulation de sels avec le concentré de digestat, et nécessité de contrôler les métaux lourds (cadmium, plomb) de l'engrais ; la solution demande un suivi, un réglage du pH et des apports continus. Les auteurs de ces deux essais ne parlent ni d'odeur ni de biofilm gênant : l'odeur reste donc une question ouverte, signalée comme telle. Un biofilm, en bioponie, est même voulu (Gartmann). Comparer avec les pannes hydro classiques dans Racines brunes."
+        },
+        "sources": [
+          {
+            "label": "Gartmann et coll. 2023, Bioponics, Agronomy 13(6):1436",
+            "url": "https://doi.org/10.3390/agronomy13061436",
+            "grade": "A"
+          },
+          {
+            "label": "Kechasov et coll. 2021, engrais organique en hydroponie (tomate), Frontiers in Plant Science 12:680030",
+            "url": "https://doi.org/10.3389/fpls.2021.680030",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hygiene",
+      "icon": "glove",
+      "title": {
+        "fr": "Une matière à manipuler avec soin"
+      },
+      "text": {
+        "fr": "La matière organique crue peut porter des microbes. Lave-toi les mains après y avoir touché, et rince les légumes avant de les manger."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Lave-toi les mains après avoir touché la cuve ou la matière organique."
+          },
+          {
+            "fr": "Rince tes piments avant de les manger."
+          },
+          {
+            "fr": "Garde la solution loin des feuilles et des fruits."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne mets pas de matière organique crue ou mal décomposée dans la cuve."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Prudence de la page, non issue d'un essai de bioponie : les essais lus emploient du digestat traité (autoclavé, nitrifié) ou un compost fermenté, et ne parlent pas de microbes dangereux. Gartmann 2023 (A) décrit un travail propre qui évite le contact entre feuilles et solution pour limiter les risques de contamination, et rappelle les métaux lourds possibles dans les engrais. Pour une autre pratique voisine, la FAO (B) dit d'utiliser un compost entièrement décomposé et de toujours laver les légumes. Le conseil « ne mets pas de matière crue » est une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "Gartmann et coll. 2023, Bioponics, Agronomy 13(6):1436",
+            "url": "https://doi.org/10.3390/agronomy13061436",
+            "grade": "A"
+          },
+          {
+            "label": "FAO, Small-scale aquaponic food production (Fisheries and Aquaculture Technical Paper 589, 2014)",
+            "url": "https://openknowledge.fao.org/handle/20.500.14283/i4021e",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pour-un-piment",
+      "icon": "pepper",
+      "title": {
+        "fr": "Et pour un piment ?"
+      },
+      "text": {
+        "fr": "Aucun essai lu ne porte sur un piment fort en bioponie. C'est une voie d'expert, pas un premier système."
+      },
+      "details": {
+        "text": {
+          "fr": "Le seul essai de piment (doux) lu, Tong 2021 (A), emploie un compost fermenté dans un substrat et donne moins de fruits que la solution minérale ; il n'est pas une bioponie recirculée. Gartmann 2023 (A) conclut que la bioponie demande de l'engagement et de l'expérience, et que la recherche devrait améliorer la composition des engrais organiques pour les rendre aussi simples à utiliser que le minéral. « Pas un premier système » est un avis de la page, déduit de ces limites. Pour une voie plus simple, voir DWC ou Kratky ; pour la voie vivante avec poissons, voir Aquaponie."
+        },
+        "sources": [
+          {
+            "label": "Tong, Whitehead et Fawole 2021, hydroponie bokashi et conventionnelle (poivron), Plants 10(7):1281",
+            "url": "https://doi.org/10.3390/plants10071281",
+            "grade": "A"
+          },
+          {
+            "label": "Gartmann et coll. 2023, Bioponics, Agronomy 13(6):1436",
+            "url": "https://doi.org/10.3390/agronomy13061436",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eau-et-courant",
+      "icon": "shield",
+      "title": {
+        "fr": "Pompe, eau et courant"
+      },
+      "text": {
+        "fr": "La pompe et les prises sont tout près de l'eau. Un adulte branche et règle le matériel, sur une prise protégée : un différentiel coupe le courant en cas de fuite."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Demande à un adulte de débrancher avant de mettre les mains dans l'eau ou de nettoyer une pièce."
+          },
+          {
+            "fr": "Un adulte garde les câbles et les prises au sec, loin des éclaboussures."
+          },
+          {
+            "fr": "Fais brancher tout sur une prise protégée par un différentiel, qui coupe le courant s'il passe là où il ne doit pas."
+          },
+          {
+            "fr": "Si l'eau coule près d'une prise, n'y touche pas : appelle un adulte, qui coupe le courant."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne touche pas le matériel branché avec les mains mouillées, et ne pose pas de rallonge par terre près de l'eau."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cet écran reprend la page Sécurité électrique et eau : Ohio State Extension (B) pour la protection par un différentiel, Electrical Safety First (C) pour l'eau et les prises au jardin. Une pompe à air, une pompe à eau ou un biofiltre branchés demandent la même vigilance. Aucune source lue ne traite de la sécurité électrique de la bioponie. Garder les câbles au sec et débrancher avant de toucher l'eau sont aussi des prudences de la page. Que, si l'eau coule près d'une prise, il faille n'y pas toucher et appeler un adulte est une prudence de la page, sans source lue. L'enfant regarde ou aide sans toucher aux prises."
+        },
+        "sources": [
+          {
+            "label": "Ohio State University Extension, Grounding and GFCI protection (AEX-790.21, 2015)",
+            "url": "https://ohioline.osu.edu/factsheet/aex-79021",
+            "grade": "B"
+          },
+          {
+            "label": "Electrical Safety First, Staying safe in the garden",
+            "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety",
+            "grade": "C"
+          }
+        ]
+      }
+    }
+  ]
+}

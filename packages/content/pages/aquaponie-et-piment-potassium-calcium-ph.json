@@ -1,0 +1,390 @@
+{
+  "id": "aquaponie-et-piment-potassium-calcium-ph",
+  "domain": "14-hydroponie",
+  "title": {
+    "fr": "Aquaponie et piment : potassium, calcium, pH"
+  },
+  "level": 3,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu verras ce qui manque souvent à un piment en aquaponie, et pourquoi le pH y est un compromis."
+  },
+  "brief": {
+    "fr": "Aquaponie et piment : K, Ca, Fe souvent bas (aliment des poissons complet pour eux, pas pour les plantes), compromis de pH autour de 7 entre poissons, bactéries et plantes. Sources : FAO (B), essais A sur tomate/basilic/laitue (Yang et Kim, Tsoumalakou) et un essai sur piment et carpe (Sirakov, résultats minces et incohérents). Aucun essai lu sur un piment fort ni de dose pour piment ; l'essai de Kamal 2006 (poivron et tilapia) n'a pas pu être ouvert."
+  },
+  "body": [],
+  "related": [
+    "aquaponie-cultiver-avec-des-poissons",
+    "choisir-ses-poissons-pour-une-aquaponie",
+    "potassium",
+    "calcium",
+    "fer",
+    "ph-en-hydroponie",
+    "securite-electrique-et-eau",
+    "les-systemes-hydroponiques"
+  ],
+  "tags": [
+    "aquaponie",
+    "potassium",
+    "calcium",
+    "fer",
+    "pH"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-les-poissons-donnent",
+      "icon": "droplet",
+      "title": {
+        "fr": "Ce que les poissons n'apportent pas"
+      },
+      "text": {
+        "fr": "L'aliment des poissons est complet pour eux, pas pour les plantes. Avec le temps, il peut manquer du potassium, du calcium et du fer."
+      },
+      "details": {
+        "text": {
+          "fr": "FAO (B), section 6.2.4 : les poissons n'ont pas besoin des mêmes quantités de fer, de potassium et de calcium que les plantes ; même un système bien équilibré peut en manquer avec le temps, le plus souvent de fer, de potassium ou de calcium. Yang et Kim 2020 (A), eau osmosée pour écarter les minéraux de l'eau d'arrivée, poissons Nile tilapia, tomate, basilic et laitue : l'aliment apporte chaque jour environ 0,8 mg/L de potassium, soit près de 10 % de l'apport d'une hydroponie, et très peu de calcium (4 à 6 %) et de magnésium (1 à 2 %) ; en moyenne, la solution contenait 75 mg/L de potassium et 18 mg/L de calcium en aquaponie, contre 333 et 146 en hydroponie. Avec une eau du robinet, qui apporte du calcium, le tableau peut changer : l'essai ne le mesure pas. Aucun de ces essais ne porte sur un piment."
+        },
+        "sources": [
+          {
+            "label": "FAO, Small-scale aquaponic food production (Fisheries and Aquaculture Technical Paper 589, 2014)",
+            "url": "https://openknowledge.fao.org/handle/20.500.14283/i4021e",
+            "grade": "B"
+          },
+          {
+            "label": "Yang et Kim 2020, nutriments en aquaponie et en hydroponie (tomate, basilic, laitue), Water 12(5):1259",
+            "url": "https://doi.org/10.3390/w12051259",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-piment-fructifie",
+      "icon": "pepper",
+      "title": {
+        "fr": "Un piment qui fructifie"
+      },
+      "text": {
+        "fr": "Un piment qui fleurit et fructifie demande plus de potassium qu'une salade. Le potassium aide les fleurs à nouer et les fruits à mûrir."
+      },
+      "details": {
+        "text": {
+          "fr": "FAO (B) : les plantes à fruits demandent plus de potassium et de phosphore que les légumes-feuilles ; le potassium intervient dans la nouaison et la maturation des fruits, et un apport de potassium avant la floraison aide la nouaison en culture sans sol. Fiche poivron et piment de l'annexe 1 : le nitrate soutient la croissance au départ (20 à 120 mg/L), puis il faut davantage de potassium et de phosphore pour la floraison et la fructification. La fiche dit que les piments, doux comme forts (jalapeño, cayenne), peuvent être cultivés en aquaponie, plutôt en lit de substrat. Le manque propre à un piment fort n'a été mesuré par aucune source lue."
+        },
+        "sources": [
+          {
+            "label": "FAO, Small-scale aquaponic food production (Fisheries and Aquaculture Technical Paper 589, 2014)",
+            "url": "https://openknowledge.fao.org/handle/20.500.14283/i4021e",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trois-signes",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Trois manques, trois signes"
+      },
+      "text": {
+        "fr": "Chaque manque se voit à un endroit de la plante. Un signe seul ne prouve rien : le pH ou les racines peuvent être en cause."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Potassium : bords brûlés sur les vieilles feuilles"
+          },
+          {
+            "fr": "Calcium : jeunes feuilles déformées, fruit noir au bout"
+          },
+          {
+            "fr": "Fer : jeunes feuilles jaunes entre les nervures"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "FAO (B), section 6.2 : le manque de potassium donne des taches brûlées sur les vieilles feuilles ; le calcium, immobile dans la plante, se voit sur la pousse la plus récente (feuilles déformées en crochet, pourriture apicale de la tomate et de la courgette) ; le fer, immobile aussi, jaunit d'abord les jeunes feuilles. La FAO ajoute que des manques apparents indiquent parfois un pH hors plage. Le fruit noir au bout, signe connu du calcium sur le piment, vient de la page Calcium, pas de la FAO. Pour distinguer les causes, voir les pages Potassium, Calcium et Fer."
+        },
+        "sources": [
+          {
+            "label": "FAO, Small-scale aquaponic food production (Fisheries and Aquaculture Technical Paper 589, 2014)",
+            "url": "https://openknowledge.fao.org/handle/20.500.14283/i4021e",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-compromis-de-ph",
+      "icon": "science",
+      "title": {
+        "fr": "Un pH de compromis"
+      },
+      "text": {
+        "fr": "Poissons, bactéries et plantes n'aiment pas le même pH. On choisit un compromis autour de 7, plus haut que ce qu'on donne à un piment en eau."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Piment en solution : pH de 5,5 à 6"
+          },
+          {
+            "fr": "Bactéries : elles peinent sous un pH de 6"
+          },
+          {
+            "fr": "Poissons : la plupart supportent de 6 à 8,5"
+          },
+          {
+            "fr": "Compromis proposé : de 6 à 7"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "FAO (B), section 3.2 : la plupart des poissons d'aquaponie tolèrent un pH de 6,0 à 8,5, les bactéries nitrifiantes ont du mal sous 6, et la plage idéale de l'eau est de 6 à 7 ; sous 5 ou au-dessus de 8, le problème devient critique pour tout le système. Yang et Kim 2020 (A) tenaient l'aquaponie vers 7 avec des bases (potasse, chaux, soude), l'hydroponie vers 6, et notent des plages différentes selon les êtres (plantes 5,5 à 6, bactéries 7 à 8, tilapia 6 à 9) : les chiffres varient d'une source à l'autre. Tsoumalakou 2022 (A) : pH proche de 7,0 ; Sirakov 2024 (A) : 7,28 à 7,33. Pour le piment en eau, 5,5 à 6 vient de Oklahoma State (B), repris dans la page pH en hydroponie."
+        },
+        "sources": [
+          {
+            "label": "FAO, Small-scale aquaponic food production (Fisheries and Aquaculture Technical Paper 589, 2014)",
+            "url": "https://openknowledge.fao.org/handle/20.500.14283/i4021e",
+            "grade": "B"
+          },
+          {
+            "label": "Yang et Kim 2020, nutriments en aquaponie et en hydroponie (tomate, basilic, laitue), Water 12(5):1259",
+            "url": "https://doi.org/10.3390/w12051259",
+            "grade": "A"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-que-ca-change",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Ce que le pH change"
+      },
+      "text": {
+        "fr": "Plus le pH monte, plus le fer et le calcium deviennent difficiles à prendre. Dans un système mûr, des plantes s'en sortent parfois à 7 ou 8, mais cela reste à confirmer."
+      },
+      "details": {
+        "text": {
+          "fr": "FAO (B), sections 3.2 et 6.3.1 : à pH 7,5, des manques de fer, de phosphore et de manganèse peuvent apparaître (blocage des nutriments, surtout fer, calcium et magnésium). La FAO ajoute qu'un blocage serait moins courant dans un système aquaponique mûr qu'en hydroponie, parce que les racines, les bactéries et les champignons interagissent, et qu'un pH de 7 à 8 peut fonctionner : elle note que c'est un sujet de recherche en cours. Un pH plus haut rend aussi l'ammoniac plus toxique pour les poissons. Aucun essai lu ne mesure ce blocage sur un piment."
+        },
+        "sources": [
+          {
+            "label": "FAO, Small-scale aquaponic food production (Fisheries and Aquaculture Technical Paper 589, 2014)",
+            "url": "https://openknowledge.fao.org/handle/20.500.14283/i4021e",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-ajustements",
+      "icon": "flask",
+      "title": {
+        "fr": "Les ajustements d'un expert"
+      },
+      "text": {
+        "fr": "Un expert ajoute du fer chélaté, un fer protégé qui ne se précipite pas. Pour un fruitier, il corrige le pH avec une base de potassium."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Change le pH lentement : un adulte teste l'eau, puis ajuste par petits pas."
+          },
+          {
+            "fr": "Un adulte porte gants et lunettes pour tout acide ou toute base concentrée."
+          },
+          {
+            "fr": "Lis la notice de tout ajout : un excès peut nuire aux poissons."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Pas de bicarbonate de soude : il ajoute du sodium, mauvais pour les plantes."
+          },
+          {
+            "fr": "Pas d'acide citrique pour baisser le pH : il peut tuer les bactéries du biofiltre."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "FAO (B) : le fer s'ajoute sous forme chélatée (Fe-EDTA) car il précipite au-dessus de pH 7 ; la FAO propose environ 2 mg/L, ou 5 mL par m² de lit quand un manque est suspecté ; le calcium et le potassium arrivent avec le tampon de pH (hydroxydes, ou carbonates, plus sûrs), la FAO préférant le calcium aux légumes-feuilles et le potassium aux plantes à fruits ; le bicarbonate de soude ne doit jamais servir (sodium) ; l'acide citrique est antimicrobien ; concentrés : lunettes et gants, jamais d'eau versée sur l'acide ; un pH qui varie de plus de 0,3 par jour stresse les poissons. Tsoumalakou 2022 (A) : sur la laitue, fer plus potassium (1,2, 1,5 puis 2,6 kg/m² pour témoin, fer, fer plus potassium) ont presque doublé la récolte du fer seul, mais l'essai est petit, sur une salade, avec du calcium pulvérisé partout. Yang et Kim 2020 (A) conseillent sur tomate de compléter le calcium avant la fructification. Aucune dose pour un piment fort n'est donnée par une source lue : la page n'en propose pas. La prudence sur les ajouts est de la page."
+        },
+        "sources": [
+          {
+            "label": "FAO, Small-scale aquaponic food production (Fisheries and Aquaculture Technical Paper 589, 2014)",
+            "url": "https://openknowledge.fao.org/handle/20.500.14283/i4021e",
+            "grade": "B"
+          },
+          {
+            "label": "Tsoumalakou et coll. 2022, fer et potassium en aquaponie (laitue), Agriculture 12(8):1278",
+            "url": "https://doi.org/10.3390/agriculture12081278",
+            "grade": "A"
+          },
+          {
+            "label": "Yang et Kim 2020, nutriments en aquaponie et en hydroponie (tomate, basilic, laitue), Water 12(5):1259",
+            "url": "https://doi.org/10.3390/w12051259",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-essais-piment",
+      "icon": "search",
+      "title": {
+        "fr": "Ce qu'on a mesuré sur piment"
+      },
+      "text": {
+        "fr": "Peu d'essais ont suivi un piment en aquaponie. Aucun ne donne une dose pour un piment fort."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Piment « Sladka Shipka » avec des carpes : pH 7,3, tous les poissons vivants"
+          },
+          {
+            "fr": "Laitue : fer et potassium ajoutés ont presque doublé la récolte"
+          },
+          {
+            "fr": "Tomate : le calcium de l'eau a vite baissé pendant la fructification"
+          },
+          {
+            "fr": "Piment fort : aucun essai lu"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Sirakov et coll. 2024 (A) : piment « Sladka Shipka » sur billes d'argile avec des carpes (22 kg/m³), pH 7,28 à 7,33, survie des poissons de 100 % ; trois durées d'apport d'oligoéléments contre un témoin ; deux répétitions de 12 plants par variante, durée totale non indiquée ; les résultats de récolte sont minces et le texte se contredit (poids maximal à 6 h dans les résultats, à 4 h dans la conclusion) : l'essai ne permet aucune règle. Tsoumalakou 2022 (A, laitue) et Yang et Kim 2020 (A, tomate) : voir écrans précédents. Un essai de 2006 sur poivron et tilapia (Kamal, Egyptian Journal of Aquatic Biology and Fisheries) n'a pas pu être ouvert (connexion refusée) : il n'est pas cité. Aucune de ces études ne compare un piment fort en aquaponie et en hydroponie."
+        },
+        "sources": [
+          {
+            "label": "Sirakov et coll. 2024, piment et carpe en aquaponie, Plants 13(24):3566",
+            "url": "https://doi.org/10.3390/plants13243566",
+            "grade": "A"
+          },
+          {
+            "label": "Tsoumalakou et coll. 2022, fer et potassium en aquaponie (laitue), Agriculture 12(8):1278",
+            "url": "https://doi.org/10.3390/agriculture12081278",
+            "grade": "A"
+          },
+          {
+            "label": "Yang et Kim 2020, nutriments en aquaponie et en hydroponie (tomate, basilic, laitue), Water 12(5):1259",
+            "url": "https://doi.org/10.3390/w12051259",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hygiene",
+      "icon": "glove",
+      "title": {
+        "fr": "Les mains et la récolte"
+      },
+      "text": {
+        "fr": "Lave-toi les mains après avoir touché l'eau des poissons. Rince tes piments avant de les manger."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Lave-toi les mains avant et après avoir touché l'eau ou les poissons."
+          },
+          {
+            "fr": "Évite que l'eau des poissons mouille les feuilles et les fruits."
+          },
+          {
+            "fr": "Rince la récolte juste après la cueillette, puis avant de la manger."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne mets pas les mains nues dans l'eau si tu as une plaie."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "FAO (B), sections 5.3.3 et 8.6 : toujours se laver les mains, désinfecter le matériel de récolte, ne pas laisser l'eau toucher les produits, laver les légumes après la récolte puis avant de les manger, car s'il y a des microbes ils sont surtout dans l'eau ; ne pas travailler avec une plaie ouverte. Les excréments d'animaux à sang chaud (oiseaux, chiens, chats, rongeurs) peuvent apporter E. coli et Salmonella : garde les animaux loin du bassin."
+        },
+        "sources": [
+          {
+            "label": "FAO, Small-scale aquaponic food production (Fisheries and Aquaculture Technical Paper 589, 2014)",
+            "url": "https://openknowledge.fao.org/handle/20.500.14283/i4021e",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eau-et-courant",
+      "icon": "shield",
+      "title": {
+        "fr": "Pompe, eau et courant"
+      },
+      "text": {
+        "fr": "La pompe et les prises sont tout près de l'eau. Un adulte branche et règle le matériel, sur une prise protégée : un différentiel coupe le courant en cas de fuite."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Demande à un adulte de débrancher avant de mettre les mains dans l'eau ou de nettoyer une pièce."
+          },
+          {
+            "fr": "Un adulte garde les câbles et les prises au sec, loin des éclaboussures."
+          },
+          {
+            "fr": "Fais brancher tout sur une prise protégée par un différentiel, qui coupe le courant s'il passe là où il ne doit pas."
+          },
+          {
+            "fr": "Si l'eau coule près d'une prise, n'y touche pas : appelle un adulte, qui coupe le courant."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne touche pas le matériel branché avec les mains mouillées, et ne pose pas de rallonge par terre près de l'eau."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cet écran reprend la page Sécurité électrique et eau : Ohio State Extension (B) pour la protection par un différentiel, Electrical Safety First (C) pour l'eau et les prises au jardin. La FAO (B), section 8.6.1, dit aussi de toujours utiliser un disjoncteur différentiel, de ne jamais suspendre de fils au-dessus des bacs et de protéger câbles et prises des éclaboussures. Garder les câbles au sec et débrancher avant de toucher l'eau sont aussi des prudences de la page. Que, si l'eau coule près d'une prise, il faille n'y pas toucher et appeler un adulte est une prudence de la page, sans source lue. L'enfant regarde ou aide sans toucher aux prises."
+        },
+        "sources": [
+          {
+            "label": "FAO, Small-scale aquaponic food production (Fisheries and Aquaculture Technical Paper 589, 2014)",
+            "url": "https://openknowledge.fao.org/handle/20.500.14283/i4021e",
+            "grade": "B"
+          },
+          {
+            "label": "Ohio State University Extension, Grounding and GFCI protection (AEX-790.21, 2015)",
+            "url": "https://ohioline.osu.edu/factsheet/aex-79021",
+            "grade": "B"
+          },
+          {
+            "label": "Electrical Safety First, Staying safe in the garden",
+            "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety",
+            "grade": "C"
+          }
+        ]
+      }
+    }
+  ]
+}
