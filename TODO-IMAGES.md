@@ -3434,3 +3434,127 @@ Aucune photo libre posée. Les quatre pages sont publiées avec des pictos. Une 
 - Style : illustration éditoriale sobre en coupe, dans l'esprit de la charte § 2 (jamais enfantine)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Prompt : Coupe verticale d'un pot bas posé au-dessus d'un réservoir d'eau couvert. Deux mèches souples plongent dans l'eau et remontent dans la coco mêlée de grains blancs de perlite. Un petit trou de trop-plein fixe le niveau de l'eau. Le pot est plus bas que large. Fond neutre, traits nets. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune prise ni lampe.
+
+## Pages Mesurer l'humidité du sol, Tensiomètre, Cônes d'arrosage en céramique, Olla (2026-12-08)
+
+Aucune photo libre posée. Une image serait utile pour trois pages (pictos en attendant).
+
+### guide/tensiometre/pointe-ceramique.webp
+- Statut : todo
+- Écran : tensiometre / le-principe (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Un tensiomètre de jardin posé à plat sur un plan clair : un long tube transparent rempli d'eau, un petit cadran à aiguille au sommet, une pointe en céramique poreuse beige au bout. Fond calme. Aucun texte, aucun chiffre lisible, aucune lettre, aucune marque, aucune main.
+
+### guide/blumat/cone-en-terre.webp
+- Statut : todo
+- Écran : blumat / le-principe (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Un cône en céramique beige enterré dans le terreau d'un pot de piment, relié à un fin tuyau noir qui sort du cône et se termine près du pied de la plante. Un seul gros plan, fond calme. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
+
+### guide/olla/olla-enterree.webp
+- Statut : todo
+- Écran : olla / le-principe (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce, plante vue de côté. Un pot en terre cuite sans émail enterré jusqu'au col dans un bac de terre sombre, son ouverture couverte d'une tuile plate, entouré de jeunes plants de piment. La terre autour du pot est visiblement plus foncée, humide. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
+
+## Pages Nutrition, lot biostim (2026-12-08)
+
+Aucune photo libre posée. Les quatre pages sont publiées avec des pictos. Une image serait utile pour deux écrans.
+
+### guide/frass-d-insectes/frass-de-larves.webp
+- Statut : todo
+- Écran : frass-d-insectes / ce-que-c-est (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie macro éditoriale réaliste, lumière naturelle douce, vue de dessus. Un petit tas de frass d'insectes, de fins granulés bruns foncés, posé sur un plan clair, avec quelques larves de ténébrion sur le côté. Fond neutre et calme. Aucune main, aucun texte, aucun chiffre, aucune lettre, aucune marque.
+
+### guide/preparations-maison-knf-jadam/couvercle-respirant.webp
+- Statut : todo
+- Écran : preparations-maison-knf-jadam / gaz-et-odeurs (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Un bocal en verre posé sur une table claire, fermé par un tissu clair attaché avec un élastique, sans couvercle serré. À côté, un deuxième bocal avec un couvercle vissé barré d'une croix rouge simple. Aucune main, aucun texte, aucun chiffre, aucune lettre, aucune marque.
+
+## Pages Cuisiner, lot doux (2026-12-08)
+
+Aucune photo libre posée (aucune licence lue). Les quatre pages sont publiées avec des pictos. Une image serait utile pour trois écrans.
+
+### guide/piments-doux-a-rotir-et-a-farcir-corno-di-toro-marconi-jimmy-nardello-piquillo-poblano/cornes-italiennes.webp
+- Statut : todo
+- Écran : piments-doux-a-rotir-et-a-farcir-corno-di-toro-marconi-jimmy-nardello-piquillo-poblano / cornes (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce, vue de dessus sur un plan clair. Trois piments doux longs et effilés posés côte à côte, un rouge, un jaune, un vert virant au rouge, avec une règle en bois pour l'échelle. Aucune main, aucun texte, aucun chiffre, aucune lettre, aucune marque.
+
+### guide/chinense-et-baccatum-sans-piquant-habanada-trinidad-perfume-aji-dulce-biquinho-aji-delight/habanada-biquinho.webp
+- Statut : todo
+- Écran : chinense-et-baccatum-sans-piquant-habanada-trinidad-perfume-aji-dulce-biquinho-aji-delight / habanada (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Sur un plan clair, des piments orange vif effilés et en zigzag, et à côté de petits piments rouges à bout pointu en forme de bec. Aucune main, aucun texte, aucun chiffre, aucune lettre, aucune marque.
+
+### guide/piments-doux-a-secher-et-a-moudre-paprika-nora-ancho-senise-espelette/piments-secs.webp
+- Statut : todo
+- Écran : piments-doux-a-secher-et-a-moudre-paprika-nora-ancho-senise-espelette / pourquoi (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Une corde de piments rouges séchés suspendue devant un mur clair, et sur une table en bois un petit bol de poudre rouge et quelques piments secs sombres. Aucune main, aucun texte, aucun chiffre, aucune lettre, aucune marque.
+
+# Entrées TODO-IMAGES à reporter (lot gel, 2026-12-08)
+
+Aucune photo libre posée. Une image serait utile pour les écrans ci-dessous (pictos en attendant).
+
+### guide/proteger-un-piment-d-un-gel-leger-voile-paillage-mur-pot-rentre-une-nuit/voile-sur-arceaux.webp
+- Statut : todo
+- Taille : 1600 px de large, vertical 4:5
+- Style : photoréaliste (style commun de la charte § 2)
+- Prompt : Un jeune plant de piment en pleine terre couvert le soir par un voile blanc léger posé sur trois arceaux de fil de fer, les bords retenus au sol par des pierres, herbe givrée au petit matin, lumière douce bleutée, le voile ne touche pas les feuilles, aucun texte.
+
+### guide/proteger-un-piment-d-un-gel-leger-voile-paillage-mur-pot-rentre-une-nuit/pot-contre-un-mur.webp
+- Statut : todo
+- Taille : 1600 px de large, vertical 4:5
+- Style : photoréaliste
+- Prompt : Un pot de piment posé tout contre un mur de pierre éclairé par le soleil du soir, un second pot rentré dans l'entrée d'une maison au second plan, lumière chaude, aucun texte.
+
+### guide/altitude-et-saison/versant-et-creux.webp
+- Statut : todo
+- Taille : 1600 px de large, vertical 4:5
+- Style : photoréaliste
+- Prompt : Un petit vallon de montagne à l'aube, une brume froide qui s'amasse au fond du creux et une pente ensoleillée au-dessus avec un potager en pots, aucun texte.
+
+### guide/miser-sur-l-automne-rocotos-et-varietes-tardives-mais-resistantes/rocoto-automne.webp
+- Statut : todo
+- Taille : 1600 px de large, vertical 4:5
+- Style : photoréaliste
+- Prompt : Un plant de rocoto en pot dehors contre le mur d'une maison en automne, fruits épais rouges et verts, feuilles velues, lumière basse de fin de journée, aucun texte.
+
+## Pages Sol vivant, lot solvivant3 (2026-12-08)
+
+Aucune photo libre posée : les quatre pages sont publiées avec des pictos. Deux images seraient utiles.
+
+### guide/top-dressing/amendement-sous-paillis.webp
+- Statut : todo
+- Écran : top-dressing / s-geste (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Une main gantée écarte un paillis de paille sur la terre sombre d'un grand pot où pousse un piment, et dépose une fine couche de compost mûr loin de la tige. Aucun texte, aucun chiffre, aucune lettre, aucune marque.
+
+### guide/amendement-equilibre/trois-matieres-amendement.webp
+- Statut : todo
+- Écran : amendement-equilibre / s-chiffres (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce, vue de dessus. Trois petits bols identiques sur une table en bois : du compost mûr brun foncé, du lombricompost en grumeaux fins, de la farine de luzerne verte. Aucune main, aucun texte, aucun chiffre, aucune lettre, aucune marque.
