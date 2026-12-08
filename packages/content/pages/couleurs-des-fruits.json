@@ -30,7 +30,7 @@
       "id": "trois-familles",
       "icon": "science",
       "title": { "fr": "Trois familles de pigments" },
-      "text": { "fr": "Un pigment est une substance colorée. La couleur d'un fruit dépend du mélange de trois familles de pigments." },
+      "text": { "fr": "Un pigment est une substance colorée. La couleur d'un fruit dépend surtout du mélange de trois familles de pigments." },
       "block": {
         "kind": "infoRow",
         "items": [
@@ -63,13 +63,13 @@
       "id": "le-rouge",
       "icon": "fire",
       "title": { "fr": "Le rouge : la capsanthine" },
-      "text": { "fr": "Le rouge d'un piment mûr vient surtout de la capsanthine, un caroténoïde. On ne la trouve que chez les Capsicum, le genre du piment." },
+      "text": { "fr": "Le rouge d'un piment mûr vient surtout de la capsanthine, un caroténoïde. Elle est typique du genre Capsicum, celui du piment." },
       "block": {
         "kind": "callout",
         "text": { "fr": "Ne confonds pas la capsanthine, qui colore en rouge, et la capsaïcine, qui fait le piquant." }
       },
       "details": {
-        "text": { "fr": "Wang et collègues (2023, revue, A) : la capsanthine et la capsorubine sont les principaux pigments de la couleur d'un fruit rouge mûr, et les variétés qui passent du vert au rouge ont une teneur totale en caroténoïdes plus haute à maturité. Kovács et collègues (2022, A) : la capsanthine est un pigment rouge fabriqué seulement chez les Capsicum. La revue de Wang écrit « capsaicin » à plusieurs endroits où elle veut dire capsanthine, ces phrases sont lues ainsi, d'après le nom de l'enzyme CCS, capsanthine-capsorubine synthase. La capsaïcine, elle, est la molécule du piquant : voir « Capsaïcine »." },
+        "text": { "fr": "Wang et collègues (2023, revue, A) : la capsanthine et la capsorubine sont les principaux pigments de la couleur d'un fruit rouge mûr, et les variétés qui passent du vert au rouge ont une teneur totale en caroténoïdes plus haute à maturité. Kovács et collègues (2022, A) écrivent que la capsanthine est un pigment rouge fabriqué seulement chez les Capsicum : la page ne l'a pas vérifié ailleurs. La revue de Wang écrit « capsaicin » à plusieurs endroits où elle veut dire capsanthine, ces phrases sont lues ainsi, d'après le nom de l'enzyme CCS, capsanthine-capsorubine synthase. La capsaïcine, elle, est la molécule du piquant : voir « Capsaïcine »." },
         "sources": [
           { "label": "Wang et al. 2023, Pigment Biosynthesis and Molecular Genetics of Fruit Color in Pepper, Plants", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10255413/", "grade": "A" },
           { "label": "Kovács et al. 2022, Ripening-Induced Changes in the Nutraceutical Compounds of Differently Coloured Pepper Breeding Lines, Antioxidants", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9027134/", "grade": "A" }
@@ -80,7 +80,11 @@
       "id": "jaune-et-orange",
       "icon": "sun",
       "title": { "fr": "Le jaune et l'orange" },
-      "text": { "fr": "Chez des piments jaunes à maturité, le gène, une instruction de la plante, qui fabrique la capsanthine ne marche plus. Pour l'orange, les chercheurs ne s'accordent pas encore sur le gène en cause." },
+      "text": { "fr": "Chez des piments jaunes, le gène (une instruction de la plante) qui fabrique la capsanthine ne marche plus. Le jaune et l'orange viennent alors d'autres caroténoïdes." },
+      "block": {
+        "kind": "callout",
+        "text": { "fr": "Pour l'orange, des chercheurs ne s'accordent pas encore sur le gène en cause." }
+      },
       "details": {
         "text": { "fr": "Wang et collègues (2023, revue, A) : le gène CCS, qui fabrique la capsanthine et la capsorubine, est actif dans les fruits rouges et absent ou abîmé dans des fruits jaunes. Le changement diffère selon les piments jaunes étudiés : une suppression de 240 paires de bases, un changement d'une seule base, ou une mutation du début du gène. Les fruits jaunes et orange mûrs contiennent d'autres caroténoïdes, comme la violaxanthine. Pour l'orange, des travaux désignent le gène PSY (en le freinant, des chercheurs ont obtenu des fruits orange), d'autres notent que PSY est présent aussi dans les fruits rouges et que le gène CHY2 pourrait aussi jouer, dans un mutant orange obtenu en laboratoire. La revue conclut que le mécanisme n'est pas élucidé. Le mot « mutation » est expliqué dans « Comment naît une variété »." },
         "sources": [
@@ -92,7 +96,7 @@
       "id": "le-violet-et-le-noir",
       "icon": "flower",
       "title": { "fr": "Le violet et le presque noir" },
-      "text": { "fr": "Chez des fruits jeunes, le violet et le presque noir viennent des anthocyanes, rangées dans de petites poches de la cellule. Le presque noir contient aussi beaucoup de chlorophylle." },
+      "text": { "fr": "Chez des fruits jeunes, le violet et le presque noir viennent des anthocyanes, rangées dans de petites poches de la cellule. Les deux contiennent aussi de la chlorophylle, plus encore le presque noir." },
       "details": {
         "text": { "fr": "Wang et collègues (2023, revue, A) : les fruits jeunes violets et presque noirs contiennent surtout des anthocyanes et de la chlorophylle, et les presque noirs en contiennent beaucoup plus que les violets, avec une teneur en chlorophylle 14 fois plus haute dans un travail cité. Ces fruits sont décrits comme rares dans les ressources de sélection. Kovács et collègues (2022, A) : les anthocyanes sont rangées dans les vacuoles de la cellule. Ce que dit la page « Tige violette » sur le froid et le phosphore concerne les feuilles et les tiges, pas la couleur des fruits." },
         "sources": [
