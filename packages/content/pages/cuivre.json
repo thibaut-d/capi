@@ -1,0 +1,404 @@
+{
+  "id": "cuivre",
+  "domain": "10-nutrition",
+  "title": {
+    "fr": "Cuivre"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras pourquoi un vrai manque de cuivre est rare, et pourquoi on n'en ajoute jamais au hasard."
+  },
+  "brief": {
+    "fr": "Fiche d'élément (approche connaissance). Rôle : enzymes, chlorophylle, photosynthèse (UMN B, Wisconsin B). Manque : rare ; peu mobile ; légumes : jeunes feuilles vert bleuté puis jaunes, haut flétri, bout freiné qui meurt, peu de fleurs (UMN) ; Cornell. Aucune source lue ne décrit le cuivre sur piment : dit. Causes : sols organiques ou tourbeux, sableux, pH au-dessus de 7,5, chaulage excessif (UMN, Wisconsin) ; coco en demande plus que la tourbe (Purdue). Vérifier : analyse de feuille ; test de sol peu fiable (Wisconsin). Gestes : cause d'abord, aucune dose ; marge étroite et toxicité qui dure (UMN, Wisconsin). Excès renvoyé vers Excès d'oligoéléments. Picto."
+  },
+  "body": [],
+  "related": [
+    "oligoelements",
+    "bore",
+    "fer",
+    "exces-d-oligoelements-mn-zn-cu-fe",
+    "ph-trop-haut",
+    "ph-trop-bas",
+    "comprendre-le-ph",
+    "mesurer-le-ph",
+    "fertiliser-en-coco",
+    "corriger-une-carence-verifier-avant-d-agir",
+    "lire-les-feuilles-d-un-piment",
+    "carence-ou-probleme-racinaire",
+    "lire-une-etiquette-d-engrais",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
+  ],
+  "tags": [
+    "nutrition",
+    "cuivre",
+    "carence",
+    "oligoélément",
+    "élément nutritif"
+  ],
+  "screens": [
+    {
+      "id": "ce-qu-il-fait",
+      "icon": "leaf",
+      "title": {
+        "fr": "À quoi sert le cuivre"
+      },
+      "text": {
+        "fr": "Le cuivre aide des enzymes, ces petites machines qui lancent les réactions de la plante, et la fabrication de la chlorophylle. Il en faut très, très peu."
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Minnesota : le cuivre sert à de nombreuses activités d'enzymes, à la chlorophylle et à la production de graines. Wisconsin : les enzymes à cuivre jouent un rôle dans la photosynthèse, la respiration et la fabrication de la lignine ; trop peu de cuivre retarde la floraison et peut rendre le pollen stérile. Texas A&M AgriLife (tableau 1) : le cuivre sert à l'activité des enzymes, la plante le prend sous forme d'ions Cu2+, et son besoin figure parmi les plus faibles. La page Oligoéléments dit ce que veut dire « oligo »."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Copper for crop production",
+            "url": "https://extension.umn.edu/micro-and-secondary-macronutrients/copper-crop-production",
+            "grade": "B"
+          },
+          {
+            "label": "University of Wisconsin Extension, A2527, Soil and applied copper (Schulte et Kelling)",
+            "url": "https://corn.aae.wisc.edu/Management/pdfs/a2527.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Texas A&M AgriLife Extension, Essential nutrients for plants",
+            "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quand-il-manque",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Un manque rare"
+      },
+      "text": {
+        "fr": "Un vrai manque de cuivre est rare. Sur les légumes décrits, les jeunes feuilles virent au vert bleuté puis au jaune, et le haut du plant se flétrit."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Jeunes feuilles : vert bleuté puis jaune"
+          },
+          {
+            "fr": "Haut du plant flétri, bout de pousse freiné qui peut mourir"
+          },
+          {
+            "fr": "Peu ou pas de fleurs"
+          },
+          {
+            "fr": "Aucune source lue ne décrit le cuivre sur un piment"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Minnesota : la plupart des sols fournissent assez de cuivre ; le cuivre est peu mobile, les signes apparaissent d'abord sur les jeunes tissus ; chez les légumes, les jeunes feuilles peuvent virer au vert bleuté avant de jaunir, le haut du plant se flétrit, le point de croissance est freiné et finit par mourir, et les plants ne fleurissent souvent pas ; les légumes sensibles cités sont l'oignon, la laitue et la carotte. Wisconsin : les manques sont rares, avec surtout des céréales, de la laitue ou de l'oignon en sol organique acide ; chez les plantes à larges feuilles, le haut se flétrit, le point de croissance peut mourir et les feuilles du haut virent au vert bleuté, mais les signes sont mal définis tant que le manque n'est pas sévère. Cornell : le cuivre jaunit les jeunes feuilles et freine la croissance. Ces descriptions ne portent pas sur le piment."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Copper for crop production",
+            "url": "https://extension.umn.edu/micro-and-secondary-macronutrients/copper-crop-production",
+            "grade": "B"
+          },
+          {
+            "label": "University of Wisconsin Extension, A2527, Soil and applied copper (Schulte et Kelling)",
+            "url": "https://corn.aae.wisc.edu/Management/pdfs/a2527.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a-ne-pas-confondre",
+      "icon": "eye",
+      "title": {
+        "fr": "À ne pas confondre"
+      },
+      "text": {
+        "fr": "Un haut flétri ou un bout de pousse mort a bien d'autres causes. Le bore, l'eau et les racines passent avant le cuivre."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Bore : le bout de pousse peut mourir aussi, voir « Bore »"
+          },
+          {
+            "fr": "Fer : jeunes feuilles jaunes, voir « Fer »"
+          },
+          {
+            "fr": "Pot trop sec, trop mouillé ou racines abîmées : le plant flétrit aussi"
+          },
+          {
+            "fr": "Trop de cuivre : voir « Excès d'oligoéléments »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass (bore) : mort du bout de la pousse, Wisconsin et UMN (cuivre) : même signe dans leurs descriptions. Cornell : le jaune des jeunes feuilles vient du cuivre, du soufre, du nickel, et le fer jaunit entre les nervures. Le flétrissement par l'eau ou les racines est une prudence de la page, que les sources sur le cuivre ne traitent pas : voir « Carence ou problème racinaire ? ». Aucune source lue ne dit comment séparer un manque de cuivre d'un autre sur un piment."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Copper for crop production",
+            "url": "https://extension.umn.edu/micro-and-secondary-macronutrients/copper-crop-production",
+            "grade": "B"
+          },
+          {
+            "label": "University of Wisconsin Extension, A2527, Soil and applied copper (Schulte et Kelling)",
+            "url": "https://corn.aae.wisc.edu/Management/pdfs/a2527.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Extension, Boron deficiency (vegetable program)",
+            "url": "https://www.umass.edu/agriculture-food-environment/vegetable/fact-sheets/boron-deficiency",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ou-il-manque",
+      "icon": "pot",
+      "title": {
+        "fr": "Où il manque, et pourquoi"
+      },
+      "text": {
+        "fr": "Le cuivre manque surtout dans les sols très riches en matière organique, ou sableux. Un pH au-dessus de 7,5 est à surveiller."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Sol tourbeux ou très organique : la matière organique retient le cuivre"
+          },
+          {
+            "fr": "Sol sableux"
+          },
+          {
+            "fr": "pH au-dessus de 7,5 : à surveiller"
+          },
+          {
+            "fr": "Trop chauler fait baisser le cuivre disponible"
+          },
+          {
+            "fr": "Coco : elle en demande plus que la tourbe"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Minnesota : les manques se voient dans les sols tourbeux riches en matière organique, plus souvent dans les sols sableux que dans les limons et argiles ; les sols à pH de 7,5 et plus sont à surveiller avec les cultures sensibles. Wisconsin : la matière organique retient le cuivre plus que tout autre oligoélément, donc les sols organiques en manquent plus que les sols minéraux ; monter le pH en chaulant réduit le cuivre disponible, et il faut éviter de dépasser le pH conseillé de chaque type de sol. UC IPM (pH) : sous environ 5,5, des signes de toxicité du cuivre peuvent apparaître. Purdue (HO-255-W, substrats de serre) : les substrats à la coco demandent plus de cuivre, de calcium, de soufre et de fer que la tourbe. Aucune source lue ne mesure le cuivre dans un terreau de pot ni ne parle de l'eau d'arrosage pour le cuivre."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Copper for crop production",
+            "url": "https://extension.umn.edu/micro-and-secondary-macronutrients/copper-crop-production",
+            "grade": "B"
+          },
+          {
+            "label": "University of Wisconsin Extension, A2527, Soil and applied copper (Schulte et Kelling)",
+            "url": "https://corn.aae.wisc.edu/Management/pdfs/a2527.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, pH problems",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISORDERS/phproblems.html",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verifier",
+      "icon": "search",
+      "title": {
+        "fr": "Vérifie avant d'agir"
+      },
+      "text": {
+        "fr": "Le cuivre est rarement la cause. Contrôle l'eau, les racines, le pH et le bore, puis fais tester une feuille."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Le pot : lourd et mouillé, ou léger et sec ?"
+          },
+          {
+            "fr": "Les racines, avec un adulte : voir « Carence ou problème racinaire ? »"
+          },
+          {
+            "fr": "Le pH de l'eau qui sort du pot : voir « Mesurer le pH »"
+          },
+          {
+            "fr": "L'engrais complet contient-il déjà du cuivre ? Relis l'étiquette"
+          },
+          {
+            "fr": "Un adulte fait tester une feuille par un laboratoire"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Minnesota : des tests de sol et de feuille sont recommandés, le test de sol est le meilleur indicateur sur sol organique, et une analyse de feuille confirme un manque. Wisconsin : aucun test de sol fiable n'existe pour ses sols, et une analyse de feuille confirme un manque ; ne pas apporter de cuivre tant que l'analyse ne l'a pas confirmé. Les seuils de feuille de ces sources viennent de la luzerne, du maïs, du blé, du soja et de la pomme de terre : aucun n'est repris pour le piment. Aucune source lue ne dit où faire tester un terreau de pot. L'ordre suit « Corriger une carence : vérifier avant d'agir », par facilité de contrôle."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Copper for crop production",
+            "url": "https://extension.umn.edu/micro-and-secondary-macronutrients/copper-crop-production",
+            "grade": "B"
+          },
+          {
+            "label": "University of Wisconsin Extension, A2527, Soil and applied copper (Schulte et Kelling)",
+            "url": "https://corn.aae.wisc.edu/Management/pdfs/a2527.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "que-faire",
+      "icon": "shield",
+      "title": {
+        "fr": "Pas de cuivre au hasard"
+      },
+      "text": {
+        "fr": "Règle d'abord l'eau, les racines et le pH. Un adulte n'ajoute du cuivre que si une analyse le confirme, à la dose de l'étiquette."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Fais mesurer le pH, puis change une seule chose à la fois"
+          },
+          {
+            "fr": "Si une analyse confirme un manque, un adulte lit l'étiquette et dose, avec gants et lunettes"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N'ajoute pas de cuivre sur la seule couleur d'une feuille"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Minnesota : le cuivre se donne en sulfate de cuivre au sol, ou en pulvérisation sur les feuilles ; il n'est pas recommandé sur sols minéraux du Minnesota faute de recherche. Wisconsin : n'appliquer qu'après une analyse de feuille qui vérifie un manque, et arrêter les apports passé une quantité cumulée pour éviter la toxicité. Les doses lues sont à l'acre, pour des céréales et des légumes de champ : aucune n'est reprise ici, et aucune source lue ne traite un produit de cuivre sur piment en pot."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Copper for crop production",
+            "url": "https://extension.umn.edu/micro-and-secondary-macronutrients/copper-crop-production",
+            "grade": "B"
+          },
+          {
+            "label": "University of Wisconsin Extension, A2527, Soil and applied copper (Schulte et Kelling)",
+            "url": "https://corn.aae.wisc.edu/Management/pdfs/a2527.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "glove",
+      "title": {
+        "fr": "Engrais et sels en sécurité"
+      },
+      "text": {
+        "fr": "Range tout produit hors de portée des enfants et des animaux. Un adulte le dose et le manipule, avec des gants et des lunettes."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Produit sur la peau : rince longtemps à l'eau et préviens un adulte"
+          },
+          {
+            "fr": "Produit dans l'œil ? Rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil. Voir « Que faire en cas de contact avec les yeux ? »"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne mélange pas deux produits, sauf si l'étiquette le demande"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : un engrais est irritant, on rince la peau et les yeux, et on appelle un centre antipoison en cas d'ingestion ; il se range hors de portée des enfants. Les gants et les lunettes pour un produit concentré, le dosage par un adulte et le non-mélange de deux produits (sauf si l'étiquette le demande) sont des prudences de la page, alignées sur « Excès d'oligoéléments » : aucune fiche lue ne les écrit pour ce produit. Le rinçage de l'œil suit la page « Que faire en cas de contact avec les yeux ? ». Aucune dose n'est donnée ici : on suit l'étiquette."
+        },
+        "sources": [
+          {
+            "label": "Poison Control, Lawn chemicals",
+            "url": "https://www.poison.org/articles/lawn-chemicals",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quand-il-y-en-a-trop",
+      "icon": "scales",
+      "title": {
+        "fr": "Quand il y en a trop"
+      },
+      "text": {
+        "fr": "L'écart entre assez et trop de cuivre est étroit, et l'excès dure longtemps. La page « Excès d'oligoéléments » en parle."
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Minnesota : marge étroite entre manque et toxicité ; en cas d'apports répétés, de boues d'épuration, de fumier de porc ou de vache, une toxicité peut apparaître, elle persiste longtemps et se corrige mal à cause de la faible solubilité du cuivre ; un cuivre en excès gêne la germination, les racines et la vigueur. Wisconsin : l'emploi répété de bouillie bordelaise (un fongicide au cuivre) et de fumier de porc a causé des toxicités qui durent des années, avec moins de levée, de vigueur et de fer disponible. UC IPM (pH) : sous environ 5,5, des signes de toxicité du cuivre peuvent apparaître. Aucune source lue ne décrit un excès de cuivre sur piment : la page « Excès d'oligoéléments (Mn, Zn, Cu, Fe) » le dit."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Copper for crop production",
+            "url": "https://extension.umn.edu/micro-and-secondary-macronutrients/copper-crop-production",
+            "grade": "B"
+          },
+          {
+            "label": "University of Wisconsin Extension, A2527, Soil and applied copper (Schulte et Kelling)",
+            "url": "https://corn.aae.wisc.edu/Management/pdfs/a2527.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, pH problems",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISORDERS/phproblems.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "si-les-feuilles-jaunissent",
+      "icon": "droplet",
+      "title": {
+        "fr": "Si tes jeunes feuilles jaunissent"
+      },
+      "text": {
+        "fr": "Va à la page « Jaunissement entre les nervures » : elle te guide pas à pas, du pot jusqu'au pH."
+      }
+    }
+  ]
+}

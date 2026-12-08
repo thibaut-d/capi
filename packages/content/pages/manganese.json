@@ -1,0 +1,426 @@
+{
+  "id": "manganese",
+  "domain": "10-nutrition",
+  "title": {
+    "fr": "Manganèse"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras reconnaître le jaune des jeunes feuilles dû au manganèse, et pourquoi on le confond avec le fer."
+  },
+  "brief": {
+    "fr": "Fiche d'élément (approche connaissance), modèle des pages Fer, Magnésium, Calcium. Rôle : photosynthèse, enzymes (UMN B, Texas A&M B). Manque : peu mobile, jeunes feuilles, jaune entre les nervures vertes ; NC State décrit tomate et piment ensemble (ralentissement, moins de fleurs et de fruits). Sosies : fer, zinc, herbicide (UMN, UC IPM). Causes : pH haut, sols sableux ou organiques, froid et humide, sec, excès de calcium, magnésium, phosphore (UMN, NC State). Vérifier : eau, racines, pH puis laboratoire ; test DTPA non calibré pour les légumes (UMN). Gestes : cause d'abord ; produits (sulfate, chélate, pulvérisation) cités sans dose, adulte. Excès renvoyé vers Excès d'oligoéléments. Aucune source lue ne décrit le manganèse sur un piment en pot : dit dans les détails. Pas de photo libre : picto."
+  },
+  "body": [],
+  "related": [
+    "oligoelements",
+    "fer",
+    "zinc",
+    "magnesium",
+    "jaunissement-entre-les-nervures",
+    "ph-trop-haut",
+    "ph-trop-bas",
+    "comprendre-le-ph",
+    "mesurer-le-ph",
+    "exces-d-oligoelements-mn-zn-cu-fe",
+    "corriger-une-carence-verifier-avant-d-agir",
+    "lire-les-feuilles-d-un-piment",
+    "carence-ou-probleme-racinaire",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
+  ],
+  "tags": [
+    "nutrition",
+    "manganèse",
+    "chlorose",
+    "carence",
+    "pH",
+    "oligoélément",
+    "élément nutritif"
+  ],
+  "screens": [
+    {
+      "id": "ce-qu-il-fait",
+      "icon": "leaf",
+      "title": {
+        "fr": "À quoi sert le manganèse"
+      },
+      "text": {
+        "fr": "Le manganèse aide la plante à faire sa photosynthèse, c'est-à-dire à fabriquer ses sucres avec la lumière. Il en faut très peu : c'est un oligoélément."
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Minnesota : le manganèse est requis pour la photosynthèse, le métabolisme de l'azote, la fabrication de la lignine (la matière qui durcit les tiges), la croissance des racines et l'activation de nombreux systèmes d'enzymes. Texas A&M AgriLife (tableau 1) : il sert à l'activité des enzymes et à la pigmentation, et la plante le prend sous forme d'ions Mn2+. Les besoins sont très faibles, donc c'est un micronutriment. La page Oligoéléments dit ce que veut dire « oligo »."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Manganese in Minnesota soils",
+            "url": "https://extension.umn.edu/micro-and-secondary-macronutrients/manganese-minnesota-soils",
+            "grade": "B"
+          },
+          {
+            "label": "Texas A&M AgriLife Extension, Essential nutrients for plants",
+            "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quand-il-manque",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Quand il manque"
+      },
+      "text": {
+        "fr": "Le manganèse se déplace très peu dans la plante. Le manque se voit donc sur les jeunes feuilles, jaunes entre les nervures restées vertes."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Jeunes feuilles, en haut : jaunes entre les nervures vertes"
+          },
+          {
+            "fr": "Croissance ralentie, moins de fleurs et de fruits (décrit pour tomate et piment ensemble)"
+          },
+          {
+            "fr": "Cas fort : zones brunes et mortes sur les feuilles (décrit sur le soja)"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Minnesota : le manganèse est très peu mobile, les signes apparaissent d'abord sur les jeunes tissus, et le signe courant est un jaune entre les nervures des jeunes feuilles, nervures restées vert foncé. Chez le soja, un manque fort laisse des zones brunes et mortes. NC State (tomate, piment et choux, décrits ensemble) : jaune entre les nervures sur la pousse neuve, croissance ralentie, tiges cassantes, moins de fleurs et de fruits noués. Cornell range le manganèse parmi les éléments qui jaunissent entre les nervures sur les jeunes feuilles. Aucune source lue ne décrit ces signes sur un piment en pot, ni ne dit à quelle fréquence ils se voient."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Manganese in Minnesota soils",
+            "url": "https://extension.umn.edu/micro-and-secondary-macronutrients/manganese-minnesota-soils",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension, The importance of manganese in vegetable crop nutrition in North Carolina",
+            "url": "https://content.ces.ncsu.edu/the-importance-of-manganese-in-vegetable-crop-nutrition-in-north-carolina",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a-ne-pas-confondre",
+      "icon": "eye",
+      "title": {
+        "fr": "À ne pas confondre"
+      },
+      "text": {
+        "fr": "Le fer donne un jaune très proche, et on confond souvent les deux. Un produit contre les herbes peut aussi copier ce jaune."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Fer : même jaune sur les jeunes feuilles, voir la page « Fer »"
+          },
+          {
+            "fr": "Zinc : aspect proche aussi, voir la page « Zinc »"
+          },
+          {
+            "fr": "Magnésium : jaune entre les nervures aussi, mais sur les feuilles du bas"
+          },
+          {
+            "fr": "Produit contre les herbes (glyphosate) : peut donner un jaune semblable"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Minnesota : ces signes peuvent souvent être confondus avec ceux du fer ; chez les plantes à deux feuilles, les bandes vertes le long des nervures sont souvent plus larges avec le manganèse, en arête de poisson. Après un traitement au glyphosate, des signes proches du manque de manganèse peuvent apparaître, d'abord passagers. UC IPM (page Zinc) : le manque de zinc ressemble à celui du fer, du manganèse ou à un dégât d'herbicide. Cornell : le magnésium jaunit aussi entre les nervures, et des causes sans lien avec l'engrais donnent des signes proches. L'arête de poisson vient de grandes cultures et de la tomate, pas du piment : ne la prends pas comme preuve. Seul un test par un laboratoire tranche."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Manganese in Minnesota soils",
+            "url": "https://extension.umn.edu/micro-and-secondary-macronutrients/manganese-minnesota-soils",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Zinc deficiency",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/zinc-deficiency/",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-ph",
+      "icon": "flask",
+      "title": {
+        "fr": "Un pH haut le cache"
+      },
+      "text": {
+        "fr": "Quand le pH monte, le manganèse devient plus dur à prendre, même s'il est là. À l'inverse, un pH très bas peut en laisser entrer trop."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "pH haut : moins de manganèse pris par les racines"
+          },
+          {
+            "fr": "Trop de chaux dans le terreau : même effet"
+          },
+          {
+            "fr": "pH très bas : risque d'en prendre trop, voir « Excès d'oligoéléments »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Minnesota : le manque est probable dans les sols sableux très lessivés et les sols organiques ou tourbeux au-dessus de pH 6,0, et dans les sols calcaires dès pH 6,5 ; quand le pH baisse, le manganèse disponible monte, et il peut devenir toxique en dessous de pH 5,0. NC State : un sol alcalin (pH au-dessus de 7,5) limite fortement le manganèse, la plage de 6,0 à 6,8 est visée, et trop chauler en réduit l'absorption. UC IPM (pH) : un pH haut donne du jaune entre les nervures sur les jeunes pousses, et sous environ 5,5 des signes de toxicité du cuivre et du manganèse peuvent apparaître. Ces seuils sont ceux de sols de champ et de jardin, pas d'un terreau de pot : la plage visée en pot est dans « Comprendre le pH »."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Manganese in Minnesota soils",
+            "url": "https://extension.umn.edu/micro-and-secondary-macronutrients/manganese-minnesota-soils",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension, The importance of manganese in vegetable crop nutrition in North Carolina",
+            "url": "https://content.ces.ncsu.edu/the-importance-of-manganese-in-vegetable-crop-nutrition-in-north-carolina",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, pH problems",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISORDERS/phproblems.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sol-eau-racines",
+      "icon": "pot",
+      "title": {
+        "fr": "Il est là, mais mal pris"
+      },
+      "text": {
+        "fr": "Le froid, un terreau très sec ou trempé, et des racines abîmées freinent le manganèse. Trop de calcium, de magnésium ou de phosphore le bloque aussi."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Terreau froid et mouillé : racines au ralenti"
+          },
+          {
+            "fr": "Terreau très sec : moins de manganèse disponible"
+          },
+          {
+            "fr": "Beaucoup de calcium, de magnésium ou de phosphore : il passe moins bien"
+          },
+          {
+            "fr": "Matière organique : le manganèse s'y accroche"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Minnesota : l'humidité manquante réduit le manganèse disponible ; un sol froid et mouillé peut causer le manque (moins de minéralisation, racines plus lentes) ; beaucoup de cuivre, de fer, de nickel ou de zinc dans le sol peut gêner son absorption ; les formes ioniques se fixent facilement sur la matière organique. NC State : beaucoup de calcium et de magnésium (sols chaulés) freinent l'absorption, et trop de phosphore le fait précipiter en composés insolubles ; un excès d'eau en sol sableux le lessive, et un sol noyé peut au contraire en faire monter l'excès. Aucune source lue ne dit si l'eau d'arrosage apporte ou bloque le manganèse dans un pot : une eau très calcaire fait monter le pH, voir « pH trop haut ». Ces pages parlent de sols, pas de pots."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Manganese in Minnesota soils",
+            "url": "https://extension.umn.edu/micro-and-secondary-macronutrients/manganese-minnesota-soils",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension, The importance of manganese in vegetable crop nutrition in North Carolina",
+            "url": "https://content.ces.ncsu.edu/the-importance-of-manganese-in-vegetable-crop-nutrition-in-north-carolina",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verifier",
+      "icon": "search",
+      "title": {
+        "fr": "Vérifie avant d'agir"
+      },
+      "text": {
+        "fr": "Un jaune entre les nervures ne prouve pas un manque de manganèse. Contrôle d'abord l'eau, les racines et le pH, un par un."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Le pot : lourd et mouillé, ou léger et sec ?"
+          },
+          {
+            "fr": "Les racines, avec un adulte : voir « Carence ou problème racinaire ? »"
+          },
+          {
+            "fr": "Le pH de l'eau qui sort du pot : voir « Mesurer le pH »"
+          },
+          {
+            "fr": "Le froid des derniers jours"
+          },
+          {
+            "fr": "Au moindre doute, un adulte fait tester le terreau ou une feuille par un laboratoire"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Minnesota : des tests de sol et de feuille sont recommandés pour confirmer un manque ; le test de sol courant (extraction DTPA) n'est pas calibré pour les cultures du Minnesota, donc aucun conseil d'engrais n'en est tiré pour les légumes. NC State : les tests de feuille repèrent un manque tôt, et le repérage des signes sur les feuilles est un outil utile. Cornell et UC IPM : plusieurs causes donnent le même jaune. L'ordre (eau, racines, pH, froid) est celui de « Corriger une carence : vérifier avant d'agir » et suit la facilité du contrôle, pas une fréquence. Aucune source lue ne dit où faire tester le terreau d'un pot ni comment lire un chiffre pour un piment : demande au laboratoire ou au conseil agricole de ton pays."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Manganese in Minnesota soils",
+            "url": "https://extension.umn.edu/micro-and-secondary-macronutrients/manganese-minnesota-soils",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension, The importance of manganese in vegetable crop nutrition in North Carolina",
+            "url": "https://content.ces.ncsu.edu/the-importance-of-manganese-in-vegetable-crop-nutrition-in-north-carolina",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "que-faire",
+      "icon": "shield",
+      "title": {
+        "fr": "Corriger la cause, pas la couleur"
+      },
+      "text": {
+        "fr": "Corrige d'abord le pH, l'eau et les racines. Un produit de manganèse vient après, et un adulte le dose en suivant l'étiquette."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Fais mesurer le pH, puis change une seule chose à la fois et regarde les nouvelles feuilles"
+          },
+          {
+            "fr": "Si un produit de manganèse est utile, un adulte le dose en suivant l'étiquette, avec gants et lunettes"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne donne pas de manganèse sur la seule couleur d'une feuille"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : le sulfate de manganèse ou les formes chélatées sont les sources courantes ; apporté au sol avant la plantation il corrige durablement, en pulvérisation sur les feuilles il corrige vite un manque en cours de culture ; trop chauler réduit le manganèse, et les doses se règlent sur une analyse pour éviter l'excès et la toxicité. Les doses lues sont à l'hectare ou à l'acre, pour des cultures de champ : aucune n'est reprise ici, et aucune source lue ne traite un produit de manganèse sur piment en pot. UMN : baisser le pH augmente le manganèse disponible, mais la hausse ou la baisse du pH d'un pot se confie à un adulte (« Corriger le pH vers le bas » et « vers le haut »)."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension, The importance of manganese in vegetable crop nutrition in North Carolina",
+            "url": "https://content.ces.ncsu.edu/the-importance-of-manganese-in-vegetable-crop-nutrition-in-north-carolina",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Manganese in Minnesota soils",
+            "url": "https://extension.umn.edu/micro-and-secondary-macronutrients/manganese-minnesota-soils",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "glove",
+      "title": {
+        "fr": "Engrais et sels en sécurité"
+      },
+      "text": {
+        "fr": "Range tout produit hors de portée des enfants et des animaux. Un adulte le dose et le manipule, avec des gants et des lunettes."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Produit sur la peau : rince longtemps à l'eau et préviens un adulte"
+          },
+          {
+            "fr": "Produit dans l'œil ? Rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil. Voir « Que faire en cas de contact avec les yeux ? »"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne mélange pas deux produits, sauf si l'étiquette le demande"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : un engrais est irritant, on rince la peau et les yeux, et on appelle un centre antipoison en cas d'ingestion ; il se range hors de portée des enfants. Les gants et les lunettes pour un produit concentré, le dosage par un adulte et le non-mélange de deux produits (sauf si l'étiquette le demande) sont des prudences de la page, alignées sur « Excès d'oligoéléments » : aucune fiche lue ne les écrit pour ce produit. Le rinçage de l'œil suit la page « Que faire en cas de contact avec les yeux ? ». Aucune dose n'est donnée ici : on suit l'étiquette."
+        },
+        "sources": [
+          {
+            "label": "Poison Control, Lawn chemicals",
+            "url": "https://www.poison.org/articles/lawn-chemicals",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quand-il-y-en-a-trop",
+      "icon": "scales",
+      "title": {
+        "fr": "Quand il y en a trop"
+      },
+      "text": {
+        "fr": "Trop de manganèse existe aussi, surtout dans un terreau très acide ou noyé. La page « Excès d'oligoéléments » en parle."
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Minnesota : le manganèse peut être toxique dans un sol très acide (pH sous 5,0). NC State : un excès est moins courant, possible en sol très acide ou noyé, avec des taches brunes sur les feuilles et moins de vigueur. Aucune source lue ne décrit un excès de manganèse sur piment : la page « Excès d'oligoéléments (Mn, Zn, Cu, Fe) » le dit et reprend ce qui est décrit sur d'autres plantes ; « pH trop bas » détaille le pH."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Manganese in Minnesota soils",
+            "url": "https://extension.umn.edu/micro-and-secondary-macronutrients/manganese-minnesota-soils",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension, The importance of manganese in vegetable crop nutrition in North Carolina",
+            "url": "https://content.ces.ncsu.edu/the-importance-of-manganese-in-vegetable-crop-nutrition-in-north-carolina",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "si-les-feuilles-jaunissent",
+      "icon": "droplet",
+      "title": {
+        "fr": "Si tes jeunes feuilles jaunissent"
+      },
+      "text": {
+        "fr": "Va à la page « Jaunissement entre les nervures » : elle te guide pas à pas, du pot jusqu'au pH."
+      }
+    }
+  ]
+}

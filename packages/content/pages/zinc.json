@@ -1,0 +1,416 @@
+{
+  "id": "zinc",
+  "domain": "10-nutrition",
+  "title": {
+    "fr": "Zinc"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras reconnaître les signes d'un manque de zinc, et pourquoi trop de phosphore ou un pH haut le cachent."
+  },
+  "brief": {
+    "fr": "Fiche d'élément (approche connaissance). Rôle : enzymes, sucres, protéines, chlorophylle (UMN B, TAMU B) ; NC State : fruit du piment. Manque : NC State (tomate et piment ensemble) : jeunes feuilles jaunes entre les nervures, feuilles enroulées, croissance freinée ; UC IPM (arbres et plantes à feuilles larges) : petites feuilles pointues, entre-nœuds courts en rosette ; Cornell : milieu des feuilles. Sosies : fer, manganèse, herbicide (UC IPM), fer (Arizona). Causes : pH haut, sable, trop de matière organique, trop de phosphore (NC State, UMN, Alabama), sol froid, racines abîmées, eau en trop (UC IPM). Vérifier : laboratoire (NC State). Gestes : cause d'abord ; zinc chélaté en pulvérisation cité sans dose, risque de brûlure (UC IPM). Excès : renvoi. Aucune source lue sur le zinc du piment en pot : dit dans les détails. Picto."
+  },
+  "body": [],
+  "related": [
+    "oligoelements",
+    "fer",
+    "manganese",
+    "phosphore",
+    "jaunissement-entre-les-nervures",
+    "ph-trop-haut",
+    "comprendre-le-ph",
+    "mesurer-le-ph",
+    "exces-d-oligoelements-mn-zn-cu-fe",
+    "corriger-une-carence-verifier-avant-d-agir",
+    "lire-les-feuilles-d-un-piment",
+    "carence-ou-probleme-racinaire",
+    "lire-une-etiquette-d-engrais",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
+  ],
+  "tags": [
+    "nutrition",
+    "zinc",
+    "carence",
+    "pH",
+    "oligoélément",
+    "élément nutritif"
+  ],
+  "screens": [
+    {
+      "id": "ce-qu-il-fait",
+      "icon": "leaf",
+      "title": {
+        "fr": "À quoi sert le zinc"
+      },
+      "text": {
+        "fr": "Le zinc fait marcher beaucoup d'enzymes, ces petites machines qui lancent les réactions de la plante. Il en faut très peu : c'est un oligoélément."
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Minnesota : le zinc est un composant de nombreuses enzymes qui font tourner le métabolisme ; sans lui, la fabrication des sucres, des protéines et de la chlorophylle baisse nettement. Texas A&M AgriLife (tableau 1) : le zinc sert à l'activité des enzymes, et la plante le prend sous forme d'ions Zn2+. NC State (grade B, document pour producteurs) : le zinc favorise la taille et la qualité des fruits du piment, et la nouaison de la tomate. La page Oligoéléments dit ce que veut dire « oligo »."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Zinc for crop production",
+            "url": "https://extension.umn.edu/micro-and-secondary-macronutrients/zinc-crop-production",
+            "grade": "B"
+          },
+          {
+            "label": "Texas A&M AgriLife Extension, Essential nutrients for plants",
+            "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension, The importance of zinc in vegetable crop nutrition in North Carolina",
+            "url": "https://content.ces.ncsu.edu/the-importance-of-zinc-in-vegetable-crop-nutrition-in-north-carolina",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quand-il-manque",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Quand il manque"
+      },
+      "text": {
+        "fr": "Le manque se voit surtout sur la pousse neuve : jaune entre les nervures, feuilles qui s'enroulent, plant freiné. Dans d'autres plantes, les feuilles restent petites et serrées."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Tomate et piment (décrits ensemble) : jeunes feuilles jaunes entre les nervures, feuilles enroulées, croissance freinée"
+          },
+          {
+            "fr": "Aubergine : feuilles plus petites, feuillage en rosette, peu de fleurs"
+          },
+          {
+            "fr": "Arbres : feuilles étroites et pointues, bouts de tiges raccourcis"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : sur tomate et piment, jaune entre les nervures des jeunes feuilles, feuilles enroulées et croissance freinée ; sur aubergine, feuilles plus petites, rosette et floraison pauvre ; la confirmation par des tests de sol et de feuille est jugée indispensable. UC IPM (arbres fruitiers et plantes à feuilles larges) : feuilles jaunâtres ou pâles entre les nervures, parfois des points morts, signes plus nets sur le feuillage neuf ; un manque fort donne des feuilles pointues, étroites et petites, des entre-nœuds raccourcis qui forment des touffes (rosettes), et la chute précoce de vieilles feuilles. Cornell : le zinc jaunit le milieu des feuilles. Aucune source lue ne décrit le zinc sur un piment en pot : les rosettes viennent de l'aubergine et des arbres, et ne sont pas données comme signe du piment."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension, The importance of zinc in vegetable crop nutrition in North Carolina",
+            "url": "https://content.ces.ncsu.edu/the-importance-of-zinc-in-vegetable-crop-nutrition-in-north-carolina",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Zinc deficiency",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/zinc-deficiency/",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a-ne-pas-confondre",
+      "icon": "eye",
+      "title": {
+        "fr": "À ne pas confondre"
+      },
+      "text": {
+        "fr": "Le fer, le manganèse et même un produit contre les herbes donnent un jaune proche. À l'œil seul, on ne les sépare pas bien."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Fer : jeunes feuilles jaunes entre les nervures, voir « Fer »"
+          },
+          {
+            "fr": "Manganèse : aspect proche, voir « Manganèse »"
+          },
+          {
+            "fr": "Magnésium : jaune entre les nervures, mais sur les feuilles du bas"
+          },
+          {
+            "fr": "Produit contre les herbes : peut copier ces signes"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : les signes du zinc ressemblent d'ordinaire à ceux du fer, du manganèse ou d'un dégât de glyphosate ou d'herbicide de prélevée. Arizona (page sur le fer) : il peut être difficile de séparer le fer du zinc ; les taches du fer sont anguleuses, bordées par les nervures, celles du zinc plus arrondies aux bords moins nets. Cornell : plusieurs manques jaunissent entre les nervures, et des causes sans lien avec l'engrais donnent des signes proches. NC State : la confirmation passe par des tests de sol et de feuille."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Zinc deficiency",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/zinc-deficiency/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Arizona Extension, AZ1415, Recognizing and treating iron deficiency in the home yard",
+            "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1415.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension, The importance of zinc in vegetable crop nutrition in North Carolina",
+            "url": "https://content.ces.ncsu.edu/the-importance-of-zinc-in-vegetable-crop-nutrition-in-north-carolina",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-ph",
+      "icon": "flask",
+      "title": {
+        "fr": "Un pH haut le cache"
+      },
+      "text": {
+        "fr": "Quand le pH monte, le zinc devient plus dur à prendre, même s'il est là. Un pH très bas peut au contraire en faire prendre trop."
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : le zinc devient moins disponible quand le pH dépasse 7,0, et les manques sont plus probables au-dessus de 7,5 ; sous pH 6,0 il est plus soluble, et dans des conditions très acides il peut être pris en excès. UC IPM : un pH haut fait partie des conditions qui empêchent la plante d'absorber le zinc présent. Ces seuils sont ceux de sols de jardin et de champ, pas d'un terreau : la plage visée en pot est dans « Comprendre le pH ». Dans les sources lues, le zinc n'est lié qu'à un pH haut pour le manque."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension, The importance of zinc in vegetable crop nutrition in North Carolina",
+            "url": "https://content.ces.ncsu.edu/the-importance-of-zinc-in-vegetable-crop-nutrition-in-north-carolina",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Zinc deficiency",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/zinc-deficiency/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sol-eau-racines",
+      "icon": "pot",
+      "title": {
+        "fr": "Il est là, mais mal pris"
+      },
+      "text": {
+        "fr": "Trop de phosphore peut gêner le zinc. Le froid, l'eau en trop et les racines abîmées le gênent aussi."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Trop de phosphore dans l'engrais ou le terreau"
+          },
+          {
+            "fr": "Sol sableux, ou très riche en matière organique"
+          },
+          {
+            "fr": "Terreau froid"
+          },
+          {
+            "fr": "Eau en trop ou racines abîmées"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : les manques sont plus probables en sols sableux pauvres en matière organique, en sols à pH haut, et là où l'on a beaucoup mis d'engrais phosphoré, car trop de phosphore gêne l'entrée du zinc ; un excès d'eau prive les racines d'oxygène et un sol trop sec limite le zinc. Université du Minnesota : un excès d'engrais phosphoré a causé un manque de zinc sur maïs, surtout en sol calcaire, avec des doses très fortes (plus de 200 livres de P2O5 par acre) ; un sol froid freine la libération du zinc et les racines. Alabama : un excès de phosphore, surtout avec un pH au-dessus de 6,5, peut causer un manque de zinc et de fer. UC IPM : un sol très riche en matière organique ou en sable, des racines abîmées (écrasées, nématodes, pourritures) et un arrosage mal conduit (trop d'eau, sol noyé) donnent des signes de manque sans manque dans le sol. Ces pages parlent de champs et de jardins, pas de pots ; aucune ne classe ces causes par fréquence. La page Phosphore et l'étiquette de l'engrais (« Lire une étiquette d'engrais ») disent ce qu'il y a dedans."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension, The importance of zinc in vegetable crop nutrition in North Carolina",
+            "url": "https://content.ces.ncsu.edu/the-importance-of-zinc-in-vegetable-crop-nutrition-in-north-carolina",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Zinc for crop production",
+            "url": "https://extension.umn.edu/micro-and-secondary-macronutrients/zinc-crop-production",
+            "grade": "B"
+          },
+          {
+            "label": "Alabama Extension (Auburn), Excessive phosphorus in garden soils",
+            "url": "https://www.aces.edu/blog/topics/vegetables-lawn-garden/excessive-phosphorus-in-garden-soils/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Zinc deficiency",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/zinc-deficiency/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verifier",
+      "icon": "search",
+      "title": {
+        "fr": "Vérifie avant d'agir"
+      },
+      "text": {
+        "fr": "Un jaune entre les nervures ne prouve pas un manque de zinc. Contrôle d'abord l'eau, les racines, le pH et l'engrais."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Le pot : lourd et mouillé, ou léger et sec ?"
+          },
+          {
+            "fr": "Les racines, avec un adulte : voir « Carence ou problème racinaire ? »"
+          },
+          {
+            "fr": "Le pH de l'eau qui sort du pot : voir « Mesurer le pH »"
+          },
+          {
+            "fr": "L'étiquette de l'engrais : beaucoup de phosphore ?"
+          },
+          {
+            "fr": "Au moindre doute, un adulte fait tester le terreau ou une feuille par un laboratoire"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : un manque se confirme par des tests de sol et de feuille, faits en cours de culture ; le repérage des signes ne suffit pas. UC IPM : le diagnostic repose sur les signes et sur l'examen des conditions qui gênent le zinc (pH, matière organique, sable, phosphore), qu'une analyse de sol peut révéler. Les repères chiffrés de NC State (zinc du sol de 0,5 à 2,0 ppm, feuilles de 20 à 50 ppm) et d'UMN viennent de cultures de champ : ils ne sont pas repris pour un piment en pot. Aucune source lue ne dit où faire tester un terreau de pot. L'ordre est celui de « Corriger une carence : vérifier avant d'agir », par facilité de contrôle, pas par fréquence."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension, The importance of zinc in vegetable crop nutrition in North Carolina",
+            "url": "https://content.ces.ncsu.edu/the-importance-of-zinc-in-vegetable-crop-nutrition-in-north-carolina",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Zinc deficiency",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/zinc-deficiency/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "que-faire",
+      "icon": "shield",
+      "title": {
+        "fr": "Corriger la cause, pas la couleur"
+      },
+      "text": {
+        "fr": "Règle d'abord l'eau, le pH et l'excès de phosphore. Un produit de zinc vient après, et un adulte le dose en suivant l'étiquette."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Fais mesurer le pH, puis change une seule chose à la fois et regarde les nouvelles feuilles"
+          },
+          {
+            "fr": "Si un produit de zinc est utile, un adulte le dose en suivant l'étiquette, avec gants et lunettes"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne donne pas de zinc sur la seule couleur d'une feuille"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : le sulfate de zinc se met dans le sol, et pour un manque déjà visible, une pulvérisation de zinc chélaté (lié à une molécule qui le garde disponible) est un correctif rapide ; l'excès de zinc est toxique. UC IPM : on corrige d'abord les pratiques et le sol, et si besoin on applique un chélate de zinc selon le mode d'emploi ; sur les feuilles il peut brûler (phytotoxique) et son moment compte. Les doses lues sont à l'acre : aucune n'est reprise ici, et aucune source lue ne traite un produit de zinc sur piment en pot."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension, The importance of zinc in vegetable crop nutrition in North Carolina",
+            "url": "https://content.ces.ncsu.edu/the-importance-of-zinc-in-vegetable-crop-nutrition-in-north-carolina",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Zinc deficiency",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/zinc-deficiency/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "glove",
+      "title": {
+        "fr": "Engrais et sels en sécurité"
+      },
+      "text": {
+        "fr": "Range tout produit hors de portée des enfants et des animaux. Un adulte le dose et le manipule, avec des gants et des lunettes."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Produit sur la peau : rince longtemps à l'eau et préviens un adulte"
+          },
+          {
+            "fr": "Produit dans l'œil ? Rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil. Voir « Que faire en cas de contact avec les yeux ? »"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne mélange pas deux produits, sauf si l'étiquette le demande"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : un engrais est irritant, on rince la peau et les yeux, et on appelle un centre antipoison en cas d'ingestion ; il se range hors de portée des enfants. Les gants et les lunettes pour un produit concentré, le dosage par un adulte et le non-mélange de deux produits (sauf si l'étiquette le demande) sont des prudences de la page, alignées sur « Excès d'oligoéléments » : aucune fiche lue ne les écrit pour ce produit. Le rinçage de l'œil suit la page « Que faire en cas de contact avec les yeux ? ». Aucune dose n'est donnée ici : on suit l'étiquette."
+        },
+        "sources": [
+          {
+            "label": "Poison Control, Lawn chemicals",
+            "url": "https://www.poison.org/articles/lawn-chemicals",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quand-il-y-en-a-trop",
+      "icon": "scales",
+      "title": {
+        "fr": "Quand il y en a trop"
+      },
+      "text": {
+        "fr": "Trop de zinc abîme aussi la plante. La page « Excès d'oligoéléments » en parle, avec ses sources possibles : eau, tuyaux, produit trop dosé."
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : au-delà d'environ 10 ppm de zinc dans le sol (extraction DTPA), le zinc peut devenir toxique et déséquilibrer d'autres éléments (phosphore, fer, manganèse) ; un excès de zinc abîme la plante. La page « Excès d'oligoéléments (Mn, Zn, Cu, Fe) » reprend ce qui est décrit sur le concombre et dit qu'aucune source lue ne décrit un excès de zinc sur piment."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension, The importance of zinc in vegetable crop nutrition in North Carolina",
+            "url": "https://content.ces.ncsu.edu/the-importance-of-zinc-in-vegetable-crop-nutrition-in-north-carolina",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "si-les-feuilles-jaunissent",
+      "icon": "droplet",
+      "title": {
+        "fr": "Si tes jeunes feuilles jaunissent"
+      },
+      "text": {
+        "fr": "Va à la page « Jaunissement entre les nervures » : elle te guide pas à pas, du pot jusqu'au pH."
+      }
+    }
+  ]
+}

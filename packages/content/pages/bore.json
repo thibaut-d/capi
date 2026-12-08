@@ -1,0 +1,391 @@
+{
+  "id": "bore",
+  "domain": "10-nutrition",
+  "title": {
+    "fr": "Bore"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras à quoi sert le bore et pourquoi on n'en ajoute jamais à l'œil."
+  },
+  "brief": {
+    "fr": "Fiche d'élément (approche connaissance). Rôle : parois, sucres, pollen, nouaison (UMass B). Manque : peu mobile, bouts de pousses tordus, raccourcis, morts, rosette, fleurs et fruits abîmés (UMass, MSU B, Cornell). Piment : réponse faible au bore ajouté (MSU, UMass) donc manque peu décrit ; aucune source lue ne le décrit sur piment en pot. Sosies : cuivre (bout de pousse), calcium, excès de bore (vieilles feuilles). Causes : sols sableux lessivés, sec, pH hors neutre (UMass, MSU). Vérifier : laboratoire sur feuille (MSU). Gestes : eau régulière, pH, jamais de bore à l'œil ni pour prévenir (marge étroite, MSU, UC IPM) ; aucune dose. Excès renvoyé vers Toxicité au bore. Picto."
+  },
+  "body": [],
+  "related": [
+    "oligoelements",
+    "toxicite-au-bore",
+    "cuivre",
+    "calcium",
+    "fruit-noir-au-bout",
+    "feuilles-tordues",
+    "fleurs-qui-tombent",
+    "comprendre-le-ph",
+    "mesurer-le-ph",
+    "corriger-une-carence-verifier-avant-d-agir",
+    "lire-les-feuilles-d-un-piment",
+    "carence-ou-probleme-racinaire",
+    "lire-une-etiquette-d-engrais",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
+  ],
+  "tags": [
+    "nutrition",
+    "bore",
+    "carence",
+    "oligoélément",
+    "élément nutritif"
+  ],
+  "screens": [
+    {
+      "id": "ce-qu-il-fait",
+      "icon": "leaf",
+      "title": {
+        "fr": "À quoi sert le bore"
+      },
+      "text": {
+        "fr": "Le bore aide à construire les parois des cellules et le pollen, la poudre des fleurs. Il en faut très peu : c'est un oligoélément."
+      },
+      "details": {
+        "text": {
+          "fr": "UMass (programme légumes) : le bore intervient dans le développement des parois des cellules, la fabrication des protéines, le métabolisme et le transport des sucres, la croissance du pollen, la nouaison et la production de graines. Texas A&M AgriLife (tableau 1) : il sert à l'activité des enzymes et la plante le prend sous forme d'acide borique ou de borate ; son besoin est parmi les plus faibles des éléments listés. Il agit dans les parties qui grandissent, d'où des signes en bout de pousse. La page Oligoéléments dit ce que veut dire « oligo »."
+        },
+        "sources": [
+          {
+            "label": "UMass Extension, Boron deficiency (vegetable program)",
+            "url": "https://www.umass.edu/agriculture-food-environment/vegetable/fact-sheets/boron-deficiency",
+            "grade": "B"
+          },
+          {
+            "label": "Texas A&M AgriLife Extension, Essential nutrients for plants",
+            "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quand-il-manque",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Quand il manque"
+      },
+      "text": {
+        "fr": "Le bore se déplace très peu dans la plante. Le manque abîme les bouts qui grandissent, qui se tordent, se raccourcissent et peuvent mourir."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Bout de pousse tordu, raccourci, parfois mort"
+          },
+          {
+            "fr": "Feuilles tordues, jaunes ou brun-rouge, plant en rosette"
+          },
+          {
+            "fr": "Moins de fleurs, fruits déformés"
+          },
+          {
+            "fr": "Le piment répond peu au bore ajouté : ce manque est peu décrit sur lui"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass : les signes sont au bout des racines et des pousses, avec nanisme, déformation, mort du bout, feuillage cassant, floraison et fructification réduites, fruits souvent déformés ; une fois les signes vus, il est en général trop tard pour en apporter. MSU : nécrose ou raccourcissement des points de croissance, feuillage tordu jaune ou brun-rouge, plant rabougri ou en rosette ; le piment est classé parmi les légumes à réponse faible au bore, qui ne réagissent d'ordinaire pas à un ajout, même quand le sol en contient très peu. Cornell : le bore est peu mobile, et son manque peut donner du jaune et des tissus morts. Ces descriptions viennent surtout de choux, de betteraves et de légumes racines : aucune source lue ne décrit un manque de bore sur un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "UMass Extension, Boron deficiency (vegetable program)",
+            "url": "https://www.umass.edu/agriculture-food-environment/vegetable/fact-sheets/boron-deficiency",
+            "grade": "B"
+          },
+          {
+            "label": "MSU Extension, Boron in vegetables: not too little, not too much",
+            "url": "https://canr.msu.edu/news/boron_in_vegetables_not_too_little_not_too_much",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a-ne-pas-confondre",
+      "icon": "eye",
+      "title": {
+        "fr": "À ne pas confondre"
+      },
+      "text": {
+        "fr": "Un bout de pousse abîmé ou mort a d'autres causes que le bore. Un excès de bore touche plutôt les vieilles feuilles."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Cuivre : le bout de pousse peut aussi mourir, voir « Cuivre »"
+          },
+          {
+            "fr": "Trop de bore : plutôt les vieilles feuilles, voir « Toxicité au bore »"
+          },
+          {
+            "fr": "Calcium : jeunes parties aussi, voir « Calcium »"
+          },
+          {
+            "fr": "Feuilles tordues : plusieurs causes, voir « Feuilles tordues »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMN (cuivre, légumes) : le bout de la pousse est freiné et finit par mourir ; Wisconsin (cuivre, plantes à larges feuilles) : le point de croissance peut mourir, et les feuilles du haut virent au vert bleuté ; UMass (bore) : mort du bout de la pousse : les deux manques se ressemblent donc par ce point. MSU et UC IPM : un excès de bore touche d'abord les vieilles feuilles (bords brûlés, chute), c'est l'inverse d'un manque. Cornell : le calcium, le bore et le cuivre font partie des éléments peu mobiles, visibles en haut ; le calcium est décrit sur piment par le fruit noir au bout. Seul un test par un laboratoire tranche."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Copper for crop production",
+            "url": "https://extension.umn.edu/micro-and-secondary-macronutrients/copper-crop-production",
+            "grade": "B"
+          },
+          {
+            "label": "University of Wisconsin Extension, A2527, Soil and applied copper (Schulte et Kelling)",
+            "url": "https://corn.aae.wisc.edu/Management/pdfs/a2527.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Extension, Boron deficiency (vegetable program)",
+            "url": "https://www.umass.edu/agriculture-food-environment/vegetable/fact-sheets/boron-deficiency",
+            "grade": "B"
+          },
+          {
+            "label": "MSU Extension, Boron in vegetables: not too little, not too much",
+            "url": "https://canr.msu.edu/news/boron_in_vegetables_not_too_little_not_too_much",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Boron toxicity or other specific ions in excess",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISORDERS/boronexcess.html",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-ph",
+      "icon": "flask",
+      "title": {
+        "fr": "Le sol et le pH"
+      },
+      "text": {
+        "fr": "Le bore est le plus facile à prendre autour d'un pH neutre. Un sol léger qui lessive, ou très sec, en laisse peu."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "pH loin du neutre : moins de bore pris"
+          },
+          {
+            "fr": "Terreau léger et arrosages abondants : le bore peut partir avec l'eau"
+          },
+          {
+            "fr": "Terreau sec à fond : moins de bore pris"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass : le bore est le plus disponible en sol neutre et l'est moins en sol acide ou alcalin ; le manque est le plus fréquent en sols sableux pauvres en matière organique, sensibles au lessivage, et en sol sec. MSU : le bore part facilement des sols sableux avec l'eau, donc sa disponibilité change beaucoup au fil de la saison. Ces repères viennent de sols de champ ; la transposition au terreau de pot, qui draine, est une déduction par prudence de la page : aucune source lue ne la mesure. La plage de pH visée en pot est dans « Comprendre le pH »."
+        },
+        "sources": [
+          {
+            "label": "UMass Extension, Boron deficiency (vegetable program)",
+            "url": "https://www.umass.edu/agriculture-food-environment/vegetable/fact-sheets/boron-deficiency",
+            "grade": "B"
+          },
+          {
+            "label": "MSU Extension, Boron in vegetables: not too little, not too much",
+            "url": "https://canr.msu.edu/news/boron_in_vegetables_not_too_little_not_too_much",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verifier",
+      "icon": "search",
+      "title": {
+        "fr": "Vérifie avant d'agir"
+      },
+      "text": {
+        "fr": "Un bout de pousse abîmé ne prouve pas un manque de bore. Contrôle l'eau, les racines et ce qui a été ajouté, puis fais tester une feuille."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Le produit : un engrais ou un produit contenant déjà du bore ? Relis l'étiquette"
+          },
+          {
+            "fr": "Le pot : lourd et mouillé, ou léger et sec ?"
+          },
+          {
+            "fr": "Les racines, avec un adulte : voir « Carence ou problème racinaire ? »"
+          },
+          {
+            "fr": "Le pH de l'eau qui sort du pot : voir « Mesurer le pH »"
+          },
+          {
+            "fr": "Un adulte fait tester une feuille par un laboratoire"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "MSU : un échantillon de feuilles confirme un déséquilibre en bore ; les analyses de sol sont moins sûres à cause de la variation et du lessivage, et peuvent aider ; le bore du sol se lit comme bas sous 0,7 ppm et correct au-dessus de 1,0 ppm (légumes de champ). UMass : les signes commencent sous 1 ppm de bore disponible dans le sol et 20 ppm dans la feuille. Ces repères ne sont pas repris pour un piment en pot. Aucune source lue ne dit où faire tester un pot ni quel chiffre lire pour un piment. L'ordre suit la facilité du contrôle, et « Corriger une carence : vérifier avant d'agir »."
+        },
+        "sources": [
+          {
+            "label": "MSU Extension, Boron in vegetables: not too little, not too much",
+            "url": "https://canr.msu.edu/news/boron_in_vegetables_not_too_little_not_too_much",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Extension, Boron deficiency (vegetable program)",
+            "url": "https://www.umass.edu/agriculture-food-environment/vegetable/fact-sheets/boron-deficiency",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "que-faire",
+      "icon": "shield",
+      "title": {
+        "fr": "Pas de bore à l'œil"
+      },
+      "text": {
+        "fr": "Le plus sûr est de régler l'eau, les racines et le pH. Un adulte n'ajoute du bore que si un laboratoire le confirme, à la dose de l'étiquette."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Arrose régulièrement : ni trempé ni sec à fond"
+          },
+          {
+            "fr": "Fais mesurer le pH, puis change une seule chose à la fois"
+          },
+          {
+            "fr": "Si un laboratoire confirme un manque, un adulte lit l'étiquette et dose, avec gants et lunettes"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne dose jamais le bore à l'œil, ni pour « prévenir »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "MSU : l'écart entre une dose utile et une dose toxique du bore peut être petit ; les cultures à réponse faible comme le piment montrent des toxicités tout aussi nettes en cas d'excès ; les doses se règlent sur la réponse de la culture, et un surdosage accidentel a abîmé de jeunes piments en station. UMass : en sol à pH haut on préfère la pulvérisation sur les feuilles, et une fois les signes visibles il est généralement trop tard. UC IPM : marge étroite entre assez et trop de bore. Les doses lues sont à l'acre, pour des cultures de champ : aucune n'est reprise ici, et aucune source lue ne traite un produit de bore sur piment en pot. Régler l'eau est une prudence de la page (aucune source ne l'établit pour le bore)."
+        },
+        "sources": [
+          {
+            "label": "MSU Extension, Boron in vegetables: not too little, not too much",
+            "url": "https://canr.msu.edu/news/boron_in_vegetables_not_too_little_not_too_much",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Extension, Boron deficiency (vegetable program)",
+            "url": "https://www.umass.edu/agriculture-food-environment/vegetable/fact-sheets/boron-deficiency",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Boron toxicity or other specific ions in excess",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISORDERS/boronexcess.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "glove",
+      "title": {
+        "fr": "Engrais et sels en sécurité"
+      },
+      "text": {
+        "fr": "Range tout produit hors de portée des enfants et des animaux. Un adulte le dose et le manipule, avec des gants et des lunettes."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Produit sur la peau : rince longtemps à l'eau et préviens un adulte"
+          },
+          {
+            "fr": "Produit dans l'œil ? Rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil. Voir « Que faire en cas de contact avec les yeux ? »"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne mélange pas deux produits, sauf si l'étiquette le demande"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : un engrais est irritant, on rince la peau et les yeux, et on appelle un centre antipoison en cas d'ingestion ; il se range hors de portée des enfants. Les gants et les lunettes pour un produit concentré, le dosage par un adulte et le non-mélange de deux produits (sauf si l'étiquette le demande) sont des prudences de la page, alignées sur « Excès d'oligoéléments » : aucune fiche lue ne les écrit pour ce produit. Le rinçage de l'œil suit la page « Que faire en cas de contact avec les yeux ? ». Aucune dose n'est donnée ici : on suit l'étiquette."
+        },
+        "sources": [
+          {
+            "label": "Poison Control, Lawn chemicals",
+            "url": "https://www.poison.org/articles/lawn-chemicals",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quand-il-y-en-a-trop",
+      "icon": "scales",
+      "title": {
+        "fr": "Quand il y en a trop"
+      },
+      "text": {
+        "fr": "Trop de bore est plus décrit sur le piment que son manque. La page « Toxicité au bore » le détaille."
+      },
+      "details": {
+        "text": {
+          "fr": "MSU : de jeunes piments ont montré un excès de bore après un surdosage accidentel (feuilles en coupe et froissées, jaune entre les nervures, taches mortes au bord, chute des vieilles feuilles). Yermiyahu et al. 2003 (A, poivron en perlite, résumé) : aucune perte de pousses ni de rendement jusqu'à 0,37 mM de bore dans la solution. La page « Toxicité au bore » reprend ces cas, le rinçage et les contrôles ; aucun seuil n'est donné ici pour un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "MSU Extension, Boron in vegetables: not too little, not too much",
+            "url": "https://canr.msu.edu/news/boron_in_vegetables_not_too_little_not_too_much",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "si-le-bout-se-tord",
+      "icon": "droplet",
+      "title": {
+        "fr": "Un bout de pousse tordu ?"
+      },
+      "text": {
+        "fr": "Va à la page « Feuilles tordues » : elle te guide pas à pas, des insectes jusqu'aux éléments."
+      }
+    }
+  ]
+}
