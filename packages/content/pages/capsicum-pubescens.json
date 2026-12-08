@@ -1,72 +1,138 @@
 {
   "id": "capsicum-pubescens",
   "domain": "29-botanique",
-  "title": {
-    "fr": "Capsicum pubescens"
-  },
+  "title": { "fr": "Capsicum pubescens" },
   "level": 1,
   "scope": "piment",
   "status": "published",
-  "summary": {
-    "fr": "Tu reconnaîtras l'espèce des rocotos et comprendras son adaptation aux climats andins frais mais sans gel."
-  },
-  "body": [
+  "summary": { "fr": "Tu reconnaîtras le rocoto, sa fleur violette et ses graines noires, et ce que l'espèce aime et craint." },
+  "brief": { "fr": "Réécrite en écrans d'après Barboza et al. 2022 (A), Salas-Zeta 2026 (A), Gao 2022 (A, mais E pour le gel : froid sans gel), Palombo 2026 (préprint, B), fil Hot-Pain 2017 (B, une nuit de gel). Règles de l'axe gel : aucune tolérance au gel documentée, une nuit au mieux en grade B, jamais un seuil. Pas de répétition de la page « Le rocoto » : cette page est la fiche d'espèce, l'autre porte la culture. Le dit « il faut deux plants » du brouillon est retiré : la monographie ne note l'autoincompatibilité que chez certains rocotos. Photo libre de Commons (fleur, Talkiewicz)." },
+  "body": [],
+  "screens": [
     {
-      "kind": "keyPoints",
-      "items": [
-        {
-          "fr": "Feuilles et tiges pubescentes"
-        },
-        {
-          "fr": "Fleurs souvent bleu-violet"
-        },
-        {
-          "fr": "Graines sombres"
-        },
-        {
-          "fr": "Fruits épais et très variables"
-        },
-        {
-          "fr": "Espèce pérenne si le climat le permet"
-        }
-      ]
-    },
-    {
-      "kind": "infoRow",
-      "items": [
-        {
-          "fr": "Origine probable : Andes du centre-ouest bolivien"
-        },
-        {
-          "fr": "Milieux documentés : environ 1 200 à 3 500 m selon les sources"
-        },
-        {
-          "fr": "Croissance favorisée par des températures modérées"
-        },
-        {
-          "fr": "Performances qui chutent avec une forte chaleur"
-        }
-      ]
-    },
-    {
-      "kind": "callout",
-      "text": {
-        "fr": "Tolérer 4 °C pendant un essai ne signifie pas résister au gel. C. pubescens préfère le frais mais reste une plante de conditions sans gel."
+      "id": "le-reconnaitre",
+      "image": "guide/les-especes-cultivees/une-fleur-de-rocoto.webp",
+      "title": { "fr": "Le reconnaître : poils et violet" },
+      "text": { "fr": "Le rocoto a des feuilles et des tiges couvertes de poils doux. Sa fleur est violet foncé avec un centre blanc, et ses graines sont noires." },
+      "block": { "kind": "infoRow", "items": [
+        { "fr": "Boutons de fleur violet foncé." },
+        { "fr": "Nœuds de la tige souvent violet foncé." },
+        { "fr": "Une fleur violette seule ne suffit pas : voir « Les espèces cultivées »." }
+      ] },
+      "details": {
+        "text": { "fr": "Barboza et al. (2022) : arbuste dressé ou grimpant, ou plante vivace, de 1 à 3 m (parfois 4 m), aux branches en zigzag ; tiges jeunes anguleuses, fragiles, à poils mous, blanchâtres, longs et étalés ; nœuds souvent violet foncé ; boutons floraux globuleux ou ovoïdes violet foncé ; corolle de 15 à 22 mm de diamètre, épaisse, violet foncé ou violette avec un centre blanc, parfois un centre vert-jaune pâle à l'intérieur ; graines de 15 à 45 par fruit, brun-noir à noires. La clé de la monographie donne le baccatum à fleurs blanches tachées de vert-jaune et à graines jaune pâle, l'annuum à corolle le plus souvent blanche : une fleur violette ne se trouve donc pas seulement chez le rocoto, mais c'est ici le signe le plus net, avec les poils et les graines. Photo de Wikimedia Commons : fleur et bouton de rocoto, par Micah Talkiewicz (CC BY-SA 4.0).", "sources": [
+          { "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/", "grade": "A" }
+        ] }
       }
     },
     {
-      "kind": "text",
-      "text": {
-        "fr": "Les accessions diffèrent fortement par leur forme, leur maturité et leur teneur en capsaïcinoïdes. Le nom d'espèce ne prédit pas une fiche variétale complète."
+      "id": "un-fruit-epais",
+      "icon": "fruit",
+      "title": { "fr": "Un fruit épais, au piquant changeant" },
+      "text": { "fr": "Le fruit du rocoto a une chair épaisse, ronde ou allongée, et reste accroché au plant. Son piquant change beaucoup d'un rocoto à l'autre." },
+      "block": { "kind": "infoRow", "items": [
+        { "fr": "Vert avant maturité, puis du rouge au jaune clair, ou presque noir." },
+        { "fr": "Jusqu'à 5 cm de long et 5,5 cm de large chez les plants cultivés." },
+        { "fr": "De 15 à 45 graines par fruit." }
+      ] },
+      "details": {
+        "text": { "fr": "Barboza et al. (2022) : baie de 20 à 40 mm de long et de 17 à 25 mm de diamètre chez les plants semi-domestiqués, jusqu'à 50 mm de long et 55 mm de diamètre chez les plants cultivés ; ronde, en bloc ou allongée et recourbée ; verte avant maturité, vive à maturité, du rouge au jaune clair ou noirâtre ; persistante ; décrite comme très piquante ; péricarpe épais. Salas-Zeta et al. (2026) : sur 78 rocotos péruviens, les capsaïcinoïdes totaux allaient de 428 à 5 057 µg par gramme de fruit sec, soit de 6 814 à 83 961 unités Scoville, un écart de plus de dix fois. Le mot « très piquante » de la monographie est donc une description générale, pas une mesure de chaque fruit.", "sources": [
+          { "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/", "grade": "A" },
+          { "label": "Salas-Zeta et al. (2026), Morpho-functional profiling of Peruvian Andean Capsicum pubescens germplasm, Plants 15(2):288", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12845375/", "grade": "A" }
+        ] }
+      }
+    },
+    {
+      "id": "un-piment-des-andes",
+      "icon": "mountain",
+      "figure": { "value": "1 200 à 3 500", "unit": "m", "label": { "fr": "d'altitude, là où on le trouve le plus souvent" } },
+      "title": { "fr": "Un piment des Andes" },
+      "text": { "fr": "Le rocoto vient de Bolivie et du Pérou, sans doute des Andes du sud à moyenne altitude. On n'en a jamais confirmé de plants sauvages." },
+      "block": { "kind": "infoRow", "items": [
+        { "fr": "Cultivé surtout de la Colombie à la Bolivie, et un peu au Mexique." },
+        { "fr": "Hors des Amériques, sa culture reste très rare." }
+      ] },
+      "details": {
+        "text": { "fr": "Barboza et al. (2022) : espèce native de Bolivie et du Pérou, qui vient probablement des Andes du sud à moyenne altitude, sans population sauvage confirmée. On la trouve surtout de 1 200 à 3 500 m (parfois dès 800 m), rarement sous 500 m. Elle est cultivée de façon modérée en Amérique du Nord (surtout au Mexique) et en Amérique centrale, plus intensément dans les Andes, de la Colombie à la Bolivie. Hors des Amériques, quelques populations sont signalées en Asie et une introduction à Java. Pour la monographie, ses plus proches parentes sauvages sont l'eximium, l'eshbaughii et le cardenasii, et le classement de ces groupes est en cours de révision.", "sources": [
+          { "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/", "grade": "A" }
+        ] }
+      }
+    },
+    {
+      "id": "il-aime-le-frais",
+      "icon": "thermometer",
+      "figure": { "value": "16 à 24", "unit": "°C", "label": { "fr": "pour bien pousser, et moins bien au-dessus de 30 °C" } },
+      "title": { "fr": "Frais oui, chaleur non" },
+      "text": { "fr": "Dans les Andes, les jours sont doux et les nuits fraîches. Le rocoto pousse le mieux entre 16 et 24 °C, et recule nettement au-dessus de 30 °C." },
+      "block": { "kind": "infoRow", "items": [
+        { "fr": "Par prudence, mets-le au frais quand il fait très chaud." },
+        { "fr": "Voir « Stress dû à la chaleur »." }
+      ] },
+      "details": {
+        "text": { "fr": "Palombo, Scaldaferro et Carrizo García (2026, revue en préprint, pas encore relue par des pairs, grade B) : l'espèce occupe des milieux montagnards frais, sans gel, aux grands écarts de température. La croissance est la meilleure entre 16 et 24 °C vers 2 400 m, avec un net recul des performances au-dessus de 30 °C. La revue cite d'autres travaux pour ces valeurs, que nous n'avons pas relus. Aucune mesure sur un rocoto en pot n'a été lue. Le conseil de le mettre au frais par forte chaleur est une prudence du guide.", "sources": [
+          { "label": "Palombo, Scaldaferro et Carrizo García (2026), revue sur Capsicum pubescens, préprint EcoEvoRxiv", "url": "https://ecoevorxiv.org/repository/object/13656/download/23979/", "grade": "B" }
+        ] }
+      }
+    },
+    {
+      "id": "le-frais-oui-le-gel-non",
+      "icon": "snowflake",
+      "title": { "fr": "Le frais oui, le gel non" },
+      "text": { "fr": "Le rocoto n'est pas une plante du gel. Selon des cultivateurs, il passe au mieux une nuit de gel, mais pas deux ou trois." },
+      "block": { "kind": "infoRow", "items": [
+        { "fr": "À 4 °C pendant 12 heures, de jeunes rocotos n'ont pas flétri." },
+        { "fr": "4 °C n'est pas du gel : cet essai ne dit rien d'une nuit sous 0 °C." },
+        { "fr": "Protège-le avant la première gelée : voir « Premières gelées »." }
+      ] },
+      "details": {
+        "text": { "fr": "Gao et al. (2022) : un cultivar de C. pubescens et un de C. chinense, jeunes plants de 6 à 8 feuilles, 12 heures à 4 °C. Les feuilles du chinense ont flétri après 6 heures, celles du rocoto n'ont montré aucun flétrissement. L'étude cherchait des gènes, pas la survie d'un plant, et aucun gel n'est testé : dans la grille de l'axe gel du guide, cette mesure est classée E (froid sans gel). Fil Hot-Pain (2017, grade B) : un cultivateur écrit que ses rocotos supportent sans doute une nuit de gel, mais qu'une deuxième ou troisième nuit les tue ; un autre voit les pousses vertes d'un rocoto ligneux mortes après une nuit puis une repousse depuis le tronc. Ce sont des récits, avec des températures approximatives : aucun seuil n'est donné. Aucune étude sur le gel du rocoto n'a été lue, et la revue de Palombo et al. décrit l'espèce comme une plante de milieux sans gel. Le conseil de protéger le plant est une prudence du guide. La page « Le rocoto : lent, frileux de la chaleur, increvable en automne » détaille ces observations.", "sources": [
+          { "label": "Gao et al. (2022), cold-tolerant and cold-sensitive pepper species, Int. J. Mol. Sci. 23(12):6683", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9224482/", "grade": "A" },
+          { "label": "Forum Hot-Pain.de (2017), Rocotos / Locotos : wieviel Kälte vertragen sie ?", "url": "https://chiliforum.hot-pain.de/threads/rocotos-locotos-wieviel-kaelte-vertragen-sie.32599/", "grade": "B" },
+          { "label": "Palombo, Scaldaferro et Carrizo García (2026), revue sur Capsicum pubescens, préprint EcoEvoRxiv", "url": "https://ecoevorxiv.org/repository/object/13656/download/23979/", "grade": "B" }
+        ] }
+      }
+    },
+    {
+      "id": "une-plante-qui-prend-son-temps",
+      "icon": "hourglass",
+      "figure": { "value": "207 à 296", "unit": "jours", "label": { "fr": "pour mûrir, chez 78 rocotos du Pérou" } },
+      "title": { "fr": "Une plante qui prend son temps" },
+      "text": { "fr": "Le rocoto est un arbuste de 1 à 3 m qui vit plusieurs années. Il mûrit lentement : prévois une longue saison avant les fruits mûrs." },
+      "details": {
+        "text": { "fr": "Barboza et al. (2022) : arbuste ou plante vivace de 1 à 3 m (parfois 4 m). Salas-Zeta et al. (2026) : 78 rocotos des Andes péruviennes, essai de terrain à 1 296 m dans un climat aride, moyenne de 19,2 °C, jours jusqu'à la maturité de 207 à 296 (moyenne 247,6). Le texte ne dit pas à partir de quel jour le compte commence, et il s'agit d'un seul site et d'une seule saison. Le conseil de prévoir une longue saison est une prudence du guide. Voir « Le cycle complet du piment » et « Quand planter ».", "sources": [
+          { "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/", "grade": "A" },
+          { "label": "Salas-Zeta et al. (2026), Morpho-functional profiling of Peruvian Andean Capsicum pubescens germplasm, Plants 15(2):288", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12845375/", "grade": "A" }
+        ] }
+      }
+    },
+    {
+      "id": "un-nom-beaucoup-de-rocotos",
+      "icon": "dna",
+      "title": { "fr": "Un nom, beaucoup de rocotos" },
+      "text": { "fr": "Les rocotos diffèrent beaucoup par la forme, la maturité et le piquant. Chez certains, la fleur n'accepte pas son propre pollen, la poudre qui féconde." },
+      "block": { "kind": "keyPoints", "items": [
+        { "fr": "Le nom d'espèce ne remplace pas la fiche d'une variété." },
+        { "fr": "Il se croise avec des espèces proches, mais pas toujours dans les deux sens." }
+      ] },
+      "details": {
+        "text": { "fr": "Barboza et al. (2022) : les espèces de Capsicum sont généralement décrites comme autocompatibles, mais l'autoincompatibilité est documentée chez le cardenasii et chez certaines accessions de C. pubescens (Yaqub et Smith 1971, cités, non rouverts). La monographie ne dit pas quelle part des rocotos de jardin est concernée : le brouillon de la page, qui écrivait qu'il faut deux plants, n'est donc pas repris. Les croisements entre espèces proches réussissent parfois (pubescens × eximium), parfois dans un seul sens (la monographie cite annuum mâle × pubescens femelle comme exemple, sans dire lequel réussit). Salas-Zeta et al. (2026) : sur 78 accessions, les fruits pesaient de 11,5 à 40 g et les plants mesuraient de 64 à 109 cm : l'espèce ne prédit pas une fiche de variété.", "sources": [
+          { "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/", "grade": "A" },
+          { "label": "Salas-Zeta et al. (2026), Morpho-functional profiling of Peruvian Andean Capsicum pubescens germplasm, Plants 15(2):288", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12845375/", "grade": "A" }
+        ] }
       }
     }
   ],
   "related": [
-    "le-rocoto-lent-frileux-de-la-chaleur-increvable-en-automne"
+    "le-rocoto-lent-frileux-de-la-chaleur-increvable-en-automne",
+    "les-especes-cultivees",
+    "le-monde-des-capsicum",
+    "especes-sauvages-de-capsicum",
+    "premieres-gelees",
+    "stress-du-a-la-chaleur",
+    "quand-planter",
+    "le-cycle-complet-du-piment",
+    "isoler-une-fleur",
+    "pubescens"
   ],
-  "tags": [
-    "botanique",
-    "pubescens",
-    "rocoto"
-  ]
+  "tags": ["botanique", "pubescens", "rocoto"]
 }

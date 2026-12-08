@@ -296,3 +296,16 @@ Pages écrites : « Comment se forme une graine » (`comment-se-forme-une-graine
 
 - [Reproductive development and structure (32.1)](https://openstax.org/books/biology-2e/pages/32-1-reproductive-development-and-structure) — OpenStax Biology 2e · B · page lue (WebFetch). Pris : tube pollinique, cellule génératrice divisée en deux cellules mâles, zygote puis embryon, albumen, entrée par le micropyle. Ne décrit pas le passage dans le style : ce point reste porté par Wikipedia « Pollen tube » (C), dit dans les détails.
 - Iowa State, tableau des plants homozygotes : la ligne « 10 gènes » imprime 0,01 % en F2, le calcul 0,5 puissance 10 donne 0,098 % : erreur de la source, signalée dans les détails de « Stabiliser une variété ».
+
+## Page « Génération F1 » (2026-12-09)
+
+Page réécrite en écrans. Lectures avec WebFetch le 2026-12-09, copie de lecture `tmp/rv-nmsu.txt` pour la fiche NMSU.
+
+- Illinois Extension, « F1 hybrid vs. heirloom vegetable seed: what the choice means » (2026), https://extension.illinois.edu/blogs/flowers-fruits-and-frass/2026-01-06-f1-hybrid-vs-heirloom-vegetable-seed-what-choice-means — niveau **B**. Page relue : « F1 » pour « first filial hybrid », croisement voulu de deux plantes parentes de la même espèce, plantes uniformes et prévisibles, pas des OGM (sélection classique), vigueur hybride, descendance très variable, graines à racheter chaque année. Pas de mot sur la stérilité.
+- University of Florida IFAS, « Genetic selection: F1 hybrids », https://propg.ifas.ufl.edu/03-genetic-selection/10-genetic-f1hybrid.html — niveau **B**. Page relue : croisement de deux lignées pures, définition d'une lignée pure, culture F1 génétiquement hétérogène mais aux traits uniformes, vigueur hybride. Rien sur les graines du F1 ni sur le prix.
+- NMSU Cooperative Extension, guide H-262 (Walker et al.), https://pubs.nmsu.edu/_h/H262.pdf — niveau **B**. Relu en texte (`tmp/rv-nmsu.txt`) : hybride = croisement de deux lignées pures distinctes, descendance F2 en assortiment de caractères, souvent moins intéressants, les piments se fécondent facilement eux-mêmes mais les insectes les croisent.
+- Wikipédia (anglais), « Heterosis », https://en.wikipedia.org/wiki/Heterosis — niveau **C**. Relu : « Not all hybrids exhibit heterosis », hypothèse de dominance, rien sur la F2.
+
+Tentés sans succès ou non utilisés :
+- Fiche Arizona Extension « Heirloom and Hybrid » : le PDF ne rend pas de texte lisible avec WebFetch, non citée dans cette page.
+- Aucune source lue ne chiffre une F2 de piment, ni ne dit ce qui se passe pour un F1 de piment en pot : la page le dit.

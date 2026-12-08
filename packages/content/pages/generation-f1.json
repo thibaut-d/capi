@@ -5,25 +5,113 @@
   "level": 2,
   "scope": "universel",
   "status": "published",
-  "summary": { "fr": "Tu comprendras ce que signifie F1 et pourquoi ses graines ne reproduisent pas fidèlement l’hybride." },
-  "body": [
-    { "kind": "stepFlow", "items": [
-      { "fr": "Deux parents sélectionnés sont croisés." },
-      { "fr": "Leurs graines donnent la première génération : F1." },
-      { "fr": "Les plantes F1 sont généralement homogènes pour les caractères sélectionnés." },
-      { "fr": "Leurs graines donnent une F2 où les caractères se recombinent." }
-    ] },
-    { "kind": "text", "text": { "fr": "Un hybride F1 peut montrer une vigueur hybride, mais ce n’est pas automatique pour chaque caractère. Son intérêt vient surtout d’une combinaison précise de deux parents." } },
-    { "kind": "doDont", "do": [
-      { "fr": "Achète de nouvelles graines F1 si tu veux retrouver la même combinaison." },
-      { "fr": "Sème la descendance si tu veux observer et sélectionner sa diversité." }
-    ], "dont": [
-      { "fr": "Ne confonds pas hybride F1 et OGM." },
-      { "fr": "Ne suppose pas qu’un F1 est stérile." },
-      { "fr": "N’attends pas une copie fidèle en F2." }
-    ] },
-    { "kind": "callout", "text": { "fr": "F1 décrit une génération issue d’un croisement contrôlé. Il ne décrit ni une espèce, ni une méthode de modification génétique." } }
+  "summary": { "fr": "Tu comprendras ce que veut dire F1, et pourquoi ses graines ne redonnent pas la même plante." },
+  "brief": { "fr": "Réécrite en écrans d'après quatre fiches d'extension universitaire relues (IFAS, Illinois, NMSU H-262, grade B) et la page Wikipédia sur l'hétérosis (C, pour la nuance « pas automatique »). Les sources parlent des légumes en général : aucune ne chiffre un F1 de piment, la page le dit. Pas de doublon avec « F1, lignée stable, population » (sachet) ni « Génération F2 » (suite) ni « Ségrégation génétique » (mécanisme) : on renvoie. Rien sur la législation des semences." },
+  "body": [],
+  "screens": [
+    {
+      "id": "premiere-generation",
+      "icon": "lineage",
+      "title": { "fr": "F1 : la première génération" },
+      "text": { "fr": "F1 veut dire première génération d'un croisement. Le F vient de « filial », un mot qui veut dire les enfants." },
+      "block": { "kind": "stepFlow", "items": [
+        { "fr": "Deux parents choisis sont croisés." },
+        { "fr": "Leurs graines donnent la première génération : F1." },
+        { "fr": "Les plantes F1 se ressemblent en général beaucoup." },
+        { "fr": "Les graines du F1 donnent la F2, où les traits se mélangent." }
+      ] },
+      "details": {
+        "text": { "fr": "Illinois Extension (2026) : « F1 » est l'abréviation de « first filial hybrid », premier hybride filial. NMSU (guide H-262) : la première génération après le croisement est la F1, et les graines sauvées d'un hybride donnent en deuxième génération (F2) un assortiment de caractères. L'image des quatre étapes est celle de ces deux fiches. Voir « Génération F2 » pour la suite.", "sources": [
+          { "label": "Illinois Extension (2026), F1 hybrid vs. heirloom vegetable seed: what the choice means", "url": "https://extension.illinois.edu/blogs/flowers-fruits-and-frass/2026-01-06-f1-hybrid-vs-heirloom-vegetable-seed-what-choice-means", "grade": "B" },
+          { "label": "NMSU Cooperative Extension, Walker et al., Vegetable Seed Saving for Home Gardeners and Small-scale Farmers (H-262)", "url": "https://pubs.nmsu.edu/_h/H262.pdf", "grade": "B" }
+        ] }
+      }
+    },
+    {
+      "id": "deux-parents-choisis",
+      "icon": "breeder",
+      "title": { "fr": "Deux parents bien choisis" },
+      "text": { "fr": "Un F1 vient d'un croisement voulu entre deux plantes de la même espèce. Chaque parent a été sélectionné pendant longtemps pour certains traits." },
+      "details": {
+        "text": { "fr": "Illinois Extension : l'hybride F1 est produit en croisant volontairement deux plantes parentes choisies avec soin, de la même espèce, chacune sélectionnée au fil du temps pour exprimer certains traits. Université de Floride (IFAS) : les plants F1 sont le résultat du croisement de deux lignées pures, ou plus ; une lignée pure vient d'un parent homozygote autofécondé plusieurs fois pour fixer ses caractères. NMSU : les hybrides sont créés par le croisement ciblé de deux lignées pures distinctes. Les trois fiches parlent des plantes cultivées en général, pas du piment en particulier.", "sources": [
+          { "label": "Illinois Extension (2026), F1 hybrid vs. heirloom vegetable seed: what the choice means", "url": "https://extension.illinois.edu/blogs/flowers-fruits-and-frass/2026-01-06-f1-hybrid-vs-heirloom-vegetable-seed-what-choice-means", "grade": "B" },
+          { "label": "University of Florida IFAS, Genetic selection: F1 hybrids", "url": "https://propg.ifas.ufl.edu/03-genetic-selection/10-genetic-f1hybrid.html", "grade": "B" },
+          { "label": "NMSU Cooperative Extension, Walker et al., Vegetable Seed Saving for Home Gardeners and Small-scale Farmers (H-262)", "url": "https://pubs.nmsu.edu/_h/H262.pdf", "grade": "B" }
+        ] }
+      }
+    },
+    {
+      "id": "des-plantes-semblables",
+      "icon": "check",
+      "title": { "fr": "Des plantes qui se ressemblent" },
+      "text": { "fr": "Les plantes F1 sont en général uniformes pour les traits choisis. Elles peuvent aussi être plus vigoureuses, mais ce n'est pas automatique." },
+      "details": {
+        "text": { "fr": "Illinois Extension : les graines F1 donnent des plantes uniformes et prévisibles, avec les meilleurs traits de leurs parents, et ces avantages sont souvent appelés vigueur hybride. IFAS : même si la culture F1 est hétérogène sur le plan génétique, elle exprime des traits uniformes et profite en plus de la vigueur hybride. Wikipédia (hétérosis, grade C) : tous les hybrides ne montrent pas de vigueur hybride, et un croisement peut aussi donner un affaiblissement. La page ne dit donc pas que chaque F1 est plus vigoureux sur chaque caractère. Aucune de ces sources ne mesure un F1 de piment.", "sources": [
+          { "label": "Illinois Extension (2026), F1 hybrid vs. heirloom vegetable seed: what the choice means", "url": "https://extension.illinois.edu/blogs/flowers-fruits-and-frass/2026-01-06-f1-hybrid-vs-heirloom-vegetable-seed-what-choice-means", "grade": "B" },
+          { "label": "University of Florida IFAS, Genetic selection: F1 hybrids", "url": "https://propg.ifas.ufl.edu/03-genetic-selection/10-genetic-f1hybrid.html", "grade": "B" },
+          { "label": "Wikipédia (anglais), Heterosis", "url": "https://en.wikipedia.org/wiki/Heterosis", "grade": "C" }
+        ] }
+      }
+    },
+    {
+      "id": "ses-graines-surprennent",
+      "icon": "dna",
+      "title": { "fr": "Ses graines réservent des surprises" },
+      "text": { "fr": "Si tu sèmes les graines d'un F1, les plantes F2 diffèrent beaucoup entre elles. La plupart sont moins intéressantes que le F1 acheté." },
+      "block": { "kind": "doDont",
+        "do": [
+          { "fr": "Rachète des graines F1 pour retrouver la même combinaison." },
+          { "fr": "Sème la descendance pour voir ce qui sort, comme une expérience." }
+        ],
+        "dont": [
+          { "fr": "N'attends pas une copie du F1 acheté." }
+        ] },
+      "details": {
+        "text": { "fr": "NMSU (guide H-262) : les graines sauvées d'un hybride ne donnent pas un ensemble uniforme, et en F2 les plantes montrent un assortiment de caractères, la plupart bien moins intéressants que la plante hybride. Illinois Extension : celui qui ressème un F1 voit des plantes qui varient énormément en taille, goût, rendement et résistance aux maladies, et doit racheter des graines chaque année pour garder une saison productive. Ce dernier conseil est celui d'une fiche pour jardiniers de légumes : « Génération F2 » et « Ségrégation génétique » expliquent le mélange. Aucune source lue ne chiffre la part de bonnes plantes en F2.", "sources": [
+          { "label": "NMSU Cooperative Extension, Walker et al., Vegetable Seed Saving for Home Gardeners and Small-scale Farmers (H-262)", "url": "https://pubs.nmsu.edu/_h/H262.pdf", "grade": "B" },
+          { "label": "Illinois Extension (2026), F1 hybrid vs. heirloom vegetable seed: what the choice means", "url": "https://extension.illinois.edu/blogs/flowers-fruits-and-frass/2026-01-06-f1-hybrid-vs-heirloom-vegetable-seed-what-choice-means", "grade": "B" }
+        ] }
+      }
+    },
+    {
+      "id": "ni-ogm-ni-sterile",
+      "icon": "shield",
+      "title": { "fr": "Ni OGM, ni stérile" },
+      "text": { "fr": "Un F1 n'est pas un OGM : on l'obtient par un croisement classique, sans changer les gènes en laboratoire. Un F1 fait aussi des graines, et elles donnent des plantes." },
+      "details": {
+        "text": { "fr": "Illinois Extension : les F1 ne sont pas des OGM, ils sont créés par sélection classique et non par génie génétique. Aucune fiche lue ne parle de stérilité : le fait qu'un F1 fasse des graines vient de NMSU et d'Illinois, qui décrivent les plantes nées de ces graines (la F2). La page garde ces deux points parce que « F1 » est souvent mal compris. « F1 » décrit une génération issue d'un croisement, pas une méthode de modification génétique ni une espèce.", "sources": [
+          { "label": "Illinois Extension (2026), F1 hybrid vs. heirloom vegetable seed: what the choice means", "url": "https://extension.illinois.edu/blogs/flowers-fruits-and-frass/2026-01-06-f1-hybrid-vs-heirloom-vegetable-seed-what-choice-means", "grade": "B" },
+          { "label": "NMSU Cooperative Extension, Walker et al., Vegetable Seed Saving for Home Gardeners and Small-scale Farmers (H-262)", "url": "https://pubs.nmsu.edu/_h/H262.pdf", "grade": "B" }
+        ] }
+      }
+    },
+    {
+      "id": "et-chez-le-piment",
+      "icon": "pepper",
+      "title": { "fr": "Et chez le piment ?" },
+      "text": { "fr": "Pour le piment, F1 veut dire la même chose que pour les autres légumes. On ne connaît pas de chiffre pour ce qui sort d'un F1 de piment ressemé." },
+      "block": { "kind": "infoRow", "items": [
+        { "fr": "Lire un sachet : voir « F1, lignée stable, population »." },
+        { "fr": "Un croisement venu seul : voir « Hybridation accidentelle »." },
+        { "fr": "Faire ton croisement : voir « Croiser deux variétés »." }
+      ] },
+      "details": {
+        "text": { "fr": "Les fiches lues (IFAS, Illinois, NMSU) décrivent les légumes en général, et NMSU donne le piment parmi les plantes dont la fleur se féconde elle-même mais peut être croisée par les insectes. Aucune ne rapporte un comptage de F2 de piment : le guide ne donne donc aucune proportion. Un F1 né d'un croisement accidentel se comporte de la même façon, ses graines varient aussi.", "sources": [
+          { "label": "NMSU Cooperative Extension, Walker et al., Vegetable Seed Saving for Home Gardeners and Small-scale Farmers (H-262)", "url": "https://pubs.nmsu.edu/_h/H262.pdf", "grade": "B" }
+        ] }
+      }
+    }
   ],
-  "related": ["lire-un-sachet-de-graines", "hybridation-accidentelle", "generation-f2", "croiser-deux-varietes", "plante-mere-et-plante-pere"],
+  "related": [
+    "f1-lignee-stable-variete-population-ce-que-dit-le-sachet",
+    "generation-f2",
+    "segregation-genetique",
+    "lire-un-sachet-de-graines",
+    "hybridation-accidentelle",
+    "croiser-deux-varietes",
+    "plante-mere-et-plante-pere",
+    "hybride-f1",
+    "lignee-stable"
+  ],
   "tags": ["reproduction", "hybride", "f1"]
 }

@@ -1,67 +1,148 @@
 {
   "id": "que-faire-de-ma-recolte-vue-d-ensemble",
   "domain": "20-recolte-et-conservation",
-  "title": {
-    "fr": "Que faire de ma récolte ? (vue d'ensemble)"
-  },
+  "title": { "fr": "Que faire de ma récolte ? (vue d'ensemble)" },
   "level": 1,
   "scope": "piment",
   "status": "published",
-  "summary": {
-    "fr": "Tu choisiras rapidement quoi faire de tes piments selon leur quantité, leur état et le temps disponible."
-  },
-  "body": [
+  "summary": { "fr": "Tu choisiras vite quoi faire de tes piments selon leur nombre, leur état et ton temps." },
+  "brief": { "fr": "Réécrite en écrans comme une carte d'orientation : chaque méthode renvoie à sa page, sans refaire ses gestes. Sources relues le jour même : OSU SP 50-454 (les familles de conservation, botulisme, recette testée), USU (frigo, congélation, séchage), NCHFP (congélation, piments forts au vinaigre), Penn State (séchage), OSU SP 50-701 (huile, 4 jours). Pas de durée de conserve ni de dose inventée. Le brouillon « marinade pour fruits sains et charnus » est retiré : aucune source lue ne le dit. Sauce fermentée, huile, sweet chili : renvoi vers les pages qui disent pourquoi il n'y a pas de recette. Sécurité commune : adulte pour couteau, feu, bocaux ; gants ; goûter par un adulte." },
+  "body": [],
+  "screens": [
     {
-      "kind": "infoRow",
-      "items": [
-        {
-          "fr": "Quelques fruits : cuisine fraîche"
-        },
-        {
-          "fr": "Besoin rapide : congélation"
-        },
-        {
-          "fr": "Fruits sains et charnus : marinade"
-        },
-        {
-          "fr": "Fruits adaptés : séchage"
-        },
-        {
-          "fr": "Conservation longue : recette de conserve éprouvée"
-        }
-      ]
-    },
-    {
-      "kind": "keyPoints",
-      "items": [
-        {
-          "fr": "Trie les fruits abîmés."
-        },
-        {
-          "fr": "Étiquette variété et date."
-        },
-        {
-          "fr": "Travaille en petits lots."
-        },
-        {
-          "fr": "Choisis une méthode de sécurité validée pour les conserves."
-        }
-      ]
-    },
-    {
-      "kind": "callout",
-      "text": {
-        "fr": "Une sauce acide ou fermentée n'est pas automatiquement stable à température ambiante. Suis une méthode testée."
+      "id": "trie-et-choisis",
+      "icon": "basket",
+      "title": { "fr": "D'abord, trie et note" },
+      "text": { "fr": "Écarte les piments abîmés ou moisis, puis écris la variété et la date. Choisis ensuite selon ta quantité et ton temps." },
+      "block": { "kind": "infoRow", "items": [
+        { "fr": "Quelques fruits : mange-les frais." },
+        { "fr": "Beaucoup d'un coup : congèle." },
+        { "fr": "Du temps et de la place : sèche." },
+        { "fr": "Pour un bocal : une recette testée." }
+      ] },
+      "details": {
+        "text": { "fr": "Penn State et l'université d'Oregon (OSU, SP 50-454) rangent les façons de garder des piments en quelques familles : mise en bocal, pickles au vinaigre, congélation et séchage, plus la gelée. La carte des quatre lignes ci-dessus est celle de la page, et elle suit ces familles. Écarter les fruits abîmés ou moisis avant de les garder est une prudence du guide, appuyée par les pages voisines. Écrire la variété et la date est aussi une prudence : OSU (SP 50-701) demande d'écrire la date sur une huile maison. Le brouillon de la page proposait une « marinade pour les fruits sains et charnus » : aucune source lue ne réserve ce choix aux fruits charnus, il n'est pas repris.", "sources": [
+          { "label": "Oregon State University Extension, Preserving Peppers (SP 50-454)", "url": "https://extension.oregonstate.edu/catalog/sp-50-454-preserving-peppers", "grade": "B" },
+          { "label": "Penn State Extension, Preserving those colorful garden peppers", "url": "https://extension.psu.edu/preserving-those-colorful-garden-peppers", "grade": "B" },
+          { "label": "Oregon State University Extension, Herbs and vegetables in oil (SP 50-701)", "url": "https://extension.oregonstate.edu/catalog/pub/sp-50-701-herbs-vegetables-oil", "grade": "B" }
+        ] }
       }
+    },
+    {
+      "id": "quelques-fruits-frais",
+      "icon": "kitchen",
+      "title": { "fr": "Quelques fruits : mange-les frais" },
+      "text": { "fr": "Pour quelques piments, le plus simple est de les manger frais. Au frigo, un piment sain se garde quelques semaines." },
+      "block": { "kind": "infoRow", "items": [
+        { "fr": "Gants pour toucher un piment, même doux." },
+        { "fr": "Un adulte coupe un petit morceau pour goûter." },
+        { "fr": "Œil touché : voir « Que faire en cas de contact avec les yeux »." },
+        { "fr": "Les gestes : voir « Manger un piment frais » et « Conserver des piments frais »." }
+      ] },
+      "details": {
+        "text": { "fr": "Utah State University Extension : les piments chiles frais se gardent au frigo jusqu'à 2 à 3 semaines. La page « Conserver des piments frais » donne une à deux semaines, et jusqu'à trois dans un endroit moins froid : le guide garde la formule « quelques semaines » et dit de regarder les fruits souvent. OSU (SP 50-454) : les huiles volatiles de certaines variétés peuvent brûler, il faut des gants pour les piments forts et tenir ses mains non lavées loin des yeux. La règle de goûter (un adulte coupe un petit morceau, gants retirés et mains lavées) vient de « Manger un piment frais ».", "sources": [
+          { "label": "Utah State University Extension, Preserve the Harvest: Chiles", "url": "https://extension.usu.edu/preserve-the-harvest/research/chiles", "grade": "B" },
+          { "label": "Oregon State University Extension, Preserving Peppers (SP 50-454)", "url": "https://extension.oregonstate.edu/catalog/sp-50-454-preserving-peppers", "grade": "B" }
+        ] }
+      }
+    },
+    {
+      "id": "beaucoup-congele",
+      "icon": "snowflake",
+      "figure": { "value": "1", "unit": "an", "label": { "fr": "au congélateur à −18 °C pour des piments bien emballés" } },
+      "title": { "fr": "Beaucoup d'un coup : congèle" },
+      "text": { "fr": "Lave les piments, retire les queues, mets-les en sachet sans air et congèle. Décongelés, ils sont mous : garde-les pour les plats cuits." },
+      "block": { "kind": "infoRow", "items": [
+        { "fr": "Aucune cuisson avant." },
+        { "fr": "Gants pour les piments forts." },
+        { "fr": "Les gestes : voir « Congeler des piments »." }
+      ] },
+      "details": {
+        "text": { "fr": "NCHFP (université de Géorgie) : pour les piments forts, laver, équeuter, emballer sans espace d'air, fermer et congeler ; la page ne dit rien de l'échaudage ni de la durée. Utah State University Extension : le piment chile n'a pas besoin de traitement avant congélation, à −18 °C ou moins ; bien emballé, il garde environ un an. OSU (SP 50-454) : les piments perdent leur croquant à la congélation. Le conseil de les réserver aux plats cuits en découle : c'est une déduction de la page. Penn State : gants en plastique et mains lavées avant de toucher le visage.", "sources": [
+          { "label": "National Center for Home Food Preservation, Freezing hot peppers", "url": "https://nchfp.uga.edu/how/freeze/vegetable/freezing-hot-peppers/", "grade": "B" },
+          { "label": "Utah State University Extension, Preserve the Harvest: Chiles", "url": "https://extension.usu.edu/preserve-the-harvest/research/chiles", "grade": "B" },
+          { "label": "Oregon State University Extension, Preserving Peppers (SP 50-454)", "url": "https://extension.oregonstate.edu/catalog/sp-50-454-preserving-peppers", "grade": "B" },
+          { "label": "Penn State Extension, Preserving those colorful garden peppers", "url": "https://extension.psu.edu/preserving-those-colorful-garden-peppers", "grade": "B" }
+        ] }
+      }
+    },
+    {
+      "id": "du-temps-seche",
+      "icon": "sun",
+      "title": { "fr": "Du temps : sèche-les" },
+      "text": { "fr": "Sèche les piments jusqu'à ce qu'ils soient durs ou cassants. Range-les ensuite dans un bocal, au frais, au sec et au noir." },
+      "block": { "kind": "infoRow", "items": [
+        { "fr": "Déshydrateur, chapelet ou soleil." },
+        { "fr": "Un adulte coupe, un adulte surveille la chaleur." },
+        { "fr": "Les gestes : voir « Sécher des piments » et « Stocker les piments séchés »." }
+      ] },
+      "details": {
+        "text": { "fr": "Utah State University Extension : sécher les fruits au déshydrateur jusqu'à ce qu'ils soient cassants, c'est le signe de la fin, puis les ranger dans des sachets ou des bocaux ; ou pendre les fruits par la queue dans un endroit sec et bien aéré. Penn State : 60 °C pendant 2 heures, puis 54 °C jusqu'à ce qu'ils soient secs, en morceaux de 9,5 mm sans échauder ; sécher des chapelets à l'air peut prendre 3 à 4 semaines. OSU (SP 50-454) : ranger les piments séchés dans un emballage étanche à l'humidité, dans un endroit frais, sec et sombre. La page « Déshydrateur » donne 60 °C et 8 à 12 heures : les durées varient avec la taille des morceaux, d'où le seul repère « dur ou cassant ».", "sources": [
+          { "label": "Utah State University Extension, Preserve the Harvest: Chiles", "url": "https://extension.usu.edu/preserve-the-harvest/research/chiles", "grade": "B" },
+          { "label": "Penn State Extension, Preserving those colorful garden peppers", "url": "https://extension.psu.edu/preserving-those-colorful-garden-peppers", "grade": "B" },
+          { "label": "Oregon State University Extension, Preserving Peppers (SP 50-454)", "url": "https://extension.oregonstate.edu/catalog/sp-50-454-preserving-peppers", "grade": "B" }
+        ] }
+      }
+    },
+    {
+      "id": "bocal-recette-testee",
+      "icon": "pickles",
+      "title": { "fr": "Un bocal : une recette testée" },
+      "text": { "fr": "Un piment est peu acide. Un bocal mal préparé peut donner le botulisme, une maladie grave, donc suis une recette testée sans rien changer." },
+      "block": { "kind": "doDont",
+        "do": [
+          { "fr": "Prends une recette testée : voir « Pickles de piments » et « Sauce pimentée simple »." },
+          { "fr": "Prépare-la avec un adulte, gants aux mains." }
+        ],
+        "dont": [
+          { "fr": "Ne change ni le vinaigre ni les quantités." },
+          { "fr": "Ne cherche pas de recette de sauce fermentée : voir « Sauce fermentée »." }
+        ] },
+      "details": {
+        "text": { "fr": "OSU (SP 50-454) : les piments sont peu acides, et mal conservés ils peuvent causer le botulisme ; la proportion de vinaigre et d'eau est critique, et il ne faut utiliser que des recettes de pickles testées et approuvées, avec au moins autant de vinaigre que d'eau ; les piments forts mis en conserve sans acide demandent un autocuiseur. NCHFP : la recette de piments forts au vinaigre, adaptée du guide de mise en conserve de l'USDA (bulletin 539), utilise 5 tasses de vinaigre à 5 % pour 1 tasse d'eau et un bain d'eau bouillante, sans consigne sur les changements. Penn State : recommande des recettes testées. Les pages « Pickles de piments », « Sauce pimentée simple » et « Sauce fermentée » détaillent les temps et les raisons. Aucune durée ni aucun temps de bain n'est donné ici.", "sources": [
+          { "label": "Oregon State University Extension, Preserving Peppers (SP 50-454)", "url": "https://extension.oregonstate.edu/catalog/sp-50-454-preserving-peppers", "grade": "B" },
+          { "label": "National Center for Home Food Preservation, Pickled hot peppers", "url": "https://nchfp.uga.edu/how/pickle/vegetable-pickles/pickled-hot-peppers/", "grade": "B" },
+          { "label": "Penn State Extension, Preserving those colorful garden peppers", "url": "https://extension.psu.edu/preserving-those-colorful-garden-peppers", "grade": "B" }
+        ] }
+      }
+    },
+    {
+      "id": "dans-l-huile",
+      "icon": "droplet",
+      "figure": { "value": "4", "unit": "jours", "label": { "fr": "au frigo, au plus, pour une huile pimentée maison" } },
+      "title": { "fr": "Dans l'huile : jamais au placard" },
+      "text": { "fr": "L'huile sans air peut laisser le botulisme se développer. Une huile pimentée maison va au frigo, et se mange en 4 jours au plus." },
+      "block": { "kind": "infoRow", "items": [
+        { "fr": "Écris la date sur le bocal." },
+        { "fr": "Pour garder longtemps : congèle ou sèche." },
+        { "fr": "Les gestes : voir « Huile pimentée »." }
+      ] },
+      "details": {
+        "text": { "fr": "OSU (SP 50-701) : l'ail, les champignons, les piments chiles et les herbes sont peu acides et peuvent porter la bactérie du botulisme, que l'huile met à l'abri de l'air. Les légumes ou herbes frais dans l'huile sont à utiliser en 4 jours ou à congeler ; l'ail ou les herbes séchés dans l'huile doivent être gardés au frigo et utilisés en 4 jours ou congelés. Seuls les produits du commerce acidifiés ou une méthode d'acidification testée suivie à la lettre se rangent hors du frigo. La fiche ne cite pas de piment séché dans l'huile : appliquer les 4 jours est une prudence du guide, comme dans « Huile pimentée ».", "sources": [
+          { "label": "Oregon State University Extension, Herbs and vegetables in oil (SP 50-701)", "url": "https://extension.oregonstate.edu/catalog/pub/sp-50-701-herbs-vegetables-oil", "grade": "B" }
+        ] }
+      }
+    },
+    {
+      "id": "fruits-verts-fin-de-saison",
+      "icon": "leaf",
+      "title": { "fr": "Fin de saison : fruits verts" },
+      "text": { "fr": "Si le froid arrive avant que tes fruits mûrissent, ne les perds pas. Les choix sont dans « Que faire des fruits verts en fin de saison ? »." }
     }
   ],
   "related": [
     "que-faire-des-fruits-verts-en-fin-de-saison",
     "comment-recolter",
-    "conserver-des-piments-frais"
+    "conserver-des-piments-frais",
+    "manger-un-piment-frais",
+    "congeler-des-piments",
+    "secher-des-piments",
+    "stocker-les-piments-seches",
+    "pickles-de-piments",
+    "sauce-pimentee-simple",
+    "sauce-fermentee",
+    "huile-pimentee",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
   ],
-  "tags": [
-    "recolte",
-    "conservation"
-  ]
+  "tags": ["recolte", "conservation"]
 }

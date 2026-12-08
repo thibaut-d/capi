@@ -5,18 +5,115 @@
   "level": 1,
   "scope": "piment",
   "status": "published",
-  "summary": { "fr": "Tu reconnaîtras la diversité de Capsicum annuum sans identifier une variété sur un seul signe." },
-  "body": [
-    { "kind": "keyPoints", "items": [
-      { "fr": "ESPÈCE · Capsicum annuum" },
-      { "fr": "DIVERSITÉ · Poivrons doux et nombreux piments" },
-      { "fr": "FLEURS · Souvent blanches et solitaires" },
-      { "fr": "ORIGINE · Espèce domestiquée en Mésoamérique" }
-    ] },
-    { "kind": "text", "text": { "fr": "Jalapeños, cayennes et de nombreux poivrons appartiennent à cette espèce. Leur forme, leur couleur et leur force peuvent pourtant être très différentes." } },
-    { "kind": "callout", "text": { "fr": "La direction d’un fruit ou sa couleur ne suffit pas à identifier l’espèce. Il faut croiser plusieurs caractères et l’histoire du cultivar." } },
-    { "kind": "text", "text": { "fr": "Capsicum annuum est proche de C. chinense et C. frutescens. Les frontières botaniques du complexe demandent donc une identification prudente." } }
+  "summary": { "fr": "Tu sauras reconnaître l'espèce du poivron et du jalapeño, et pourquoi elle prend autant de formes." },
+  "brief": { "fr": "Réécrite en écrans d'après Barboza et al. 2022 (A, texte complet relu) et Tripodi et al. 2021 (A). Annuum var. annuum : la plus cultivée, fruit jusqu'à 300 mm, fleur le plus souvent solitaire, graines jaune pâle, domestication possible au centre-est du Mexique, ancêtre sauvage glabriusculum (chiltepin), port annuel ou vivace. Pas de classement par fréquence, pas de règle de culture : aucune source lue n'en donne pour l'espèce entière. Une photo libre de Commons (cayenne, H. Zell)." },
+  "body": [],
+  "screens": [
+    {
+      "id": "la-plus-cultivee",
+      "image": "guide/le-cycle-complet-du-piment/le-fruit-mur.webp",
+      "title": { "fr": "L'espèce la plus cultivée" },
+      "text": { "fr": "Le poivron, le jalapeño et le piment de Cayenne sont tous des Capsicum annuum. C'est l'espèce de piment la plus cultivée dans le monde." },
+      "details": {
+        "text": { "fr": "Barboza et al. (2022) : la variété annuum est « la plus cultivée dans le monde » et la plus importante du genre pour l'économie. La grande majorité des variétés locales, des cultivars et des hybrides modernes de piment en font partie, d'après Bosland et Votava (2000) cités par la monographie. Les noms d'usage que la monographie relève pour l'annuum comprennent pimiento, pimentón, pimentão, jalapeño et cayenne. Tripodi et al. (2021, PNAS) écrivent que l'annuum est l'espèce la plus cultivée dans le monde. Photo de Wikimedia Commons : piments de Cayenne mûrs sur le plant, par H. Zell (CC BY-SA 3.0).", "sources": [
+          { "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/", "grade": "A" },
+          { "label": "Tripodi et al. (2021), Global range expansion history of pepper (Capsicum spp.) revealed by over 10,000 genebank accessions, PNAS 118", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8403938/", "grade": "A" }
+        ] }
+      }
+    },
+    {
+      "id": "mille-formes",
+      "icon": "shape",
+      "figure": { "value": "30", "unit": "cm", "label": { "fr": "de long, pour les plus grands fruits d'annuum" } },
+      "title": { "fr": "Mille formes de fruits" },
+      "text": { "fr": "Chez l'annuum, un fruit peut être rond, carré ou très long. Sa couleur mûre va du jaune au rouge, au brun ou au violet presque noir." },
+      "block": { "kind": "infoRow", "items": [
+        { "fr": "Vert, jaune ou violet avant d'être mûr." },
+        { "fr": "Dressé ou pendant, selon la variété." },
+        { "fr": "Piquant ou doux : les deux existent." },
+        { "fr": "Le fruit reste accroché au plant." }
+      ] },
+      "details": {
+        "text": { "fr": "Barboza et al. (2022), description de la variété annuum : baie très variable en forme, en taille et en couleur, le plus souvent en bloc ou allongée, plus rarement globuleuse, jusqu'à 300 mm de long et de 6 à 65 mm de diamètre ; verte, jaune ou violette avant maturité ; jaune, rouge, brune, violette ou violet-noir à maturité ; persistante, piquante ou non ; pédicelle de fruit dressé ou pendant ; plus de 50 graines par fruit. La forme et la couleur ne disent pas le piquant : voir « Formes des fruits » et « Couleurs des fruits ».", "sources": [
+          { "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/", "grade": "A" }
+        ] }
+      }
+    },
+    {
+      "id": "une-fleur-blanche-seule",
+      "icon": "flower",
+      "title": { "fr": "Une fleur blanche, souvent seule" },
+      "text": { "fr": "À chaque nœud, là où la feuille quitte la tige, l'annuum porte le plus souvent une seule fleur. Elle est blanche, plus rarement violette." },
+      "block": { "kind": "infoRow", "items": [
+        { "fr": "Chinense et frutescens : plutôt 2 à 4 fleurs au même nœud." },
+        { "fr": "Les graines de l'annuum sont jaune pâle, et plus de 50 par fruit." },
+        { "fr": "Un seul signe ne suffit pas : voir « Les espèces cultivées »." }
+      ] },
+      "details": {
+        "text": { "fr": "Barboza et al. (2022) : fleurs axillaires solitaires, rarement deux ou plus, corolle grande, blanche ou parfois violette, jusqu'à près de 22 mm de diamètre, calice fortement nervuré. Dans la clé des espèces cultivées, l'annuum a une corolle le plus souvent entièrement blanche, plus rarement violette ou jaune pâle, et des graines jaune pâle. Le chinense et le frutescens ont 2 à 5 fleurs par nœud. La couleur de la corolle ne tranche pas seule, car d'autres espèces ont une corolle blanc terne ou verdâtre. Le conseil de comparer plusieurs signes est une prudence du guide, reprise de la page « Les espèces cultivées ».", "sources": [
+          { "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/", "grade": "A" }
+        ] }
+      }
+    },
+    {
+      "id": "nee-au-mexique",
+      "icon": "origin",
+      "figure": { "value": "6 500", "unit": "ans", "label": { "fr": "et plus : début possible de sa domestication" } },
+      "title": { "fr": "Née au Mexique" },
+      "text": { "fr": "Les hommes ont pu commencer à la cultiver au centre-est du Mexique, il y a plus de 6 500 ans. Son ancêtre sauvage est le chiltepin." },
+      "block": { "kind": "infoRow", "items": [
+        { "fr": "Le chiltepin porte de tout petits fruits rouges, dressés, qui tombent à maturité." },
+        { "fr": "Sa fleur est plus petite que celle de l'annuum cultivé." },
+        { "fr": "Voir « Espèces sauvages de Capsicum »." }
+      ] },
+      "details": {
+        "text": { "fr": "Barboza et al. (2022) : des recherches indiquent que la domestication de l'annuum a pu commencer au centre-est du Mexique il y a plus de 6 500 ans (Kraft et al. 2014, cités par la monographie, non rouverts). La variété glabriusculum, appelée chiltepin ou chilipequin au Mexique et en Amérique centrale, est considérée comme l'ancêtre sauvage de la variété cultivée. Elle a un port arbustif, un calice à 5 nervures, des corolles de 12 mm au plus et de petits fruits de moins de 10 mm de diamètre, globuleux, ellipsoïdes ou ovoïdes, dressés, rouges ou rouge-orangé, caducs. La page « Les espèces sauvages de Capsicum » et la fiche du chiltepin donnent la suite.", "sources": [
+          { "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/", "grade": "A" }
+        ] }
+      }
+    },
+    {
+      "id": "annuelle-ou-vivace",
+      "icon": "calendar",
+      "title": { "fr": "Annuelle ou vivace" },
+      "text": { "fr": "Le mot annuum fait penser à « annuelle », mais la plante peut vivre un an ou plusieurs. Garder un piment plusieurs années : voir « Cultiver un piment plusieurs années »." },
+      "details": {
+        "text": { "fr": "Barboza et al. (2022) : le port de la variété annuum est herbacé à arbustif, annuel ou vivace. Elle pousse dans des habitats variés, de 0 à 2 600 m d'altitude, et fleurit et fructifie toute l'année. La monographie ne dit pas ce qui fait qu'un plant vit un an ou plusieurs. Le lien entre le nom latin et le mot « annuelle » est une remarque de la page, non sourcée, et aucune règle d'hivernage n'est tirée de l'espèce entière.", "sources": [
+          { "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/", "grade": "A" }
+        ] }
+      }
+    },
+    {
+      "id": "un-nom-ne-dit-pas-tout",
+      "icon": "magnifier",
+      "title": { "fr": "Un nom ne dit pas tout" },
+      "text": { "fr": "L'annuum est très proche du chinense et du frutescens, et des plants intermédiaires existent. Le nom d'une variété ne prouve donc pas son espèce." },
+      "block": { "kind": "keyPoints", "items": [
+        { "fr": "Les trois espèces forment un même groupe de cousines." },
+        { "fr": "Dans les banques de graines, des plants sont rangés dans la mauvaise espèce." },
+        { "fr": "Le nom d'une variété ne dit pas son piquant." }
+      ] },
+      "details": {
+        "text": { "fr": "Barboza et al. (2022) : la variété annuum appartient au clade Annuum avec le chinense, le frutescens et le galapagoense, et ces trois espèces domestiquées forment avec leurs populations sauvages le réservoir génétique primaire de l'annuum. Une pleine compréhension de sa taxonomie n'est pas atteinte depuis cinquante ans. Tripodi et al. (2021) : sur 10 038 échantillons de banques de graines, l'ambiguïté et les erreurs de classement concernent souvent des hybrides entre espèces, difficiles à classer d'après leur forme. Le piquant est polymorphe dans l'annuum cultivé (fruits piquants ou non). Aucune source lue ne donne de règle de culture valable pour toute l'espèce.", "sources": [
+          { "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/", "grade": "A" },
+          { "label": "Tripodi et al. (2021), Global range expansion history of pepper (Capsicum spp.) revealed by over 10,000 genebank accessions, PNAS 118", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8403938/", "grade": "A" }
+        ] }
+      }
+    }
   ],
-  "related": [],
+  "related": [
+    "les-especes-cultivees",
+    "le-monde-des-capsicum",
+    "capsicum-chinense",
+    "capsicum-frutescens",
+    "especes-sauvages-de-capsicum",
+    "origine-des-piments",
+    "formes-des-fruits",
+    "couleurs-des-fruits",
+    "cultiver-un-piment-plusieurs-annees",
+    "annuum",
+    "chiltepin",
+    "jalapeno"
+  ],
   "tags": ["botanique", "annuum", "espece"]
 }

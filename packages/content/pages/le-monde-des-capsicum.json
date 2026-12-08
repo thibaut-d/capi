@@ -1,63 +1,110 @@
 {
   "id": "le-monde-des-capsicum",
   "domain": "29-botanique",
-  "title": {
-    "fr": "Le monde des Capsicum"
-  },
+  "title": { "fr": "Le monde des Capsicum" },
   "level": 1,
   "scope": "piment",
   "status": "published",
-  "summary": {
-    "fr": "Tu situeras les cinq espèces domestiquées parmi un genre américain beaucoup plus vaste."
-  },
-  "body": [
+  "summary": { "fr": "Tu situeras les cinq espèces cultivées parmi un genre américain beaucoup plus vaste." },
+  "brief": { "fr": "Réécrite en écrans d'après Barboza et al. 2022 (A, texte complet relu) : 43 espèces et cinq variétés, onze clades, cinq taxons cultivés, 22 espèces dans les Andes, environ la moitié endémiques d'un seul pays, hybridations parfois à sens unique. Même décompte que « Espèces sauvages de Capsicum » (38 sauvages). Tripodi 2021 (A) pour les erreurs de classement. Aucune carte, aucun classement par fréquence. Les cartes du dossier sources sont des brouillons d'images, non utilisées." },
+  "body": [],
+  "screens": [
     {
-      "kind": "text",
-      "text": {
-        "fr": "Capsicum appartient aux Solanacées. La monographie de référence publiée en 2022 reconnaît 43 espèces et cinq variétés botaniques, organisées en onze clades."
+      "id": "un-genre-americain",
+      "icon": "origin",
+      "figure": { "value": "43", "label": { "fr": "espèces de piment, toutes nées dans les Amériques" } },
+      "title": { "fr": "Un genre venu des Amériques" },
+      "text": { "fr": "Le genre Capsicum compte 43 espèces. Elles poussent du sud des États-Unis jusqu'au centre de l'Argentine et au Brésil." },
+      "block": { "kind": "infoRow", "items": [
+        { "fr": "Un genre est un groupe d'espèces proches." },
+        { "fr": "Le genre fait partie des Solanacées, une grande famille de plantes." }
+      ] },
+      "details": {
+        "text": { "fr": "Barboza et al. (2022) : le genre Capsicum (tribu des Capsiceae, famille des Solanaceae) est américain, des régions tempérées, subtropicales et tropicales, du sud des États-Unis au centre de l'Argentine et au Brésil. La monographie reconnaît 43 espèces et cinq variétés, dont l'espèce nouvelle C. mirum, et une combinaison nouvelle, C. muticum. Le chiffre de la monographie de 2022 fait référence ici, comme dans « Espèces sauvages de Capsicum ». Les chiffres plus anciens ou d'autres sites varient.", "sources": [
+          { "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/", "grade": "A" }
+        ] }
       }
     },
     {
-      "kind": "infoRow",
-      "items": [
-        {
-          "fr": "C. annuum"
-        },
-        {
-          "fr": "C. baccatum"
-        },
-        {
-          "fr": "C. chinense"
-        },
-        {
-          "fr": "C. frutescens"
-        },
-        {
-          "fr": "C. pubescens"
-        }
-      ]
+      "id": "cinq-cultivees",
+      "icon": "species",
+      "title": { "fr": "Cinq espèces cultivées" },
+      "text": { "fr": "Seules cinq espèces sont cultivées dans le monde. Les 38 autres poussent seules dans la nature, sans qu'on les sème." },
+      "block": { "kind": "infoRow", "items": [
+        { "fr": "annuum : le poivron, le jalapeño, le piment de Cayenne." },
+        { "fr": "baccatum : l'ají amarillo." },
+        { "fr": "chinense : l'habanero et le Scotch bonnet." },
+        { "fr": "frutescens : le tabasco." },
+        { "fr": "pubescens : le rocoto." }
+      ] },
+      "details": {
+        "text": { "fr": "Barboza et al. (2022) : cinq taxons sont cultivés dans le monde, l'annuum var. annuum, le baccatum var. pendulum, le chinense, le frutescens et le pubescens. L'annuum, le chinense et le frutescens sont cultivés dans le monde entier, le baccatum et le pubescens surtout en Amérique du Sud. Le décompte de 38 espèces sauvages est celui du guide : 43 espèces moins les cinq espèces cultivées, comme dans « Espèces sauvages de Capsicum ». Le détail de chaque espèce est dans « Les espèces cultivées » et dans une page par espèce.", "sources": [
+          { "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/", "grade": "A" }
+        ] }
+      }
     },
     {
-      "kind": "keyPoints",
-      "items": [
-        {
-          "fr": "Toutes les espèces sont originaires des Amériques."
-        },
-        {
-          "fr": "Les cinq taxons cultivés ne résument pas la diversité sauvage."
-        },
-        {
-          "fr": "Fleur, graine et génétique comptent plus qu'une forme de fruit isolée."
-        },
-        {
-          "fr": "Des hybridations existent entre certaines espèces proches."
-        }
-      ]
+      "id": "onze-groupes",
+      "icon": "lineage",
+      "figure": { "value": "11", "label": { "fr": "groupes de cousines, appelés clades" } },
+      "title": { "fr": "Onze groupes de cousines" },
+      "text": { "fr": "Les botanistes rangent les espèces en onze groupes, appelés clades. Les cinq espèces cultivées sont dans trois d'entre eux, les plus récents." },
+      "block": { "kind": "infoRow", "items": [
+        { "fr": "L'annuum, le chinense et le frutescens sont dans le même groupe." },
+        { "fr": "Le baccatum a le sien, et le rocoto aussi." },
+        { "fr": "Voir « Espèces sauvages de Capsicum »." }
+      ] },
+      "details": {
+        "text": { "fr": "Barboza et al. (2022) : onze clades majeurs aux noms informels : Andean, Caatinga, Flexuosum, Bolivian, Longidentatum, Atlantic Forest, Purple corolla, Pubescens, Tovarii, Baccatum et Annuum. Les espèces domestiquées et leurs plus proches parentes sont dans les clades Annuum, Baccatum et Pubescens, les branches les plus dérivées. Le clade Annuum réunit annuum, chinense, frutescens et galapagoense. Les auteurs précisent que le contour des clades Pubescens et Purple corolla est en cours de révision : ces groupes peuvent encore bouger.", "sources": [
+          { "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/", "grade": "A" }
+        ] }
+      }
     },
     {
-      "kind": "callout",
-      "text": {
-        "fr": "Un nom de vendeur n'est pas une identification botanique. La monographie et les banques de germoplasme servent de référence."
+      "id": "le-coeur-andin",
+      "icon": "mountain",
+      "figure": { "value": "22", "label": { "fr": "espèces vivent dans les Andes, surtout en Bolivie et au Pérou" } },
+      "title": { "fr": "Le cœur : les Andes" },
+      "text": { "fr": "C'est dans les Andes que vivent le plus d'espèces, surtout en Bolivie et au Pérou, avec 14 espèces chacun. Beaucoup ne vivent que dans un seul pays." },
+      "block": { "kind": "infoRow", "items": [
+        { "fr": "Environ la moitié des espèces ne vivent que dans un seul pays d'Amérique du Sud." },
+        { "fr": "Le chiltepin, forme sauvage de l'annuum, est l'un des plus répandus." }
+      ] },
+      "details": {
+        "text": { "fr": "Barboza et al. (2022) : la richesse en espèces est la plus forte dans la région andine (22 espèces), concentrée en Bolivie et au Pérou, avec 14 espèces dans chacun des deux pays. Environ la moitié des espèces sont endémiques d'un seul pays d'Amérique du Sud : 14 au Brésil, 6 en Bolivie, 2 en Équateur et 2 au Pérou. Les plus répandues sont l'annuum var. glabriusculum (le chiltepin), le baccatum var. baccatum, le chacoense et le rhomboideum.", "sources": [
+          { "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/", "grade": "A" }
+        ] }
+      }
+    },
+    {
+      "id": "des-cousines-qui-se-croisent",
+      "icon": "dna",
+      "title": { "fr": "Des cousines qui se croisent" },
+      "text": { "fr": "Des espèces proches peuvent se croiser, par exemple l'annuum et le frutescens. Certains croisements ne marchent que dans un sens." },
+      "block": { "kind": "infoRow", "items": [
+        { "fr": "Le rocoto se croise avec l'eximium, une espèce sauvage voisine." },
+        { "fr": "Entre deux espèces, le sens du croisement compte parfois." }
+      ] },
+      "details": {
+        "text": { "fr": "Barboza et al. (2022) : les hybridations entre espèces proches peuvent réussir (C. annuum × C. frutescens, C. pubescens × C. eximium), mais les croisements ne réussissent pas toujours ou seulement dans un sens non réciproque (chinense mâle × baccatum femelle, annuum mâle × pubescens femelle), d'après Tong et Bosland (2003) et d'autres travaux cités et non rouverts. Le texte donne ces couples comme exemples de croisements à sens unique, sans dire dans quel sens ils réussissent, et il ne dit pas quels croisements sont faciles dans un jardin.", "sources": [
+          { "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/", "grade": "A" }
+        ] }
+      }
+    },
+    {
+      "id": "un-nom-de-vendeur",
+      "icon": "label",
+      "title": { "fr": "Le sachet ne prouve pas l'espèce" },
+      "text": { "fr": "Le nom d'un sachet n'est pas une identification botanique. Même dans les banques de graines, des échantillons sont rangés dans la mauvaise espèce." },
+      "block": { "kind": "keyPoints", "items": [
+        { "fr": "La fleur, la graine et toute la plante comptent plus qu'un fruit seul." },
+        { "fr": "Des plants intermédiaires existent entre espèces proches." }
+      ] },
+      "details": {
+        "text": { "fr": "Tripodi et al. (2021) : sur 10 038 échantillons de banques de graines, l'ambiguïté et les erreurs de classement concernent souvent des hybrides entre espèces, difficiles à classer d'après leur forme. Barboza et al. (2022) : la clé de la monographie s'appuie sur la fleur, le calice, les graines et le port, et ses auteurs notent que certains chinense sont presque indiscernables du frutescens ou de l'annuum. Le conseil de comparer plusieurs signes plutôt qu'un fruit seul est une prudence du guide, reprise de « Les espèces cultivées ».", "sources": [
+          { "label": "Tripodi et al. (2021), Global range expansion history of pepper (Capsicum spp.) revealed by over 10,000 genebank accessions, PNAS 118", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8403938/", "grade": "A" },
+          { "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/", "grade": "A" }
+        ] }
       }
     }
   ],
@@ -66,11 +113,10 @@
     "origine-des-piments",
     "diffusion-mondiale-du-piment",
     "capsicum-flexuosum-le-piment-qui-supporte-le-gel",
-    "especes-sauvages-de-capsicum"
+    "especes-sauvages-de-capsicum",
+    "capsicum-annuum",
+    "capsicum-pubescens",
+    "lire-un-sachet-de-graines"
   ],
-  "tags": [
-    "botanique",
-    "capsicum",
-    "especes"
-  ]
+  "tags": ["botanique", "capsicum", "especes"]
 }
