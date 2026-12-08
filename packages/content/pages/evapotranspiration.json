@@ -1,0 +1,232 @@
+{
+  "id": "evapotranspiration",
+  "domain": "08-eau-et-arrosage",
+  "title": {
+    "fr": "Évapotranspiration"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras pourquoi ton pot sèche, et ce qui le fait sécher plus vite."
+  },
+  "brief": {
+    "fr": "Définition (évaporation de la terre + transpiration des feuilles) et facteurs qui la font monter : chaleur, lumière, vent, air sec, feuillage. Sources de fermes et de pépinières : aucun coefficient Kc de piment en pot lu, le dire. Sources : sources/guide/08-eau-et-arrosage/sources.md, section Pages eau3 (2026-12-08)."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "deux-pertes",
+      "icon": "droplet",
+      "title": {
+        "fr": "Deux façons de perdre l’eau"
+      },
+      "text": {
+        "fr": "L’eau quitte le pot par la terre (évaporation) et par les feuilles (transpiration). Les deux ensemble s’appellent l’évapotranspiration."
+      },
+      "details": {
+        "text": {
+          "fr": "Iowa State : l’évapotranspiration (ET) est la somme de l’évaporation du sol et de la transpiration de la plante. NC State : l’évaporation est l’eau du sol ou des surfaces qui devient vapeur ; la transpiration est l’eau que la plante tire par ses racines et rejette par ses feuilles. Ces fiches parlent de cultures en champ ; le principe vaut pour un pot."
+        },
+        "sources": [
+          {
+            "label": "Iowa State University Extension, Crop water use or evapotranspiration",
+            "url": "https://crops.extension.iastate.edu/encyclopedia/crop-water-use-or-evapotranspiration",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension, Irrigation for Vegetables: Understanding Evapotranspiration and Its Importance",
+            "url": "https://content.ces.ncsu.edu/irrigation-for-vegetables-understanding-evapotranspiration-and-its-importance",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pot-seche",
+      "icon": "pot",
+      "title": {
+        "fr": "C’est ce qui allège ton pot"
+      },
+      "text": {
+        "fr": "Ce que le pot perd entre deux arrosages, c’est l’évapotranspiration. Plus elle est forte, plus tu dois arroser souvent."
+      },
+      "details": {
+        "text": {
+          "fr": "Virginia Cooperative Extension (cultures en pot de pépinière) : la chaleur, la forte lumière, l’air sec et le vent augmentent l’évapotranspiration, ce qui vide plus vite l’eau du substrat et demande des arrosages plus fréquents. NC State : si l’on ne remplace pas l’eau perdue, la plante est stressée. Voir « Quand arroser ? »."
+        },
+        "sources": [
+          {
+            "label": "Virginia Cooperative Extension, SPES-128, Leaching Fraction: A Tool to Schedule Irrigation for Container-Grown Nursery Crops",
+            "url": "https://pubs.ext.vt.edu/SPES/SPES-128/SPES-128.html",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension, Irrigation for Vegetables: Understanding Evapotranspiration and Its Importance",
+            "url": "https://content.ces.ncsu.edu/irrigation-for-vegetables-understanding-evapotranspiration-and-its-importance",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qui-la-fait-monter",
+      "icon": "sun",
+      "title": {
+        "fr": "Ce qui la fait monter"
+      },
+      "text": {
+        "fr": "La chaleur, la lumière, le vent et l’air sec la font monter. Par temps chaud et venteux, regarde ton pot plus souvent."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Chaleur : l’eau part plus vite des feuilles"
+          },
+          {
+            "fr": "Lumière : les stomates s’ouvrent le jour"
+          },
+          {
+            "fr": "Vent : il emporte la vapeur près de la feuille"
+          },
+          {
+            "fr": "Air sec : il attire plus de vapeur"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Minnesota (Science of Plants) : la lumière ouvre les stomates ; la chaleur fait évaporer l’eau plus vite ; un air plus sec attire plus de vapeur ; le vent chasse la vapeur à la surface de la feuille. NC State : l’évapotranspiration de référence dépend de la température, du rayonnement, du vent et de l’humidité. L’air sec est détaillé dans « VPD » et « Humidité de l’air »."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota, The Science of Plants, 11.1 Plants and Water",
+            "url": "https://open.lib.umn.edu/horticulture/chapter/11-1-plants-and-water/",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension, Irrigation for Vegetables: Understanding Evapotranspiration and Its Importance",
+            "url": "https://content.ces.ncsu.edu/irrigation-for-vegetables-understanding-evapotranspiration-and-its-importance",
+            "grade": "B"
+          },
+          {
+            "label": "Virginia Cooperative Extension, SPES-128, Leaching Fraction: A Tool to Schedule Irrigation for Container-Grown Nursery Crops",
+            "url": "https://pubs.ext.vt.edu/SPES/SPES-128/SPES-128.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plus-de-feuilles",
+      "icon": "leaf",
+      "title": {
+        "fr": "Plus de feuilles, plus d’eau"
+      },
+      "text": {
+        "fr": "En général, une plante bien feuillue transpire plus qu’un petit plant. Pour un piment en pot, aucun chiffre n’a été lu."
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : un jeune plant aux petites feuilles a un coefficient de culture (Kc) bas, une plante mûre très feuillue en a un haut, car elle transpire plus. Iowa State : l’évapotranspiration d’une culture atteint son maximum quand le feuillage couvre tout le sol, et l’eau disponible joue aussi. Ces données viennent de légumes et de cultures de champ, non d’un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension, Irrigation for Vegetables: Understanding Evapotranspiration and Its Importance",
+            "url": "https://content.ces.ncsu.edu/irrigation-for-vegetables-understanding-evapotranspiration-and-its-importance",
+            "grade": "B"
+          },
+          {
+            "label": "Iowa State University Extension, Crop water use or evapotranspiration",
+            "url": "https://crops.extension.iastate.edu/encyclopedia/crop-water-use-or-evapotranspiration",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "terre-seche",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Une terre sèche perd peu"
+      },
+      "text": {
+        "fr": "Au champ, quand le dessus de la terre est sec, l’évaporation baisse beaucoup. L’eau part alors surtout par les feuilles."
+      },
+      "details": {
+        "text": {
+          "fr": "Iowa State : une évaporation notable n’a lieu que tant que les 2 à 5 cm du haut du sol (1 à 2 pouces) ou le feuillage sont mouillés ; une fois la surface sèche, elle baisse nettement. À pleine couverture de feuillage, environ 95 % de l’évapotranspiration vient de la transpiration et de l’évaporation sur le feuillage. Chiffres de champ de maïs et de soja : on ne sait pas leur valeur pour un pot de piment."
+        },
+        "sources": [
+          {
+            "label": "Iowa State University Extension, Crop water use or evapotranspiration",
+            "url": "https://crops.extension.iastate.edu/encyclopedia/crop-water-use-or-evapotranspiration",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plein-jour",
+      "icon": "clock",
+      "title": {
+        "fr": "Elle boit surtout en plein jour"
+      },
+      "text": {
+        "fr": "Dans une serre, plus de 70 % de l’eau du jour est utilisée entre 9 h et 16 h. Tôt le matin et tard le soir, les plantes boivent peu."
+      },
+      "details": {
+        "text": {
+          "fr": "Dickson (Université du New Hampshire, exposé de formation 2017, cultures de serre) : plus de 70 % du besoin d’eau du jour est utilisé entre 9 h et 16 h ; le séchage est plus rapide près des bords, des ventilateurs et des chauffages. Une diapositive d’un exposé, sans l’espèce précisée : un repère, pas une règle pour un piment sur un balcon."
+        },
+        "sources": [
+          {
+            "label": "University of New Hampshire Extension (Dickson), Mastering Moisture Management, exposé 2017",
+            "url": "https://www.uvm.edu/~entlab/Greenhouse%20IPM/Workshops/2017/Presentations/MasterMoistureMan-TriState-Dickson2017.pdf",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-de-formule",
+      "icon": "ruler",
+      "title": {
+        "fr": "Pas de formule pour ton pot"
+      },
+      "text": {
+        "fr": "Les fermes calculent l’eau avec l’évapotranspiration du jour et un coefficient propre à la plante. Pour un piment en pot, aucun coefficient n’a été lu : touche la terre."
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : besoin d’eau de la culture (ETc) = évapotranspiration de référence (ET₀) × coefficient de culture (Kc), avec des valeurs données par les services d’extension de chaque région. Le Kc du piment par stade (FAO-56) n’a pas été rouvert pour cette page, et aucun Kc de piment en pot n’a été lu. Les tests simples sont dans « Le test du doigt » et « Le test du poids du pot »."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension, Irrigation for Vegetables: Understanding Evapotranspiration and Its Importance",
+            "url": "https://content.ces.ncsu.edu/irrigation-for-vegetables-understanding-evapotranspiration-and-its-importance",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ],
+  "related": [
+    "quand-arroser",
+    "le-test-du-doigt",
+    "le-test-du-poids-du-pot",
+    "comment-la-plante-utilise-l-eau",
+    "stomates",
+    "vpd",
+    "humidite-de-l-air",
+    "vent",
+    "combien-arroser"
+  ],
+  "tags": [
+    "eau",
+    "évapotranspiration",
+    "transpiration",
+    "pot"
+  ]
+}

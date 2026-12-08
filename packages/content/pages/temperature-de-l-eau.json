@@ -1,0 +1,186 @@
+{
+  "id": "temperature-de-l-eau",
+  "domain": "08-eau-et-arrosage",
+  "title": {
+    "fr": "Température de l’eau"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qu’on sait de la température de l’eau d’arrosage, et ce qu’on ne sait pas pour un piment."
+  },
+  "brief": {
+    "fr": "Page honnête : aucune fiche lue ne teste de l’eau froide ou tiède sur un piment en pot. On garde ce qui est lu : un essai de laitue en serre froide, le bulletin du Kentucky sur les pots (arrosage de midi), la chaleur et l’oxygène dans l’eau. Renvois vers Température de la zone racinaire et du pot au soleil. Sources : sources/guide/08-eau-et-arrosage/sources.md, section Pages eau3 (2026-12-08)."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "la-question",
+      "icon": "droplet",
+      "title": {
+        "fr": "Eau froide, eau tiède ?"
+      },
+      "text": {
+        "fr": "On lit souvent qu’une eau trop froide « choque » les racines. Nous n’avons trouvé aucun essai qui le montre sur un piment."
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune des fiches d’extension lues ne compare de l’eau d’arrosage froide, tiède ou à température ambiante sur un piment, ni sur une plante en pot de jardin. Les seuls essais trouvés portent sur des salades, des pots de pépinière en plein soleil ou des cultures dans l’eau. L’idée du « choc » n’est donc ni confirmée ni démentie ici."
+        },
+        "sources": [
+          {
+            "label": "University of Kentucky, HO-119, Reducing Heat Stress to Container-grown Plants",
+            "url": "https://publications.ca.uky.edu/files/HO119.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Plants 2024, 13(5):718, Irrigation water-heating system and lettuce in a Chinese solar greenhouse",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10934767",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-terre",
+      "icon": "pot",
+      "title": {
+        "fr": "C’est la terre qui compte"
+      },
+      "text": {
+        "fr": "Les essais lus mesurent la température de la terre des racines, pas celle de l’eau d’arrosage. Les repères sont dans la page sur la zone racinaire."
+      },
+      "details": {
+        "text": {
+          "fr": "La page « Température de la zone racinaire » rassemble ce qu’on sait : au froid, des poivrons ont freiné leurs échanges de gaz ; au chaud, des piments sans terre ont fait moins de feuilles. Le temps que met l’eau d’arrosage à prendre la température de la terre n’a été lu dans aucune source : c’est un raisonnement de la page, non une mesure."
+        },
+        "sources": [
+          {
+            "label": "University of Kentucky, HO-119, Reducing Heat Stress to Container-grown Plants",
+            "url": "https://publications.ca.uky.edu/files/HO119.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "une-salade-au-chaud",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Eau tiède et salade d’hiver"
+      },
+      "text": {
+        "fr": "Dans une serre froide, de la laitue arrosée avec une eau réchauffée a produit plus. Ce n’est pas un piment."
+      },
+      "details": {
+        "text": {
+          "fr": "Plants 2024 (Chine, serre solaire d’hiver, laitue en sol, goutte-à-goutte) : eau du groupe test à 23 °C ou plus, réchauffée par un système de chauffage de l’eau ; le rendement par plant a augmenté de 15,9 %. Les auteurs citent aussi un essai en hydroponie sur laitue où une solution chauffée à 22 °C a augmenté le rendement de 31,4 %. Aucun résultat sur un piment ; le contexte (serre d’hiver froide) n’est pas celui d’un balcon."
+        },
+        "sources": [
+          {
+            "label": "Plants 2024, 13(5):718, Irrigation water-heating system and lettuce in a Chinese solar greenhouse",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10934767",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eau-chaude",
+      "icon": "heat",
+      "title": {
+        "fr": "L’eau chaude garde moins d’air"
+      },
+      "text": {
+        "fr": "Une eau très chaude contient moins d’oxygène, dont les racines ont besoin. Par prudence, n’arrose pas avec de l’eau chaude."
+      },
+      "details": {
+        "text": {
+          "fr": "La page « Température de la solution » cite Qin et Ferrarezi (2025) : l’oxygène dissous baisse quand l’eau chauffe, en culture dans l’eau (pas du piment). Le conseil de ne pas arroser avec de l’eau chaude du robinet ou d’un tuyau resté au soleil est une prudence de la page, tirée de ce principe et du risque de chauffer les racines : aucune source lue ne la teste sur un pot."
+        },
+        "sources": [
+          {
+            "label": "University of Kentucky, HO-119, Reducing Heat Stress to Container-grown Plants",
+            "url": "https://publications.ca.uky.edu/files/HO119.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-peu-d-eau",
+      "icon": "sun",
+      "title": {
+        "fr": "Un petit arrosage ne refroidit pas"
+      },
+      "text": {
+        "fr": "Dans des pots de pépinière, arroser un peu à midi ne rafraîchit pas la terre. Mieux vaut protéger le côté du pot du soleil."
+      },
+      "details": {
+        "text": {
+          "fr": "Kentucky (HO-119, plantes de pépinière) : pour bien refroidir un pot de 11 L il faudrait environ 3 quarts d’eau à 26 °C à midi, presque trois fois ce que retient le terreau ; un petit volume refroidit le dessus et peut réchauffer le centre. Un arrosage avant l’aube donne un maximum du jour un peu plus bas qu’un arrosage l’après-midi. Voir « Le pot qui chauffe au soleil » ; un plant qui flétrit a quand même besoin d’eau."
+        },
+        "sources": [
+          {
+            "label": "University of Kentucky, HO-119, Reducing Heat Stress to Container-grown Plants",
+            "url": "https://publications.ca.uky.edu/files/HO119.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "que-faire",
+      "icon": "check",
+      "title": {
+        "fr": "Que faire alors ?"
+      },
+      "text": {
+        "fr": "Par prudence, arrose avec une eau ni glacée ni chaude. Ce n’est pas une règle prouvée."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Touche la terre avant d’arroser."
+          },
+          {
+            "fr": "Laisse couler l’eau d’un tuyau resté au soleil avant de la verser."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N’arrose pas avec de l’eau chaude ou glacée."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Précaution de la page, non sourcée sur le piment : éviter les extrêmes quand aucune mesure ne dit où est la limite. Elle ne dispense pas de toucher la terre avant d’arroser (« Quand arroser ? »). Pour l’eau elle-même (calcaire, chlore, pluie), voir « Eau du robinet », « Chlore et chloramine » et « Eau de pluie »."
+        },
+        "sources": [
+          {
+            "label": "University of Kentucky, HO-119, Reducing Heat Stress to Container-grown Plants",
+            "url": "https://publications.ca.uky.edu/files/HO119.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ],
+  "related": [
+    "temperature-de-la-zone-racinaire",
+    "temperature-de-la-solution",
+    "le-pot-qui-chauffe-au-soleil",
+    "eau-du-robinet",
+    "eau-de-pluie",
+    "quand-arroser",
+    "les-racines-ont-besoin-d-oxygene"
+  ],
+  "tags": [
+    "arrosage",
+    "température",
+    "eau"
+  ]
+}

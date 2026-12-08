@@ -1,0 +1,219 @@
+{
+  "id": "drybacks-laisser-secher-entre-deux-arrosages",
+  "domain": "08-eau-et-arrosage",
+  "title": {
+    "fr": "Drybacks : laisser sécher entre deux arrosages"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qu’est un dryback, pourquoi on laisse sécher le pot, et ce qu’on ignore du piment."
+  },
+  "brief": {
+    "fr": "Le mot vient du pilotage de serre (crop steering). Laisser sécher entre deux arrosages est bien sourcé pour les plantes en pot (air des racines), mais aucun pourcentage de dryback n’est mesuré sur un piment en pot : les chiffres lus sont d’un programme commercial (grade D). Un essai sur piment compact : peu d’effet. Sources : sources/guide/08-eau-et-arrosage/sources.md, section Pages eau3 (2026-12-08)."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "c-est-quoi",
+      "icon": "hourglass",
+      "title": {
+        "fr": "C’est quoi un dryback ?"
+      },
+      "text": {
+        "fr": "Un dryback, c’est l’eau que le pot perd entre deux arrosages. On laisse la terre sécher un peu avant de la remouiller."
+      },
+      "details": {
+        "text": {
+          "fr": "Le mot vient de la culture sous serre : HortiDaily (programme d’une entreprise de « crop steering », donc source commerciale) l’emploie pour la baisse de la teneur en eau du substrat entre deux apports. UBC Botanical Garden (jardin botanique, public de jardiniers) dit la même chose sans le mot : le terreau doit « sécher nettement » entre deux arrosages. Aucun des deux ne parle d’un piment."
+        },
+        "sources": [
+          {
+            "label": "UBC Botanical Garden, Home Grown Food: Growing in Containers",
+            "url": "https://botanicalgarden.ubc.ca/news-events/home-grown-food-growing-in-containers/",
+            "grade": "C"
+          },
+          {
+            "label": "HortiDaily, Crop steering: 4 phases of irrigation (programme d’une entreprise)",
+            "url": "https://www.hortidaily.com/article/9460190/crop-steering-4-phases-of-irrigation/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pourquoi-secher",
+      "icon": "leaf",
+      "title": {
+        "fr": "Pourquoi laisser sécher"
+      },
+      "text": {
+        "fr": "Les racines ont besoin d’air autant que d’eau. Dans une terre toujours mouillée, elles en manquent."
+      },
+      "details": {
+        "text": {
+          "fr": "UBC : si l’on arrose de nouveau trop tôt, les racines fonctionnent mal par manque d’oxygène, et les maladies des sols mal drainés se multiplient. Dickson (UNH, exposé) : les racines ont besoin d’air et d’eau ; une terre dont les pores sont pleins d’eau manque d’oxygène, une terre qui a séché en a plus mais apporte moins d’eau et de nutriments. Voir « Les racines ont besoin d’oxygène »."
+        },
+        "sources": [
+          {
+            "label": "UBC Botanical Garden, Home Grown Food: Growing in Containers",
+            "url": "https://botanicalgarden.ubc.ca/news-events/home-grown-food-growing-in-containers/",
+            "grade": "C"
+          },
+          {
+            "label": "University of New Hampshire Extension (Dickson), Mastering Moisture Management, exposé 2017",
+            "url": "https://www.uvm.edu/~entlab/Greenhouse%20IPM/Workshops/2017/Presentations/MasterMoistureMan-TriState-Dickson2017.pdf",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-jusqu-au-bout",
+      "icon": "timer",
+      "title": {
+        "fr": "Mais pas jusqu’à sécher complètement"
+      },
+      "text": {
+        "fr": "Dans un pot, une terre vraiment sèche fait vite souffrir la plante. Les fleurs peuvent tomber, et l’eau file ensuite sur le côté."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Arrose quand le dessus de la terre est sec."
+          },
+          {
+            "fr": "Arrose ensuite à fond, jusqu’à ce que l’eau sorte par le bas."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N’attends pas que la terre se décolle du bord du pot."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UBC : en pot, la plante tolère la sécheresse seulement jusqu’à un seuil étroit, puis s’affaisse vite. Illinois : laisser sécher complètement peut faire tomber fleurs et fruits ; un terreau très sec se décolle du bord et l’eau file sans le mouiller. Iowa State : arroser quand le terreau est sec à 2,5 à 5 cm (1 à 2 pouces), et ne pas le laisser sécher complètement. Voir « Combien arroser ? »."
+        },
+        "sources": [
+          {
+            "label": "UBC Botanical Garden, Home Grown Food: Growing in Containers",
+            "url": "https://botanicalgarden.ubc.ca/news-events/home-grown-food-growing-in-containers/",
+            "grade": "C"
+          },
+          {
+            "label": "University of Illinois Extension, Container gardens: watering",
+            "url": "https://extension.illinois.edu/container-gardens/watering",
+            "grade": "B"
+          },
+          {
+            "label": "Iowa State University Extension, Care of Plants Growing in Containers",
+            "url": "https://hortnews.extension.iastate.edu/2016/07-01/container.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-chiffre-des-pros",
+      "icon": "scales",
+      "title": {
+        "fr": "Le chiffre des pros"
+      },
+      "text": {
+        "fr": "Les guides de serre donnent le dryback en pourcentage d’eau, mesuré par une sonde. Pour un piment en pot, nous n’avons trouvé aucun chiffre sûr."
+      },
+      "details": {
+        "text": {
+          "fr": "HortiDaily (programme de pilotage de serre d’une entreprise, grade D) : des « drybacks » de 1 à 3 % en début de journée pour pousser la plante vers la croissance, de 4 à 6 % pour la pousser vers la fructification. Le texte ne nomme ni l’espèce, ni le substrat ; ce sont des points de teneur en eau du substrat mesurés par sonde, pas une perte de poids. Un chiffre de vendeur : il ne fonde aucune règle pour toi."
+        },
+        "sources": [
+          {
+            "label": "HortiDaily, Crop steering: 4 phases of irrigation (programme d’une entreprise)",
+            "url": "https://www.hortidaily.com/article/9460190/crop-steering-4-phases-of-irrigation/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "essai-piment",
+      "icon": "pepper",
+      "title": {
+        "fr": "Un essai sur un piment compact"
+      },
+      "text": {
+        "fr": "Un piment compact a poussé à peu près pareil, que sa terre ait séché plus ou moins avant l’arrosage. À condition d’arroser à fond chaque fois."
+      },
+      "details": {
+        "text": {
+          "fr": "Fidler et Gómez (2025, HortTechnology, évalué par des pairs) : piment compact « Basket of Fire », pots de 10 cm (4 pouces), 44 jours en serre ; arrosage à pleine capacité quand la teneur en eau du substrat atteignait 0,15, 0,30, 0,45 ou 0,60 m³ par m³. Les piments ont surtout été insensibles à ce réglage ; les auteurs écrivent qu’arroser moins souvent peut ne rien changer à la taille « si les plants sont arrosés à fond chaque fois ». Une variété, de jeunes plants, une serre : ni fruits sur la durée, ni piquant mesurés."
+        },
+        "sources": [
+          {
+            "label": "Fidler et Gómez 2025, HortTechnology 35(1):39-51, Fertilization and Substrate Volumetric Water Content on Compact Tomato and Pepper Plants",
+            "url": "https://doi.org/10.21273/HORTTECH05529-24",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chez-toi",
+      "icon": "scales",
+      "title": {
+        "fr": "Ton dryback, à la maison"
+      },
+      "text": {
+        "fr": "Soulève ton pot juste après l’arrosage, puis juste avant le suivant. L’écart de poids te montre ce que le pot a perdu."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Compare le poids avec celui du pot juste après l’arrosage."
+          },
+          {
+            "fr": "Touche la terre avec ton doigt pour confirmer."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne soulève pas seul un pot trop lourd : fais le test du doigt."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Dickson (UNH, exposé de serre) : peser les pots après l’arrosage et l’égouttage, puis juste avant le moment où il faut arroser, donne un poids repère qui rend la décision moins subjective que « le pot a l’air léger ». Le test du poids est détaillé dans « Le test du poids du pot » ; aucun poids ni pourcentage n’est donné ici, car aucun n’a été mesuré pour un piment. Pour un pot trop lourd, la page propose le test du doigt."
+        },
+        "sources": [
+          {
+            "label": "University of New Hampshire Extension (Dickson), Mastering Moisture Management, exposé 2017",
+            "url": "https://www.uvm.edu/~entlab/Greenhouse%20IPM/Workshops/2017/Presentations/MasterMoistureMan-TriState-Dickson2017.pdf",
+            "grade": "C"
+          }
+        ]
+      }
+    }
+  ],
+  "related": [
+    "le-test-du-poids-du-pot",
+    "le-test-du-doigt",
+    "quand-arroser",
+    "combien-arroser",
+    "les-racines-ont-besoin-d-oxygene",
+    "terreau-qui-reste-mouille",
+    "coco-trop-seche",
+    "frequence-d-arrosage-en-coco"
+  ],
+  "tags": [
+    "arrosage",
+    "dryback",
+    "racines",
+    "pot"
+  ]
+}
