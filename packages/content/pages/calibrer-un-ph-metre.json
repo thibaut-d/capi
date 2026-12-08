@@ -1,0 +1,336 @@
+{
+  "id": "calibrer-un-ph-metre",
+  "domain": "09-ph-et-ec",
+  "title": {
+    "fr": "Calibrer un pH-mètre"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras régler un pH-mètre avec des tampons, à quel rythme, et reconnaître une sonde qui s'écarte."
+  },
+  "brief": {
+    "fr": "Page 'Calibrer un pH-mètre' du chapitre pH et EC, niveau 2. Gestes : UMass (B, tampon pH 7 ou pH 4 et 7, gobelet, lecture stable, ajuster, jeter), Oklahoma State fiche aliments (B, tampon frais, contrôle sur un tampon, sonde lente ou instable = sale, vie de un à trois ans, compensation de température automatique ou non), NMSU (B, tampons 4,005 / 7,000 / 10,012). Rythme : UMass début de chaque séance, OSU aliments au moins chaque jour d'usage, Bluelab (D) une fois par mois : désaccord dit. Aucune fiche de plante ne chiffre l'écart d'un stylo ni l'ordre pH 4 / pH 7 (Bluelab D : pH 7 d'abord). Sources : sources/guide/09-ph-et-ec/sources.md, lot sondes (2026-12-08)."
+  },
+  "body": [],
+  "related": [
+    "mesurer-le-ph",
+    "ph-metre-choisir",
+    "comprendre-le-ph",
+    "entretenir-ses-sondes",
+    "calibrer-un-ec-metre",
+    "produits-de-culture-et-securite",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
+  ],
+  "tags": [
+    "ph",
+    "calibrage",
+    "pH-mètre",
+    "tampon",
+    "sonde"
+  ],
+  "screens": [
+    {
+      "id": "pourquoi",
+      "icon": "check",
+      "title": {
+        "fr": "Pourquoi le régler ?"
+      },
+      "text": {
+        "fr": "Un pH-mètre s'écarte peu à peu du vrai chiffre. On le remet d'aplomb avec un liquide dont le pH est connu, appelé tampon."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un point : le tampon pH 7"
+          },
+          {
+            "fr": "Deux points : les tampons pH 4 et pH 7"
+          },
+          {
+            "fr": "Il existe aussi un tampon pH 10 : lis ta notice"
+          },
+          {
+            "fr": "Un appareil qu'on ne peut pas régler donne sans doute de mauvais chiffres"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass (serre, B) : tous les stylos et appareils doivent être calibrés, car leurs lectures dérivent avec le temps, même sur les meilleurs. Un appareil sans moyen de calibrage ne donne probablement pas de bons résultats. Pour un pH-mètre, on règle avec le tampon pH 7, ou en deux points avec les tampons pH 4 et pH 7. Oklahoma State (hydroponie, B) : les tampons se vendent en pH 4, 7 ou 10. NMSU (B, fiche pour des caves, qui dit valoir pour tout pH-mètre) : les valeurs courantes sont 4,005, 7,000 et 10,012. Aucune de ces fiches ne dit quel point choisir pour un piment en pot, ni de combien un stylo s'écarte."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Guide H-336, Selecting, operating, and maintaining pH meters and electrodes for wineries (la fiche dit que les gestes valent pour tout pH-mètre)",
+            "url": "https://pubs.nmsu.edu/_h/H336.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gestes",
+      "icon": "flask",
+      "title": {
+        "fr": "Les gestes du réglage"
+      },
+      "text": {
+        "fr": "Les gestes changent d'une marque à l'autre : suis ta notice. Voici l'ordre que les fiches ont en commun."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Verse un peu de tampon frais dans un petit gobelet propre."
+          },
+          {
+            "fr": "Rince le bout du stylo, essuie-le sans frotter, puis plonge-le dans le tampon."
+          },
+          {
+            "fr": "Attends que le chiffre ne bouge plus, puis ajuste-le à celui du flacon."
+          },
+          {
+            "fr": "Rince le bout. Pour un réglage en deux points, recommence avec le second tampon, dans l'ordre de ta notice."
+          },
+          {
+            "fr": "Jette le tampon utilisé."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass : poser le stylo dans un petit gobelet de tampon, attendre une lecture stable, ajuster si besoin la valeur affichée à celle du tampon (un bouton sur certains stylos, une petite vis sur d'autres), puis jeter les solutions utilisées. Oklahoma State (aliments) : utiliser un tampon fraîchement versé, car un tampon resté à l'air change de pH par évaporation et par absorption du gaz carbonique, et sécher la sonde en la tamponnant avec un papier doux, sans la frotter, ce qui peut abîmer la membrane ou créer de l'électricité statique. Un fabricant de sondes (Bluelab, D) règle d'abord à pH 7, puis à pH 4 ou pH 10 : aucune fiche de grade A à C lue ne fixe l'ordre, d'où « dans l'ordre de ta notice ». « Sans frotter » vient d'Oklahoma State, qui l'écrit pour des sondes de laboratoire alimentaire."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Choosing and using a pH meter for food products (fiche sur des aliments, non sur des plantes)",
+            "url": "https://extension.okstate.edu/fact-sheets/choosing-and-using-a-ph-meter-for-food-products.html",
+            "grade": "B"
+          },
+          {
+            "label": "Bluelab, Care, calibration and maintenance (fabricant)",
+            "url": "https://bluelab.com/pages/care-calibration-maintenance",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verifier",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Contrôle après le réglage"
+      },
+      "text": {
+        "fr": "Plonge la sonde dans un tampon, sans régler. Le chiffre doit être celui du flacon, ou très proche."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Si oui : tu peux mesurer"
+          },
+          {
+            "fr": "Si non : nettoie la sonde (voir « Entretenir ses sondes »), puis règle encore"
+          },
+          {
+            "fr": "Si ça ne change rien : la sonde est peut-être usée"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (aliments, B) : après la calibration, contrôler la justesse en mesurant un tampon, par exemple pH 4 ; une sonde très lente ou qui refuse de se régler doit peut-être être nettoyée. NMSU (B) : contrôler au moins l'appareil contre un étalon avant l'usage, et régler si l'écart dépasse la tolérance acceptable (la fiche cite ±0,01 pour une cave). Cette tolérance n'est pas reprise : aucune fiche de plante ne dit l'écart tolérable pour un stylo de poche. Sonde peut-être usée : voir l'écran « Signes d'une sonde qui dérive »."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Choosing and using a pH meter for food products (fiche sur des aliments, non sur des plantes)",
+            "url": "https://extension.okstate.edu/fact-sheets/choosing-and-using-a-ph-meter-for-food-products.html",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Guide H-336, Selecting, operating, and maintaining pH meters and electrodes for wineries (la fiche dit que les gestes valent pour tout pH-mètre)",
+            "url": "https://pubs.nmsu.edu/_h/H336.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quand",
+      "icon": "timer",
+      "title": {
+        "fr": "À quel rythme ?"
+      },
+      "text": {
+        "fr": "Règle-le au début de chaque série de mesures, tant que tu ne sais pas de combien il s'écarte. Les fiches ne donnent pas le même rythme."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Chaque série de mesures, au début"
+          },
+          {
+            "fr": "Après un nettoyage, après un changement de pile"
+          },
+          {
+            "fr": "Quand un chiffre te surprend, par prudence : règle avant de conclure"
+          },
+          {
+            "fr": "Un appareil peu servi : la notice dit à quel rythme"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass (B) : calibrer au début de chaque séance de test tant qu'on ne connaît pas la dérive. Oklahoma State (aliments, B) : au moins une fois par jour d'usage, en laboratoire. Bluelab (fabricant de sondes, D) : une fois par mois, plus souvent en usage intensif ; ses autres cas (avant la première utilisation, après un nettoyage, après un changement de piles, si le chiffre n'est pas celui qu'on attendait) sont repris « par prudence ». Les rythmes diffèrent : ils viennent de situations différentes (serre, laboratoire, notice d'une marque) et la page ne tranche pas. Le bon rythme est celui de ta notice."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Choosing and using a pH meter for food products (fiche sur des aliments, non sur des plantes)",
+            "url": "https://extension.okstate.edu/fact-sheets/choosing-and-using-a-ph-meter-for-food-products.html",
+            "grade": "B"
+          },
+          {
+            "label": "Bluelab, Care, calibration and maintenance (fabricant)",
+            "url": "https://bluelab.com/pages/care-calibration-maintenance",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "temperature",
+      "icon": "thermometer",
+      "title": {
+        "fr": "La température"
+      },
+      "text": {
+        "fr": "Mesure à la température de la pièce, avec des liquides à la même température. Beaucoup d'appareils corrigent seuls la température, d'autres non : la notice le dit."
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (aliments, B) : beaucoup de pH-mètres ont une compensation automatique de température et la détection automatique du tampon ; sans ces fonctions, on règle à la main, au réglage ou à la mesure. Les échantillons doivent être à une température constante, de préférence ambiante. Aucune fiche de plante lue ne chiffre l'effet de la température sur le pH d'un tampon ou d'un terreau. « Liquides à la même température » est une prudence de la page, tirée de la phrase sur la température constante."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Choosing and using a pH meter for food products (fiche sur des aliments, non sur des plantes)",
+            "url": "https://extension.okstate.edu/fact-sheets/choosing-and-using-a-ph-meter-for-food-products.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "derive",
+      "icon": "search",
+      "title": {
+        "fr": "Signes d'une sonde qui dérive"
+      },
+      "text": {
+        "fr": "Une sonde sale, sèche ou vieille répond mal. Quand ces signes reviennent, nettoie-la, puis règle-la de nouveau."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le chiffre met très longtemps à se stabiliser"
+          },
+          {
+            "fr": "Il saute sans raison"
+          },
+          {
+            "fr": "L'appareil refuse de se régler"
+          },
+          {
+            "fr": "Le tampon de contrôle ne donne pas son pH après réglage"
+          },
+          {
+            "fr": "Si ça continue, un adulte remplace la sonde"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (aliments, B) : un pH-mètre lent à répondre ou aux lectures erratiques a peut-être une sonde encrassée ; une sonde très lente ou qui refuse de se régler doit peut-être être nettoyée ; toutes les sondes de pH ont une durée de vie finie, d'environ un à trois ans selon l'usage, et celles à sonde détachable se remplacent seules. Bluelab (D) : le verre et la jonction changent avec le temps, et les lectures se décalent ; la sonde séchée peut donner des chiffres faux. Ces signes sont ceux de fiches de laboratoire et de fabricants : aucune fiche de plante ne les teste sur un stylo de culture. Le geste de nettoyage est dans « Entretenir ses sondes »."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Choosing and using a pH meter for food products (fiche sur des aliments, non sur des plantes)",
+            "url": "https://extension.okstate.edu/fact-sheets/choosing-and-using-a-ph-meter-for-food-products.html",
+            "grade": "B"
+          },
+          {
+            "label": "Bluelab, Care, calibration and maintenance (fabricant)",
+            "url": "https://bluelab.com/pages/care-calibration-maintenance",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "shield",
+      "title": {
+        "fr": "Les tampons, hors de portée"
+      },
+      "text": {
+        "fr": "Les tampons sont des produits : un adulte les range fermés, hors de portée des plus petits. Par prudence, ne les goûte jamais."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Si du liquide touche l'œil : Rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil."
+          },
+          {
+            "fr": "Si tu en avales, préviens tout de suite un adulte : il appelle le centre antipoison."
+          },
+          {
+            "fr": "Jette le tampon utilisé, ne le reverse pas dans le flacon"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne bois pas ces liquides et ne les réutilise pas"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass (B) : les liquides utilisés pour le réglage sont jetés. Ranger les flacons fermés et loin des enfants, ne jamais les goûter, la conduite pour l'œil et la conduite en cas d'avalement sont des prudences de la page, reprises de « Mesurer le pH », « Choisir un pH-mètre » et « Que faire en cas de contact avec les yeux ? » : aucune des fiches de réglage lues ne les écrit."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

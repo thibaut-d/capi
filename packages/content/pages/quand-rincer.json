@@ -1,0 +1,359 @@
+{
+  "id": "quand-rincer",
+  "domain": "09-ph-et-ec",
+  "title": {
+    "fr": "Quand rincer ?"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras quand rincer un pot est utile, quand c'est inutile, et comment le faire sans abîmer les racines."
+  },
+  "brief": {
+    "fr": "Page 'Quand rincer ?' du chapitre pH et EC, niveau 2. Décision, pas recette. Rincer = pousser les sels dissous hors du pot par de l'eau claire (Colorado State B, Maryland B, MSU B). Utile : une EC du liquide du pot plus haute que celle de l'eau d'arrosage (NC State B, Cornell B), une croûte blanche (Colorado, Maryland). Inutile ou à éviter : pot sans trous (Colorado, Maryland), signes seuls sans mesure (prudence de la page, comme exces-d-engrais). Volumes : Colorado (pot rempli deux fois), Maryland (au moins un à trois volumes), MSU (deux arrosages à la suite) : désaccord dit, aucun volume pour un piment. Maryland conseille un rinçage de routine de plantes d'intérieur tous les quatre à six mois : cité comme tel, non testé sur piment. Wamser (A) : drainage à chaque arrosage en coco, serre. Renvois : rincer-la-coco, accumulation-de-sels, ec-trop-elevee, exces-d-engrais. Sources : sources/guide/09-ph-et-ec/sources.md, lot sondes (2026-12-08)."
+  },
+  "body": [],
+  "related": [
+    "rincer-la-coco",
+    "accumulation-de-sels",
+    "ec-trop-elevee",
+    "exces-d-engrais",
+    "mesurer-le-runoff",
+    "mesurer-l-ec",
+    "ec-entree-et-ec-sortie",
+    "croute-dure-ou-blanche-sur-le-terreau",
+    "drainage-et-eau-stagnante"
+  ],
+  "tags": [
+    "rinçage",
+    "lessivage",
+    "sels",
+    "EC",
+    "pot"
+  ],
+  "screens": [
+    {
+      "id": "quoi",
+      "icon": "recycle",
+      "title": {
+        "fr": "Rincer, c'est quoi ?"
+      },
+      "text": {
+        "fr": "Rincer, c'est verser de l'eau claire par le haut du pot, pour pousser les sels dissous vers le trou du fond. Cela ne nourrit pas la plante."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le but : baisser les sels du pot"
+          },
+          {
+            "fr": "Ce n'est pas le drainage normal de chaque arrosage"
+          },
+          {
+            "fr": "Pour la coco : voir « Rincer la coco »"
+          },
+          {
+            "fr": "Les sels : voir « Accumulation de sels »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Colorado State (B, plantes d'intérieur) : les sels de l'eau et des engrais restent dans le terreau quand l'eau s'évapore, et on peut les lessiver (leach) en rinçant le terreau avec de l'eau. MSU Extension (serre, B) : lessiver avec des arrosages d'eau claire pour baisser l'EC. Cornell (B) : un lessivage insuffisant fait partie des causes de sels en excès. Wamser (A, poivron en coco, serre) : laisser sortir 10 à 20 % de l'eau à chaque arrosage est un autre geste, régulier : voir « Rincer la coco ». Aucune de ces fiches ne teste un rinçage sur un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University, PlantTalk 1339, Leaching salts from potting mixes",
+            "url": "https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/",
+            "grade": "B"
+          },
+          {
+            "label": "MSU Extension, Corrective procedures for high and low substrate pH and EC",
+            "url": "https://www.canr.msu.edu/news/corrective_procedures_for_high_and_low_substrate_ph_and_ec",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Mattson, Testing container media (document de cours)",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Wamser et al. 2017, Influence of drainage and nutrient-solution nitrogen and potassium concentrations on the agronomic behavior of bell-pepper plants cultivated in a substrate, PLoS ONE 12(7)",
+            "url": "https://doi.org/10.1371/journal.pone.0180529",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "utile",
+      "icon": "search",
+      "title": {
+        "fr": "Quand c'est utile"
+      },
+      "text": {
+        "fr": "Rince quand une mesure d'EC montre des sels en trop, ou quand une croûte blanche se forme. Des feuilles abîmées ne suffisent pas à le prouver."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "L'EC de l'eau qui sort du pot est plus haute que celle de l'eau d'arrosage"
+          },
+          {
+            "fr": "Une croûte blanche sur le terreau, sur le pot ou dans la soucoupe"
+          },
+          {
+            "fr": "Bords des feuilles bruns, croissance lente : signes possibles, jamais sûrs seuls"
+          },
+          {
+            "fr": "Mesure : voir « Mesurer le runoff »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NC State (pépinière, B) : l'EC du liquide qui sort du pot, moins celle de l'eau d'irrigation, isole les sels du substrat. Cornell et Maryland (B) : les excès de sels donnent des bords de feuilles jaunes ou bruns, une croissance réduite et parfois une croûte blanche, mais ces signes viennent aussi d'autres causes (eau, air sec, racines, vent, soleil : voir « Excès d'engrais »). Colorado State (B) : la croûte blanche est faite de sels laissés par l'eau et les engrais. Maryland (B) : la croûte peut aussi venir des minéraux de l'eau du robinet. Aucune source lue ne donne d'EC à partir de laquelle rincer un piment en pot : « des sels en trop » se juge sur une mesure comparée."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension, The Pour-Through Extraction Procedure (AG-717-W)",
+            "url": "https://content.ces.ncsu.edu/pdf/the-pour-through-extraction-proc/2014-09-29/the-pour-through-extraction-procedure-a-nutrient-management-tool-for-nursery-crops.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Mattson, Testing container media (document de cours)",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Fertilizer toxicity or high soluble salts in indoor plants",
+            "url": "https://extension.umd.edu/resource/fertilizer-toxicity-or-high-soluble-salts-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Mineral and fertilizer salt deposits on indoor plants",
+            "url": "https://extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University, PlantTalk 1339, Leaching salts from potting mixes",
+            "url": "https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "inutile",
+      "icon": "shield",
+      "title": {
+        "fr": "Quand c'est inutile ou risqué"
+      },
+      "text": {
+        "fr": "Sans mesure ni croûte, rien ne prouve que rincer aide. Et un pot sans trous ne se rince pas."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Fais d'abord mesurer l'EC par un adulte"
+          },
+          {
+            "fr": "Vérifie que les trous du fond ne sont pas bouchés"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne rince pas un pot sans trous"
+          },
+          {
+            "fr": "Ne rince pas un terreau trempé depuis des jours"
+          },
+          {
+            "fr": "Ne laisse pas le pot tremper dans l'eau de la soucoupe"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Colorado State (B) : poser le pot dans un évier, vérifier que les trous ne sont pas bouchés, attendre que le terreau s'égoutte bien entre deux rinçages ; vider l'eau qui sort et ne pas laisser la plante dedans. Maryland (B) : éviter l'arrosage par le bas et les pots sans trous pour rincer. « Sans mesure ni croûte, rien ne prouve que rincer aide » est le constat de la page : une fiche du Maryland conseille de rincer des plantes d'intérieur toutes les quatre à six mois, avec au moins trois fois le volume du pot, mais ne teste pas ce rythme sur un piment, et aucune autre source lue ne donne de rythme. « Ne rince pas un terreau trempé depuis des jours » est une prudence de la page, reprise d'« EC trop élevée »."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University, PlantTalk 1339, Leaching salts from potting mixes",
+            "url": "https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Mineral and fertilizer salt deposits on indoor plants",
+            "url": "https://extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Fertilizer toxicity or high soluble salts in indoor plants",
+            "url": "https://extension.umd.edu/resource/fertilizer-toxicity-or-high-soluble-salts-indoor-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "doucement",
+      "icon": "drop",
+      "title": {
+        "fr": "Si ça commence : eau claire"
+      },
+      "text": {
+        "fr": "Si l'EC monte à peine, arrête l'engrais et arrose quelques fois à l'eau claire. La plante utilise alors les sels du pot."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Vérifie que l'eau sort bien par le fond"
+          },
+          {
+            "fr": "Vide la soucoupe après chaque arrosage"
+          },
+          {
+            "fr": "Fais remesurer l'EC ensuite"
+          },
+          {
+            "fr": "Détails : voir « EC trop élevée »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "MSU Extension (serre, B) : si l'EC commence juste à monter, quelques arrosages à l'eau claire la font baisser, car la plante utilise les sels d'engrais. Colorado State (B) : jeter l'eau qui sort et ne pas laisser la plante dans l'eau. La page « EC trop élevée » donne le même geste. Aucune source ne dit combien d'arrosages ni quelle quantité d'eau pour un piment en pot : la page ne donne aucun nombre."
+        },
+        "sources": [
+          {
+            "label": "MSU Extension, Corrective procedures for high and low substrate pH and EC",
+            "url": "https://www.canr.msu.edu/news/corrective_procedures_for_high_and_low_substrate_ph_and_ec",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University, PlantTalk 1339, Leaching salts from potting mixes",
+            "url": "https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "grand",
+      "icon": "flask",
+      "title": {
+        "fr": "Le grand rinçage, pas à pas"
+      },
+      "text": {
+        "fr": "Si l'EC est très haute, rince avec un adulte. Les fiches ne donnent pas la même quantité d'eau : mesure l'EC ensuite plutôt que de compter."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Mets le pot dans un évier, sans soucoupe, et vérifie les trous du fond."
+          },
+          {
+            "fr": "Gratte avec précaution la croûte blanche et un peu de terreau de surface, sans abîmer les racines."
+          },
+          {
+            "fr": "Verse de l'eau tiède par le haut, sans trop de force, en remplissant le pot."
+          },
+          {
+            "fr": "Laisse bien égoutter, puis recommence une fois."
+          },
+          {
+            "fr": "Laisse sécher normalement, puis fais remesurer l'EC."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Colorado State (B, plantes d'intérieur) : retirer la croûte et un peu de terreau de surface (un demi à un pouce, sans abîmer les racines), enlever la soucoupe, poser le pot dans un évier, vérifier que les trous ne sont pas bouchés, rincer à l'eau du robinet tiède en remplissant le pot deux fois, en laissant bien s'égoutter entre les rinçages. MSU (serre, B) : lessiver deux fois à la suite avec de l'eau claire, laisser sécher normalement, remesurer, refaire si l'EC reste haute. Maryland (B) : au moins un volume du pot par rinçage, ou au moins trois fois le volume selon une autre fiche. Les volumes diffèrent et la page n'en choisit pas : elle renvoie à la mesure. Les gestes « avec un adulte » et « sans trop de force » sont des prudences de la page, car un rinçage brutal peut abîmer les racines."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University, PlantTalk 1339, Leaching salts from potting mixes",
+            "url": "https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/",
+            "grade": "B"
+          },
+          {
+            "label": "MSU Extension, Corrective procedures for high and low substrate pH and EC",
+            "url": "https://www.canr.msu.edu/news/corrective_procedures_for_high_and_low_substrate_ph_and_ec",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Mineral and fertilizer salt deposits on indoor plants",
+            "url": "https://extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Fertilizer toxicity or high soluble salts in indoor plants",
+            "url": "https://extension.umd.edu/resource/fertilizer-toxicity-or-high-soluble-salts-indoor-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "apres",
+      "icon": "timer",
+      "title": {
+        "fr": "Après le rinçage"
+      },
+      "text": {
+        "fr": "Fais remesurer l'EC. Quand tu redonneras de l'engrais, donne-en moins ou moins souvent, par prudence."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Si l'EC reste haute, recommence après avoir laissé sécher"
+          },
+          {
+            "fr": "Terreau très chargé en sels dans un petit pot : le remplacer par du neuf, avec un adulte"
+          },
+          {
+            "fr": "Pour un pot de coco : voir « Rincer la coco »"
+          },
+          {
+            "fr": "Si les feuilles ne reviennent pas : voir « Excès d'engrais »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "MSU (serre, B) : remesurer l'EC, refaire le double lessivage si elle reste haute, puis reprendre un engrais équilibré une fois l'EC revenue dans la normale (la dose en ppm d'azote de serre n'est pas reprise). Maryland (B) : dans un petit pot très chargé, remplacer le terreau ; Colorado State (B) : dans les cas extrêmes, changer le terreau et rempoter. Wamser (A, poivron en coco, serre) : les auteurs notent qu'on peut contrôler l'EC avec moins d'engrais dans la solution ou plus de drainage. « Donne-en moins ou moins souvent » est une prudence de la page, comme dans « EC trop élevée » ; aucune source lue ne donne la dose de reprise pour un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "MSU Extension, Corrective procedures for high and low substrate pH and EC",
+            "url": "https://www.canr.msu.edu/news/corrective_procedures_for_high_and_low_substrate_ph_and_ec",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Fertilizer toxicity or high soluble salts in indoor plants",
+            "url": "https://extension.umd.edu/resource/fertilizer-toxicity-or-high-soluble-salts-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University, PlantTalk 1339, Leaching salts from potting mixes",
+            "url": "https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/",
+            "grade": "B"
+          },
+          {
+            "label": "Wamser et al. 2017, Influence of drainage and nutrient-solution nitrogen and potassium concentrations on the agronomic behavior of bell-pepper plants cultivated in a substrate, PLoS ONE 12(7)",
+            "url": "https://doi.org/10.1371/journal.pone.0180529",
+            "grade": "A"
+          }
+        ]
+      }
+    }
+  ]
+}

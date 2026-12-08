@@ -1,0 +1,347 @@
+{
+  "id": "entretenir-ses-sondes",
+  "domain": "09-ph-et-ec",
+  "title": {
+    "fr": "Entretenir ses sondes"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras rincer, ranger et nettoyer une sonde de pH ou d'EC, et savoir quand elle est usée."
+  },
+  "brief": {
+    "fr": "Page 'Entretenir ses sondes' du chapitre pH et EC, niveau 2. Stockage du pH (B) : NMSU H-336 (humide, solution de conservation obligatoire, jamais d'eau distillée, tampon 7 ou 4 pour dépanner), OSU aliments (jamais l'eau pure, tampon 7 ou 4 ou KCl selon le fabricant, changer le liquide, sondes à l'état solide parfois rangées à sec), Kentucky (la plupart des électrodes dans un tampon pH 4). Nettoyage et vie : OSU aliments (sonde lente = sale, rinçage, brosse douce, un à trois ans ; la procédure à soude, acide et acétone n'est pas reprise). Bluelab (D) : KCl changé chaque semaine, réhydratation 24 h, ne pas toucher le bulbe, nettoyage de la sonde d'EC. Désaccord sur le liquide de rangement dit. Sources : sources/guide/09-ph-et-ec/sources.md, lot sondes (2026-12-08)."
+  },
+  "body": [],
+  "related": [
+    "calibrer-un-ph-metre",
+    "calibrer-un-ec-metre",
+    "ph-metre-choisir",
+    "ec-metre-choisir",
+    "mesurer-le-ph",
+    "mesurer-l-ec",
+    "produits-de-culture-et-securite",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
+  ],
+  "tags": [
+    "sonde",
+    "entretien",
+    "stockage",
+    "pH-mètre",
+    "EC-mètre"
+  ],
+  "screens": [
+    {
+      "id": "apres-mesure",
+      "icon": "drop",
+      "title": {
+        "fr": "Après chaque mesure"
+      },
+      "text": {
+        "fr": "Rince le bout de la sonde après chaque mesure. Essuie-le sans frotter : la partie sensible est fragile."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Rince le bout à l'eau, de préférence de l'eau distillée, sinon du robinet"
+          },
+          {
+            "fr": "Essuie-le avec un papier doux, en tapotant"
+          },
+          {
+            "fr": "Par prudence, évite de toucher le bulbe de verre avec les doigts"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne frotte pas le bout"
+          },
+          {
+            "fr": "Ne laisse pas sécher du liquide sur la sonde"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (aliments, B) : rincer la sonde à l'eau distillée ou déminéralisée avant chaque échantillon et avant de la ranger, la sécher en la tamponnant avec un papier doux sans frotter (la membrane est délicate), ne pas laisser sécher l'échantillon sur la sonde. NMSU (B) : sans eau distillée, de l'eau purifiée ou du robinet conviennent, mais il faut nettoyer la sonde en fin de journée. Oklahoma State (hydroponie, B) : rincer à l'eau du robinet puis ranger. Bluelab (D) : ne pas toucher le bulbe de verre, qui peut dériver ou se souiller : c'est un avis de fabricant, gardé « par prudence », en accord avec la fragilité de la membrane notée par Oklahoma State."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Choosing and using a pH meter for food products (fiche sur des aliments, non sur des plantes)",
+            "url": "https://extension.okstate.edu/fact-sheets/choosing-and-using-a-ph-meter-for-food-products.html",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Guide H-336, Selecting, operating, and maintaining pH meters and electrodes for wineries (la fiche dit que les gestes valent pour tout pH-mètre)",
+            "url": "https://pubs.nmsu.edu/_h/H336.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Bluelab, Care, calibration and maintenance (fabricant)",
+            "url": "https://bluelab.com/pages/care-calibration-maintenance",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "stocker-ph",
+      "icon": "flask",
+      "title": {
+        "fr": "Ranger la sonde de pH"
+      },
+      "text": {
+        "fr": "Une sonde de pH se range humide, dans un liquide de conservation. Jamais au sec, jamais dans de l'eau pure."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Range le bout dans le liquide de conservation, comme le dit la notice"
+          },
+          {
+            "fr": "Change ce liquide de temps en temps"
+          },
+          {
+            "fr": "Sans liquide de conservation, un tampon pH 7 ou pH 4 dépanne un moment"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne la range pas sèche"
+          },
+          {
+            "fr": "Ne la range pas dans de l'eau distillée ou du robinet"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU (B) : garder les électrodes humides pour des lectures justes et une longue vie ; l'eau distillée ne peut pas servir au rangement, il faut une solution de conservation (un électrolyte) ; à défaut, les tampons pH 7,000 ou 4,005 dépannent pour un court moment. Oklahoma State (aliments, B) : ranger dans un liquide, jamais dans l'eau simple ; pH 7, pH 4 ou chlorure de potassium selon le fabricant, liquide à renouveler de temps en temps ; certaines sondes à l'état solide se rangent à sec. Kentucky (B) : la plupart des électrodes se rangent dans un tampon pH 4 : les fiches ne s'accordent donc pas sur le liquide, et la notice de ta sonde tranche. Bluelab (D) : conservation dans du KCl, renouvelé chaque semaine. Aucune de ces fiches ne dit combien de temps une sonde peut rester au sec sans dommage."
+        },
+        "sources": [
+          {
+            "label": "NMSU, Guide H-336, Selecting, operating, and maintaining pH meters and electrodes for wineries (la fiche dit que les gestes valent pour tout pH-mètre)",
+            "url": "https://pubs.nmsu.edu/_h/H336.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Choosing and using a pH meter for food products (fiche sur des aliments, non sur des plantes)",
+            "url": "https://extension.okstate.edu/fact-sheets/choosing-and-using-a-ph-meter-for-food-products.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky, CCD-TA-01, Monitoring pH and EC in greenhouse production",
+            "url": "https://ccd.uky.edu/sites/default/files/2025-06/ccd-ta-01_monitoring-ph-ec.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Bluelab, Care, calibration and maintenance (fabricant)",
+            "url": "https://bluelab.com/pages/care-calibration-maintenance",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sonde-ec",
+      "icon": "drop",
+      "title": {
+        "fr": "Et la sonde d'EC ?"
+      },
+      "text": {
+        "fr": "Rince-la à l'eau et range-la comme le dit sa notice. Certaines se rangent dans un liquide de nettoyage de sonde."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Rince-la à l'eau après chaque mesure"
+          },
+          {
+            "fr": "Garde-la propre : sels, huile et saleté faussent le chiffre"
+          },
+          {
+            "fr": "Rien ne dit que le liquide de conservation du pH convient aussi à l'EC"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (hydroponie, B) : rincer la sonde d'EC à l'eau du robinet puis la ranger dans un liquide de nettoyage de sonde. Bluelab (D) : des dépôts de saleté, d'huile et de sels s'accumulent sur les capteurs et faussent les chiffres ; le liquide de conservation KCl n'est décrit que pour la sonde de pH. USDA ARS (B) : la constante de la cellule change quand l'électrode vieillit, ce que l'étalonnage compense (voir « Calibrer un EC-mètre »). Aucune fiche de grade A à C lue ne donne de liquide de rangement précis pour une sonde d'EC de stylo."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Bluelab, Care, calibration and maintenance (fabricant)",
+            "url": "https://bluelab.com/pages/care-calibration-maintenance",
+            "grade": "D"
+          },
+          {
+            "label": "USDA ARS, U.S. Salinity Laboratory, page 7 de la foire aux questions : mesure de la conductivité, étalonnage et température",
+            "url": "https://www.ars.usda.gov/pacific-west-area/riverside-ca/agricultural-water-efficiency-and-salinity-research-unit/docs/about/frequently-asked-questions-about-salinity/page-7/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nettoyer",
+      "icon": "check",
+      "title": {
+        "fr": "Nettoyer une sonde sale"
+      },
+      "text": {
+        "fr": "Une sonde sale répond lentement ou saute. Un adulte la nettoie doucement, avec de l'eau, avant tout produit."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Débranche la sonde ou éteins l'appareil."
+          },
+          {
+            "fr": "Rince le bout sous l'eau du robinet pendant quelques minutes."
+          },
+          {
+            "fr": "Frotte les saletés visibles avec une brosse très douce, sans forcer."
+          },
+          {
+            "fr": "Rince encore, puis règle l'appareil de nouveau."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (aliments, B) : pour une sonde lente ou erratique, éteindre l'appareil, rincer le bout à l'eau du robinet environ trois minutes, retirer la saleté visible avec une brosse ou une éponge très douce en forçant le moins possible, rincer encore environ deux minutes, puis régler. La même fiche décrit ensuite un trempage dans de la soude 0,1 M puis de l'acide chlorhydrique 0,1 M, et un essuyage à l'acétone pour une sonde grasse : ces produits dangereux ne sont pas repris, c'est un travail de laboratoire. Bluelab (D) : pour la sonde d'EC, quelques gouttes de nettoyant à récurer de cuisine et un chiffon, puis rincer jusqu'à ce que l'eau forme un film sans perles ; c'est le geste d'un fabricant pour ses stylos, la notice prime, et le nettoyage par un adulte est une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Choosing and using a pH meter for food products (fiche sur des aliments, non sur des plantes)",
+            "url": "https://extension.okstate.edu/fact-sheets/choosing-and-using-a-ph-meter-for-food-products.html",
+            "grade": "B"
+          },
+          {
+            "label": "Bluelab, Care, calibration and maintenance (fabricant)",
+            "url": "https://bluelab.com/pages/care-calibration-maintenance",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "secher",
+      "icon": "timer",
+      "title": {
+        "fr": "Une sonde qui a séché"
+      },
+      "text": {
+        "fr": "Si le bout a séché, remets-le dans son liquide de conservation, le temps que dit la notice. Puis règle l'appareil de nouveau."
+      },
+      "details": {
+        "text": {
+          "fr": "Bluelab (D) : une sonde de pH séchée est à réhydrater 24 heures dans le liquide de conservation, puis à régler en deux points, car les lectures d'une sonde séchée peuvent être fausses. Greenhouse Grower (C, d'après MSU Extension, dont la page n'a pas pu être lue) : après une longue période sans usage, l'électrode a probablement séché ; il faut la remouiller en suivant les instructions du fabricant, puis régler de nouveau. « Le temps que dit la notice » remplace le chiffre de 24 heures, qui est celui d'un seul fabricant. Aucune fiche de grade A à C lue ne décrit la récupération d'une sonde séchée."
+        },
+        "sources": [
+          {
+            "label": "Bluelab, Care, calibration and maintenance (fabricant)",
+            "url": "https://bluelab.com/pages/care-calibration-maintenance",
+            "grade": "D"
+          },
+          {
+            "label": "Greenhouse Grower, How (and why) you should calibrate pH and EC at your greenhouse (presse spécialisée, reprend un article de MSU Extension)",
+            "url": "https://www.greenhousegrower.com/technology/how-and-why-you-should-calibrate-ph-and-electrical-conductivity-ec-at-your-greenhouse/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "duree",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Durée de vie d'une sonde"
+      },
+      "text": {
+        "fr": "Une sonde de pH s'use : on compte un à trois ans de bon service. Un adulte la remplace quand elle ne se règle plus, même propre."
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (aliments, B) : toutes les sondes de pH ont une durée de vie finie ; même dans le meilleur cas, on peut compter environ un à trois ans, et l'usage, bon ou mauvais, pèse beaucoup. Les appareils à sonde détachable permettent de ne changer que la sonde. Bluelab (D) : une bonne tenue et un réglage régulier prolongent la vie, mais le verre et la jonction changent avec le temps ; la page ne donne ni durée ni critère de remplacement. NMSU (B) : avec de bons soins, la sonde dure la vie prévue du produit. Ces durées sont celles de laboratoires alimentaires, pas de stylos de culture : aucune fiche de grade A à C lue ne donne la durée d'une sonde d'EC."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Choosing and using a pH meter for food products (fiche sur des aliments, non sur des plantes)",
+            "url": "https://extension.okstate.edu/fact-sheets/choosing-and-using-a-ph-meter-for-food-products.html",
+            "grade": "B"
+          },
+          {
+            "label": "Bluelab, Care, calibration and maintenance (fabricant)",
+            "url": "https://bluelab.com/pages/care-calibration-maintenance",
+            "grade": "D"
+          },
+          {
+            "label": "NMSU, Guide H-336, Selecting, operating, and maintaining pH meters and electrodes for wineries (la fiche dit que les gestes valent pour tout pH-mètre)",
+            "url": "https://pubs.nmsu.edu/_h/H336.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "shield",
+      "title": {
+        "fr": "Les liquides, hors de portée"
+      },
+      "text": {
+        "fr": "Le liquide de conservation et le nettoyant sont des produits : un adulte les range hors de portée des plus petits. Par prudence, ne les goûte jamais."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Si du liquide touche l'œil : Rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil."
+          },
+          {
+            "fr": "Si tu en avales, préviens tout de suite un adulte : il appelle le centre antipoison."
+          },
+          {
+            "fr": "Un adulte range les flacons fermés"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne bois pas ces liquides"
+          },
+          {
+            "fr": "Ne mélange pas deux produits"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU (B) décrit le liquide de conservation comme une solution d'électrolyte. Le rangement hors de portée, l'interdiction de goûter, la conduite pour l'œil et celle en cas d'avalement sont des prudences de la page, reprises de « Que faire en cas de contact avec les yeux ? » et de « Produits de culture et sécurité » : aucune fiche d'entretien lue ne les écrit. « Ne mélange pas deux produits » est la règle générale de « Produits de culture et sécurité »."
+        },
+        "sources": [
+          {
+            "label": "NMSU, Guide H-336, Selecting, operating, and maintaining pH meters and electrodes for wineries (la fiche dit que les gestes valent pour tout pH-mètre)",
+            "url": "https://pubs.nmsu.edu/_h/H336.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

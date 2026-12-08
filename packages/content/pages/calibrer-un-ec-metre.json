@@ -1,0 +1,311 @@
+{
+  "id": "calibrer-un-ec-metre",
+  "domain": "09-ph-et-ec",
+  "title": {
+    "fr": "Calibrer un EC-mètre"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras régler un EC-mètre avec un liquide étalon, tenir compte de la température et du rythme."
+  },
+  "brief": {
+    "fr": "Page 'Calibrer un EC-mètre' du chapitre pH et EC, niveau 2. Purdue HO-286-W (B) : toujours régler avant de mesurer, verser un peu d'étalon dans un récipient, mesure à 5 % près de la valeur, ne pas tremper dans le flacon, ne pas reverser, étalon non périmé. OSU hydroponie (B) : étalon le plus souvent 1,41 mS/cm. USDA ARS Salinity Lab (B) : étalon KCl 0,01 M = 1 412 µS/cm à 25 °C, 2,1 % par degré, compensation automatique par thermistance, l'étalonnage compense la constante de cellule qui change avec l'âge. Greenhouse Grower (C, relais de MSU) : ne pas puiser des années dans le même flacon. Bluelab (D) : une fois par mois. Aucune fiche ne donne le rythme pour un stylo de culture à la maison. Sources : sources/guide/09-ph-et-ec/sources.md, lot sondes (2026-12-08)."
+  },
+  "body": [],
+  "related": [
+    "mesurer-l-ec",
+    "ec-metre-choisir",
+    "comprendre-l-ec",
+    "ms-cm-ppm-500-ppm-700-les-unites-de-l-ec",
+    "calibrer-un-ph-metre",
+    "entretenir-ses-sondes",
+    "produits-de-culture-et-securite",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
+  ],
+  "tags": [
+    "ec",
+    "calibrage",
+    "EC-mètre",
+    "étalon",
+    "sonde"
+  ],
+  "screens": [
+    {
+      "id": "pourquoi",
+      "icon": "check",
+      "title": {
+        "fr": "Le liquide étalon"
+      },
+      "text": {
+        "fr": "Un EC-mètre se règle avec un liquide étalon, dont l'EC est connue et écrite sur le flacon. La valeur la plus courante est environ 1,41 mS/cm."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le chiffre exact est sur le flacon"
+          },
+          {
+            "fr": "Un étalon donne sa valeur à une température précise, souvent 25 °C"
+          },
+          {
+            "fr": "Sans étalon, les chiffres de ton appareil ne se vérifient pas"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (hydroponie, B) : chaque solution étalon a une EC précise, le plus souvent 1,41 mS/cm ; on met la sonde dedans et on règle l'appareil à cette valeur. USDA ARS (B) : l'étalon le plus courant est le chlorure de potassium 0,01 M, qui vaut 1 412 µS/cm à 25 °C (certaines sources écrivent 1 409 ou 1 413, écart sans importance en usage normal) ; l'étalonnage sert à compenser le fait que la constante de la cellule n'est pas connue exactement et qu'elle change quand l'électrode vieillit. UMass (B) : tous les stylos d'EC et de pH doivent être calibrés. Le chiffre de ton flacon est celui de la notice."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "USDA ARS, U.S. Salinity Laboratory, page 7 de la foire aux questions : mesure de la conductivité, étalonnage et température",
+            "url": "https://www.ars.usda.gov/pacific-west-area/riverside-ca/agricultural-water-efficiency-and-salinity-research-unit/docs/about/frequently-asked-questions-about-salinity/page-7/",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gestes",
+      "icon": "flask",
+      "title": {
+        "fr": "Les gestes du réglage"
+      },
+      "text": {
+        "fr": "Les gestes changent d'une marque à l'autre : suis ta notice. Voici l'ordre commun."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Verse un peu d'étalon dans un gobelet propre. Ne trempe jamais le stylo dans le flacon."
+          },
+          {
+            "fr": "Rince le bout, puis plonge-le dans le gobelet."
+          },
+          {
+            "fr": "Attends que le chiffre ne bouge plus."
+          },
+          {
+            "fr": "Ajuste-le à la valeur du flacon, avec le bouton ou la vis de ton appareil."
+          },
+          {
+            "fr": "Jette l'étalon utilisé, sans le reverser dans le flacon."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue (serre, B) : verser un petit volume d'étalon dans un récipient et mesurer son EC ; l'EC mesurée doit être à moins de 5 % de celle de l'étalon, sinon on règle le stylo au plus près, puis on remesure une dernière fois. Ne pas tremper le capteur dans le flacon (on le souillerait), jeter l'étalon utilisé sans le reverser, vérifier que l'étalon n'est pas périmé. UMass (B) : l'étalon s'emploie comme les tampons de pH, le stylo posé dans un petit gobelet jusqu'à une lecture stable, avec un ajustement si besoin, et les solutions utilisées sont jetées. Oklahoma State (hydroponie, B) : on règle l'EC lue sur celle de l'étalon en tournant un bouton. Greenhouse Grower (C) : si l'étalon est en sachet individuel, la sonde se plonge directement dans le sachet."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, HO-286-W, Details of electrical conductivity measurements in greenhouse production",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-286-w.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Greenhouse Grower, How (and why) you should calibrate pH and EC at your greenhouse (presse spécialisée, reprend un article de MSU Extension)",
+            "url": "https://www.greenhousegrower.com/technology/how-and-why-you-should-calibrate-ph-and-electrical-conductivity-ec-at-your-greenhouse/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verifier",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Contrôle après le réglage"
+      },
+      "text": {
+        "fr": "Mesure encore une fois l'étalon, sans régler. Le chiffre doit être très proche de celui du flacon."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Une fiche de serre accepte 5 % d'écart au plus"
+          },
+          {
+            "fr": "Au-delà : règle de nouveau"
+          },
+          {
+            "fr": "Si ça ne se stabilise pas : nettoie la sonde (voir « Entretenir ses sondes »)"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue (B) : après l'ajustement, mesurer l'EC de l'étalon une dernière fois et vérifier qu'elle reste à moins de 5 % de la valeur cible. Ce seuil est celui d'une fiche de serre, il n'a pas été testé sur un stylo de maison. Bluelab (fabricant, D) : si les lectures ne se stabilisent pas ou sont très éloignées de ce qu'on attend, régler de nouveau et vérifier la sonde. Le nettoyage de la sonde est dans « Entretenir ses sondes »."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, HO-286-W, Details of electrical conductivity measurements in greenhouse production",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-286-w.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Bluelab, Care, calibration and maintenance (fabricant)",
+            "url": "https://bluelab.com/pages/care-calibration-maintenance",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "temperature",
+      "icon": "thermometer",
+      "title": {
+        "fr": "La température"
+      },
+      "text": {
+        "fr": "L'EC change avec la chaleur : environ 2 % de plus par degré. Beaucoup d'appareils corrigent seuls vers 25 °C, d'autres non : la notice le dit."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Règle et mesure avec des liquides à peu près à la même température"
+          },
+          {
+            "fr": "Note la température, comme dans « Mesurer l'EC »"
+          },
+          {
+            "fr": "Un thermomètre faux fausse aussi la correction automatique"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "USDA ARS (B) : la conductivité d'une solution change avec la température ; on la ramène à une température de référence, 25 °C ou 20 °C, avec un coefficient d'environ 2,1 % par degré pour la plupart des eaux (la valeur apparente est trop haute de 2,1 % par degré au-dessus de la référence, trop basse en dessous) ; beaucoup de conductimètres compensent seuls si la sonde porte une thermistance, mais une thermistance inexacte ou un mauvais étalonnage sont une source d'erreur majeure. Les calculs manuels de la page ARS ne sont pas repris. Les deux conseils « liquides à peu près à la même température » et « note la température » sont des prudences de la page, cohérentes avec « Mesurer l'EC »."
+        },
+        "sources": [
+          {
+            "label": "USDA ARS, U.S. Salinity Laboratory, page 7 de la foire aux questions : mesure de la conductivité, étalonnage et température",
+            "url": "https://www.ars.usda.gov/pacific-west-area/riverside-ca/agricultural-water-efficiency-and-salinity-research-unit/docs/about/frequently-asked-questions-about-salinity/page-7/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quand",
+      "icon": "timer",
+      "title": {
+        "fr": "À quel rythme ?"
+      },
+      "text": {
+        "fr": "Règle-le avant chaque série de mesures, tant que tu ne connais pas son écart. Si un chiffre te surprend, règle-le de nouveau avant de conclure."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Chaque série de mesures, au début"
+          },
+          {
+            "fr": "Un étalon périmé ou souillé donne un mauvais réglage : regarde la date"
+          },
+          {
+            "fr": "Ne puise pas pendant des années dans le même flacon ouvert"
+          },
+          {
+            "fr": "Un appareil peu servi : la notice dit à quel rythme"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue (B) : toujours calibrer avant de prendre des mesures, chaque jour d'usage ; ne pas utiliser un étalon périmé. UMass (B) : calibrer au début de chaque séance tant qu'on ne connaît pas la dérive. Greenhouse Grower (C, d'après MSU Extension, dont la page n'a pas pu être lue) : ne pas puiser des années dans le même flacon, car l'étalon peut changer, et les vendeurs proposent des sachets individuels. Bluelab (fabricant de sondes, D) : un réglage par mois, plus souvent en usage intensif. Les rythmes diffèrent selon la situation et la page ne tranche pas : la notice prime. « Si un chiffre te surprend, règle de nouveau » est une prudence de la page, appuyée sur Bluelab."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, HO-286-W, Details of electrical conductivity measurements in greenhouse production",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-286-w.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Greenhouse Grower, How (and why) you should calibrate pH and EC at your greenhouse (presse spécialisée, reprend un article de MSU Extension)",
+            "url": "https://www.greenhousegrower.com/technology/how-and-why-you-should-calibrate-ph-and-electrical-conductivity-ec-at-your-greenhouse/",
+            "grade": "C"
+          },
+          {
+            "label": "Bluelab, Care, calibration and maintenance (fabricant)",
+            "url": "https://bluelab.com/pages/care-calibration-maintenance",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "shield",
+      "title": {
+        "fr": "L'étalon, hors de portée"
+      },
+      "text": {
+        "fr": "Le liquide étalon est un produit : un adulte le range fermé, hors de portée des plus petits. Par prudence, ne le goûte jamais."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Si du liquide touche l'œil : Rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil."
+          },
+          {
+            "fr": "Si tu en avales, préviens tout de suite un adulte : il appelle le centre antipoison."
+          },
+          {
+            "fr": "Jette l'étalon utilisé, ne le reverse pas dans le flacon"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne bois pas ce liquide et ne le réutilise pas"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue (B) : l'étalon utilisé est jeté, pas reversé dans le flacon. Le rangement hors de portée, l'interdiction de goûter, la conduite pour l'œil et celle en cas d'avalement sont des prudences de la page, reprises de « Que faire en cas de contact avec les yeux ? » et de « Produits de culture et sécurité » : aucune fiche de réglage lue ne les écrit. La notice du flacon prime."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, HO-286-W, Details of electrical conductivity measurements in greenhouse production",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-286-w.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
