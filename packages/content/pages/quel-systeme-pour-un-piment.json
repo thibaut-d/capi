@@ -30,7 +30,8 @@
     "panne-de-pompe",
     "hydroponie-ou-coco",
     "securite-electrique-et-eau",
-    "pourquoi-choisir-l-hydroponie"
+    "pourquoi-choisir-l-hydroponie",
+    "dft-et-radeau-flottant"
   ],
   "tags": [
     "hydroponie",
@@ -44,14 +45,14 @@
       "id": "un-avis",
       "icon": "scales",
       "title": {
-        "fr": "Un avis, pas un classement"
+        "fr": "Un avis, et quatre questions"
       },
       "text": {
-        "fr": "Cette page donne un avis, tiré des pages du chapitre. Aucun essai ne classe les systèmes pour un piment fort."
+        "fr": "Cette page donne un avis, pas un classement. Personne n'a comparé ces systèmes sur un piment fort."
       },
       "details": {
         "text": {
-          "fr": "Le seul essai lu qui compare plusieurs systèmes sur des fruits proches est celui de Virginia Cooperative Extension sur un poivron (« Eros », type de fruit non décrit, pas un piment fort), petit essai sans statistiques parce qu'il a été arrêté pendant la période du COVID. Oklahoma State, UF/IFAS et Kratky décrivent des systèmes sans les comparer sur un piment. Aucune source lue ne compare ces systèmes sur des piments forts (Capsicum chinense, baccatum). L'avis de cette page est donc un avis : il peut changer quand un essai sur piment paraît."
+          "fr": "Le seul essai lu qui compare plusieurs systèmes sur des fruits proches est celui de Virginia Cooperative Extension sur un poivron (« Eros », type de fruit non décrit, pas un piment fort), petit essai sans statistiques parce qu'il a été arrêté pendant la période du COVID. Oklahoma State, UF/IFAS et Kratky décrivent des systèmes sans les comparer sur un piment. Aucune source lue ne compare ces systèmes sur des piments forts (Capsicum chinense, baccatum). L'avis de cette page est donc un avis : il peut changer quand un essai sur piment paraît. Critères, tirés des pages publiées : Les critères viennent des pages publiées. Place et poids : UF IFAS et Virginia Cooperative Extension jugent le film d'eau peu adapté aux grandes plantes à fruits, et Kratky demande une cuve très grande pour une grande plante. Pompe : UF IFAS décrit pour chaque système ce qui arrive si elle s'arrête. Maladies : Oklahoma State, pour les cultures longues ou très exposées aux maladies racinaires, cite comme choix courant des systèmes à support sans recirculation ; UF/IFAS (CV263) : dans un film d'eau pour une culture longue, des agents comme Pythium risquent de circuler vite. Suivi : UF IFAS classe l'eau profonde comme facile à monter, l'aéroponie comme très exigeante."
         },
         "sources": [
           {
@@ -68,18 +69,18 @@
             "label": "UF/IFAS EDIS, Production Systems, Florida Greenhouse Vegetable Production Handbook, Vol 3 (HS785/CV263)",
             "url": "https://edis.ifas.ufl.edu/publication/CV263",
             "grade": "B"
+          },
+          {
+            "label": "UF IFAS Extension, Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "C"
+          },
+          {
+            "label": "Kratky, B.A. (2004), A suspended pot, non-circulating hydroponic method, Acta Horticulturae 648",
+            "url": "https://www3.ctahr.hawaii.edu/hawaii/downloads/A_Suspended_Pot_Non-circulating_Hydroponic_method.pdf",
+            "grade": "B"
           }
         ]
-      }
-    },
-    {
-      "id": "les-criteres",
-      "icon": "ruler",
-      "title": {
-        "fr": "Quatre questions pour choisir"
-      },
-      "text": {
-        "fr": "Un piment reste longtemps, grandit et porte des fruits. Regarde la place pour ses racines, la pompe, les maladies et le suivi."
       },
       "block": {
         "kind": "keyPoints",
@@ -97,38 +98,6 @@
             "fr": "Suivi : combien de temps peux-tu y consacrer ?"
           }
         ]
-      },
-      "details": {
-        "text": {
-          "fr": "Les critères viennent des pages publiées. Place et poids : UF IFAS et Virginia Cooperative Extension jugent le film d'eau peu adapté aux grandes plantes à fruits, et Kratky demande une cuve très grande pour une grande plante. Pompe : UF IFAS décrit pour chaque système ce qui arrive si elle s'arrête. Maladies : Oklahoma State, pour les cultures longues ou très exposées aux maladies racinaires, cite comme choix courant des systèmes à support sans recirculation ; UF/IFAS (CV263) : dans un film d'eau pour une culture longue, des agents comme Pythium risquent de circuler vite. Suivi : UF IFAS classe l'eau profonde comme facile à monter, l'aéroponie comme très exigeante."
-        },
-        "sources": [
-          {
-            "label": "UF IFAS Extension, Collier County, Hydroponic Production Methods (2025)",
-            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
-            "grade": "C"
-          },
-          {
-            "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: System and Crop Comparisons (SPES-466)",
-            "url": "https://www.pubs.ext.vt.edu/SPES/spes-466/spes-466.html",
-            "grade": "B"
-          },
-          {
-            "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)",
-            "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html",
-            "grade": "B"
-          },
-          {
-            "label": "UF/IFAS EDIS, Production Systems, Florida Greenhouse Vegetable Production Handbook, Vol 3 (HS785/CV263)",
-            "url": "https://edis.ifas.ufl.edu/publication/CV263",
-            "grade": "B"
-          },
-          {
-            "label": "Kratky, B.A. (2004), A suspended pot, non-circulating hydroponic method, Acta Horticulturae 648",
-            "url": "https://www3.ctahr.hawaii.edu/hawaii/downloads/A_Suspended_Pot_Non-circulating_Hydroponic_method.pdf",
-            "grade": "B"
-          }
-        ]
       }
     },
     {
@@ -138,18 +107,18 @@
         "fr": "Seau ou sac de support"
       },
       "text": {
-        "fr": "Pour une culture longue, les producteurs choisissent souvent un pot ou un sac rempli de support, sans recirculation. Un petit essai sur poivron a donné plus de fruits ainsi."
+        "fr": "Pour une culture longue, les producteurs choisissent souvent un support sans recirculation, où l'eau ne revient pas dans la cuve. Dans un petit essai sur poivron, sac et seau de support ont donné plus que le film d'eau."
       },
       "figure": {
         "value": "6,7 / 5,9 / 2,4",
         "unit": "lb",
         "label": {
-          "fr": "Poivron « Eros » : sac, seau de perlite, film d'eau (petit essai, sans statistiques)"
+          "fr": "Poivron : sac de support, seau de perlite, film d'eau. Petit essai, sans comparaison chiffrée valable."
         }
       },
       "details": {
         "text": {
-          "fr": "Oklahoma State (HLA-6442) : pour les cultures plus longues ou très vulnérables aux maladies des racines, le choix courant est un système à support sans recirculation. Virginia Cooperative Extension (poivron « Eros », pas un piment fort, petit essai sans statistiques, récolte arrêtée par le COVID) : 6,7 lb en sac de support à base de tourbe, 5,9 lb en seau hollandais de perlite et 2,4 lb en film d'eau . UF/IFAS (CV263) : des sacs ou plaques « containerisés » ne font pas voyager une maladie d'un plant à l'autre par une cuve commune."
+          "fr": "Oklahoma State (HLA-6442) : pour les cultures plus longues ou très vulnérables aux maladies des racines, le choix courant est un système à support sans recirculation. Virginia Cooperative Extension (poivron « Eros », pas un piment fort, petit essai sans statistiques, récolte arrêtée par le COVID) : 6,7 lb en sac de support à base de tourbe, 5,9 lb en seau hollandais de perlite et 2,4 lb en film d'eau . UF/IFAS (CV263) : des sacs ou plaques « containerisés » ne font pas voyager une maladie d'un plant à l'autre par une cuve commune. Conversion : 6,7 lb valent environ 3,0 kg, 5,9 lb environ 2,7 kg et 2,4 lb environ 1,1 kg. La fiche ne dit pas si ce poids est par plant ou par montage. Dans cet essai, chaque système avait sa propre cuve avec pompe : il compare des supports à un film d'eau, non la recirculation. UF IFAS (blog) dit la marée adaptée à de nombreuses cultures, y compris de grandes plantes fruitières, avec un risque de panne de pompe ou de minuterie (page Flux et reflux)."
         },
         "sources": [
           {
@@ -177,7 +146,7 @@
         "fr": "Le seau hollandais et le goutte-à-goutte"
       },
       "text": {
-        "fr": "Un seau par plante, rempli de support et nourri goutte à goutte, suit ce choix. Il demande une pompe, une minuterie et un adulte pour les prises."
+        "fr": "Un seau par plante, rempli de support et nourri goutte à goutte, suit ce choix si le surplus n'est pas renvoyé dans la cuve. Il demande une pompe, une minuterie et un adulte pour les prises."
       },
       "block": {
         "kind": "doDont",
@@ -197,7 +166,7 @@
       },
       "details": {
         "text": {
-          "fr": "Pages Dutch bucket (seau hollandais) et Drain-to-waste : un seau par plante, avec support (perlite, coco, billes d'argile), une solution amenée goutte à goutte, le surplus renvoyé à la cuve ou perdu selon le montage ; piment cité parmi les plantes du seau, sans mesure sur un piment fort. Oklahoma State : le goutte-à-goutte est probablement le type de système le plus utilisé au monde. Il demande pompe et minuterie : voir la page Panne de pompe. Débrancher avant de toucher l'eau, prise protégée par un différentiel et adulte pour le branchement sont les règles de la page Sécurité électrique et eau."
+          "fr": "Pages Dutch bucket (seau hollandais) et Drain-to-waste : un seau par plante, avec support (perlite, coco, billes d'argile), une solution amenée goutte à goutte, le surplus renvoyé à la cuve ou perdu selon le montage ; piment cité parmi les plantes du seau, sans mesure sur un piment fort. Oklahoma State : le goutte-à-goutte est probablement le type de système le plus utilisé au monde. Il demande pompe et minuterie : voir la page Panne de pompe. Débrancher avant de toucher l'eau, prise protégée par un différentiel et adulte pour le branchement sont les règles de la page Sécurité électrique et eau. Source d'origine du piment parmi les plantes du seau : la page Dutch bucket (seau hollandais). Le surplus retourne à la cuve ou est recueilli à part selon le montage, d'où la condition."
         },
         "sources": [
           {
@@ -220,11 +189,11 @@
         "fr": "L'eau profonde, avec de l'air"
       },
       "text": {
-        "fr": "En DWC, les racines trempent dans l'eau et l'air ne doit jamais s'arrêter. Un essai a élevé des poivrons doux ainsi, dans des seaux de 4 litres."
+        "fr": "En eau profonde, ou DWC, les racines trempent dans l'eau et l'air ne doit jamais s'arrêter. Un essai a suivi de jeunes poivrons doux ainsi, quatre par seau de 4 litres, sans mesurer de fruits."
       },
       "details": {
         "text": {
-          "fr": "UF IFAS (blog) : l'eau profonde est facile à monter et adaptée aux débutants, mais la température de la solution est critique, les racines sont sensibles aux maladies si l'oxygène baisse et les pompes à air tournent en continu. Roosta (2024, grade A) : poivron doux « California Wonder », seaux de 4 litres avec couvercle, quatre plants par seau, quatre niveaux d'oxygène dissous, récolte dix semaines après la mise en seau ; de meilleures racines avec plus d'oxygène, jusqu'à 5,3 mg/L, le maximum essayé. Une variété, un poivron doux, aucune donnée sur un piment fort jusqu'à la récolte de fruits. Pages DWC et Oxygénation de la solution."
+          "fr": "UF IFAS (blog) : l'eau profonde est facile à monter et adaptée aux débutants, mais la température de la solution est critique, les racines sont sensibles aux maladies si l'oxygène baisse et les pompes à air tournent en continu. Roosta (2024, grade A) : poivron doux « California Wonder », seaux de 4 litres avec couvercle, quatre plants par seau, quatre niveaux d'oxygène dissous, plants prélevés pour mesurer racines et feuilles dix semaines après la mise en seau ; de meilleures racines avec plus d'oxygène, jusqu'à 5,3 mg/L, le maximum essayé. Une variété, un poivron doux, aucune donnée sur un piment fort jusqu'à la récolte de fruits. Pages DWC et Oxygénation de la solution."
         },
         "sources": [
           {
@@ -269,7 +238,7 @@
         "fr": "Mal adapté à un piment chargé"
       },
       "text": {
-        "fr": "Le film d'eau (NFT) convient aux salades et aux herbes, pas aux grandes plantes à fruits. L'aéroponie n'a été essayée que sur des boutures de piment."
+        "fr": "Le film d'eau, ou NFT, convient aux salades et aux herbes, pas aux grandes plantes à fruits. L'aéroponie n'a été essayée que sur des boutures de piment."
       },
       "block": {
         "kind": "infoRow",
@@ -302,6 +271,55 @@
             "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: System and Crop Comparisons (SPES-466)",
             "url": "https://www.pubs.ext.vt.edu/SPES/spes-466/spes-466.html",
             "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "notre-avis",
+      "icon": "check",
+      "title": {
+        "fr": "L'avis de la page"
+      },
+      "text": {
+        "fr": "Pour un piment chargé de fruits, les producteurs choisissent souvent un support sans recirculation. Pour apprendre, un petit montage simple vaut mieux."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Support sans recirculation : choix courant en culture longue"
+          },
+          {
+            "fr": "Marée : dite adaptée aux grandes plantes à fruits, pompe et minuterie à surveiller"
+          },
+          {
+            "fr": "Eau profonde : possible, l'air ne doit jamais s'arrêter"
+          },
+          {
+            "fr": "Sans pompe : cuve énorme pour une grande plante"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Avis de la page, non un classement, fondé sur Oklahoma State (HLA-6442 : cultures longues, choix courant d'un support sans recirculation), Virginia Cooperative Extension (petit essai sur poivron, sans statistiques) et UF IFAS (blog, grade C : marée adaptée à de nombreuses cultures dont de grandes plantes fruitières, risque de panne de pompe ou de minuterie). Le conseil de commencer par un petit montage simple est celui de la page Cultiver en hydroponie. Aucun essai lu ne teste ces systèmes sur un piment fort : l'avis peut changer."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)",
+            "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: System and Crop Comparisons (SPES-466)",
+            "url": "https://www.pubs.ext.vt.edu/SPES/spes-466/spes-466.html",
+            "grade": "B"
+          },
+          {
+            "label": "UF IFAS Extension, Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "C"
           }
         ]
       }
