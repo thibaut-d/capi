@@ -1,0 +1,284 @@
+{
+  "id": "deshumidifier-humidifier",
+  "domain": "07-temperature-humidite-et-climat",
+  "title": {
+    "fr": "Déshumidifier, humidifier"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras quand l'air d'une pièce est trop humide ou trop sec, et ce que les appareils changent."
+  },
+  "brief": {
+    "fr": "Déshumidifier, humidifier (plan 2.7, niveau 2). Sources lues le 2026-12-08 dans tmp/humid/ : EPA (maîtriser l'humidité d'une maison, cours sur les moisissures : humidité intérieure sous 60 %, idéalement 30 à 50 % ; EPA, soin des humidificateurs : réservoir vidé chaque jour, eau peu minérale, jamais plus de 50 %), Penn State Extension et Nebraska Extension (plantes d'appartement : brumisation, plateau de cailloux, humidificateur, désaccord entre les deux), e-GRO (condensation en serre d'ornement), Madison Fire Department (incendies de déshumidificateurs, bulletin 2019, grade C). Aucune source lue ne donne d'humidité cible ni de moyen d'agir pour un piment en pot, en tente ou en placard : la page le dit et renvoie à Humidité de l'air. Les 60 % et 30 à 50 % de l'EPA sont ceux d'une maison pour éviter les moisissures, pas ceux d'un piment. Le CPSC (avis de rappel Gree) a refusé la lecture automatique (403) : non cité. Sécurité électrique : renvoi à Sécurité électrique et eau. Pas d'image : pictos ; entrée dans tmp/todo-images-humid.md."
+  },
+  "body": [],
+  "related": [
+    "humidite-de-l-air",
+    "humidite-et-maladies",
+    "thermo-hygrometre",
+    "ventilation-et-brassage",
+    "extraction-d-air",
+    "securite-electrique-et-eau",
+    "cultiver-en-tente",
+    "armoire-ou-placard-de-culture",
+    "aerer-une-serre",
+    "vpd"
+  ],
+  "tags": [
+    "humidité",
+    "déshumidificateur",
+    "humidificateur",
+    "air sec",
+    "air humide",
+    "culture d'intérieur"
+  ],
+  "screens": [
+    {
+      "id": "mesure-d-abord",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Mesure avant d'agir"
+      },
+      "text": {
+        "fr": "Un thermo-hygromètre te dit si l'air est humide ou sec. Pour un piment, aucun pourcentage idéal n'est connu."
+      },
+      "details": {
+        "text": {
+          "fr": "L'EPA (agence américaine de l'environnement, cours sur les moisissures) conseille de garder l'humidité relative d'une maison sous 60 %, idéalement entre 30 et 50 %, et d'utiliser un indicateur d'humidité pour la lire. Penn State Extension cite le seuil de 30 à 60 % de l'ASHRAE pour l'air intérieur et note qu'en hiver, avec le chauffage, l'humidité d'une maison peut facilement descendre sous 30 %. Ces chiffres protègent la maison et ses habitants : ce ne sont pas ceux d'un piment. Nebraska Extension écrit que que 70 à 80 % conviendraient aux plantes d'appartement, mais pour des plantes tropicales en général, pas pour le piment. Aucune source lue ne donne d'humidité idéale pour un piment en pot : voir « Humidité de l'air ». Pour poser l'appareil de mesure : voir « Thermo-hygromètre »."
+        },
+        "sources": [
+          {
+            "label": "EPA, Mold course chapitre 2 : humidité et moisissures",
+            "url": "https://www.epa.gov/mold/mold-course-chapter-2",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Humidity and houseplants (2024)",
+            "url": "https://extension.psu.edu/humidity-and-houseplants",
+            "grade": "B"
+          },
+          {
+            "label": "Nebraska Extension (Lancaster), Success with houseplants : humidity",
+            "url": "https://lancaster.unl.edu/houseplants-humidity",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "air-trop-humide",
+      "icon": "droplet",
+      "title": {
+        "fr": "Les signes d'un air trop humide"
+      },
+      "text": {
+        "fr": "De la buée sur les vitres, des gouttes sur la tente ou des moisissures montrent un air trop humide. Des feuilles mouillées longtemps aident aussi les maladies."
+      },
+      "details": {
+        "text": {
+          "fr": "EPA (maison) : l'air chaud contient plus de vapeur que l'air froid, donc en saison froide l'humidité se condense sur les surfaces froides, comme l'intérieur d'une vitre, et cela peut aider la croissance de moisissures. e-GRO (serre de plantes d'ornement) : de la condensation sur toutes les parois est un signe d'air très humide, qui rend les maladies plus faciles à installer. Pour le piment, les maladies liées à l'humidité (botrytis, oïdium, tache bactérienne) ont leur page : « Humidité et maladies ». Aucune source lue ne dit à quel pourcentage ces signes apparaissent dans une tente ou un placard."
+        },
+        "sources": [
+          {
+            "label": "EPA, What are the main ways to control moisture in your home?",
+            "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+            "grade": "B"
+          },
+          {
+            "label": "e-GRO Alert, Vapor pressure deficit? Why should I track that? (2018)",
+            "url": "https://www.e-gro.org/pdf/2018_724.pdf",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gestes-sans-appareil",
+      "icon": "width",
+      "title": {
+        "fr": "Du plus simple au plus lourd"
+      },
+      "text": {
+        "fr": "Commence par les gestes qui ne coûtent rien, puis passe à l'appareil si l'air reste humide. Chaque étape a ses limites."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Aère la pièce quelques minutes : de l'air du dehors remplace l'air humide." },
+          { "fr": "Fais circuler l'air avec un ventilateur : voir « Ventilation et brassage »." },
+          { "fr": "Sors l'air humide avec un extracteur : voir « Extraction d'air »." },
+          { "fr": "Si l'air reste humide, un déshumidificateur retire l'eau de l'air." }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "EPA : pour maîtriser l'humidité d'une maison, utiliser des ventilateurs d'extraction dans la cuisine et la salle de bains qui rejettent l'air dehors, faire sortir l'air du sèche-linge à l'extérieur, augmenter la circulation d'air avec des ventilateurs, éteindre un humidificateur si de l'eau apparaît sur les vitres, et utiliser un déshumidificateur ou un climatiseur en veillant à ce que l'appareil ne devienne pas lui-même une source de microbes. Limite à garder en tête : en saison froide, l'air qui entre est froid, et un piment noue mal quand la nuit passe sous environ 14 °C (voir « Extraction d'air »). Un ventilateur de brassage mélange l'air sans retirer l'humidité (voir « Ventilation et brassage »). e-GRO décrit pour des serres une pratique de serre, chauffer l'air de quelques degrés avant d'aérer : il n'est pas repris ici, car aucune source lue ne le valide pour une tente ou une pièce."
+        },
+        "sources": [
+          {
+            "label": "EPA, What are the main ways to control moisture in your home?",
+            "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+            "grade": "B"
+          },
+          {
+            "label": "e-GRO Alert, Vapor pressure deficit? Why should I track that? (2018)",
+            "url": "https://www.e-gro.org/pdf/2018_724.pdf",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-deshumidificateur",
+      "icon": "flask",
+      "title": {
+        "fr": "Le déshumidificateur"
+      },
+      "text": {
+        "fr": "Il retire l'eau de l'air et la garde dans un réservoir. Un adulte le branche et le surveille."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Garde le réservoir intégré : il coupe l'appareil quand il est plein." },
+          { "fr": "Branche-le directement sur une prise protégée, sans rallonge si possible." },
+          { "fr": "Débranche-le quand personne n'est à la maison." },
+          { "fr": "Vérifie qu'il ne figure pas sur une liste de rappels de produits." }
+        ],
+        "dont": [
+          { "fr": "Ne touche jamais l'appareil branché les mains mouillées." }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "EPA : un déshumidificateur aide à éviter la moisissure dans une pièce trop humide comme une cave ; il faut le nettoyer régulièrement selon la notice, pour qu'il ne devienne pas une source de microbes. Madison Fire Department (bulletin de pompiers de 2019, grade C) : ils constatent des incendies dus à des déshumidificateurs défectueux, surtout quand le tuyau de vidange est branché directement à un drain, ce qui fait tourner l'appareil plus souvent. Ils conseillent le réservoir intégré, qui arrête l'appareil quand il est plein, de l'éteindre ou le débrancher quand on est absent, de le brancher directement sur une prise plutôt que sur une rallonge (ou sur une rallonge de calibre adapté), de suivre la notice et de chercher son modèle sur la liste des rappels du CPSC (organisme américain). Pour les prises et l'eau, voir « Sécurité électrique et eau ». Aucune source lue ne dit quelle taille de déshumidificateur convient à une tente ou un placard de piments, ni s'il aide la plante."
+        },
+        "sources": [
+          {
+            "label": "EPA, What are the main ways to control moisture in your home?",
+            "url": "https://www.epa.gov/mold/what-are-main-ways-control-moisture-your-home",
+            "grade": "B"
+          },
+          {
+            "label": "Madison Fire Department, bulletin sur les incendies de déshumidificateurs (2019)",
+            "url": "https://www.cityofmadison.com/fire/documents/news/dehumidifier_bulletin_7.18.pdf",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "air-trop-sec",
+      "icon": "sun",
+      "title": {
+        "fr": "Quand l'air est trop sec"
+      },
+      "text": {
+        "fr": "En hiver, le chauffage assèche l'air d'une maison, parfois sous 30 %. Un humidificateur aide à le remonter, mais ne suffit pas toujours."
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State Extension (plantes d'appartement) : le chauffage et l'air froid de l'hiver assèchent l'air intérieur, qui peut passer sous 30 % ; ajouter un humidificateur à un chauffage à air chaud aide les plantes comme les habitants, même si un humidificateur de maison entière n'atteint pas l'humidité idéale des plantes d'appartement. Nebraska Extension donne aussi l'humidificateur portable pour une seule pièce. Pour le piment, la source lue sur l'air sec parle d'une journée chaude et venteuse, avec un terreau pourtant mouillé (voir « Humidité de l'air »). Aucune source lue ne donne le réglage d'un humidificateur pour un piment."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Humidity and houseplants (2024)",
+            "url": "https://extension.psu.edu/humidity-and-houseplants",
+            "grade": "B"
+          },
+          {
+            "label": "Nebraska Extension (Lancaster), Success with houseplants : humidity",
+            "url": "https://lancaster.unl.edu/houseplants-humidity",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plateau-et-brumisation",
+      "icon": "pot",
+      "title": {
+        "fr": "Plateau d'eau et brumisation"
+      },
+      "text": {
+        "fr": "Un plateau de cailloux mouillés remonte peu l'humidité, surtout autour des feuilles. Brumiser ne dure que quelques minutes et mouille les feuilles."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [],
+        "dont": [
+          { "fr": "Ne pose pas le pot dans l'eau du plateau : le terreau resterait trempé." }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les deux sources lues ne disent pas tout à fait la même chose. Penn State Extension : après une brumisation, l'humidité ne monte que jusqu'à ce que l'eau s'évapore, quelques minutes, donc même une brumisation par jour ne change rien ; avec un plateau de cailloux mouillés, l'air évaporé se répand dans toute la pièce et ne change presque pas l'humidité générale (l'auteur n'a pas trouvé d'étude solide). Nebraska Extension : l'eau qui s'évapore d'un plateau augmente l'humidité autour du feuillage ; il faudrait brumiser toutes les quelques minutes pour un effet réel, et des feuilles mouillées en continu favorisent les taches des feuilles. Si on brumise, c'est tôt dans la journée pour que les feuilles sèchent avant la nuit. Le plateau doit rester sous le pot, sans que le pot trempe. Ces conseils portent sur des plantes d'appartement, pas sur le piment. Nebraska Extension et Penn State disent tous deux que regrouper les plantes aide un peu. Pour les maladies de feuilles mouillées : « Humidité et maladies »."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Humidity and houseplants (2024)",
+            "url": "https://extension.psu.edu/humidity-and-houseplants",
+            "grade": "B"
+          },
+          {
+            "label": "Nebraska Extension (Lancaster), Success with houseplants : humidity",
+            "url": "https://lancaster.unl.edu/houseplants-humidity",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "entretenir-l-humidificateur",
+      "icon": "check",
+      "title": {
+        "fr": "Entretenir un humidificateur"
+      },
+      "text": {
+        "fr": "Un humidificateur à réservoir se vide, s'essuie et se remplit chaque jour. Un adulte le nettoie tous les trois jours, après l'avoir débranché."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Débranche avant de remplir ou de nettoyer." },
+          { "fr": "Utilise une eau peu minérale, comme l'eau distillée." },
+          { "fr": "Baisse ou coupe l'appareil si de l'eau apparaît sur les vitres." }
+        ],
+        "dont": [
+          { "fr": "N'humidifie pas une pièce de vie au-delà de 50 %." },
+          { "fr": "Ne laisse pas l'eau stagner dans le réservoir." }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "EPA (Use and care of home humidifiers, 2022) : vider le réservoir, essuyer les surfaces et remplir à nouveau chaque jour, nettoyer un humidificateur portable tous les trois jours ; utiliser une eau peu minérale, comme l'eau distillée, car les humidificateurs à ultrasons et à turbine peuvent disperser des microbes et des minéraux dans l'air ; rincer longuement après un produit de nettoyage ; ne pas dépasser 50 % d'humidité dans la pièce, car au-delà, les moisissures et les acariens peuvent se développer ; si de l'eau se condense sur les vitres ou les murs, baisser le réglage ou réduire l'usage. Les vaporisateurs à vapeur chaude sont à garder hors de portée des enfants, à cause des brûlures. Les jeunes, les personnes âgées et celles qui ont des problèmes respiratoires sont plus sensibles. Ce plafond de 50 % protège la maison : aucune source lue n'en donne un pour un piment. Aucune source lue ne traite d'un humidificateur dans une tente de culture."
+        },
+        "sources": [
+          {
+            "label": "EPA, Use and care of home humidifiers",
+            "url": "https://www.epa.gov/indoor-air-quality-iaq/use-and-care-home-humidifiers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Ce qu'on ne sait pas"
+      },
+      "text": {
+        "fr": "On ne connaît aucun réglage d'humidité sûr pour un piment en pot, en tente ou en placard. Demande conseil à une jardinerie avant d'acheter un appareil."
+      },
+      "details": {
+        "text": {
+          "fr": "Les sources lues sur les appareils parlent de maisons (EPA, pompiers) ou de plantes d'appartement (Penn State, Nebraska), jamais d'un piment. Aucune ne dit si un déshumidificateur ou un humidificateur améliore la floraison, la nouaison ou la santé d'un piment, ni quelle capacité choisir. Le conseil de la jardinerie est un conseil de prudence, pas une source. Pour les chiffres qui existent sur le piment, voir « Humidité de l'air », « Humidité et floraison » et « Humidité et maladies »."
+        },
+        "sources": []
+      }
+    }
+  ]
+}

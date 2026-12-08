@@ -1,0 +1,236 @@
+{
+  "id": "vent",
+  "domain": "07-temperature-humidite-et-climat",
+  "title": {
+    "fr": "Vent"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que le vent fait à un piment dehors, et quand il vaut mieux l'abriter."
+  },
+  "brief": {
+    "fr": "Vent (plan 2.7, niveau 1). Page de comprendre ; les gestes sont dans Protéger du vent et Acclimater au vent, donc non répétés (pas de seigle ni de tuteur ici). Sources lues le 2026-12-08 dans tmp/humid/ : University of Nebraska EC1779 (vent faible sous 3-5 mph : tiges plus épaisses chez beaucoup de plantes ; vent fort : feuilles arrachées, branches cassées ; fleurs desséchées, moins de nouaison ; poivron abrité : presque cinq fois plus de fleurs à 30 jours, rendement vendable doublé ; poivron à très faible tolérance à l'abrasion par le sable), NMSU H-249 (dégâts du vent sur piment, jeunes plants), OSU EC 1227 (journée sèche, chaude ou venteuse : transpiration trop rapide), Arizona Cooperative Extension (le mouvement de la fleur fait passer le pollen chez les plantes à autofécondation comme le piment, document général), Wehrbein et Wortman 2025 (HortScience, résumé lu via OpenAlex : conductance stomatique de 27 à 29 % plus haute à l'abri). Le côté « un vent léger renforce les tiges du piment » n'a aucune source chiffrée pour le piment : dit. Pas de vitesse de vent supportée par un piment en pot. Pas d'image : pictos ; entrée dans tmp/todo-images-humid.md."
+  },
+  "body": [],
+  "related": [
+    "proteger-du-vent",
+    "acclimater-au-vent",
+    "un-ventilateur-pour-renforcer-les-tiges",
+    "microclimats",
+    "stress-du-a-la-chaleur",
+    "fleurs-qui-tombent",
+    "humidite-de-l-air",
+    "stomates"
+  ],
+  "tags": [
+    "vent",
+    "tiges",
+    "fleurs qui tombent",
+    "dessèchement",
+    "dehors"
+  ],
+  "screens": [
+    {
+      "id": "leger-ou-fort",
+      "icon": "width",
+      "title": {
+        "fr": "Léger ou fort, pas pareil"
+      },
+      "text": {
+        "fr": "Un vent très faible renforce les tiges de beaucoup de plantes. Un vent fort fait des dégâts."
+      },
+      "figure": {
+        "value": "5-8",
+        "unit": "km/h",
+        "label": {
+          "fr": "un vent très faible, à peine senti"
+        }
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Très faible : tiges plus épaisses chez beaucoup de plantes." },
+          { "fr": "Fort : feuilles arrachées, branches cassées." },
+          { "fr": "Pour le piment, l'effet d'un vent faible sur les tiges n'est pas mesuré." }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "University of Nebraska–Lincoln (guide sur les brise-vent pour les légumes, EC1779) : des vents faibles, sous 3 à 5 miles par heure (environ 5 à 8 km/h), ont des effets positifs sur de nombreuses plantes, qui donnent des tiges plus épaisses et plus solides. Quand le vent augmente, le développement ralentit, la croissance est limitée et la forme de la plante change : plantes plus petites, entre-nœuds plus courts, tiges plus épaisses, feuilles plus petites. Dans un vent fort, des feuilles peuvent être arrachées et, dans des cas extrêmes, des tiges cassées ou des plantes déracinées. Ce guide parle de légumes en général : il ne donne pas de mesure sur le piment pour le vent faible. Pour un ventilateur dedans : voir « Un ventilateur pour renforcer les tiges »."
+        },
+        "sources": [
+          {
+            "label": "University of Nebraska–Lincoln Extension, Windbreaks for fruit and vegetable crops (EC1779)",
+            "url": "https://extensionpubs.unl.edu/publication/ec1779/2006/pdf/view/ec1779-2006.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-degats",
+      "icon": "fire",
+      "title": {
+        "fr": "Ce qu'un vent fort abîme"
+      },
+      "text": {
+        "fr": "Un vent fort dessèche les feuilles et la tige, et peut casser des branches. Un tout jeune plant peut plier à la base et mourir."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Un jeune plant fouetté par le vent casse près du sol." },
+          { "fr": "Du sable ou de la terre soulevés font des taches mortes sur les feuilles." }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU H-249 (dégâts de stress sur les piments) : un vent fort peut abîmer le piment par dessèchement rapide du feuillage ou de la tige sous les cotylédons ; sur un jeune plant, il tombe et meurt ; sur un plant plus âgé, les feuilles desséchées peuvent faner sans retour. Il peut aussi déchirer le feuillage ou casser tiges et branches ; les jeunes plants fouettés d'un côté à l'autre cassent au niveau du sol, là où un cal s'est formé. Le sable soulevé par le vent aggrave les dégâts et cause des taches mortes sur les feuilles. Le guide de l'université du Nebraska classe le piment parmi les cultures à très faible tolérance à l'abrasion par la terre soulevée par le vent. Ces textes parlent de plein champ, pas d'un pot sur un balcon."
+        },
+        "sources": [
+          {
+            "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress (PDF lu)",
+            "url": "https://pubs.nmsu.edu/_h/H249.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Nebraska–Lincoln Extension, Windbreaks for fruit and vegetable crops (EC1779)",
+            "url": "https://extensionpubs.unl.edu/publication/ec1779/2006/pdf/view/ec1779-2006.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-vent-asseche",
+      "icon": "drop",
+      "title": {
+        "fr": "Le vent fait perdre de l'eau"
+      },
+      "text": {
+        "fr": "Un jour venteux, sec et chaud, les feuilles perdent leur eau très vite, même si le terreau est mouillé. Les stomates, les petites bouches de la feuille, restent plus fermés."
+      },
+      "details": {
+        "text": {
+          "fr": "Oregon State (guide du piment) : même quand l'humidité du sol est suffisante, une journée sèche, chaude ou venteuse peut provoquer une transpiration rapide et excessive que la plante ne supporte pas, et faire tomber boutons, fleurs et petits fruits. Wehrbein et Wortman 2025 (HortScience, poivron doux au Nebraska, résumé lu) : derrière un brise-vent de seigle, la conductance stomatique, qui dit à quel point les stomates sont ouverts, était de 27 à 29 % plus haute que sans abri, deux années de suite ; le sol était aussi 0,9 °C plus chaud en 2024. Les auteurs relient ces écarts à l'abri contre le vent ; l'étude ne mesure pas séparément chaque cause. Pour le terreau d'un pot : voir « Acclimater au vent »."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, Grow your own peppers (EC 1227)",
+            "url": "https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/EC1227.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Wehrbein et Wortman 2025, Cover crop windbreaks and bell pepper yield, HortScience 60(11) (résumé lu)",
+            "url": "https://doi.org/10.21273/hortsci18857-25",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-fleurs",
+      "icon": "flower",
+      "title": {
+        "fr": "Le vent et les fleurs"
+      },
+      "text": {
+        "fr": "Un vent fort dessèche les parties de la fleur et gêne la fécondation, donc les fruits. Un léger mouvement aide pourtant le pollen à passer."
+      },
+      "details": {
+        "text": {
+          "fr": "University of Nebraska–Lincoln : le vent dessèche les parties de la fleur, les rend moins attirantes pour les insectes pollinisateurs et diminue la réceptivité du pistil au pollen, d'où moins de fécondation, moins de nouaison et un rendement plus bas. NMSU H-249 liste le vent fort parmi les causes de chute de fleurs. Arizona Cooperative Extension (document général, pas sur le piment) : le vent et tout mouvement des fleurs fait passer le pollen de la partie mâle à la partie femelle chez les plantes qui se fécondent seules, dont le piment. Les sources ne donnent pas la vitesse à partir de laquelle on passe de l'aide à la gêne. Voir « Fleurs qui tombent »."
+        },
+        "sources": [
+          {
+            "label": "University of Nebraska–Lincoln Extension, Windbreaks for fruit and vegetable crops (EC1779)",
+            "url": "https://extensionpubs.unl.edu/publication/ec1779/2006/pdf/view/ec1779-2006.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress (PDF lu)",
+            "url": "https://pubs.nmsu.edu/_h/H249.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Arizona Cooperative Extension, Flower and fruit drop (document général)",
+            "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/attachment/flowerandfruitdrop_0.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a-l-abri",
+      "icon": "shield",
+      "title": {
+        "fr": "À l'abri, plus de fleurs"
+      },
+      "text": {
+        "fr": "Dans une étude du Nebraska, des poivrons abrités par un brise-vent avaient presque cinq fois plus de fleurs après 30 jours. Leur rendement vendable était doublé."
+      },
+      "details": {
+        "text": {
+          "fr": "University of Nebraska–Lincoln (EC1779), à propos d'essais de terrain sur du poivron : les plants abrités étaient plus grands, fleurissaient plus tôt et avaient presque cinq fois plus de fleurs par plant 30 jours après la plantation ; avec davantage de fleurs et moins de tache bactérienne, le rendement vendable était deux fois plus grand dans les zones abritées. Le guide ne donne pas, dans ce passage, la référence détaillée de l'essai, ni la vitesse du vent : c'est un résumé d'extension, pas l'étude elle-même. Un autre essai, Wehrbein et Wortman (2025), a vu 24 % de rendement en plus l'année ventée et aucune différence l'année calme : l'effet dépend donc du vent de l'année. Les gestes d'abri sont dans « Protéger du vent »."
+        },
+        "sources": [
+          {
+            "label": "University of Nebraska–Lincoln Extension, Windbreaks for fruit and vegetable crops (EC1779)",
+            "url": "https://extensionpubs.unl.edu/publication/ec1779/2006/pdf/view/ec1779-2006.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Wehrbein et Wortman 2025, Cover crop windbreaks and bell pepper yield, HortScience 60(11) (résumé lu)",
+            "url": "https://doi.org/10.21273/hortsci18857-25",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quand-proteger",
+      "icon": "plant",
+      "title": {
+        "fr": "Quand protéger ?"
+      },
+      "text": {
+        "fr": "Un vent fort est surtout dangereux pour un jeune plant tout juste sorti. Les gestes d'abri sont dans « Protéger du vent » et l'habitude progressive dans « Acclimater au vent »."
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU H-249 décrit les dégâts du vent les plus graves sur les jeunes plants (chute et mort) et conseille des brise-vent autour des champs. Oregon State conseille de protéger les plants repiqués d'un vent excessif et du soleil avec une planche, un tissu d'ombrage ou du carton, et d'ajouter un voile de forçage contre le vent. Ce sont des conseils de champ. Aucune source lue ne donne la vitesse de vent à partir de laquelle on doit rentrer ou abriter un piment en pot : voir « Protéger du vent »."
+        },
+        "sources": [
+          {
+            "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress (PDF lu)",
+            "url": "https://pubs.nmsu.edu/_h/H249.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Grow your own peppers (EC 1227)",
+            "url": "https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/EC1227.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Ce qu'on ne sait pas"
+      },
+      "text": {
+        "fr": "On ne connaît ni la vitesse de vent qu'un piment supporte, ni l'effet d'un vent léger sur ses tiges. Les mesures viennent surtout de poivrons au champ."
+      },
+      "details": {
+        "text": {
+          "fr": "Les sources lues sur des piments ou des poivrons décrivent des dégâts et des gains de rendement au champ, jamais des vitesses limites pour un pot. La mention des tiges renforcées par un vent faible vient d'un guide général sur les légumes : un ventilateur d'intérieur sur du piment n'a pas été mesuré (voir « Un ventilateur pour renforcer les tiges »). Aucune source lue ne compare des variétés de piment pour leur tenue au vent."
+        },
+        "sources": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "id": "humidite-et-floraison",
+  "domain": "07-temperature-humidite-et-climat",
+  "title": {
+    "fr": "Humidité et floraison"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que les essais disent de l'humidité de l'air, des fleurs et des fruits du poivron."
+  },
+  "brief": {
+    "fr": "Humidité et floraison (plan 2.7, niveau 2). Message : peu de preuves directes, aucune plage en pourcentage sourcée pour le piment. Sources lues le 2026-12-08 dans tmp/humid/ : revue Gyalai et collègues 2026 (Planta, accès libre PMC, grade B) qui rapporte Baër et Smeets 1978 (55, 80, 95 % constants : chute inchangée, nouaison réduite à 95 %), Bakker 1989 (corrélations négatives entre nombre de fleurs et de fruits et humidité de la nuit) et Erickson et Markhart 2001 ; Erickson et Markhart 2001 (JASHS, résumé lu via OpenAlex, grade A : VPD 2,1 contre 1,1 kPa à 33 °C sans effet sur fleurs ni nouaison) ; Aloni et collègues 2001 (PubMed, grade A : chaleur, pollen) ; NMSU H-249, OSU EC 1227, Arizona Cooperative Extension (document général, grade B). Les deux articles de Baër et Smeets et de Bakker n'ont pas été lus eux-mêmes (éditeurs et dépôts refusent les robots) : ils ne sont cités que par la revue. Aucune source lue ne mesure l'humidité de l'air sur le pollen du piment : dit. Pas d'image : pictos ; entrée dans tmp/todo-images-humid.md."
+  },
+  "body": [],
+  "related": [
+    "humidite-de-l-air",
+    "humidite-et-maladies",
+    "temperature-ideale-du-piment",
+    "stress-du-a-la-chaleur",
+    "fleurs-qui-tombent",
+    "des-fleurs-mais-pas-de-fruits",
+    "floraison",
+    "nouaison",
+    "pollinisation",
+    "vpd"
+  ],
+  "tags": [
+    "humidité",
+    "floraison",
+    "nouaison",
+    "pollen",
+    "fleurs qui tombent"
+  ],
+  "screens": [
+    {
+      "id": "le-pollen",
+      "icon": "flower",
+      "title": {
+        "fr": "Le pollen et l'humidité"
+      },
+      "text": {
+        "fr": "Aucune source lue ne mesure l'effet de l'humidité de l'air sur le pollen du piment. Les essais regardent surtout les fleurs et les fruits qui tiennent."
+      },
+      "details": {
+        "text": {
+          "fr": "La revue de Gyalai et collègues (Planta, 2026) range le pollen parmi les parties les plus sensibles aux stress du piment, et lui associe surtout la chaleur constante au-dessus de 32 °C et la lumière. Pour l'humidité relative, elle ne rapporte que des effets sur la chute et la nouaison (écrans suivants), pas sur le pollen. Arizona Cooperative Extension (document général sur la chute des fleurs, pas le piment) écrit que certaines variétés, cultivées sous faible humidité et forte lumière, ont un pollen naturellement faible : c'est la seule mention lue, sans chiffre. La chaleur, elle, est mesurée sur le pollen du poivron : Aloni et collègues (2001) ont vu qu'avec 32 °C le jour et 26 °C la nuit pendant 8 jours avant l'ouverture des fleurs, le pollen germait bien moins et les fruits avaient moins de graines. Voir « Température idéale du piment »."
+        },
+        "sources": [
+          {
+            "label": "Gyalai et al. 2026, Challenges and solutions in hand pollination for hybrid pepper, revue, Planta 263",
+            "url": "https://doi.org/10.1007/s00425-026-05012-z",
+            "grade": "B"
+          },
+          {
+            "label": "Arizona Cooperative Extension, Flower and fruit drop (document général)",
+            "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/attachment/flowerandfruitdrop_0.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Aloni et al. 2001, haute température et pollen de poivron, Physiologia Plantarum 112 (résumé lu sur PubMed)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11473710/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "air-tres-humide",
+      "icon": "droplet",
+      "title": {
+        "fr": "Un air très humide"
+      },
+      "text": {
+        "fr": "Dans un ancien essai sur poivron, 95 % d'humidité constante a réduit la nouaison, le passage de la fleur au fruit. À 55 % et 80 %, la chute des fruits n'a pas changé."
+      },
+      "figure": {
+        "value": "95",
+        "unit": "%",
+        "label": {
+          "fr": "d'humidité : moins de fruits noués"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Gyalai et collègues (2026, revue) rapportent Baër et Smeets (1978) : à humidité relative constante de 55, 80 ou 95 %, la chute des fruits était en gros la même, mais à 95 % la nouaison était réduite. C'est un essai en serre, sur du poivron, avec une humidité constante, ce qui n'existe pas dehors ni dans un jardin. Nous n'avons pas pu lire l'article d'origine (revue néerlandaise, accès refusé aux robots) : ce chiffre vient de la revue seule. Il ne dit pas à quelle humidité un piment en pot noue moins."
+        },
+        "sources": [
+          {
+            "label": "Gyalai et al. 2026, Challenges and solutions in hand pollination for hybrid pepper, revue, Planta 263",
+            "url": "https://doi.org/10.1007/s00425-026-05012-z",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuit-et-jour",
+      "icon": "clock",
+      "title": {
+        "fr": "L'humidité de la nuit"
+      },
+      "text": {
+        "fr": "D'autres essais voient moins de fleurs et de fruits quand l'humidité de la nuit est haute. L'humidité du jour joue aussi sur la chute."
+      },
+      "details": {
+        "text": {
+          "fr": "Gyalai et collègues (2026, revue) : d'autres études ont observé des corrélations négatives entre le nombre de fleurs et de fruits et l'humidité de la nuit, et l'humidité du jour influençait aussi la chute des fruits (Bakker 1989, poivron de serre). Une corrélation ne prouve pas que l'humidité en est la cause : la température de la serre varie en même temps. Nous n'avons pas pu lire l'article de Bakker (éditeur fermé aux robots) : la revue seule est citée. Aucun chiffre en pourcentage n'est donné dans la revue pour ces effets."
+        },
+        "sources": [
+          {
+            "label": "Gyalai et al. 2026, Challenges and solutions in hand pollination for hybrid pepper, revue, Planta 263",
+            "url": "https://doi.org/10.1007/s00425-026-05012-z",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "avec-la-chaleur",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Avec une forte chaleur"
+      },
+      "text": {
+        "fr": "À 33 °C, un air plus sec n'a changé ni le nombre de fleurs ni la nouaison du poivron. La chaleur, elle, a réduit la nouaison."
+      },
+      "details": {
+        "text": {
+          "fr": "Erickson et Markhart 2001 (JASHS, deux cultivars de poivron, résumé lu) : à 33 °C, un VPD de 2,1 kPa, air plus sec, n'a eu aucun effet sur le nombre de fleurs ni sur la nouaison, par rapport à un VPD de 1,1 kPa. La température élevée a réduit la nouaison mais pas la production de fleurs. Les auteurs en concluent que la chaleur agit surtout directement, pas par un manque d'eau dû à l'air sec. La revue de Gyalai et collègues (2026) reprend ce travail : à environ 33 °C, pas d'effet fort de l'humidité sur les boutons et les fleurs. Pour la définition du VPD : voir « VPD ». Pour les seuils de chaleur : voir « Température idéale du piment »."
+        },
+        "sources": [
+          {
+            "label": "Erickson et Markhart 2001, Flower production, fruit set, and physiology of bell pepper during elevated temperature and vapor pressure deficit, JASHS 126 : 697-702 (résumé lu)",
+            "url": "https://doi.org/10.21273/jashs.126.6.697",
+            "grade": "A"
+          },
+          {
+            "label": "Gyalai et al. 2026, Challenges and solutions in hand pollination for hybrid pepper, revue, Planta 263",
+            "url": "https://doi.org/10.1007/s00425-026-05012-z",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "jour-sec-venteux",
+      "icon": "sun",
+      "title": {
+        "fr": "Un jour sec, chaud, venteux"
+      },
+      "text": {
+        "fr": "Une journée sèche, chaude ou venteuse peut faire tomber boutons, fleurs et petits fruits, même si le terreau est mouillé. Aucun pourcentage n'est donné."
+      },
+      "details": {
+        "text": {
+          "fr": "Oregon State (guide du piment) : même quand l'humidité du sol est suffisante, une journée sèche (faible humidité de l'air), chaude ou venteuse peut provoquer une transpiration rapide et excessive que la plante ne supporte pas, et faire tomber boutons, fleurs et petits fruits. NMSU H-249 liste aussi l'humidité relative élevée parmi les stress qui causent la chute de fleurs, sans pourcentage ni mécanisme. Les deux sources s'opposent donc en apparence : air sec chez l'une, air humide chez l'autre, et l'une et l'autre le disent sans chiffre. Voir « Humidité de l'air » et « Fleurs qui tombent »."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, Grow your own peppers (EC 1227)",
+            "url": "https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/EC1227.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress (PDF lu)",
+            "url": "https://pubs.nmsu.edu/_h/H249.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "que-faire",
+      "icon": "check",
+      "title": {
+        "fr": "Que faire de ça ?"
+      },
+      "text": {
+        "fr": "Si tes fleurs tombent, cherche d'abord la chaleur, l'eau et la lumière : voir « Fleurs qui tombent ». L'humidité de l'air passe après, car aucun seuil n'est connu pour un piment en pot."
+      },
+      "details": {
+        "text": {
+          "fr": "C'est un conseil de bon sens, pas une consigne sourcée : les causes de chute les mieux décrites par les sources lues sont la chaleur, le manque d'eau et le vent (NMSU, Oregon State), et la page « Fleurs qui tombent » donne l'ordre de vérification. Pour agir sur l'humidité d'une pièce ou d'une tente, voir « Déshumidifier, humidifier » ; pour l'air humide et immobile et les maladies, voir « Humidité et maladies »."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Les limites de ces essais"
+      },
+      "text": {
+        "fr": "Ces essais viennent de serres, sur du poivron, avec un air réglé. On ne sait pas s'ils valent pour un piment en pot."
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune source lue ne donne de plage d'humidité à viser pour la floraison d'un piment, d'un jalapeño ou d'une autre espèce que Capsicum annuum (poivron). Aucune ne compare des variétés de piment fort. Les essais de 1978 et de 1989 sont anciens, faits en serre, et ne nous sont connus que par la revue de 2026. Le nombre de variétés testées n'y est pas donné : nous ne l'affirmons donc pas."
+        },
+        "sources": [
+          {
+            "label": "Gyalai et al. 2026, Challenges and solutions in hand pollination for hybrid pepper, revue, Planta 263",
+            "url": "https://doi.org/10.1007/s00425-026-05012-z",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
