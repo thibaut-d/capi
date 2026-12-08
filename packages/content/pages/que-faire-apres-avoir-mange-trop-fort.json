@@ -1,69 +1,153 @@
 {
   "id": "que-faire-apres-avoir-mange-trop-fort",
   "domain": "22-securite",
-  "title": {
-    "fr": "Que faire après avoir mangé trop fort ?"
-  },
+  "title": { "fr": "Que faire après avoir mangé trop fort ?" },
   "level": 1,
   "scope": "piment",
   "status": "published",
-  "summary": {
-    "fr": "Tu sauras calmer une brûlure ordinaire et reconnaître une situation qui exige une aide médicale."
-  },
-  "body": [
-    {
-      "kind": "stepFlow",
-      "items": [
-        {
-          "fr": "Arrête de manger le produit."
-        },
-        {
-          "fr": "Bois du lait, par petites gorgées."
-        },
-        {
-          "fr": "Ne frotte pas tes yeux."
-        },
-        {
-          "fr": "Surveille la respiration et l'évolution des symptômes."
-        }
-      ]
-    },
-    {
-      "kind": "doDont",
-      "do": [
-        {
-          "fr": "Pas de lait, ou si tu ne le digères pas ? De la crème glacée ou une boisson sucrée aux fruits aident aussi."
-        },
-        {
-          "fr": "Si respirer devient difficile ou si ta poitrine fait mal, dis-le tout de suite à un adulte, qui appelle les secours."
-        }
-      ],
-      "dont": [
-        {
-          "fr": "Ne compte pas uniquement sur l'eau : le lait aide plus."
-        },
-        {
-          "fr": "Ne provoque pas de vomissement."
-        }
-      ]
-    },
-    {
-      "kind": "callout",
-      "text": {
-        "fr": "Une gêne respiratoire, un gonflement des lèvres, de la langue ou de la gorge, un malaise ou des symptômes persistants ne sont plus un simple inconfort : contacte les secours ou un centre antipoison."
-      }
-    }
-  ],
+  "summary": { "fr": "Tu sauras calmer une brûlure ordinaire dans la bouche et reconnaître quand demander de l'aide." },
+  "brief": { "fr": "Page du chapitre Récolter et cuisiner et du domaine Sécurité : les gestes après avoir avalé un piment trop fort, alignés sur « Pourquoi la brûlure continue après avoir avalé ? », « Manger un piment frais » et « Doser le piment dans un plat ». Sources relues le 2026-12-09 : Nolden et coll. 2019, Physiology and Behavior (PMC6620146, copie tmp/cu/PMC6620146.txt, texte complet : 72 adultes, 30 mL de jus de tomate pimenté puis 40 mL de boisson ; tous les liquides réduisent la brûlure par rapport à rien ; face à l'eau, seuls le lait entier, le lait écrémé et une boisson sucrée aux fruits font mieux ; eau gazeuse froide et eau parmi les moins efficaces ; cola et bière sans alcool entre les deux ; aucun aliment solide ni semi-solide testé), Gaiser et Hayes 2024, Journal of Food Science (résumé : solution de capsaïcine à 5 ppm rincée dans la bouche, crème glacée et lassi les meilleurs, tous les nettoyants de palais meilleurs que l'eau à 37 °C), Poison Control (petites gorgées de lait ou d'eau ; la capsaïcine avalée peut donner nausées, vomissements, mal de ventre, diarrhée ; gêne respiratoire ou poitrine : appeler les secours ; deux cas rapportés dont la crème glacée), NHS Poisoning (ne pas faire vomir, ne rien donner à boire ni à manger en cas d'empoisonnement en général ; appeler les secours pour un enfant ayant avalé quelque chose de nocif), NHS Anaphylaxis (gonflement de la gorge et de la langue, difficulté à respirer ou à avaler, malaise). Contrôle de rétractation (Crossref, 2026-12-09) : aucun avis pour les deux articles. Le brouillon et le plan parlaient de « lait, pain, eau » : aucune source lue ne teste le pain ni le riz, la page le dit. Fiche CNESST (faire vomir) : contraire de NHS, non reprise. ANSES et Futura-Sciences : la page ANSES a été refusée par la lecture automatique le 2026-12-09, Futura (C) non reprise." },
+  "body": [],
   "related": [
+    "pourquoi-la-brulure-continue-apres-avoir-avale",
     "manger-un-piment-frais",
     "doser-le-piment-dans-un-plat",
     "que-faire-en-cas-de-contact-avec-les-yeux",
     "piments-forts-et-enfants",
     "piments-forts-et-animaux",
-    "pourquoi-la-brulure-continue-apres-avoir-avale"
+    "capsaicine",
+    "le-defi-du-piment-pourquoi-on-dit-non",
+    "manipuler-un-piment-tres-fort"
   ],
-  "tags": [
-    "securite",
-    "capsaicine"
+  "tags": ["securite", "capsaicine"],
+  "screens": [
+    {
+      "id": "arrete-et-dis-le",
+      "icon": "shield",
+      "title": { "fr": "Arrête et dis-le" },
+      "text": { "fr": "Arrête de manger le piment, et dis-le à un adulte. Lave-toi les mains avant de toucher ton visage." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Si ça brûle dans l'œil : rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil." },
+          { "fr": "Les gestes : « Que faire en cas de contact avec les yeux ? »." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Poison Control : écarter la personne de la source est essentiel, et il ne faut pas toucher le visage ni les yeux après avoir manipulé des piments forts. « Dis-le à un adulte » est une prudence de la page, alignée sur « Piments forts et enfants » : aucune source lue ne s'adresse à un enfant." },
+        "sources": [
+          { "label": "Poison Control, Capsaicin: when the chili is too hot", "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "du-lait",
+      "icon": "drop",
+      "title": { "fr": "Bois du lait, par petites gorgées" },
+      "text": { "fr": "Le lait aide le plus à calmer la brûlure. Bois-le par petites gorgées." },
+      "details": {
+        "text": { "fr": "Nolden et coll. 2019 : 72 adultes ont avalé 30 mL de jus de tomate pimenté, puis bu 40 mL d'une boisson. Face à l'eau, seuls le lait écrémé, le lait entier et une boisson sucrée aux fruits ont fait mieux ; le lait entier n'a pas fait mieux que l'écrémé. Poison Control : de petites gorgées de lait ou d'eau peuvent aider. Les 40 mL de l'essai étaient bus en une fois, ce qui n'est pas « de petites gorgées » : ce sont deux gestes non comparés. L'essai porte sur des adultes et sur un jus, jamais sur un plat ni sur des enfants. Pourquoi le lait agit, on ne le sait pas : voir « Pourquoi la brûlure continue après avoir avalé ? »." },
+        "sources": [
+          { "label": "Nolden et coll. 2019, Putting out the fire: efficacy of common beverages in reducing oral burn from capsaicin, Physiology and Behavior", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6620146/", "grade": "A" },
+          { "label": "Poison Control, Capsaicin: when the chili is too hot", "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "sans-lait",
+      "icon": "snowflake",
+      "title": { "fr": "Pas de lait ? Autre chose" },
+      "text": { "fr": "Sans lait, une crème glacée ou une boisson sucrée aux fruits aident aussi. L'eau seule aide moins que le lait." },
+      "details": {
+        "text": { "fr": "Nolden et coll. 2019 : une boisson sucrée aux fruits, préparée à partir d'une poudre, a fait mieux que l'eau, presque autant que le lait. Gaiser et Hayes 2024 (résumé lu) : après un rinçage de la bouche avec une solution de capsaïcine, crème glacée et lassi, une boisson au yaourt, ont donné les brûlures les plus basses, et tous les produits testés ont fait mieux que l'eau à 37 °C ; l'eau à 4 °C a aussi aidé. Poison Control : dans un cas rapporté, un adolescent a reçu de la crème glacée sur conseil d'un centre antipoison et a été mieux le lendemain. Un seul cas, ce n'est pas un essai. Aucune source lue ne teste un lait végétal ni l'huile : la page n'en parle pas." },
+        "sources": [
+          { "label": "Nolden et coll. 2019, Putting out the fire: efficacy of common beverages in reducing oral burn from capsaicin, Physiology and Behavior", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6620146/", "grade": "A" },
+          { "label": "Gaiser et Hayes 2024, Fat, protein, and temperature each contribute to reductions in capsaicin oral burn, Journal of Food Science", "url": "https://doi.org/10.1111/1750-3841.17221", "grade": "A" },
+          { "label": "Poison Control, Capsaicin: when the chili is too hot", "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "l-eau-aide-peu",
+      "icon": "ice",
+      "title": { "fr": "L'eau seule aide peu" },
+      "text": { "fr": "L'eau seule aide un peu, mais moins que le lait. Les boissons gazeuses froides ne font pas mieux que l'eau." },
+      "details": {
+        "text": { "fr": "Nolden et coll. 2019 : tous les liquides ont réduit la brûlure par rapport à ne rien boire, y compris l'eau à température ambiante. Face à l'eau, ni l'eau gazeuse froide, ni un soda, ni une bière sans alcool n'ont fait mieux ; l'eau gazeuse froide et l'eau étaient parmi les moins efficaces. La bière testée ne contenait pas d'alcool, et aucune boisson alcoolisée n'a été testée : la page n'en conseille aucune. Un soda sucré n'a pas fait mieux que l'eau." },
+        "sources": [
+          { "label": "Nolden et coll. 2019, Putting out the fire: efficacy of common beverages in reducing oral burn from capsaicin, Physiology and Behavior", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6620146/", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "pain-et-riz",
+      "icon": "snack",
+      "title": { "fr": "Le pain ou le riz ?" },
+      "text": { "fr": "On ne connaît pas d'essai sur le pain ou le riz. Le lait reste le geste le mieux connu." },
+      "details": {
+        "text": { "fr": "Nolden et coll. 2019 : les auteurs n'ont testé que des boissons ; ils n'ont pas testé d'aliments mous comme le pain naan, le yaourt ou la crème glacée, et disent ne pas pouvoir dire quel aliment est le meilleur, seulement quelle boisson. Ils s'attendent à ce que leurs résultats valent aussi pour des aliments solides, sans l'avoir vérifié. Gaiser et Hayes 2024 ont testé crème glacée, sorbet et yaourt, pas le pain ni le riz. Aucune autre source lue ne parle du pain ou du riz : le plan du guide les nommait sans source." },
+        "sources": [
+          { "label": "Nolden et coll. 2019, Putting out the fire: efficacy of common beverages in reducing oral burn from capsaicin, Physiology and Behavior", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6620146/", "grade": "A" },
+          { "label": "Gaiser et Hayes 2024, Fat, protein, and temperature each contribute to reductions in capsaicin oral burn, Journal of Food Science", "url": "https://doi.org/10.1111/1750-3841.17221", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "pas-vomir",
+      "icon": "flag",
+      "title": { "fr": "Ne te force pas à vomir" },
+      "text": { "fr": "Ne te fais pas vomir : tu pourrais t'étouffer. Des nausées, un mal de ventre ou une diarrhée peuvent venir après beaucoup de piquant." },
+      "details": {
+        "text": { "fr": "NHS : en cas d'empoisonnement, ne pas essayer de faire vomir, car la personne pourrait s'étouffer et ne plus respirer ; ne rien donner à manger ni à boire. Poison Control, pour la capsaïcine : de petites gorgées de lait ou d'eau peuvent aider ; trop de piment avalé peut donner nausées, vomissements, mal de ventre et diarrhée. Les deux fiches se contredisent pour la boisson : la page suit Poison Control pour la brûlure dans la bouche, et NHS pour ne pas faire vomir. Une fiche canadienne de santé au travail (CNESST) dit de faire vomir après avoir avalé de la capsaïcine, à l'inverse de NHS : elle n'est pas reprise." },
+        "sources": [
+          { "label": "NHS, Poisoning", "url": "https://www.nhs.uk/conditions/poisoning/", "grade": "B" },
+          { "label": "Poison Control, Capsaicin: when the chili is too hot", "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "quand-demander-de-l-aide",
+      "icon": "heart",
+      "title": { "fr": "Quand demander de l'aide ?" },
+      "text": { "fr": "Une brûlure ordinaire baisse peu à peu. Ces signes, eux, demandent un adulte tout de suite." },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          { "fr": "Tu respires mal, ou ta poitrine fait mal : dis-le à un adulte, qui appelle les secours." },
+          { "fr": "Tes lèvres, ta langue ou ta gorge gonflent : même chose, tout de suite." },
+          { "fr": "Tu te sens très mal, ou la tête te tourne : dis-le à un adulte." },
+          { "fr": "La brûlure reste forte après plusieurs minutes, malgré le lait : dis-le à un adulte." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Poison Control : en cas de gêne respiratoire ou de gêne dans la poitrine, appeler les secours. NHS, anaphylaxie : gonflement de la gorge et de la langue, difficulté à respirer ou à avaler, malaise ou tête qui tourne demandent les secours tout de suite. La fiche cite la gorge et la langue, pas les lèvres : les lèvres sont ajoutées par prudence. « Plusieurs minutes, malgré le lait » et « très mal » sont aussi des prudences de la page : l'essai le plus long lu, Nolden et coll. 2019, ne dure que 2 minutes, avec une brûlure encore un peu au-dessus de « faible » à la fin. C'est un adulte qui appelle, pas l'enfant." },
+        "sources": [
+          { "label": "Poison Control, Capsaicin: when the chili is too hot", "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot", "grade": "B" },
+          { "label": "NHS, Anaphylaxis", "url": "https://www.nhs.uk/conditions/anaphylaxis/", "grade": "B" },
+          { "label": "Nolden et coll. 2019, Putting out the fire: efficacy of common beverages in reducing oral burn from capsaicin, Physiology and Behavior", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6620146/", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "pour-l-adulte",
+      "icon": "person",
+      "title": { "fr": "Pour l'adulte : appeler" },
+      "text": { "fr": "Pour l'adulte : si un enfant a avalé du piment très fort, appelez le centre antipoison de votre pays, sans le faire vomir. Devant un signe de l'écran précédent, appelez les secours." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Les numéros changent d'un pays à l'autre : cherchez le vôtre à l'avance." },
+          { "fr": "Notez ce qui a été avalé et combien." },
+          { "fr": "Les règles pour les enfants : « Piments forts et enfants »." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "NHS : appeler les secours si l'on pense qu'un enfant a avalé quelque chose de nocif, et ne pas faire vomir. Poison Control (États-Unis) : un outil en ligne et un numéro de téléphone donnent un avis, et les secours sont à appeler en cas de gêne respiratoire ou dans la poitrine. Aucun numéro n'est donné ici : il dépend du pays. « Notez ce qui a été avalé et combien » est une prudence de la page. Aucune source lue ne dit à partir de quelle quantité de piment il faut appeler." },
+        "sources": [
+          { "label": "NHS, Poisoning", "url": "https://www.nhs.uk/conditions/poisoning/", "grade": "B" },
+          { "label": "Poison Control, Capsaicin: when the chili is too hot", "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot", "grade": "B" }
+        ]
+      }
+    }
   ]
 }

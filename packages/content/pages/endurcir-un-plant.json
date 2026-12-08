@@ -1,68 +1,167 @@
 {
   "id": "endurcir-un-plant",
   "domain": "03-jeunes-plants",
-  "title": {
-    "fr": "Endurcir un plant"
-  },
+  "title": { "fr": "Endurcir un plant" },
   "level": 1,
   "scope": "universel",
   "status": "published",
-  "summary": {
-    "fr": "Tu sauras habituer progressivement un jeune plant au soleil, au vent et aux nuits plus fraîches."
-  },
-  "body": [
+  "summary": { "fr": "Tu sauras habituer un jeune plant au dehors en une à deux semaines, sans le brûler ni le casser." },
+  "brief": { "fr": "Page du chapitre Semer et lancer les plants : le calendrier global de l'endurcissement, qui renvoie vers « Acclimater au soleil » et « Acclimater au vent » pour le détail de chaque volet, et vers « Quand sortir les plants » et « Dernières gelées » pour les nuits et le gel. Sources relues le 2026-12-09 dans les copies de lecture du lot acclimatation (tmp/gp2, tmp/gp3) : UMN Starting seeds indoors (deux semaines avant de planter, quelques heures à l'ombre l'après-midi, à l'abri du vent, rentrer avant que la nuit ne refroidisse, un peu plus longtemps et plus de soleil chaque jour ; un plant endurci peut se faner au premier plein soleil et se redresse en général en un jour), UMN Growing peppers (au bout d'une à deux semaines, rentrer si la nuit passe sous 55 °F), UVM (deux semaines avant la dernière gelée moyenne, jour au-dessus de 50 °F, une à deux heures le premier jour, piments en place quand les nuits dépassent 50 °F), UNL (7 à 10 jours, 2 à 3 h à l'ombre, réduire peu à peu l'arrosage sans faner, 10 à 12 h dehors puis 24 h, ne pas fertiliser avant ni pendant), RHS (deux à trois semaines, nuits à 12 °C), UMD (plants non endurcis : taches ou brûlures dues au soleil ; coup de soleil : plages blanches ou beiges ; le gel blanchit aussi), Cornell (essais sur tomate et piment : plants non endurcis blanchis, repartis en environ une semaine, même date de premiers fruits mûrs ; plants élevés sous lampes sans soleil : quelques jours de soleil et de brise), UMass (plant trop endurci : reprise lente). L'ancienne page citait un seuil de nuit de 7 °C d'après la fiche UMD « Hardening off », refusée (403) et jamais lue : il est retiré. Aucune source lue ne donne de seuil de nuit pour un piment en pot. Image libre déjà au manifeste pour le premier jour." },
+  "body": [],
+  "related": [
+    "acclimater-au-soleil",
+    "acclimater-au-vent",
+    "quand-sortir-les-plants",
+    "dernieres-gelees",
+    "quand-planter",
+    "planifier-sa-saison",
+    "proteger-du-vent",
+    "combien-arroser",
+    "le-test-du-doigt",
+    "choc-apres-rempotage"
+  ],
+  "tags": ["jeune-plant", "endurcissement"],
+  "screens": [
     {
-      "kind": "text",
-      "text": {
-        "fr": "Un plant élevé dedans doit s'adapter avant de rester dehors. Commence dans un endroit abrité, puis augmente peu à peu le soleil direct et le temps passé dehors."
+      "id": "tout-est-nouveau",
+      "icon": "sun",
+      "title": { "fr": "Dehors, tout est nouveau" },
+      "text": { "fr": "Ton plant a grandi dedans, sans vrai soleil ni vent. L'endurcir, c'est l'habituer peu à peu au dehors avant de le planter." },
+      "details": {
+        "text": { "fr": "Université du Minnesota : des plants qui ne sont pas habitués peu à peu au dehors peuvent avoir les feuilles brûlées par le soleil ou le vent, se faner, et même mourir. Université du Nebraska : le dehors diffère de la serre par le froid, le vent, moins d'eau et un soleil fort, qui brûle facilement les feuilles non endurcies. L'endurcissement épaissit les parois des cellules et la cire des feuilles, qui perdent moins d'eau. Ces fiches parlent des plants de légumes en général, pas d'un piment en pot en particulier." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Starting seeds indoors (2026)", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
+          { "label": "University of Nebraska–Lincoln Extension (Lancaster), Hardening off transplants", "url": "https://lancaster.unl.edu/hardening-transplants", "grade": "B" }
+        ]
       }
     },
     {
-      "kind": "stepFlow",
-      "items": [
-        {
-          "fr": "Sors le plant quelques heures à l'ombre claire."
-        },
-        {
-          "fr": "Ajoute progressivement du soleil doux et du vent."
-        },
-        {
-          "fr": "Allonge les sorties pendant une à deux semaines."
-        },
-        {
-          "fr": "Rentre-le si la nuit descend sous 7 °C."
-        }
-      ]
+      "id": "combien-de-temps",
+      "icon": "calendar",
+      "figure": { "value": "1 à 2", "unit": "semaines", "label": { "fr": "pour s'habituer" } },
+      "title": { "fr": "Compte une à deux semaines" },
+      "text": { "fr": "Commence environ deux semaines avant de planter. Chaque jour, le plant reste dehors un peu plus longtemps." },
+      "details": {
+        "text": { "fr": "Les durées lues vont de 7 jours à 3 semaines. Nebraska : 7 à 10 jours. Minnesota et Vermont : deux semaines, le Vermont les comptant avant la date moyenne de dernière gelée, le Minnesota avant la plantation. RHS : deux à trois semaines. Ce sont des repères pour des plants de légumes, pas des durées mesurées sur un piment. Les dates de dernière gelée et de sortie sont dans « Dernières gelées » et « Quand sortir les plants »." },
+        "sources": [
+          { "label": "University of Nebraska–Lincoln Extension (Lancaster), Hardening off transplants", "url": "https://lancaster.unl.edu/hardening-transplants", "grade": "B" },
+          { "label": "University of Minnesota Extension, Starting seeds indoors (2026)", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
+          { "label": "University of Vermont Extension, Moving starter plants to the garden (2025)", "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden", "grade": "B" },
+          { "label": "RHS, Chilli pepper, grow your own", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" }
+        ]
+      }
     },
     {
-      "kind": "doDont",
-      "do": [
-        {
-          "fr": "Garde le terreau légèrement humide."
-        },
-        {
-          "fr": "Observe les feuilles après chaque changement."
-        }
-      ],
-      "dont": [
-        {
-          "fr": "Ne fertilise pas pendant l'endurcissement."
-        },
-        {
-          "fr": "Ne passe pas d'un intérieur protégé au plein soleil en une fois."
-        }
-      ]
+      "id": "premier-jour",
+      "icon": "sun",
+      "title": { "fr": "Le premier jour, à l'ombre" },
+      "text": { "fr": "Sors le plant quelques heures à l'ombre claire, à l'abri du vent. Rentre-le avant que la nuit ne refroidisse." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Le soleil, pas à pas : « Acclimater au soleil »." },
+          { "fr": "Le vent, pas à pas : « Acclimater au vent »." }
+        ]
+      },
+      "image": "guide/quand-sortir-les-plants/un-plant-qui-sort-au-soleil-doux.webp",
+      "details": {
+        "text": { "fr": "Minnesota : quelques heures à l'ombre pendant la chaleur de l'après-midi, à l'abri du vent, puis rentrer avant que les températures ne baissent le soir. Nebraska : 2 à 3 heures à l'ombre, par un jour doux ou nuageux, à l'abri du vent fort. Vermont : une à deux heures le premier jour, quand le jour dépasse 10 °C, dans un endroit protégé comme un porche. « Quelques heures » réunit ces fourchettes ; aucune fiche ne l'a testée sur un piment." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Starting seeds indoors (2026)", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
+          { "label": "University of Nebraska–Lincoln Extension (Lancaster), Hardening off transplants", "url": "https://lancaster.unl.edu/hardening-transplants", "grade": "B" },
+          { "label": "University of Vermont Extension, Moving starter plants to the garden (2025)", "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden", "grade": "B" }
+        ]
+      }
     },
     {
-      "kind": "callout",
-      "text": {
-        "fr": "Des feuilles blanchies ou desséchées signalent une transition trop rapide. Reviens à une exposition plus douce."
+      "id": "chaque-jour",
+      "icon": "clock",
+      "title": { "fr": "Un peu plus chaque jour" },
+      "text": { "fr": "Allonge la sortie chaque jour, avec un peu plus de soleil direct et de vent." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Premier jour : quelques heures à l'ombre claire." },
+          { "fr": "Chaque jour : plus longtemps, et un peu plus de soleil direct." },
+          { "fr": "Après une à deux semaines, si les nuits sont douces : il peut rester dehors." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Minnesota : à la fin des deux semaines, sauf gel annoncé, les plants peuvent rester dehors dans un endroit ensoleillé en attendant d'être plantés. Nebraska : plus d'heures dehors et de soleil chaque jour, 10 à 12 heures de dehors pendant plusieurs jours, puis 24 heures sur 24 pendant quelques jours. Un châssis, une mini-serre à couvercle, peut servir : on l'entrouvre un peu plus chaque jour. Aucune fiche lue ne donne d'heures précises par jour pour un piment." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Starting seeds indoors (2026)", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
+          { "label": "University of Nebraska–Lincoln Extension (Lancaster), Hardening off transplants", "url": "https://lancaster.unl.edu/hardening-transplants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "nuits-fraiches",
+      "icon": "snowflake",
+      "title": { "fr": "Rentre-le les nuits fraîches" },
+      "text": { "fr": "Rentre le plant le soir quand la nuit annoncée passe sous 10 °C, par prudence. Un pot plein est lourd : un adulte le porte." },
+      "details": {
+        "text": { "fr": "Le repère de 10 °C est celui du guide, commun à « Quand sortir les plants », « Température minimale » et « Passer de l'intérieur à l'extérieur » ; les sources lues s'en écartent un peu. Minnesota : rentrer les plants avant que les températures ne baissent le soir, et, pour le piment, les rentrer si la nuit passe sous 55 °F, soit environ 13 °C. Vermont : ne mettre les piments en place que lorsque les nuits dépassent 50 °F, soit 10 °C. RHS : dehors quand la nuit reste de façon fiable à 12 °C au moins. Les sources ne s'accordent pas tout à fait, et aucune ne parle d'un piment en pot : la page « Quand sortir les plants » garde 10 °C, et 12 °C pour être tranquille. Un seuil de 7 °C, donné par une ancienne version de cette page, n'a pu être relu dans aucune source : il est retiré." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
+          { "label": "University of Vermont Extension, Moving starter plants to the garden (2025)", "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden", "grade": "B" },
+          { "label": "RHS, Chilli pepper, grow your own", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "eau-et-engrais",
+      "icon": "droplet",
+      "title": { "fr": "De l'eau, pas d'engrais" },
+      "text": { "fr": "Dehors, le pot sèche plus vite. L'engrais attend la fin de l'endurcissement." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Touche le terreau chaque jour, et arrose-le s'il sèche." },
+          { "fr": "Regarde les feuilles après chaque changement." }
+        ],
+        "dont": [
+          { "fr": "Ne laisse pas le plant se faner." },
+          { "fr": "Ne mets pas d'engrais pendant ces jours." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Nebraska : éviter de fertiliser avant et pendant l'endurcissement, puis donner une solution faible une fois les plants en place ; dehors, la chaleur, le soleil et le vent font perdre l'eau plus vite, et la fiche conseille de réduire peu à peu l'arrosage sans laisser les plants se faner. Vermont : le vent et le soleil assèchent les pots plus vite que dedans. Cette page dit de garder le terreau légèrement humide, comme « Acclimater au soleil » : aucune fiche ne donne de quantité ni d'intervalle. Le geste du doigt est dans « Le test du doigt »." },
+        "sources": [
+          { "label": "University of Nebraska–Lincoln Extension (Lancaster), Hardening off transplants", "url": "https://lancaster.unl.edu/hardening-transplants", "grade": "B" },
+          { "label": "University of Vermont Extension, Moving starter plants to the garden (2025)", "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regarde-les-feuilles",
+      "icon": "eye",
+      "title": { "fr": "Regarde ses feuilles" },
+      "text": { "fr": "Des feuilles blanches ou beiges, comme du papier, disent souvent que le soleil a été trop fort. Remets alors le plant à l'ombre claire, par prudence." },
+      "block": {
+        "kind": "callout",
+        "text": { "fr": "Un plant déjà habitué peut se faner un peu au premier plein soleil. Il se redresse en général en un jour." }
+      },
+      "details": {
+        "text": { "fr": "Maryland : des plages blanches ou beiges, comme du papier, sont le signe d'un coup de soleil, souvent sur des plants élevés sous une lumière filtrée ou non endurcis ; le gel blanchit aussi les feuilles, qui repoussent si le plant est sain. Minnesota : un plant endurci peut se faner au premier plein soleil et se redresse en général en un jour. « Remets-le à l'ombre » est une prudence de la page, pas une consigne lue. Un blanc ne dit pas toujours sa cause : voir « Taches sur les feuilles »." },
+        "sources": [
+          { "label": "University of Maryland Extension, Sunscald on vegetable leaves (2024)", "url": "https://extension.umd.edu/resource/sunscald-vegetable-leaves", "grade": "B" },
+          { "label": "University of Maryland Extension, Seedling or transplant leaves yellowing, turning white, spotted or scorched (2023)", "url": "https://extension.umd.edu/resource/vegetable-seedlings-or-transplant-leaves-yellowing-turning-white-or-are-spotted-or-scorched", "grade": "B" },
+          { "label": "University of Minnesota Extension, Starting seeds indoors (2026)", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "pas-trop",
+      "icon": "scales",
+      "title": { "fr": "Pas besoin d'en faire trop" },
+      "text": { "fr": "On ne sait pas si deux semaines sont toujours nécessaires. Un plant trop endurci reprend aussi plus lentement." },
+      "details": {
+        "text": { "fr": "Cornell : dans des essais en plein champ sur tomate et piment, des plants non endurcis ont blanchi puis ont repris au bout d'environ une semaine, avec la même date de premiers fruits mûrs que les plants endurcis ; l'auteur juge deux semaines d'endurcissement peu utiles, et conseille seulement, pour des plants élevés sous lampes sans soleil direct, quelques jours de soleil et de brise. Massachusetts : un plant trop endurci reprend lentement et le rendement peut baisser. Les deux positions diffèrent : la page garde une à deux semaines, comme les autres fiches, et dit que les durées vont de quelques jours à trois semaines." },
+        "sources": [
+          { "label": "Cornell, Avoid transplant shock (2021)", "url": "https://cals.cornell.edu/school-integrative-plant-science/school-sections/horticulture-section/outreach-and-extension/pandemic-vegetable-gardening/pandemic-vegetable-gardening-2021-archive/avoid-transplant-shock", "grade": "B" },
+          { "label": "UMass Extension, New England Vegetable Management Guide, Pepper", "url": "https://nevegetable.org/crops/pepper", "grade": "B" }
+        ]
       }
     }
-  ],
-  "related": ["acclimater-au-soleil", "acclimater-au-vent", "proteger-du-vent", "choc-apres-rempotage"],
-  "tags": [
-    "jeune-plant",
-    "endurcissement"
   ]
 }

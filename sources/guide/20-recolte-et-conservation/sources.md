@@ -265,3 +265,27 @@ Pages `recolter-sans-abimer-la-plante`, `faire-des-flocons`, `faire-un-moulin-a-
 - Aucune source B lue sur le moulin de table à piment (matériau, mécanisme, poussière), sur le tamisage hors blog, ni sur le nettoyage de la poudre : prudences dites dans les détails des pages.
 - Sans source : la durée de conservation de la poudre et des flocons en moulin (seule la durée « meilleur goût » d'Illinois pour les flocons est donnée).
 - Aucun DOI cité : pas de contrôle de retrait nécessaire.
+
+## Lot conv-culture : page « Sécher des piments » (2026-12-09)
+
+Copies de lecture dans `tmp/cv/`, `tmp/cv2/` et `tmp/conv-culture-*`.
+
+- [NCHFP, Sun drying](https://nchfp.uga.edu/how/dry/drying-general/sun-drying/) — B · fetch (`tmp/conv-culture-nchfp-sun.txt`) : légumes non recommandés au séchage en plein air (peu de sucre et d'acide, risque de gâter) ; préférer le four ou le déshydrateur ; l'air de la nuit remouille ; humidité sous 60 % idéale et 85 °F minimum, pour des fruits.
+- CSU Preserve Smart (hot peppers), Penn State Let's Preserve Drying, Penn State Preserving those colorful garden peppers (chapelet 3 à 4 semaines, soleil), Penn State Terms, NCHFP Packaging, USU chiles (ristra), OSU HYG-5347 (« pliable » pour des lanières cuites à la vapeur), USDA FSIS Molds, Poison Control (fenêtres ouvertes), Firehouse (C) : déjà lus (voir plus haut), relus dans leurs copies de `tmp/cv/` et `tmp/an/`.
+- Tentées sans succès : la page NCHFP « Drying general information » (404 à l'ancienne adresse) ; la mention « déshydrateur = méthode la plus fiable » de l'ancienne entrée n'a pas été retrouvée dans la page relue : non reprise. Aucune source lue ne mesure les vapeurs d'un séchage de piments au four, ni ne donne le nombre de piments par chapelet : prudences dites dans la page.
+
+## Page « Que faire de ma récolte ? (vue d'ensemble) » (2026-12-09)
+
+Page réécrite en écrans comme carte d'orientation. Toutes les pages ci-dessous relues avec WebFetch le 2026-12-09.
+
+- Oregon State University Extension, « Preserving Peppers » (SP 50-454), https://extension.oregonstate.edu/catalog/sp-50-454-preserving-peppers — niveau **B**. Relu : conserves à l'autocuiseur, pickles au vinaigre en bain d'eau bouillante, congélation, séchage, gelée de jalapeño ; piments peu acides et botulisme si mal conservés ; proportion vinaigre et eau critique, recettes de pickles testées avec au moins autant de vinaigre que d'eau ; huiles volatiles et gants ; les piments perdent leur croquant congelés ; piments séchés au frais, au sec et au noir.
+- Utah State University Extension, « Preserve the Harvest: Chiles », https://extension.usu.edu/preserve-the-harvest/research/chiles — niveau **B**. Relu : frigo jusqu'à 2 à 3 semaines, congélation sans traitement à −18 °C et environ un an, séchage jusqu'à ce que les fruits soient cassants, chapelets suspendus par la queue. Le tableau des conserves de la page est mal extrait : ses temps et pressions ne sont pas repris.
+- National Center for Home Food Preservation, « Freezing hot peppers », https://nchfp.uga.edu/how/freeze/vegetable/freezing-hot-peppers/ — niveau **B**. Relu : laver, équeuter, emballer sans espace, fermer, congeler. Rien sur l'échaudage, la durée, la texture ni les gants.
+- National Center for Home Food Preservation, « Pickled hot peppers », https://nchfp.uga.edu/how/pickle/vegetable-pickles/pickled-hot-peppers/ — niveau **B**. Relu : recette adaptée du guide USDA (bulletin 539), 5 tasses de vinaigre à 5 % pour 1 tasse d'eau, bain d'eau bouillante, gants. Pas de consigne explicite sur les changements, pas de durée de garde. Les temps de bain n'ont pas été repris (tableau mal extrait).
+- Penn State Extension, « Preserving those colorful garden peppers », https://extension.psu.edu/preserving-those-colorful-garden-peppers — niveau **B**. Relu : congélation crue, séchage à 60 °C puis 54 °C, chapelets séchés en 3 à 4 semaines, recettes testées pour les pickles, gants en plastique.
+- Oregon State University Extension, « Herbs and vegetables in oil » (SP 50-701), https://extension.oregonstate.edu/catalog/pub/sp-50-701-herbs-vegetables-oil — niveau **B**. Relu : ail, piments et herbes peu acides, huile sans air, frigo 4 jours ou congélation, étiqueter la date, rangement hors frigo seulement pour les produits acidifiés du commerce ou une méthode testée.
+
+Tentés sans succès ou non utilisés :
+- Université du Minnesota, « Chili oil and oil-based products » : 403 avec WebFetch, non cité.
+- Aucune source lue ne réserve la marinade aux fruits sains et charnus (brouillon de la page) : retiré.
+- Aucune source lue ne donne de durée de garde d'un piment séché ni d'une sauce pimentée maison hors recette testée : la page n'en donne aucune.

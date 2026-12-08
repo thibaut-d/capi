@@ -185,3 +185,10 @@ Copies de lecture dans `tmp/an/`. Lues par fetch Node, sauf mention.
 - EPA, fiche de l'acide gibbérellique (archive.epa.gov 4110fact.pdf) : PDF image illisible. Colorado State Extension (chiles) : page d'index sans contenu utile. Oklahoma State Extension : 403. Aucune source B lue ne donne le danger chiffré du GA₃ : dit dans la page.
 - Aucune source B lue sur le mélange d'engrais, d'acides de culture et de savons : règle appliquée par prudence, dite.
 - Aucune source B lue ne compare un superhot à un piment moins fort pour la manipulation : dit dans la page.
+
+## Lot conv-culture : page « Que faire après avoir mangé trop fort ? » (2026-12-09)
+
+- [Nolden et coll. 2019, Physiology and Behavior](https://pmc.ncbi.nlm.nih.gov/articles/PMC6620146/) — A · texte complet (`tmp/cu/PMC6620146.txt`) : 72 adultes ; face à l'eau, seuls lait entier, lait écrémé et boisson sucrée aux fruits font mieux ; eau gazeuse froide et eau parmi les moins efficaces ; aucun aliment solide testé (pas de pain ni de riz). DOI 10.1016/j.physbeh.2019.05.018, contrôle Crossref du 2026-12-09 : aucune rétractation.
+- [Gaiser et Hayes 2024, Journal of Food Science](https://doi.org/10.1111/1750-3841.17221) — A · résumé lu (Crossref et Europe PMC) : crème glacée et lassi les meilleurs, tous meilleurs que l'eau à 37 °C. DOI 10.1111/1750-3841.17221, aucune rétractation au 2026-12-09.
+- Poison Control (capsaïcine, B), NHS Poisoning (B), NHS Anaphylaxis (B) : relues le 2026-12-09 (`tmp/conv-culture-poison.txt`, `-nhs-poisoning.txt`, `-nhs-anaphylaxis.txt`).
+- Tentées sans succès : ANSES « Hot pepper challenges » (page vide à la lecture automatique le 2026-12-09), Europe PMC sans résumé pour l'article sur les laits végétaux (10.1016/j.foodqual.2023.105041, non cité). Aucune source lue sur le pain ou le riz : dit dans la page.

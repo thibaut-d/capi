@@ -272,3 +272,11 @@ Pages de renvoi : aucune autre URL n'a été ouverte pour ce lot. Chaque fait et
 - « Bio » n'est défini par aucune source lue : la page le prend au sens d'engrais organique et de sol nourri de compost, et ne traite pas les règles d'un label.
 - Aucune étude lue ne compare terreau, coco, hydroponie et sol vivant pour un piment en pot : la page copie seulement ce que disent les pages relues de chaque substrat.
 - Les prudences sans source (adulte qui branche, qui dose, qui vérifie l'étagère ou le balcon, changer un seul geste à la fois) sont dites « par prudence » dans les détails.
+
+## Lot conv-culture : page « Quand semer ? » (2026-12-09)
+
+- UMD Growing peppers in a home garden (B, HTTP direct, `tmp/conv-culture-umd-peppers.txt`) : semer 8 à 10 semaines avant la date moyenne sans gel, 12 semaines pour certains types ou variétés ; sol sous 65 °F : plants qui restent assis ; jours jusqu'à la maturité depuis la plantation.
+- UMN Growing peppers (B, copie Chrome `tmp/gp/umnpeppers.txt`) : environ huit semaines avant de planter dehors ; nuits au-dessus de 50 °F ; piments qui fleurissent dedans, boutons à pincer.
+- UMass New England Vegetable Management Guide, Pepper (B, `tmp/gp3/umass-pepper.txt`) : semer 8 semaines avant la mise en place ; 3 à 4 mois sans gel.
+- UVM Moving starter plants to the garden (B), RHS Chilli (B), UConn IPM (B) : relues (`tmp/gp3/`).
+- Gerbeaud et Terre Vivante (fiches françaises, inspiration seule) : donnent des mois, non reprises. Aucune source lue ne donne de calendrier pour un piment qui ne sort jamais.

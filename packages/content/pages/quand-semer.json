@@ -5,23 +5,162 @@
   "level": 1,
   "scope": "piment",
   "status": "published",
-  "summary": { "fr": "Tu calculeras ton semis à rebours depuis la plantation, sans dépendre d’un mois fixe." },
-  "body": [
-    { "kind": "text", "text": { "fr": "Pars de la date où ton plant pourra rester dehors sans risque de gel. Compte environ huit semaines en arrière : c’est un repère, pas une date universelle." } },
-    { "kind": "stepFlow", "items": [
-      { "fr": "Repère la fin habituelle des gelées chez toi." },
-      { "fr": "Prévois la plantation quand le sol et les nuits se sont réchauffés." },
-      { "fr": "Compte environ huit semaines en arrière pour le semis." },
-      { "fr": "Ajuste selon la vitesse de la variété et ton installation intérieure." }
-    ] },
-    { "kind": "doDont", "do": [
-      { "fr": "Garde assez de lumière et de place pour les plants en attente." }
-    ], "dont": [
-      { "fr": "Ne copie pas un mois de semis prévu pour une autre région." },
-      { "fr": "Ne sème pas très tôt si tu ne peux pas garder les plants en bonnes conditions." }
-    ] },
-    { "kind": "callout", "text": { "fr": "Huit semaines est un point de départ. Le gel, la température du sol, la variété et ton setup décident de la vraie date." } }
+  "summary": { "fr": "Tu calculeras ton semis à rebours depuis la sortie du plant, sans dépendre d'un mois fixe." },
+  "brief": { "fr": "Page du chapitre Semer et lancer les plants : le compte à rebours du semis, en positions de saison, sans nom de mois ni date. Cohérente avec « Planifier sa saison » (8 à 10 semaines avant le jour de sortie), « Dernières gelées » et « Quand sortir les plants ». Sources relues le 2026-12-09 : UMD Growing peppers in a home garden (semer 8 à 10 semaines avant la date moyenne sans gel, 12 semaines pour certains types ou variétés ; sol sous 65 °F : plants qui restent assis ; jours jusqu'à la maturité depuis la plantation), relue en HTTP direct ; UMN Growing peppers (copie Chrome : environ huit semaines avant de planter dehors ; planter quand les nuits dépassent 50 °F ; les piments peuvent fleurir à l'intérieur, pincer les boutons jusqu'à la plantation ; sans lumière vive juste au-dessus, tiges allongées), UMass (semer 8 semaines avant la mise en place au champ ; culture de saison chaude de 3 à 4 mois sans gel), UVM (date moyenne de dernière gelée : deux villes d'un même État à onze jours d'écart ; piments quand les nuits dépassent 50 °F), RHS (un départ précoce donne une récolte plus précoce et plus longue). Le brouillon citait deux fiches françaises (Gerbeaud, Terre Vivante : fin de l'hiver, mi-février à mars sous abri chauffé), qui donnent des mois : non reprises. Aucune source lue ne donne de calendrier pour un piment qui ne sort jamais. Pas d'image : picto." },
+  "body": [],
+  "related": [
+    "planifier-sa-saison",
+    "dernieres-gelees",
+    "quand-sortir-les-plants",
+    "quand-planter",
+    "semer-une-graine-de-piment",
+    "germination-trop-lente",
+    "cultiver-un-superhot-ce-qui-change",
+    "eviter-les-plantules-qui-filent",
+    "premiere-lumiere",
+    "les-premieres-semaines",
+    "endurcir-un-plant",
+    "saison-courte"
   ],
-  "related": [],
-  "tags": ["semis", "calendrier", "gel"]
+  "tags": ["semis", "calendrier", "gel"],
+  "screens": [
+    {
+      "id": "a-rebours",
+      "icon": "calendar",
+      "title": { "fr": "Compte à rebours" },
+      "text": { "fr": "Pars du jour où ton plant sortira dehors, puis remonte le calendrier. Ce jour dépend de ta dernière gelée, pas d'un mois." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Trouve la date moyenne de dernière gelée de ton coin." },
+          { "fr": "Attends des nuits à 10 °C ou plus : c'est le jour de sortie." },
+          { "fr": "Remonte de 8 à 10 semaines : c'est le jour du semis." },
+          { "fr": "Ajuste pour ta variété et ton installation." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Maryland : semer à l'intérieur 8 à 10 semaines avant la date moyenne sans gel, et mettre les plants dehors quand le sol s'est bien réchauffé. Minnesota : semer environ huit semaines avant de planter dehors, et transplanter quand les nuits dépassent 50 °F, soit 10 °C. Massachusetts : semer 8 semaines avant la mise en place au champ. Les repères ne partent pas du même jour : le Maryland compte depuis la date sans gel, les deux autres depuis la sortie. Comme tu sors ton plant à cette date ou après, compter depuis la sortie est le repère le plus sûr. Le jour de sortie est détaillé dans « Quand sortir les plants »." },
+        "sources": [
+          { "label": "University of Maryland Extension, Growing peppers in a home garden (2024)", "url": "https://extension.umd.edu/resource/growing-peppers-home-garden", "grade": "B" },
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
+          { "label": "UMass Extension, New England Vegetable Management Guide, Pepper", "url": "https://nevegetable.org/crops/pepper", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "derniere-gelee",
+      "icon": "snowflake",
+      "title": { "fr": "Ta dernière gelée" },
+      "text": { "fr": "La date moyenne de dernière gelée change d'un endroit à l'autre. Cherche la tienne auprès d'un service de météo ou de conseil agricole." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Ce n'est pas une date sûre : un gel tardif reste possible." },
+          { "fr": "Le détail : « Dernières gelées »." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Vermont : la date moyenne de dernière gelée indique quand les chances de gel ont assez baissé, mais un gel tardif reste possible. Deux villes du même État y ont leur date à onze jours d'écart : la date ne se copie donc pas d'un coin à l'autre. La page ne donne aucune date ni aucun mois pour cette raison. Où la trouver, et comment lire les pourcentages : « Dernières gelées »." },
+        "sources": [
+          { "label": "University of Vermont Extension, Moving starter plants to the garden (2025)", "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "huit-a-dix",
+      "icon": "hourglass",
+      "figure": { "value": "8 à 10", "unit": "semaines", "label": { "fr": "avant la sortie du plant" } },
+      "title": { "fr": "Sème 8 à 10 semaines avant" },
+      "text": { "fr": "Un piment pousse lentement. Compte 8 à 10 semaines entre le semis et le jour où le plant sort." },
+      "details": {
+        "text": { "fr": "Maryland : 8 à 10 semaines avant la date moyenne sans gel. Minnesota : environ huit semaines, plus tôt que pour une tomate. Massachusetts : 8 semaines, le piment étant une culture lente. Ces fiches parlent du jardin : aucune ne chiffre le calendrier d'un piment en pot ou d'une culture qui reste dedans. « Planifier sa saison » donne les mêmes semaines avec les étapes suivantes." },
+        "sources": [
+          { "label": "University of Maryland Extension, Growing peppers in a home garden (2024)", "url": "https://extension.umd.edu/resource/growing-peppers-home-garden", "grade": "B" },
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
+          { "label": "UMass Extension, New England Vegetable Management Guide, Pepper", "url": "https://nevegetable.org/crops/pepper", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "variete-lente",
+      "icon": "early",
+      "title": { "fr": "Les variétés lentes, plus tôt" },
+      "text": { "fr": "Certaines variétés demandent jusqu'à 12 semaines. Les habaneros et les superhots lèvent aussi plus lentement." },
+      "details": {
+        "text": { "fr": "Maryland : certains types et variétés demandent 12 semaines ; les habaneros mûrissent en 90 à 120 jours après la plantation, contre 70 à 85 jours pour la plupart des types doux et forts. La fiche ne dit pas quelles variétés demandent 12 semaines. La levée des chinense, l'espèce des habaneros et des superhots, qui peut durer jusqu'à cinq semaines, est dans « Germination trop lente » ; « Cultiver un superhot : ce qui change » reprend le calendrier." },
+        "sources": [
+          { "label": "University of Maryland Extension, Growing peppers in a home garden (2024)", "url": "https://extension.umd.edu/resource/growing-peppers-home-garden", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "sans-mois",
+      "icon": "flag",
+      "title": { "fr": "Pas de mois à copier" },
+      "text": { "fr": "Le même nombre de semaines donne une autre date selon ton coin. Ne copie pas le mois de semis d'une autre région." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Pars de ta dernière gelée, et compte en semaines." }
+        ],
+        "dont": [
+          { "fr": "Ne reprends pas la date d'un voisin lointain ou d'un autre pays." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Vermont : la chance de gel passe de 50 % à 10 % en quelques semaines, à des dates qui changent d'une ville à l'autre. Les fiches de jardinage lues donnent des mois pour leur région : ils ne valent pas ailleurs, c'est pourquoi la page compte en semaines. Seule la durée du compte à rebours se copie, pas la date." },
+        "sources": [
+          { "label": "University of Vermont Extension, Moving starter plants to the garden (2025)", "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "trop-tot",
+      "icon": "plant",
+      "title": { "fr": "Semer trop tôt" },
+      "text": { "fr": "Un semis très tôt donne de grands plants à garder longtemps dedans. Sans assez de lumière et de place, ils filent." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Garde assez de lumière et de place pour les plants qui attendent." }
+        ],
+        "dont": [
+          { "fr": "Ne sème pas très tôt si tu ne peux pas bien les garder." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Minnesota : un piment peut fleurir à l'intérieur ; les boutons se pincent jusqu'à juste avant la plantation. Sans lumière vive directement au-dessus, les tiges s'allongent et se penchent. Connecticut : des plants gardés plus longtemps que prévu peuvent s'étirer. RHS : un départ précoce donne une récolte plus précoce et plus longue, à condition de garder les plants dans de bonnes conditions. Aucune fiche lue ne dit de combien de semaines on peut avancer le semis sans danger : cela dépend de ta lumière et de ta place. Voir « Éviter les plantules qui filent »." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
+          { "label": "UConn IPM, Managing plant height of vegetable transplants", "url": "https://ipm.cahnr.uconn.edu/managing-plant-height-of-vegetable-transplants/", "grade": "B" },
+          { "label": "RHS, Chilli pepper, grow your own", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "trop-tard",
+      "icon": "clock",
+      "title": { "fr": "Semer trop tard" },
+      "text": { "fr": "Un plant qui sort tard a moins de temps pour faire ses fruits. Pour un habanero, il faut compter bien plus de temps encore." },
+      "details": {
+        "text": { "fr": "Massachusetts : le piment est une culture de saison chaude, qui demande 3 à 4 mois sans gel. Maryland : à maturité, 70 à 85 jours après la plantation pour la plupart des types, 90 à 120 jours pour les habaneros. « Moins de temps pour les fruits » en découle par déduction : aucune fiche lue ne chiffre la perte d'un semis tardif. La fiche du Maryland ne dit pas si « maturité » veut dire vert ou coloré : lis ces chiffres comme un ordre de grandeur, jamais comme une date. Le détail de la saison est dans « Planifier sa saison »." },
+        "sources": [
+          { "label": "UMass Extension, New England Vegetable Management Guide, Pepper", "url": "https://nevegetable.org/crops/pepper", "grade": "B" },
+          { "label": "University of Maryland Extension, Growing peppers in a home garden (2024)", "url": "https://extension.umd.edu/resource/growing-peppers-home-garden", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "reste-dedans",
+      "icon": "window",
+      "title": { "fr": "Un piment qui reste dedans" },
+      "text": { "fr": "Si ton piment ne sort jamais, la gelée ne compte pas. On ne connaît pas de calendrier pour ce cas." },
+      "details": {
+        "text": { "fr": "Les fiches lues partent toutes de la date de dernière gelée du jardin. RHS : de petites variétés peuvent se cultiver à une fenêtre ensoleillée, sans calendrier précis. Aucune source lue ne fixe de semaines de semis pour un piment qui reste dedans toute l'année : les huit à dix semaines restent un repère pour un plant, pas une règle pour cette culture. Pour la fenêtre et la lumière : « Pas assez de lumière »." },
+        "sources": [
+          { "label": "RHS, Chilli pepper, grow your own", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" }
+        ]
+      }
+    }
+  ]
 }

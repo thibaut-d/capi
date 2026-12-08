@@ -5,21 +5,130 @@
   "level": 1,
   "scope": "universel",
   "status": "published",
-  "summary": { "fr": "Tu reconnaîtras une plantule qui s’étire et corrigeras d’abord son manque de lumière." },
-  "body": [
-    { "kind": "keyPoints", "items": [
-      { "fr": "SIGNE · Tige longue, fine et penchée" },
-      { "fr": "CAUSE PRIORITAIRE · Lumière insuffisante" },
-      { "fr": "CORRECTION · Plus de lumière utile, sans brûler les feuilles" }
-    ] },
-    { "kind": "text", "text": { "fr": "Une jeune pousse s’allonge vers une lumière trop faible. La chaleur peut accélérer sa croissance et aggraver le décalage entre lumière reçue et vitesse de pousse." } },
-    { "kind": "stepFlow", "items": [
-      { "fr": "Augmente la lumière reçue ou rapproche progressivement la lampe." },
-      { "fr": "Tourne les pots si la lumière vient d’un seul côté." },
-      { "fr": "Observe la nouvelle croissance : elle doit devenir plus courte et robuste." }
-    ] },
-    { "kind": "callout", "text": { "fr": "Il n’existe pas de distance de lampe universelle. La puissance, l’optique et la chaleur changent la bonne distance." } }
+  "summary": { "fr": "Tu reconnaîtras une plantule qui s'étire et corrigeras d'abord son manque de lumière." },
+  "brief": { "fr": "Page du chapitre Semer et lancer les plants : signe, cause principale (la lumière), correction, sans distance de lampe universelle. Sources relues le 2026-12-09 dans les copies du lot (tmp/gp, tmp/gp2, tmp/gp3) : UMN Starting seeds indoors (le manque de lumière est la cause majeure de tiges longues et maigres ; lampes à pas plus de 10 cm au-dessus des plants, 5 cm idéal, fiche parlant de tubes fluorescents et de LED ; 12 à 16 h de lumière par jour, pas en continu ; minuterie ; lampes suspendues à des chaînes pour les remonter), UMN Growing peppers (sans assez de lumière vive juste au-dessus, les tiges s'allongent et se penchent), UConn IPM (plants étirés : peu de lumière, trop d'eau, trop d'engrais, ou plants gardés plus longtemps que prévu ; maximiser la lumière réduit l'étirement ; un jour plus chaud que la nuit favorise l'étirement : fiche pour pépiniéristes, légumes en général). Le brouillon citait Garden Betty (blog, inspiration seule) : chaleur au-dessus de 24-27 °C, nuit plus fraîche, lampe à 15-30 cm ; non reprise, car la nuit plus fraîche va à l'inverse du jour plus chaud que la nuit de UConn. Aucune source lue ne classe les causes par fréquence pour le piment, ni ne donne une distance de lampe LED. Pas d'image libre : picto." },
+  "body": [],
+  "related": [
+    "pas-assez-de-lumiere",
+    "distance-entre-lampe-et-plante",
+    "duree-d-eclairage",
+    "premiere-lumiere",
+    "les-premieres-semaines",
+    "un-ventilateur-pour-renforcer-les-tiges",
+    "croissance-bloquee-d-un-jeune-plant",
+    "arroser-une-plantule",
+    "nourrir-une-plantule",
+    "securite-electrique-et-eau",
+    "rouge-lointain-et-etirement"
   ],
-  "related": ["un-ventilateur-pour-renforcer-les-tiges", "croissance-bloquee-d-un-jeune-plant"],
-  "tags": ["semis", "plantule", "lumiere"]
+  "tags": ["semis", "plantule", "lumiere"],
+  "screens": [
+    {
+      "id": "les-signes",
+      "icon": "eye",
+      "title": { "fr": "Une tige longue et penchée" },
+      "text": { "fr": "Une plantule, c'est un tout jeune plant. Quand elle file, sa tige devient longue, fine et penchée." },
+      "details": {
+        "text": { "fr": "Minnesota : sans assez de lumière vive juste au-dessus, les tiges des petits plants s'allongent et se penchent ; la fiche sur les semis parle de tiges allongées et maigres. Connecticut : un plant étiré se dit « leggy » chez les pépiniéristes. Les écarts plus grands entre les feuilles sont dans « Pas assez de lumière ». Une tige qui s'amincit et noircit au ras du terreau est un autre problème : voir « Fonte des semis »." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
+          { "label": "University of Minnesota Extension, Starting seeds indoors (2026)", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
+          { "label": "UConn IPM, Managing plant height of vegetable transplants", "url": "https://ipm.cahnr.uconn.edu/managing-plant-height-of-vegetable-transplants/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "la-lumiere",
+      "icon": "sun",
+      "title": { "fr": "Le plus souvent, la lumière" },
+      "text": { "fr": "Sans assez de lumière vive juste au-dessus, la tige s'allonge pour aller la chercher. C'est la première cause à corriger." },
+      "details": {
+        "text": { "fr": "Minnesota : le manque de lumière est « la cause majeure » de tiges allongées et maigres chez les semis ; pour le piment, sans lumière vive directement au-dessus, les tiges s'allongent et se penchent. Connecticut : les plants étirés viennent d'un manque de lumière, d'un excès d'eau ou d'engrais, ou d'un plant gardé plus longtemps que prévu ; augmenter la lumière réduit l'étirement. Ces fiches parlent de semis et de plants de légumes en général : aucune ne classe les causes par fréquence pour le piment." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Starting seeds indoors (2026)", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
+          { "label": "UConn IPM, Managing plant height of vegetable transplants", "url": "https://ipm.cahnr.uconn.edu/managing-plant-height-of-vegetable-transplants/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "rapproche",
+      "icon": "ruler",
+      "title": { "fr": "Rapproche la lampe" },
+      "text": { "fr": "Rapproche la lampe des pousses, un peu à la fois. Un adulte la débranche avant de la bouger." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Un adulte débranche la lampe, loin de l'eau." },
+          { "fr": "Il la rapproche un peu des pousses." },
+          { "fr": "Regarde les feuilles chaque jour : des taches brûlées veulent dire trop près." },
+          { "fr": "Regarde la nouvelle pousse, pas les vieilles tiges." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Minnesota : les lampes se suspendent à des chaînes pour les remonter à mesure que les plants grandissent, et ne se tiennent pas à plus de 4 pouces, soit 10 cm, au-dessus des plants, 2 pouces, soit 5 cm, étant idéal ; la fiche parle de tubes fluorescents ou de LED sans distinguer les puissances. « Un peu à la fois », « loin de l'eau » et « la nouvelle pousse » sont des prudences de la page, pas des consignes lues. Le branchement est celui de « Sécurité électrique et eau »." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Starting seeds indoors (2026)", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "pas-de-distance",
+      "icon": "magnifier",
+      "title": { "fr": "Pas de distance unique" },
+      "text": { "fr": "Le bon écart dépend de ta lampe, de sa puissance et de sa chaleur. Lis sa notice, puis regarde tes plants chaque jour." },
+      "details": {
+        "text": { "fr": "La fiche du Minnesota donne 5 à 10 cm, dans un texte qui parle surtout de tubes fluorescents. Aucune fiche lue ne donne de distance pour une LED de culture, dont la puissance varie beaucoup d'un modèle à l'autre : c'est pourquoi la page n'en donne pas. Les repères du guide, et leurs limites, sont dans « Distance entre lampe et plante »." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Starting seeds indoors (2026)", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-heures",
+      "icon": "clock",
+      "figure": { "value": "12 à 16", "unit": "heures", "label": { "fr": "de lampe par jour" } },
+      "title": { "fr": "Douze à seize heures par jour" },
+      "text": { "fr": "Allume la lampe 12 à 16 heures par jour, puis éteins-la pour la nuit. Un adulte branche une minuterie, qui le fait seule." },
+      "details": {
+        "text": { "fr": "Minnesota : les plants ont besoin de 12 à 16 heures de lumière par jour ; ne pas laisser les lampes allumées en continu, car beaucoup de plantes ont besoin d'une période d'obscurité chaque nuit ; une minuterie simple allume et éteint les lampes. Le détail des heures est dans « Durée d'éclairage »." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Starting seeds indoors (2026)", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "la-chaleur",
+      "icon": "thermometer",
+      "title": { "fr": "Et la chaleur ?" },
+      "text": { "fr": "Un jour bien plus chaud que la nuit peut aussi allonger les tiges. On ne sait pas régler la chaleur pour un piment : corrige d'abord la lumière." },
+      "details": {
+        "text": { "fr": "Connecticut : l'écart entre la température du jour et celle de la nuit agit sur la hauteur ; quand le jour est plus chaud que la nuit, l'étirement augmente, et il est le plus fort pendant la période de croissance rapide de la tige. Les pépiniéristes y répondent par une baisse de température le matin, ou une nuit plus chaude que le jour. La fiche parle de tomate, d'aubergine et d'autres légumes, pas du piment, et ne donne aucun réglage pour la maison. Un autre conseil de jardinage, une nuit plus fraîche, va dans l'autre sens : aucun des deux n'est vérifié sur un piment, la page n'en donne donc aucun." },
+        "sources": [
+          { "label": "UConn IPM, Managing plant height of vegetable transplants", "url": "https://ipm.cahnr.uconn.edu/managing-plant-height-of-vegetable-transplants/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "autres-causes",
+      "icon": "search",
+      "title": { "fr": "Pas toujours la lumière" },
+      "text": { "fr": "Trop d'eau, trop d'engrais, ou un plant gardé plus longtemps que prévu peuvent aussi l'allonger. Un ventilateur ne remplace pas la lumière." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "L'eau : « Arroser une plantule »." },
+          { "fr": "L'engrais : « Nourrir une plantule »." },
+          { "fr": "Des tiges plus solides : « Un ventilateur pour renforcer les tiges »." },
+          { "fr": "Semer plus tard : « Quand semer ? »." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Connecticut : parmi les causes d'étirement chez les légumes de pépinière, un excès d'eau ou d'engrais et des plants gardés plus longtemps que prévu par un temps inhabituel. La fiche ne parle pas du piment en pot. Le ventilateur, ce que l'on sait et ignore, est dans « Un ventilateur pour renforcer les tiges »." },
+        "sources": [
+          { "label": "UConn IPM, Managing plant height of vegetable transplants", "url": "https://ipm.cahnr.uconn.edu/managing-plant-height-of-vegetable-transplants/", "grade": "B" }
+        ]
+      }
+    }
+  ]
 }

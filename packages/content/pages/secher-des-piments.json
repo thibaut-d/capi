@@ -1,70 +1,196 @@
 {
   "id": "secher-des-piments",
   "domain": "20-recolte-et-conservation",
-  "title": {
-    "fr": "Sécher des piments"
-  },
+  "title": { "fr": "Sécher des piments" },
   "level": 1,
   "scope": "piment",
   "status": "published",
-  "summary": {
-    "fr": "Tu choisiras entre déshydrateur, soleil et chapelet en évitant de stocker un fruit encore humide."
-  },
-  "body": [
-    {
-      "kind": "infoRow",
-      "items": [
-        {
-          "fr": "Déshydrateur : méthode la plus régulière"
-        },
-        {
-          "fr": "Soleil : seulement par temps chaud, sec et protégé"
-        },
-        {
-          "fr": "Chapelet : pour des fruits fins dans un air sec"
-        },
-        {
-          "fr": "Four : possible avec température basse et surveillance"
-        }
-      ]
-    },
-    {
-      "kind": "stepFlow",
-      "items": [
-        {
-          "fr": "Écarte les fruits abîmés."
-        },
-        {
-          "fr": "Lave puis sèche la surface."
-        },
-        {
-          "fr": "Ouvre les fruits épais pour accélérer le séchage."
-        },
-        {
-          "fr": "Sèche jusqu'à ce qu'ils deviennent durs ou cassants. Voir « Reconnaître un piment parfaitement sec »."
-        },
-        {
-          "fr": "Stocke au sec dans un contenant propre."
-        }
-      ]
-    },
-    {
-      "kind": "callout",
-      "text": {
-        "fr": "Un piment encore souple peut conserver assez d'eau pour moisir. Prolonge le séchage au moindre doute."
-      }
-    }
-  ],
+  "summary": { "fr": "Tu choisiras entre déshydrateur, four, chapelet et soleil, en évitant de ranger un piment encore humide." },
+  "brief": { "fr": "Page du chapitre Récolter et cuisiner : le choix de la méthode de séchage. Les gestes détaillés sont dans « Déshydrateur », « Reconnaître un piment parfaitement sec », « Stocker les piments séchés », « Faire de la poudre » et « Fumer des piments (chipotle) » : cette page y renvoie sans les répéter. Sources relues le 2026-12-09 dans les copies de tmp/cv, tmp/cv2 et tmp/conv-culture-* : CSU Preserve Smart, piments forts (gants, 140 °F, 8 à 12 h au déshydrateur, jusqu'à deux fois plus long au four, retourner, brûlent vite en fin de séchage, tough to brittle, conditionnement 4 à 10 jours), Penn State Let's Preserve Drying (four à 140-150 °F, porte entrouverte de 2 à 3 pouces, four à convection, séchage au soleil impraticable en climat humide), Penn State Preserving those colorful garden peppers (chapelet de petits piments fendus, 3 à 4 semaines, l'humidité les fait pourrir ; soleil : air sec et plus de 85 °F), NCHFP Sun drying (légumes non recommandés au séchage en plein air, de préférence au four ou au déshydrateur ; l'air de la nuit remouille ; humidité sous 60 % idéale), NCHFP Packaging and storing dried foods (refroidir complètement, sinon l'aliment transpire), Penn State Terms when drying foods (sécher pour que bactéries, levures et moisissures ne se développent pas), USDA FSIS Molds on food (ne pas sentir un aliment moisi, jeter ce qui est couvert de moisissure), USU Preserve the harvest, chiles (ristra : queues sur une ficelle, endroit sec et aéré), OHIO State HYG-5347 (tableau : piments, pliable : désaccord avec « cassant », dit dans les détails), Poison Control (fenêtres ouvertes en préparant ou cuisant des piments forts, gants, la capsaïcine inhalée peut déclencher de l'asthme). Firehouse (grade C, revue de métier) : anecdote d'un bâtiment rempli de vapeurs de piments chauffés, jamais seule pour un geste. Aucune source lue ne mesure les vapeurs d'un séchage de piments au four, ni ne donne le nombre de piments par chapelet : prudences dites dans les détails. La mention « le déshydrateur est la méthode la plus fiable » de l'ancien sources.md n'a pas été retrouvée dans la page NCHFP relue : elle n'est pas reprise. Pas d'image libre : picto." },
+  "body": [],
   "related": [
     "deshydrateur",
-    "fumer-des-piments-chipotle",
     "reconnaitre-un-piment-parfaitement-sec",
     "stocker-les-piments-seches",
     "faire-de-la-poudre",
-    "quel-piment-pour-quel-usage"
+    "faire-des-flocons",
+    "fumer-des-piments-chipotle",
+    "quel-piment-pour-quel-usage",
+    "que-faire-de-ma-recolte-vue-d-ensemble",
+    "utiliser-des-gants",
+    "manipuler-un-piment-tres-fort",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
   ],
-  "tags": [
-    "sechage",
-    "conservation"
+  "tags": ["sechage", "conservation"],
+  "screens": [
+    {
+      "id": "retirer-l-eau",
+      "icon": "drop",
+      "title": { "fr": "Sécher, c'est retirer l'eau" },
+      "text": { "fr": "Un piment bien sec n'a presque plus d'eau, donc la moisissure ne peut pas s'y installer. Il doit rester sec une fois rangé." },
+      "details": {
+        "text": { "fr": "Penn State : on sèche un aliment pour retirer l'eau dont les bactéries, les levures et les moisissures ont besoin pour se développer. USDA : la chaleur et l'humidité favorisent les moisissures, dont certaines provoquent des allergies ou des problèmes respiratoires, et quelques-unes produisent des poisons. NCHFP : un aliment encore chaud transpire, et cette eau peut suffire à faire moisir un aliment séché. Les gestes pour reconnaître un piment sec sont dans « Reconnaître un piment parfaitement sec »." },
+        "sources": [
+          { "label": "Penn State Extension, Terms when drying foods", "url": "https://extension.psu.edu/terms-when-drying-foods", "grade": "B" },
+          { "label": "USDA FSIS, Molds on food: are they dangerous?", "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/molds-food-are-they-dangerous", "grade": "B" },
+          { "label": "NCHFP, Packaging and storing dried foods", "url": "https://nchfp.uga.edu/how/dry/drying-general/packaging-and-storing-dried-foods", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "quatre-facons",
+      "icon": "usage",
+      "title": { "fr": "Quatre façons de sécher" },
+      "text": { "fr": "Dedans, le déshydrateur et le four se règlent bien. Dehors, le chapelet et le soleil dépendent de l'air et du temps." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Déshydrateur : chaleur réglée, le plus simple." },
+          { "fr": "Four : possible, si le four descend assez bas." },
+          { "fr": "Chapelet : pour de petits piments, dans un air sec." },
+          { "fr": "Soleil : déconseillé pour un légume comme le piment." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "NCHFP : il vaut mieux sécher les légumes à l'intérieur, dans les conditions réglées d'un four ou d'un déshydrateur. Penn State : le déshydrateur donne un produit de bonne qualité, le four marche si on peut le régler à 140-150 °F, soit 60 à 65 °C. Colorado : four ou déshydrateur pour des piments forts. Un chapelet : petits piments dans une pièce où l'air circule, si l'air est sec. Ces fiches parlent des légumes en général, sauf celles qui citent le piment. Aucune ne classe les méthodes entre elles pour un piment." },
+        "sources": [
+          { "label": "NCHFP, Sun drying", "url": "https://nchfp.uga.edu/how/dry/drying-general/sun-drying/", "grade": "B" },
+          { "label": "Penn State Extension, Let's Preserve: drying fruits and vegetables", "url": "https://extension.psu.edu/lets-preserve-drying-fruits-and-vegetables", "grade": "B" },
+          { "label": "Colorado State University Extension, Preserve Smart, Drying peppers (hot)", "url": "https://apps.chhs.colostate.edu/preservesmart/produce/drying/peppers-hot", "grade": "B" },
+          { "label": "Penn State Extension, Preserving those colorful garden peppers", "url": "https://extension.psu.edu/preserving-those-colorful-garden-peppers", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "adulte-et-gants",
+      "icon": "glove",
+      "title": { "fr": "Un adulte prépare, avec des gants" },
+      "text": { "fr": "Un adulte lave et coupe les piments, avec des gants, même pour un piment doux. Ne frotte pas ton œil." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Écarte les piments abîmés ou moisis." },
+          { "fr": "Lave-les, puis égoutte-les bien." },
+          { "fr": "Retire la queue, le cœur, les cloisons et les graines." },
+          { "fr": "Coupe en lanières ou en anneaux de 6 à 10 mm." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Colorado : ne pas sécher de légumes qui montrent des signes de pourriture, de moisissure ou de meurtrissure, qui peuvent gagner tous les morceaux ; laver, bien égoutter, puis, avec des gants, retirer la queue, le cœur, les cloisons et les graines, et couper en lanières ou en anneaux de 1/4 à 3/8 de pouce, soit 6 à 9,5 mm. Poison Control : gants en caoutchouc, latex ou nitrile pour travailler des piments forts, sans toucher le visage ni les yeux après. Œil : rince tout de suite à l'eau, et appelle un adulte en même temps, voir « Que faire en cas de contact avec les yeux ? ». Le détail des gestes est dans « Déshydrateur »." },
+        "sources": [
+          { "label": "Colorado State University Extension, Preserve Smart, Drying peppers (hot)", "url": "https://apps.chhs.colostate.edu/preservesmart/produce/drying/peppers-hot", "grade": "B" },
+          { "label": "Poison Control, Capsaicin: when the chili is too hot", "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "deshydrateur-et-four",
+      "icon": "thermometer",
+      "figure": { "value": "60", "unit": "°C", "label": { "fr": "8 à 12 heures" } },
+      "title": { "fr": "Déshydrateur ou four : 60 °C" },
+      "text": { "fr": "Règle le déshydrateur à 60 °C et compte 8 à 12 heures. Un four qui descend à 60 °C marche aussi, en jusqu'à deux fois plus de temps." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Les gestes pas à pas : « Déshydrateur »." },
+          { "fr": "Four : un adulte laisse la porte entrouverte de 5 à 7 cm." },
+          { "fr": "Surveille la fin : les piments brûlent vite." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Colorado : 140 °F, soit 60 °C, au four ou au déshydrateur, 8 à 12 heures au déshydrateur et jusqu'à deux fois plus longtemps dans un four ordinaire ; les légumes brûlent facilement vers la fin. Penn State : le four marche s'il se règle à 140-150 °F, soit 60 à 65 °C, porte entrouverte de 2 à 3 pouces, soit 5 à 7,5 cm, pour laisser sortir l'humidité ; un four à convection, qui a un ventilateur, convient bien. Pour des piments en lanières, Penn State démarre à 140 °F pendant 2 heures puis baisse à 130 °F, soit 54 °C : les fiches diffèrent un peu, la page garde la valeur de Colorado. Penn State : une chaleur trop forte durcit l'extérieur et garde l'eau au centre. Beaucoup de fours n'atteignent pas ces températures : aucune fiche lue ne donne de réglage pour eux. Les piments séchés doivent être durs ou cassants." },
+        "sources": [
+          { "label": "Colorado State University Extension, Preserve Smart, Drying peppers (hot)", "url": "https://apps.chhs.colostate.edu/preservesmart/produce/drying/peppers-hot", "grade": "B" },
+          { "label": "Penn State Extension, Let's Preserve: drying fruits and vegetables", "url": "https://extension.psu.edu/lets-preserve-drying-fruits-and-vegetables", "grade": "B" },
+          { "label": "Penn State Extension, Preserving those colorful garden peppers", "url": "https://extension.psu.edu/preserving-those-colorful-garden-peppers", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "fenetre-ouverte",
+      "icon": "window",
+      "title": { "fr": "Fenêtre ouverte, adulte présent" },
+      "text": { "fr": "Par prudence, ouvre une fenêtre pendant le séchage d'un piment fort. L'air qui pique peut gêner la respiration, surtout en cas d'asthme." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Ouvre une fenêtre pendant le séchage d'un piment fort." },
+          { "fr": "Un adulte ouvre la porte du four sans se pencher dessus." },
+          { "fr": "Garde les personnes asthmatiques loin de la pièce." }
+        ],
+        "dont": [
+          { "fr": "Ne respire pas de près des piments qui chauffent." },
+          { "fr": "Ne laisse pas le four allumé sans adulte dans la maison." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Poison Control : ouvrir les fenêtres ou aérer en préparant ou en cuisant des piments forts, car la capsaïcine inhalée peut déclencher une crise d'asthme ou une gêne respiratoire chez les personnes sensibles. Cette fiche parle de préparer et de cuire, pas de sécher : aucune source lue ne mesure l'air d'un séchage à 60 °C, la fenêtre est une prudence de la page. Un article de revue de métier, grade C, raconte un immeuble rempli de vapeurs de piments chauffés sur un feu, qu'il a fallu aérer une heure : une anecdote, jamais seule pour un geste. « Sans adulte dans la maison » et « sans se pencher » sont aussi des prudences de la page." },
+        "sources": [
+          { "label": "Poison Control, Capsaicin: when the chili is too hot", "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot", "grade": "B" },
+          { "label": "Firehouse, HazMat 101: lessons in cooking", "url": "https://www.firehouse.com/rescue/article/10497088/hazmat-101-lessons-in-cooking", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "chapelet",
+      "icon": "pepper",
+      "figure": { "value": "3 à 4", "unit": "semaines", "label": { "fr": "pour un chapelet" } },
+      "title": { "fr": "Le chapelet, pour les petits" },
+      "text": { "fr": "Un chapelet est une guirlande de piments enfilés sur un fil. Il convient aux petits piments, dans une pièce où l'air circule et reste sec." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Un adulte, avec des gants, fend chaque petit piment au couteau." },
+          { "fr": "Il enfile un gros fil dans les queues, avec une grande aiguille." },
+          { "fr": "Suspends le chapelet dans une pièce où l'air circule librement." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Penn State : pour sécher à l'air de petits piments forts, les fendre au couteau, passer un gros fil dans les queues avec une grande aiguille, et suspendre le chapelet dans une pièce où l'air circule librement ; compter 3 à 4 semaines, et l'humidité forte peut faire pourrir les piments avant qu'ils ne sèchent. Utah : une ristra, des queues nouées sur une ficelle, se suspend dans un endroit sec et bien aéré. Aucune fiche lue ne donne le nombre de piments par fil ni leur écart. Si l'air est humide, ou si les piments restent mous après la durée prévue, passe au déshydrateur ou au four." },
+        "sources": [
+          { "label": "Penn State Extension, Preserving those colorful garden peppers", "url": "https://extension.psu.edu/preserving-those-colorful-garden-peppers", "grade": "B" },
+          { "label": "Utah State University Extension, How to preserve chiles", "url": "https://extension.usu.edu/preserve-the-harvest/research/chiles", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-soleil",
+      "icon": "sun",
+      "title": { "fr": "Le soleil se contrôle mal" },
+      "text": { "fr": "Le soleil dépend du temps qu'il fait, et l'air humide de la nuit peut remouiller les piments. Pour un légume comme le piment, sèche plutôt dedans." },
+      "details": {
+        "text": { "fr": "NCHFP : les légumes, peu sucrés et peu acides, ne sont pas recommandés pour un séchage en plein air, car le risque de gâter l'aliment augmente ; il vaut mieux les sécher dedans, au four ou au déshydrateur. L'air de la nuit peut condenser et rendre de l'humidité à l'aliment. Penn State : le séchage au soleil exige un air peu humide et un jour au-dessus de 85 °F, soit 29 °C, et n'est en général pas satisfaisant en climat humide. NCHFP donne aussi une humidité sous 60 % comme idéale, pour des fruits. Aucune de ces fiches ne cite le piment pour le soleil : « légume comme le piment » est une déduction, le piment étant peu acide." },
+        "sources": [
+          { "label": "NCHFP, Sun drying", "url": "https://nchfp.uga.edu/how/dry/drying-general/sun-drying/", "grade": "B" },
+          { "label": "Penn State Extension, Preserving those colorful garden peppers", "url": "https://extension.psu.edu/preserving-those-colorful-garden-peppers", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "sec-ou-moisi",
+      "icon": "check",
+      "title": { "fr": "Sec ou encore mou ?" },
+      "text": { "fr": "Laisse un piment refroidir, puis essaie de le casser : bien sec, il est dur ou cassant. Encore souple, remets-le à sécher." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Remets à sécher un piment encore souple." },
+          { "fr": "Jette dans un sac fermé tout piment avec du duvet ou des taches." }
+        ],
+        "dont": [
+          { "fr": "Ne range pas un piment encore chaud ou souple." },
+          { "fr": "Ne respire pas de près un piment moisi, et ne le goûte pas." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Colorado : des piments séchés sont « tough to brittle », de coriaces à cassants ; si de la buée se forme dans le bocal de conditionnement, les remettre sécher. Penn State : des légumes secs sont coriaces, cassants ou croquants. Ohio : un tableau donne « pliable » pour des lanières de piment cuites à la vapeur, ce qui diffère de « cassant » : la page garde la consigne de Colorado et de Penn State, et dit « dans le doute, sèche plus ». USDA : ne pas sentir un aliment moisi, jeter ce qui est couvert de moisissure dans un sac fermé puis une poubelle couverte, et regarder les aliments voisins. « Ne le goûte pas » est une prudence de la page. Les gestes sont dans « Reconnaître un piment parfaitement sec » et « Stocker les piments séchés »." },
+        "sources": [
+          { "label": "Colorado State University Extension, Preserve Smart, Drying peppers (hot)", "url": "https://apps.chhs.colostate.edu/preservesmart/produce/drying/peppers-hot", "grade": "B" },
+          { "label": "Penn State Extension, Let's Preserve: drying fruits and vegetables", "url": "https://extension.psu.edu/lets-preserve-drying-fruits-and-vegetables", "grade": "B" },
+          { "label": "Ohio State University Extension, Drying fruits and vegetables (HYG-5347)", "url": "https://ohioline.osu.edu/factsheet/HYG-5347", "grade": "B" },
+          { "label": "USDA FSIS, Molds on food: are they dangerous?", "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/molds-food-are-they-dangerous", "grade": "B" }
+        ]
+      }
+    }
   ]
 }
