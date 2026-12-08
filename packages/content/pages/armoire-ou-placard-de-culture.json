@@ -49,7 +49,7 @@
       },
       "details": {
         "text": {
-          "fr": "Des guides de vendeurs (grade D) disent qu'une tente est un espace isolé où la température peut monter plus qu'à l'extérieur. Oklahoma State : une température ambiante élevée autour d'une LED raccourcit sa vie et baisse son rendement. Aucune source lue ne mesure la chaleur d'un placard de culture : c'est une raison de lire le thermomètre, non une constatation. Voir « Cultiver sous LED » et « Stress dû à la chaleur »."
+          "fr": "Un guide de fabricant (grade D) dit qu'une tente est un espace isolé où la température peut monter bien plus qu'à l'extérieur ; un guide de vendeur (grade D) dit que chaleur et vapeur s'accumulent en haut de la tente. Oklahoma State : une température ambiante élevée autour d'une LED raccourcit sa vie et baisse son rendement. Aucune source lue ne mesure la chaleur d'un placard de culture : c'est une raison de lire le thermomètre, non une constatation. Voir « Cultiver sous LED » et « Stress dû à la chaleur »."
         },
         "sources": [
           {
@@ -122,7 +122,7 @@
         "fr": "De l'air qui circule"
       },
       "text": {
-        "fr": "Dans un petit espace fermé, l'air humide s'installe. Prévois une entrée et une sortie d'air, et un petit ventilateur dedans."
+        "fr": "Dans un petit espace fermé, l'air humide s'installe. Par prudence, prévois une entrée et une sortie d'air, et un petit ventilateur dedans."
       },
       "details": {
         "text": {
@@ -177,10 +177,10 @@
         "kind": "doDont",
         "do": [
           {
-            "fr": "Laisse de la place autour de la lampe, et branche-la sur une prise protégée."
+            "fr": "Laisse de la place autour de la lampe, par prudence, et branche-la sur une prise protégée."
           },
           {
-            "fr": "Choisis une lampe de la puissance permise."
+            "fr": "Un adulte choisit une lampe de la puissance indiquée sur le meuble ou la lampe."
           }
         ],
         "dont": [
@@ -194,7 +194,7 @@
       },
       "details": {
         "text": {
-          "fr": "U.S. Fire Administration : garder tout ce qui peut brûler loin des lampes, des appareils d'éclairage et des ampoules ; utiliser des ampoules de la puissance recommandée pour la lampe. ESFI : ne pas passer un cordon dans un mur, une porte, un plafond ou un sol, car la chaleur ne s'échappe pas. Ces conseils sont généraux : aucune source lue ne traite d'un placard de culture ni de la température d'une LED dans un meuble."
+          "fr": "U.S. Fire Administration : garder tout ce qui peut brûler loin des lampes, des appareils d'éclairage et des ampoules ; utiliser des ampoules de la puissance recommandée pour la lampe. ESFI : ne pas passer un cordon dans un mur, une porte, un plafond ou un sol, car la chaleur ne s'échappe pas. Ces sources parlent d'ampoules et de luminaires, pas de LED horticoles ni de placards : aucune ne traite de la température d'une LED dans un meuble. Laisser de la place autour de la lampe est une prudence de cette page, sans distance connue."
         },
         "sources": [
           {
@@ -217,22 +217,22 @@
         "fr": "Un adulte installe et branche"
       },
       "text": {
-        "fr": "Un adulte installe et branche tout. Une seule multiprise non surchargée, jamais deux l'une sur l'autre, loin de l'eau."
+        "fr": "Un adulte installe et branche tout. Une seule multiprise (un bloc de prises) peu chargée, jamais deux l'une sur l'autre, loin de l'eau."
       },
       "block": {
         "kind": "keyPoints",
         "items": [
           {
-            "fr": "Prise protégée par un différentiel"
+            "fr": "Prise protégée : un différentiel coupe le courant en cas de fuite"
           },
           {
-            "fr": "Multiprise non surchargée, jamais chaînée"
+            "fr": "Multiprise (bloc de prises) peu chargée, jamais chaînée"
           },
           {
             "fr": "Si tu manques de prises, un électricien en ajoute"
           },
           {
-            "fr": "Un câble qui chauffe : débranche et préviens un adulte"
+            "fr": "Un câble qui chauffe : n'y touche plus et préviens un adulte"
           }
         ]
       },
@@ -266,13 +266,24 @@
         "fr": "Un détecteur de fumée"
       },
       "text": {
-        "fr": "Où la loi l'impose, un logement a un détecteur de fumée. Par prudence, vérifie qu'il marche avant d'allumer une lampe dans un meuble."
+        "fr": "En France, un détecteur de fumée est obligatoire dans chaque logement. Ailleurs la règle varie : par prudence, vérifie qu'un détecteur marche avant d'allumer une lampe."
       },
       "details": {
         "text": {
-          "fr": "Service-Public (France) : chaque logement doit avoir au moins un détecteur de fumée, avec le marquage CE et la norme NF EN 14604 ; idéalement dans le couloir ou le palier qui dessert les chambres ; un par étage recommandé. La page ne donne ni fréquence de test ni calendrier de piles. « Vérifie qu'il marche avant d'allumer une lampe dans un meuble » est une prudence de cette page : aucune source lue ne parle d'un placard de culture. Hors de France, la règle peut être différente : renseigne-toi."
+          "fr": "Service-Public (France) : chaque logement doit avoir au moins un détecteur de fumée, avec le marquage CE et la norme NF EN 14604 ; idéalement dans le couloir ou le palier qui dessert les chambres ; un par étage recommandé. La page ne donne ni fréquence de test ni calendrier de piles. « Vérifie qu'il marche avant d'allumer une lampe dans un meuble » est une prudence de cette page : aucune source lue ne parle d'un placard de culture. Hors de France, la règle peut être différente : renseigne-toi ; Electrical Safety First (Royaume-Uni) conseille au moins une alarme fumée ou chaleur par étage."
         },
-        "sources": []
+        "sources": [
+          {
+            "label": "Service-Public, Détecteur de fumée : sécurité incendie dans le logement",
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19950",
+            "grade": "B"
+          },
+          {
+            "label": "Electrical Safety First, Staying safe in the garden",
+            "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety",
+            "grade": "C"
+          }
+        ]
       }
     },
     {
@@ -282,7 +293,7 @@
         "fr": "Ce qu'on ne sait pas"
       },
       "text": {
-        "fr": "Aucune source lue ne décrit un piment adulte dans un placard. Demande conseil à une jardinerie, et à un adulte pour l'électricité."
+        "fr": "On ne sait pas comment un piment adulte se comporte dans un placard. Demande conseil à une jardinerie, et à un adulte pour l'électricité."
       },
       "details": {
         "text": {

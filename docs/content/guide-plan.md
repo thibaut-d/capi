@@ -656,7 +656,7 @@ deviennent aussi une porte d'entrée, à côté des parcours.
 - Balcon peu ensoleillé ◇ · 1 · ★
 - Jardinière suspendue et mur végétal ◇ · 2 · ★
 - Cave ou pièce sans fenêtre sous LED ◇ · 1 · ★
-- Armoire ou placard de culture ◇ · 1 · ★
+- Armoire ou placard de culture ◇ · 2 · ★
 - Grow box du commerce ◇ · 1 · ★
 
 ### 2.17 Taille et conduite

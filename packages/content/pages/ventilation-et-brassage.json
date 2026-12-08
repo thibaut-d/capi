@@ -52,7 +52,7 @@
         ],
         "dont": [
           {
-            "fr": "Il ne retire pas la chaleur ni l'humidité : il les déplace."
+            "fr": "Il ne sort pas la chaleur ni l'humidité de l'espace : il les déplace."
           }
         ]
       },
@@ -127,19 +127,24 @@
       "id": "chaleur-sous-la-lampe",
       "icon": "heat",
       "title": {
-        "fr": "Mélanger l'air chaud et l'air frais"
+        "fr": "Mélanger l'air chaud et frais ?"
       },
       "text": {
-        "fr": "Sous une lampe, l'air chaud peut s'installer en haut. Un ventilateur le mélange avec l'air plus frais du bas."
+        "fr": "Dans une serre, un ventilateur de brassage réduit l'écart de chaleur d'un bout à l'autre. Sous une lampe, on pense que l'air chaud monte, sans mesure."
       },
       "details": {
         "text": {
-          "fr": "UMass (serre) : avant les ventilateurs de circulation, des écarts de 10 à 15 °F (environ 6 à 8 °C) entre les deux bouts d'une serre étaient courants la nuit ; avec un système bien installé, il ne devrait pas y avoir plus de 2 °F (environ 1 °C) d'écart. Que l'air chaud d'une lampe s'amasse en haut d'une tente ou d'un placard est notre lecture : aucune source lue ne mesure un espace de culture sous LED. Voir « Cultiver sous LED » et « Stress dû à la chaleur »."
+          "fr": "UMass (serre) : avant les ventilateurs de circulation, des écarts de 10 à 15 °F (environ 6 à 8 °C) entre les deux bouts d'une serre étaient courants la nuit ; avec un système bien installé, il ne devrait pas y avoir plus de 2 °F (environ 1 °C) d'écart. Que l'air chaud d'une lampe s'amasse en haut d'une tente ou d'un placard est notre lecture : aucune source lue ne mesure un espace de culture sous LED. eXtension (serre à ventilation naturelle) : on coupe les ventilateurs de circulation pour ne pas rabattre l'air chaud ; les sources ne s'accordent donc pas sur l'intérêt de mélanger, et aucune ne mesure une tente. Voir « Cultiver sous LED » et « Stress dû à la chaleur »."
         },
         "sources": [
           {
             "label": "UMass Extension, Horizontal air flow is best for greenhouse air circulation",
             "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/horizontal-air-flow-is-best-for-greenhouse-air-circulation",
+            "grade": "B"
+          },
+          {
+            "label": "eXtension Farm Energy, Greenhouse ventilation",
+            "url": "https://farm-energy.extension.org/greenhouse-ventilation/",
             "grade": "B"
           }
         ]
@@ -168,7 +173,7 @@
         "fr": "Un air doux, pas un jet"
       },
       "text": {
-        "fr": "Un petit ventilateur suffit pour mélanger l'air. Par prudence, ne dirige pas un jet fort droit sur les feuilles."
+        "fr": "En serre, de petits ventilateurs suffisent. Pour une tente, on ne connaît pas la taille juste : par prudence, pas de jet fort sur les feuilles."
       },
       "details": {
         "text": {
@@ -201,10 +206,13 @@
         "kind": "doDont",
         "do": [
           {
-            "fr": "Branche sur une prise protégée par un différentiel, avec une multiprise non surchargée."
+            "fr": "Branche sur une prise protégée : un différentiel coupe le courant en cas de fuite."
           },
           {
-            "fr": "Garde l'arrosage et les gouttes de condensation loin des prises."
+            "fr": "Pas trop d'appareils sur la même multiprise (un bloc de prises)."
+          },
+          {
+            "fr": "Débranche avant d'arroser, les mains sèches. Garde les doigts loin des pales."
           }
         ],
         "dont": [
@@ -218,7 +226,7 @@
       },
       "details": {
         "text": {
-          "fr": "Electrical Safety First : l'électricité et l'eau ne font pas bon ménage, un différentiel (RCD) pour tout matériel branché. Ohio State : des mains mouillées conduisent mieux le courant, un disjoncteur différentiel coupe vite le courant en cas de défaut. ESFI : une rallonge est provisoire, jamais chaînée ni surchargée. Ces conseils viennent du jardin et de la maison, pas d'une tente. Détails dans « Sécurité électrique et eau »."
+          "fr": "Electrical Safety First : l'électricité et l'eau ne font pas bon ménage ; un différentiel (RCD) pour tout matériel utilisé dehors, et pour les appareils de la maison (même site). Par prudence : débrancher avant d'arroser et garder les doigts loin des pales, aucune source lue ne parle des pales. Ohio State : des mains mouillées conduisent mieux le courant, un disjoncteur différentiel coupe vite le courant en cas de défaut. ESFI : une rallonge est provisoire, jamais chaînée ni surchargée. Ces conseils viennent du jardin et de la maison, pas d'une tente. Détails dans « Sécurité électrique et eau »."
         },
         "sources": [
           {

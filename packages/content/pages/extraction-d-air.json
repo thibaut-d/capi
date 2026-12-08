@@ -43,7 +43,7 @@
         "fr": "À quoi sert un extracteur ?"
       },
       "text": {
-        "fr": "Un extracteur sort l'air chaud et humide de la tente. De l'air du dehors entre à la place."
+        "fr": "Un extracteur, un ventilateur qui fait sortir l'air, vide la tente de son air chaud et humide. De l'air du dehors entre à la place."
       },
       "block": {
         "kind": "keyPoints",
@@ -100,7 +100,7 @@
         "fr": "Combien d'air ?"
       },
       "text": {
-        "fr": "On compte le débit d'air par minute, selon la taille de l'espace et la chaleur. Pour un piment en tente, aucune source lue ne donne de chiffre."
+        "fr": "Le débit, c'est la quantité d'air qui passe par minute. Pour un piment en tente, aucun chiffre n'est connu."
       },
       "details": {
         "text": {
@@ -127,11 +127,11 @@
         "fr": "Le bruit"
       },
       "text": {
-        "fr": "Un extracteur fait du bruit et des vibrations. Écoute-le allumé dans la pièce où il restera."
+        "fr": "Un extracteur peut faire du bruit et des vibrations. Par prudence, écoute-le allumé dans la pièce où il restera."
       },
       "details": {
         "text": {
-          "fr": "Aucune source lue ne mesure le bruit d'un extracteur de tente. Cette phrase est un conseil de bon sens de la page : le bruit dépend de l'appareil et de sa fixation, et une pièce où l'on dort peut en souffrir."
+          "fr": "Aucune source lue ne mesure le bruit d'un extracteur de tente. « Par prudence, écoute-le allumé » est un conseil de bon sens de la page : le bruit dépend de l'appareil et de sa fixation, et une pièce où l'on dort peut en souffrir."
         },
         "sources": []
       }
@@ -149,12 +149,12 @@
         "value": "14",
         "unit": "°C",
         "label": {
-          "fr": "seuil de nuit pour la nouaison"
+          "fr": "repère de nuit pour la nouaison"
         }
       },
       "details": {
         "text": {
-          "fr": "UC IPM (guide de jardin américain sur le piment) : la pollinisation et la nouaison normales n'ont pas lieu sous 58 °F la nuit (environ 14 °C) ni au-dessus de 85 °F le jour (environ 29 °C). Qu'un extracteur fasse passer une tente sous ce seuil la nuit est notre déduction : aucune source lue ne le mesure. Un thermomètre dans la tente le dit : voir « Thermo-hygromètre »."
+          "fr": "UC IPM (guide de jardin américain sur le piment) : la pollinisation et la nouaison normales n'ont pas lieu sous 58 °F la nuit (environ 14 °C) ni au-dessus de 85 °F le jour (environ 29 °C). Qu'un extracteur fasse passer une tente sous ce seuil la nuit est notre déduction : aucune source lue ne le mesure. D'autres sources donnent 16 °C (NMSU, Université du Maryland) : voir « Température minimale ». Un thermomètre dans la tente le dit : voir « Thermo-hygromètre »."
         },
         "sources": [
           {
@@ -178,7 +178,7 @@
         "kind": "doDont",
         "do": [
           {
-            "fr": "Une prise protégée, une multiprise non surchargée, des câbles dégagés."
+            "fr": "Une prise protégée, une multiprise (bloc de prises) avec peu d'appareils, des câbles dégagés."
           },
           {
             "fr": "Un détecteur de fumée qui marche dans le logement."
@@ -195,7 +195,7 @@
       },
       "details": {
         "text": {
-          "fr": "U.S. Fire Administration : ne pas surcharger les prises ni les multiprises, utiliser des multiprises à protection contre la surcharge, garder tout ce qui peut brûler loin des lampes et des ampoules. ESFI : ne pas chaîner les multiprises ; ne pas passer un cordon dans une porte ou un mur, la chaleur ne s'échappe pas. Ces conseils sont généraux : aucune source lue ne traite d'une tente de culture. Voir « Sécurité électrique et eau »."
+          "fr": "U.S. Fire Administration : ne pas surcharger les prises ni les multiprises, utiliser des multiprises à protection contre la surcharge, garder tout ce qui peut brûler loin des lampes et des ampoules. ESFI : ne pas chaîner les multiprises ; ne pas passer un cordon dans une porte ou un mur, la chaleur ne s'échappe pas. Par prudence : un détecteur de fumée qui marche est conseillé ; la règle légale lue (Service-Public) est française, Electrical Safety First (Royaume-Uni) recommande au moins une alarme par étage. Ces conseils sont généraux : aucune source lue ne traite d'une tente de culture. Voir « Sécurité électrique et eau »."
         },
         "sources": [
           {
@@ -206,6 +206,11 @@
           {
             "label": "ESFI, Extension cord safety tips",
             "url": "https://www.esfi.org/extension-cord-safety/",
+            "grade": "C"
+          },
+          {
+            "label": "Electrical Safety First, Staying safe in the garden",
+            "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety",
             "grade": "C"
           }
         ]
@@ -218,7 +223,7 @@
         "fr": "Ce qu'on ne sait pas"
       },
       "text": {
-        "fr": "Aucune source lue ne dit quel extracteur il faut pour un piment en tente. Demande conseil à une jardinerie, en précisant la taille et la lampe."
+        "fr": "On ne sait pas quel extracteur il faut pour un piment en tente. Demande conseil à une jardinerie, en précisant la taille et la lampe."
       },
       "details": {
         "text": {
