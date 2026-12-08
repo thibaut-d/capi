@@ -11,7 +11,7 @@
     "fr": "Tu sauras pourquoi un concentré de superhots est un produit dangereux, et pourquoi cette page ne donne pas de recette."
   },
   "brief": {
-    "fr": "Page du plan § 2.21 (niveau 2 ; ◈ ✎). Règle du guide : recette seulement testée par une source B de sécurité alimentaire ; aucune recette de concentré de superhots testée trouvée : la page n’en donne pas et explique. Produit dangereux : adulte seul, gants, lunettes, jamais pour un enfant, jamais en défi (selon « Manipuler un superhot » et « Manger un piment frais »). Sources : Capsicums (vendeur, D, WebFetch 2026-12-08 : extraits jamais consommés purs, très petites quantités diluées, hors de portée des enfants et des animaux, prévenir un destinataire de cadeau) ; Poison Control, Penn State, CNESST, NCHFP, SDSU relus via les pages liées. Tentée sans succès : Chili Pepper Madness (403), non citée. Pas de photo : picto."
+    "fr": "Page du plan § 2.21 (niveau 2 ; ◈ ✎). Règle du guide : recette seulement testée par une source B de sécurité alimentaire ; aucune trouvée, donc aucune recette et aucune préparation maison suggérée. « Concentré » = extrait ou sauce très réduite de superhots, produit acheté. Produit dangereux : adulte seul, gants, lunettes, jamais pour un enfant, jamais en défi (« Manipuler un superhot », « Manger un piment frais »). Sources : Capsicums (vendeur, D : règle « jamais pur » gardée par prudence), Poison Control, Penn State (lunettes), CNESST, NCHFP, SDSU. Tentée sans succès : Chili Pepper Madness (403). Pas de photo : picto."
   },
   "body": [],
   "related": [
@@ -45,11 +45,22 @@
         "fr": "Pas de recette ici"
       },
       "text": {
-        "fr": "Un concentré de superhots se dose à la goutte, tant il est fort. Cette page ne donne pas de recette : on n’en a trouvé aucune de testée."
+        "fr": "Un concentré de superhots est un produit si fort qu’on n’en emploie qu’un peu. Cette page ne donne pas de recette : on n’en connaît aucune de testée."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pas de recette ici."
+          },
+          {
+            "fr": "Pas de préparation à la maison."
+          }
+        ]
       },
       "details": {
         "text": {
-          "fr": "Aucune recette de concentré ou de sauce de superhots testée par une source de rang B (extension universitaire, NCHFP) n’a été trouvée. La seule recette lue de ce type, celle de Chili Pepper Madness, n’a pas pu être ouverte (403) : elle n’est pas citée. Règle du guide : recette de conserve seulement si elle est testée (NCHFP, SDSU). Un produit vendu ou une recette de blog n’est pas une source de sécurité."
+          "fr": "« Concentré » désigne ici un extrait ou une sauce très réduite de superhots : aucune source de rang B (extension universitaire, NCHFP) ne traite l’un ou l’autre. La seule recette lue de ce type, celle de Chili Pepper Madness, n’a pas pu être ouverte (403) : elle n’est pas citée. Capsicums (vendeur, D) : très petites quantités, diluées. Ne pas en préparer à la maison est une prudence de la page : aucune source lue ne propose de méthode sûre. Règle du guide : recette de conserve seulement si elle est testée (NCHFP, SDSU)."
         },
         "sources": [
           {
@@ -61,6 +72,11 @@
             "label": "NCHFP, Ensuring safe canned foods",
             "url": "https://nchfp.uga.edu/how/can/general-information/ensuring-safe-canned-foods/",
             "grade": "B"
+          },
+          {
+            "label": "Capsicums (épicerie fine, vendeur), Mise en garde piments extra forts",
+            "url": "https://www.capsicums.fr/mise-en-garde-piments-extra-forts/",
+            "grade": "D"
           }
         ]
       }
@@ -72,7 +88,7 @@
         "fr": "Un produit dangereux"
       },
       "text": {
-        "fr": "Un concentré contient énormément de capsaïcine, la molécule du piquant. Pur, il peut brûler la bouche, la peau et les yeux."
+        "fr": "Un concentré contient bien plus de capsaïcine, la molécule du piquant, qu’un piment fort ordinaire. Pur, il peut brûler la bouche, la peau et les yeux."
       },
       "block": {
         "kind": "infoRow",
@@ -81,16 +97,13 @@
             "fr": "Jamais pur."
           },
           {
-            "fr": "Jamais à la cuillère."
-          },
-          {
             "fr": "Aucune dose n’est donnée ici."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Un vendeur de produits extra forts (Capsicums, grade D) écrit que les extraits « ne doivent jamais être consommés purs », que seules de très petites quantités diluées s’emploient, et que les graines peuvent garder des traces de capsaïcine. Poison Control décrit le piquant comme potentiellement très irritant pour la peau, les yeux, l’estomac, l’intestin et, inhalé, la respiration. La page ne donne aucune dose : aucune source lue n’en fixe. Un superhot : voir « Qu’est-ce qu’un superhot ? »."
+          "fr": "Aligné sur « Manipuler un superhot » : un superhot a bien plus de capsaïcine qu’un piment fort ordinaire. Poison Control décrit le piquant comme potentiellement très irritant pour la peau, les yeux, l’estomac, l’intestin et, inhalé, la respiration. « Jamais pur » : règle d’un vendeur d’extraits (Capsicums, grade D, « ils ne doivent jamais être consommés purs »), gardée par prudence. Aucune dose n’est donnée : aucune source lue n’en fixe."
         },
         "sources": [
           {
@@ -113,14 +126,11 @@
         "fr": "Un adulte, et personne d’autre"
       },
       "text": {
-        "fr": "Seul un adulte prépare ou manie un concentré de superhots. Jamais un enfant, jamais pour un défi."
+        "fr": "Seul un adulte manie un concentré de superhots. Jamais un enfant, jamais pour un défi."
       },
       "block": {
         "kind": "doDont",
         "do": [
-          {
-            "fr": "Un adulte seul, qui sait ce qu’il fait."
-          },
           {
             "fr": "Un flacon rangé hors de portée des enfants et des animaux."
           }
@@ -164,7 +174,7 @@
         "fr": "Gants, lunettes, air frais"
       },
       "text": {
-        "fr": "L’adulte met des gants et des lunettes. Il ouvre grand les fenêtres, et par prudence les enfants sortent de la cuisine."
+        "fr": "L’adulte met des gants et des lunettes, et ouvre grand les fenêtres. Par prudence, les enfants sortent de la cuisine."
       },
       "block": {
         "kind": "doDont",
@@ -184,13 +194,13 @@
             "fr": "Toucher ton visage ou tes yeux."
           },
           {
-            "fr": "T’approcher de la casserole ou des bocaux chauds."
+            "fr": "Respirer les vapeurs de cuisson."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Penn State, Poison Control et CNESST : gants, lavage des mains au savon, ne pas toucher le visage, protection des yeux pour la capsaïcine (irritant grave des yeux). Cuisson : fenêtres ouvertes, car la capsaïcine inhalée peut déclencher une crise d’asthme ou une gêne respiratoire chez les personnes sensibles (Poison Control) ; Capsicums (D) : hotte ou fenêtres ouvertes, voire cuisiner dehors pour les produits les plus intenses. Ces sources ne distinguent pas toujours un superhot d’un autre piment fort : lunettes « par prudence » et enfants hors de la cuisine sont des prudences de la page, comme dans « Manipuler un superhot »."
+          "fr": "Gants, lavage des mains au savon, ne pas toucher le visage ni les yeux, fenêtres ouvertes ou air frais en préparant ou cuisant des piments forts : Poison Control. Lunettes : Penn State (« Glasses are also a good protection »), CNESST (protection des yeux, la capsaïcine est un irritant grave des yeux). Poison Control ne parle pas de lunettes. Capsaïcine inhalée : crise d’asthme ou gêne respiratoire possible chez les personnes sensibles (Poison Control). Ces sources ne distinguent pas toujours un superhot d’un autre piment fort : lunettes « par prudence » et enfants hors de la cuisine sont des prudences de la page, comme dans « Manipuler un superhot ». Capsicums (D) : hotte ou fenêtres ouvertes, voire dehors pour les produits les plus intenses."
         },
         "sources": [
           {
@@ -220,28 +230,28 @@
       "id": "botulisme",
       "icon": "flask",
       "title": {
-        "fr": "Une sauce à garder en sécurité"
+        "fr": "Le danger : le botulisme"
       },
       "text": {
-        "fr": "Piment et ail sont peu acides. Sans recette testée, un concentré en bocal peut donner le botulisme : ne le garde pas."
+        "fr": "Sans air et sans assez d’acide, une bactérie de la terre peut fabriquer un poison. C’est le botulisme, une maladie grave."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
+            "fr": "Aucune recette testée : on ne fait pas de concentré maison pour le garder."
+          },
+          {
+            "fr": "Vue double, mal à avaler ou à respirer après une conserve maison : dis-le tout de suite à un adulte, qui appelle les secours."
+          },
+          {
             "fr": "Une sauce testée : « Sauce pimentée simple »."
-          },
-          {
-            "fr": "Une pâte, une purée : « Pâte et purée de piment »."
-          },
-          {
-            "fr": "Un doute sur un pot : ne goûte pas."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "NCHFP : les spores de Clostridium botulinum donnent une toxine mortelle dans un aliment humide, peu acide, sans air ; les aliments de pH 4,6 ou moins bloquent la bactérie. SDSU : une sauce pimentée doit être acide (pH sous 4,6) et suivre une recette testée. Concentrer ou faire cuire longtemps ne remplace pas l’acide (lecture de la page : aucune source lue ne dit que la concentration rend une sauce sûre). Aucune durée de frigo testée pour une sauce non traitée : aucune n’est donnée. Pour une sauce testée : « Sauce pimentée simple » ; pour une pâte : « Pâte et purée de piment »."
+          "fr": "NCHFP : les spores de Clostridium botulinum peuvent produire une toxine mortelle en 3 à 4 jours dans un aliment peu acide (pH au-dessus de 4,6), humide et sans air. SDSU : le pH d’une sauce pimentée doit être inférieur à 4,6, on n’emploie que des recettes approuvées et testées, et les spores survivent à l’ébullition. Concentrer ou faire cuire longtemps ne remplace pas l’acide : lecture de la page, aucune source lue ne dit que la concentration rend une sauce sûre. Aucune durée de frigo testée pour une sauce non traitée : aucune n’est donnée."
         },
         "sources": [
           {
@@ -267,10 +277,18 @@
         "fr": "Œil : rince tout de suite à l’eau, et appelle un adulte en même temps. Ne frotte pas ton œil."
       },
       "block": {
-        "kind": "callout",
-        "text": {
-          "fr": "Peau ou bouche : dis-le vite à un adulte. Gêne pour respirer ou douleur dans la poitrine : appelle les secours."
-        }
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Voir « Que faire en cas de contact avec les yeux ? »."
+          },
+          {
+            "fr": "Peau ou bouche : dis-le vite à un adulte."
+          },
+          {
+            "fr": "Gêne pour respirer ou douleur dans la poitrine : dis-le à un adulte, qui appelle les secours."
+          }
+        ]
       },
       "details": {
         "text": {

@@ -11,7 +11,7 @@
     "fr": "Tu sauras ce qu’est un condiment au piment, et lesquels ont une recette testée dans le guide."
   },
   "brief": {
-    "fr": "Page du plan § 2.21 (consigne : niveau 1). Vue d’ensemble : renvois vers les pages du guide (sauce, pickles, sel, huile, pâte, sweet chili) et deux recettes testées trouvées pour cette page, toutes deux NCHFP (B) : Hot Pepper Relish (jalapeños et poivrons) et Golden Pepper Jelly (poivrons jaunes et un peu de serrano), lues en entier le 2026-12-08. Ketchup au piment et confiture sucrée-épicée des fiches 750g et ChefSimon : recettes de sites de cuisine, inspiration seule, non reprises. Aucune source lue ne donne de durée de garde pour un condiment ouvert : la page renvoie vers « Sauce pimentée simple ». Pas de photo libre : picto."
+    "fr": "Page du plan § 2.21 (consigne : niveau 1). Vue d’ensemble : renvois vers les pages du guide et deux recettes testées NCHFP (B) recopiées complètes : Hot Pepper Relish et Golden Pepper Jelly, relues en entier le 2026-12-08 (relecture du lot : toutes les étapes, taille des bocaux et temps de bain dans le texte visible). Ketchup au piment et confiture sucrée-épicée des fiches 750g et ChefSimon : sites de cuisine, inspiration seule, non reprises. Altitudes : 305 m et 1 830 m (conversion exacte de 1 000 et 6 000 pieds) ; les pages voisines arrondissent à 300 m et 1 800 m. Pas de photo libre : picto."
   },
   "body": [],
   "related": [
@@ -37,22 +37,57 @@
   ],
   "screens": [
     {
-      "id": "quoi",
+      "id": "dans-le-guide",
       "icon": "kitchen",
       "title": {
         "fr": "Un condiment, c’est quoi ?"
       },
       "text": {
-        "fr": "Un condiment relève un plat avec une petite quantité. Avec du piment, ce peut être une sauce, un sel, une relish ou une gelée."
+        "fr": "Un condiment relève un plat. Avec du piment, ce peut être une sauce, un sel, une gelée ou une relish, un hachis de légumes cuit au vinaigre."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Sauce et piments au vinaigre testés : « Sauce pimentée simple », « Pickles de piments »."
+          },
+          {
+            "fr": "Sel : « Sel pimenté ». Huile, au frigo seulement : « Huile pimentée »."
+          },
+          {
+            "fr": "Sans recette testée : « Sauce vinaigrée », « Sauce sweet chili », « Pâte et purée de piment »."
+          },
+          {
+            "fr": "Ketchup ou confiture au piment : aucune recette testée trouvée, n’en invente pas."
+          },
+          {
+            "fr": "Un reste, un bocal ouvert : au frigo. Rangement : « Sauce pimentée simple »."
+          }
+        ]
       },
       "details": {
         "text": {
-          "fr": "Définition de la page. Une relish est un hachis de légumes cuit au vinaigre et au sucre (c’est ainsi que la fiche NCHFP « Hot Pepper Relish » la prépare). Pour la sécurité des conserves, la règle du guide ne change pas d’un condiment à l’autre : une recette testée, suivie à la lettre (NCHFP, SDSU)."
+          "fr": "Définition de la page. Une relish est un hachis de légumes cuit au vinaigre et au sucre, c’est ainsi que la fiche NCHFP « Hot Pepper Relish » la prépare. Les pages liées donnent chacune leur source : « Sauce pimentée simple » (NCHFP Easy Hot Sauce), « Pickles de piments » (CSU et NCHFP), « Sel pimenté » (aucune proportion testée), « Huile pimentée » (piments secs, frigo, 4 jours), « Pâte et purée de piment », « Sauce vinaigrée » et « Sauce sweet chili » (aucune recette testée, pages qui l’expliquent). Les fiches de cuisine lues pour le ketchup (750g.com, à l’Espelette) et la confiture de piments (ChefSimon) sont des recettes de sites de cuisine, sans mesure d’acidité ni traitement testé : inspiration seule, non reprises. La règle est celle de « Sauce vinaigrée » : pas de recette de sécurité sans source de rang B. D’autres relishes et gelées existent chez le NCHFP (Pickled Pepper-Onion Relish, Sweet Pepper Relish, Mayhaw-Pepper Jelly) : elles n’ont pas été lues ni reprises, la liste n’est pas épuisée. Rangement : voir « Sauce pimentée simple » (NCHFP, Storing home canned foods) ; relish, « refrigerate any relish left over after filling the jars », à manger frais ; gelée, « refrigerate any jelly left over from filling the jars and eat it fresh », et réfrigérer les bocaux fermés une fois ouverts. Aucune durée pour un bocal ouvert : aucun chiffre."
         },
         "sources": [
           {
             "label": "NCHFP, Hot Pepper Relish (recette testée)",
             "url": "https://nchfp.uga.edu/how/pickle/relishes-salads/hot-pepper-relish/",
+            "grade": "B"
+          },
+          {
+            "label": "NCHFP, Golden Pepper Jelly (recette testée)",
+            "url": "https://nchfp.uga.edu/how/make-jam-jelly/jellies/golden-pepper-jelly/",
+            "grade": "B"
+          },
+          {
+            "label": "NCHFP, Easy Hot Sauce (recette testée)",
+            "url": "https://nchfp.uga.edu/how/can/how-do-i-can-tomatoes/easy-hot-sauce/",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, Making pickled peppers",
+            "url": "https://extension.colostate.edu/resource/making-pickled-peppers/",
             "grade": "B"
           },
           {
@@ -69,78 +104,37 @@
       }
     },
     {
-      "id": "dans-le-guide",
-      "icon": "book",
-      "title": {
-        "fr": "Ceux qui ont leur page"
-      },
-      "text": {
-        "fr": "Plusieurs condiments ont déjà leur page dans le guide. Chacune dit ce qui est testé et ce qui ne l’est pas."
-      },
-      "block": {
-        "kind": "infoRow",
-        "items": [
-          {
-            "fr": "Sauce testée : « Sauce pimentée simple »."
-          },
-          {
-            "fr": "Piments au vinaigre testés : « Pickles de piments »."
-          },
-          {
-            "fr": "Sel et huile : « Sel pimenté », « Huile pimentée »."
-          },
-          {
-            "fr": "Sans recette testée : « Sauce sweet chili », « Pâte et purée de piment »."
-          }
-        ]
-      },
-      "details": {
-        "text": {
-          "fr": "Les pages liées donnent chacune leur source : « Sauce pimentée simple » (NCHFP Easy Hot Sauce), « Pickles de piments » (CSU et NCHFP), « Sel pimenté » (aucune proportion testée), « Huile pimentée » (piments secs, frigo), « Pâte et purée de piment », « Sauce vinaigrée » et « Sauce sweet chili » (aucune recette testée, pages qui l’expliquent)."
-        },
-        "sources": [
-          {
-            "label": "NCHFP, Easy Hot Sauce (recette testée)",
-            "url": "https://nchfp.uga.edu/how/can/how-do-i-can-tomatoes/easy-hot-sauce/",
-            "grade": "B"
-          },
-          {
-            "label": "Colorado State University Extension, Making pickled peppers",
-            "url": "https://extension.colostate.edu/resource/making-pickled-peppers/",
-            "grade": "B"
-          }
-        ]
-      }
-    },
-    {
       "id": "relish",
       "icon": "scales",
       "title": {
         "fr": "Une relish testée"
       },
       "text": {
-        "fr": "La fiche testée mêle poivrons, jalapeños, oignon, vinaigre et sucre. Elle donne environ 6 pots de 470 mL."
+        "fr": "La fiche testée mêle poivrons, jalapeños, oignon, vinaigre et sucre. Elle donne environ 6 bocaux de 470 mL."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "5 tasses de poivrons doux, 5 tasses de jalapeños."
+            "fr": "5 tasses de poivrons verts ou rouges, sans tiges ni graines."
           },
           {
-            "fr": "1 tasse et demie d’oignon."
+            "fr": "5 tasses de jalapeños, avec leurs graines."
           },
           {
-            "fr": "2 tasses et demie de vinaigre à 5 %, 2 tasses de sucre."
+            "fr": "1 tasse et demie d’oignon. Chaque légume est haché et mesuré avec son jus."
           },
           {
-            "fr": "4 cuillères à café de sel de conserve et de graines de moutarde."
+            "fr": "2 tasses et demie de vinaigre à 5 %, 2 tasses de sucre. Une tasse fait 237 mL."
+          },
+          {
+            "fr": "4 cuillères à café de sel de conserve et 4 de graines de moutarde."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "NCHFP « Hot Pepper Relish » (publiée en 2011, University of Georgia) : 5 tasses de poivrons verts ou rouges hachés, 5 tasses de jalapeños hachés avec leurs graines, 1 tasse et demie d’oignon haché, 2 tasses et demie de vinaigre blanc distillé ou de cidre à 5 %, 2 tasses de sucre, 4 cuillères à café de sel de conserve, 4 cuillères à café de graines de moutarde ; environ 6 pots d’une pinte. Conversion de la page : tasse américaine = 237 mL, pinte ≈ 470 mL. La fiche précise que la part de poivrons doux et de piments forts peut changer, à condition que le total de poivrons hachés ne dépasse pas 10 tasses. Elle ne dit rien d’autre sur les changements : la page ne change rien d’autre."
+          "fr": "NCHFP « Hot Pepper Relish » (University of Georgia, 2011 ; la fiche la dit « fairly hot », assez forte) : 5 tasses de poivrons verts ou rouges, 5 tasses de jalapeños, 1 tasse et demie d’oignon, 2 tasses et demie de vinaigre blanc distillé ou de cidre à 5 %, 2 tasses de sucre, 4 cuillères à café de sel de conserve, 4 cuillères à café de graines de moutarde ; environ 6 pintes. La fiche écrit « ground » (moulus) pour les légumes et mesure chaque quantité avec son jus (« with juice »), donc 5 tasses se mesurent après avoir haché. Conversion de la page : tasse américaine = 237 mL, pinte ≈ 470 mL. Les poivrons perdent tiges et graines, les jalapeños gardent leurs graines. La part de poivrons doux et de piments forts peut changer, sans dépasser 10 tasses de poivrons au total. La fiche ne dit rien d’autre sur les changements : la page ne change rien d’autre."
         },
         "sources": [
           {
@@ -155,39 +149,83 @@
       "id": "relish-gestes",
       "icon": "timer",
       "title": {
-        "fr": "Les gestes de la relish"
+        "fr": "La relish : préparer"
       },
       "text": {
-        "fr": "Un adulte prépare tout, avec des gants. Après 30 minutes de cuisson, la relish va en pots chauds, puis au bain d’eau bouillante."
+        "fr": "Un adulte fait tous ces gestes, avec des gants. Les temps de bain valent pour des bocaux de 237 ou 470 mL."
       },
       "block": {
         "kind": "stepFlow",
         "items": [
           {
-            "fr": "Un adulte met des gants, hache poivrons, jalapeños et oignon."
+            "fr": "Un adulte lave les bocaux et les garde chauds, puis prépare couvercles et bagues selon le fabricant."
           },
           {
-            "fr": "Il mélange tout dans une grande casserole, porte à ébullition, puis laisse cuire 30 minutes en remuant."
+            "fr": "Avec des gants, il retire tiges et graines des poivrons, coupe la base des tiges des jalapeños et pèle les oignons."
           },
           {
-            "fr": "Il remplit les pots chauds en laissant 1,3 cm sans relish en haut."
+            "fr": "Il hache grossièrement poivrons, jalapeños et oignon, et mesure chaque quantité avec son jus."
           },
           {
-            "fr": "Bain d’eau bouillante : 10 minutes en dessous de 305 m, 15 minutes jusqu’à 1 830 m, 20 minutes plus haut."
+            "fr": "Il met tout dans une grande casserole avec le vinaigre, le sucre, le sel et les graines de moutarde."
           },
           {
-            "fr": "Repos de 12 à 24 heures, puis on vérifie que le couvercle ne remonte pas."
+            "fr": "Il porte à ébullition à feu vif, puis laisse cuire à petit bouillon 30 minutes, en remuant souvent."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "NCHFP « Hot Pepper Relish » : laver et garder chauds les pots, hacher poivrons et oignons, mélanger tous les ingrédients, porter à ébullition puis laisser cuire à petit bouillon 30 minutes en remuant souvent, remplir en laissant 1,3 cm (1/2 pouce), chasser les bulles, essuyer le bord, fermer ; bain d’eau bouillante (pots d’une pinte ou d’une demi-pinte) : 10 minutes de 0 à 305 m, 15 minutes de 305 à 1 830 m, 20 minutes au-dessus ; repos 12 à 24 heures sans toucher, puis vérifier la fermeture. Gants en plastique ou en caoutchouc pour les piments forts. Les gestes détaillés du bain, de la fermeture et du rangement sont ceux de « Sauce pimentée simple », où ils sont expliqués : la fiche NCHFP de la relish les résume."
+          "fr": "NCHFP « Hot Pepper Relish », toutes les étapes : laver et rincer les bocaux, les garder chauds ; préparer couvercles et bagues selon le fabricant ; retirer tiges et graines des poivrons, couper la base des tiges des jalapeños, peler les oignons, hacher grossièrement ; mesurer chaque légume avec son jus ; mélanger avec les autres ingrédients, porter à ébullition à feu vif, cuire à petit bouillon 30 minutes en remuant souvent ; remplir les bocaux chauds en laissant 1,3 cm (1/2 pouce), chasser les bulles, essuyer le bord, fermer ; bain d’eau bouillante en pintes ou demi-pintes : 10 minutes de 0 à 305 m (1 000 pieds), 15 minutes de 305 à 1 830 m (6 000 pieds), 20 minutes au-dessus ; repos 12 à 24 heures sans toucher, puis vérifier la fermeture. Gants en plastique ou en caoutchouc, ne pas se toucher le visage. Les gestes du bain (eau préchauffée, bocaux droits, minuterie) et de la fermeture sont détaillés dans « Sauce pimentée simple ». Qu’un couvercle qui remonte après le repos envoie le bocal au frigo, à manger en quelques jours, est repris de ces pages (NCHFP, Cooling jars and testing jar seals)."
         },
         "sources": [
           {
             "label": "NCHFP, Hot Pepper Relish (recette testée)",
             "url": "https://nchfp.uga.edu/how/pickle/relishes-salads/hot-pepper-relish/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "relish-fin",
+      "icon": "container",
+      "title": {
+        "fr": "La relish : remplir et traiter"
+      },
+      "text": {
+        "fr": "La relish chaude va dans les bocaux chauds, puis au bain d’eau bouillante. Le temps dépend de l’altitude."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Il remplit les bocaux chauds de relish chaude, en laissant 1,3 cm sans relish en haut."
+          },
+          {
+            "fr": "Il chasse les bulles, essuie le bord avec un papier humide et propre, puis pose couvercles et bagues."
+          },
+          {
+            "fr": "Bain d’eau bouillante, bocaux de 237 ou 470 mL : 10 minutes sous 305 m, 15 minutes jusqu’à 1 830 m, 20 plus haut."
+          },
+          {
+            "fr": "Repos de 12 à 24 heures sans y toucher. Si un couvercle remonte, le bocal va au frigo et se mange en quelques jours."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NCHFP « Hot Pepper Relish », fin de la recette : remplir en laissant 1,3 cm, chasser les bulles, essuyer le bord, fermer ; bain en pintes ou demi-pintes, 10, 15 ou 20 minutes selon l’altitude ; repos 12 à 24 heures, vérifier la fermeture. Les gestes du bain (eau préchauffée, bocaux droits, minuterie) et de la fermeture sont détaillés dans « Sauce pimentée simple ». Qu’un couvercle qui remonte après le repos envoie le bocal au frigo, à manger en quelques jours, est repris de ces pages (NCHFP, Cooling jars and testing jar seals)."
+        },
+        "sources": [
+          {
+            "label": "NCHFP, Hot Pepper Relish (recette testée)",
+            "url": "https://nchfp.uga.edu/how/pickle/relishes-salads/hot-pepper-relish/",
+            "grade": "B"
+          },
+          {
+            "label": "NCHFP, Ensuring safe canned foods",
+            "url": "https://nchfp.uga.edu/how/can/general-information/ensuring-safe-canned-foods/",
             "grade": "B"
           }
         ]
@@ -212,7 +250,10 @@
             "fr": "1 tasse et demie de vinaigre à 5 %, 5 tasses de sucre."
           },
           {
-            "fr": "1 sachet de pectine liquide."
+            "fr": "1 sachet de pectine liquide de 3 onces, environ 85 g."
+          },
+          {
+            "fr": "Environ 5 bocaux de 237 mL."
           },
           {
             "fr": "Ne réduis ni le vinaigre ni le sucre."
@@ -221,7 +262,7 @@
       },
       "details": {
         "text": {
-          "fr": "NCHFP « Golden Pepper Jelly » : 5 tasses de poivrons jaunes hachés (environ 4 gros), 1/2 tasse de piments serrano (forts) hachés (environ 5), 1 tasse et demie de vinaigre blanc distillé à 5 %, 5 tasses de sucre, 1 sachet de 3 onces de pectine liquide ; environ 5 demi-pintes. La fiche écrit de ne pas réduire le vinaigre ni le sucre, nécessaires à la conservation et à la prise, et de commencer avec un piment fort peu piquant avant d’augmenter selon le goût. Conversion de la page : tasse américaine = 237 mL, demi-pinte ≈ 237 mL. Aucun chiffre de piquant n’est donné par la fiche."
+          "fr": "NCHFP « Golden Pepper Jelly » : 5 tasses de poivrons jaunes hachés (environ 4 gros), 1/2 tasse de piments serrano (forts) hachés (environ 5), 1 tasse et demie de vinaigre blanc distillé à 5 %, 5 tasses de sucre, 1 sachet de 3 onces de pectine liquide ; environ 5 demi-pintes. La fiche écrit de ne pas réduire le vinaigre ni le sucre, nécessaires à la conservation et à la prise, et de commencer avec un piment fort peu piquant avant d’augmenter selon le goût. Conversion de la page : tasse américaine = 237 mL, demi-pinte ≈ 237 mL, 3 onces ≈ 85 g. Aucun chiffre de piquant n’est donné par la fiche."
         },
         "sources": [
           {
@@ -236,34 +277,34 @@
       "id": "gelee-gestes",
       "icon": "timer",
       "title": {
-        "fr": "Les gestes de la gelée"
+        "fr": "La gelée : la purée"
       },
       "text": {
-        "fr": "Un adulte mixe les piments, fait bouillir, filtre, puis ajoute le sucre et la pectine. Le sucre bouillant brûle : l’enfant reste à distance."
+        "fr": "Un adulte fait tous ces gestes, avec des gants. Le piment est mixé avec du vinaigre, bouilli, puis filtré."
       },
       "block": {
         "kind": "stepFlow",
         "items": [
           {
-            "fr": "Un adulte met des gants, retire tiges et graines, et mixe les piments avec du vinaigre."
+            "fr": "Un adulte lave, rince et stérilise des bocaux de 237 mL, qu’il garde chauds, puis prépare couvercles et bagues."
           },
           {
-            "fr": "Il fait bouillir 10 minutes, puis filtre avec une étamine."
+            "fr": "Avec des gants, il retire tiges et graines des piments, mais garde la membrane des piments forts."
           },
           {
-            "fr": "Il ajoute le sucre au jus, puis la pectine : 1 minute de bouillon franc."
+            "fr": "Il mixe poivrons et serranos avec assez de vinaigre pour faire une purée."
           },
           {
-            "fr": "Il remplit les pots chauds, en laissant 6 mm en haut."
+            "fr": "Il la mélange au vinaigre restant dans une casserole de 8 à 10 litres, porte à ébullition, et fait bouillir 10 minutes."
           },
           {
-            "fr": "Bain d’eau bouillante : 5 minutes en dessous de 305 m, 10 minutes jusqu’à 1 830 m, 15 minutes plus haut."
+            "fr": "Il retire du feu et filtre avec un filtre en tissu, ou plusieurs couches de gaze."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "NCHFP « Golden Pepper Jelly » : retirer tiges et graines en gardant la membrane des piments forts (qui contient la capsaïcine) ; mixer poivrons et serranos avec assez de vinaigre pour une purée ; mélanger au vinaigre restant, porter à ébullition, faire bouillir 10 minutes ; filtrer dans une étamine ; mesurer 2 tasses et quart de jus, ajouter le sucre, reporter à ébullition, ajouter la pectine, bouillir 1 minute en remuant, écumer ; verser dans des pots chauds en laissant 6 mm ; bain d’eau bouillante en demi-pintes : 5 minutes de 0 à 305 m, 10 minutes de 305 à 1 830 m, 15 minutes au-dessus (traitement optionnel plus long : 10, 15, 20 minutes) ; repos 12 à 24 heures. Que l’enfant reste loin du sucre bouillant est une prudence de la page."
+          "fr": "NCHFP « Golden Pepper Jelly », toutes les étapes : laver, rincer et stériliser à l’avance les bocaux, les garder chauds, préparer couvercles et bagues ; laver les piments, retirer tiges et graines en gardant la membrane des piments forts (qui contient la capsaïcine) ; mixer poivrons et serranos avec assez de vinaigre pour une purée ; mélanger avec le vinaigre restant dans une casserole de 8 à 10 litres, porter à ébullition, faire bouillir 10 minutes ; retirer du feu et filtrer (étamine, « jelly bag », ou plusieurs couches de gaze) ; mesurer 2 tasses et quart de jus (environ 530 mL), ajouter les 5 tasses de sucre jusqu’à dissolution, reporter à ébullition ; ajouter la pectine, bouillir franchement 1 minute en remuant, retirer du feu, écumer ; verser tout de suite dans les bocaux chauds en laissant 6 mm (1/4 pouce), essuyer le bord, fermer ; bain d’eau bouillante en demi-pintes : 5 minutes de 0 à 305 m, 10 minutes de 305 à 1 830 m, 15 minutes au-dessus (traitement optionnel plus long, 10, 15 ou 20 minutes, qui peut donner un vide plus fort et dispense de stériliser à l’avance) ; repos 12 à 24 heures sans toucher, puis vérifier le vide. Que l’enfant reste loin du sucre bouillant est une prudence de la page."
         },
         "sources": [
           {
@@ -275,75 +316,42 @@
       }
     },
     {
-      "id": "sans-recette",
-      "icon": "search",
-      "title": {
-        "fr": "Ketchup, confiture : pas de recette"
-      },
-      "text": {
-        "fr": "On n’a pas trouvé de recette testée de ketchup au piment, ni de confiture sucrée-épicée. N’en invente pas, et ne copie pas celle d’un site."
-      },
-      "details": {
-        "text": {
-          "fr": "Les fiches de cuisine lues (ketchup maison à l’Espelette sur 750g.com, confiture de piments sur ChefSimon) sont des recettes de sites de cuisine, sans mesure d’acidité ni traitement testé : inspiration seule, non reprises. La liste des recettes de piment du NCHFP (relishes et gelées) ne contient pas de ketchup ni de confiture de ce type. La règle est celle de « Sauce vinaigrée » : pas de recette de sécurité sans source de rang B. Seules les deux fiches NCHFP de cette page ont été lues en entier."
-        },
-        "sources": [
-          {
-            "label": "NCHFP, Ensuring safe canned foods",
-            "url": "https://nchfp.uga.edu/how/can/general-information/ensuring-safe-canned-foods/",
-            "grade": "B"
-          },
-          {
-            "label": "South Dakota State University Extension, How to make a safe hot sauce",
-            "url": "https://extension.sdstate.edu/how-make-safe-hot-sauce",
-            "grade": "B"
-          },
-          {
-            "label": "NCHFP, Hot Pepper Relish (recette testée)",
-            "url": "https://nchfp.uga.edu/how/pickle/relishes-salads/hot-pepper-relish/",
-            "grade": "B"
-          },
-          {
-            "label": "NCHFP, Golden Pepper Jelly (recette testée)",
-            "url": "https://nchfp.uga.edu/how/make-jam-jelly/jellies/golden-pepper-jelly/",
-            "grade": "B"
-          }
-        ]
-      }
-    },
-    {
-      "id": "garder",
+      "id": "gelee-fin",
       "icon": "container",
       "title": {
-        "fr": "Où les ranger ?"
+        "fr": "La gelée : sucre et bain"
       },
       "text": {
-        "fr": "Un pot bien fermé se range au frais, au sec et à l’abri de la lumière. Un pot ouvert va au frigo."
+        "fr": "Le sucre bouillant brûle : l’enfant reste à distance. Le temps de bain dépend de l’altitude."
       },
       "block": {
-        "kind": "infoRow",
+        "kind": "stepFlow",
         "items": [
           {
-            "fr": "Pot qui remonte, fuite, odeur, moisissure : ne goûte pas."
+            "fr": "Il mesure 2 tasses et quart de jus, ajoute le sucre jusqu’à dissolution, et reporte à ébullition."
           },
           {
-            "fr": "Les détails sont dans « Sauce pimentée simple »."
+            "fr": "Il ajoute la pectine, bout franchement 1 minute en remuant, retire du feu et écume."
+          },
+          {
+            "fr": "Il verse tout de suite la gelée dans les bocaux chauds, en laissant 6 mm en haut, essuie le bord et ferme."
+          },
+          {
+            "fr": "Bain d’eau bouillante, bocaux de 237 mL : 5 minutes sous 305 m, 10 minutes jusqu’à 1 830 m, 15 plus haut."
+          },
+          {
+            "fr": "Repos de 12 à 24 heures sans y toucher, puis on vérifie la fermeture."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Rangement des pots fermés, contrôle du couvercle et pot suspect : voir « Sauce pimentée simple » (NCHFP, Storing home canned foods, Identifying and handling spoiled canned food). La fiche de la relish dit seulement de réfrigérer le surplus après le remplissage des pots. Aucune source lue ne donne de durée pour un pot ouvert : aucun chiffre n’est donné."
+          "fr": "NCHFP « Golden Pepper Jelly », fin de la recette : mesurer 2 tasses et quart de jus (environ 530 mL), ajouter les 5 tasses de sucre jusqu’à dissolution, reporter à ébullition ; pectine, bouillir franchement 1 minute en remuant, écumer ; verser tout de suite en laissant 6 mm (1/4 pouce), essuyer le bord, fermer ; bain en demi-pintes, 5, 10 ou 15 minutes selon l’altitude (traitement optionnel plus long, 10, 15 ou 20 minutes, qui peut donner un vide plus fort et dispense de stériliser à l’avance) ; repos 12 à 24 heures, vérifier le vide. Que l’enfant reste loin du sucre bouillant est une prudence de la page. Gestes du bain et de la fermeture : « Sauce pimentée simple »."
         },
         "sources": [
           {
-            "label": "NCHFP, Hot Pepper Relish (recette testée)",
-            "url": "https://nchfp.uga.edu/how/pickle/relishes-salads/hot-pepper-relish/",
-            "grade": "B"
-          },
-          {
-            "label": "NCHFP, Ensuring safe canned foods",
-            "url": "https://nchfp.uga.edu/how/can/general-information/ensuring-safe-canned-foods/",
+            "label": "NCHFP, Golden Pepper Jelly (recette testée)",
+            "url": "https://nchfp.uga.edu/how/make-jam-jelly/jellies/golden-pepper-jelly/",
             "grade": "B"
           }
         ]
@@ -356,19 +364,19 @@
         "fr": "Adulte, gants, yeux protégés"
       },
       "text": {
-        "fr": "Un adulte coupe, cuit et remplit les pots. Il met des gants pour les piments forts, et personne ne se touche les yeux."
+        "fr": "Un adulte coupe, cuit et remplit les bocaux. Il met des gants pour les piments forts, et personne ne se touche les yeux."
       },
       "block": {
         "kind": "doDont",
         "do": [
           {
-            "fr": "Des gants en plastique ou en caoutchouc."
+            "fr": "Des gants, une fenêtre ouverte, les mains lavées ensuite."
           },
           {
-            "fr": "Une fenêtre ouverte."
+            "fr": "Si ça touche l’œil : rince tout de suite à l’eau, et appelle un adulte en même temps."
           },
           {
-            "fr": "Un lavage des mains au savon, ensuite."
+            "fr": "Voir « Que faire en cas de contact avec les yeux ? »."
           }
         ],
         "dont": [
@@ -376,13 +384,13 @@
             "fr": "Toucher ton visage ou tes yeux."
           },
           {
-            "fr": "T’approcher de la casserole ou des bocaux chauds."
+            "fr": "Frotter ton œil."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "NCHFP (Hot Pepper Relish et Golden Pepper Jelly) : gants en plastique ou en caoutchouc pour manipuler et couper les piments forts, ne pas se toucher le visage, ou se laver les mains au savon avant. Œil : rinçage, voir « Que faire en cas de contact avec les yeux ? » (Poison Control : 15 minutes). Qu’un adulte fasse tout est une prudence de la page : aucune source lue ne traite des enfants. Goûter : règle de « Manger un piment frais »."
+          "fr": "NCHFP (Hot Pepper Relish et Golden Pepper Jelly) : gants en plastique ou en caoutchouc pour manipuler et couper les piments forts, ne pas se toucher le visage, ou se laver les mains au savon avant. Œil : rinçage 15 minutes à l’eau tiède (Poison Control), voir « Que faire en cas de contact avec les yeux ? ». Qu’un adulte fasse tout est une prudence de la page : aucune source lue ne traite des enfants. Goûter : règle de « Manger un piment frais »."
         },
         "sources": [
           {

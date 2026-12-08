@@ -11,7 +11,7 @@
     "fr": "Tu sauras quelles recettes testées du guide choisir selon le piquant que tu veux, du doux au fort."
   },
   "brief": {
-    "fr": "Page du plan § 2.21 (niveau 1). Seules recettes testées (NCHFP, CSU, rang B) déjà dans le guide ou lues pour cette page : piments au vinaigre au frigo (CSU, piments doux possibles), Golden Pepper Jelly (poivrons doux et un peu de serrano), Hot Pepper Relish (poivrons et jalapeños, part réglable), Easy Hot Sauce (serranos), Pickled Hot Peppers (forts et doux). Niveaux = repères de la page d’après les mots des fiches (doux, fort), jamais un chiffre SHU de variété seul ; aucun niveau « très fort » : aucune recette testée de superhot. Pas de photo : picto."
+    "fr": "Page du plan § 2.21 (niveau 1). Seules recettes testées (NCHFP, CSU, rang B) du guide : piments au vinaigre au frigo (CSU), Golden Pepper Jelly, Hot Pepper Relish (« fairly hot », moitié jalapeños), Easy Hot Sauce, Pickled Hot Peppers. Niveaux = repères de la page d’après les mots des fiches, jamais un chiffre SHU de variété seul ; aucun niveau « très fort » : aucune recette testée de superhot. Seules la gelée et la relish se règlent. Pas de photo : picto."
   },
   "body": [],
   "related": [
@@ -38,14 +38,25 @@
       "id": "principe",
       "icon": "scales",
       "title": {
-        "fr": "Le piment règle le piquant"
+        "fr": "Des repères, pas une mesure"
       },
       "text": {
-        "fr": "Dans une recette testée, on change de piment, rien d’autre. Le vinaigre, le sucre et les temps ne changent jamais."
+        "fr": "Seules la gelée et la relish testées se règlent. Le vinaigre, le sucre et les temps ne changent jamais."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Ces niveaux sont des repères de la page, pas une mesure."
+          },
+          {
+            "fr": "Aucune fiche n’essaie un piment très fort : n’en mets pas."
+          }
+        ]
       },
       "details": {
         "text": {
-          "fr": "CSU : ne pas modifier les proportions de vinaigre et d’eau. NCHFP Golden Pepper Jelly : ne pas réduire le vinaigre ni le sucre, commencer avec un piment fort peu piquant. NCHFP Hot Pepper Relish : la part de poivrons doux et de piments forts peut changer, tant que le total de poivrons hachés ne dépasse pas 10 tasses. Les autres recettes testées (Easy Hot Sauce, Pickled Hot Peppers) ne disent pas qu’on peut changer de piment : la page ne le propose pas pour elles."
+          "fr": "CSU : ne pas modifier les proportions de vinaigre et d’eau. NCHFP Golden Pepper Jelly : ne pas réduire le vinaigre ni le sucre, commencer avec un piment fort peu piquant. NCHFP Hot Pepper Relish : la part de poivrons doux et de piments forts peut changer, tant que le total de poivrons hachés ne dépasse pas 10 tasses. Les autres recettes testées (Easy Hot Sauce, Pickled Hot Peppers) ne disent pas qu’on peut changer de piment : la page ne le propose pas pour elles. Aucune fiche lue n’essaie un piment très fort : n’en mets pas. Les niveaux de cette page sont des repères d’après les mots des fiches, pas une mesure."
         },
         "sources": [
           {
@@ -73,13 +84,16 @@
         "fr": "Doux : des piments doux"
       },
       "text": {
-        "fr": "Pour un piquant très doux, prends des piments doux dans les piments au vinaigre du frigo. Pour un enfant, doux seulement."
+        "fr": "Pour un piquant très doux, prends des piments doux dans la recette des piments au vinaigre du frigo."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Recette : « Pickles de piments » (frigo)."
+            "fr": "Recette au frigo : « Pickles de piments »."
+          },
+          {
+            "fr": "Pour un plat d’enfant, un piment doux ou peu fort."
           },
           {
             "fr": "Piments doux : « Les piments doux : du goût sans la brûlure »."
@@ -88,7 +102,7 @@
       },
       "details": {
         "text": {
-          "fr": "CSU (Making pickled peppers) liste, parmi les piments courants pour les pickles, le cubanelle, le hongrois, le cire jaune, le cerise douce, le banane doux et les poivrons ; recette au frigo, voir « Pickles de piments ». NMSU H-240 sépare les piments au goût doux des piquants. Un piment dit « doux » peut encore irriter la peau (UMN, via « Manger un piment frais ») : gants. Pour un plat d’enfant : piment doux ou peu fort (voir « Doser le piment dans un plat »)."
+          "fr": "CSU (Making pickled peppers) liste, parmi les piments courants pour les pickles, le cubanelle, le hongrois, le cire jaune, le cerise douce, le banane doux et les poivrons : c’est une liste de piments courants, pas une règle de remplacement. Recette au frigo : « Pickles de piments ». NMSU H-240 sépare les piments au goût doux des piquants. Un piment dit doux peut encore irriter la peau (UMN) : gants. Pour un plat d’enfant : formule de « Doser le piment dans un plat », un piment doux ou peu fort."
         },
         "sources": [
           {
@@ -113,10 +127,10 @@
       "id": "un-peu",
       "icon": "sun",
       "title": {
-        "fr": "Un peu piquant : surtout doux"
+        "fr": "Un peu piquant : la gelée"
       },
       "text": {
-        "fr": "La gelée de poivrons jaunes ne contient qu’un peu de serrano. La relish mêle poivrons et jalapeños."
+        "fr": "La gelée de poivrons jaunes ne contient qu’un peu de serrano. C’est la moins forte de ces recettes."
       },
       "block": {
         "kind": "infoRow",
@@ -125,26 +139,18 @@
             "fr": "Gelée de poivrons jaunes : un peu de serrano."
           },
           {
-            "fr": "Relish : poivrons et jalapeños."
-          },
-          {
-            "fr": "Recettes : « Condiments »."
+            "fr": "Recette : « Condiments »."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "NCHFP Golden Pepper Jelly : 5 tasses de poivrons jaunes doux pour 1/2 tasse de serranos, que la fiche dit forts ; commencer avec un piment fort peu piquant. NCHFP Hot Pepper Relish : 5 tasses de poivrons pour 5 tasses de jalapeños, part réglable dans la limite de 10 tasses de poivrons. Niveaux de la page : aucune de ces fiches ne mesure le piquant du pot. Recettes détaillées dans « Condiments »."
+          "fr": "NCHFP Golden Pepper Jelly : 5 tasses de poivrons jaunes doux pour 1/2 tasse de serranos, que la fiche dit forts ; commencer avec un piment fort peu piquant. Comparaison de la page : un serrano pour dix poivrons en volume, contre la moitié de jalapeños pour la relish et 1 tasse et demie de serranos pour 8 tasses de tomates dans la sauce ; aucune fiche ne mesure le piquant du pot, ce sont des repères. Recette détaillée dans « Condiments »."
         },
         "sources": [
           {
             "label": "NCHFP, Golden Pepper Jelly (recette testée)",
             "url": "https://nchfp.uga.edu/how/make-jam-jelly/jellies/golden-pepper-jelly/",
-            "grade": "B"
-          },
-          {
-            "label": "NCHFP, Hot Pepper Relish (recette testée)",
-            "url": "https://nchfp.uga.edu/how/pickle/relishes-salads/hot-pepper-relish/",
             "grade": "B"
           }
         ]
@@ -157,7 +163,7 @@
         "fr": "Piquant : des piments forts"
       },
       "text": {
-        "fr": "La sauce testée contient des serranos. Les piments au vinaigre pour l’étagère mêlent des forts et des doux."
+        "fr": "La sauce testée contient des serranos. La relish est moitié jalapeños, et sa fiche la dit assez forte."
       },
       "block": {
         "kind": "infoRow",
@@ -166,18 +172,26 @@
             "fr": "Sauce testée : « Sauce pimentée simple »."
           },
           {
+            "fr": "Relish : « Condiments »."
+          },
+          {
             "fr": "Piments au vinaigre pour l’étagère : « Pickles de piments »."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "NCHFP Easy Hot Sauce : 1 tasse et demie de serranos épépinés et hachés pour 8 tasses de tomates en conserve (voir « Sauce pimentée simple »). NCHFP Pickled Hot Peppers : 4 livres de piments forts longs et 3 livres de piments doux (voir « Pickles de piments »). Aucune fiche ne donne de chiffre de piquant du produit fini. Les plages Scoville des fiches variétés viennent souvent de vendeurs (grade D) et ne servent jamais seules. Les gants et l’adulte sont des règles de ces fiches."
+          "fr": "NCHFP Easy Hot Sauce : 1 tasse et demie de serranos épépinés et hachés pour 8 tasses de tomates en conserve (voir « Sauce pimentée simple »). NCHFP Hot Pepper Relish : 5 tasses de jalapeños pour 5 tasses de poivrons, « fairly hot » ; part réglable jusqu’à 10 tasses de poivrons au total. NCHFP Pickled Hot Peppers : 4 livres de piments forts longs et 3 livres de piments doux (voir « Pickles de piments »). Aucune fiche ne donne de chiffre de piquant du produit fini. Les plages Scoville des fiches variétés viennent souvent de vendeurs (grade D) et ne servent jamais seules. Repères de la page, pas une mesure."
         },
         "sources": [
           {
             "label": "NCHFP, Easy Hot Sauce (recette testée)",
             "url": "https://nchfp.uga.edu/how/can/how-do-i-can-tomatoes/easy-hot-sauce/",
+            "grade": "B"
+          },
+          {
+            "label": "NCHFP, Hot Pepper Relish (recette testée)",
+            "url": "https://nchfp.uga.edu/how/pickle/relishes-salads/hot-pepper-relish/",
             "grade": "B"
           },
           {
@@ -238,16 +252,19 @@
       "id": "repere",
       "icon": "ruler",
       "title": {
-        "fr": "Un repère, pas une mesure"
+        "fr": "Goûte avant de servir"
       },
       "text": {
-        "fr": "Ces niveaux sont des repères. Deux fruits d’une même plante peuvent piquer différemment : goûte toujours un tout petit morceau d’abord."
+        "fr": "Deux fruits d’une même plante peuvent piquer différemment. Goûte toujours un tout petit morceau d’abord."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Goûter : « Manger un piment frais »."
+            "fr": "Pour goûter, retire les gants et lave-toi les mains."
+          },
+          {
+            "fr": "Un piment très fort, un enfant ne le goûte jamais."
           },
           {
             "fr": "Doser : « Doser le piment dans un plat »."
@@ -259,7 +276,7 @@
       },
       "details": {
         "text": {
-          "fr": "Les niveaux sont des repères de la page, d’après les mots des fiches (« doux », « fort ») : aucune recette lue ne mesure le piquant d’un plat, et aucune étude lue ne dit comment adoucir un plat déjà trop fort (voir « Doser le piment dans un plat »). La force varie d’un fruit à l’autre (Zamljen 2021, voir « Manger un piment frais »). Goûter : règle de « Manger un piment frais ». Retirer le blanc et les graines adoucit : « Retirer graines et placenta »."
+          "fr": "Aucune recette lue ne mesure le piquant d’un plat, et aucune étude lue ne dit comment adoucir un plat déjà trop fort (voir « Doser le piment dans un plat »). La force varie d’un fruit à l’autre (Zamljen 2021, voir « Manger un piment frais »). Goûter : règle de « Manger un piment frais » (gants retirés, mains lavées, jamais de piment très fort pour un enfant). Retirer le blanc et les graines adoucit : « Retirer graines et placenta »."
         },
         "sources": [
           {
@@ -288,13 +305,13 @@
         "kind": "doDont",
         "do": [
           {
-            "fr": "Des gants en plastique ou en caoutchouc."
+            "fr": "Des gants, une fenêtre ouverte, les mains lavées ensuite."
           },
           {
-            "fr": "Une fenêtre ouverte."
+            "fr": "Si ça touche l’œil : rince tout de suite à l’eau, et appelle un adulte en même temps."
           },
           {
-            "fr": "Un lavage des mains au savon, ensuite."
+            "fr": "Voir « Que faire en cas de contact avec les yeux ? »."
           }
         ],
         "dont": [
@@ -302,13 +319,13 @@
             "fr": "Toucher ton visage ou tes yeux."
           },
           {
-            "fr": "T’approcher de la casserole ou des bocaux chauds."
+            "fr": "Frotter ton œil."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "NCHFP (recettes citées) : gants en plastique ou en caoutchouc pour manipuler et couper les piments forts, ne pas se toucher le visage. Poison Control : fenêtres ouvertes en cuisant des piments forts, œil rincé 15 minutes (voir « Que faire en cas de contact avec les yeux ? »). Qu’un adulte fasse tout est une prudence de la page : aucune source lue ne traite des enfants."
+          "fr": "NCHFP (recettes citées) : gants en plastique ou en caoutchouc pour manipuler et couper les piments forts, ne pas se toucher le visage. Poison Control : fenêtres ouvertes en cuisant des piments forts, œil rincé 15 minutes à l’eau tiède. Qu’un adulte fasse tout est une prudence de la page : aucune source lue ne traite des enfants."
         },
         "sources": [
           {
