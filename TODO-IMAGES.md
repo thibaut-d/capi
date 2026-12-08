@@ -2654,3 +2654,22 @@ Aucune photo libre posée. Deux images seraient utiles.
 - Style : illustration pinceau sur fond ivoire, aucun texte dans l'image
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Brief : à gauche un œil sobre devant une lampe, à droite une feuille de piment devant la même lampe. Deux faisceaux de couleurs différentes qui arrivent sur chacun, pour montrer que l'œil et la feuille ne comptent pas la lumière de la même façon. Aucune unité écrite.
+
+## Pages Comprendre le piment : piments sauvages (2026-12-08)
+
+Trois photos libres posées (chiltepin de Sonora, chacoense en pot, cardenasii de Tarija). Deux images seraient encore utiles.
+
+### guide/cultiver-un-piment-sauvage-chez-soi/ombre-d-un-arbuste.webp
+- Statut : todo
+- Écran : cultiver-un-piment-sauvage-chez-soi / quelle-lumiere
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste éditorial, lumière douce de sous-bois, charte § 2
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief : un petit arbuste à fruits rouges ronds, minuscules, au pied d'un arbre plus grand, avec une tache de soleil du matin sur un côté et l'ombre de l'arbre de l'autre. Aucun texte, aucune personne, aucun marquage d'espèce précis.
+
+### guide/recolte-sauvage-et-respect-des-populations/des-fruits-pour-les-oiseaux.webp
+- Statut : todo
+- Écran : recolte-sauvage-et-respect-des-populations / des-oiseaux
+- Taille : 1200 × 900, paysage 4:3
+- Source préférée : photo libre d'un oiseau sur un piment sauvage (Commons), licence à lire sur la page du fichier. À défaut, photoréaliste généré et signalé.
+- Brief : un petit oiseau posé près de minuscules fruits rouges ronds sur un arbuste sauvage, fond de broussaille douce.

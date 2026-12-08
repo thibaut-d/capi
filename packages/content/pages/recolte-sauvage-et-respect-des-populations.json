@@ -1,0 +1,245 @@
+{
+  "id": "recolte-sauvage-et-respect-des-populations",
+  "domain": "29-botanique",
+  "title": {
+    "fr": "Récolte sauvage et respect des populations"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras pourquoi on ne cueille pas de piment sauvage dans la nature et où trouver des graines autrement."
+  },
+  "brief": {
+    "fr": "Décision du propriétaire : ne jamais encourager la cueillette dans la nature. La page dit pourquoi (récolte commerciale de chiltepin, chacoense arraché à Catamarca, oiseaux) et que les lois et permis varient, sans inventer de règle par pays : seul le principe du Protocole de Nagoya est cité (CBD, B). Les pages du Service des forêts américain ont répondu 403 : non citées. Graines issues de culture, jamais un sachet ne prouve l'espèce. Aucune quantité de prélèvement sans risque n'est donnée par les sources."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "laisse-les",
+      "icon": "leaf",
+      "title": {
+        "fr": "Laisse-les dans la nature"
+      },
+      "text": {
+        "fr": "Ne cueille pas de piment sauvage dans la nature, ni fruits, ni graines, ni plants. Cherche plutôt des graines venues d'une culture."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Demander ou acheter des graines issues de culture."
+          },
+          {
+            "fr": "Laisser les fruits aux oiseaux."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Cueillir des fruits ou des graines dans la nature."
+          },
+          {
+            "fr": "Arracher un plant pour le replanter chez soi."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Règle du guide : ne rien prélever dans la nature. Elle s'appuie sur les écrans suivants : une récolte commerciale déjà importante, des populations locales jugées en danger potentiel, des fruits qui nourrissent des oiseaux. Aucune source lue ne propose une façon de prélever qui serait sans risque pour une population sauvage."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "deja-sous-pression",
+      "icon": "flag",
+      "title": {
+        "fr": "Des plants déjà sous pression"
+      },
+      "text": {
+        "fr": "Des piments sauvages sont déjà récoltés en grand. Au Mexique, on estime à 50 tonnes la récolte annuelle de chiltepin."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Chiltepin : environ 50 tonnes par an, surtout au Sonora."
+          },
+          {
+            "fr": "Chacoense, vallée centrale de Catamarca en Argentine : des tiges coupées, ou des plants arrachés, pour vendre le fruit."
+          },
+          {
+            "fr": "Dans cette vallée, environ 17 plants par hectare."
+          },
+          {
+            "fr": "Les auteurs demandent de protéger ces populations à court terme."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Wikipédia (E) : estimation de 50 tonnes de chiltepin récoltées chaque année au Mexique, surtout à Sonora ; aucune source n'est lue ici pour ce chiffre. Murúa et al. (2025, B) : il n'existe aucun registre de culture commerciale du chacoense, donc le fruit vendu dans la région vient de populations sauvages ; la récolte consiste à couper des tiges productives ou arracher des plants entiers ; densité moyenne de 17,2 plants par hectare, jugée « moyenne » ; les auteurs écrivent qu'il faut « proteger y conservar las poblaciones […] a corto plazo ». Native Seeds/SEARCH (C) cite la récolte avec l'urbanisation, le pâturage et la coupe des arbres nourrices parmi les causes du recul des chiltepins sauvages. Barboza et al. (2022, A) jugent préliminairement menacée une bonne partie des espèces sauvages : voir « Espèces sauvages de Capsicum »."
+        },
+        "sources": [
+          {
+            "label": "Wikipédia (anglais), « Capsicum annuum var. glabriusculum »",
+            "url": "https://en.wikipedia.org/wiki/Capsicum_annuum_var._glabriusculum",
+            "grade": "E"
+          },
+          {
+            "label": "Murúa et al. (2025), Colecta de germoplasma y caracterización ecológica de Ají del Monte (Capsicum chacoense) en el Valle Central de Catamarca, Horticultura Argentina 44(114)",
+            "url": "https://www.horticulturaar.com.ar/es/articulos/colecta-de-germoplasma-y-caracterizacion-ecologica-de-aji-del-monte-capsicum-chacoense-hunz-en-el-valle-central-de-catamarca-argentina.html",
+            "grade": "B"
+          },
+          {
+            "label": "Native Seeds/SEARCH, « Del Rio Chiltepin »",
+            "url": "https://www.nativeseeds.org/pages/del-rio-chiltepin",
+            "grade": "C"
+          },
+          {
+            "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "des-oiseaux",
+      "icon": "fruit",
+      "title": {
+        "fr": "Les fruits nourrissent des oiseaux"
+      },
+      "text": {
+        "fr": "Des oiseaux mangent ces fruits et emportent les graines. Prendre les fruits, c'est leur en laisser moins."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Qui sème ces piments : voir « Les oiseaux, disperseurs des piments sauvages »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Barboza et al. (2022, A) rapportent que les fruits de Capsicum sont mangés de jour par des communautés d'oiseaux et que les oiseaux frugivores sont probablement les disperseurs légitimes. Le détail est dans la page « Les oiseaux, disperseurs des piments sauvages ». Dire que cueillir réduit la part des oiseaux est un raisonnement du guide : aucune source lue ne mesure l'effet d'une cueillette sur la dispersion."
+        },
+        "sources": [
+          {
+            "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "des-regles-qui-varient",
+      "icon": "book",
+      "title": {
+        "fr": "Des règles qui varient"
+      },
+      "text": {
+        "fr": "Selon le pays, le terrain et l'espèce, cueillir peut demander un permis ou être interdit. Renseigne-toi avant, auprès de l'autorité du lieu."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Là où le Protocole de Nagoya s'applique, l'accès à des ressources génétiques peut demander un accord préalable et un permis."
+          },
+          {
+            "fr": "Un terrain public ou privé a ses propres règles."
+          },
+          {
+            "fr": "Ce guide ne donne pas de règle pays par pays : ce serait inventer."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Convention sur la diversité biologique (B), présentation du Protocole de Nagoya : les mesures nationales doivent « establish clear rules and procedures for prior informed consent and mutually agreed terms » et prévoir « the issuance of a permit or equivalent when access is granted » ; le texte s'adresse aux Parties au protocole, et la liste des pays concernés n'a pas été relue ici. « Un terrain a ses règles » est du bon sens, signalé comme tel. Aucune loi nationale ou locale n'a été lue : des pages du Service des forêts américain (autorisations de récolte, plante du chiltepin en Arizona) ont répondu 403, même avec Chrome, et ne sont pas citées. Demander à l'autorité du lieu (parc, forêt, mairie, propriétaire) reste la seule consigne sûre."
+        },
+        "sources": [
+          {
+            "label": "Convention sur la diversité biologique, présentation du Protocole de Nagoya sur l'accès et le partage des avantages",
+            "url": "https://www.cbd.int/abs/about/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "graines-autrement",
+      "icon": "label",
+      "title": {
+        "fr": "Des graines venues d'une culture"
+      },
+      "text": {
+        "fr": "Pour essayer un piment sauvage, choisis des graines produites en culture. Un nom d'espèce sur le sachet ne prouve pas que la graine est la bonne."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un sachet ne se vérifie pas : voir « Espèces sauvages de Capsicum »."
+          },
+          {
+            "fr": "Cultiver chez soi : voir « Cultiver un piment sauvage chez soi »."
+          },
+          {
+            "fr": "Pour le chiltepin, des fiches de variétés cultivées existent : voir « Chiltepin »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Barboza et al. (2022, A) notent que le cardenasii est conservé en herbier surtout à partir de plants cultivés, ses graines germant facilement ; c'est un exemple de piment sauvage déjà entretenu en culture, pas une règle. Tripodi et al. (2021, A), cités dans « Espèces sauvages de Capsicum », montrent que même des banques de graines se trompent d'espèce, surtout pour des hybrides : un nom de sachet ne suffit donc pas. Choisir des graines issues de culture est la règle du guide, sans source qui compare les provenances."
+        },
+        "sources": [
+          {
+            "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quantite-sans-risque",
+      "icon": "search",
+      "title": {
+        "fr": "Une quantité sans risque ?"
+      },
+      "text": {
+        "fr": "Aucune source lue ne donne une quantité de prélèvement sans risque pour ces plantes. Mieux vaut ne rien prendre."
+      },
+      "details": {
+        "text": {
+          "fr": "La page d'origine proposait de « prélever avec modération » ; aucune source lue ne définit cette modération, et la décision du propriétaire est de ne jamais encourager la cueillette dans la nature. Murúa et al. (2025, B) estiment que le chacoense de Catamarca est exploité de façon non durable et proposent des études pour bâtir des stratégies de conservation : les connaissances manquent encore."
+        },
+        "sources": [
+          {
+            "label": "Murúa et al. (2025), Colecta de germoplasma y caracterización ecológica de Ají del Monte (Capsicum chacoense) en el Valle Central de Catamarca, Horticultura Argentina 44(114)",
+            "url": "https://www.horticulturaar.com.ar/es/articulos/colecta-de-germoplasma-y-caracterizacion-ecologica-de-aji-del-monte-capsicum-chacoense-hunz-en-el-valle-central-de-catamarca-argentina.html",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ],
+  "related": [
+    "especes-sauvages-de-capsicum",
+    "les-oiseaux-disperseurs-des-piments-sauvages",
+    "les-piments-sauvages-dans-la-nature-chiltepin-ou-et-comment-ils-poussent",
+    "cultiver-un-piment-sauvage-chez-soi",
+    "les-especes-cultivees",
+    "chiltepin"
+  ],
+  "tags": [
+    "botanique",
+    "espece-sauvage",
+    "conservation"
+  ]
+}
