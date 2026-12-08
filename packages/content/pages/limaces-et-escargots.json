@@ -1,0 +1,381 @@
+{
+  "id": "limaces-et-escargots",
+  "domain": "24-maladies-ravageurs-lutte",
+  "scope": "universel",
+  "status": "published",
+  "body": [],
+  "title": {
+    "fr": "Limaces et escargots"
+  },
+  "level": 1,
+  "summary": {
+    "fr": "Tu sauras reconnaître les dégâts de limaces, les chercher la nuit et savoir quelles barrières ne protègent pas."
+  },
+  "brief": {
+    "fr": "Page du plan § 2.24 (chapitre Les bêtes du jardin). Sources B lues le 2026-12-08 : UC IPM (Snails and slugs), University of Maryland Extension (Slugs and snails : vegetables, piment cité comme hôte), RHS (essai de barrières de Wisley : page de l'expérience et article « How to stop slugs and snails », page biodiversité sur les limaces). Le plan note que cuivre, coquilles et laine sont sans effet en essai RHS : vérifié. L'essai porte sur des laitues, en pots de patio et en carrés surélevés, pas sur un piment. Désaccord montré : UC IPM conseille une barrière de cuivre, et la fiche « Limace et escargot » du guide dit qu'un anneau de cuivre peut arrêter les limaces : à signaler. Granulés : seulement ce que disent les sources, sans nom de produit ni dose. Image : photo déjà au manifeste (fiche Limace et escargot), sur de la sauge."
+  },
+  "related": [
+    "limace",
+    "trous-dans-les-feuilles",
+    "chenilles",
+    "ravageurs-d-hiver",
+    "biodiversite-et-auxiliaires-au-jardin",
+    "nematodes-auxiliaires",
+    "traiter-sans-nuire-aux-pollinisateurs",
+    "produits-de-culture-et-securite",
+    "piments-forts-et-animaux",
+    "cultiver-en-pot-exterieur",
+    "quel-ravageur-reconnaitre-en-un-coup-d-oeil"
+  ],
+  "tags": [
+    "limaces",
+    "escargots",
+    "ravageurs",
+    "barrières"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "leaf",
+      "title": {
+        "fr": "Des trous et de la bave"
+      },
+      "text": {
+        "fr": "Des trous irréguliers apparaissent au milieu des feuilles, et de petits plants peuvent être mangés entiers. Une traînée brillante, qui sèche en argent, le confirme."
+      },
+      "image": "organisms/limace/hero.webp",
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "La photo montre une limace sur de la sauge, pas sur un piment. Elle mange une feuille déjà trouée."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "University of Maryland Extension : les limaces mâchent des trous déchiquetés, petits à grands, surtout au milieu des feuilles plutôt que sur le bord, elles peuvent manger de petits semis entiers et elles laissent des traînées de bave argentées. La page cite les solanacées, dont l'aubergine, le piment, la pomme de terre et la tomate, comme plantes hôtes, et des trous ou des plages râpées sur les fruits du piment et de la tomate. UC IPM : la traînée de mucus argentée confirme que des limaces ou des escargots sont en cause, plutôt que d'autres bêtes comme les perce-oreilles ou les chenilles, qui font aussi des trous. Ils préfèrent les semis et les plantes à feuilles tendres. Aucune source lue ne décrit un piment adulte en pot ni ne dit si un plant à tige dure est atteint. La photo vient de Wikimedia Commons (Schlaghecken Josef, CC BY 4.0)."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Slugs and snails : vegetables",
+            "url": "https://extension.umd.edu/resource/slugs-and-snails-vegetables",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Snails and slugs",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-bete",
+      "icon": "search",
+      "title": {
+        "fr": "Elles sortent la nuit"
+      },
+      "text": {
+        "fr": "La limace n'a pas de coquille, l'escargot en a une en spirale. Le jour ils se cachent, et la nuit ils mangent, surtout par temps nuageux."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Cachettes du jour : sous les planches, les pierres, les pots et les mauvaises herbes"
+          },
+          {
+            "fr": "Ils préfèrent les semis et les plantes aux feuilles tendres"
+          },
+          {
+            "fr": "Le piment est cité parmi leurs plantes : feuilles, jeunes plants, fruits"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : les escargots et les limaces sont surtout actifs la nuit et par temps nuageux ; la première étape consiste à supprimer au maximum les endroits où ils se cachent le jour, comme les mauvaises herbes, les planches en bois, les pierres ou les pots de fleurs ; ils préfèrent les semis et les plantes à feuillage succulent. University of Maryland Extension : les solanacées, dont le piment, sont des plantes hôtes. Aucune de ces sources ne décrit un piment en pot ni ne donne de seuil pour agir. Les sources sont américaines : on ne sait pas quelles espèces sont les plus courantes chez toi."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Snails and slugs",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Slugs and snails : vegetables",
+            "url": "https://extension.umd.edu/resource/slugs-and-snails-vegetables",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verifier",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Comment vérifier ?"
+      },
+      "text": {
+        "fr": "La traînée argentée prouve que c'est une limace ou un escargot. Le plus sûr est d'aller voir la nuit, avec un adulte et une lampe."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Cherche la traînée argentée sur les feuilles, le pot et le sol."
+          },
+          {
+            "fr": "Soulève les cachettes : planches, pierres, soucoupes."
+          },
+          {
+            "fr": "À la nuit tombée, regarde les plants à la lampe, avec un adulte."
+          },
+          {
+            "fr": "Des trous sans traînée ? Des chenilles ou des perce-oreilles en font aussi."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : chercher les traînées de mucus argentées pour confirmer, parce que les perce-oreilles et les chenilles font des trous semblables ; ramasser à la main de nuit sur les plantes. University of Maryland Extension : ramasser les limaces la nuit ou les attirer vers des pièges. « Soucoupes » comme cachette est du bon sens : les sources citent pots, planches, pierres et débris. L'adulte qui accompagne la recherche de nuit et le lavage des mains sont des prudences de la page. Voir « Trous dans les feuilles » et « Chenilles »."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Snails and slugs",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Slugs and snails : vegetables",
+            "url": "https://extension.umd.edu/resource/slugs-and-snails-vegetables",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sans-produit",
+      "icon": "glove",
+      "title": {
+        "fr": "D'abord à la main"
+      },
+      "text": {
+        "fr": "Ramasse-les la nuit avec des gants, avec un adulte. Enlève les cachettes autour des pots."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Ramasse-les la nuit avec des gants, mets-les dans un sac fermé, puis lave-toi les mains."
+          },
+          {
+            "fr": "Enlève les cachettes près des pots : planches, pierres, feuilles mortes."
+          },
+          {
+            "fr": "Arrose près du lever du jour : les feuilles restent humides moins longtemps."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne jette pas le plant avant d'avoir cherché la traînée et confirmé la bête."
+          },
+          {
+            "fr": "Ne mets aucun granulé sans qu'un adulte ait lu l'étiquette : voir « Et les granulés ? »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : supprimer les cachettes (mauvaises herbes, planches, pierres, pots de fleurs), ramasser à la main la nuit, et arroser près du lever du soleil pour réduire la durée d'humidité du feuillage ou passer au goutte-à-goutte. University of Maryland Extension : supprimer les mauvaises herbes basses, les débris et les pierres, améliorer l'aération, exposer le lieu au soleil, couvrir les semis d'un voile, et ramasser la nuit. UC IPM décrit aussi une planche posée au sol sur de petites cales, soulevée chaque jour pour enlever ce qui s'y cache, et un piège à bière enterré au ras du sol, vidé chaque jour : la page ne les reprend pas faute de test sur un piment en pot. « Sac fermé, puis lave-toi les mains » et « avec un adulte » sont des prudences de la page. « Ne jette pas le plant avant de confirmer » est la règle commune du guide : aucune source lue ne dit que ces bêtes tuent un piment adulte."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Snails and slugs",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Slugs and snails : vegetables",
+            "url": "https://extension.umd.edu/resource/slugs-and-snails-vegetables",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "barrieres",
+      "icon": "shield",
+      "title": {
+        "fr": "Les barrières : peu fiables"
+      },
+      "text": {
+        "fr": "Dans un essai britannique, ni le ruban de cuivre, ni les coquilles d'œuf, ni la laine, ni le gravier n'ont protégé des laitues. Les plants protégés étaient autant mangés."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Testés : ruban de cuivre, coquilles d'œuf, granulés de laine, gravier tranchant, écorce de pin"
+          },
+          {
+            "fr": "Lieu : 108 laitues, en pots de patio et en carrés surélevés, pendant six semaines"
+          },
+          {
+            "fr": "Résultat : autant de dégâts avec ou sans barrière"
+          },
+          {
+            "fr": "D'autres sources conseillent le cuivre : les avis divergent"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "RHS (Royal Horticultural Society, essai de Wisley) : chaque barrière formait un cercle complet autour d'une laitue, sur 108 laitues réparties entre des pots de patio et des carrés surélevés, pendant six semaines. Le cuivre était posé en ruban autour des pots et en collerettes dans le sol. Les laitues protégées et non protégées ont subi des dégâts semblables, et la RHS conclut que ces barrières peuvent être peu fiables et inefficaces. Elle écrit aussi que certaines études montrent un effet répulsif du cuivre. UC IPM, au contraire, conseille une barrière de cuivre autour des jardins et des bacs, et écrit que les coquilles d'œuf et le marc de café n'ont pas montré d'effet. La page garde le résultat de l'essai le plus direct : un essai répété en pots, mais sur de la laitue, pas sur un piment. Aucune source lue ne teste une barrière sur un piment. Le guide ne conseille donc aucune de ces barrières : les cachettes, le ramassage et l'arrosage du matin passent avant."
+        },
+        "sources": [
+          {
+            "label": "RHS, Gastropod barriers experiment (Wisley)",
+            "url": "https://www.rhs.org.uk/science/plant-health-in-gardens/entomology/rhs-projects-on-plant-pests/gastropod-barriers-experiment",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, How to stop slugs and snails : what works?",
+            "url": "https://www.rhs.org.uk/science/articles/stop-slugs-and-snails",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, Slugs and snails (biodiversité)",
+            "url": "https://www.rhs.org.uk/biodiversity/slugs",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Snails and slugs",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "allies",
+      "icon": "ornamental",
+      "title": {
+        "fr": "Des alliés qui en mangent"
+      },
+      "text": {
+        "fr": "Des oiseaux, des crapauds, des hérissons et des carabes mangent limaces et escargots. Des nématodes spécialisés existent aussi, pour une terre humide et tiède."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Oiseaux, grenouilles, crapauds, hérissons, orvets et carabes en mangent"
+          },
+          {
+            "fr": "Des nématodes visent seulement les mollusques, dans une terre de 5 à 20 °C"
+          },
+          {
+            "fr": "Voir « Biodiversité et auxiliaires au jardin »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "RHS (page sur les limaces) : certains oiseaux, grenouilles, crapauds, hérissons, orvets et carabes mangent limaces et escargots, et la RHS encourage ces prédateurs. La lutte biologique par nématodes est spécifique aux mollusques, elle marche du début du printemps au début de l'automne, il lui faut une terre humide et tiède, de 5 à 20 °C, et elle peut être moins efficace en sol argileux lourd. University of Maryland Extension : encourager crapauds, oiseaux, tortues et coléoptères prédateurs. La RHS ne dit rien des pots en particulier. Cette lutte par nématodes est une autre méthode que celle de la page « Nématodes auxiliaires », qui décrit un nématode contre les larves de sciarides : le guide ne généralise pas d'une espèce à l'autre."
+        },
+        "sources": [
+          {
+            "label": "RHS, Slugs and snails (biodiversité)",
+            "url": "https://www.rhs.org.uk/biodiversity/slugs",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Slugs and snails : vegetables",
+            "url": "https://extension.umd.edu/resource/slugs-and-snails-vegetables",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "granules",
+      "icon": "flask",
+      "title": {
+        "fr": "Et les granulés ?"
+      },
+      "text": {
+        "fr": "Les granulés anti-limaces peuvent être dangereux pour les chiens, les chats, les enfants et la faune, selon le produit. Un adulte lit l'étiquette et suit la loi du pays."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Un adulte étale l'appât avec des gants, en suivant l'étiquette. Il le fait de une heure après le coucher du soleil jusqu'à deux heures avant le lever."
+          },
+          {
+            "fr": "Phosphate de fer : plus sûr que le métaldéhyde pour les chiens, les enfants et la faune. Lis l'étiquette."
+          },
+          {
+            "fr": "Métaldéhyde : très toxique pour les chiens et les chats. Pas là où enfants et animaux passent."
+          },
+          {
+            "fr": "Étale un peu d'appât près des murs, jamais en tas."
+          },
+          {
+            "fr": "Avalé, dans l'œil ou sur la peau : voir « Produits de culture et sécurité »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : les appâts au phosphate de fer sont plus sûrs autour des chiens, des enfants et de la faune sauvage ; les appâts au métaldéhyde sont particulièrement toxiques pour les chiens et les chats ; on répand l'appât près des murs et des clôtures ou dans des endroits humides et abrités, et on ne l'entasse jamais, surtout pour les produits les plus dangereux. University of Maryland Extension : les appâts au phosphate de fer ou à l'EDTA ferrique peuvent servir dans les jardins potagers de maison et sont « moins toxiques » pour les animaux domestiques, en suivant l'étiquette. RHS : elle déconseille les granulés, même biologiques, car ils ont des effets négatifs sur la faune du jardin : c'est le désaccord de ces sources, et le guide suit la plus prudente. Aucune source lue ne dit quels produits se vendent aux particuliers chez toi : aucun nom de produit ni aucune dose ne sont repris. L'heure est la règle commune du guide : voir « Traiter sans nuire aux pollinisateurs ». « Un adulte », « avec des gants » et « avalé, dans l'œil ou sur la peau » renvoient aux prudences communes du guide : voir « Produits de culture et sécurité » et « Que faire en cas de contact avec les yeux ? »."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Snails and slugs",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Slugs and snails : vegetables",
+            "url": "https://extension.umd.edu/resource/slugs-and-snails-vegetables",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, How to stop slugs and snails : what works?",
+            "url": "https://www.rhs.org.uk/science/articles/stop-slugs-and-snails",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "aide",
+      "icon": "eye",
+      "title": {
+        "fr": "Quand demander de l'aide ?"
+      },
+      "text": {
+        "fr": "Si tu hésites, un adulte fait identifier la bête. Il s'adresse à un laboratoire, à un service de conseil agricole, ou envoie une photo à un service d'identification."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Des trous mais aucune traînée ? D'autres bêtes en font : voir « Trous dans les feuilles »."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : les perce-oreilles et les chenilles font aussi des trous, et la traînée argentée est le signe qui tranche. Laboratoire, service de conseil agricole, photo envoyée à un service d'identification : ce sont les trois voies du guide, aucune source lue ne les décrit pour cette bête."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Snails and slugs",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

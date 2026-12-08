@@ -2780,3 +2780,39 @@ Aucune photo libre posée : Commons n'a pas été fouillé pour ces signes, et a
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Prompt : Photographie éditoriale réaliste, objectif macro, lumière naturelle douce. Le bas d'un jeune plant de piment : les trois plus vieilles feuilles sont creusées en coupe et froissées, jaunes entre les nervures restées vertes, avec de petites taches brunes sèches le long du bord ; les feuilles du haut sont vertes et normales. Fond neutre calme. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
+
+## Pages Bêtes : nématodes, araignées rouges, cochenilles, limaces (2026-12-08)
+
+Trois pages reprennent une photo libre déjà au manifeste (toile de tétranyques sur un piment, cochenilles farineuses sur un clivia, limace sur de la sauge). Aucune photo libre de racines à galles, de cochenille à bouclier ni de limace sur un piment n'a été posée : Commons n'a pas été fouillé pour ces signes. Quatre images seraient utiles, photoréalistes et signalées comme générées, sans texte.
+
+### guide/nematodes/racines-a-galles.webp
+- Statut : todo
+- Écran : nematodes / galles
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, objectif macro, lumière naturelle douce. Les racines lavées d'un plant de piment posées sur un fond neutre calme : des boules irrégulières, dures, de la couleur de la racine (blanc crème) et d'environ trois millimètres de large, collées le long des racines fines, à côté d'un plant sain aux racines lisses. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
+
+### guide/nematodes/galle-ou-nodosite.webp
+- Statut : todo
+- Écran : nematodes / pas-une-nodosite
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, objectif macro, lumière naturelle douce. Côte à côte sur un fond neutre calme : à gauche des racines de pois avec de petites boules rondes et molles, dont une coupée en deux montre un intérieur rose ; à droite des racines avec des boules irrégulières et dures de la couleur de la racine, dont une coupée montre un centre blanc grisâtre. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
+
+### guide/cochenilles/cochenilles-a-bouclier-sur-tige.webp
+- Statut : todo
+- Écran : cochenilles / trois-sortes
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, objectif macro, lumière naturelle douce. Une tige de piment en pot avec, près d'un nœud, de petites bosses brunes, plates et ovales, collées à la tige, et un amas blanc cotonneux de cochenilles farineuses un peu plus bas ; quelques gouttes brillantes de miellat sur une feuille. Fond neutre calme. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
+
+### guide/limaces-et-escargots/limace-sur-piment.webp
+- Statut : todo
+- Écran : limaces-et-escargots / ce-que-tu-vois
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière douce de fin de journée. Un jeune plant de piment en pot dehors, sur une feuille de grands trous irréguliers aux bords lisses et une traînée brillante qui sèche en argent, et une limace grise sur le bord du pot. Fond calme. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.

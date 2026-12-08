@@ -1,0 +1,398 @@
+{
+  "id": "cochenilles",
+  "domain": "24-maladies-ravageurs-lutte",
+  "scope": "universel",
+  "status": "published",
+  "body": [],
+  "title": {
+    "fr": "Cochenilles"
+  },
+  "level": 2,
+  "summary": {
+    "fr": "Tu sauras reconnaître les cochenilles farineuses, molles et à bouclier, et comprendre le rôle du miellat et des fourmis."
+  },
+  "brief": {
+    "fr": "Page du plan § 2.24 (chapitre Les bêtes du jardin). Sources B lues le 2026-12-08 : UC IPM (Mealybugs), UC IPM (Scales), UC IPM (Ants), Iowa State (Scale insects on houseplants). Aucune ne décrit un piment : UC IPM parle de jardins, de serres et de plantes d'intérieur, Iowa State de plantes d'intérieur. Aucune ne classe les cochenilles parmi les bêtes courantes du piment. Aucune dose. Plan : reconnaître les trois sortes, miellat et fourmis, vérifier, gestes à la main d'abord, alliés, produits seulement dans les détails. Image : photo déjà au manifeste (fiche Cochenille farineuse), sur un clivia, dit visiblement."
+  },
+  "related": [
+    "cochenille-farineuse",
+    "feuilles-collantes",
+    "petites-betes-sous-les-feuilles",
+    "pucerons",
+    "mettre-un-nouveau-plant-en-quarantaine",
+    "hygiene-du-materiel",
+    "savon-noir-et-savons-insecticides",
+    "huile-de-neem",
+    "traiter-sans-nuire-aux-pollinisateurs",
+    "biodiversite-et-auxiliaires-au-jardin",
+    "auxiliaires-acariens-predateurs-et-parasitoides",
+    "produits-de-culture-et-securite",
+    "quel-ravageur-reconnaitre-en-un-coup-d-oeil"
+  ],
+  "tags": [
+    "cochenilles",
+    "cochenilles farineuses",
+    "miellat",
+    "ravageurs"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "leaf",
+      "title": {
+        "fr": "Des amas blancs ou des bosses"
+      },
+      "text": {
+        "fr": "Des amas blancs comme du coton, ou de petites bosses brunes, restent collés aux tiges et aux feuilles. Ce sont des cochenilles, des insectes qui sucent la sève."
+      },
+      "image": "organisms/cochenille-farineuse/hero.webp",
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "La photo montre des cochenilles farineuses sur un clivia, une plante d'intérieur. Ce n'est pas un piment."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM (Mealybugs) : les adultes sont en grande majorité des femelles sans ailes, ovales, segmentées et couvertes de cire, et un signe d'attaque est la présence de masses d'œufs blanches et cotonneuses sur la plante. UC IPM (Scales) : les couvercles des adultes mesurent de 1/25 à 1/4 de pouce (environ 1 à 6 mm). Iowa State : la plupart des cochenilles sont beige ou brunes, de 1/16 à 1/4 de pouce, avec un couvercle cireux ou en coquille, bombé ou plat et ovale, sur les tiges ou les feuilles. Elles sucent la sève. Aucune de ces sources ne décrit un piment, et aucune ne dit que les cochenilles sont fréquentes sur le piment : le guide ne les classe pas parmi les bêtes les plus courantes. La photo vient de Wikimedia Commons (Sinikka Halme, CC BY-SA 4.0)."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Mealybugs",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/mealybugs/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Scales",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/scales/",
+            "grade": "B"
+          },
+          {
+            "label": "Iowa State University Extension, Scale insects on houseplants",
+            "url": "https://yardandgarden.extension.iastate.edu/encyclopedia/scale-insects-houseplants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trois-sortes",
+      "icon": "search",
+      "title": {
+        "fr": "Trois sortes à distinguer"
+      },
+      "text": {
+        "fr": "On distingue les cochenilles farineuses, les cochenilles molles et celles à bouclier. Le miellat et le couvercle aident à les reconnaître."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Farineuse : insecte mou, ovale, couvert de cire blanche, avec des sacs d'œufs cotonneux"
+          },
+          {
+            "fr": "Molle : plus grosse et bombée, couvercle qui ne se détache pas, fait du miellat"
+          },
+          {
+            "fr": "À bouclier : toute petite et plate, couvercle qui se soulève, pas de miellat"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM (Scales) : les cochenilles à bouclier sont minuscules et plates, leur couvercle plat se soulève en général, et elles ne produisent pas de miellat. Les cochenilles molles sont plus grosses, plus arrondies et bombées, leur couvercle ne se détache pas, et elles produisent du miellat. UC IPM (Mealybugs) : les femelles pondent dans un sac cotonneux, sauf la cochenille à longue queue, qui met bas des petits vivants et ne fait pas de sac. La page UC IPM sur les cochenilles à bouclier ne décrit pas les cochenilles farineuses : elle cite deux espèces qui y ressemblent mais ont une autre biologie. Les sources ne donnent pas de moyen de distinguer les espèces sans spécialiste : voir « Quand demander de l'aide ? »."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Scales",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/scales/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Mealybugs",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/mealybugs/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "miellat-et-fourmis",
+      "icon": "drop",
+      "title": {
+        "fr": "Du miellat et des fourmis"
+      },
+      "text": {
+        "fr": "Le miellat est un jus sucré et collant rejeté par les cochenilles. Un champignon noir, la fumagine, y pousse, et les fourmis le cherchent."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Des feuilles collantes ou brillantes : cherche des cochenilles"
+          },
+          {
+            "fr": "Des fourmis sur le plant : elles protègent les cochenilles de leurs ennemis"
+          },
+          {
+            "fr": "Une cochenille à bouclier ne fait pas de miellat"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM (Scales) : les cochenilles molles laissent un miellat collant, sur lequel se développe de la fumagine noire, et les fourmis attirées par le miellat protègent les cochenilles de leurs ennemis naturels. UC IPM (Ants) : les fourmis protègent et soignent les insectes à miellat, dont les cochenilles molles, les cochenilles farineuses, les pucerons et les aleurodes. UC IPM (Mealybugs) : le miellat peut couvrir les feuilles, et il faut éloigner les fourmis d'un plant atteint. Iowa State : le miellat laisse un résidu brillant et collant sur lequel pousse la fumagine. Un miellat collant peut aussi venir d'autres bêtes, comme les pucerons : voir « Feuilles collantes » et « Pucerons ». Les sources lues ne disent pas combien de fourmis ni quelle espèce."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Scales",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/scales/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Ants",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/ants/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Mealybugs",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/mealybugs/",
+            "grade": "B"
+          },
+          {
+            "label": "Iowa State University Extension, Scale insects on houseplants",
+            "url": "https://yardandgarden.extension.iastate.edu/encyclopedia/scale-insects-houseplants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verifier",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Où regarder ?"
+      },
+      "text": {
+        "fr": "Les cochenilles se cachent dans les coins abrités du plant. Regarde-les à la lumière, avec une loupe si tu en as une."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Regarde les nœuds, les tiges près de la terre et le creux entre tige et feuille."
+          },
+          {
+            "fr": "Retourne les feuilles et regarde le dessous."
+          },
+          {
+            "fr": "Cherche du miellat : feuilles collantes, fumagine noire, fourmis."
+          },
+          {
+            "fr": "Regarde aussi les plants voisins, le pot et le tuteur."
+          },
+          {
+            "fr": "Tu hésites ? Voir « Quand demander de l'aide ? »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM (Mealybugs) : les cochenilles farineuses vivent souvent dans les endroits protégés de la plante, comme le collet, les fourches des branches et les tiges près du sol. UC IPM (Scales) : les jeunes, appelées « crawlers », sont jaunes à orangées et seules mobiles, et elles se fixent et commencent à se nourrir un à deux jours après leur naissance. D'où « regarde aussi les plants voisins ». « Le pot et le tuteur » est une prudence de la page : aucune source lue ne les cite pour le piment. Un piment hiverné ou gardé dedans est le cas que les sources lues ne décrivent pas."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Mealybugs",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/mealybugs/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Scales",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/scales/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sans-produit",
+      "icon": "glove",
+      "title": {
+        "fr": "D'abord à la main"
+      },
+      "text": {
+        "fr": "Avec des gants, retire les cochenilles à la main ou coupe la partie atteinte. Sur un plant robuste, un jet d'eau fort peut en faire tomber."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Retire les cochenilles à la main, ou coupe la partie atteinte avec des ciseaux propres."
+          },
+          {
+            "fr": "Mets ce que tu retires dans un sac fermé, puis à la poubelle, pas au compost."
+          },
+          {
+            "fr": "Sur un plant robuste, répète un jet d'eau fort tous les quelques jours."
+          },
+          {
+            "fr": "Éloigne les fourmis et, par prudence, éloigne le plant atteint des autres."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne jette pas un plant avant qu'un adulte ait confirmé la bête."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM (Mealybugs) : ramasser les insectes à la main ou tailler les parties atteintes, un jet d'eau fort sur un plant robuste, à répéter tous les quelques jours selon les besoins, éloigner les fourmis, et regarder les plants avant de les faire entrer chez soi. Iowa State : enlever ou frotter les cochenilles est long et ne convient qu'à de petits plants à grandes feuilles ; pour un plant qui repousse après la taille, on retire les tiges très atteintes puis on traite le reste. Aucune de ces sources ne décrit un piment. Un jet d'eau ne délogera pas une cochenille à bouclier fixée : aucune source lue ne le dit, c'est un geste décrit pour les farineuses exposées. « Sac fermé, puis poubelle, pas au compost », « avec des ciseaux propres » et « éloigne le plant atteint » sont des prudences du guide (voir « Hygiène du matériel »). Le plant n'est jeté qu'après confirmation par un adulte."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Mealybugs",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/mealybugs/",
+            "grade": "B"
+          },
+          {
+            "label": "Iowa State University Extension, Scale insects on houseplants",
+            "url": "https://yardandgarden.extension.iastate.edu/encyclopedia/scale-insects-houseplants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "allies",
+      "icon": "ornamental",
+      "title": {
+        "fr": "Des alliés qui en mangent"
+      },
+      "text": {
+        "fr": "Une coccinelle des cochenilles, de petites guêpes parasites et des chrysopes en mangent. Un produit large peut les tuer, et les fourmis les écartent."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "La coccinelle Cryptolaemus est un grand mangeur de cochenilles farineuses"
+          },
+          {
+            "fr": "Une cochenille parasitée peut garder un petit trou rond de sortie"
+          },
+          {
+            "fr": "Voir « Auxiliaires : acariens prédateurs et parasitoïdes »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM (Mealybugs) : la coccinelle des cochenilles farineuses (Cryptolaemus montrouzieri) est l'un des principaux prédateurs dans beaucoup de régions, mais elle ne supporte pas les hivers froids ; les autres ennemis sont des guêpes parasites, des chrysopes et des araignées. UC IPM (Scales) : de petites guêpes parasites et de nombreux prédateurs attaquent les cochenilles à bouclier et molles, dont des coccinelles ; une cochenille parasitée peut paraître gonflée ou plus sombre et garder un trou rond de sortie. Pour les protéger : limiter les fourmis, éviter la poussière et les insecticides persistants à large spectre, qui nuisent aux ennemis naturels et aux pollinisateurs, et faire pousser des fleurs. Aucune source lue ne teste ces alliés sur un piment en pot, ni ne dit combien en lâcher."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Mealybugs",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/mealybugs/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Scales",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/scales/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "produits",
+      "icon": "flask",
+      "title": {
+        "fr": "Et les produits ?"
+      },
+      "text": {
+        "fr": "La cire des adultes repousse la plupart des produits. Un adulte lit l'étiquette et suit la loi du pays."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Un adulte traite avec des gants, sans respirer le brouillard, en suivant l'étiquette."
+          },
+          {
+            "fr": "Il traite de une heure après le coucher du soleil jusqu'à deux heures avant le lever. Pas sur des fleurs ouvertes."
+          },
+          {
+            "fr": "Dans l'œil : rince à l'eau au moins 15 minutes, 20 si possible, sans frotter, et appelle un adulte."
+          },
+          {
+            "fr": "Sur la peau : enlève les vêtements touchés, rince à l'eau au moins 15 minutes et lave-toi les mains."
+          },
+          {
+            "fr": "Avalé ou respiré : un adulte appelle le centre antipoison et garde l'emballage. Range le produit hors de portée."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM (Mealybugs) : la cire des adultes rend les produits de contact moins efficaces, et les savons, les huiles horticoles et l'huile de neem agissent mieux sur les jeunes sans cire. Pour une plante d'intérieur, on peut tapoter chaque cochenille avec un coton-tige trempé dans de l'alcool isopropylique à 70 % ou moins, après un essai de un à deux jours sur une petite partie du plant pour voir s'il brûle les feuilles. L'alcool est un produit : un adulte l'utilise, loin de toute flamme, hors de portée des enfants et des animaux, sans jamais le boire (prudences de la page). Iowa State : un coton-tige à l'alcool est possible sur un plant peu atteint, et les insecticides doivent être appliqués à fond, de façon répétée et persistante, chaque semaine pendant un mois ou plus ; les granulés au sol semblent peu efficaces et sont déconseillés à l'intérieur pour leur toxicité. UC IPM (Scales) : une huile horticole pulvérisée sur les jeunes mobiles, et savons et neem comme produits de contact à effet court, à répéter ; les insecticides ne sont pas nécessaires sauf si les dégâts sont intolérables ; éviter les insecticides à large spectre persistants. Aucune dose ni aucun nom de produit ne sont repris : la loi de ton pays fait règle. Voir « Savon noir et savons insecticides » et « Huile de neem ». L'heure est la règle commune du guide : voir « Traiter sans nuire aux pollinisateurs ». La durée de rinçage de l'œil est la consigne commune du guide : voir « Que faire en cas de contact avec les yeux ? » et « Produits de culture et sécurité ». Le numéro du centre antipoison dépend du pays : aucun n'est donné ici."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Mealybugs",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/mealybugs/",
+            "grade": "B"
+          },
+          {
+            "label": "Iowa State University Extension, Scale insects on houseplants",
+            "url": "https://yardandgarden.extension.iastate.edu/encyclopedia/scale-insects-houseplants",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Scales",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/scales/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "aide",
+      "icon": "eye",
+      "title": {
+        "fr": "Quand demander de l'aide ?"
+      },
+      "text": {
+        "fr": "Si tu hésites, un adulte fait identifier la bête. Il s'adresse à un laboratoire, à un service de conseil agricole, ou envoie une photo à un service d'identification."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Un plant très couvert ? Un adulte demande un avis avant de décider de le jeter."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM (Mealybugs) : si l'infestation est grave, on peut retirer le plant entier, et mieux vaut regarder les plants avant de les faire entrer chez soi. Iowa State : beaucoup de gens préfèrent jeter un plant très atteint, surtout peu précieux, pour que la bête ne passe pas aux autres plantes d'intérieur. UC IPM (Scales) : si un plant est abîmé à répétition, le remplacer par une espèce résistante peut être la meilleure solution. Ces textes ne parlent pas du piment : le guide demande donc une confirmation avant de jeter. Laboratoire, service de conseil agricole, photo envoyée à un service d'identification : ce sont les trois voies du guide, aucune source lue ne les décrit pour cette bête."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Mealybugs",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/mealybugs/",
+            "grade": "B"
+          },
+          {
+            "label": "Iowa State University Extension, Scale insects on houseplants",
+            "url": "https://yardandgarden.extension.iastate.edu/encyclopedia/scale-insects-houseplants",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Scales",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/scales/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

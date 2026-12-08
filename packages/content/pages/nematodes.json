@@ -1,0 +1,372 @@
+{
+  "id": "nematodes",
+  "domain": "24-maladies-ravageurs-lutte",
+  "scope": "universel",
+  "status": "published",
+  "body": [],
+  "title": {
+    "fr": "Nématodes à galles"
+  },
+  "level": 3,
+  "summary": {
+    "fr": "Tu sauras reconnaître les galles des nématodes sur les racines, les distinguer d'autres boules et faire confirmer par un laboratoire."
+  },
+  "brief": {
+    "fr": "Page du plan § 2.24 (chapitre Les bêtes du jardin), niveau 3. Sources B lues le 2026-12-08 : UC IPM (Nematodes), UMass Vegetable Program (Root knot nematode, lu par Chrome, 403 au fetch simple), UF/IFAS SS762 (nodosités de légumineuses et galles, lu par Chrome), NC State (nématodes à galles des plantes de massif). Aucune ne décrit un piment en pot : le piment est seulement cité comme hôte (UC IPM, UMass). Le gène N de résistance n'est PAS repris : la page sur les codes de résistance n'est pas publiée. Les nématodes utiles contre les larves d'insectes sont une autre page (Nématodes auxiliaires), pas un traitement de ceux-ci. Un laboratoire identifie. Aucune dose, aucun produit. Pas de photo libre posée : entrée TODO-IMAGES."
+  },
+  "related": [
+    "nematodes-auxiliaires",
+    "plantes-compagnes",
+    "comprendre-les-racines",
+    "reconnaitre-des-racines-saines",
+    "racines-brunes",
+    "carence-ou-probleme-racinaire",
+    "feuilles-molles-qui-tombent",
+    "plant-qui-ne-grandit-plus",
+    "reutiliser-le-terreau",
+    "mettre-un-nouveau-plant-en-quarantaine",
+    "hygiene-du-materiel",
+    "cultiver-en-pleine-terre",
+    "quel-ravageur-reconnaitre-en-un-coup-d-oeil"
+  ],
+  "tags": [
+    "nématodes",
+    "galles",
+    "racines",
+    "pleine terre"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "plant",
+      "title": {
+        "fr": "Un plant qui s'affaiblit"
+      },
+      "text": {
+        "fr": "Le plant pousse mal, jaunit ou se flétrit aux heures chaudes alors que la terre est humide. Ces signes ont beaucoup d'autres causes."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Les feuilles seules ne prouvent rien. Le signe qui aide se trouve sur les racines : voir « Des galles sur les racines »."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : les nématodes à galles donnent un flétrissement aux heures les plus chaudes malgré une humidité suffisante, des feuilles qui jaunissent, une croissance ralentie, et moins de feuilles et de fruits, plus petits. NC State : les signes au-dessus du sol ressemblent à ceux d'autres causes de racines abîmées (perte d'éclat, flétrissement, jaunissement, chute des feuilles, nanisme), souvent par taches. UMass : les plants meurent rarement des seuls nématodes, mais leurs dégâts peuvent aggraver des maladies à champignons comme la verticilliose et la fusariose. Pour ces autres causes : voir « Carence ou problème racinaire ? » et « Racines brunes ». Aucune source lue ne décrit ces signes sur un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Nematodes",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/nematodes/",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension, Management of root-knot nematodes in bedding plants",
+            "url": "https://content.ces.ncsu.edu/management-of-root-knot-nematodes-in-bedding-plants",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Extension Vegetable Program, Root knot nematode",
+            "url": "https://www.umass.edu/agriculture-food-environment/vegetable/fact-sheets/root-knot-nematode",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "galles",
+      "icon": "search",
+      "title": {
+        "fr": "Des galles sur les racines"
+      },
+      "text": {
+        "fr": "Les nématodes à galles sont des vers minuscules du sol. Ils font gonfler les racines en boules irrégulières, dures, de la couleur de la racine."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Galle : une boule irrégulière, dure, qui fait corps avec la racine"
+          },
+          {
+            "fr": "Taille : environ 3 mm de large, parfois plus"
+          },
+          {
+            "fr": "À la coupe : un centre blanc ou gris, sans rouge ni vert"
+          },
+          {
+            "fr": "Le ver mesure moins de 1 mm : on ne le voit pas sans microscope"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : les galles sont des gonflements permanents, qui ne partent pas en frottant, et les nématodes sont trop petits pour se voir sans microscope. On sort quelques plants atteints, on lave ou on secoue doucement la terre, et on regarde les racines. UMass : les galles de l'espèce du nord mesurent environ 1/8 pouce (3 mm), parfois plus, et les jeunes nématodes font moins de 1 mm. UF/IFAS : les galles sont des excroissances dures, de la couleur de la racine, souvent blanche ou crème, irrégulières, et sans vert ni rouge à la coupe. NC State : le centre d'une galle est blanc ou gris. Le nombre de galles dépend de la population, de l'espèce et de la variété. Ces sources parlent de légumes de jardin, de plantes de massif et de plantes de couverture : le piment n'apparaît que dans les listes d'hôtes. Aucune ne décrit un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Nematodes",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/nematodes/",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Extension Vegetable Program, Root knot nematode",
+            "url": "https://www.umass.edu/agriculture-food-environment/vegetable/fact-sheets/root-knot-nematode",
+            "grade": "B"
+          },
+          {
+            "label": "UF/IFAS Extension, Nitrogen-fixing legume nodules (SS762)",
+            "url": "https://ask.ifas.ufl.edu/publication/SS762",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension, Management of root-knot nematodes in bedding plants",
+            "url": "https://content.ces.ncsu.edu/management-of-root-knot-nematodes-in-bedding-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-une-nodosite",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Galle ou nodosité ?"
+      },
+      "text": {
+        "fr": "Les pois et les haricots portent des nodosités, de petites boules utiles qui se détachent facilement. Une galle est dure et ne se frotte pas."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Nodosité : molle, elle se détache, rose ou rouge dedans quand elle travaille"
+          },
+          {
+            "fr": "Galle : dure, elle fait partie de la racine, ni rouge ni verte à la coupe"
+          },
+          {
+            "fr": "Le piment n'est pas une légumineuse : ses racines n'ont pas de nodosités"
+          },
+          {
+            "fr": "D'autres boules existent : en cas de doute, voir « Un laboratoire pour être sûr »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UF/IFAS (SS762) : les légumineuses forment des nodosités avec des bactéries Rhizobium, souvent rondes, que l'on peut écraser, couper, arracher ou gratter sans peine ; un intérieur rose ou rouge indique une nodosité qui travaille, gris, blanc, beige ou vert peu ou pas d'activité. Les galles sont dures, irrégulières, de la couleur de la racine, et sans rouge ni vert à la coupe. UC IPM : les galles ne se détachent pas en frottant, les nodosités de légumineuses oui, et certaines herbes ou légumineuses hébergent des nématodes à galles sans galler. UMass : la hernie du chou ressemble aux galles, mais ses boules sont plus grosses. L'affirmation « le piment n'a pas de nodosités » est un fait de botanique de base du guide (le piment est une solanacée, pas une légumineuse) : aucune des sources lues ne l'écrit."
+        },
+        "sources": [
+          {
+            "label": "UF/IFAS Extension, Nitrogen-fixing legume nodules (SS762)",
+            "url": "https://ask.ifas.ufl.edu/publication/SS762",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Nematodes",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/nematodes/",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Extension Vegetable Program, Root knot nematode",
+            "url": "https://www.umass.edu/agriculture-food-environment/vegetable/fact-sheets/root-knot-nematode",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "terre-chaude",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Surtout en terre chaude"
+      },
+      "text": {
+        "fr": "Une terre tiède leur convient. Ils n'entrent pas dans les racines sous environ 18 °C et se multiplient vite vers 27 °C."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Sous environ 18 °C : ils ne pénètrent pas dans les racines"
+          },
+          {
+            "fr": "Vers 27 °C : un cycle dure 3 à 4 semaines"
+          },
+          {
+            "fr": "Une femelle peut pondre mille œufs"
+          },
+          {
+            "fr": "Ils arrivent aussi avec des plants repiqués, cultivés en terre de champ"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : les nématodes à galles ne peuvent pas pénétrer les racines sous 64 °F (environ 18 °C), si bien qu'attendre un sol plus frais peut réduire les dégâts d'une culture d'automne. UMass : les œufs de l'espèce du nord éclosent vers 65 °F (18 °C) ; à 80 °F (27 °C), le cycle dure 3 à 4 semaines ; une femelle peut pondre un millier d'œufs ; l'espèce se transmet par des plants repiqués cultivés en terre de champ. Les chiffres de cycle sont ceux de cette espèce : d'autres espèces, surtout celles des régions chaudes, ne sont pas décrites par ces sources. L'espèce du nord survit au gel, pas toujours celles du sud (UMass). Aucune source lue ne donne la température du sol d'un pot au balcon : voir « Température de la zone racinaire »."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Nematodes",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/nematodes/",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Extension Vegetable Program, Root knot nematode",
+            "url": "https://www.umass.edu/agriculture-food-environment/vegetable/fact-sheets/root-knot-nematode",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "en-pot",
+      "icon": "pot",
+      "title": {
+        "fr": "En pot : un terreau neuf"
+      },
+      "text": {
+        "fr": "En pot, le plus simple est un terreau neuf dans un pot propre. Ne remets pas la terre d'un plant atteint dans un autre pot."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Pars d'un terreau neuf, acheté en sac fermé, dans un pot propre."
+          },
+          {
+            "fr": "Par prudence, regarde les racines d'un plant neuf quand tu le sors de son godet."
+          },
+          {
+            "fr": "Mets la terre et les racines d'un plant atteint dans un sac fermé, pas au compost."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne déplace pas de la terre d'un endroit atteint vers un endroit sain."
+          },
+          {
+            "fr": "Ne réutilise pas la terre d'un plant atteint, même après l'avoir secouée."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : sur de petites surfaces, on peut retirer les 6 à 8 premiers pouces de terre ou de mélange et mettre un mélange neuf sans nématodes, mais cela ne fait que retarder l'infection, car les racines peuvent rejoindre la terre infestée en dessous, et la terre retirée ne doit pas servir à d'autres plantations. UC IPM : ne pas déplacer de plants ni de terre depuis un endroit infesté. UMass : détruire les plants infestés à la récolte, ne pas les composter, et nettoyer les outils avant de passer d'une zone à l'autre. Aucune source lue ne traite d'un pot : « terreau neuf, pot propre » et « regarde les racines d'un plant neuf » sont des prudences de la page, tirées de ces consignes de jardin. Un terreau déjà réutilisé ou un compost mal mûr peuvent aussi porter des nématodes : voir « Réutiliser le terreau »."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension, Management of root-knot nematodes in bedding plants",
+            "url": "https://content.ces.ncsu.edu/management-of-root-knot-nematodes-in-bedding-plants",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Nematodes",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/nematodes/",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Extension Vegetable Program, Root knot nematode",
+            "url": "https://www.umass.edu/agriculture-food-environment/vegetable/fact-sheets/root-knot-nematode",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "laboratoire",
+      "icon": "science",
+      "title": {
+        "fr": "Un laboratoire pour être sûr"
+      },
+      "text": {
+        "fr": "Seul un laboratoire donne le nom du nématode. Un adulte envoie un échantillon de racines et de terre, ou demande conseil à un service agricole."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Sors le plant avec ses racines et secoue la terre doucement."
+          },
+          {
+            "fr": "Regarde les racines et prends-les en photo."
+          },
+          {
+            "fr": "Un adulte appelle un laboratoire de plantes ou un service de conseil agricole."
+          },
+          {
+            "fr": "Il envoie racines et terre comme le laboratoire le demande."
+          },
+          {
+            "fr": "Ne jette rien avant le résultat."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : on envoie le matériel à un laboratoire pour identifier avec certitude l'espèce. NC State : si une autre cause est soupçonnée, une analyse de laboratoire des racines et du sol est nécessaire, et les galles seules diagnostiquent la présence de nématodes à galles. UMass : si des galles sont présentes, on peut envoyer racines et sol pour analyse ; un diagnostic exact conditionne un bon plan de lutte. Les sources américaines citent des laboratoires d'universités : un adulte cherche le laboratoire de plantes ou le service de conseil agricole de son pays, et demande comment prélever. Aucune de ces sources ne décrit comment prélever dans un pot."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Nematodes",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/nematodes/",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension, Management of root-knot nematodes in bedding plants",
+            "url": "https://content.ces.ncsu.edu/management-of-root-knot-nematodes-in-bedding-plants",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Extension Vegetable Program, Root knot nematode",
+            "url": "https://www.umass.edu/agriculture-food-environment/vegetable/fact-sheets/root-knot-nematode",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "apres",
+      "icon": "shield",
+      "title": {
+        "fr": "Une fois confirmé"
+      },
+      "text": {
+        "fr": "Un adulte retire le plant avec toutes ses racines et ne les composte pas. La rotation aide peu, car beaucoup de légumes et de mauvaises herbes sont des hôtes."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Un an sans culture, terre humide et sans mauvaises herbes, fait baisser leur nombre"
+          },
+          {
+            "fr": "Les œillets d'Inde aident seulement en culture pleine : voir « Plantes compagnes »"
+          },
+          {
+            "fr": "Les nématodes auxiliaires visent des larves d'insectes : voir « Nématodes auxiliaires »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : retirer les légumes annuels et leurs racines après la récolte, ne pas déplacer plants ni terre, laisser le sol une année sans culture (terre humide, mauvaises herbes contrôlées), et remplacer les plants très atteints par des espèces plus tolérantes ; la rotation est plus difficile pour ces nématodes, car beaucoup de légumes et de mauvaises herbes sont des hôtes. La solarisation (terre humide sous plastique transparent pendant 4 à 6 semaines au plus chaud de l'été) réduit les nématodes surtout dans les 30 premiers centimètres, de façon temporaire, et marche mal en climat frais (UC IPM). UMass : aucune variété de légumes courants n'est résistante à l'espèce du nord, les produits biologiques ont souvent peu de preuves d'efficacité, et les produits chimiques existants sont réservés aux professionnels. Les variétés vendues comme résistantes aux nématodes ne sont pas traitées ici. Aucune source lue ne teste ces gestes sur un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Nematodes",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/nematodes/",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Extension Vegetable Program, Root knot nematode",
+            "url": "https://www.umass.edu/agriculture-food-environment/vegetable/fact-sheets/root-knot-nematode",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
