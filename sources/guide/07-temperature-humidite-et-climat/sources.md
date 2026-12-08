@@ -1456,3 +1456,4 @@ Pages écrites : `resister-a-un-gel-leger-ce-que-rustique-veut-dire-pour-un-pime
 - Barboza et al. 2022, Hernández-Hernández 2025, Serna-Lagunes 2020, Salas-Zeta 2026 : altitude du rocoto, sans gel.
 - Écartés : FAO EcoCrop pubescens (1 500 à 2 900 m, aucun gel), non nécessaire.
 - Tentés sans succès : aucune source par tranche d'altitude chiffrant la saison sans gel en jours par 100 m (non trouvée ; la page ne donne donc pas de règle par centaine de mètres).
+- Relecture du lot (2026-12-08) : Hot-Pain (pages 6, 9, 10 et 11 du fil flexuosum), Chili-Pepper.de, Pikantista, SDSU, RHS, Gao, Salas-Zeta, Ou, Hernández, Rajametov et Wubs ont été rouverts par le relecteur. Tentés sans succès : l'idée que l'eau gelée dans un sol trempé écrase les racines n'a été retrouvée dans aucune source relue, elle est retirée. Écrans retirés à la relecture : Ou 2011 (engorgement) et Salas-Zeta (durée du cycle) ne sont plus cités que dans « Altitude et saison » pour Salas-Zeta.

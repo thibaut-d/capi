@@ -11,7 +11,7 @@
     "fr": "Tu sauras quoi faire pour ton piment la nuit où un gel léger est annoncé, en pot ou en terre."
   },
   "brief": {
-    "fr": "Gestes pour une nuit de gel léger (plan 2.7), niveau 1 : pot rentré, voile (gain par épaisseur, supports, fixation), mur au soleil, paillage, quand poser et retirer. Choisi par situation, pot ou pleine terre. Sources lues : UMD Row covers (2 °F léger, 4 à 6 °F moyen, jusqu’à 8 °F lourd), UNH (supports, plastique qui ne touche pas les feuilles, double couche sous 28 °F, retirer le jour), RHS (mur au sud, poches de gel), Auburn (sol nu ferme et humide plus chaud, sol couvert plus froid), Jardiner Malin (paillage et racines, protections lourdes à l’approche du gel annoncé), NC State et SDSU. Aucune source ne mesure un geste sur un piment en pot : la page le dit. Le paillage n’est pas présenté comme un abri contre le gel de la plante. Règle de l’axe gel : un piment ordinaire ne supporte pas le gel, seul le flexuosum est documenté (renvoi vers « Rustique, ça veut dire quoi ? »). Pas de nom de mois, pas de dose. Pas d’image : pictos, entrée dans tmp/todo-images-gel.md. Ne répète pas « Protéger du froid » (nuits fraîches, anneaux d’eau) ni « Premières gelées » (cueillir, rentrer) : renvoie."
+    "fr": "Gestes pour une nuit de gel léger (plan 2.7), niveau 1, 6 écrans après relecture : pot rentré, voile sur arceaux (gain maximal conditionné), mur et paillage, pose et retrait, ce qui n’est pas mesuré. Sources lues : UMD Row covers (2 °F léger, 4 à 6 °F moyen, jusqu’à 8 °F lourd, difficile sur plantes hautes), UNH (arceaux, plastique jamais au contact, double couche sous 28 °F, retirer le jour), RHS (mur au sud, poches de gel), Auburn (sol nu ferme et humide plus chaud, sol couvert plus froid), Jardiner Malin (paillage et racines des plantes de jardin), NC State et SDSU. Fourchette de gain unique pour le guide : jusqu’à 4 °C (UMD, la plus prudente). Aucune source ne mesure un geste sur un piment en pot : la page le dit sans parler des sources. Le paillage n’est pas présenté comme un abri contre le gel. Règle de l’axe gel : un piment ordinaire ne supporte pas le gel (renvoi vers « Rustique, ça veut dire quoi ? »). Pas de nom de mois, pas de dose. Pas d’image : pictos, entrée dans tmp/todo-images-gel.md. Ne répète pas « Protéger du froid » ni « Premières gelées » : renvoie."
   },
   "body": [],
   "related": [
@@ -43,11 +43,11 @@
         "fr": "Léger, une nuit : protège"
       },
       "text": {
-        "fr": "Un voile ou un abri aide pour une seule nuit de gel léger. Contre un gel fort ou long, il ne suffit pas."
+        "fr": "Un gel léger, juste sous 0 °C, se protège un peu pour une nuit. Contre un gel fort ou long, un voile ne suffit pas."
       },
       "details": {
         "text": {
-          "fr": "NC State : les dégâts du gel dépendent de la température atteinte et de sa durée. SDSU : un légume sans tolérance au gel, comme le piment, se couvre ou se récolte avant même un gel léger. Les voiles lus gagnent au plus quelques degrés (écran suivant), donc ils ne sauvent pas d’un gel fort. Aucune source lue ne donne la température exacte où un piment meurt : le guide ne fixe pas de seuil. Un piment ordinaire ne supporte pas le gel, seul le flexuosum est documenté : voir « Rustique, ça veut dire quoi ? »."
+          "fr": "NC State : les dégâts du gel dépendent de la température atteinte et de sa durée. SDSU : un légume sans tolérance au gel, comme le piment, se couvre ou se récolte avant même un gel léger. Les voiles lus gagnent au plus quelques degrés (écran suivant), donc ils ne sauvent pas d’un gel fort. Aucune source lue ne donne la température exacte où un piment meurt : le guide ne fixe pas de seuil. Un piment ordinaire ne supporte pas le gel : voir « Rustique, ça veut dire quoi ? »."
         },
         "sources": [
           {
@@ -75,40 +75,40 @@
         "fr": "En pot : rentre-le le soir"
       },
       "text": {
-        "fr": "Un pot dehors est froid de tous les côtés. Rentre-le le soir dans une pièce sans gel, avec l’aide d’un adulte s’il est lourd."
+        "fr": "Par prudence, rentre le pot le soir dans une pièce sans gel. Un adulte aide si le pot est lourd."
       },
       "details": {
         "text": {
-          "fr": "Dire qu’un pot est froid de tous les côtés est une déduction du guide : l’air entoure le pot, alors qu’une plante en terre a le sol autour de ses racines. Elle est cohérente avec une observation de forum (Hot-Pain, grand froid de Hesse) : tous les plants en pot sont morts et le seul survivant poussait en massif. La pièce sans gel, sans chauffage d’appoint, vient de « Premières gelées » et de « Stress dû au froid » : un chauffage d’appoint peut mettre le feu, un adulte décide. L’aide d’un adulte pour un pot lourd est une prudence du guide, non lue dans une source."
+          "fr": "Dire qu’un pot dehors est froid de tous les côtés est une déduction du guide : l’air entoure le pot, alors qu’une plante en terre a le sol autour de ses racines. Elle est cohérente avec le récit d’un forum (Hot-Pain, grand froid de Hesse), où seul un plant sur 22 a survécu, en massif, mais ce que le pot change n’est pas documenté. La pièce sans gel, sans chauffage d’appoint, vient de « Premières gelées » et de « Stress dû au froid » : un chauffage d’appoint peut mettre le feu, un adulte décide. L’aide d’un adulte pour un pot lourd est une prudence du guide, non lue dans une source."
         },
         "sources": [
           {
             "label": "Hot-Pain.de, forum, Wie winterhart ist C. flexuosum ? Das Experiment",
             "url": "https://chiliforum.hot-pain.de/threads/wie-winterhart-ist-c-flexuosum-das-experiment.34346/",
-            "grade": "A"
+            "grade": "E"
           }
         ]
       }
     },
     {
-      "id": "voile",
+      "id": "voile-arceaux",
       "icon": "shield",
       "title": {
-        "fr": "Un voile, le soir"
+        "fr": "Un voile sur des arceaux"
       },
       "text": {
-        "fr": "Le soir, couvre le plant d’un voile de protection, un tissu léger, et fixe ses bords au sol. Plus le voile est épais, plus il protège."
+        "fr": "Un voile épais se pose le soir sur des arceaux, des barres courbées, avec un adulte. Un voile fin gagne environ 1 °C, un voile épais jusqu’à 4 °C."
       },
       "figure": {
-        "value": "1 à 4",
+        "value": "jusqu’à 4",
         "unit": "°C",
         "label": {
-          "fr": "gagnés sous un voile, selon son épaisseur"
+          "fr": "gagnés au mieux sous un voile épais, environ 1 °C sous un voile fin"
         }
       },
       "details": {
         "text": {
-          "fr": "University of Maryland Extension : un voile léger (0,45 once par yard carré) donne environ 2 °F de protection, un voile moyen (0,5 à 1 once) 4 à 6 °F, un voile lourd (1,5 à 2,2 onces) jusqu’à 8 °F, soit environ 1 à 4 °C. UNH Extension donne un voile léger à 2 °F et un lourd à 6 à 10 °F, soit un peu plus : le guide garde la fourchette la plus basse. Les deux pages décrivent des potagers américains et aucune ne mesure un piment. Fixer les bords : pierres, briques ou sardines, pour que le vent ne l’emporte pas et que la chaleur ne s’échappe pas (UNH, UMD). Un voile coûte peu et se réutilise quelques saisons (UMD)."
+          "fr": "University of Maryland Extension : un voile léger (0,45 once par yard carré) donne environ 2 °F de protection, un voile moyen (0,5 à 1 once) 4 à 6 °F, un voile lourd (1,5 à 2,2 onces) jusqu’à 8 °F, soit environ 1 à 4 °C. UNH Extension donne un voile léger à 2 °F et un lourd à 6 à 10 °F, un peu plus : le guide garde la fourchette la plus basse, jusqu’à 4 °C, pour toutes ses pages. Ce sont des mesures sur des légumes de potager, pour une nuit de gel léger, aucune sur un piment. UMD recommande un support pour les voiles moyens et lourds et note que le voile est difficile à utiliser sur des plantes hautes : un piment adulte en pot dépasse les 40 à 50 cm des arceaux d’UNH (16 à 20 pouces, un tous les 4 pieds). UNH : un plastique en contact avec les feuilles peut les abîmer, et une double couche protège mieux sous 28 °F (−2 °C). Fixer les bords au sol avec pierres, briques ou sardines : un adulte pose les pierres et les piquets, car les arceaux sont en fil coupant ou en barre pointue. Un voile ne se pose jamais directement sur la tige d’un piment, qui peut casser par vent (NMSU, reprise par « Protéger du froid »)."
         },
         "sources": [
           {
@@ -125,44 +125,17 @@
       }
     },
     {
-      "id": "arceaux",
-      "icon": "ruler",
-      "title": {
-        "fr": "Sur des arceaux, sans toucher"
-      },
-      "text": {
-        "fr": "Un voile épais se pose sur des arceaux, des barres courbées au-dessus du plant. Un plastique ne doit jamais toucher les feuilles."
-      },
-      "details": {
-        "text": {
-          "fr": "UMD : un support est recommandé pour les voiles moyens et lourds. UNH : arceaux d’environ 16 à 20 pouces (40 à 50 cm) de haut, un tous les 4 pieds (1,2 m) environ : un piment adulte est souvent plus haut, le guide ne donne donc pas de hauteur. UNH : un plastique en contact avec les feuilles peut les abîmer, et une double couche protège mieux quand la nuit descend sous 28 °F (−2 °C). Les bâches et plastiques servent seulement la nuit, comme les voiles lourds contre un gel annoncé."
-        },
-        "sources": [
-          {
-            "label": "University of Maryland Extension, Row covers (vegetable garden weather and pest protection)",
-            "url": "https://extension.umd.edu/resource/row-covers",
-            "grade": "B"
-          },
-          {
-            "label": "UNH Extension, Using row covers in the garden (2020)",
-            "url": "https://extension.unh.edu/blog/2020/10/using-row-covers-garden",
-            "grade": "B"
-          }
-        ]
-      }
-    },
-    {
-      "id": "mur",
+      "id": "mur-paillage",
       "icon": "sun",
       "title": {
-        "fr": "Près d’un mur au soleil"
+        "fr": "Le mur aide, le paillage non"
       },
       "text": {
-        "fr": "Un mur au soleil garde la chaleur du jour et la rend la nuit. Pose le pot ou le plant tout près, pas dans un creux."
+        "fr": "Un mur au soleil rend la nuit la chaleur du jour, alors pose le pot près de lui, pas dans un creux. Une couche de paille ne protège pas le plant d’un gel."
       },
       "details": {
         "text": {
-          "fr": "RHS : un mur exposé au sud chauffe le jour et libère sa chaleur la nuit, ce qui peut éviter le gel (page écrite pour l’hémisphère nord : dans l’hémisphère sud c’est le mur au nord, déduction du guide). RHS et Auburn : par nuit de gel, l’air froid coule vers le bas et s’amasse dans les creux, les « poches de gel ». Aucune mesure ne donne le gain d’un mur sur un piment en pot. « Microclimats » et « Créer un microclimat » détaillent le sujet."
+          "fr": "Mur. RHS : un mur exposé au sud chauffe le jour et libère sa chaleur la nuit, ce qui peut éviter le gel (page pour l’hémisphère nord, dans l’hémisphère sud c’est le mur au nord, déduction du guide). RHS et Auburn : par nuit de gel, l’air froid coule vers le bas et s’amasse dans les creux, les poches de gel. Aucune mesure ne donne le gain d’un mur sur un piment en pot. Paillage. Auburn (arboriculture) : un sol nu, ferme et un peu humide stocke plus de chaleur le jour et la rend la nuit, alors qu’un sol couvert en garde moins, et une plantation sur paillis d’écorce épais y était environ 4 °F plus froide (verger, pas piment). Jardiner Malin (fiche de jardin générale, grade C, pas testée sur piment) dit qu’un bon paillage protège les racines du gel : c’est une idée pour des arbustes et des vivaces, pas pour un piment annuel. Voir « Pourquoi pailler » et « Créer un microclimat »."
         },
         "sources": [
           {
@@ -174,33 +147,11 @@
             "label": "Auburn University, Principles of freeze protection for fruit crops",
             "url": "https://ssl.acesag.auburn.edu/department/peaches/frzmicro.html",
             "grade": "B"
-          }
-        ]
-      }
-    },
-    {
-      "id": "paillage",
-      "icon": "leaf",
-      "title": {
-        "fr": "Paillage : pas contre le gel"
-      },
-      "text": {
-        "fr": "Une couche de paille sur la terre protège surtout les racines, pas les feuilles. Selon un guide de vergers, elle peut même refroidir l’air la nuit."
-      },
-      "details": {
-        "text": {
-          "fr": "Jardiner Malin (fiche conseil, grade C, plantes de jardin en général) : un bon paillage protège les racines du gel. Auburn (arboriculture) : un sol nu, ferme et un peu humide stocke plus de chaleur le jour et la rend la nuit, alors qu’un sol couvert de végétal ou de paillis en garde moins, et des plantations sur paillis d’écorce y étaient environ 4 °F plus froides. Aucune source lue ne mesure un paillis sur un piment. Un paillis posé trop tôt retarde aussi le réchauffement du sol : voir « Pourquoi pailler » et « Créer un microclimat »."
-        },
-        "sources": [
+          },
           {
             "label": "Jardiner Malin, Protection hivernale des plantes",
             "url": "https://www.jardiner-malin.fr/fiche/protection-hivernal-des-plantes.html",
             "grade": "C"
-          },
-          {
-            "label": "Auburn University, Principles of freeze protection for fruit crops",
-            "url": "https://ssl.acesag.auburn.edu/department/peaches/frzmicro.html",
-            "grade": "B"
           }
         ]
       }
@@ -212,11 +163,11 @@
         "fr": "Pose le soir, retire le matin"
       },
       "text": {
-        "fr": "Pose la protection le soir où le gel est annoncé. Retire bâches et plastiques dans la journée."
+        "fr": "Pose la protection le soir où le gel est annoncé, et retire bâches et plastiques dans la journée. Si ça gèle quand même, lis « Après un gel »."
       },
       "details": {
         "text": {
-          "fr": "UNH : bâches, plastiques et couvertures ne couvrent les plantes que la nuit, surtout sous 30 °F (−1 °C), et se retirent le jour. Sous un voile, l’air peut chauffer de plusieurs degrés au soleil : UNH cite jusqu’à 15 °F de plus que dehors, en été. Jardiner Malin : les protections lourdes se mettent à l’approche des premières gelées annoncées. Regarder la météo des nuits claires et calmes, les plus froides, est dans « Premières gelées » (NC State)."
+          "fr": "UNH : bâches, plastiques et couvertures ne couvrent les plantes que la nuit, surtout sous 30 °F (−1 °C), et se retirent le jour. Sous un voile, l’air peut chauffer de plusieurs degrés au soleil : UNH cite jusqu’à 15 °F de plus que dehors, en été. Jardiner Malin : les protections lourdes se mettent à l’approche des premières gelées annoncées. Regarder la météo des nuits claires et calmes, les plus froides, est dans « Premières gelées » (NC State). Le geste d’attendre, de ne rien couper et de regarder ce qui reste vert après un gel vient de la page « Après un gel : la plante est-elle perdue ? »."
         },
         "sources": [
           {
@@ -238,35 +189,13 @@
       }
     },
     {
-      "id": "si-ca-gele",
-      "icon": "eye",
-      "title": {
-        "fr": "Si ça gèle quand même"
-      },
-      "text": {
-        "fr": "Un plant gelé n’est pas toujours perdu. N’arrache et ne coupe rien tout de suite : lis « Après un gel »."
-      },
-      "details": {
-        "text": {
-          "fr": "University of Maryland Extension : les plantes sensibles au gel sont abîmées ou tuées par une température négative, d’où l’intérêt de protéger. Le geste d’attendre, de ne rien couper et de regarder ce qui reste vert vient de la page « Après un gel : la plante est-elle perdue ? », qui détaille ses sources et ses limites."
-        },
-        "sources": [
-          {
-            "label": "University of Maryland Extension, Frost dates in Maryland",
-            "url": "https://extension.umd.edu/resource/frost-dates-maryland",
-            "grade": "B"
-          }
-        ]
-      }
-    },
-    {
       "id": "pas-mesure",
       "icon": "scales",
       "title": {
         "fr": "Ce qui n’est pas mesuré"
       },
       "text": {
-        "fr": "Ces gains viennent de potagers et de vergers, pas de piments en pot. Aucun essai lu ne les mesure sur un pot de piment."
+        "fr": "Ces gains viennent de potagers et de vergers, pas de piments en pot. On ne sait pas ce qu’ils valent pour ton pot."
       },
       "details": {
         "text": {

@@ -11,7 +11,7 @@
     "fr": "Tu sauras comment l’altitude raccourcit la saison du piment et pourquoi elle ne rend pas un piment rustique."
   },
   "brief": {
-    "fr": "Altitude et saison (plan 2.7), niveau 2, toute plante avec bloc piment. Effet approximatif par tranche : environ 6,5 °C de moins par 1 000 m (Penn State, CSU 3,5 °F par 1 000 pieds). Le gel vient plus tôt et part plus tard, saison sans gel plus courte (CSU : moins de 90 jours sans gel en montagne, Gilpin à 9 300 pieds). Exemple France : Météo-France 1991-2020, Clermont-Ferrand 331 m 55,7 jours de gel par an, Aurillac 632 m 70,6, deux villes seulement, d’autres facteurs jouent. Creux plus froid qu’une pente (CSU, RHS, Auburn). Le piment fait partie des cultures chaudes difficiles en altitude (CSU). Forums et pages jardin en inspiration seule (grades D et E). Règle de l’axe gel : altitude n’est pas rusticité (Barboza 2022, Hernández 2025, Serna 2020) ; le rocoto vit en altitude mais ne tolère pas le gel. Pas de nom de mois, aucune date : l’altitude ne donne pas la date de gel du lecteur. Pas d’image : pictos, entrée dans tmp/todo-images-gel.md."
+    "fr": "Altitude et saison (plan 2.7), niveau 2, toute plante avec bloc piment, 8 écrans. Effet approximatif par tranche : environ 6,5 °C de moins par 1 000 m (Penn State, CSU 3,5 °F par 1 000 pieds), calcul du guide pour les tranches. Le gel vient plus tôt et part plus tard, saison sans gel plus courte (CSU : parfois moins de 90 jours sans gel, Gilpin à 9 300 pieds, 97 jours entre dates moyennes = calcul du guide). Exemple France : Météo-France 1991-2020, Clermont-Ferrand 331 m 55,7 jours de gel par an, Aurillac 632 m 70,6, deux villes seulement. Creux plus froid qu’une pente (CSU, RHS, Auburn). Le piment fait partie des cultures chaudes difficiles en montagne (CSU). Forums et pages jardin en inspiration seule (grades D et E). Règle de l’axe gel : altitude n’est pas rusticité (Barboza 2022, Hernández 2025, Serna 2020). Pas de nom de mois, aucune date. Pas d’image : pictos, entrée dans tmp/todo-images-gel.md."
   },
   "body": [],
   "related": [
@@ -42,7 +42,7 @@
         "fr": "Plus haut, plus frais"
       },
       "text": {
-        "fr": "En moyenne, l’air perd environ 6,5 °C chaque fois qu’on monte de 1 000 m. Cela fait environ 3 °C de moins pour 500 m."
+        "fr": "L’altitude, c’est la hauteur au-dessus de la mer. En moyenne, l’air perd environ 6,5 °C chaque fois qu’on monte de 1 000 m."
       },
       "figure": {
         "value": "6,5",
@@ -55,19 +55,22 @@
         "kind": "infoRow",
         "items": [
           {
-            "fr": "500 m plus haut : environ 3 °C de moins."
+            "fr": "+500 m : environ −3 °C"
           },
           {
-            "fr": "1 000 m plus haut : environ 6,5 °C de moins."
+            "fr": "+1 000 m : environ −6,5 °C"
           },
           {
-            "fr": "1 500 m plus haut : environ 10 °C de moins."
+            "fr": "+1 500 m : environ −10 °C"
+          },
+          {
+            "fr": "Calcul du guide, sur la moyenne."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Penn State (cours de météorologie) : le gradient moyen de l’atmosphère est d’environ 6,5 °C par kilomètre. Colorado State University Extension : la température baisse en moyenne de 3,5 °F par 1 000 pieds, soit environ 6,4 °C par kilomètre, les deux chiffres s’accordent. Les lignes du bloc sont un calcul du guide à partir de cette moyenne, pas une mesure pour ton coin : la pente réelle change avec le temps, l’humidité et le relief."
+          "fr": "Penn State (cours de météorologie) : le gradient moyen de l’atmosphère est d’environ 6,5 °C par kilomètre. Colorado State University Extension : la température baisse en moyenne de 3,5 °F par 1 000 pieds, soit environ 6,4 °C par kilomètre, les deux chiffres s’accordent. Les lignes du bloc sont un calcul du guide à partir de cette moyenne, pas une mesure pour ton coin : la pente réelle change avec le temps, l’humidité et le relief. Cette page donne des degrés par tranche d’altitude, mais aucune règle pour la date de gel."
         },
         "sources": [
           {
@@ -94,7 +97,7 @@
       },
       "details": {
         "text": {
-          "fr": "Colorado State University Extension : la baisse de température avec l’altitude repousse les dernières gelées et avance les premières, et les jardins de moyenne montagne comptent parfois moins de 90 jours sans gel. Exemple du comté de Gilpin, à 9 300 pieds (environ 2 800 m) : dernière gelée moyenne et première gelée moyenne séparées d’environ 97 jours. La page décrit les États-Unis, mais le mécanisme physique vaut partout. Les dates moyennes restent des probabilités : voir « Dernières gelées »."
+          "fr": "Colorado State University Extension : avec la baisse de température, les températures restent sous zéro plus tard au printemps et plus tôt à l’automne, et il peut y avoir moins de 90 jours sans gel en montagne. Exemple du comté de Gilpin, à 9 300 pieds (environ 2 800 m) : dernière et première gelées moyennes séparées d’environ 97 jours, un calcul du guide à partir des deux dates moyennes données par la page. La page décrit les États-Unis, mais le mécanisme physique vaut partout. Les dates moyennes restent des probabilités : voir « Dernières gelées »."
         },
         "sources": [
           {
@@ -117,11 +120,11 @@
         "fr": "Un exemple en Auvergne"
       },
       "text": {
-        "fr": "À Clermont-Ferrand, à 331 m, il gèle 56 jours par an. À Aurillac, à 632 m, il gèle 71 jours."
+        "fr": "À Clermont-Ferrand, à 331 m, il gèle 56 jours par an, et à Aurillac, à 632 m, 71 jours. Deux villes ne font pas une règle."
       },
       "details": {
         "text": {
-          "fr": "Météo-France, fiches climatologiques 1991-2020 : jours avec température minimale à 0 °C ou moins, 55,7 par an à Clermont-Ferrand (331 m) et 70,6 à Aurillac (632 m), vérifiés en additionnant les mois. Ce sont deux villes, pas une expérience : d’autres facteurs jouent, comme la forme du relief et la distance à la mer. Un écart de 15 jours de gel entre elles illustre l’ordre de grandeur, pas une règle par centaine de mètres. Aucun chiffre pour un piment n’est donné."
+          "fr": "Météo-France, fiches climatologiques 1991-2020 : jours avec température minimale à 0 °C ou moins, 55,7 par an à Clermont-Ferrand (331 m) et 70,6 à Aurillac (632 m). D’autres facteurs jouent, comme la forme du relief et la distance à la mer. Un écart de 15 jours de gel entre elles illustre l’ordre de grandeur, pas une règle par centaine de mètres. Aucun chiffre pour un piment n’est donné."
         },
         "sources": [
           {
@@ -144,11 +147,11 @@
         "fr": "Tout se décale"
       },
       "text": {
-        "fr": "En altitude, le calendrier se décale : on sort les plants plus tard et on choisit des variétés précoces. Un tunnel bas aide."
+        "fr": "En altitude, on sort les plants plus tard et on choisit des variétés précoces, prêtes tôt. Un tunnel bas aide."
       },
       "details": {
         "text": {
-          "fr": "Colorado State University Extension : des tunnels bas couverts de plastique peuvent allonger la saison d’environ un mois à chaque bout. Les pages de jardiniers lues vont dans le même sens, avec un calendrier retardé d’environ un mois par rapport à la plaine, des variétés précoces et une serre conseillée pour les plantes qui aiment la chaleur : Au Jardin (forum, grade E), Terra Potager et Gerbeaud (pages grand public, grade D, inspiration seule). Gerbeaud donne aussi 18 °C au minimum pour faire germer un piment, donc un semis au chaud à l’intérieur, quelle que soit l’altitude."
+          "fr": "Colorado State University Extension : des tunnels bas couverts de plastique peuvent allonger la saison d’environ un mois à chaque bout. « Sortir plus tard », environ un mois après la plaine, et les variétés précoces viennent de pages de jardiniers : Au Jardin (forum, grade E), Terra Potager (page grand public, grade D), inspiration seule."
         },
         "sources": [
           {
@@ -165,11 +168,6 @@
             "label": "Terra Potager, Le potager de montagne",
             "url": "https://terra-potager.com/le-potager-de-montagne/",
             "grade": "D"
-          },
-          {
-            "label": "Gerbeaud, Potager en montagne",
-            "url": "https://www.gerbeaud.com/jardin/fiches/potager-montagne,1738.html",
-            "grade": "D"
           }
         ]
       }
@@ -185,7 +183,7 @@
       },
       "details": {
         "text": {
-          "fr": "Colorado State University Extension range le piment parmi les cultures de saison chaude qu’une grande altitude ne permet souvent pas, avec la tomate, l’aubergine, le concombre ou le melon. Les jardiniers de montagne cités plus haut écrivent qu’une serre leur paraît indispensable pour les piments (grade D et E). Aucune source lue ne chiffre la récolte d’un piment en pot par tranche d’altitude. La limite exacte dépend de la saison sans gel de chaque endroit et de la variété."
+          "fr": "Colorado State University Extension range le piment parmi les cultures de saison chaude difficiles en montagne, avec la tomate, l’aubergine, le concombre ou le melon. Que l’abri (serre, tunnel) soit nécessaire vient de jardiniers de montagne (Au Jardin, Terra Potager, grades E et D). Aucune source lue ne chiffre la récolte d’un piment en pot par tranche d’altitude. La limite exacte dépend de la saison sans gel de chaque endroit et de la variété."
         },
         "sources": [
           {
@@ -217,7 +215,7 @@
       },
       "details": {
         "text": {
-          "fr": "Colorado State University Extension : les vallées sont souvent plus froides que les versants voisins, à cause de l’air froid qui descend la nuit. RHS et Auburn : l’air froid coule le long de la pente et s’amasse dans des « poches de gel ». L’altitude seule ne donne donc pas la température d’un coin : lis « Microclimats » pour choisir la place d’un pot."
+          "fr": "Colorado State University Extension : les vallées sont souvent plus froides que les versants voisins, à cause de l’air froid qui descend la nuit. RHS et Auburn : l’air froid coule le long de la pente et s’amasse dans des « poches de gel ». Auburn note aussi que, dans une même région, les sites les plus élevés sont les plus chauds par nuit de gel, car l’air froid descend : « plus haut égale plus froid » ne vaut pas à l’échelle d’un coin. Lis « Microclimats » pour choisir la place d’un pot."
         },
         "sources": [
           {
@@ -245,11 +243,11 @@
         "fr": "Altitude n’est pas rusticité"
       },
       "text": {
-        "fr": "Le rocoto est cultivé jusqu’à 3 500 m, mais il ne tolère pas le gel. En altitude, le gel limite même son aire."
+        "fr": "Le rocoto est cultivé jusqu’à 3 500 m, mais il ne tolère pas le gel. En altitude, le gel peut même limiter où il pousse."
       },
       "details": {
         "text": {
-          "fr": "Barboza et collègues 2022 : Capsicum pubescens est cultivé de 1 200 à 3 500 m. Hernández-Hernández et collègues 2025 : le manzano est produit entre 1 700 et 2 200 m, mais « no es tolerante a heladas ». Serna-Lagunes et collègues 2020 : le gel en altitude peut limiter sa distribution. À l’inverse, Capsicum flexuosum vit dès 30 m d’altitude et c’est lui dont on a vu la survie au gel (Barboza 2022). C’est le régime de gel de l’habitat qui compte, et il n’est documenté pour aucune espèce. Un rocoto d’altitude demande aussi un long été : 207 à 296 jours jusqu’à la maturité à 1 296 m au Pérou (Salas-Zeta et collègues 2026)."
+          "fr": "Barboza et collègues 2022 : Capsicum pubescens est fréquemment trouvé de 1 200 à 3 500 m, cultivé, sans population sauvage confirmée. Hernández-Hernández et collègues 2025 : le manzano est produit entre 1 700 et 2 200 m, mais « no es tolerante a heladas ». Serna-Lagunes et collègues 2020 : le gel en altitude peut limiter sa distribution, ce que le guide lit comme une limite et pas comme une tolérance. À l’inverse, Capsicum flexuosum vit dès 30 m d’altitude et c’est lui dont on a vu la survie au gel (Barboza 2022). C’est le régime de gel de l’habitat qui compte, et il n’est documenté pour aucune espèce. Autre cas : 207 à 296 jours jusqu’à la maturité sur un site aride et tempéré de 1 296 m (Arequipa, Pérou, Salas-Zeta et collègues 2026), sans effet d’une haute altitude démontré."
         },
         "sources": [
           {
@@ -286,7 +284,7 @@
       },
       "details": {
         "text": {
-          "fr": "Aucune règle de calcul par tranche d’altitude n’est donnée ici : les sources lues décrivent le mécanisme et des exemples, pas une formule par centaine de mètres. La date moyenne de gel d’un coin change d’une colline à l’autre, même à quelques centaines de mètres : les relevés d’une station proche, ou ceux d’un service local, valent mieux qu’un calcul."
+          "fr": "Aucune règle pour la date de gel n’est donnée ici, seulement pour la température moyenne : les sources lues décrivent le mécanisme et des exemples, pas une formule par centaine de mètres. La date moyenne de gel d’un coin change d’une colline à l’autre, même à quelques centaines de mètres : les relevés d’une station proche, ou ceux d’un service local, valent mieux qu’un calcul."
         },
         "sources": [
           {
