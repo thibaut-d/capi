@@ -10,64 +10,343 @@
   "summary": {
     "fr": "Tu sauras repérer une concentration excessive de sels et vérifier le problème avec une mesure d'EC."
   },
-  "body": [
-    {
-      "kind": "text",
-      "text": {
-        "fr": "L'eau et les engrais apportent des ions. Si la plante en prélève moins qu'il n'en reste dans le pot, leur concentration augmente et rend l'absorption de l'eau plus difficile."
-      }
-    },
-    {
-      "kind": "keyPoints",
-      "items": [
-        {
-          "fr": "EC de sortie qui monte"
-        },
-        {
-          "fr": "Dépôt clair possible en surface"
-        },
-        {
-          "fr": "Croissance ralentie"
-        },
-        {
-          "fr": "Bords ou pointes parfois desséchés"
-        }
-      ]
-    },
-    {
-      "kind": "stepFlow",
-      "items": [
-        {
-          "fr": "Mesure l'EC de l'eau d'arrosage."
-        },
-        {
-          "fr": "Mesure le substrat avec toujours la même méthode."
-        },
-        {
-          "fr": "Réduis la concentration des apports si elle est excessive."
-        },
-        {
-          "fr": "Rince seulement avec un bon drainage, puis laisse égoutter."
-        }
-      ]
-    },
-    {
-      "kind": "callout",
-      "text": {
-        "fr": "Les symptômes visuels ne prouvent pas une accumulation de sels. Mesure avant de corriger."
-      }
-    }
-  ],
-  "related": ["carence-ou-exces-d-engrais", 
-    "exces-d-engrais",
+  "brief": {
+    "fr": "Accumulation de sels : mécanisme (Cornell, Maryland, Colorado State, OSU), signes possibles jamais sûrs seuls, pot sans eau qui sort et coco sans drainage (Wamser 2017), solution recyclée qui se concentre (Kratky 2004, OSU, Purdue), mesurer avant de corriger, prévenir. Renvois pour la correction : quand-rincer, ec-trop-elevee, rincer-la-coco, ec-entree-et-ec-sortie. Aucune dose, aucun volume de rinçage pour un piment."
+  },
+  "body": [],
+  "related": [
     "comprendre-l-ec",
-    "ec-metre-choisir",
+    "mesurer-l-ec",
+    "ec-trop-elevee",
+    "quand-rincer",
+    "rincer-la-coco",
+    "ec-entree-et-ec-sortie",
     "mesurer-le-runoff",
-    "rincer-la-coco"
+    "exces-d-engrais",
+    "carence-ou-exces-d-engrais",
+    "croute-dure-ou-blanche-sur-le-terreau",
+    "ec-metre-choisir",
+    "ec-en-hydroponie",
+    "solution-nutritive",
+    "changer-une-solution-nutritive",
+    "kratky"
   ],
   "tags": [
     "ec",
     "sels",
     "nutrition"
+  ],
+  "screens": [
+    {
+      "id": "les-sels-restent",
+      "icon": "flask",
+      "title": {
+        "fr": "Les sels s'accumulent"
+      },
+      "text": {
+        "fr": "L'eau et les engrais apportent des sels, de petits grains dissous. Si la plante en prend moins qu'il n'en arrive, ils s'accumulent."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Plus d'engrais que la plante n'en prend"
+          },
+          {
+            "fr": "Trop peu d'eau qui sort du pot"
+          },
+          {
+            "fr": "Une eau d'arrosage riche en sels"
+          },
+          {
+            "fr": "Un terreau déjà salé au départ"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell (Mattson) : les sels solubles viennent du substrat, des engrais et des impuretés de l'eau ; ils s'accumulent quand on apporte plus d'engrais que la plante n'en demande, quand le substrat est déjà très salé, quand l'eau n'en lessive pas assez ou quand l'eau contient beaucoup de bicarbonates, calcium, chlorure, magnésium, sodium ou sulfates. Colorado State (PlantTalk 1339) : en s'évaporant, l'eau laisse les sels. UMass : des racines abîmées par une maladie ou un choc peuvent aussi laisser monter les sels. La liste ne dit pas quelle cause est la plus fréquente."
+        },
+        "sources": [
+          {
+            "label": "Cornell University, Mattson, Testing container media",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, PlantTalk 1339, Leaching Salts From Potting Mixes",
+            "url": "https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst Extension, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pourquoi-ca-gene",
+      "icon": "drop",
+      "title": {
+        "fr": "Pourquoi ça gêne la plante"
+      },
+      "text": {
+        "fr": "Trop de sels dans l'eau du pot gênent la plante pour boire. Les bouts de racines peuvent mourir, et elle flétrit même dans un terreau mouillé."
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (HLA-6722) : un excès d'éléments nutritifs cause un stress osmotique, une toxicité d'ions et un déséquilibre. Cornell : les sels en excès peuvent tuer des tissus, les bouts de racines peuvent mourir, la plante peut flétrir alors que le substrat est encore humide, et une forte teneur en sels a été associée à plus de pourriture des racines due à Pythium. University of Maryland : les sels entrent en concurrence avec l'eau disponible et peuvent dessécher ou « brûler » les tissus. Ces fiches parlent de plantes de serre ou d'intérieur, pas d'un piment."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell University, Mattson, Testing container media",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Mineral and Fertilizer Salt Deposits on Indoor Plants",
+            "url": "https://extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-signes",
+      "icon": "eye",
+      "title": {
+        "fr": "Les signes possibles"
+      },
+      "text": {
+        "fr": "Ces signes peuvent venir des sels, mais aucun n'est sûr à lui seul. Beaucoup d'autres causes les donnent aussi."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Bords des feuilles jaunes, puis bruns, d'abord en bas"
+          },
+          {
+            "fr": "Bout des racines qui meurt"
+          },
+          {
+            "fr": "Croissance ralentie"
+          },
+          {
+            "fr": "Croûte blanche sur le terreau ou autour du pot"
+          },
+          {
+            "fr": "Plante molle dans un terreau mouillé"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell : les signes commencent souvent sur les feuilles du bas, en jaunissement ou en brunissement qui part du bord et gagne l'intérieur. University of Maryland (sels solubles élevés) : brunissement ou mort des pointes et des bords, croissance réduite, chute des feuilles du bas, racines mortes, flétrissement, parfois croûte blanche en surface et effondrement de la tige au collet. Colorado State : croûte blanche au bord du pot ou sur le terreau. Maryland ajoute qu'une eau dure laisse aussi des dépôts blancs sur les feuilles. Ces signes ont d'autres causes : voir les pages Excès d'engrais, Croûte dure ou blanche sur le terreau et Bords des feuilles bruns."
+        },
+        "sources": [
+          {
+            "label": "Cornell University, Mattson, Testing container media",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Fertilizer Toxicity or High Soluble Salts in Indoor Plants",
+            "url": "https://extension.umd.edu/resource/fertilizer-toxicity-or-high-soluble-salts-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, PlantTalk 1339, Leaching Salts From Potting Mixes",
+            "url": "https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Mineral and Fertilizer Salt Deposits on Indoor Plants",
+            "url": "https://extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dans-un-pot",
+      "icon": "pot",
+      "title": {
+        "fr": "Dans un pot, l'eau doit sortir"
+      },
+      "text": {
+        "fr": "Sans eau qui sorte par le fond, les sels restent dans le pot. En serre, du poivron doux en coco sans écoulement a vu ses sels monter dans tous les cas."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un trou au fond et une soucoupe vidée"
+          },
+          {
+            "fr": "En coco : laisser sortir un peu d'eau à chaque arrosage"
+          },
+          {
+            "fr": "La quantité pour un piment : voir « Rincer la coco »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Wamser et coll. (2017) : poivron doux en coco sur 252 jours, serre, eau d'irrigation à 0,2 dS/m. Sans drainage, l'EC du substrat montait au fil de la culture pour tous les traitements et dépassait la limite de 1,5 dS/m dès 181 jours, plus tôt pour les doses plus hautes, alors qu'avec 10 à 20 % de drainage la limite n'était dépassée qu'à 252 jours. Les rendements étaient plus bas sans drainage. University of Maryland et Colorado State : éviter les pots sans trous, jeter l'eau qui sort et ne pas laisser la plante dedans. Aucune de ces sources ne teste un piment fort en pot."
+        },
+        "sources": [
+          {
+            "label": "Wamser et al. (2017), PLoS ONE 12:e0180529",
+            "url": "https://doi.org/10.1371/journal.pone.0180529",
+            "grade": "A"
+          },
+          {
+            "label": "Colorado State University Extension, PlantTalk 1339, Leaching Salts From Potting Mixes",
+            "url": "https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Mineral and Fertilizer Salt Deposits on Indoor Plants",
+            "url": "https://extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sans-terre",
+      "icon": "recycle",
+      "title": {
+        "fr": "Sans terre, l'eau se concentre"
+      },
+      "figure": {
+        "value": "0,2 → 2,0",
+        "unit": "mS",
+        "label": {
+          "fr": "d'une eau de départ un peu salée, quand il reste 10 % de solution dans un Kratky"
+        }
+      },
+      "text": {
+        "fr": "Dans un bac où l'on ajoute de l'eau et de l'engrais, certains sels grossissent avec le temps. Dans une cuve fermée comme le Kratky, l'eau qui baisse les concentre."
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (HLA-6722) : les rapports entre éléments dérivent avec le temps, le sel de table augmente avec les ajouts d'eau et d'ajustements de nutriments jusqu'à une toxicité, et il est conseillé de remplacer toute la solution toutes les deux semaines. Kratky (2004) : dans un système sans renouvellement, une eau à 0,2 mS de sels parasites monte à 2,0 mS quand il reste 10 % de la solution. Purdue (HO-286-W) : l'EC d'une solution recyclée peut cacher un mélange déséquilibré. Aucune de ces sources ne teste un piment."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Kratky (2004), A suspended pot, non-circulating hydroponic method, Acta Horticulturae 648:83-89 (CTAHR, University of Hawaii)",
+            "url": "https://www3.ctahr.hawaii.edu/hawaii/downloads/A_Suspended_Pot_Non-circulating_Hydroponic_method.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, Details of electrical conductivity measurements in greenhouse production (HO-286-W, Nemali)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-286-w.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mesurer-d-abord",
+      "icon": "search",
+      "title": {
+        "fr": "Mesure avant de corriger"
+      },
+      "text": {
+        "fr": "Les signes ne prouvent rien. Fais mesurer l'EC de l'eau d'arrosage, puis celle de l'eau qui sort ou du bac."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Mesure l'EC de l'eau d'arrosage."
+          },
+          {
+            "fr": "Mesure celle de l'eau qui sort du pot ou du bac, de la même façon à chaque fois."
+          },
+          {
+            "fr": "Compare les deux : voir « EC entrée et EC sortie »."
+          },
+          {
+            "fr": "Si elle est haute : voir « EC trop élevée » et « Quand rincer ? »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass : mesurer les sels solubles donne une indication générale d'un manque ou d'un excès ; l'excès est très courant. Pour mesurer, voir la page Mesurer l'EC. Aucune source lue ne donne de seuil pour un piment en pot : les pages EC trop élevée et EC entrée et EC sortie disent ce qu'on sait et ce qu'on ne sait pas."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst Extension, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "prevenir",
+      "icon": "glove",
+      "title": {
+        "fr": "Prévenir, avec un adulte"
+      },
+      "text": {
+        "fr": "Suis l'étiquette de l'engrais, et utilise un pot troué dont l'eau sort librement. Un adulte dose l'engrais."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte lit l'étiquette et dose l'engrais."
+          },
+          {
+            "fr": "Choisis une eau pauvre en minéraux si tu peux."
+          },
+          {
+            "fr": "Vide la soucoupe après chaque arrosage."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne donne pas plus d'engrais que l'étiquette ne le dit."
+          },
+          {
+            "fr": "N'utilise pas un pot sans trous."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "University of Maryland : pour éviter les dépôts de sels minéraux, utiliser une eau pauvre en minéraux ; pour éviter ceux d'engrais, suivre les instructions du fabricant ; éviter l'arrosage par le bas et les pots sans trous. Colorado State : appliquer l'engrais à la dose conseillée, arroser à fond pour que l'eau sorte du pot, jeter l'eau recueillie et ne pas laisser la plante dedans. Que ce soit un adulte qui dose l'engrais est la règle commune du guide, sans source propre. Pour corriger : Quand rincer ?, Rincer la coco et Excès d'engrais."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Mineral and Fertilizer Salt Deposits on Indoor Plants",
+            "url": "https://extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, PlantTalk 1339, Leaching Salts From Potting Mixes",
+            "url": "https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
   ]
 }

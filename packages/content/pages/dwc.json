@@ -1,32 +1,363 @@
 {
   "id": "dwc",
   "domain": "14-hydroponie",
-  "title": { "fr": "DWC : racines dans l’eau oxygénée" },
+  "title": {
+    "fr": "DWC : racines dans l'eau oxygénée"
+  },
   "level": 2,
   "scope": "universel",
   "status": "published",
-  "summary": { "fr": "Tu comprendras le DWC et les contrôles qui gardent des racines immergées en vie." },
-  "body": [
-    { "kind": "stepFlow", "items": [
-      { "fr": "Le plant tient dans un panier au-dessus du réservoir." },
-      { "fr": "Les racines plongent dans la solution nutritive." },
-      { "fr": "Une pompe envoie de l’air dans un diffuseur." },
-      { "fr": "Les bulles renouvellent l’oxygène autour des racines." }
-    ] },
-    { "kind": "keyPoints", "items": [
-      { "fr": "RÉSERVOIR · Opaque pour limiter la lumière dans l’eau" },
-      { "fr": "AIR · Pompe et diffuseur en fonctionnement" },
-      { "fr": "SUIVI · Niveau d’eau et solution nutritive contrôlés" }
-    ] },
-    { "kind": "doDont", "do": [
-      { "fr": "Prévois l’accès au réservoir pour le surveiller." },
-      { "fr": "Dimensionne l’aération et le volume pour la plante adulte." }
-    ], "dont": [
-      { "fr": "Ne laisse pas la lumière atteindre la solution." },
-      { "fr": "Ne suppose pas qu’un petit montage pour laitue convient sans adaptation à un piment chargé." }
-    ] },
-    { "kind": "callout", "text": { "fr": "En DWC, une panne d’aération touche directement les racines immergées. La continuité de l’air est une fonction vitale du système." } }
+  "summary": {
+    "fr": "Tu comprendras le DWC et les contrôles qui gardent des racines immergées en vie."
+  },
+  "brief": {
+    "fr": "DWC : principe (panier, cuve, bulleur), oxygène (Roosta 2024, poivron doux, 4 L), cuve opaque et fraîche, sécurité électrique, panne d'air sans durée connue, suivi (VCE, IFAS, OSU), aucun essai sur piment fort chargé de fruits. Cohérent avec oxygenation-de-la-solution, temperature-de-la-solution, rdwc, dft-et-radeau-flottant."
+  },
+  "body": [],
+  "related": [
+    "oxygenation-de-la-solution",
+    "temperature-de-la-solution",
+    "rdwc",
+    "dft-et-radeau-flottant",
+    "kratky",
+    "les-systemes-hydroponiques",
+    "solution-nutritive",
+    "ph-en-hydroponie",
+    "ec-en-hydroponie",
+    "changer-une-solution-nutritive",
+    "nettoyer-un-systeme",
+    "racines-brunes",
+    "securite-electrique-et-eau"
   ],
-  "related": [],
-  "tags": ["hydroponie", "dwc", "oxygenation"]
+  "tags": [
+    "hydroponie",
+    "dwc",
+    "oxygenation"
+  ],
+  "screens": [
+    {
+      "id": "le-principe",
+      "icon": "drop",
+      "title": {
+        "fr": "Des racines dans l'eau"
+      },
+      "text": {
+        "fr": "En DWC, le plant tient dans un panier au-dessus d'une cuve. Ses racines trempent dans la solution, l'eau avec l'engrais."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Le plant tient dans un panier posé sur la cuve."
+          },
+          {
+            "fr": "Les racines plongent dans la solution nutritive."
+          },
+          {
+            "fr": "Une pompe envoie de l'air dans un diffuseur."
+          },
+          {
+            "fr": "Les bulles renouvellent l'oxygène autour des racines."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "DWC veut dire « deep water culture », culture en eau profonde. UF IFAS : les plants sont suspendus dans des pots-filets au-dessus d'un réservoir d'eau oxygénée, souvent dans une plaque flottante, et les racines atteignent la solution. Virginia Cooperative Extension (SPES-464) décrit la version à radeaux flottants pour les salades, avec un bassin de 4 à 12 pouces de profondeur, et des fruits seulement « occasionnellement ». Les fiches décrivent des cuves de salades : aucune ne décrit un seau de piment adulte."
+        },
+        "sources": [
+          {
+            "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: Deep Water Culture (DWC) Systems (SPES-464)",
+            "url": "https://pubs.ext.vt.edu/SPES/spes-464/spes-464.html",
+            "grade": "B"
+          },
+          {
+            "label": "UF IFAS Extension Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-air",
+      "icon": "flask",
+      "title": {
+        "fr": "Les racines ont besoin d'air"
+      },
+      "figure": {
+        "value": "5,3",
+        "unit": "mg/L",
+        "label": {
+          "fr": "d'oxygène dissous, le plus haut niveau essayé sur un poivron doux"
+        }
+      },
+      "text": {
+        "fr": "Les racines respirent l'oxygène dissous dans l'eau, qu'une pompe à air renouvelle. Sur un poivron doux, plus d'oxygène donnait de meilleures racines."
+      },
+      "details": {
+        "text": {
+          "fr": "Roosta (2024) : poivron doux California Wonder, plants à quatre vraies feuilles transplantés par quatre dans des seaux de 4 L de solution aérée, oxygène dissous de 1,8 à 5,3 mg/L, récolte dix semaines après la transplantation. Avec du nitrate, le plus haut niveau d'oxygène a nettement augmenté la croissance des racines. Avec de l'ammonium, la croissance baissait quand l'oxygène était bas. L'auteur conclut que l'oxygène ne doit pas descendre sous 3,8 mg/L avec de l'ammonium et sous 5,3 mg/L avec du nitrate : 5,3 est le maximum essayé, pas un optimum mesuré. Pour un piment fort, on ne sait pas. La page Oxygénation de la solution détaille ce repère. Virginia Cooperative Extension ne donne pas de valeur cible et conseille de suivre l'oxygène avec un oxymètre."
+        },
+        "sources": [
+          {
+            "label": "Roosta (2024), The responses of pepper plants to nitrogen form and dissolved oxygen concentration of nutrient solution in hydroponics, BMC Plant Biology 24:281",
+            "url": "https://doi.org/10.1186/s12870-024-04943-7",
+            "grade": "A"
+          },
+          {
+            "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: Deep Water Culture (DWC) Systems (SPES-464)",
+            "url": "https://pubs.ext.vt.edu/SPES/spes-464/spes-464.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cuve-opaque",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Cuve fermée, eau fraîche"
+      },
+      "text": {
+        "fr": "Couvre la surface de l'eau pour que la lumière n'y entre pas : les algues y poussent moins. Une eau chaude garde moins d'air."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Couvercle opaque, sans fente ouverte"
+          },
+          {
+            "fr": "Cuve à l'ombre, loin d'un radiateur"
+          },
+          {
+            "fr": "Pour la température visée : voir « Température de la solution »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oregon State (EM 9455) : couvrir la surface de l'eau avec un matériau opaque réduit l'évaporation et la croissance des algues, qui prolifèrent dans les milieux humides et éclairés ; un grand volume d'eau sert de tampon thermique. Virginia Cooperative Extension : des panneaux isolants sous la bâche limitent les variations de température. UF IFAS (C) : la température de la solution est critique en DWC. Garder la cuve à l'ombre, loin d'un radiateur, est une prudence de la page. La plage de température est celle de la page Température de la solution."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, Hydro hints: Deep water culture (EM 9455)",
+            "url": "https://extension.oregonstate.edu/catalog/pub/em-9455-hydro-hints-deep-water-culture",
+            "grade": "B"
+          },
+          {
+            "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: Deep Water Culture (DWC) Systems (SPES-464)",
+            "url": "https://pubs.ext.vt.edu/SPES/spes-464/spes-464.html",
+            "grade": "B"
+          },
+          {
+            "label": "UF IFAS Extension Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "si-l-air-s-arrete",
+      "icon": "timer",
+      "title": {
+        "fr": "Si l'air s'arrête"
+      },
+      "text": {
+        "fr": "En DWC, la pompe à air est vitale : sans elle, les racines manquent d'oxygène. On ne connaît pas la durée sans danger pour un piment."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Air coupé : les racines manquent d'oxygène"
+          },
+          {
+            "fr": "Racines brunes et molles : voir « Racines brunes »"
+          },
+          {
+            "fr": "Par prudence, garde une pompe à air de secours"
+          },
+          {
+            "fr": "Une durée de panne sans danger n'est pas connue"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UF IFAS (C) : en DWC, les racines sont sensibles aux maladies si l'oxygène baisse, et les pompes et pierres d'aération doivent fonctionner sans arrêt. Virginia Cooperative Extension : choisir une pompe conçue pour un fonctionnement continu. e-GRO E706 (Kentucky) : le Pythium, un microbe des racines, infecte surtout les bouts de racines abîmés par un manque d'oxygène ou une EC haute, et des racines molles brun miel peuvent l'indiquer, sans preuve seule. Aucune source lue ne chiffre une durée de panne pour un piment. La pompe de secours est une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "UF IFAS Extension Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "C"
+          },
+          {
+            "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: Deep Water Culture (DWC) Systems (SPES-464)",
+            "url": "https://pubs.ext.vt.edu/SPES/spes-464/spes-464.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky, e-GRO Alert E706, Pythium in deep-water hydroponic systems",
+            "url": "https://greenhousehort.mgcafe.uky.edu/sites/greenhousehort.ca.uky.edu/files/E706.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "suivi",
+      "icon": "search",
+      "title": {
+        "fr": "Un suivi régulier"
+      },
+      "text": {
+        "fr": "Pour des salades, on conseille de mesurer l'EC et le pH deux ou trois fois par semaine. Pour un piment, on ne connaît pas de rythme sûr."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "EC : voir « EC en hydroponie »"
+          },
+          {
+            "fr": "pH : voir « pH en hydroponie »"
+          },
+          {
+            "fr": "Changer la solution : voir « Changer une solution nutritive »"
+          },
+          {
+            "fr": "Nettoyer la cuve entre deux cultures"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Virginia Cooperative Extension (SPES-464) : mesurer la CE et le pH deux à trois fois par semaine, ajuster avec une solution mère ou de l'eau ; repères de salades. UF IFAS (C) : changer la solution toutes les une à deux semaines et nettoyer les réservoirs entre les cultures. Oklahoma State (HLA-6722) : vérifier le pH et l'EC chaque jour et remplacer toute la solution toutes les deux semaines. Roosta (2024) a changé la solution chaque semaine, puis tous les quatre jours, dans des seaux de 4 L. Ces rythmes divergent et aucun ne vient d'un essai sur un piment fort chargé : les pages du chapitre donnent la méthode."
+        },
+        "sources": [
+          {
+            "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: Deep Water Culture (DWC) Systems (SPES-464)",
+            "url": "https://pubs.ext.vt.edu/SPES/spes-464/spes-464.html",
+            "grade": "B"
+          },
+          {
+            "label": "UF IFAS Extension Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "C"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Roosta (2024), The responses of pepper plants to nitrogen form and dissolved oxygen concentration of nutrient solution in hydroponics, BMC Plant Biology 24:281",
+            "url": "https://doi.org/10.1186/s12870-024-04943-7",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eau-et-courant",
+      "icon": "shield",
+      "title": {
+        "fr": "Pompe, cuve et courant"
+      },
+      "text": {
+        "fr": "La pompe à air et ses câbles sont tout près de l'eau. Un adulte branche et règle le matériel, sur une prise protégée."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Demande à un adulte de débrancher avant de mettre les mains dans l'eau."
+          },
+          {
+            "fr": "Un adulte garde les câbles au-dessus de l'eau, loin des fuites possibles."
+          },
+          {
+            "fr": "Fais brancher tout sur une prise protégée par un différentiel, qui coupe le courant s'il passe là où il ne doit pas."
+          },
+          {
+            "fr": "Si l'eau coule près d'une prise, n'y touche pas : appelle un adulte, qui coupe le courant."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne touche pas le matériel branché avec les mains mouillées, et ne pose pas de rallonge par terre près de l'eau."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cet écran reprend la page Sécurité électrique et eau, qui détaille ses sources : Ohio State Extension (B) pour la protection par un différentiel, Electrical Safety First (C) pour l'eau, les prises et les pompes d'un jardin. Aucune source lue ne traite de ce système en particulier. Garder les câbles au-dessus de l'eau et loin des fuites est une prudence de la page. Que, si l'eau coule près d'une prise, il faille n'y pas toucher et appeler un adulte qui coupe le courant est aussi une prudence : Electrical Safety First (C) dit seulement de couper l'alimentation d'une pompe en cas de problème. Pour la même raison, l'enfant regarde ou aide sans toucher aux prises."
+        },
+        "sources": [
+          {
+            "label": "Ohio State University Extension, Grounding and GFCI protection (AEX-790.21, 2015)",
+            "url": "https://ohioline.osu.edu/factsheet/aex-79021",
+            "grade": "B"
+          },
+          {
+            "label": "Electrical Safety First, Staying safe in the garden",
+            "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "et-pour-un-piment",
+      "icon": "pepper",
+      "title": {
+        "fr": "Et pour un piment fort ?"
+      },
+      "text": {
+        "fr": "Un petit montage de salades ne suffit pas pour un piment chargé de fruits. Pour un piment fort en DWC, on ne connaît pas d'essai."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Prévois l'accès à la cuve pour la surveiller."
+          },
+          {
+            "fr": "Dimensionne l'air et le volume pour la plante adulte."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne suppose pas qu'un petit montage de salades convient à un piment chargé."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les fiches lues décrivent des salades et des herbes, et disent seulement que les fruitières y sont « occasionnelles » (Virginia Cooperative Extension) ou que le système convient aux petites et moyennes exploitations (UF IFAS, C). Les seuls essais sur le piment en eau lus portent sur de jeunes plants ou sur un poivron doux en seau de 4 L (Roosta, 2024) : aucun ne mène un piment fort jusqu'aux fruits en DWC. Les deux conseils du bloc sont des prudences de la page."
+        },
+        "sources": [
+          {
+            "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: Deep Water Culture (DWC) Systems (SPES-464)",
+            "url": "https://pubs.ext.vt.edu/SPES/spes-464/spes-464.html",
+            "grade": "B"
+          },
+          {
+            "label": "UF IFAS Extension Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "C"
+          },
+          {
+            "label": "Roosta (2024), The responses of pepper plants to nitrogen form and dissolved oxygen concentration of nutrient solution in hydroponics, BMC Plant Biology 24:281",
+            "url": "https://doi.org/10.1186/s12870-024-04943-7",
+            "grade": "A"
+          }
+        ]
+      }
+    }
+  ]
 }

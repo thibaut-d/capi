@@ -10,59 +10,312 @@
   "summary": {
     "fr": "Tu comprendras le film nutritif circulant et pourquoi il convient mieux aux plantes légères qu'aux piments chargés de fruits."
   },
-  "body": [
-    {
-      "kind": "text",
-      "text": {
-        "fr": "Une pompe fait circuler une fine lame de solution dans un canal légèrement incliné. Une partie des racines touche l'eau, l'autre reste au contact de l'air."
-      }
-    },
-    {
-      "kind": "keyPoints",
-      "items": [
-        {
-          "fr": "Débit continu"
-        },
-        {
-          "fr": "Canal avec pente régulière"
-        },
-        {
-          "fr": "Réservoir surveillé"
-        },
-        {
-          "fr": "Accès facile aux racines"
-        }
-      ]
-    },
-    {
-      "kind": "doDont",
-      "do": [
-        {
-          "fr": "Prévois une alarme ou un secours de pompe."
-        },
-        {
-          "fr": "Réserve le NFT aux cultures adaptées."
-        }
-      ],
-      "dont": [
-        {
-          "fr": "Ne compte pas sur un petit canal pour soutenir longtemps un piment lourd."
-        },
-        {
-          "fr": "Ne laisse pas les racines boucher le retour."
-        }
-      ]
-    },
-    {
-      "kind": "callout",
-      "text": {
-        "fr": "Virginia Tech classe le NFT parmi les systèmes adaptés aux légumes-feuilles, moins aux cultures fruitières lourdes comme le poivron."
-      }
-    }
+  "brief": {
+    "fr": "NFT : principe (VCE SPES-463, IFAS), pente 1 à 3 % (IFAS), cultures adaptées, fruitières peu recommandées (VCE SPES-466, IFAS), panne de pompe (racines sèches), racines et canal, EC haute et pourriture apicale (Tadesse 1999, poivron doux, KCl), sécurité électrique. Aucun essai sur piment fort. Cohérent avec les-systemes-hydroponiques, dft-et-radeau-flottant, ec-en-hydroponie."
+  },
+  "body": [],
+  "related": [
+    "les-systemes-hydroponiques",
+    "dwc",
+    "dft-et-radeau-flottant",
+    "kratky",
+    "rdwc",
+    "ebb-and-flow",
+    "dutch-bucket-seau-hollandais",
+    "oxygenation-de-la-solution",
+    "ec-en-hydroponie",
+    "solution-nutritive",
+    "racines-brunes",
+    "securite-electrique-et-eau",
+    "pourquoi-choisir-l-hydroponie"
   ],
-  "related": [],
   "tags": [
     "nft",
     "hydroponie"
+  ],
+  "screens": [
+    {
+      "id": "le-principe",
+      "icon": "drop",
+      "title": {
+        "fr": "Un film d'eau sous les racines"
+      },
+      "text": {
+        "fr": "En NFT, une pompe fait couler une fine lame de solution dans un canal un peu incliné. Une partie des racines baigne, l'autre reste à l'air."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Une pompe envoie la solution du réservoir vers les canaux."
+          },
+          {
+            "fr": "La solution coule en fine lame sur les racines."
+          },
+          {
+            "fr": "Elle redescend par la pente vers le réservoir."
+          },
+          {
+            "fr": "Le réservoir est surveillé : niveau, EC et pH."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NFT veut dire « nutrient film technique », technique du film nutritif. Virginia Cooperative Extension (SPES-463) : système actif et recirculant, la pompe envoie la solution du réservoir vers les canaux, la gravité la fait couler sur les racines, un collecteur la ramène au réservoir. UF IFAS (C) : le débit constant apporte l'eau et les nutriments tout en laissant les racines du haut à l'air. Canaux commerciaux de la fiche de Virginia : environ 4 pouces de large, 1,5 à 2 pouces de profondeur, 4 à 12 pieds de long."
+        },
+        "sources": [
+          {
+            "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: Nutrient Film Technique (NFT) Systems (SPES-463NP)",
+            "url": "https://www.pubs.ext.vt.edu/SPES/spes-463/spes-463.html",
+            "grade": "B"
+          },
+          {
+            "label": "UF IFAS Extension Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pente-et-debit",
+      "icon": "ruler",
+      "title": {
+        "fr": "Une pente douce, un débit mesuré"
+      },
+      "figure": {
+        "value": "1 – 3",
+        "unit": "%",
+        "label": {
+          "fr": "de pente des canaux conseillée pour des salades"
+        }
+      },
+      "text": {
+        "fr": "Pour des salades, on incline les canaux de 1 à 3 %, soit 1 à 3 centimètres de chute par mètre. L'eau doit couler sans déborder."
+      },
+      "details": {
+        "text": {
+          "fr": "UF IFAS (C) : incliner les canaux de 1 à 3 % pour un écoulement régulier. Virginia Cooperative Extension (SPES-463) ne donne aucune valeur de pente, mais un débit de 3 à 5 gallons par heure et par canal, soit environ 11 à 19 litres, avec une pompe prévue pour un service continu. Ces réglages sont ceux de salades : aucune source lue ne donne la pente ou le débit d'un canal pour un piment. Le calcul en centimètres par mètre est une conversion de la page."
+        },
+        "sources": [
+          {
+            "label": "UF IFAS Extension Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "C"
+          },
+          {
+            "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: Nutrient Film Technique (NFT) Systems (SPES-463NP)",
+            "url": "https://www.pubs.ext.vt.edu/SPES/spes-463/spes-463.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fruits-lourds",
+      "icon": "scales",
+      "title": {
+        "fr": "Pas pour les fruits lourds"
+      },
+      "text": {
+        "fr": "Le NFT convient aux salades et aux herbes. Pour des plantes à gros fruits, on le déconseille, et pour un piment fort on ne sait pas."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Salades et herbes : le NFT convient"
+          },
+          {
+            "fr": "Tomate et poivron : on choisit plutôt un sac ou un seau de support"
+          },
+          {
+            "fr": "Piment fort en NFT : aucun essai connu"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Virginia Cooperative Extension (SPES-466) : cultiver une tomate en NFT est difficile à cause de la structure des racines et du soutien d'une plante lourde. Dans un petit essai sans statistiques, des poivrons « Eros » et des tomates ont mieux produit en sacs et en seaux de support qu'en NFT, qui ne servait qu'à la comparaison et n'est pas conseillé d'ordinaire pour ces cultures. La base du rendement n'étant pas indiquée, les chiffres ne sont pas repris. UF IFAS (C) : le NFT ne convient pas aux plantes à fruits plus grosses, à cause du volume de racines. Des chercheurs ont pourtant cultivé des poivrons doux en NFT, voir l'écran sur l'EC. Le chapitre ne donne pas de rendement de piment par système, faute de source."
+        },
+        "sources": [
+          {
+            "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: System and Crop Comparisons (SPES-466)",
+            "url": "https://www.pubs.ext.vt.edu/SPES/spes-466/spes-466.html",
+            "grade": "B"
+          },
+          {
+            "label": "UF IFAS Extension Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "si-la-pompe-s-arrete",
+      "icon": "timer",
+      "title": {
+        "fr": "Si la pompe s'arrête"
+      },
+      "text": {
+        "fr": "Dans un canal, l'eau ne reste pas : si elle s'arrête de couler, les racines peuvent sécher vite. On ne connaît pas la durée sans danger."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Eau coupée : les racines peuvent sécher"
+          },
+          {
+            "fr": "Une pompe de secours est conseillée"
+          },
+          {
+            "fr": "Durée de panne sans danger pour un piment : inconnue"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UF IFAS (C) : le risque principal du NFT est le dessèchement des racines si le débit s'arrête, par exemple lors d'une coupure de courant ; il demande des pompes fiables et une pente précise. Virginia Cooperative Extension (SPES-463) : prévoir une pompe de secours. Aucune source lue ne chiffre une durée de panne. Le choix d'une alarme, présent dans l'ancienne version de la page, n'a pas de source lue et n'est pas repris."
+        },
+        "sources": [
+          {
+            "label": "UF IFAS Extension Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "C"
+          },
+          {
+            "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: Nutrient Film Technique (NFT) Systems (SPES-463NP)",
+            "url": "https://www.pubs.ext.vt.edu/SPES/spes-463/spes-463.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "racines-et-canal",
+      "icon": "plant",
+      "title": {
+        "fr": "Les racines grossissent"
+      },
+      "text": {
+        "fr": "Les racines peuvent boucher le canal et gêner l'écoulement. Regarde-les souvent, et nettoie le canal toutes les deux semaines."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte débranche la pompe avant de nettoyer."
+          },
+          {
+            "fr": "Un adulte lave le canal toutes les deux semaines."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne laisse pas les racines boucher le retour de l'eau."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UF IFAS (C) : surveiller les racines pour qu'elles ne bouchent pas les canaux, nettoyer les canaux toutes les deux semaines pour limiter les algues, contrôler le pH et l'EC chaque jour. Débrancher la pompe avant de nettoyer est la règle de la page Sécurité électrique et eau. Aucune source lue ne décrit les racines d'un piment adulte en canal."
+        },
+        "sources": [
+          {
+            "label": "UF IFAS Extension Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-ec-dans-un-film",
+      "icon": "flask",
+      "title": {
+        "fr": "L'EC dans un film d'eau"
+      },
+      "text": {
+        "fr": "Sur des poivrons doux en NFT, monter l'EC avec un sel de potassium a donné plus de pourriture au bout du fruit."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Poivron doux, pas un piment fort"
+          },
+          {
+            "fr": "Le sel ajouté est du potassium : ce n'est pas un engrais complet concentré"
+          },
+          {
+            "fr": "Les repères d'EC sont sur « EC en hydroponie »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Tadesse, Nichols et Fisher (1999, résumé seul lu) : poivron doux en NFT à 2, 4, 6, 8 et 10 mS/cm, l'EC étant montée en ajoutant du chlorure de potassium à la solution de base à 2 mS/cm. Une EC haute a donné plus de pourriture apicale, par un calcium absorbé en moins et plus de potassium et de magnésium dans le fruit. Du calcium en plus à 10 mS/cm a réduit la pourriture. L'effet est celui d'un sel de potassium ajouté, pas d'un engrais complet. La page EC en hydroponie donne le repère pour le piment et ses limites."
+        },
+        "sources": [
+          {
+            "label": "Tadesse, Nichols & Fisher (1999), Nutrient conductivity effects on sweet pepper plants grown using a nutrient film technique, N. Z. J. Crop Hortic. Sci. 27:239-247 (résumé)",
+            "url": "https://doi.org/10.1080/01140671.1999.9514102",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eau-et-courant",
+      "icon": "shield",
+      "title": {
+        "fr": "Pompe, canaux et courant"
+      },
+      "text": {
+        "fr": "La pompe, les tuyaux et le réservoir sont tout près des prises. Un adulte branche et règle le matériel, sur une prise protégée."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Demande à un adulte de débrancher avant de mettre les mains dans l'eau."
+          },
+          {
+            "fr": "Un adulte garde les câbles au-dessus de l'eau, loin des fuites possibles."
+          },
+          {
+            "fr": "Fais brancher tout sur une prise protégée par un différentiel, qui coupe le courant s'il passe là où il ne doit pas."
+          },
+          {
+            "fr": "Si l'eau coule près d'une prise, n'y touche pas : appelle un adulte, qui coupe le courant."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne touche pas le matériel branché avec les mains mouillées, et ne pose pas de rallonge par terre près de l'eau."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cet écran reprend la page Sécurité électrique et eau, qui détaille ses sources : Ohio State Extension (B) pour la protection par un différentiel, Electrical Safety First (C) pour l'eau, les prises et les pompes d'un jardin. Aucune source lue ne traite de ce système en particulier. Garder les câbles au-dessus de l'eau et loin des fuites est une prudence de la page. Que, si l'eau coule près d'une prise, il faille n'y pas toucher et appeler un adulte qui coupe le courant est aussi une prudence : Electrical Safety First (C) dit seulement de couper l'alimentation d'une pompe en cas de problème. Pour la même raison, l'enfant regarde ou aide sans toucher aux prises."
+        },
+        "sources": [
+          {
+            "label": "Ohio State University Extension, Grounding and GFCI protection (AEX-790.21, 2015)",
+            "url": "https://ohioline.osu.edu/factsheet/aex-79021",
+            "grade": "B"
+          },
+          {
+            "label": "Electrical Safety First, Staying safe in the garden",
+            "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety",
+            "grade": "C"
+          }
+        ]
+      }
+    }
   ]
 }

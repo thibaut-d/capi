@@ -10,52 +10,342 @@
   "summary": {
     "fr": "Tu verras comment poissons, bactéries et plantes partagent la même eau dans un système à surveiller."
   },
-  "body": [
-    {
-      "kind": "stepFlow",
-      "items": [
-        {
-          "fr": "Les poissons rejettent de l'ammoniac."
-        },
-        {
-          "fr": "Des bactéries le transforment en nitrites puis en nitrates."
-        },
-        {
-          "fr": "Les plantes prélèvent une partie des nutriments."
-        },
-        {
-          "fr": "L'eau retourne vers les poissons."
-        }
-      ]
-    },
-    {
-      "kind": "keyPoints",
-      "items": [
-        {
-          "fr": "Mesure le pH."
-        },
-        {
-          "fr": "Surveille l'oxygène dissous."
-        },
-        {
-          "fr": "Dimensionne poissons, biofiltre et surface cultivée ensemble."
-        },
-        {
-          "fr": "Prévois une solution en cas de panne de pompe."
-        }
-      ]
-    },
-    {
-      "kind": "callout",
-      "text": {
-        "fr": "L'aquaponie recycle l'eau, mais elle n'est pas autonome. Nourriture, oxygène, température et qualité de l'eau restent à contrôler."
-      }
-    }
+  "brief": {
+    "fr": "Aquaponie : cycle ammoniac-nitrite-nitrate (FAO 589), bactéries (oxygène 4-8 mg/L, UV), trois montages (lit de substrat, NFT, DWC), démarrage 3 à 5 semaines, équilibre et suivi, panne de pompe et sécurité électrique, piment : renvoi vers aquaponie-et-piment-potassium-calcium-ph et choisir-ses-poissons-pour-une-aquaponie. Aucune dose."
+  },
+  "body": [],
+  "related": [
+    "aquaponie-et-piment-potassium-calcium-ph",
+    "choisir-ses-poissons-pour-une-aquaponie",
+    "bioponie-hydroponie-organique",
+    "les-systemes-hydroponiques",
+    "cultiver-en-hydroponie",
+    "nft",
+    "dwc",
+    "oxygenation-de-la-solution",
+    "temperature-de-la-solution",
+    "ph-en-hydroponie",
+    "securite-electrique-et-eau"
   ],
-  "related": [],
   "tags": [
     "aquaponie",
     "hydroponie",
     "poissons"
+  ],
+  "screens": [
+    {
+      "id": "le-cycle",
+      "icon": "recycle",
+      "title": {
+        "fr": "Poissons, bactéries, plantes"
+      },
+      "text": {
+        "fr": "En aquaponie, l'eau d'un bac à poissons nourrit des plantes, puis revient aux poissons. Des bactéries font le lien."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Les poissons rejettent de l'ammoniac."
+          },
+          {
+            "fr": "Des bactéries le changent en nitrites, puis en nitrates."
+          },
+          {
+            "fr": "Les plantes prennent les nitrates avec l'eau."
+          },
+          {
+            "fr": "L'eau, plus propre, retourne vers les poissons."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "FAO (2014, chapitre 2) : l'aquaponie associe l'élevage de poissons et la culture de légumes sans terre dans un seul système recirculant. Les déchets des poissons sont surtout de l'ammoniac. Les bactéries nitrifiantes le transforment d'abord en nitrites, puis en nitrates. Les plantes utilisent l'ammoniac et les nitrates, mais les racines assimilent plus facilement les nitrates. L'ammoniac et les nitrites sont toxiques pour les poissons, et la nitrification les élimine."
+        },
+        "sources": [
+          {
+            "label": "FAO (2014), Small-scale aquaponic food production, Fisheries and Aquaculture Technical Paper 589",
+            "url": "https://openknowledge.fao.org/handle/20.500.14283/i4021e",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-bacteries",
+      "icon": "science",
+      "title": {
+        "fr": "Les bactéries, invisibles et vitales"
+      },
+      "text": {
+        "fr": "Les bactéries vivent sur toutes les surfaces mouillées, surtout dans le biofiltre. Elles ont besoin d'air, de chaleur et d'une eau pas trop acide."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Oxygène : de 4 à 8 mg/L, elles ralentissent sous 2"
+          },
+          {
+            "fr": "Lumière directe du soleil : elle les gêne au début"
+          },
+          {
+            "fr": "Surface : plus elles ont de surface, plus elles travaillent"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "FAO (2014, 2.2 et 2.3) : le biofiltre est un support à grande surface où vivent les bactéries ; l'oxygène dissous optimal est de 4 à 8 mg par litre et la nitrification ralentit sous 2 mg par litre ; sans oxygène suffisant, d'autres bactéries transforment les nitrates en azote inutilisable. Les rayons UV du soleil sont une menace surtout pendant la formation des colonies, qui prend 3 à 5 jours sur une surface. Les pH optimaux des deux genres de bactéries, de 7,2 à 7,8 et de 7,2 à 8,2, sont plus hauts que les 6 à 7 retenus pour l'aquaponie : la page Aquaponie et piment explique ce compromis."
+        },
+        "sources": [
+          {
+            "label": "FAO (2014), Small-scale aquaponic food production, Fisheries and Aquaculture Technical Paper 589",
+            "url": "https://openknowledge.fao.org/handle/20.500.14283/i4021e",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trois-montages",
+      "icon": "cube",
+      "title": {
+        "fr": "Trois façons de cultiver"
+      },
+      "text": {
+        "fr": "Les plantes poussent dans un lit de gravier ou de billes, dans un canal à film d'eau, ou sur des radeaux flottants."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Lit de substrat : le plus courant pour de petits montages"
+          },
+          {
+            "fr": "Film d'eau : voir « NFT »"
+          },
+          {
+            "fr": "Radeaux flottants : voir « DWC » et « DFT et radeau flottant »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "FAO (2014, 4.2 à 4.5) : trois méthodes principales, le lit de substrat, le film nutritif (NFT) et la culture en eau profonde (DWC). Les lits remplis de substrat sont « la conception la plus populaire pour l'aquaponie à petite échelle », et la fiche montre un lit planté de piments (Capsicum spp.) dans ses figures, sans donner de résultat. Un lit mal dimensionné se bouche de déchets solides, avec des zones sans oxygène : la fiche demande alors de laver le substrat. Chaque méthode a sa page dans ce chapitre."
+        },
+        "sources": [
+          {
+            "label": "FAO (2014), Small-scale aquaponic food production, Fisheries and Aquaculture Technical Paper 589",
+            "url": "https://openknowledge.fao.org/handle/20.500.14283/i4021e",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "demarrer",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Démarrer demande de la patience"
+      },
+      "figure": {
+        "value": "3 – 5",
+        "unit": "semaines",
+        "label": {
+          "fr": "pour installer les bactéries avant de compter sur le système"
+        }
+      },
+      "text": {
+        "fr": "Au départ, les bactéries ne sont pas encore là. Il faut compter 3 à 5 semaines pour qu'elles s'installent."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Au début, l'ammoniac et les nitrites montent et peuvent blesser les poissons"
+          },
+          {
+            "fr": "Un adulte suit la méthode d'un guide pour démarrer"
+          },
+          {
+            "fr": "Eau fraîche : jusqu'à deux mois"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "FAO (2014, 5.4) : le cycle de démarrage prend normalement 3 à 5 semaines ; dans de bonnes conditions, de 25 à 40 jours, jusqu'à deux mois si l'eau est froide. Pendant ce temps l'ammoniac et les nitrites montent à des niveaux qui peuvent blesser les poissons. Le cycle se mesure en suivant l'azote de l'eau. Que l'adulte suive la méthode d'un guide est une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "FAO (2014), Small-scale aquaponic food production, Fisheries and Aquaculture Technical Paper 589",
+            "url": "https://openknowledge.fao.org/handle/20.500.14283/i4021e",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-equilibre",
+      "icon": "scales",
+      "title": {
+        "fr": "Un équilibre à surveiller"
+      },
+      "text": {
+        "fr": "Ce n'est pas un montage qu'on oublie : poissons, bactéries et plantes demandent chaque jour de l'attention. L'eau, testée, dit si l'équilibre tient."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Ammoniac ou nitrites hauts : le biofiltre est trop petit"
+          },
+          {
+            "fr": "Nitrates bas : trop de plantes pour le nombre de poissons"
+          },
+          {
+            "fr": "Nitrates qui montent : de quoi nourrir les plantes"
+          },
+          {
+            "fr": "Poissons malades ou morts : un déséquilibre"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "FAO (2014, 2.4 et résumé du chapitre 2) : les systèmes réussis sont équilibrés ; le rapport de ration (feed rate ratio) est le guide principal, de 40 à 50 g d'aliment par m² de plantes et par jour pour les légumes-feuilles et de 50 à 80 g pour les légumes-fruits ; ces chiffres sont une règle de conception, pas une dose pour un pot. Un ammoniac ou des nitrites élevés indiquent un biofiltre insuffisant, des nitrates bas trop de plantes ou trop peu de poissons, et il faut changer de l'eau quand les nitrates dépassent 150 mg par litre. La FAO écrit aussi que l'aquaponie demande une gestion quotidienne de trois groupes d'êtres vivants, que la défaillance d'une partie peut faire s'effondrer l'ensemble, et qu'elle exige un courant fiable."
+        },
+        "sources": [
+          {
+            "label": "FAO (2014), Small-scale aquaponic food production, Fisheries and Aquaculture Technical Paper 589",
+            "url": "https://openknowledge.fao.org/handle/20.500.14283/i4021e",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "si-la-pompe-s-arrete",
+      "icon": "timer",
+      "title": {
+        "fr": "Si la pompe s'arrête"
+      },
+      "text": {
+        "fr": "Sans pompe, l'oxygène de l'eau baisse. Si des poissons montent respirer à la surface, appelle un adulte tout de suite."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Poissons qui montent respirer à la surface : une urgence"
+          },
+          {
+            "fr": "Une pompe à air de secours est utile"
+          },
+          {
+            "fr": "Une durée de panne sans danger n'est pas connue pour ton montage"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "FAO (2014, 7.3 et tableau de dépannage) : un signe net de manque d'oxygène est que les poissons viennent respirer l'air à la surface, une urgence qui demande une attention immédiate ; des systèmes d'aération de secours sont précieux lors des coupures de courant et des pannes, des batteries simples pour pompes à air ayant sauvé beaucoup de poissons ; en cas de coupure, la fiche conseille aussi de verser de l'eau du bac de décantation dans le bac à poissons pour y remonter l'oxygène. Dans la page, un adulte fait ces gestes. Aucune durée de panne chiffrée pour un montage de piment."
+        },
+        "sources": [
+          {
+            "label": "FAO (2014), Small-scale aquaponic food production, Fisheries and Aquaculture Technical Paper 589",
+            "url": "https://openknowledge.fao.org/handle/20.500.14283/i4021e",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eau-et-courant",
+      "icon": "shield",
+      "title": {
+        "fr": "Pompe, eau et courant"
+      },
+      "text": {
+        "fr": "La pompe et les prises sont tout près de l'eau. Un adulte branche et règle le matériel, sur une prise protégée."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Demande à un adulte de débrancher avant de mettre les mains dans l'eau."
+          },
+          {
+            "fr": "Un adulte garde les câbles au-dessus de l'eau, loin des fuites possibles."
+          },
+          {
+            "fr": "Fais brancher tout sur une prise protégée par un différentiel, qui coupe le courant s'il passe là où il ne doit pas."
+          },
+          {
+            "fr": "Si l'eau coule près d'une prise, n'y touche pas : appelle un adulte, qui coupe le courant."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne touche pas le matériel branché avec les mains mouillées, et ne pose pas de rallonge par terre près de l'eau."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cet écran reprend la page Sécurité électrique et eau, qui détaille ses sources : Ohio State Extension (B) pour la protection par un différentiel, Electrical Safety First (C) pour l'eau, les prises et les pompes d'un jardin. Aucune source lue ne traite de ce système en particulier. Garder les câbles au-dessus de l'eau et loin des fuites est une prudence de la page. Que, si l'eau coule près d'une prise, il faille n'y pas toucher et appeler un adulte qui coupe le courant est aussi une prudence : Electrical Safety First (C) dit seulement de couper l'alimentation d'une pompe en cas de problème. Pour la même raison, l'enfant regarde ou aide sans toucher aux prises."
+        },
+        "sources": [
+          {
+            "label": "Ohio State University Extension, Grounding and GFCI protection (AEX-790.21, 2015)",
+            "url": "https://ohioline.osu.edu/factsheet/aex-79021",
+            "grade": "B"
+          },
+          {
+            "label": "Electrical Safety First, Staying safe in the garden",
+            "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "et-pour-un-piment",
+      "icon": "pepper",
+      "title": {
+        "fr": "Et pour un piment ?"
+      },
+      "text": {
+        "fr": "Un piment qui fructifie demande plus que des salades, et son eau manque souvent de potassium et de calcium. Pour un piment fort, aucun essai connu."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Potassium, calcium, fer et pH : voir « Aquaponie et piment »"
+          },
+          {
+            "fr": "Poissons, températures et règles du pays : voir « Choisir ses poissons »"
+          },
+          {
+            "fr": "Aucune dose pour un piment fort"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "La FAO donne une ration d'aliment plus haute pour les légumes-fruits que pour les légumes-feuilles, et montre un lit de substrat planté de piments dans ses figures, sans mesure. Les manques de potassium et de calcium, le pH et les essais sur piment sont détaillés, avec leurs sources, dans la page Aquaponie et piment : potassium, calcium, pH. Les poissons et leurs températures sont dans Choisir ses poissons pour une aquaponie."
+        },
+        "sources": [
+          {
+            "label": "FAO (2014), Small-scale aquaponic food production, Fisheries and Aquaculture Technical Paper 589",
+            "url": "https://openknowledge.fao.org/handle/20.500.14283/i4021e",
+            "grade": "B"
+          }
+        ]
+      }
+    }
   ]
 }

@@ -10,61 +10,334 @@
   "summary": {
     "fr": "Tu mesureras l'EC d'une solution ou d'un substrat sans comparer des nombres obtenus par des méthodes différentes."
   },
-  "body": [
-    {
-      "kind": "keyPoints",
-      "items": [
-        {
-          "fr": "Rince et étalonne le conductimètre (EC-mètre)."
-        },
-        {
-          "fr": "Note la méthode et la température."
-        },
-        {
-          "fr": "Compare des mesures prises de la même façon."
-        },
-        {
-          "fr": "L'EC indique une quantité totale d'ions, pas leur identité."
-        }
-      ]
-    },
-    {
-      "kind": "stepFlow",
-      "items": [
-        {
-          "fr": "Arrose le pot jusqu'à saturation."
-        },
-        {
-          "fr": "Attends que le substrat s'équilibre."
-        },
-        {
-          "fr": "Verse un petit volume d'eau à la surface."
-        },
-        {
-          "fr": "Recueille l'écoulement sous le pot."
-        },
-        {
-          "fr": "Mesure immédiatement cet échantillon."
-        }
-      ]
-    },
-    {
-      "kind": "callout",
-      "text": {
-        "fr": "Une mesure directe dans le bac, une eau de drainage et un extrait de substrat ne répondent pas à la même question."
-      }
-    }
-  ],
+  "brief": {
+    "fr": "Mesurer l'EC : régler avant (Purdue HO-286, UMass), mesure directe dans un bac (UMass, OSU), EC qui trompe dans une solution recyclée (Purdue), pot : pas de stylo planté, runoff, pour-through, extrait 1:2 (UMass, Purdue, NC State), un chiffre dépend de la méthode (Purdue tableau 1), température et unités (ARS, Purdue), sécurité. Aucune cible chiffrée ici : voir ec-en-hydroponie. Cohérent avec comprendre-l-ec, calibrer-un-ec-metre, ms-cm-ppm-500-ppm-700-les-unites-de-l-ec."
+  },
+  "body": [],
   "related": [
-    "unites-et-conversions",
     "comprendre-l-ec",
+    "calibrer-un-ec-metre",
+    "entretenir-ses-sondes",
+    "ms-cm-ppm-500-ppm-700-les-unites-de-l-ec",
+    "unites-et-conversions",
+    "ec-en-hydroponie",
+    "mesurer-le-runoff",
+    "ec-entree-et-ec-sortie",
+    "accumulation-de-sels",
+    "ec-trop-elevee",
     "mesurer-le-ph",
     "ec-metre-choisir",
-    "mesurer-le-runoff"
+    "solution-nutritive",
+    "changer-une-solution-nutritive",
+    "produits-de-culture-et-securite",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
   ],
   "tags": [
     "ec",
     "mesure",
     "substrat"
+  ],
+  "screens": [
+    {
+      "id": "regler-le-stylo",
+      "icon": "flask",
+      "title": {
+        "fr": "Règle ton stylo d'abord"
+      },
+      "text": {
+        "fr": "Un EC-mètre est un stylo qui mesure les sels dissous dans l'eau. Règle-le avec son liquide étalon avant de mesurer."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Règle le stylo avec son liquide étalon."
+          },
+          {
+            "fr": "Rince le bout à l'eau claire."
+          },
+          {
+            "fr": "Plonge le bout, capteur entièrement sous l'eau."
+          },
+          {
+            "fr": "Remue un peu pour chasser les bulles."
+          },
+          {
+            "fr": "Attends que le chiffre ne bouge plus, puis lis."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue (HO-286-W) : un capteur d'EC ne vaut que par son réglage, à faire avant les mesures de chaque jour ; la valeur lue sur l'étalon doit être à moins de 5 % de la valeur du flacon. UMass : plonger le capteur entièrement, le remuer un peu pour chasser les bulles et attendre une lecture stable. Oklahoma State (HLA-6722) : remuer la solution, attendre que la lecture se stabilise, ce qui peut prendre quelques minutes, rincer la sonde à l'eau du robinet. Les gestes du réglage sont dans la page Calibrer un EC-mètre."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, Details of electrical conductivity measurements in greenhouse production (HO-286-W, Nemali)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-286-w.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst Extension, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dans-le-bac",
+      "icon": "drop",
+      "title": {
+        "fr": "Dans un bac, plonge et lis"
+      },
+      "text": {
+        "fr": "Dans un seau ou un bac, plonge le stylo dans la solution et lis le chiffre. Dans la même séance, mesure l'EC avant le pH."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Même profondeur, même endroit, même température si possible"
+          },
+          {
+            "fr": "Note le chiffre, l'unité et la température"
+          },
+          {
+            "fr": "Que veut dire le chiffre : voir « EC en hydroponie »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass : un stylo d'EC s'emploie directement dans une solution d'engrais, comme un stylo de pH dans une eau d'irrigation ou une solution d'hydroponie. Oklahoma State (HLA-6722) : la gestion de l'EC passe par un EC-mètre réglé, une solution brassée, une lecture stabilisée, de l'eau si c'est trop haut ou du concentré si c'est trop bas, puis la mesure du pH ; la fiche conseille de contrôler EC et pH chaque jour. Mesurer au même endroit est une prudence de la page. Aucune source lue ne compare des points de mesure dans un même bac."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst Extension, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "une-ec-qui-trompe",
+      "icon": "search",
+      "title": {
+        "fr": "Une EC qui peut tromper"
+      },
+      "text": {
+        "fr": "L'EC dit la quantité totale de sels, pas lesquels. Dans une solution réutilisée, la plante prend certains sels plus vite que d'autres."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "EC correcte ne veut pas dire mélange équilibré"
+          },
+          {
+            "fr": "Une salade a moins bien poussé dans une solution recyclée que dans une solution fraîche"
+          },
+          {
+            "fr": "Pour la changer : voir « Changer une solution nutritive »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue (HO-286-W) : l'EC indique la quantité totale d'ions, pas leur nature, et la conversion en azote ne vaut que pour une solution fraîche. Les plantes prennent certains ions plus vite que d'autres, si bien qu'une solution recyclée a une composition très différente d'une solution fraîche à EC égale, et le problème grandit quand elle a plusieurs jours ou semaines. La fiche montre une laitue hydroponique moins productive avec une solution recyclée et conseille d'utiliser une solution fraîche de temps en temps, tous les 7 à 10 jours. Ces chiffres viennent d'un essai de salade : on ne sait pas pour un piment."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, Details of electrical conductivity measurements in greenhouse production (HO-286-W, Nemali)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-286-w.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dans-un-pot",
+      "icon": "pot",
+      "title": {
+        "fr": "Pour un pot, l'eau du fond"
+      },
+      "text": {
+        "fr": "Ne plante pas le stylo dans le terreau d'un pot. Mesure l'eau qui sort du fond, ou un extrait de terreau."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Eau qui sort du fond : voir « Mesurer le runoff »"
+          },
+          {
+            "fr": "Eau versée sur le dessus, puis recueillie : le pour-through"
+          },
+          {
+            "fr": "Extrait : un volume de terreau pour deux d'eau distillée, attendre, filtrer"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass : l'idée de planter la sonde dans le terreau, avancée par des appareils bon marché, n'a aucune base dans les tests de sol et n'est pas recommandée aux professionnels. Purdue (HO-286-W) cite trois façons de recueillir l'eau du substrat : la dilution 1:2 (un volume de substrat pour deux d'eau distillée, on laisse décanter), la pâte saturée (SME) et le pour-through. UMass décrit la dilution 1:2 avec 30 minutes d'attente puis un filtre à café, et prélève dans la zone des racines, jamais en surface, où les sels sont toujours les plus hauts. NC State (AG-717-W) : verser 120 mL pour un pot de 4 L et en recueillir 50 mL, attendre de 30 minutes à 2 heures après l'arrosage, avec les mêmes pots à chaque fois ; c'est une procédure de pépinière d'arbustes. Aucun pot de piment n'est décrit."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst Extension, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, Details of electrical conductivity measurements in greenhouse production (HO-286-W, Nemali)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-286-w.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension, The Pour-Through Extraction Procedure (AG-717-W)",
+            "url": "https://content.ces.ncsu.edu/pdf/the-pour-through-extraction-proc/2014-09-29/the-pour-through-extraction-procedure-a-nutrient-management-tool-for-nursery-crops.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-chiffre-une-methode",
+      "icon": "scales",
+      "title": {
+        "fr": "Un chiffre, une méthode"
+      },
+      "text": {
+        "fr": "Le même terreau donne des chiffres très différents selon la méthode. Ne compare que des mesures prises de la même façon."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Terreau « normal » en serre : 0,9 à 1,3 en dilution 1:2"
+          },
+          {
+            "fr": "Le même terreau : 2,1 à 3,5 en pâte saturée"
+          },
+          {
+            "fr": "Et 2,7 à 4,6 en pour-through"
+          },
+          {
+            "fr": "Ces chiffres sont en dS/m, pour des plantes de serre, pas un piment"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue (HO-286-W, tableau 1) : la même indication « normal » vaut 0,9 à 1,3 en dilution 1:2, 2,1 à 3,5 en pâte saturée et 2,7 à 4,6 en pour-through, en dS/m, pour des plantes ornementales en serre. UMass : le tableau d'EC de la fiche ne vaut que pour la dilution 1:2, et aucun autre tableau ne doit servir s'il ne dit pas « 1:2 ». Les deux fiches viennent de la serre, sans piment en pot. La page Comprendre l'EC donne les repères connus et leurs limites."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, Details of electrical conductivity measurements in greenhouse production (HO-286-W, Nemali)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-286-w.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst Extension, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "temperature-et-unite",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Température et unité"
+      },
+      "text": {
+        "fr": "L'EC monte avec la chaleur de l'eau, d'environ 2 % par degré. Note la température et l'unité à chaque mesure."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "mS/cm, dS/m et mmhos/cm : le même nombre"
+          },
+          {
+            "fr": "1 mS/cm vaut 1 000 µS/cm"
+          },
+          {
+            "fr": "En ppm, trouve l'échelle de l'appareil : voir « mS/cm, ppm 500, ppm 700 »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "USDA ARS (Salinity Laboratory) : l'EC change avec la température, d'environ 2,1 % par degré, et beaucoup d'appareils corrigent seuls vers 25 °C avec une thermistance, ce qui est une source d'erreur si elle est inexacte. Purdue (HO-286-W) : 1 mS/cm vaut 1 dS/m, soit 1 000 µS/cm. Les échelles de ppm ne sont pas des unités de l'EC : la page sur les unités détaille 500, 650 et 700."
+        },
+        "sources": [
+          {
+            "label": "USDA ARS, U.S. Salinity Laboratory, foire aux questions sur la salinité, page 7",
+            "url": "https://www.ars.usda.gov/pacific-west-area/riverside-ca/agricultural-water-efficiency-and-salinity-research-unit/docs/about/frequently-asked-questions-about-salinity/page-7/",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, Details of electrical conductivity measurements in greenhouse production (HO-286-W, Nemali)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-286-w.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-adulte-pour-les-produits",
+      "icon": "glove",
+      "title": {
+        "fr": "Liquides et courant : un adulte"
+      },
+      "text": {
+        "fr": "Le liquide étalon est un produit, et une cuve peut avoir une pompe branchée. Un adulte s'occupe des deux."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte débranche la pompe avant de mettre la main ou le stylo dans l'eau."
+          },
+          {
+            "fr": "Un adulte range le liquide étalon fermé, hors de portée des enfants."
+          },
+          {
+            "fr": "Si le liquide touche l'œil : rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne goûte jamais le liquide étalon ni l'eau de la cuve."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune des fiches lues sur la mesure ne traite de sécurité. Les gestes reprennent les pages Sécurité électrique et eau, Calibrer un EC-mètre et Produits de culture et sécurité, et la page Que faire en cas de contact avec les yeux pour le rinçage. Débrancher la pompe avant de mettre la main dans l'eau est la règle de la page Sécurité électrique et eau, appliquée ici par prudence. Ne pas goûter l'étalon est une prudence de la page Calibrer un EC-mètre."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, Details of electrical conductivity measurements in greenhouse production (HO-286-W, Nemali)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-286-w.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    }
   ]
 }
