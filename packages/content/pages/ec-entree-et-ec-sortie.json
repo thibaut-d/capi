@@ -1,0 +1,356 @@
+{
+  "id": "ec-entree-et-ec-sortie",
+  "domain": "09-ph-et-ec",
+  "title": {
+    "fr": "EC entrée et EC sortie"
+  },
+  "level": 3,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras comparer l'EC de ce que tu verses et de ce qui ressort, et lire l'écart avec ses limites."
+  },
+  "brief": {
+    "fr": "NC State AG-717-W (B, pépinière) : EC du liquide recueilli moins EC de l'eau d'irrigation ; attendre 30 min à 2 h, 120 mL pour 4 L, 50 mL recueillis ; incliner le pot ; mêmes pots à chaque fois ; sortie haute 1,8 à 2,0 = plus de lessivage, sortie basse 0,2 à 0,3 = moins. Cornell (B) : PourThru à l'eau distillée, tendances. UMass (B) : méthodes non équivalentes, pour-through « controversé ». Wamser 2017 (A, poivron en coco) : écart de 1,0 dS/m, drainage. Oklahoma State (B) : sans terre, on mesure l'eau du bac. Aucune source lue sur la comparaison en hydroponie ni en sol vivant. Tableau d'écarts en µS d'un site cannabis (E) non repris. Sources : sources/guide/09-ph-et-ec/sources.md, lot EC du 2026-12-08."
+  },
+  "body": [],
+  "related": [
+    "mesurer-le-runoff",
+    "mesurer-l-ec",
+    "comprendre-l-ec",
+    "accumulation-de-sels",
+    "ec-trop-elevee",
+    "ec-trop-basse",
+    "rincer-la-coco",
+    "arroser-en-coco",
+    "fertiliser-en-coco",
+    "ec-en-hydroponie",
+    "ec-metre-choisir",
+    "ms-cm-ppm-500-ppm-700-les-unites-de-l-ec",
+    "securite-electrique-et-eau"
+  ],
+  "tags": [
+    "ec",
+    "runoff",
+    "drainage",
+    "expert"
+  ],
+  "screens": [
+    {
+      "id": "le-principe",
+      "icon": "scales",
+      "title": {
+        "fr": "Soustrais l'entrée de la sortie"
+      },
+      "text": {
+        "fr": "L'EC d'entrée est celle de l'eau que tu verses. L'EC de sortie est celle du liquide qui ressort par le fond du pot."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Écart = EC de sortie moins EC d’entrée"
+          },
+          {
+            "fr": "Exemple de calcul : 1,2 mS/cm à l’entrée et 1,8 à la sortie font un écart de +0,6"
+          },
+          {
+            "fr": "Mesure l’eau juste avant qu’elle entre dans le pot"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NC State (pépinière, grade B) : on retire l'EC de l'eau d'irrigation de celle du liquide recueilli pour isoler les sels venus de l'engrais et du substrat, et l'eau d'irrigation s'échantillonne à la buse, juste avant l'application, plutôt qu'à la pompe ou dans un bassin. Cornell (B) : l'EC du liquide recueilli dépend de ce que le terreau, l'engrais et l'eau ont apporté. Les chiffres 1,2 et 1,8 sont un exemple de calcul de la page, pas des valeurs à viser. Si tu verses une solution d'engrais, l'EC d'entrée est celle de cette solution telle que tu la verses : la page « Mesurer le runoff » décrit la récolte du liquide."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension, The Pour-Through Extraction Procedure (AG-717-W)",
+            "url": "https://content.ces.ncsu.edu/pdf/the-pour-through-extraction-proc/2014-09-29/the-pour-through-extraction-procedure-a-nutrient-management-tool-for-nursery-crops.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Mattson, Testing container media (document de cours)",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trois-cas",
+      "icon": "search",
+      "title": {
+        "fr": "Trois cas à lire"
+      },
+      "text": {
+        "fr": "La sortie peut être plus haute, proche ou plus basse que l'entrée. Chaque cas se lit avec prudence, car aucun seuil n'existe pour un pot de piment."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Sortie bien plus haute : des sels s’accumulent peut-être"
+          },
+          {
+            "fr": "Sortie proche de l’entrée : pas de signe d’accumulation à ce moment"
+          },
+          {
+            "fr": "Sortie plus basse : la plante a pu prendre des sels, ou l’eau les a lavés"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell : les sels s'accumulent quand on apporte plus d'engrais que la plante n'en demande, quand le terreau est salé au départ ou quand le lessivage est insuffisant ; l'EC change aussi avec l'absorption d'eau et de nutriments par la plante, et avec le lessivage. Wamser (A, poivron en coco, serre) : sans drainage, l'EC du substrat monte ; on augmente le drainage quand l'EC de l'eau drainée dépasse de plus de 1,0 dS/m celle de l'eau apportée. Ce repère de serre n'est pas une cible pour un pot. La ligne « proche » est une déduction de la page, pas une phrase de source, et une seule mesure ne dit rien sur la suite : voir « Une tendance, pas un chiffre »."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Mattson, Testing container media (document de cours)",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Wamser et al. 2017, Influence of drainage and nutrient-solution nitrogen and potassium concentrations on bell-pepper plants cultivated in a substrate, PLoS ONE 12(7)",
+            "url": "https://doi.org/10.1371/journal.pone.0180529",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quelle-methode",
+      "icon": "drop",
+      "title": {
+        "fr": "Quelle méthode pour la sortie ?"
+      },
+      "text": {
+        "fr": "Le runoff est l'eau qui sort à l'arrosage. Le pour-through verse un peu d'eau sur le dessus, puis recueille ce qui sort."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Runoff : arrose comme d’habitude et recueille ce qui sort"
+          },
+          {
+            "fr": "Pour-through : attends après l’arrosage, verse un peu d’eau, recueille environ 50 mL"
+          },
+          {
+            "fr": "Pencher le pot, 30 à 60 minutes après l’arrosage, donne aussi du liquide"
+          },
+          {
+            "fr": "Les deux chiffres ne se comparent pas entre eux"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NC State (pépinière, grade B) : attendre de 30 minutes à 2 heures après un arrosage complet, verser environ 120 mL d'eau d'irrigation sur un contenant de 4 L (350 mL pour 12 L) et recueillir environ 50 mL ; on peut aussi pencher le contenant 30 à 60 minutes après l'irrigation. La méthode ne dérange pas les racines. Cornell (B) : laisser égoutter une heure, puis verser de l'eau distillée jusqu'à obtenir 50 mL ; avec de l'eau distillée, l'EC d'entrée à retirer est proche de zéro. UMass (B) : les valeurs obtenues par l'extrait, la dilution 1:2 et le liquide recueilli en bas ne sont pas équivalentes, et le pour-through est une méthode « controversée », surtout adoptée par les pépinières du sud des États-Unis. Aucune table de volume n'est donnée ici pour un pot plus petit que 4 L : aucune source lue n'en donne."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension, The Pour-Through Extraction Procedure (AG-717-W)",
+            "url": "https://content.ces.ncsu.edu/pdf/the-pour-through-extraction-proc/2014-09-29/the-pour-through-extraction-procedure-a-nutrient-management-tool-for-nursery-crops.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Mattson, Testing container media (document de cours)",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tendance",
+      "icon": "timer",
+      "title": {
+        "fr": "Une tendance, pas un chiffre"
+      },
+      "text": {
+        "fr": "Une seule mesure ne montre pas où va le pot. Mesure les mêmes pots, de la même façon, plusieurs fois, et note les chiffres."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Note l’entrée, la sortie, la date et la température"
+          },
+          {
+            "fr": "Reprends les mêmes pots à chaque fois"
+          },
+          {
+            "fr": "Certaines pépinières mesurent chaque semaine"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell : on mesure de façon répétée pendant la culture plutôt qu'une seule fois, pour voir des tendances et agir quand l'EC sort de la plage voulue. NC State : choisir les mêmes contenants à chaque prélèvement, les marquer, et suivre les valeurs sur un graphique ; certaines pépinières mesurent chaque semaine. Un pot de balcon n'a pas ce rythme : aucune source lue ne donne de fréquence pour lui. Noter la température et la méthode est la règle de « Mesurer l'EC »."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Mattson, Testing container media (document de cours)",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension, The Pour-Through Extraction Procedure (AG-717-W)",
+            "url": "https://content.ces.ncsu.edu/pdf/the-pour-through-extraction-proc/2014-09-29/the-pour-through-extraction-procedure-a-nutrient-management-tool-for-nursery-crops.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "que-faire",
+      "icon": "check",
+      "title": {
+        "fr": "Que faire d'un écart ?"
+      },
+      "text": {
+        "fr": "En pépinière, une sortie haute mène à laisser sortir plus d'eau, et une sortie basse à en laisser sortir moins. Pour ton pot, vérifie d'abord."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Sortie haute : voir « EC trop élevée »"
+          },
+          {
+            "fr": "Sortie basse : voir « EC trop basse »"
+          },
+          {
+            "fr": "Coco : voir « Rincer la coco »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : si les EC de contenants représentatifs sont hautes, par exemple 1,8 à 2,0 mS/cm en fin de semaine, on augmente le volume d'arrosage la semaine suivante pour lessiver davantage ; si elles sont basses, par exemple 0,2 à 0,3 mS/cm, on le réduit pour lessiver moins. Wamser (A, poivron en coco, serre) : on contrôle l'EC avec plus de drainage ou moins d'engrais dans la solution. Ces chiffres de pépinière et de serre ne sont pas des cibles pour un pot de piment. Doser l'engrais reste un travail d'adulte (prudence de la page)."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension, The Pour-Through Extraction Procedure (AG-717-W)",
+            "url": "https://content.ces.ncsu.edu/pdf/the-pour-through-extraction-proc/2014-09-29/the-pour-through-extraction-procedure-a-nutrient-management-tool-for-nursery-crops.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Wamser et al. 2017, Influence of drainage and nutrient-solution nitrogen and potassium concentrations on bell-pepper plants cultivated in a substrate, PLoS ONE 12(7)",
+            "url": "https://doi.org/10.1371/journal.pone.0180529",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "selon-le-support",
+      "icon": "pot",
+      "title": {
+        "fr": "Terreau, coco, sans terre"
+      },
+      "text": {
+        "fr": "La comparaison n'a pas la même valeur partout. Elle est surtout étudiée en serre et en pépinière, en terreau et en coco."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Terreau : pépinière et serre, jamais un pot de piment"
+          },
+          {
+            "fr": "Coco : un essai sur poivron, en serre, avec drainage"
+          },
+          {
+            "fr": "Sans terre : on mesure l’eau du bac, aucune fiche lue ne compare entrée et sortie"
+          },
+          {
+            "fr": "Sol vivant : aucune fiche lue ne teste la méthode"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Terreau : NC State et Cornell (grade B) décrivent des substrats de pépinière et de serre. Coco : Wamser (grade A) a suivi un poivron doux en coco dans des canaux de 240 L en serre, avec 10 à 20 % de drainage. Sans terre : Oklahoma State dit de contrôler l'EC et le pH chaque jour dans la solution ; aucune source lue ne décrit une comparaison entrée et sortie en hydroponie, y compris en circuit perdu. Sol vivant et pleine terre : aucune source lue ne teste le liquide recueilli. Si une pompe ou une prise sert près de l'eau, voir « Sécurité électrique et eau ». Les consignes pour la coco sont dans « Arroser en coco » et « Rincer la coco »."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension, The Pour-Through Extraction Procedure (AG-717-W)",
+            "url": "https://content.ces.ncsu.edu/pdf/the-pour-through-extraction-proc/2014-09-29/the-pour-through-extraction-procedure-a-nutrient-management-tool-for-nursery-crops.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Mattson, Testing container media (document de cours)",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Wamser et al. 2017, Influence of drainage and nutrient-solution nitrogen and potassium concentrations on bell-pepper plants cultivated in a substrate, PLoS ONE 12(7)",
+            "url": "https://doi.org/10.1371/journal.pone.0180529",
+            "grade": "A"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pieges",
+      "icon": "science",
+      "title": {
+        "fr": "Les pièges"
+      },
+      "text": {
+        "fr": "L'EC totale ne dit pas quels sels sont là. Par temps chaud et sec, l'EC de l'eau d'arrosage peut monter à cause de sels qui ne nourrissent pas."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Mesure l’eau d’arrosage à chaque série, car elle peut changer."
+          },
+          {
+            "fr": "Prends toujours la même méthode et les mêmes pots."
+          },
+          {
+            "fr": "Calibre l’appareil avant la série, avec un adulte pour les liquides."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne compare pas un runoff et un pour-through."
+          },
+          {
+            "fr": "Ne conclus pas d’une seule mesure."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : par temps chaud et sec, l'EC de l'eau d'irrigation peut monter, surtout à cause de chlorures et de sulfates qui ne sont pas des nutriments essentiels ; retirer l'EC de l'eau du liquide recueilli montre le problème, et un laboratoire le confirme. NC State demande aussi de calibrer l'appareil avant chaque usage, avec des solutions étalons récentes. UMass : tous les appareils d'EC doivent être calibrés. Voir « EC-mètre : choisir ». Les liquides de réglage se manipulent avec un adulte : prudence de la page, comme dans « EC-mètre : choisir »."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension, The Pour-Through Extraction Procedure (AG-717-W)",
+            "url": "https://content.ces.ncsu.edu/pdf/the-pour-through-extraction-proc/2014-09-29/the-pour-through-extraction-procedure-a-nutrient-management-tool-for-nursery-crops.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,341 @@
+{
+  "id": "ec-trop-basse",
+  "domain": "09-ph-et-ec",
+  "title": {
+    "fr": "EC trop basse"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras reconnaître une EC trop basse, vérifier avant d'ajouter de l'engrais, puis corriger doucement."
+  },
+  "brief": {
+    "fr": "Cornell (B) : EC basse = pas assez de sels d'engrais, croissance freinée, feuilles décolorées, jaune du bas en premier. UMass (B) : sels sous la normale = fertilisation à augmenter ; tableau 1:2 (0 à 0,25 carence probable). NC State (B, pépinière) : EC du liquide recueilli, soustraire l'eau d'arrosage, moins de lessivage si 0,2 à 0,3. MSU (B, serre) : relever la fertilisation quelques apports (dose de serre non reprise). Ding 2022 (A, poivron doux, sans terre) : 0,72 contre 2,9 dS/m. Signes proches des carences et des causes racinaires : renvois. Aucun seuil pour le piment en pot. Sources : sources/guide/09-ph-et-ec/sources.md, lot EC du 2026-12-08."
+  },
+  "body": [],
+  "related": [
+    "comprendre-l-ec",
+    "mesurer-l-ec",
+    "mesurer-le-runoff",
+    "ec-entree-et-ec-sortie",
+    "ec-trop-elevee",
+    "manque-d-engrais-la-plante-palit-etape-par-etape",
+    "feuilles-jaunes",
+    "carence-ou-exces-d-engrais",
+    "carence-ou-probleme-de-ph",
+    "corriger-une-carence-verifier-avant-d-agir",
+    "nourrir-une-plantule",
+    "lire-une-etiquette-d-engrais",
+    "ec-en-hydroponie",
+    "produits-de-culture-et-securite",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
+  ],
+  "tags": [
+    "ec",
+    "carence",
+    "engrais"
+  ],
+  "screens": [
+    {
+      "id": "peu-de-sels",
+      "icon": "flask",
+      "title": {
+        "fr": "Peu de sels dans le pot"
+      },
+      "text": {
+        "fr": "Une EC trop basse veut dire peu de sels d'engrais dans l'eau du pot. La plante peut alors manquer de nourriture."
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell (plantes de serre) : une EC basse veut dire que les plantes ne reçoivent pas assez de sels d'engrais. Oklahoma State (hydroponie) : trop peu de nutriments cause des carences et une croissance qui ralentit. UMass : des sels sous la normale peuvent indiquer qu'il faut plus de fertilisation. Aucune de ces fiches ne parle d'un piment en pot de terreau. Voir « Comprendre l'EC » pour ce que l'EC mesure."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Mattson, Testing container media (document de cours)",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-signes",
+      "icon": "eye",
+      "title": {
+        "fr": "Les signes possibles"
+      },
+      "text": {
+        "fr": "Une plante lente et pâle peut avoir une EC trop basse. Mais l'eau, les racines, le froid et le pH donnent les mêmes signes."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Croissance freinée"
+          },
+          {
+            "fr": "Feuilles pâles ou décolorées"
+          },
+          {
+            "fr": "Le jaune des feuilles du bas en premier, signe d’un manque d’azote"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell : une EC basse se traduit par une croissance freinée ou des feuilles décolorées, et le jaune des feuilles du bas, signe d'un manque d'azote, apparaît souvent en premier. Les mêmes signes viennent d'autres causes : UC IPM (grade C, arbres et arbustes de jardin) cite le sol froid, les racines blessées, le mauvais drainage, trop ou trop peu d'eau ; Montana (B) dit que le froid cause des signes qui disparaissent quand le sol se réchauffe ; Cornell dit que l'humidité, la température et le pH décident de ce que la plante peut prendre. Voir « Manque d'engrais », « Feuilles jaunes » et « Carence ou problème de pH ? ». Aucune fiche lue ne décrit ces signes sur un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Mattson, Testing container media (document de cours)",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Nitrogen deficiency (arbres et arbustes de jardin, pas le piment)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/nitrogen-deficiency/",
+            "grade": "C"
+          },
+          {
+            "label": "Montana State University Extension, Plant nutrient deficiency symptoms",
+            "url": "https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-une-carence",
+      "icon": "scales",
+      "title": {
+        "fr": "Basse ne veut pas dire carence"
+      },
+      "text": {
+        "fr": "L'EC compte tous les sels ensemble, sans dire lesquels. Une EC basse ne dit donc pas quel élément manque, et une jeune plante en demande moins."
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State : l'EC ne couvre que la concentration totale en sels, pas le pH, l'alcalinité ni le rapport entre les nutriments. La page « Mesurer l'EC » dit que l'EC indique la quantité totale d'ions, pas leur identité. UMass (dilution 1:2, plantes de serre) : de 0,25 à 0,75 dS/m convient aux semis et aux plantes sensibles aux sels, et ce niveau n'est donc pas forcément un manque. Aucune source lue ne donne la valeur d'un semis de piment. La plante jeune qui demande moins est la lecture de la page, appuyée sur ce tableau."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d-ou-vient-le-manque",
+      "icon": "search",
+      "title": {
+        "fr": "D'où vient le manque ?"
+      },
+      "text": {
+        "fr": "Il peut venir d'un engrais trop rare ou trop faible, ou de sels lavés par l'eau. La liste ne dit pas quelle cause est la plus fréquente."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pas assez d’engrais, ou trop rarement"
+          },
+          {
+            "fr": "Beaucoup d’eau qui lave les sels du pot"
+          },
+          {
+            "fr": "Un engrais en granulés qui libère mal ses sels"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass : des sels sous la normale peuvent indiquer qu'il faut augmenter la fertilisation. NC State (pépinière, liquide recueilli sous le pot) : si la saison est très pluvieuse, des engrais en granulés libèrent leurs sels trop tôt et les plantes perdent de la vigueur, et une EC de 0,2 à 0,3 mS/cm conduit à réduire l'arrosage pour moins lessiver les nutriments ; si la saison est très sèche, ces engrais peuvent mal se libérer. Ces cas viennent des pépinières d'arbustes, pas d'un pot de piment. Aucune source lue ne classe les causes par fréquence."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension, The Pour-Through Extraction Procedure (AG-717-W)",
+            "url": "https://content.ces.ncsu.edu/pdf/the-pour-through-extraction-proc/2014-09-29/the-pour-through-extraction-procedure-a-nutrient-management-tool-for-nursery-crops.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quel-chiffre",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Quel chiffre est trop bas ?"
+      },
+      "text": {
+        "fr": "Pour un piment en pot, aucun chiffre sûr n'existe. Les repères lus viennent de la serre, et chacun vaut pour sa méthode de mesure seulement."
+      },
+      "figure": {
+        "value": "0 – 0,25",
+        "unit": "dS/m",
+        "label": {
+          "fr": "dilution 1:2 en serre : carence probable"
+        }
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Mélange de pot en serre, dilution 1:2 : de 0 à 0,25 dS/m, carence probable"
+          },
+          {
+            "fr": "Même méthode : de 0,25 à 0,75 dS/m, convient aux semis et aux plantes sensibles aux sels"
+          },
+          {
+            "fr": "Piment sans terre : 0,8 à 1,8 mS/cm, une seule fiche"
+          },
+          {
+            "fr": "Jeunes poivrons doux sans terre : 0,72 dS/m a donné une pousse près d’un quart plus légère qu’à 2,9"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass (tableau 3, dilution 1:2, plantes de serre) : 0 à 0,25 dS/m très bas, carence probable ; 0,25 à 0,75 convenable pour les semis. Oklahoma State : 0,8 à 1,8 mS/cm pour des piments sans terre, une seule fiche. Ding et ses collègues (2022, grade A, poivron doux Stayer RZ, serre, 25 jours, solution sans terre) : à 0,72 dS/m, comparé à 2,9, la hauteur baissait de 8,7 %, le diamètre de la tige de 6,2 %, le poids frais de 24,6 % et le poids sec de 16,5 %. Ce n'est pas un seuil pour un piment fort. Les séries n'ont pas la même méthode et ne se comparent pas."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Ding et al. (2022), Nutrient concentrations induced abiotic stresses to sweet pepper seedlings in hydroponic culture, Plants 11:1098",
+            "url": "https://doi.org/10.3390/plants11081098",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verifier",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Vérifie avant d'ajouter"
+      },
+      "text": {
+        "fr": "Fais mesurer l'EC de l'eau d'arrosage, puis celle de l'eau qui sort du pot. Regarde aussi l'eau, les racines et le pH avant de penser à l'engrais."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Mesure l’EC de l’eau d’arrosage : elle compte déjà dans le total."
+          },
+          {
+            "fr": "Mesure l’EC de l’eau qui sort du pot, de la même façon."
+          },
+          {
+            "fr": "Soupèse le pot et regarde les racines."
+          },
+          {
+            "fr": "Fais aussi mesurer le pH."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : l'eau d'irrigation contribue à l'EC du liquide recueilli, on retire donc son EC pour isoler ce qui vient de l'engrais et du substrat. Wamser (A, poivron en coco, serre) : sans drainage, l'EC du substrat monte même avec les plus faibles concentrations d'engrais, donc une EC d'entrée basse n'évite pas l'accumulation : comparer entrée et sortie, voir « EC entrée et EC sortie ». Montana (B) : un test confirme un manque, car beaucoup de problèmes l'imitent. Soupeser le pot et regarder les racines sont les contrôles de « Manque d'engrais » et « Feuilles jaunes ». Un EC-mètre peut attendre pour un premier pot de terreau (« EC-mètre : choisir »)."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension, The Pour-Through Extraction Procedure (AG-717-W)",
+            "url": "https://content.ces.ncsu.edu/pdf/the-pour-through-extraction-proc/2014-09-29/the-pour-through-extraction-procedure-a-nutrient-management-tool-for-nursery-crops.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Wamser et al. 2017, Influence of drainage and nutrient-solution nitrogen and potassium concentrations on bell-pepper plants cultivated in a substrate, PLoS ONE 12(7)",
+            "url": "https://doi.org/10.1371/journal.pone.0180529",
+            "grade": "A"
+          },
+          {
+            "label": "Montana State University Extension, Plant nutrient deficiency symptoms",
+            "url": "https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "geste",
+      "icon": "check",
+      "title": {
+        "fr": "Ajoute peu, puis remesure"
+      },
+      "text": {
+        "fr": "Si tout le reste va bien, un adulte peut donner un peu plus d'engrais, comme l'étiquette le dit. Fais remesurer ensuite : ne double jamais la dose."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte lit l’étiquette et dose."
+          },
+          {
+            "fr": "Range l’engrais fermé, hors de portée des enfants et des animaux."
+          },
+          {
+            "fr": "Produit sur la peau ou dans les yeux : rince longtemps à l’eau et appelle un adulte."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N’ajoute pas d’engrais sans avoir mesuré."
+          },
+          {
+            "fr": "Ne mélange pas deux produits."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "MSU (serre, grade B) : en cas d'EC basse, on relève la fertilisation pendant quelques apports avant de revenir au taux conseillé pour la culture. Le taux de serre (en ppm d'azote) n'est pas repris : aucune source lue ne donne de dose pour un piment en pot. « Ne double jamais la dose » et « remesure après l'ajout » sont des prudences de la page. Pour une jeune plante, « Nourrir une plantule » donne un quart de la dose. Les consignes de sécurité sont celles de « Produits de culture et sécurité » et de « Que faire en cas de contact avec les yeux ? ». Si l'EC reste basse alors que l'eau, les racines et le pH vont bien, demande un avis à un adulte ou à une pépinière."
+        },
+        "sources": [
+          {
+            "label": "MSU Extension, Corrective procedures for high and low substrate pH and EC (Owen, d’après e-GRO Alert 7.2)",
+            "url": "https://www.canr.msu.edu/news/corrective_procedures_for_high_and_low_substrate_ph_and_ec",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension, The Pour-Through Extraction Procedure (AG-717-W)",
+            "url": "https://content.ces.ncsu.edu/pdf/the-pour-through-extraction-proc/2014-09-29/the-pour-through-extraction-procedure-a-nutrient-management-tool-for-nursery-crops.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

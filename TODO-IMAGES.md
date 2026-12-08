@@ -2926,3 +2926,23 @@ Aucune photo libre posée. Deux images seraient utiles.
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Prompt : Photographie éditoriale réaliste, lumière claire sur un plan de travail de cuisine. Un gobelet transparent d'eau avec un stylo pH-mètre plongé dedans, à côté d'un pot de piment et de gants de protection posés à plat. Aucun flacon étiqueté, aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
+
+## Pages pH et EC, unités et lecture de l'EC (2026-12-08)
+
+Aucune photo libre posée. Deux images seraient utiles.
+
+### guide/ec-trop-elevee/bords-bruns-et-croute.webp
+- Statut : todo
+- Écran : ec-trop-elevee / les-signes (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Gros plan sur un pot de piment : une feuille dont le bord est jaune puis brun, et à côté une fine croûte blanche sur le terreau. Fond calme. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
+
+### guide/ec-entree-et-ec-sortie/recueillir-l-eau-du-fond.webp
+- Statut : todo
+- Écran : ec-entree-et-ec-sortie / quelle-methode (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière claire sur un plan de travail. Un pot de piment posé sur une soucoupe transparente où quelques gouttes d'eau viennent de sortir par le fond, et un stylo EC-mètre posé à côté sur un chiffon propre. Aucun flacon étiqueté, aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.

@@ -1,0 +1,311 @@
+{
+  "id": "ms-cm-ppm-500-ppm-700-les-unites-de-l-ec",
+  "domain": "09-ph-et-ec",
+  "title": {
+    "fr": "mS/cm, ppm 500, ppm 700 : les unités de l'EC"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras pourquoi un même liquide affiche des chiffres différents, et comment revenir à une mesure comparable."
+  },
+  "brief": {
+    "fr": "Bluelab (D) : ppm 500 = EC × 500, ppm 700 = EC × 700, ppm 650 cité, rien sur les marques. FAO 29 (B) : TDS mg/L = EC dS/m × 640 pour 0,1 à 5 dS/m. NC State (B) : 1 mS/cm = 1 dS/m = 1 mmho/cm, 500 µS/cm = 0,5 mS/cm. UMass (B) : même équivalence. MSU (B) : « ppm N » est un ppm d'azote, pas une échelle d'EC. Les chiffres du tableau sont de l'arithmétique, jamais des cibles. Complète « Unités et conversions » (écran ppm) sans le contredire. Sources : sources/guide/09-ph-et-ec/sources.md, lot EC du 2026-12-08."
+  },
+  "body": [],
+  "related": [
+    "unites-et-conversions",
+    "comprendre-l-ec",
+    "mesurer-l-ec",
+    "ec-metre-choisir",
+    "ec-en-hydroponie",
+    "lire-une-etiquette-d-engrais",
+    "solution-nutritive",
+    "ec-entree-et-ec-sortie"
+  ],
+  "tags": [
+    "ec",
+    "ppm",
+    "unités",
+    "conversion"
+  ],
+  "screens": [
+    {
+      "id": "meme-liquide",
+      "icon": "flask",
+      "title": {
+        "fr": "Un liquide, trois chiffres"
+      },
+      "text": {
+        "fr": "Un même liquide peut afficher 1,4 sur un appareil, 700 sur un autre et 980 sur un troisième. Ce n'est pas une panne : chaque appareil écrit le même résultat avec son unité."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "1,4 mS/cm : la mesure directe de l’EC"
+          },
+          {
+            "fr": "700 ppm sur l’échelle 500"
+          },
+          {
+            "fr": "980 ppm sur l’échelle 700"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Exemple de calcul de la page : 1,4 × 500 = 700 et 1,4 × 700 = 980. Bluelab (fabricant de sondes, grade D) donne le même type d'exemple avec 2,4 : 1 200 ppm sur l'échelle 500 et 1 680 ppm sur l'échelle 700, sans écrire l'unité de l'EC. La page suppose des mS/cm, comme « Unités et conversions ». Bluelab précise que le ppm est un calcul à partir de l'EC et qu'un EC-mètre ne le mesure pas : l'appareil mesure la conductivité et affiche un ppm calculé. Les trois chiffres de l'écran sont du même liquide, ils ne se contredisent pas."
+        },
+        "sources": [
+          {
+            "label": "Bluelab, What are the different conductivity scales? (fabricant)",
+            "url": "https://support.bluelab.com/hc/en-us/articles/205237090-what-are-the-different-conductivity-scales-what-do-they-mean-",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-unite-de-reference",
+      "icon": "ruler",
+      "title": {
+        "fr": "mS/cm, l'unité de référence"
+      },
+      "text": {
+        "fr": "L'EC se mesure en mS/cm, des millisiemens par centimètre. C'est la mesure directe de l'appareil, et les ppm en sont un calcul."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "1 mS/cm = 1 dS/m = 1 mmhos/cm : le même nombre"
+          },
+          {
+            "fr": "1 mS/cm = 1 000 µS/cm : 500 µS/cm font 0,5 mS/cm"
+          },
+          {
+            "fr": "Un appareil en µS/cm : divise par 1 000 pour lire en mS/cm"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass : 1,0 mmhos/cm = 1,0 dS/m = 1,0 mS/cm. NC State (publication d'extension sur les pépinières) : le mho était l'ancienne unité, le Siemens est l'unité du Système international, 1 mho = 1 Siemens ; la plupart des conductimètres récents lisent en mS/cm ou en dS/m, les textes anciens en millimhos, et les stylos récents en µS/cm, avec l'exemple 0,5 mS/cm = 500 µS/cm. Ce texte confirme le sens de la conversion que la fiche d'Oklahoma State (HLA-6722) écrit à l'envers : mille µS font un mS. NC State signale aussi d'anciens appareils (Solubridge) qui lisent en mhos × 10 puissance −5 par centimètre : 0,5 mS/cm y devient 50. Si ton appareil est ancien, lis sa notice. Bluelab appelle l'EC « l'échelle internationale » de la conductivité."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension, The Pour-Through Extraction Procedure (AG-717-W)",
+            "url": "https://content.ces.ncsu.edu/pdf/the-pour-through-extraction-proc/2014-09-29/the-pour-through-extraction-procedure-a-nutrient-management-tool-for-nursery-crops.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Bluelab, What are the different conductivity scales? (fabricant)",
+            "url": "https://support.bluelab.com/hc/en-us/articles/205237090-what-are-the-different-conductivity-scales-what-do-they-mean-",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ppm-500-700",
+      "icon": "droplet",
+      "title": {
+        "fr": "ppm 500 et ppm 700"
+      },
+      "text": {
+        "fr": "Beaucoup d'appareils affichent des ppm, des parties par million. Ils les calculent en multipliant l'EC par 500 ou par 700, selon leur échelle."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "0,5 mS/cm : 250 ppm sur l’échelle 500, 350 sur la 700"
+          },
+          {
+            "fr": "1,0 mS/cm : 500 ppm sur l’échelle 500, 700 sur la 700"
+          },
+          {
+            "fr": "1,5 mS/cm : 750 ppm sur l’échelle 500, 1 050 sur la 700"
+          },
+          {
+            "fr": "2,0 mS/cm : 1 000 ppm sur l’échelle 500, 1 400 sur la 700"
+          },
+          {
+            "fr": "2,4 mS/cm : 1 200 ppm sur l’échelle 500, 1 680 sur la 700"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Bluelab (grade D) : ppm500 = EC × 500 et ppm700 = EC × 700 ; l'échelle 500 serait fondée sur le chlorure de sodium (le sel de cuisine) et s'appelle aussi TDS (solides dissous totaux), l'échelle 700 sur le chlorure de potassium. Il ajoute que l'appareil mesure la conductivité de tous les ions et pas seulement du sel nommé : les conversions ne sont qu'un guide. C'est l'explication du fabricant, aucune fiche de grade A à C lue ne la reprend. Les lignes du tableau sont de l'arithmétique (0,5 × 500 = 250, 0,5 × 700 = 350, et ainsi de suite). Ce ne sont pas des cibles : aucune ligne ne dit quelle EC donner à un piment. Les repères d'EC sont dans « Comprendre l'EC »."
+        },
+        "sources": [
+          {
+            "label": "Bluelab, What are the different conductivity scales? (fabricant)",
+            "url": "https://support.bluelab.com/hc/en-us/articles/205237090-what-are-the-different-conductivity-scales-what-do-they-mean-",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "une-troisieme-echelle",
+      "icon": "scales",
+      "title": {
+        "fr": "Une troisième échelle : 640"
+      },
+      "text": {
+        "fr": "Il existe d'autres échelles. Un document de la FAO sur l'eau d'irrigation estime les sels dissous en multipliant l'EC par 640."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "1,0 mS/cm donne 500 ppm sur l’échelle 500"
+          },
+          {
+            "fr": "1,0 mS/cm donne 640 mg/L avec le facteur de la FAO"
+          },
+          {
+            "fr": "1,0 mS/cm donne 700 ppm sur l’échelle 700"
+          },
+          {
+            "fr": "Bluelab cite aussi une échelle 650"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "FAO (Irrigation and Drainage Paper 29, chapitre 2, grade B) : « TDS (mg/l) = EC (dS/m) × 640 » pour une EC de 0,1 à 5,0 dS/m. La même liste donne un facteur 800 avec un intervalle rendu de façon ambiguë sur la page lue : il n'est pas repris. Ce document porte sur la salinité de l'eau d'irrigation, pas sur une solution d'engrais, et il écrit mg/L : appeler « ppm » des mg/L est un rapprochement courant de la page, pas une phrase de la FAO. Bluelab (grade D) cite les échelles 500, 650 et 700 comme répandues en hydroponie, sans définir la 650. Bluelab dit seulement qu'un livre écrit aux États-Unis peut suivre l'échelle 650 ou 500 et un livre britannique la 700. Aucune source de grade A à C lue ne rattache une échelle à une marque d'appareil : la page n'en cite aucune."
+        },
+        "sources": [
+          {
+            "label": "FAO, Irrigation and Drainage Paper 29, Water quality for agriculture, chapitre 2 (facteurs de conversion)",
+            "url": "http://www.fao.org/4/t0667e/t0667e02.htm",
+            "grade": "B"
+          },
+          {
+            "label": "Bluelab, What are the different conductivity scales? (fabricant)",
+            "url": "https://support.bluelab.com/hc/en-us/articles/205237090-what-are-the-different-conductivity-scales-what-do-they-mean-",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "guide-sans-echelle",
+      "icon": "search",
+      "title": {
+        "fr": "Un guide en ppm sans échelle"
+      },
+      "text": {
+        "fr": "Un guide qui dit 800 ppm sans préciser l'échelle est ambigu. Cela fait 1,6 mS/cm sur l'échelle 500, 1,25 sur la 640 et environ 1,14 sur la 700."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Cherche l’échelle dans la notice du guide et dans celle de ton appareil."
+          },
+          {
+            "fr": "Passe tout en mS/cm avant de comparer."
+          },
+          {
+            "fr": "Fais doser l’engrais par un adulte, qui lit l’étiquette."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne compare pas deux ppm sans connaître leur échelle."
+          },
+          {
+            "fr": "Ne confonds pas avec un ppm d’azote : c’est la quantité d’un élément, pas une EC."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Calculs de la page : 800 ÷ 500 = 1,6 ; 800 ÷ 640 = 1,25 ; 800 ÷ 700 ≈ 1,14. Le 800 est un exemple de calcul, pas une consigne. Bluelab (grade D) demande de faire correspondre l'échelle de l'appareil à celle du livre ou du programme d'engrais suivi. MSU (guide de serre, grade B) écrit des doses en « ppm N », par exemple 300 ppm N pour une correction d'EC basse en serre : c'est une concentration d'azote dans la solution, un autre ppm que celui d'une échelle d'EC, et la page ne reprend pas ces doses de serre. NC State écrit aussi des ppm pour des éléments isolés dans son tableau d'eau et de lixiviat, à côté de l'EC en mS/cm. Dans « Unités et conversions », les ppm du Scoville sont un troisième sens du mot. Doser un engrais concentré est un travail d'adulte, prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "Bluelab, What are the different conductivity scales? (fabricant)",
+            "url": "https://support.bluelab.com/hc/en-us/articles/205237090-what-are-the-different-conductivity-scales-what-do-they-mean-",
+            "grade": "D"
+          },
+          {
+            "label": "MSU Extension, Corrective procedures for high and low substrate pH and EC (Owen, d’après e-GRO Alert 7.2)",
+            "url": "https://www.canr.msu.edu/news/corrective_procedures_for_high_and_low_substrate_ph_and_ec",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension, The Pour-Through Extraction Procedure (AG-717-W)",
+            "url": "https://content.ces.ncsu.edu/pdf/the-pour-through-extraction-proc/2014-09-29/the-pour-through-extraction-procedure-a-nutrient-management-tool-for-nursery-crops.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regle-simple",
+      "icon": "check",
+      "title": {
+        "fr": "Reviens toujours en mS/cm"
+      },
+      "text": {
+        "fr": "Regarde d'abord l'unité sur l'écran de ton appareil. Si c'est des ppm, trouve l'échelle dans la notice et divise."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Lis l’unité affichée : mS/cm, µS/cm ou ppm."
+          },
+          {
+            "fr": "En ppm, trouve l’échelle dans la notice : 500, 640 ou 700."
+          },
+          {
+            "fr": "Divise par l’échelle : 1 200 ppm sur l’échelle 500 font 2,4 mS/cm."
+          },
+          {
+            "fr": "Compare ensuite en mS/cm, avec des mesures prises de la même façon."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Diviser est l'inverse de la multiplication de Bluelab : 1 200 ÷ 500 = 2,4. Si ni la notice ni le guide ne donnent l'échelle, aucune source lue ne permet de la deviner : le chiffre ne se compare pas. « EC-mètre : choisir » conseille un appareil lisible en mS/cm ou en µS/cm, pour comparer avec les fiches d'extension. Comparer seulement des mesures prises de la même façon est la règle de « Mesurer l'EC » (UMass : les méthodes de mesure du terreau ne sont pas équivalentes)."
+        },
+        "sources": [
+          {
+            "label": "Bluelab, What are the different conductivity scales? (fabricant)",
+            "url": "https://support.bluelab.com/hc/en-us/articles/205237090-what-are-the-different-conductivity-scales-what-do-they-mean-",
+            "grade": "D"
+          },
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

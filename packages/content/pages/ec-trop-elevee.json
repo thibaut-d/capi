@@ -1,0 +1,438 @@
+{
+  "id": "ec-trop-elevee",
+  "domain": "09-ph-et-ec",
+  "title": {
+    "fr": "EC trop élevée"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras reconnaître une EC trop haute, la vérifier avec une mesure, puis baisser les sels sans abîmer la plante."
+  },
+  "brief": {
+    "fr": "Cornell, UMass, Maryland, Colorado State (B) : signes et causes des sels en excès, aucun ne teste un piment en pot. Wamser 2017 (A, poivron en coco, serre) : drainage, écart de 1,0 dS/m, limite sur extrait 1:1,5. MSU (B, serre) : quelques arrosages d'eau claire, double lessivage, remesurer. NC State (B, pépinière) : leachat 0,5 à 2,0 mS/cm. Butt 2021 (A) : piment en pot de sable, sel de cuisine. Aucun seuil pour le piment en pot de terreau. Coco For Cannabis (cannabis, grade E) non repris. Sources : sources/guide/09-ph-et-ec/sources.md, lot EC du 2026-12-08."
+  },
+  "body": [],
+  "related": [
+    "comprendre-l-ec",
+    "mesurer-l-ec",
+    "accumulation-de-sels",
+    "exces-d-engrais",
+    "carence-ou-exces-d-engrais",
+    "mesurer-le-runoff",
+    "ec-entree-et-ec-sortie",
+    "rincer-la-coco",
+    "croute-dure-ou-blanche-sur-le-terreau",
+    "bords-des-feuilles-bruns",
+    "ec-trop-basse",
+    "produits-de-culture-et-securite",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
+  ],
+  "tags": [
+    "ec",
+    "sels",
+    "rinçage"
+  ],
+  "screens": [
+    {
+      "id": "trop-de-sels",
+      "icon": "flask",
+      "title": {
+        "fr": "Trop de sels dans le pot"
+      },
+      "text": {
+        "fr": "Une EC trop haute veut dire trop de sels dissous dans l'eau du pot. Plus d'engrais ne veut pas dire plus de plante : trop de sels la gêne."
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (hydroponie) : trop de nutriments cause un stress osmotique, une toxicité par les ions et un déséquilibre. UMass : des sels au-dessus de la normale pendant longtemps peuvent abîmer les racines, jaunir les feuilles, brûler les bords et parfois faire flétrir. Piment : Butt et ses collègues (2021, grade A) ont cultivé deux génotypes de Capsicum annuum en pots de sable avec du sel de cuisine à 0, 1,5, 3, 5 et 7 dS/m, et le poids frais et sec a baissé. C'est un essai court sur des plantules, avec du sel de cuisine et non un engrais. Aucune de ces sources ne teste un piment en pot de terreau. Voir « Comprendre l'EC » pour ce que l'EC dit et ne dit pas."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Butt et al. 2021, Morpho-physiological and biochemical attributes of chili genotypes under salinity (PLoS ONE)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8568292/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-signes",
+      "icon": "eye",
+      "title": {
+        "fr": "Les signes possibles"
+      },
+      "text": {
+        "fr": "Ces signes peuvent venir d'une EC trop haute, mais aucun n'est sûr à lui seul. Une eau mal dosée, un air sec ou des racines abîmées les donnent aussi."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Bords des feuilles jaunes, puis bruns"
+          },
+          {
+            "fr": "Bout des racines qui meurt"
+          },
+          {
+            "fr": "Plante molle, même dans un terreau mouillé"
+          },
+          {
+            "fr": "Croissance ralentie"
+          },
+          {
+            "fr": "Croûte blanche sur le terreau"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell (plantes de serre) : un excès de sels cause un jaunissement ou un brunissement qui commence au bord des feuilles et avance vers l'intérieur, la mort du bout des racines, un flétrissement même quand le terreau est humide, et plus de pourriture des racines due au pythium. UMass : racines abîmées, feuilles jaunes, bords brûlés, parfois flétrissement. Maryland (plantes d'intérieur) : bout et bord des feuilles bruns ou secs, croissance réduite, chute des feuilles du bas, croûte blanche en surface. Colorado State : la croûte blanche vient des sels qui restent après l'arrosage. Aucune de ces fiches ne classe les signes par fréquence et aucune ne parle d'un piment en pot. Les bords bruns ont d'autres causes : voir « Bords des feuilles bruns » et « Excès d'engrais »."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Mattson, Testing container media (document de cours)",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Fertilizer toxicity or high soluble salts in indoor plants",
+            "url": "https://extension.umd.edu/resource/fertilizer-toxicity-or-high-soluble-salts-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University, PlantTalk 1338, Whitish crust on potting mixes",
+            "url": "https://planttalk.colostate.edu/topics/houseplants/1338-whitish-crust-potting-mixes/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d-ou-viennent-les-sels",
+      "icon": "search",
+      "title": {
+        "fr": "D'où viennent les sels ?"
+      },
+      "text": {
+        "fr": "Les sels viennent de plusieurs endroits à la fois. La liste ne dit pas quelle cause est la plus fréquente."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Plus d’engrais que la plante n’en prend"
+          },
+          {
+            "fr": "Un terreau déjà très salé au départ"
+          },
+          {
+            "fr": "Une eau d’arrosage riche en sels"
+          },
+          {
+            "fr": "Trop peu d’eau qui sort du pot"
+          },
+          {
+            "fr": "Des racines abîmées qui ne prennent plus rien"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell : les sels s'accumulent quand on apporte plus d'engrais que la plante n'en demande, quand le terreau est très salé au départ, quand le lessivage à l'arrosage est insuffisant, ou quand l'eau contient beaucoup de sels (bicarbonates, calcium, chlorures, magnésium, sodium, sulfates). UMass : trop d'engrais par rapport aux besoins, arrosage et lessivage insuffisants ou mauvais drainage, et parfois des racines malades ou abîmées. Wamser (grade A, poivron en coco, serre) : sans drainage, l'EC de la solution du substrat monte même avec les plus faibles concentrations d'engrais. L'ordre de la liste suit celui de Cornell, pas une fréquence : aucune source lue ne classe ces causes."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Mattson, Testing container media (document de cours)",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Wamser et al. 2017, Influence of drainage and nutrient-solution nitrogen and potassium concentrations on bell-pepper plants cultivated in a substrate, PLoS ONE 12(7)",
+            "url": "https://doi.org/10.1371/journal.pone.0180529",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mesurer",
+      "icon": "ruler",
+      "title": {
+        "fr": "Mesure avant d'agir"
+      },
+      "text": {
+        "fr": "Fais mesurer l'EC de l'eau d'arrosage, puis celle de l'eau qui sort du pot. Si la seconde est plus haute, des sels s'accumulent peut-être."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Mesure l’EC de l’eau que tu verses."
+          },
+          {
+            "fr": "Arrose jusqu’à ce que de l’eau sorte, et recueille-la."
+          },
+          {
+            "fr": "Mesure son EC de la même façon qu’avant."
+          },
+          {
+            "fr": "Regarde aussi les racines et l’humidité du terreau."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NC State (pépinière) : on retire l'EC de l'eau d'irrigation de celle du liquide qui sort du pot pour isoler les sels venus de l'engrais et du substrat. UMass : toujours regarder les racines quand on teste, car un petit système racinaire ou malade explique souvent un problème de fertilité apparent. Wamser (A) rapporte, pour la serre, qu'on augmente le drainage quand l'EC de l'eau drainée dépasse de plus de 1,0 dS/m celle de l'eau apportée : ce repère de poivron en coco n'est pas une cible pour un pot. « EC-mètre : choisir » dit qu'un EC-mètre peut attendre pour un premier pot de terreau : sans appareil, regarde l'eau, les racines et la croûte. La méthode complète est dans « EC entrée et EC sortie » et « Mesurer le runoff »."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension, The Pour-Through Extraction Procedure (AG-717-W)",
+            "url": "https://content.ces.ncsu.edu/pdf/the-pour-through-extraction-proc/2014-09-29/the-pour-through-extraction-procedure-a-nutrient-management-tool-for-nursery-crops.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Wamser et al. 2017, Influence of drainage and nutrient-solution nitrogen and potassium concentrations on bell-pepper plants cultivated in a substrate, PLoS ONE 12(7)",
+            "url": "https://doi.org/10.1371/journal.pone.0180529",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quel-chiffre",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Quel chiffre est trop haut ?"
+      },
+      "text": {
+        "fr": "Pour un piment en pot, aucun chiffre sûr n'existe. Les repères lus viennent de la serre, et chacun vaut pour sa méthode de mesure seulement."
+      },
+      "figure": {
+        "value": "1,75 – 2,25",
+        "unit": "dS/m",
+        "label": {
+          "fr": "dilution 1:2 en serre : croissance réduite, bords brûlés"
+        }
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Mélange de pot en serre, dilution 1:2 : 1,75 à 2,25 dS/m, croissance réduite et bords brûlés"
+          },
+          {
+            "fr": "Liquide recueilli sous un pot de pépinière : 0,5 à 2,0 mS/cm, plage suggérée en pleine croissance"
+          },
+          {
+            "fr": "Poivron en coco, extrait 1:1,5 : de 0,6 à 1,5 dS/m jugé convenable en serre"
+          },
+          {
+            "fr": "Piment sans terre : 0,8 à 1,8 mS/cm, une seule fiche"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass (tableau 3, dilution 1:2 : un volume de terreau, deux d'eau distillée, filtrés) : 1,75 à 2,25 dS/m, croissance réduite et bords brûlés, plantes de serre. NC State (pépinière d'arbustes, liquide recueilli sous le pot) : 0,5 à 2,0 mS/cm pour la plupart des cultures en pleine croissance, une plage suggérée et non un seuil de danger. Wamser (A, poivron doux en coco, serre) : de 0,6 à 1,5 dS/m jugé convenable sur un extrait 1:1,5, et la limite de 1,5 a été dépassée sans drainage dès 181 jours de culture. Oklahoma State : 0,8 à 1,8 mS/cm pour des piments sans terre. Ces quatre séries n'ont pas la même méthode : elles ne se comparent pas entre elles, c'est la règle de « Comprendre l'EC » et de « Mesurer l'EC ». Aucune ne parle d'un piment en pot de terreau."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension, The Pour-Through Extraction Procedure (AG-717-W)",
+            "url": "https://content.ces.ncsu.edu/pdf/the-pour-through-extraction-proc/2014-09-29/the-pour-through-extraction-procedure-a-nutrient-management-tool-for-nursery-crops.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Wamser et al. 2017, Influence of drainage and nutrient-solution nitrogen and potassium concentrations on bell-pepper plants cultivated in a substrate, PLoS ONE 12(7)",
+            "url": "https://doi.org/10.1371/journal.pone.0180529",
+            "grade": "A"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "si-ca-commence",
+      "icon": "droplet",
+      "title": {
+        "fr": "Si ça commence : eau claire"
+      },
+      "text": {
+        "fr": "Si l'EC monte à peine, arrête l'engrais et donne quelques arrosages à l'eau claire. La plante peut alors utiliser les sels du pot."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Vérifie que l’eau sort bien par les trous du fond."
+          },
+          {
+            "fr": "Vide la soucoupe après chaque arrosage."
+          },
+          {
+            "fr": "Fais remesurer l’EC ensuite."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N’ajoute pas d’engrais le temps de vérifier."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "MSU (serre, grade B) : si l'EC commence juste à monter, quelques arrosages à l'eau claire la font baisser, car la plante utilise les sels d'engrais. Maryland (piments sous tunnel) : en cours de saison, arrêter tout engrais jusqu'à ce que les sels redescendent, assurer le drainage et rincer. Ces fiches parlent de serre et de tunnel, pas d'un piment en pot, et aucune ne dit combien d'arrosages ni combien d'eau. La page ne donne donc aucun nombre. Pour une coco, voir « Rincer la coco »."
+        },
+        "sources": [
+          {
+            "label": "MSU Extension, Corrective procedures for high and low substrate pH and EC (Owen, d’après e-GRO Alert 7.2)",
+            "url": "https://www.canr.msu.edu/news/corrective_procedures_for_high_and_low_substrate_ph_and_ec",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, High soluble salts a problem in some high tunnels (Brust, 2021)",
+            "url": "https://extension.umd.edu/resource/high-soluble-salts-problem-some-high-tunnels",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "si-c-est-fort",
+      "icon": "drop",
+      "title": {
+        "fr": "Si c'est fort : rince"
+      },
+      "text": {
+        "fr": "Si l'EC est très haute, verse de l'eau claire par le haut, deux fois de suite, en laissant bien sortir. Laisse le terreau sécher normalement, puis fais remesurer."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Refais mesurer l’EC, et recommence si elle reste haute."
+          },
+          {
+            "fr": "Rince avec un adulte si le terreau est très chargé en sels."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne rince pas si l’eau ne sort pas par le fond du pot."
+          },
+          {
+            "fr": "Ne rince pas un terreau trempé depuis des jours."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "MSU (serre, grade B) : si l'EC est excessive, lessiver le substrat deux fois avec des arrosages d'eau claire à la suite, le laisser sécher normalement, remesurer, et refaire le double lessivage si l'EC reste haute. Maryland (plantes d'intérieur) : plusieurs arrosages d'eau claire d'un volume au moins égal à celui du pot, ou trois fois ce volume selon une autre fiche du Maryland ; Colorado State : bien laisser couler entre deux remplissages. Les volumes diffèrent, la page n'en choisit pas : elle renvoie à la mesure. Maryland et Colorado State disent de remplacer le terreau d'un petit pot très chargé en sels, avec un adulte par prudence. Ne pas rincer un terreau trempé est une prudence de la page, sans source lue. Aucune source ne teste ce rinçage sur un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "MSU Extension, Corrective procedures for high and low substrate pH and EC (Owen, d’après e-GRO Alert 7.2)",
+            "url": "https://www.canr.msu.edu/news/corrective_procedures_for_high_and_low_substrate_ph_and_ec",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Fertilizer toxicity or high soluble salts in indoor plants",
+            "url": "https://extension.umd.edu/resource/fertilizer-toxicity-or-high-soluble-salts-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University, PlantTalk 1339, Leaching salts from potting mixes",
+            "url": "https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "puis-moins",
+      "icon": "shield",
+      "title": {
+        "fr": "Puis donne moins"
+      },
+      "text": {
+        "fr": "Quand tu redonneras de l'engrais, donne-en moins ou moins souvent. Un adulte dose et range les engrais concentrés hors de portée des enfants."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte lit l’étiquette et dose."
+          },
+          {
+            "fr": "Range l’engrais fermé, hors de portée des enfants et des animaux."
+          },
+          {
+            "fr": "Produit sur la peau ou dans les yeux : rince longtemps à l’eau et appelle un adulte."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne mélange pas deux produits."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Ask Extension (grade C, Université du Maryland) : réduire la dose ou la fréquence peut aider. Wamser (A, poivron en coco, serre) : on contrôle l'EC avec moins d'engrais dans la solution ou avec plus de drainage. Aucune source lue ne donne de dose ni de durée pour un piment en pot : « moins » n'a pas de chiffre ici. MSU (serre) reprend un engrais équilibré une fois l'EC revenue dans la normale, à une dose de serre non reprise. Les consignes de sécurité sont celles de « Produits de culture et sécurité » et de « Que faire en cas de contact avec les yeux ? » : leur application ici est une prudence de la page. Ne jamais mélanger deux produits est aussi une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "Ask Extension (réponse de l’Université du Maryland), Yellowing on leaves of pepper seedlings",
+            "url": "https://ask.extension.org/kb/faq.php?id=924427",
+            "grade": "C"
+          },
+          {
+            "label": "Wamser et al. 2017, Influence of drainage and nutrient-solution nitrogen and potassium concentrations on bell-pepper plants cultivated in a substrate, PLoS ONE 12(7)",
+            "url": "https://doi.org/10.1371/journal.pone.0180529",
+            "grade": "A"
+          },
+          {
+            "label": "MSU Extension, Corrective procedures for high and low substrate pH and EC (Owen, d’après e-GRO Alert 7.2)",
+            "url": "https://www.canr.msu.edu/news/corrective_procedures_for_high_and_low_substrate_ph_and_ec",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
