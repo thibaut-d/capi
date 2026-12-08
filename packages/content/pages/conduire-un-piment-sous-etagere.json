@@ -1,0 +1,301 @@
+{
+  "id": "conduire-un-piment-sous-etagere",
+  "domain": "17-taille-et-conduite",
+  "title": {
+    "fr": "Conduire un piment sous étagère"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras dans quel ordre tenir un piment bas sous une étagère, et ce qu'on ignore."
+  },
+  "brief": {
+    "fr": "Page de conduite niveau 2, complémentaire de Taille pour limiter la hauteur (trois leviers, coût des coupes) et de Cultiver sur une étagère (lampe, eau, étagère) : ne pas les répéter, renvoyer. Ordre : variété, pot, lumière, puis coupe. Faits lus : QuickFire 6 pouces (15 cm), sans tuteur (AAS, B) ; RHS 2023 : Apache « compact », 65 cm x 60 cm en pot de 7,5 L, Hot Thai 60 x 65 cm, donc compact ne veut pas dire sous une étagère ; NuMex Centennial et Twilight en serre : 24 à 27 cm dans 0,35 L, 30 à 34 cm dans 1,25 L (HortScience, A) ; forum Hot-Pain (E) : Tabasco à 25 cm, 17 fruits, pot de 7 cm, mais d'autres disent que le pot joue surtout sur la récolte ; Pepper Geek (E) : tailler régulièrement, engrais à moitié dose en petit pot ; RHS : pincer retarde la fructification. Tourner le pot : aucune source lue, dit visiblement. Wittmann 2025 et Parniani 2022 non lus (éditeur bloquant), non cités. Sécurité : adulte pour lampe, ciseaux, étagère. Pas de nom de mois."
+  },
+  "body": [],
+  "related": [
+    "cultiver-sur-une-etagere",
+    "taille-pour-limiter-la-hauteur",
+    "cultiver-sous-led",
+    "pas-assez-de-lumiere",
+    "pot-trop-petit",
+    "quel-volume-de-pot",
+    "pincement",
+    "topping",
+    "lst-plier-plutot-que-couper",
+    "securite-electrique-et-eau",
+    "hygiene-du-materiel",
+    "annuum"
+  ],
+  "tags": [
+    "etagere",
+    "conduite",
+    "compact",
+    "hauteur",
+    "led"
+  ],
+  "screens": [
+    {
+      "id": "le-probleme",
+      "icon": "ruler",
+      "title": {
+        "fr": "Quelle place entre deux niveaux ?"
+      },
+      "text": {
+        "fr": "Entre deux niveaux d'une étagère, la place est comptée. L'ordre habituel pour tenir un piment bas : la variété, le pot, la lumière, puis les ciseaux."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "1. Une variété qui reste basse"
+          },
+          {
+            "fr": "2. Un pot adapté"
+          },
+          {
+            "fr": "3. Assez de lumière"
+          },
+          {
+            "fr": "4. Un peu de taille, si besoin"
+          },
+          {
+            "fr": "Pour la lampe, l'eau et l'étagère : voir « Cultiver sur une étagère »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cet ordre vient de « Taille pour limiter la hauteur », qui détaille les trois leviers et dit qu'aucune étude lue ne tient un piment à 30 cm par la taille en mesurant sa récolte. Cette page ajoute la conduite d'un plant sous étagère."
+        },
+        "sources": [
+          {
+            "label": "All-America Selections, Pepper QuickFire",
+            "url": "https://all-americaselections.org/product/pepper-quickfire/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "variete",
+      "icon": "pepper",
+      "title": {
+        "fr": "D'abord, une variété basse"
+      },
+      "text": {
+        "fr": "Une variété naine peut tenir sous 30 cm sans geste. « Compacte » ne veut pas dire « basse » : un piment dit compact a fait 65 cm."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "QuickFire : environ 15 cm, sans tuteur, d'après une sélection américaine"
+          },
+          {
+            "fr": "Apache, dit compact : 65 cm de haut en pot de 7,5 litres"
+          },
+          {
+            "fr": "Hot Thai, dit compact : 60 cm de haut"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "All-America Selections (B) : QuickFire F1 reste « très compact » à 6 pouces (15 cm) ou moins, sans tuteur, « tremendous yield » selon les juges, adapté aux conteneurs, avec des pots de plus en plus grands jusqu'à 6 pouces (15 cm). RHS, essai 2023 (B) : Apache est décrit « compact et buissonnant », 65 cm par 60 cm de taille finale dans des pots de 7,5 litres, Hot Thai 60 par 65 cm. Les hauteurs d'un essai dehors ne disent pas la hauteur sous lampe. Koppert (D) : même en espace réduit, les grandes variétés ont besoin d'un soutien : voir « Tuteurage »."
+        },
+        "sources": [
+          {
+            "label": "All-America Selections, Pepper QuickFire",
+            "url": "https://all-americaselections.org/product/pepper-quickfire/",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, Chilli pepper trial results 2023",
+            "url": "https://www.rhs.org.uk/plants/trials-awards/plant-trial-results/chilli-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pot",
+      "icon": "pot",
+      "title": {
+        "fr": "Le pot compte"
+      },
+      "text": {
+        "fr": "Deux piments ornementaux ont poussé de quelques centimètres de plus dans un pot de 1,25 litre que dans un pot de 0,35 litre."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pot de 0,35 litre : environ 24 à 27 cm"
+          },
+          {
+            "fr": "Pot de 1,25 litre : environ 30 à 34 cm"
+          },
+          {
+            "fr": "Un forum : un Tabasco de 25 cm, 17 fruits, pot de 7 cm"
+          },
+          {
+            "fr": "Un autre avis : le pot joue surtout sur la récolte"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Bosland et coll. (A, fiche de cultivar lue en entier) : NuMex Centennial 273 mm et NuMex Twilight 238 mm dans 0,35 litre, puis 340 et 301 mm dans 1,25 litre, en serre, 24 plants par mesure. Hot-Pain.de (E, forum) : un Tabasco resté à 25 cm avec 17 fruits dans un pot de 7 cm, mais un autre participant pense que le pot joue surtout sur la récolte et que certains plants grandissent même en petit pot. Le pot ne se choisit pas seul : voir « Quel volume de pot ? » et « Pot trop petit »."
+        },
+        "sources": [
+          {
+            "label": "Bosland, Iglesias et Gonzalez, NuMex Centennial et NuMex Twilight (HortScience, 1994)",
+            "url": "https://cpi.nmsu.edu/_assets/documents/Centtwilight.full11.pdf",
+            "grade": "A"
+          },
+          {
+            "label": "Hot-Pain.de, Chillipflanzen klein halten ?",
+            "url": "https://chiliforum.hot-pain.de/threads/chillipflanzen-klein-halten.18597/",
+            "grade": "E"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-lumiere-d-abord",
+      "icon": "sun",
+      "title": {
+        "fr": "Assez de lumière avant de couper"
+      },
+      "text": {
+        "fr": "Un plant qui manque de lumière file et s'allonge. Couper la tige ne règle pas le manque de lumière."
+      },
+      "details": {
+        "text": {
+          "fr": "Voir « Pas assez de lumière » et « Cultiver sous LED » pour la lampe et sa distance. Un participant d'un forum allemand (E) a vu un piment Bonsai fleurir et fructifier en intérieur sans lampe, même quand la lumière était faible : un seul cas, sans mesure. Les mesures de lumière sous étagère n'ont pas pu être lues : deux études sur le poivron et le piment en ferme verticale ne sont pas citées, leur texte n'étant pas lisible."
+        },
+        "sources": [
+          {
+            "label": "Hot-Pain.de, Chillipflanzen klein halten ?",
+            "url": "https://chiliforum.hot-pain.de/threads/chillipflanzen-klein-halten.18597/",
+            "grade": "E"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tailler-un-peu",
+      "icon": "scissors",
+      "title": {
+        "fr": "Puis tailler, mais peu"
+      },
+      "text": {
+        "fr": "Un guide conseille de tailler un piment en bonsaï régulièrement pour le garder compact. Une coupe retarde pourtant les fruits."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Bout de tige : « Pincement » et « Topping »"
+          },
+          {
+            "fr": "Plier une tige : « LST : plier plutôt que couper »"
+          },
+          {
+            "fr": "Chaque coupe retarde les fruits : voir « Taille pour limiter la hauteur »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Pepper Geek (E) : tailler régulièrement garde un piment bonsaï compact, et en petit pot il faut engraisser à moitié dose, car la terre s'épuise vite. RHS (B) : pincer le bout vers 30 cm donne plus de fruits plus petits, mais peut retarder la fructification. ChilePeppers.com (E) : jalapeños étêtés puis pliés, deux semaines de retard. Aucune de ces sources ne mesure un piment sous étagère."
+        },
+        "sources": [
+          {
+            "label": "Pepper Geek, How to bonsai a pepper plant",
+            "url": "https://peppergeek.com/how-to-bonsai-a-pepper-plant/",
+            "grade": "E"
+          },
+          {
+            "label": "RHS, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "ChilePeppers.com, Topping and Bending Pepper Plants",
+            "url": "https://chilepeppers.com/p/growing/topping-or-bending-pepper-plants/",
+            "grade": "E"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "search",
+      "title": {
+        "fr": "Ce qu'on ne sait pas"
+      },
+      "text": {
+        "fr": "Aucune source lue ne dit s'il faut tourner le pot, ni à quelle hauteur couper sous une lampe. Observe ton plant."
+      },
+      "details": {
+        "text": {
+          "fr": "Tourner le pot pour une lumière régulière est une idée courante, mais aucune des sources lues ne la mentionne : Pepper Geek, en particulier, n'en parle pas dans son article sur le bonsaï. La page ne l'indique donc pas comme un geste. Les règles d'espèce sur la taille (annuum, chinense, baccatum) sont dans « Taille pour limiter la hauteur » et « Taille de formation », avec leurs limites."
+        },
+        "sources": [
+          {
+            "label": "Pepper Geek, How to bonsai a pepper plant",
+            "url": "https://peppergeek.com/how-to-bonsai-a-pepper-plant/",
+            "grade": "E"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "shield",
+      "title": {
+        "fr": "Sécurité"
+      },
+      "text": {
+        "fr": "Un adulte règle la lampe, coupe les tiges et vérifie l'étagère. Débranche la lampe avant de toucher le plant, et garde l'eau loin des prises."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Demande à un adulte pour la lampe, les ciseaux et l'étagère."
+          },
+          {
+            "fr": "Débranche la lampe avant de toucher le plant."
+          },
+          {
+            "fr": "Désinfecte la lame entre deux plants : voir « Hygiène du matériel »."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne laisse pas l'eau toucher une prise ou un câble : voir « Sécurité électrique et eau »."
+          },
+          {
+            "fr": "Ne te frotte pas les yeux après avoir touché un piment fort."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Ces gestes sont des prudences de cette page, reprises de « Cultiver sur une étagère » et « Taille pour limiter la hauteur ». Aucune source lue ne donne de règle propre à la taille sous lampe."
+        },
+        "sources": [
+          {
+            "label": "Pepper Geek, How to bonsai a pepper plant",
+            "url": "https://peppergeek.com/how-to-bonsai-a-pepper-plant/",
+            "grade": "E"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -615,3 +615,35 @@ Pages : « Taille de formation », « Taille pour limiter la hauteur », « Tail
 - HortTechnology 25(5), 2015 (pincement d'un piment ornemental, − 25 à − 50 % de hauteur) : titre vérifié chez Crossref, résumé non obtenu, non cité.
 - Hauteurs AAS de QuickFire (15 cm), Apache en essai RHS (65 cm), Early Jalapeño étêtés (− 40 %), Scotch Bonnet 2018 : non rouvertes, non citées.
 - Aucune étude d'effeuillage contrôlé du piment (feuilles retirées, récolte mesurée) : deux recherches Consensus et une recherche web, rien. Seul l'essai de Heuvelink 2004 (poivron de serre) retire des feuilles. Aucune règle de cannabis n'est reprise.
+
+## Lot taille2 (2026-12-08) — palissage, filet de support, supercropping, conduire un piment sous étagère
+
+Pages écrites en écrans : `palissage`, `filet-de-support`, `supercropping`, `conduire-un-piment-sous-etagere`. Pages du plan restées à écrire : taille et précocité, conduire sous LED, garder un pied mère. Copies de travail dans `tmp/taille2-*` (hors git).
+
+### Lues (mode de lecture noté)
+
+- Jovicich, Cantliffe & Stoffella 2003 (ISHS 614_37) : résumé lu par WebFetch (article payant, non lu) ; Crossref : aucun retrait. Système « V » contre système « espagnol », poivron rouge hydroponique, serre de Floride, 1,5 à 3,8 plants/m² : récolte vendable semblable, plus d'extra-gros sans taille, pourriture apicale 32 % contre 62 %, 25 % du travail à 3,8 plants/m². Grade A.
+- Riga 2008 (SJAR 6(3)) : PDF relu en entier (copie dans `rajeunir-un-vieux-pied/`), page de l'éditeur relue par WebFetch ; « vertical twines passing along both sides of each plant and separated by 0.40 m ». Grade A.
+- Koppert, Pepper : WebFetch ; « Tall varieties grown in commercial greenhouses are supported to prevent damage or breakage of their tender stems ». Grade D (fournisseur).
+- RHS, How to grow chilli peppers : WebFetch ; cannes multiples, tiges cassantes, pincer vers 30 cm = plus de fruits plus petits, peut retarder la fructification. Grade B.
+- RHS, Chilli pepper trial results 2023 : WebFetch ; Apache 65 x 60 cm en 7,5 L (plage listée 0,1 à 0,5 m), Hot Thai 60 x 65 cm. Grade B. La phrase « 27 cm en 4 L à Munich » citée par la fiche taille-pour-limiter-la-hauteur n'est PAS sur cette page.
+- All-America Selections, QuickFire : WebFetch ; 6 pouces ou moins, sans tuteur, « tremendous yield », pots jusqu'à 6 pouces. Grade B.
+- Bosland, Iglesias & Gonzalez 1994 (NuMex Centennial et Twilight) : PDF relu en entier (curl), tableau 1 : Centennial 273 mm et Twilight 238 mm dans 0,35 L, 340 et 301 mm dans 1,25 L, 24 plants. Grade A.
+- Rural Sprout, Florida weave : WebFetch ; piquets, première ficelle à 6 pouces, une ligne tous les 6 à 8 pouces, pose à 1-2 pieds, tomates surtout, piquets de 4 pieds aussi pour piments. Grade E.
+- Bootstrap Farmer, trellis : WebFetch ; Florida weave pour tomates et poivrons déterminés, filet horizontal avant la floraison. Grade D (vendeur).
+- Wikipédia, Trellis netting : WebFetch ; filet à grandes mailles horizontal sur tomates ou poivrons en plein champ. Grade C.
+- Almanac, 2 ways to support pepper plants : WebFetch ; supports avant que la deuxième série de fruits grossisse, attaches lâches. Grade E.
+- Grow Weed Easy, supercropping et ScrOG : WebFetch ; cannabis ; étapes, ruban, renflement, « never force a stem to bend », ScrOG = Screen of Green. Grade E.
+- Zamnesia, supercropping : WebFetch ; cannabis photopériodique, environ une semaine de cicatrisation, 10 à 14 jours si cassée, bénéfices annoncés sans donnée. Grade E (vendeur).
+- ChilePeppers.com, Topping and Bending : copie d'archive (le certificat du site est expiré), lue par curl ; jalapeños coupés et pliés, un seul départ domine, deux semaines de retard. Grade E.
+- Pepper Geek, bonsaï : WebFetch ; taille régulière, engrais à moitié dose, rien sur tourner le pot. Grade E.
+- Hot-Pain.de, « Chillipflanzen klein halten ? » : WebFetch ; Tabasco 25 cm en pot de 7 cm, avis opposés sur le pot. Grade E.
+- Crossref : aucun retrait pour 10.17660/ActaHortic.2003.614.37, 10.1016/j.sajb.2022.03.001 et 10.1016/j.scienta.2025.114364.
+
+### Tentés sans succès
+
+- Intagri, Cultivo de Chile Habanero : seule l'introduction est lisible (WebFetch et Chrome piloté), le passage sur les systèmes de soutien n'est pas servi : non cité.
+- Wittmann et coll. 2025 (Scientia Horticulturae 350:114364) : ScienceDirect refuse les robots (défi anti-robot), aucun résumé dans Crossref : le chiffre « 500 contre 250 µmol » n'est pas repris.
+- Parniani & Haghighi 2022 (South African Journal of Botany) : texte et résumé non obtenus : non cité.
+- Recherche d'un filet horizontal « scrog » pour le piment : une recherche web, aucun essai ni page dédiée au piment.
+- web.archive.org refusé par WebFetch : copie d'archive de ChilePeppers.com obtenue par curl.
