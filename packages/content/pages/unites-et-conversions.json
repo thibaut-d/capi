@@ -162,19 +162,19 @@
         "fr": "Les µmol de lumière"
       },
       "text": {
-        "fr": "Un micromole (µmol) est un millionième de mole, une quantité de particules. On s'en sert pour compter la lumière qu'une plante reçoit."
+        "fr": "Une mole est un très grand nombre de particules. Un micromole (µmol) en est un millionième."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Un éclairement s'écrit en µmol par mètre carré et par seconde."
+            "fr": "On s'en sert pour compter la lumière qu'une plante reçoit. Un éclairement s'écrit en µmol par mètre carré et par seconde."
           },
           {
             "fr": "Exemple : 200 µmol par mètre carré et par seconde pendant 16 heures, soit 57 600 secondes."
           },
           {
-            "fr": "Calcul : 200 fois 57 600 font 11 520 000 µmol, soit 11,52 mol par mètre carré et par jour."
+            "fr": "Calcul : 200 fois 57 600 font 11 520 000 µmol, soit 11,52 mol par mètre carré et par jour. Exemple de calcul, pas un conseil d'éclairage."
           }
         ]
       },
@@ -203,7 +203,7 @@
         "fr": "EC : mS/cm, dS/m et µS/cm"
       },
       "text": {
-        "fr": "L'EC mesure les sels dissous. 1 mS/cm, 1 dS/m et 1 mmhos/cm sont le même nombre."
+        "fr": "L'EC, la conductivité électrique, indique la quantité de sels dissous dans l'eau. 1 mS/cm, 1 dS/m et 1 mmhos/cm sont le même nombre."
       },
       "block": {
         "kind": "infoRow",
@@ -246,7 +246,7 @@
         "fr": "ppm 500 et ppm 700"
       },
       "text": {
-        "fr": "Un appareil calcule le ppm, les parties par million, à partir de l'EC. Selon son échelle, il multiplie l'EC par 500 ou par 700."
+        "fr": "Un appareil calcule le ppm, les parties par million, à partir de l'EC. Selon son échelle, souvent 500 ou 700, il multiplie l'EC par ce nombre."
       },
       "block": {
         "kind": "infoRow",
@@ -256,6 +256,9 @@
           },
           {
             "fr": "La même EC donne 1 680 ppm sur l'échelle 700."
+          },
+          {
+            "fr": "Ce n'est pas une analyse chimique de l'eau."
           },
           {
             "fr": "Par prudence, vérifie l'échelle de ton appareil avant de suivre un tableau en ppm."
@@ -282,7 +285,7 @@
         "fr": "Les unités Scoville (SHU)"
       },
       "text": {
-        "fr": "Les SHU mesurent le piquant d'un piment. Dans une étude, on les calcule en multipliant par 16 les ppm de molécules du piquant."
+        "fr": "Les SHU mesurent le piquant d'un piment. Un laboratoire peut les calculer en multipliant par 16 les ppm de molécules du piquant."
       },
       "block": {
         "kind": "callout",
