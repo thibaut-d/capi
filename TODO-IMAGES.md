@@ -3299,3 +3299,15 @@ Aucune photo libre posée. Trois images seraient utiles.
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Un plant de piment adulte en pot : le bas de la tige est nu sur quelques centimètres au-dessus de la terre, les branches et les feuilles du haut sont intactes, quelques fruits verts visibles. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
+
+## Pages Diagnostic, feuilles de piment (2026-12-08)
+
+La photo de chlorose entre les nervures reste sur « Jaunissement entre les nervures » et « Lire les feuilles d'un piment ». Une image serait utile pour « Feuilles pâles ».
+
+### guide/plant-doctor/feuilles-pales/feuille-vert-clair.webp
+- Statut : todo
+- Écran : feuilles-pales / pale (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce, fond de feuillage flou. Deux feuilles de piment Capsicum annuum côte à côte : à gauche, une feuille uniformément vert clair, sans marbrure ni nervures plus foncées, à droite une feuille saine d'un vert franc. Aucun texte dans l'image.
