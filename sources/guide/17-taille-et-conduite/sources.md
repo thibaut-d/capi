@@ -167,7 +167,7 @@ Ce que la campagne change pour le domaine :
   récolte selon les praticiens).
 - Trois leviers pour la hauteur, à toujours distinguer : **génétique** (QuickFire 15 cm, Prairie
   Fire ≤ 30, NuMex 24-34, Pot-a-peño 30-38, Apache **65 cm** en essai RHS), **pot** (NuMex : + 6-7 cm
-  de 0,35 à 1,25 L ; Apache 27 cm en 4 L), **taille** (− 25 à − 50 % sur un ornemental).
+  de 0,35 à 1,25 L ; un forum : un Apache à 27 cm à un moment donné en 4 L, grade E), **taille** (− 25 à − 50 % sur un ornemental).
 - Par espèce : *annuum* à petits fruits = candidats ; *chinense* à petits fruits = bonne tolérance,
   repousse lente, plusieurs fleurs par nœud ; *baccatum* = entre-nœuds longs, le plus dur à tenir
   bas ; gros poivrons = non.
@@ -647,3 +647,28 @@ Pages écrites en écrans : `palissage`, `filet-de-support`, `supercropping`, `c
 - Parniani & Haghighi 2022 (South African Journal of Botany) : texte et résumé non obtenus : non cité.
 - Recherche d'un filet horizontal « scrog » pour le piment : une recherche web, aucun essai ni page dédiée au piment.
 - web.archive.org refusé par WebFetch : copie d'archive de ChilePeppers.com obtenue par curl.
+
+## Lot taille3 (2026-12-09) — taille et précocité, conduire sous LED, garder un pied mère, former un bonchi
+
+Pages écrites en écrans : `taille-et-precocite`, `conduire-un-piment-sous-led`, `garder-un-pied-mere`, `former-un-bonchi`. Copies de travail dans `tmp/conduire/` et `tmp/taille3-*` (hors git).
+
+### Lues (mode de lecture noté)
+
+- Fatalii, « Bonchi - Bonsai Chiles » (`fatalii.net/bonsai_chiles_bonchi/`) : WebFetch le 2026-12-09 ; sept étapes, « Prune more than you think », « Light is the key », « There are NO RULES with bonchis », aucune taille de pot ni hauteur de coupe. Grade E.
+- Fatalii, « Many plants from one motherplant! » (`fatalii.net/growing_chile_peppers-bonchi/`) : WebFetch ; 13 branches prises sur un bonchi (10 si certaines ne raciment pas), 4 à 6 feuilles par bouture, racinage dans l'eau ou en laine de roche, engrais azoté nommé, grands plants difficiles à garder sous lumière faible. Grade E.
+- Pepper Geek, « How to bonsai a pepper plant » : WebFetch ; plant adulte à tige solide, couper à la tige principale et quelques pousses, tailler la motte, terre neuve stérilisée avec perlite, 70-80 °F, engrais azoté à moitié de dose, quarantaine de deux semaines. Grade E.
+- Pepper Geek, « Pruning pepper plants » : copie `tmp/conduire/pg-pruning.txt` ; 4 à 6 semaines après la levée, arrêt d'une à deux semaines, « zones 6 or lower, I would not suggest topping », réponse à un lecteur : sous lampe, ne pas tailler trop fort. Grade E.
+- The Chilli King, « How to pinch out chilli plants » ; Epic Gardening, « How to pinch your pepper plants » ; Sandia Seed ; Savvy Gardening ; Homestead and Chill : copies `tmp/conduire/` relues le 2026-12-09 pour les passages sur le retard, la saison courte, les premières fleurs et la coupe de fin de saison. Grades E, D, D, D, D.
+- Mon Jardin Potager, « Le pincement des légumes » : WebFetch ; « Étêtez la tige principale dès qu'elle porte une douzaine ou une quinzaine de fruits », « limite la production de fruits ». Les mots « climat frais » et « mûrir » n'y figurent pas : l'ancienne note de brief qui les prêtait à cette page n'est pas reprise. Grade E.
+- Gerbeaud, « Pourquoi et comment pincer les légumes d'été » : WebFetch ; le piment est cité parmi les légumes pincés « pour accélérer l'apparition des fruits », sans consigne propre ; « 3 ou 4 tiges latérales » concerne l'aubergine, pas le piment. Grade E.
+- Pepperworld, « Chilipflanzen überwintern » : copie `tmp/conduire/pepperworld.txt` ; hiverner les variétés rares ou croisées, ressemer les variétés rapides (Serrano, Jalapeño). Grade D.
+- Aryal et coll. 2023 : texte de l'article relu (`tmp/conduire/aryal.txt`) ; Crossref le 2026-12-09 : aucun `updated-by`, donc aucun retrait. Mesure le nombre de fruits et la récolte, pas la date des premiers fruits. Grade A.
+- Riga 2008 : déjà relu en entier (voir lots précédents) ; cité seulement pour ses limites (virus par les outils, racines).
+
+### Tentées sans succès, ou lues et non citées
+
+- Acharya et coll. 2022 (double pincement, floraison à 50 % retardée de 10 jours) : DOI introuvable chez Crossref, retrait invérifiable : aucun chiffre repris.
+- Wittmann et coll. 2025 (piments nains sous LED en étages) : ScienceDirect refuse les robots : non citée ; le « 500 contre 250 µmol » n'est pas repris.
+- Les fiches brouillon de « Conduire un piment sous LED » (couper à 12-18 cm, pincer à 22-25 cm, 6-10 feuilles, 4-6 branches) : aucune source lue, aucun chiffre repris.
+- Aucune étude lue ne mesure la date des premiers fruits d'un piment coupé et non coupé, ni une taille sous LED, ni un pied mère de piment en pot.
+- Bonsai Empire (techniques de bonsaï générales) : non rouvert, non cité.

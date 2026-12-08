@@ -229,7 +229,7 @@ Trois PDF sont dans ce dossier (hors git) : `acharya-2022-pinching-chilli-rjoas.
 
 - [Chilisorten für die Fensterbank (indoor)](https://chili-pepper.de/threads/chilisorten-fuer-die-fensterbank-indoor.1639/) — forum · Chili-Pepper.de · allemand ★★
   · Relue : oui (2026-09-19, axe fenêtre) — fiche dans [16-environnements/…/sources.md](../../16-environnements/produire-des-fruits-derriere-une-baie-vitree/sources.md)
-  · Ce qu'on garde ici — `obs-cpde-1639-apache-27` : **Apache en 4 L, 27 cm** chez HatchChileFestival (Munich) — la même variété que la RHS mesure à 65 cm en 7,5 L ; le pot fait la moitié du travail ; grade **B**
+  · Ce qu'on garde ici — `obs-cpde-1639-apache-27` : **Apache en 4 L, 27 cm « aktuell »** (hauteur à un moment donné, pas finale) chez HatchChileFestival (Munich, message 8 du fil 1639, 1er juillet 2020, forum chili-pepper.de) — un seul plant en photo ; à ne pas opposer au 65 cm de l'essai RHS en 7,5 L comme un effet du pot (autre pot, autre moment, autre lieu) ; grade **E** (forum)
 
 - [Topping pepper plants: effect on yield](https://growingfruit.org/t/topping-pepper-plants-effect-on-yield/18500) — forum · GrowingFruit.org · 2018-2019 · anglais ★
   · Relue : oui — `obs-growingfruit-vtj-topped`
