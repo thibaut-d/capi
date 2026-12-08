@@ -41,7 +41,7 @@
       },
       "details": {
         "text": {
-          "fr": "Nebraska (G1704) : les chloramines sont un désinfectant formé en combinant le chlore et l'ammoniac. Elles réagissent plus lentement que le chlore mais restent actives plus longtemps, et l'eau a moins de goût de chlore. Certains distributeurs américains emploient le chlore, d'autres la chloramine, d'autres les deux à des étapes différentes (Omaha et Lincoln : chloramine dans le réseau). IFAS (fiche d'aquaculture) : le mélange du chlore et de l'ammoniac forme la chloramine, qui reste active et se dégage moins facilement que le chlore seul. Ces fiches viennent des États-Unis : la page ne dit pas quel est l'usage dans un autre pays."
+          "fr": "Nebraska (G1704) : les chloramines sont un désinfectant formé en combinant le chlore et l'ammoniac. Elles réagissent plus lentement que le chlore mais restent actives plus longtemps, et l'eau a moins de goût de chlore. Certains distributeurs américains emploient le chlore, d'autres la chloramine, d'autres les deux à des étapes différentes (Omaha et Lincoln : chloramine dans le réseau). IFAS (fiche d'aquaculture) : le mélange du chlore et de l'ammoniac forme la chloramine, qui reste active et se dégage moins facilement que le chlore seul. Nebraska : la chloramine est toxique pour les poissons, d'où les neutralisants vendus en animalerie ; sans rapport avec les plantes. Ces fiches viennent des États-Unis : la page ne dit pas quel est l'usage dans un autre pays."
         },
         "sources": [
           {
@@ -103,24 +103,32 @@
         "fr": "Et la vie du sol ?"
       },
       "text": {
-        "fr": "Le chlore peut tuer des microbes, mais seulement tout en haut, car le sol le retient. Les microbes se multiplient vite et reviennent."
+        "fr": "À la dose du robinet, le chlore ne tue des microbes que tout en haut, car le sol le retient. Ils se multiplient vite et reviennent."
       },
       "figure": {
         "value": "1,3",
         "unit": "cm",
         "label": {
-          "fr": "profondeur touchée avec une eau à 5 mg/L de chlore, dans une étude sur un sol de jardin"
+          "fr": "profondeur de sol touchée par une eau à 5 mg/L de chlore, dans un sol de jardin"
         }
       },
       "details": {
         "text": {
-          "fr": "CSU : l'eau chlorée peut tuer des microbes du sol ou d'un tas de compost, mais leur reproduction est si rapide que les populations reviennent. Dans une étude, de l'eau fortement chlorée appliquée pendant 126 jours au sol : deux jours après l'arrêt, les populations avaient retrouvé leur niveau à toutes les profondeurs. Le chlore se fixe sur les particules du sol, ce qui l'immobilise : une eau à 5 mg/L n'a tué que dans le demi-pouce du haut (environ 1,3 cm, conversion de la page). Ces essais portent sur un sol de jardin, pas sur un terreau de pot, et la page ne connaît aucune mesure sur le terreau. Aucune source lue ne mesure la chloramine dans le sol. Voir « Les bactéries du sol »."
+          "fr": "CSU : l'eau chlorée peut tuer des microbes du sol ou d'un tas de compost, mais leur reproduction est si rapide que les populations reviennent. Dans une étude, de l'eau fortement chlorée appliquée pendant 126 jours au sol : deux jours après l'arrêt, les populations avaient retrouvé leur niveau à toutes les profondeurs. Le chlore se fixe sur les particules du sol, ce qui l'immobilise : une eau à 5 mg/L n'a tué que dans le demi-pouce du haut (environ 1,3 cm, conversion de la page). Ces essais portent sur un sol de jardin, pas sur un terreau de pot, et la page ne connaît aucune mesure sur le terreau. Aucune source lue ne mesure la chloramine dans le sol. Le robinet (0,05 à 0,90 mg/L) est très en dessous de 5 mg/L : « à la dose du robinet » est un raisonnement de comparaison de la page, non une mesure. Sans terre, la protection du sol manque : CSU dit que le chlore se fixe sur les particules du sol, et aucune source A à C lue ne mesure l'effet en hydroponie ou en billes d'argile ; Ask Extension (C) cite une étude de la laitue en hydroponie avec des racines brunies, non relue, qui ne fonde aucun geste, seulement cette réserve par prudence. Voir « Les bactéries du sol »."
         },
         "sources": [
           {
             "label": "Colorado State University, PlantTalk, Impact of Watering Lawns and Gardens with Chlorinated Water",
             "url": "https://planttalk.colostate.edu/topics/lawns/1548-impact-watering-lawns-gardens-chlorinated-water",
             "grade": "B"
+          }
+        ]
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Sans terre (hydroponie, billes d'argile), rien ne retient le chlore : on ne sait pas, demande l'avis d'un adulte qui cultive ainsi."
           }
         ]
       }
@@ -138,13 +146,13 @@
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Chlore : il part à l'air, plus vite si l'eau est aérée"
+            "fr": "Chlore : il part à l'air en quelques jours"
           },
           {
             "fr": "Chloramine : elle reste des semaines"
           },
           {
-            "fr": "Une nuit de repos : aucune mesure lue"
+            "fr": "Une seule nuit de repos : on ne sait pas si cela suffit"
           }
         ]
       },
@@ -182,7 +190,7 @@
             "fr": "Un adulte demande au distributeur : chlore ou chloramine ?"
           },
           {
-            "fr": "Chlore : le repos à l'air l'enlève, si on y tient."
+            "fr": "Chlore : quelques jours de repos à l'air l'enlèvent, si on y tient."
           },
           {
             "fr": "Chloramine : ne compte pas sur le repos ni sur l'ébullition."
@@ -217,7 +225,7 @@
         "fr": "Pour l’enlever quand même"
       },
       "text": {
-        "fr": "Un charbon actif de qualité retire le chlore et la chloramine. L'osmose et l'adoucisseur ne retirent pas la chloramine."
+        "fr": "Un filtre à charbon actif, un charbon spécial qui capte le chlore, retire aussi la chloramine. L'osmose et l'adoucisseur ne la retirent pas."
       },
       "block": {
         "kind": "doDont",
@@ -228,7 +236,7 @@
         ],
         "dont": [
           {
-            "fr": "Ne compte pas sur l'osmose ni sur l'adoucisseur contre la chloramine."
+            "fr": "Ne compte pas sur l'osmose (un filtre qui retient presque tous les sels) ni sur l'adoucisseur (il échange le calcaire contre du sodium)."
           }
         ]
       },

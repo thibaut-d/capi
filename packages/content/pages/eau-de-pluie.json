@@ -8,10 +8,10 @@
   "scope": "universel",
   "status": "published",
   "summary": {
-    "fr": "Tu sauras ce que l'eau de pluie apporte à ton piment, ses limites et comment la récupérer proprement."
+    "fr": "Tu sauras ce que la pluie apporte au piment, ses limites, et quand préférer le robinet."
   },
   "brief": {
-    "fr": "Page de niveau 1 (Eau et arrosage). Sources B lues : UGA B 1372 (pH 5,5 à 6,0, peu de minéraux et de sels, pas de chlore, eau non potable), OSU EM 9101 (douce, pH proche du neutre, composants du système, cuve opaque et couverte), Purdue WQ-40 (toits à éviter, détourneur de première eau, couvercle contre les algues, arroser au pied), CDC (ne pas boire, première eau, grillage ou vider tous les 10 jours, éviter pour les plantes qu'on mange), Rutgers (moustiques). Écart de pH expliqué dans les détails. Renvois vers « pH trop bas » et « pH trop haut », qui disent qu'aucune fiche ne mesurait l'eau de pluie : ces deux pages restent vraies, la présente page ajoute deux affirmations de guides (pas des mesures). Sécurité : l'eau d'une cuve ne se boit pas, couvercle. Sources : sources/guide/08-eau-et-arrosage/sources.md, lot Eau (2026-12-08)."
+    "fr": "Page de niveau 1 (Eau et arrosage). Sources B lues : UGA B 1372 (pH 5,5 à 6,0, peu de minéraux et de sels, pas de chlore, eau non potable), OSU EM 9101 (douce, pH proche du neutre, composants du système, cuve opaque et couverte), Purdue WQ-40 (toits à éviter, détourneur de première eau, couvercle contre les algues, arroser au pied), CDC (ne pas boire, première eau, grillage ou vider tous les 10 jours, éviter pour les plantes qu'on mange), Rutgers (moustiques). Écart de pH expliqué dans les détails. UMass (B, section pluie : pH naturel d'environ 5,6, très peu de minéraux, mal tamponnée, sous 4,0 à ne pas utiliser, tester deux fois par an) : la pluie seule change peu le pH du substrat. Pages pH mises à jour pour renvoyer ici. Sécurité : l'eau d'une cuve ne se boit pas, couvercle. Sources : sources/guide/08-eau-et-arrosage/sources.md, lot Eau (2026-12-08)."
   },
   "body": [],
   "related": [
@@ -41,18 +41,18 @@
         "fr": "Une eau douce et gratuite"
       },
       "text": {
-        "fr": "L'eau de pluie ne coûte rien, contient peu de sels et n'a pas de chlore. Son pH est le plus souvent un peu acide."
+        "fr": "L'eau de pluie est gratuite, douce (peu de calcaire) et sans chlore. Son pH est le plus souvent un peu acide."
       },
       "figure": {
         "value": "5,5 – 6,0",
         "unit": "pH",
         "label": {
-          "fr": "pH habituel de l'eau de pluie, d'après un guide de Géorgie (États-Unis)"
+          "fr": "pH habituel annoncé pour l'eau de pluie, pas une mesure de ta cuve"
         }
       },
       "details": {
         "text": {
-          "fr": "UGA : l'eau de pluie a normalement un pH de 5,5 à 6,0, contient peu de minéraux et de sels, et ne contient pas de chlore comme l'eau traitée. OSU : l'eau de pluie est pure, douce (moins de sels que l'eau de la ville ou d'un puits) et de pH proche du neutre, et elle aide à rincer les sels d'un sol. Les deux fiches ne donnent pas le même ordre de grandeur de pH (un peu acide, proche du neutre) et aucune ne l'a mesuré : la page garde la plage de UGA, avec sa source, et elle dit « le plus souvent un peu acide ». Le pH d'une cuve peut changer avec le toit et la cuve. « pH trop bas » et « pH trop haut » disent qu'aucune fiche lue ne mesure l'eau de pluie : cette page ajoute ces deux phrases de guides, qui ne sont pas des mesures. Mesure donc la tienne, voir « Mesurer le pH »."
+          "fr": "UGA : l'eau de pluie a normalement un pH de 5,5 à 6,0, contient peu de minéraux et de sels, et ne contient pas de chlore comme l'eau traitée. OSU : l'eau de pluie est pure, douce (moins de sels que l'eau de la ville ou d'un puits) et de pH proche du neutre, et elle aide à rincer les sels d'un sol. UMass : la pluie a un pH naturel d'environ 5,6 et très peu de minéraux. Les trois fiches donnent une valeur « normale » (5,5 à 6,0 ; environ 5,6 ; proche du neutre), aucune ne mesure une cuve : la page garde la plage d'UGA, avec sa source, et dit « le plus souvent un peu acide ». Le pH d'une cuve peut changer avec le toit et la cuve. Ces valeurs viennent de guides, pas d'une mesure sur ta cuve. Mesure donc la tienne, voir « Mesurer le pH »."
         },
         "sources": [
           {
@@ -63,6 +63,11 @@
           {
             "label": "Oregon State University Extension, Harvesting Rainwater for Use in the Garden (EM 9101)",
             "url": "https://extension.oregonstate.edu/sites/extd8/files/documents/em9101.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, Water Quality for Crop Production",
+            "url": "https://www.umass.edu/agriculture-food-environment/book/export/html/9860",
             "grade": "B"
           }
         ]
@@ -116,11 +121,11 @@
         "fr": "Et le pH du pot ?"
       },
       "text": {
-        "fr": "Une eau très douce retient mal l'acidité : le pH du pot peut baisser, surtout avec certains engrais. S'il baisse, voir « pH trop bas »."
+        "fr": "La pluie seule change peu le pH du pot. Avec certains engrais, il peut baisser : mesure-le, voir « Mesurer le pH »."
       },
       "details": {
         "text": {
-          "fr": "Purdue (HO-242-W) : si l'alcalinité de l'eau est très faible, le pH du substrat peut baisser, surtout avec des engrais acides à base d'ammonium. Une eau de moins de 80 mg/L d'alcalinité est dite douce. Aucune fiche lue ne mesure l'alcalinité d'une eau de pluie : la page suppose qu'elle est douce, parce que UGA et OSU la disent pauvre en sels. C'est une déduction, et seule la mesure dit si le pH du pot bouge. Ces fiches viennent de serres, pas de pots de maison."
+          "fr": "UMass : la pluie a un pH naturel d'environ 5,6 et très peu de minéraux ; une pluie acide (4,0 à 5,0) est mal tamponnée et agit peu sur le pH du substrat ; sous 4,0 elle ne doit pas servir, car elle peut abîmer semis et jeunes plants ; il faut la tester au moins deux fois par an. Purdue (HO-242-W) : si l'alcalinité de l'eau est très faible, le pH du substrat peut baisser, surtout avec des engrais acides à base d'ammonium. Les deux ne se contredisent pas : la pluie n'acidifie pas le pot, mais ne freine pas l'acidification d'un engrais. Aucune fiche lue ne mesure l'alcalinité d'une eau de pluie, donc la page ne dit pas qu'elle est douce au sens de Purdue (moins de 80 mg/L) : c'est une déduction possible, et seule la mesure dit si le pH du pot bouge. Ces fiches viennent de serres, pas de pots de maison."
         },
         "sources": [
           {
@@ -136,6 +141,11 @@
           {
             "label": "Oregon State University Extension, Harvesting Rainwater for Use in the Garden (EM 9101)",
             "url": "https://extension.oregonstate.edu/sites/extd8/files/documents/em9101.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, Water Quality for Crop Production",
+            "url": "https://www.umass.edu/agriculture-food-environment/book/export/html/9860",
             "grade": "B"
           }
         ]
@@ -200,13 +210,16 @@
         "fr": "Une cuve fermée"
       },
       "text": {
-        "fr": "L'eau d'une cuve ne se boit pas. Un couvercle et un grillage fin gardent les moustiques dehors et la lumière, donc les algues, loin de l'eau."
+        "fr": "L'eau d'une cuve ne se boit pas. Un couvercle bloque la lumière, donc les algues, et un grillage fin garde les moustiques dehors."
       },
       "block": {
         "kind": "doDont",
         "do": [
           {
             "fr": "Couvre la cuve d'un couvercle et d'un grillage fin."
+          },
+          {
+            "fr": "Garde le couvercle bien fermé pour qu'aucun enfant ni animal ne tombe dedans."
           },
           {
             "fr": "Vide et nettoie la cuve de temps en temps."
@@ -217,13 +230,13 @@
             "fr": "Ne bois pas l'eau de la cuve et n'en donne à personne."
           },
           {
-            "fr": "Ne laisse pas la cuve ouverte."
+            "fr": "Ne verse jamais l'eau de la cuve dans une bouteille ou une carafe d'eau à boire."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "CDC : l'eau de pluie n'est pas forcément sûre à boire sans traitement ; pour empêcher les moustiques de pondre, mettre un grillage à l'entrée de l'eau, ou vider le bidon au moins tous les 10 jours. Rutgers : couvrir le haut du bidon d'un grillage serré, vider souvent, un tuyau de trop-plein d'au moins 2,5 à 3 m. OSU et Purdue : une cuve opaque ou couverte évite la lumière et les algues. UGA : l'eau de pluie récoltée ne sert pas à un usage potable en Géorgie. Aucune fiche lue ne parle des enfants : un couvercle verrouillé pour qu'un enfant ou un animal n'y tombe pas est une prudence de la page, non sourcée. Le nettoyage de la cuve est dans la fiche de Rutgers, sans méthode reprise ici."
+          "fr": "CDC : l'eau de pluie n'est pas forcément sûre à boire sans traitement ; pour empêcher les moustiques de pondre, mettre un grillage à l'entrée de l'eau, ou vider le bidon au moins tous les 10 jours. Rutgers : couvrir le haut du bidon d'un grillage serré, vider souvent, un tuyau de trop-plein d'au moins 2,5 à 3 m. OSU et Purdue : une cuve opaque ou couverte évite la lumière et les algues. UGA : l'eau de pluie récoltée ne sert pas à un usage potable en Géorgie. CDC : mélanger de l'eau de pluie à de l'eau traitée rend celle-ci moins sûre. Par prudence, non sourcé : l'interdiction de boire « et d'en donner à personne » est plus forte que la source (« pas forcément sûre »), le couvercle bien fermé pour qu'un enfant ou un animal n'y tombe pas, et l'interdiction de la verser dans une bouteille à boire ne figurent dans aucune fiche lue. Le nettoyage de la cuve est dans la fiche de Rutgers, sans méthode reprise ici."
         },
         "sources": [
           {
@@ -261,11 +274,11 @@
         "fr": "Pour des piments qu’on mange"
       },
       "text": {
-        "fr": "Arrose au pied, sans mouiller les fruits. Si tu peux, utilise l'eau du robinet pour les plantes qu'on mange."
+        "fr": "Arrose au pied, sans mouiller les fruits. Si tu peux, utilise l'eau du robinet pour les piments qu'on mange, et rince les fruits à l'eau du robinet."
       },
       "details": {
         "text": {
-          "fr": "CDC : l'eau de pluie convient pour arroser des plantes qu'on ne mange pas ; si possible, utiliser l'eau du réseau public pour arroser des plantes qu'on mange, et pour boire, cuisiner ou rincer. Purdue : arroser au pied ou sous la surface du sol limite le contact entre les parties comestibles et d'éventuelles bactéries. Les piments se mangent : la page suit donc cette prudence. Aucune source lue ne compare des piments arrosés à la pluie et au robinet, ni ne mesure un risque sur piment."
+          "fr": "CDC : l'eau de pluie convient pour arroser des plantes qu'on ne mange pas ; si possible, utiliser l'eau du réseau public pour arroser des plantes qu'on mange, pour rincer fruits et légumes, et pour boire et cuisiner. Purdue : arroser au pied ou sous la surface du sol limite le contact entre les parties comestibles et d'éventuelles bactéries. Les piments se mangent : la page suit donc cette prudence. Aucune source lue ne compare des piments arrosés à la pluie et au robinet, ni ne mesure un risque sur piment."
         },
         "sources": [
           {
