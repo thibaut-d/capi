@@ -1,0 +1,323 @@
+{
+  "id": "taille-pour-limiter-la-hauteur",
+  "domain": "17-taille-et-conduite",
+  "title": {
+    "fr": "Taille pour limiter la hauteur"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qui garde un piment bas, ce que la taille y change et ce que personne n'a mesuré."
+  },
+  "brief": {
+    "fr": "Page niveau 2, étagère ou fenêtre. Trois leviers pour tenir un piment bas : variété, pot, lumière, puis la taille. Dire que aucune étude lue ne tient un piment à 30 cm par la taille et n'en mesure la récolte : les essais de pincement portent sur autre chose (champ, serre, ornemental). Coût en temps de chaque coupe. Par espèce : annuum se remet vite, chinense mûrit lentement, baccatum : aucune source lue ne dit de plier plutôt que couper. Sécurité : outil propre et coupant avec un adulte, désinfection entre deux plants. Renvois : Pincement, Topping, Taille de formation, Pot trop petit, Pas assez de lumière. Aucun nom de mois."
+  },
+  "body": [],
+  "related": [
+    "cultiver-sur-une-etagere",
+    "cultiver-sous-led",
+    "pincement",
+    "topping",
+    "taille-de-formation",
+    "taille-et-rendement",
+    "lst-plier-plutot-que-couper",
+    "pot-trop-petit",
+    "quel-volume-de-pot",
+    "pas-assez-de-lumiere",
+    "eviter-les-plantules-qui-filent",
+    "hygiene-du-materiel",
+    "annuum",
+    "chinense",
+    "baccatum"
+  ],
+  "tags": [
+    "taille",
+    "hauteur",
+    "etagere",
+    "conduite"
+  ],
+  "screens": [
+    {
+      "id": "le-constat",
+      "icon": "ruler",
+      "title": {
+        "fr": "Tenir un piment à 30 cm"
+      },
+      "text": {
+        "fr": "Trois choses gardent un piment bas : la variété, le pot et la taille. Aucune étude n'a tenu un piment à 30 cm par la taille pour mesurer sa récolte."
+      },
+      "details": {
+        "text": {
+          "fr": "Les études trouvées portent sur autre chose : un pincement au champ au Népal (Aryal 2023, A), des poivrons de serre taillés à deux tiges (Jovicich 2004, A), deux ornementaux en petit pot (Bosland 1994, B). Les observations de piments tenus bas viennent de forums et de journaux de cultivateurs. Cette page n'en tire aucun chiffre. La recherche a été faite dans les bases d'articles Consensus et PubMed et dans les guides de cultivateurs : une étude plus récente peut exister."
+        },
+        "sources": [
+          {
+            "label": "Aryal et coll. 2023, Effect of pinching on the growth and yield of chili, Turkish J. Food Agric. Sci. (résumé)",
+            "url": "https://doi.org/10.53663/turjfas.1359572",
+            "grade": "A"
+          },
+          {
+            "label": "Jovicich, Cantliffe et Stoffella 2004, Greenhouse-grown bell pepper : density, container, trellis system, HortTechnology",
+            "url": "https://doi.org/10.21273/HORTTECH.14.4.0507",
+            "grade": "A"
+          },
+          {
+            "label": "Bosland et coll. 1994, NuMex Centennial and NuMex Twilight ornamental chiles, HortScience",
+            "url": "https://doi.org/10.21273/HORTSCI.29.9.1090",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "variete",
+      "icon": "plant",
+      "title": {
+        "fr": "D'abord, la variété"
+      },
+      "text": {
+        "fr": "Certaines variétés restent basses sans aucune coupe. Un guide britannique parle de variétés compactes de 20 à 30 cm."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un guide britannique : des variétés compactes de 20 à 30 cm."
+          },
+          {
+            "fr": "Deux piments ornementaux : 24 à 34 cm dans de petits pots, en serre."
+          },
+          {
+            "fr": "Un vendeur de graines décrit QuickFire comme très compact."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "RHS (B) : des variétés compactes qui atteignent seulement 20 à 30 cm, bonnes pour une fenêtre ensoleillée, et plusieurs variétés primées décrites comme compactes. Bosland 1994 (B) : deux piments ornementaux de type piquin, NuMex Centennial et NuMex Twilight, de 24 à 34 cm en pot de 0,35 à 1,25 litre, en serre, 24 plants mesurés, piquant non évalué. Tozer Seeds (D), un vendeur de graines, décrit QuickFire comme très compact, pour la plus petite fenêtre ensoleillée, sans donner de hauteur. The Chilli King (E) cite Prairie Fire, Apache et NuMex Twilight comme naturellement compacts. « Compact » ne veut pas dire 30 cm : la hauteur dépend aussi du pot et de la lumière."
+        },
+        "sources": [
+          {
+            "label": "RHS, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "Bosland et coll. 1994, NuMex Centennial and NuMex Twilight ornamental chiles, HortScience",
+            "url": "https://doi.org/10.21273/HORTSCI.29.9.1090",
+            "grade": "B"
+          },
+          {
+            "label": "Tozer Seeds, Quickfire, AAS winner 2022",
+            "url": "https://tozerseeds.com/ground-breaking-plant-breeding-produces-chilli-pepper-quickfire-aas-winner-2022",
+            "grade": "D"
+          },
+          {
+            "label": "The Chilli King, How to pinch out chilli plants",
+            "url": "https://www.thechilliking.com/how-to-pinch-out-chilli-plants/",
+            "grade": "E"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pot",
+      "icon": "pot",
+      "title": {
+        "fr": "Le pot change la hauteur"
+      },
+      "text": {
+        "fr": "Dans un essai, deux piments ornementaux ont poussé de 6 à 7 cm de plus dans 1,25 litre que dans 0,35 litre. Un pot trop petit peut aussi réduire la récolte."
+      },
+      "details": {
+        "text": {
+          "fr": "Bosland 1994 (B) : NuMex Centennial de 27 cm à 34 cm et de 23 à 35 cm de large, NuMex Twilight de 24 à 30 cm, entre 0,35 et 1,25 litre, avec des différences significatives. Aucune taille dans cet essai. Un message du forum Chili-Pepper.de (E) dit « petit pot, petites baies ». La page « Pot trop petit » rapporte un essai sans terre où un pot de 2,4 litres a donné environ 23 % de récolte en moins qu'un pot de 9,6 litres."
+        },
+        "sources": [
+          {
+            "label": "Bosland et coll. 1994, NuMex Centennial and NuMex Twilight ornamental chiles, HortScience",
+            "url": "https://doi.org/10.21273/HORTSCI.29.9.1090",
+            "grade": "B"
+          },
+          {
+            "label": "Chili-Pepper.de, forum, Bonchi : Bonsai aus Chilipflanzen",
+            "url": "https://chili-pepper.de/threads/bonchi-bonsai-aus-chilipflanzen.1227/",
+            "grade": "E"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lumiere",
+      "icon": "sun",
+      "title": {
+        "fr": "Assez de lumière"
+      },
+      "text": {
+        "fr": "Un plant qui manque de lumière file : sa tige s'allonge et reste fine. Couper cette tige ne règle pas le manque de lumière."
+      },
+      "details": {
+        "text": {
+          "fr": "The Chilli King (E) : un plant qui file à cause du manque de lumière se ramifie mieux après la coupe, mais un plant coupé qui manque encore de lumière fait simplement des pousses qui filent. Pepper Geek (E) : avec assez de lumière au départ, les plants poussent solides et touffus sans taille. Voir « Pas assez de lumière » et « Éviter les plantules qui filent »."
+        },
+        "sources": [
+          {
+            "label": "The Chilli King, How to pinch out chilli plants",
+            "url": "https://www.thechilliking.com/how-to-pinch-out-chilli-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "Pepper Geek, Pruning pepper plants",
+            "url": "https://peppergeek.com/pruning-pepper-plants/",
+            "grade": "E"
+          }
+        ]
+      }
+    },
+    {
+      "id": "taille",
+      "icon": "scissors",
+      "title": {
+        "fr": "Puis les ciseaux"
+      },
+      "text": {
+        "fr": "Dans un essai au champ, les plants pincés étaient moins hauts que les plants non pincés. Cet essai ne dit pas quelle hauteur on peut tenir."
+      },
+      "details": {
+        "text": {
+          "fr": "Aryal 2023 (A) : piment NS-1701 au champ au Népal, cinq répétitions, pincement à 20, 30 ou 40 jours après la plantation ou pas de pincement. Les plants non pincés étaient les plus hauts. Le résumé ne donne pas les hauteurs. Pepper Geek (E) : la coupe donne un plant plus bas, au moins à court terme. Sandia Seed (D) : la coupe peut aider en petit pot ou à l'intérieur sous lampe pour limiter la hauteur. La RHS (B) pince vers 30 cm, ce qui est déjà la hauteur visée sur une étagère basse : cette remarque est une déduction de la page."
+        },
+        "sources": [
+          {
+            "label": "Aryal et coll. 2023, Effect of pinching on the growth and yield of chili, Turkish J. Food Agric. Sci. (résumé)",
+            "url": "https://doi.org/10.53663/turjfas.1359572",
+            "grade": "A"
+          },
+          {
+            "label": "Pepper Geek, Pruning pepper plants",
+            "url": "https://peppergeek.com/pruning-pepper-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "Sandia Seed, When to top pepper plants (2025)",
+            "url": "https://www.sandiaseed.com/blogs/news/when-to-top-pepper-plants",
+            "grade": "D"
+          },
+          {
+            "label": "RHS, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cout",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Chaque coupe coûte du temps"
+      },
+      "text": {
+        "fr": "Des cultivateurs comptent une à trois semaines de retard après la coupe. Un cultivateur britannique dit que couper plusieurs fois retarde encore les fruits."
+      },
+      "details": {
+        "text": {
+          "fr": "Pepper Geek (E) : une à deux semaines d'arrêt. The Chilli King (E) : un arrêt d'une à trois semaines, un second pincement une seule fois au plus, et des pincements répétés retardent beaucoup la fructification. La RHS (B) prévient que le pincement peut retarder les fruits, tout en donnant une plus grosse récolte de fruits plus petits. Sous une lampe, aucune mesure de ce retard n'a été trouvée."
+        },
+        "sources": [
+          {
+            "label": "Pepper Geek, Pruning pepper plants",
+            "url": "https://peppergeek.com/pruning-pepper-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "The Chilli King, How to pinch out chilli plants",
+            "url": "https://www.thechilliking.com/how-to-pinch-out-chilli-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "RHS, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "selon-l-espece",
+      "icon": "species",
+      "title": {
+        "fr": "Selon l'espèce"
+      },
+      "text": {
+        "fr": "Selon un cultivateur britannique, un annuum se remet vite d'une coupe. Un chinense mûrit lentement et supporte mal un retard."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Annuum à petits fruits : les guides le coupent le plus souvent."
+          },
+          {
+            "fr": "Chinense : dans un essai de jardin, une variété a mis du temps à rebrancher."
+          },
+          {
+            "fr": "Baccatum : plusieurs ont bien rebranché, et un guide allemand en coupe vers 30 cm."
+          },
+          {
+            "fr": "Gros poivrons : un guide américain dit que couper la pointe peut les freiner."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "The Chilli King (E) : les annuum se remettent vite, les chinense sont lents à mûrir et sensibles aux retards. Peter Pech (E), essai de jardin sur 13 variétés : un Scotch Bonnet chocolat a mis du temps à rebrancher, les baccatum ont bien rebranché, sauf un plant gracile. Chili-Balkon.de (D) coupe vers 30 cm les baccatum et presque tous les frutescens, qui montent haut. Un message du forum Chili-Pepper.de (E) dit qu'un baccatum de type Lemon Drop fait de très longues pousses avant d'ajouter des nœuds. Aucune source lue ne dit de plier le baccatum plutôt que de le couper. Savvy Gardening (D) : couper la pointe peut freiner un gros poivron."
+        },
+        "sources": [
+          {
+            "label": "The Chilli King, How to pinch out chilli plants",
+            "url": "https://www.thechilliking.com/how-to-pinch-out-chilli-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "Peter Pech, Topping chili pepper plants for higher yield (2015)",
+            "url": "https://unluckypete.com/2015/04/chili-plant-topping/",
+            "grade": "E"
+          },
+          {
+            "label": "Chili-Balkon.de, Beschneiden der Chili und Paprika",
+            "url": "https://www.chili-balkon.de/anzucht/beschneiden.htm",
+            "grade": "D"
+          },
+          {
+            "label": "Chili-Pepper.de, forum, Bonchi : Bonsai aus Chilipflanzen",
+            "url": "https://chili-pepper.de/threads/bonchi-bonsai-aus-chilipflanzen.1227/",
+            "grade": "E"
+          },
+          {
+            "label": "Savvy Gardening, Pruning pepper plants for improved plant health and yields",
+            "url": "https://savvygardening.com/pruning-pepper-plants/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "shield",
+      "title": {
+        "fr": "Si tu coupes : sécurité"
+      },
+      "text": {
+        "fr": "Un outil propre et coupant se manipule avec un adulte ou sous sa surveillance. Désinfecte la lame entre deux plants, comme dans « Hygiène du matériel »."
+      },
+      "details": {
+        "text": {
+          "fr": "Par prudence, cette page reprend les gestes de la page « Hygiène du matériel » : brosser et rincer d'abord, puis désinfecter la lame. Par exemple, de l'alcool à 70 degrés se frotte sur la lame et sèche sans rinçage, loin de toute flamme. Un adulte prépare le produit. Un outil sale peut passer un microbe d'un plant à l'autre. Aucun des essais lus ne mesure ce risque sur le piment. Un sécateur ou des ciseaux coupent net, donc blessent : l'outil se manipule avec un adulte ou sous sa surveillance."
+        },
+        "sources": []
+      }
+    }
+  ]
+}

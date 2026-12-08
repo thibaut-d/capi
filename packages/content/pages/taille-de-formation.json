@@ -1,0 +1,375 @@
+{
+  "id": "taille-de-formation",
+  "domain": "17-taille-et-conduite",
+  "title": {
+    "fr": "Taille de formation"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras quand et où couper un jeune piment pour former ses branches, et ce que les essais mesurent."
+  },
+  "brief": {
+    "fr": "Page de geste, niveau 2. Former la charpente d'un jeune plant : coupe de la tige principale, nombre de tiges, date, endroit. Ce que disent les essais sur poivron et piment (tiges gardées, dates de coupe) : ils divergent et aucun n'est en pot. Règle des espèces : annuum se remet vite, chinense mûrit lentement et supporte mal un retard, baccatum : aucune source lue ne dit de plier plutôt que couper. Sécurité : outil propre et coupant avec un adulte, désinfection entre deux plants. Renvois : Pincement, Topping, Pourquoi tailler ?, Quand ne pas tailler ?, Hygiène du matériel. Aucun nom de mois."
+  },
+  "body": [],
+  "related": [
+    "pincement",
+    "topping",
+    "pourquoi-tailler",
+    "quand-ne-pas-tailler",
+    "taille-pour-limiter-la-hauteur",
+    "taille-et-rendement",
+    "lst-plier-plutot-que-couper",
+    "hygiene-du-materiel",
+    "anatomie-d-un-plant-de-piment",
+    "annuum",
+    "chinense",
+    "baccatum"
+  ],
+  "tags": [
+    "taille",
+    "formation",
+    "conduite",
+    "ramification"
+  ],
+  "screens": [
+    {
+      "id": "c-est-quoi",
+      "icon": "scissors",
+      "title": {
+        "fr": "Former un jeune plant"
+      },
+      "text": {
+        "fr": "La taille de formation se fait sur un jeune piment. On coupe sa tige pour que le plant fasse plus de branches."
+      },
+      "details": {
+        "text": {
+          "fr": "Cette page parle de la coupe de la tige principale d'un jeune plant, que les guides appellent aussi étêtage ou topping. La page « Pincement » parle de la coupe de la seule pointe et la page « Topping » compare les hauteurs de coupe. Les guides mélangent ces mots. Pepper Geek (E) fait cette coupe 4 à 6 semaines après la levée, sur un plant de 6 à 8 pouces (15 à 20 cm) avec quelques jeux de feuilles. C'est un geste de cultivateur, pas une règle prouvée."
+        },
+        "sources": [
+          {
+            "label": "Pepper Geek, Pruning pepper plants",
+            "url": "https://peppergeek.com/pruning-pepper-plants/",
+            "grade": "E"
+          }
+        ]
+      }
+    },
+    {
+      "id": "il-fourche-deja-seul",
+      "icon": "plant",
+      "title": {
+        "fr": "Il fourche déjà seul"
+      },
+      "text": {
+        "fr": "Un piment pousse par étages : deux feuilles, une fleur, puis la tige se divise. La taille de formation n'est pas obligatoire."
+      },
+      "details": {
+        "text": {
+          "fr": "Une étude de botanique (A) décrit l'unité de base du piment sauvage : deux feuilles et une fleur terminale, la croissance repartant ensuite par des unités du même genre. The Chilli King (E) écrit que la plupart des annuum ramifient bien sans aide. Pepper Geek (E) ne coupe plus ses plants : avec assez de lumière au départ, ils poussent solides et touffus, et la coupe coûte une à deux semaines. Voir « Pourquoi tailler ? »."
+        },
+        "sources": [
+          {
+            "label": "Elitzur et coll. 2009, FASCICULATE, the pepper orthologue of SELF PRUNING, J. Exp. Bot. (résumé)",
+            "url": "https://doi.org/10.1093/jxb/ern334",
+            "grade": "A"
+          },
+          {
+            "label": "The Chilli King, How to pinch out chilli plants",
+            "url": "https://www.thechilliking.com/how-to-pinch-out-chilli-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "Pepper Geek, Pruning pepper plants",
+            "url": "https://peppergeek.com/pruning-pepper-plants/",
+            "grade": "E"
+          }
+        ]
+      }
+    },
+    {
+      "id": "combien-de-tiges",
+      "icon": "scales",
+      "title": {
+        "fr": "Combien de tiges garder ?"
+      },
+      "text": {
+        "fr": "Des essais ont gardé 2, 3 ou 4 tiges sur des poivrons et un habanero. Aucun essai lu n'a compté les tiges d'un piment en pot."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Poivrons en serre, sans terre : des fruits plus gros et plus de fruits vendables avec 2 à 4 tiges."
+          },
+          {
+            "fr": "Poivrons en Colombie : les plants sans taille ont le mieux produit."
+          },
+          {
+            "fr": "Habanero : 42 et 48 % de fruits de première qualité avec 2 ou 3 tiges, contre 10 % sans taille."
+          },
+          {
+            "fr": "Deux variétés annuum : la meilleure forme n'est pas la même."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Aydın 2022 (A) : poivrons de type California Wonder en serre, sans terre, avec 2, 3 ou 4 tiges. Le poids, la longueur et le diamètre des fruits ont augmenté, la part de fruits vendables aussi, et la récolte totale par plant a baissé sauf à 4 tiges. Orozco-Orozco 2021 (A) : deux poivrons de type block au champ et sous abri plastique, en Colombie, avec 2 tiges, 3 tiges ou sans taille. Les plants sans taille ont le mieux produit dans les deux essais (49,7 t/ha sous abri la première année). Vásquez-Velázquez 2021 (A) : habanero, 2 ou 3 tiges contre sans taille, 42 et 48 % de fruits de première qualité contre 10 %. Le résumé ne donne pas la récolte totale. Zrar 2019 (A) : deux variétés annuum, 2 ou 4 branches, avec ou sans coupe des pointes. Biotek a donné le plus avec 2 branches et coupe des pointes (47,95 t/ha), California Wonder est montée le plus haut avec 4 branches sans coupe. La meilleure forme dépend donc de la variété."
+        },
+        "sources": [
+          {
+            "label": "Aydın et coll. 2022, Pruning systems in California Wonder peppers in soilless culture, Manas J. Agric. Vet. Life Sci. (résumé)",
+            "url": "https://doi.org/10.53518/mjavl.1026406",
+            "grade": "A"
+          },
+          {
+            "label": "Orozco-Orozco et Lozano-Fernández 2021, Efecto de las podas en Capsicum annuum, Agronomía Mesoamericana (résumé)",
+            "url": "https://doi.org/10.15517/am.v33i1.44253",
+            "grade": "A"
+          },
+          {
+            "label": "Vásquez-Velázquez et coll. 2021, Habanero peppers and formative pruning, Agro Productividad (résumé)",
+            "url": "https://doi.org/10.32854/agrop.v14i05.1909",
+            "grade": "A"
+          },
+          {
+            "label": "Zrar et Kanimarani 2019, Effect of apical removal of branches and branches number, J. Univ. Duhok",
+            "url": "https://doi.org/10.26682/avuod.2019.22.1.17",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quand-couper",
+      "icon": "ruler",
+      "title": {
+        "fr": "Quand couper ?"
+      },
+      "text": {
+        "fr": "Des guides coupent vers 15 à 20 cm, avant les boutons, les petites fleurs fermées. Deux essais ne donnent pas la même meilleure date."
+      },
+      "details": {
+        "text": {
+          "fr": "The Chilli King (E) : plant à 3 à 5 jeux de vraies feuilles, 15 à 20 cm, sans bouton visible. Pepper Geek (E) : 4 à 6 semaines après la levée. Sandia Seed (D) : 15 à 20 cm et 6 à 8 jeux de feuilles, sous lampe, quelques semaines avant l'endurcissement. Illinois Extension (C) coupe à 12 pouces (30 cm) et la RHS (B) vers 30 cm. Deux essais comptent en jours après la plantation. Aryal 2023 (A), au champ au Népal, trouve le meilleur résultat à 30 jours, avec 20 jours moins bon. Akpan 2023 (A), sous abri au Nigeria, trouve 19,24 t/ha à 10 jours et 10,72 t/ha à 40 jours. Les climats, les variétés et les abris diffèrent. Aucun essai lu n'est en pot ou sous lampe. Voir « Quand ne pas tailler ? »."
+        },
+        "sources": [
+          {
+            "label": "The Chilli King, How to pinch out chilli plants",
+            "url": "https://www.thechilliking.com/how-to-pinch-out-chilli-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "Pepper Geek, Pruning pepper plants",
+            "url": "https://peppergeek.com/pruning-pepper-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "Sandia Seed, When to top pepper plants (2025)",
+            "url": "https://www.sandiaseed.com/blogs/news/when-to-top-pepper-plants",
+            "grade": "D"
+          },
+          {
+            "label": "Illinois Extension, Pruning tomatoes and peppers for healthier plants and a stronger harvest (2021)",
+            "url": "https://extension.illinois.edu/blogs/flowers-fruits-and-frass/2021-05-17-pruning-tomatoes-and-peppers-healthier-plants-and",
+            "grade": "C"
+          },
+          {
+            "label": "RHS, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "Aryal et coll. 2023, Effect of pinching on the growth and yield of chili, Turkish J. Food Agric. Sci. (résumé)",
+            "url": "https://doi.org/10.53663/turjfas.1359572",
+            "grade": "A"
+          },
+          {
+            "label": "Akpan et coll. 2023, Effect of decapitation on the growth and yield of pepper, AKSU J. Agric. Food Sci. (résumé)",
+            "url": "https://doi.org/10.61090/aksuja.2023.002",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ou-couper",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Où couper ?"
+      },
+      "text": {
+        "fr": "Des cultivateurs coupent d'un coup net, juste au-dessus du 3e ou du 4e nœud. Le nœud est l'endroit où une feuille s'attache à la tige."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Repère les nœuds : les endroits où les feuilles s'attachent."
+          },
+          {
+            "fr": "Compte-les depuis le bas, jusqu'au 3e ou au 4e."
+          },
+          {
+            "fr": "Coupe d'un coup net, juste au-dessus du nœud, avec des ciseaux propres."
+          },
+          {
+            "fr": "Attends une à deux semaines : de nouvelles pousses sortent plus bas."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Pepper Geek (E) : une seule coupe, au-dessus du 3e ou du 4e nœud en comptant depuis le bas, de préférence avant la première fourche, avec des ciseaux propres et tranchants et pas avec les doigts. De nouvelles pousses partent plus bas, avec une à deux semaines d'arrêt. The Chilli King (E) accepte les doigts sur un petit plant, préfère les ciseaux sur un plant haut, et voit les pousses sortir des nœuds sous la coupe en une à deux semaines. Peter Pech (E) coupe sous la première fourche, Illinois Extension (C) jusqu'au deuxième jeu de feuilles. Les hauteurs divergent : voir « Topping ». Chez le poivron de serre, les rameaux latéraux sont pincés en laissant deux feuilles (Jovicich 2004, A) : les feuilles sous la coupe ne sont pas retirées."
+        },
+        "sources": [
+          {
+            "label": "Pepper Geek, Pruning pepper plants",
+            "url": "https://peppergeek.com/pruning-pepper-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "The Chilli King, How to pinch out chilli plants",
+            "url": "https://www.thechilliking.com/how-to-pinch-out-chilli-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "Peter Pech, Topping chili pepper plants for higher yield (2015)",
+            "url": "https://unluckypete.com/2015/04/chili-plant-topping/",
+            "grade": "E"
+          },
+          {
+            "label": "Illinois Extension, Pruning tomatoes and peppers for healthier plants and a stronger harvest (2021)",
+            "url": "https://extension.illinois.edu/blogs/flowers-fruits-and-frass/2021-05-17-pruning-tomatoes-and-peppers-healthier-plants-and",
+            "grade": "C"
+          },
+          {
+            "label": "Jovicich, Cantliffe et Stoffella 2004, Greenhouse-grown bell pepper : density, container, trellis system, HortTechnology",
+            "url": "https://doi.org/10.21273/HORTTECH.14.4.0507",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-pousses-du-cote",
+      "icon": "leaf",
+      "title": {
+        "fr": "Les pousses du côté"
+      },
+      "text": {
+        "fr": "Sur un petit piment buissonnant, des guides laissent les pousses qui sortent entre la feuille et la tige. Personne n'a compté les branches à garder sur un piment en pot."
+      },
+      "details": {
+        "text": {
+          "fr": "Savvy Gardening (D) : sur les variétés à petits fruits, ne pas retirer les pousses de l'aisselle des feuilles, car plus de pousses donnent plus de fruits. Sur les variétés à gros fruits, il les retire pour garder une forme équilibrée. Chili-Balkon.de (D) : chez le piment et le poivron, on n'enlève pas les pousses des aisselles, parce que ce sont des sous-arbrisseaux. Aucun essai lu ne mesure ce choix. Les essais de tiges (Aydın, Orozco-Orozco, Vásquez-Velázquez) portent sur des poivrons et un habanero en serre ou au champ, pas sur un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Savvy Gardening, Pruning pepper plants for improved plant health and yields",
+            "url": "https://savvygardening.com/pruning-pepper-plants/",
+            "grade": "D"
+          },
+          {
+            "label": "Chili-Balkon.de, Beschneiden der Chili und Paprika",
+            "url": "https://www.chili-balkon.de/anzucht/beschneiden.htm",
+            "grade": "D"
+          },
+          {
+            "label": "Aydın et coll. 2022, Pruning systems in California Wonder peppers in soilless culture, Manas J. Agric. Vet. Life Sci. (résumé)",
+            "url": "https://doi.org/10.53518/mjavl.1026406",
+            "grade": "A"
+          },
+          {
+            "label": "Orozco-Orozco et Lozano-Fernández 2021, Efecto de las podas en Capsicum annuum, Agronomía Mesoamericana (résumé)",
+            "url": "https://doi.org/10.15517/am.v33i1.44253",
+            "grade": "A"
+          },
+          {
+            "label": "Vásquez-Velázquez et coll. 2021, Habanero peppers and formative pruning, Agro Productividad (résumé)",
+            "url": "https://doi.org/10.32854/agrop.v14i05.1909",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "selon-l-espece",
+      "icon": "species",
+      "title": {
+        "fr": "Selon l'espèce"
+      },
+      "text": {
+        "fr": "Selon un cultivateur britannique, un annuum se remet vite d'une coupe. Un chinense mûrit lentement et supporte mal un retard."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Annuum : se remet vite d'une coupe et ramifie souvent seul, selon un cultivateur britannique."
+          },
+          {
+            "fr": "Chinense : dans un essai de jardin, une variété a mis du temps à rebrancher."
+          },
+          {
+            "fr": "Baccatum : plusieurs ont bien rebranché après la coupe dans un essai de jardin."
+          },
+          {
+            "fr": "Gros poivrons : un guide américain dit que couper la pointe peut les freiner."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "The Chilli King (E) : les annuum se remettent vite, ramifient bien et souvent seuls. Les chinense (habanero, Scotch Bonnet, Naga, Reaper) sont lents à mûrir et sensibles aux retards, donc à laisser sans coupe quand la saison est courte. Peter Pech (E), un essai de jardin sur 13 variétés, coupées sous la première fourche, avec une saison et aucun comptage de fruits : les chinense ont rebranché, un Scotch Bonnet chocolat a mis du temps. Les baccatum ont bien rebranché, sauf un plant très gracile, le plus lent à repartir. Chili-Balkon.de (D) coupe vers 30 cm les baccatum et presque tous les frutescens, qui montent haut. Un message du forum Chili-Pepper.de (E) dit qu'un baccatum de type Lemon Drop fait de très longues pousses avant d'ajouter des nœuds. Aucune source lue ne dit de plier le baccatum plutôt que de le couper, et la page « LST » rappelle qu'aucun essai ne compare plier et couper sur un piment. Savvy Gardening (D) : couper le point de croissance peut freiner un gros poivron."
+        },
+        "sources": [
+          {
+            "label": "The Chilli King, How to pinch out chilli plants",
+            "url": "https://www.thechilliking.com/how-to-pinch-out-chilli-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "Peter Pech, Topping chili pepper plants for higher yield (2015)",
+            "url": "https://unluckypete.com/2015/04/chili-plant-topping/",
+            "grade": "E"
+          },
+          {
+            "label": "Chili-Balkon.de, Beschneiden der Chili und Paprika",
+            "url": "https://www.chili-balkon.de/anzucht/beschneiden.htm",
+            "grade": "D"
+          },
+          {
+            "label": "Chili-Pepper.de, forum, Bonchi : Bonsai aus Chilipflanzen",
+            "url": "https://chili-pepper.de/threads/bonchi-bonsai-aus-chilipflanzen.1227/",
+            "grade": "E"
+          },
+          {
+            "label": "Savvy Gardening, Pruning pepper plants for improved plant health and yields",
+            "url": "https://savvygardening.com/pruning-pepper-plants/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "shield",
+      "title": {
+        "fr": "Si tu coupes : sécurité"
+      },
+      "text": {
+        "fr": "Un outil propre et coupant se manipule avec un adulte ou sous sa surveillance. Désinfecte la lame entre deux plants, comme dans « Hygiène du matériel »."
+      },
+      "details": {
+        "text": {
+          "fr": "Par prudence, cette page reprend les gestes de la page « Hygiène du matériel » : brosser et rincer d'abord, puis désinfecter la lame. Par exemple, de l'alcool à 70 degrés se frotte sur la lame et sèche sans rinçage, loin de toute flamme. Un adulte prépare le produit. Un outil sale peut passer un microbe d'un plant à l'autre. Aucun des essais lus ne mesure ce risque sur le piment. Un sécateur ou des ciseaux coupent net, donc blessent : l'outil se manipule avec un adulte ou sous sa surveillance."
+        },
+        "sources": []
+      }
+    }
+  ]
+}
