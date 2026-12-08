@@ -408,7 +408,7 @@ Pages : `acides-humiques-et-fulviques`, `enzymes`, `frass-d-insectes`, `preparat
 - [Ampong et coll. 2022, Frontiers in Agronomy 4:848621](https://doi.org/10.3389/fagro.2022.848621) et [Rouphael et coll. 2020, Frontiers in Plant Science 11:40](https://doi.org/10.3389/fpls.2020.00040) — **B** · résumés · définition et facteurs de variation.
 - [Yildiztekin et coll. 2018, Acta Biologica Hungarica 69(3):325](https://doi.org/10.1556/018.68.2018.3.8) — **B** · résumé PubMed · piment sous sel, acide humique et algues ; substrat et dose non lus.
 - [University of Arizona, az1582 (2012)](https://extension.arizona.edu/publication/guidelines-using-non-traditional-soil-additives) — **B** · texte entier par WebFetch · additifs de sol non prouvés, témoignages, absence d'analyse garantie.
-- [USDA ARS, Recommendations for a safer compost tea (2006)](https://www.ars.usda.gov/news-events/news/research-news/2006/recommendations-for-a-safer-compost-tea/) — **B** · texte entier · les additifs du commerce, dont l'acide humique, font multiplier Salmonella et E. coli dans un thé de compost ; [Ingram et Millner 2007](https://doi.org/10.4315/0362-028x-70.4.828) (**A**, lue seulement par la fiche de l'ARS dans ce lot).
+- [USDA ARS, Recommendations for a safer compost tea (2006)](https://www.ars.usda.gov/news-events/news/research-news/2006/recommendations-for-a-safer-compost-tea/) — **B** · texte entier · les additifs du commerce, dont l'acide humique, font multiplier Salmonella et E. coli dans un thé de compost ; [Ingram et Millner 2007](https://doi.org/10.4315/0362-028x-70.4.828) (**A**, titre : Factors Affecting Compost Tea as a Potential Source of Escherichia coli and Salmonella on Fresh Produce ; résumé lu, texte complet non lu).
 - [UConn Extension, Compost, compost tea, and manure : food safety](https://homegarden.cahnr.uconn.edu/wp-content/uploads/sites/3479/2022/07/foodsafetycompostfactsheet6-14.pdf) — **B** · PDF converti par `pdftotext` (`tmp/biostim-uconn.txt`) · compost non chauffé, fumier, thés réservés aux plantes non comestibles.
 - Aussi vue : Sun et coll. 2004 (Ying Yong Sheng Tai Xue Bao 15(1):81, résumé PubMed, engrais composé à l'acide humique sur piment en pot, en chinois) : non citée dans la page : c'est un engrais composé contenant de l'acide humique, pas un produit humique seul.
 
@@ -450,3 +450,30 @@ Pages : `acides-humiques-et-fulviques`, `enzymes`, `frass-d-insectes`, `preparat
 - Aucune source lue ne donne de règle de sécurité pour les produits humiques, les enzymes ni les préparations KNF et JADAM : gants, lavage des mains, rangement, conduite en cas de contact ou d'ingestion sont des prudences de la page. Le risque microbien des jus fermentés est extrapolé des thés de compost (ARS, Ingram) par prudence, et la page le dit.
 - Les bilans sur les acides humiques portent surtout sur des champs ; seul Mohamed 2021 concerne un poivron, en serre.
 - Aucune dose n'est reprise : celles des essais (kg N par ha, %, g/L) ne valent que pour leur produit, leur sol et leur plante.
+
+## Lot conv-nutri (2026-12-08) : réécriture en écrans de `comprendre-les-engrais`, `comprendre-npk`, `macroelements`, `oligoelements`, `comment-la-plante-absorbe-les-nutriments`
+
+Anciennes pages à `body` sans source : chaque fait est repris d'une source relue ce jour, ou retiré. Retirés : le ratio NPK 3-1-2 et « N pour les feuilles, P pour les racines, K pour les fruits » (fiches visuelles seulement), la phrase sur la lumière et les sucres, et le rôle de l'azote pour le molybdène (non lu). Aucun DOI cité, donc pas de contrôle de rétractation. Pictos, aucune photo libre.
+
+### Lues
+
+- [Texas A&M AgriLife Extension, Essential nutrients for plants](https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants) — **B** · texte entier relu (`tmp/el/tamu-nutrients.txt`) · 16 éléments essentiels, groupes, tableau 1 (formes, mode d'entrée, fonctions, part dans la plante), minéralisation, champignons et phosphore, cinq éléments rares dont le nickel, excès (azote, manganèse, bore), limite du nutriment le plus rare ; pas d'espèce précise.
+- [Clemson HGIC 1228, Reading a fertilizer label](https://hgic.clemson.edu/factsheet/reading-a-fertilizer-label/) — **B** · WebFetch, passages relus · trois nombres en pourcentage du poids, phosphate et potasse, complet et incomplet, azote et potassium plus demandés que le phosphore, exception des mélanges sans terre, oligoéléments en excès ; Caroline du Sud.
+- [UNH Extension, Using fertilizers and potting soil to grow plants](https://extension.unh.edu/resource/using-fertilizers-potting-soil-grow-plants) — **B** · WebFetch · engrais soluble rapide et risque de brûlure, enrobé lent, calcaire du terreau pour calcium et magnésium, engrais granulé de jardin inadapté, étiquette avec doses pour conteneurs, nutriments sous forme d'ions ; plantes en conteneur en général.
+- [Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms](https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms) — **B** · WebFetch · humidité, température et pH nécessaires, éléments mobiles et immobiles, test pour vérifier ; classe le magnésium dans les deux.
+- [New England Vegetable Management Guide, Growing media and nutrition](https://nevegetable.org/vegetable-transplant-production/growing-media-and-nutrition) — **B** · WebFetch · le pH du substrat décide de la disponibilité, plage 5,5 à 6,5 pour plants de massif en substrat sans terre ; aucune plage pour le piment, non reprise.
+- [UF/IFAS, HS1191, Nickel nutrition in plants](https://ask.ifas.ufl.edu/publication/HS1191) — **B** · PDF converti par `pdftotext` (`tmp/conv-nutri-ni.txt`) · nickel essentiel depuis 1987, enzymes dont l'uréase ; pas de piment.
+- [UC IPM, Potassium deficiency](https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISORDERS/potassiumdeficiency.html) — **B** · WebFetch · racines abîmées, sol tassé, mauvais drainage et pH haut limitent la prise ; ornement et arbres.
+- [Poison Control, Lawn chemicals](https://www.poison.org/articles/lawn-chemicals) — **B** · WebFetch · irritation, mal au ventre, rangement, rinçage 15 à 20 minutes, centre antipoison.
+- [UF/IFAS Gardening Solutions, Pesticide and fertilizer disposal](https://gardeningsolutions.ifas.ufl.edu/care/pests-and-diseases/pests/pesticide-and-fertilizer-disposal/) — **B** · lecture du lot de 2026-12-05 (page entière) · rangement au sec, loin des pesticides et carburants ; non relue ce jour.
+- [Mosaic Crop Nutrition, 17 key nutrients](https://www.cropnutrition.com/crop-nutrition/key-nutrients/) — **D** (fabricant) · WebFetch · liste de trois macro, trois secondaires, huit oligoéléments avec chlore et nickel ; sert seulement à signaler la différence de mots.
+
+### Tentés sans succès (lot conv-nutri)
+
+- `https://ask.ifas.ufl.edu/publication/HS1191` en page : trop de redirections par WebFetch, rien par `fetch-with-chrome.mjs` ; le PDF a été lu à la place.
+
+### Limites (lot conv-nutri)
+
+- Aucune source lue ne donne un rapport N-P-K, une plage de pH, un seuil d'oligoélément ni un trajet interne pour un piment en pot : les pages le disent ou ne le disent pas. Aucune dose.
+- Les mots varient : Texas A&M met carbone, hydrogène et oxygène parmi les éléments primaires, le fabricant les met à part. Les détails de « Macroéléments » le notent.
+- Les gants, le lavage des mains et le non-mélange de deux produits sont des prudences : aucune fiche lue ne les établit pour ces produits.
