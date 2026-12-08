@@ -1,0 +1,243 @@
+{
+  "id": "ecart-jour-nuit-et-etirement-dif",
+  "domain": "06-lumiere",
+  "title": {
+    "fr": "Écart jour-nuit et étirement (DIF)"
+  },
+  "level": 3,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que change l'écart de température entre jour et nuit sur la hauteur d'un piment."
+  },
+  "brief": {
+    "fr": "Page de chapitre Lumière, niveau 3. DIF = température du jour moins celle de la nuit (Si et Heins 1996, texte intégral lu). Étudié surtout sur plantes d'ornement et tomate ; sur poivron : Si et Heins 1996 (plaquettes, 'Resistant Giant no. 4', 16 combinaisons 14-26 °C : la température moyenne compte plus que l'écart ; 18/22 contre 22/18 : tige 20 % plus courte, feuilles 26 % moins étendues, plants plus pâles) et Kim 2013 (résumé seul, après repiquage). Erreur du texte de Si et Heins signalée (39 % de matière sèche, le tableau donne 26 %). Li 2004 (J. Zhejiang Univ., serre, DIF +4 et -4 °C) : résumé vu seulement via un moteur de recherche, page de l'éditeur 403, non citée. Science in Hydroponics (D) : protocole de baisse de température de 2 h, non testé sur piment, non retenu comme geste. Aucun écart conseillé pour un piment en pot. Pas d'image : picto."
+  },
+  "body": [],
+  "related": [
+    "eviter-les-plantules-qui-filent",
+    "temperature-ideale-du-piment",
+    "floraison",
+    "pas-assez-de-lumiere",
+    "un-ventilateur-pour-renforcer-les-tiges",
+    "rouge-lointain-et-etirement"
+  ],
+  "tags": [
+    "lumière",
+    "DIF",
+    "température",
+    "nuit",
+    "étirement",
+    "hauteur"
+  ],
+  "screens": [
+    {
+      "id": "c-est-quoi",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Le DIF, c'est quoi ?"
+      },
+      "text": {
+        "fr": "Le DIF est la température du jour moins la température de la nuit. Un jour à 24 °C et une nuit à 18 °C donnent un DIF de +6."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "DIF positif : le jour est plus chaud que la nuit"
+          },
+          {
+            "fr": "DIF négatif : la nuit est plus chaude que le jour"
+          },
+          {
+            "fr": "DIF vient de l'anglais « difference »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Si et Heins 1996 définissent DIF = DT − NT, où DT est la température du jour et NT celle de la nuit, et appellent DIF positif un jour plus chaud que la nuit. L'exemple de 24 et 18 °C est un calcul de la page. Le sens du mot « DIF » (difference) est notre lecture de l'abréviation, que l'article ne développe pas."
+        },
+        "sources": [
+          {
+            "label": "Si et Heins 1996, Influence of day and night temperatures on sweet pepper seedling development (J. Amer. Soc. Hort. Sci. 121:699-704)",
+            "url": "https://doi.org/10.21273/JASHS.121.4.699",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sur-les-ornementales",
+      "icon": "flower",
+      "title": {
+        "fr": "Surtout étudié sur d'autres plantes"
+      },
+      "text": {
+        "fr": "Le DIF a surtout été étudié sur des plantes d'ornement, la tomate et le concombre. Une nuit plus chaude que le jour y donne souvent des tiges plus courtes."
+      },
+      "details": {
+        "text": {
+          "fr": "Si et Heins 1996 rappellent, en introduction et d'après des travaux qu'ils citent sans que nous les ayons lus, que l'entre-nœud du lys de Pâques s'allonge de 482 % quand le DIF passe de −16 à +16 °C, que les tomates cultivées sous DIF négatif sont plus courtes que sous DIF positif, et qu'un DIF négatif réduit la hauteur du concombre. Science in Hydroponics (grade D, article de vulgarisation) place la découverte dans les recherches sur les lys de Pâques de l'université d'État du Michigan, et ajoute que la technique dépend beaucoup de la culture. La page ne dit donc pas que tous les végétaux réagissent pareil."
+        },
+        "sources": [
+          {
+            "label": "Si et Heins 1996, Influence of day and night temperatures on sweet pepper seedling development (J. Amer. Soc. Hort. Sci. 121:699-704)",
+            "url": "https://doi.org/10.21273/JASHS.121.4.699",
+            "grade": "A"
+          },
+          {
+            "label": "Science in Hydroponics, Keeping plants short: using day/night temperature differences (DIF)",
+            "url": "https://scienceinhydroponics.com/2020/07/keeping-plants-short-using-day-night-temperature-differences-dif.html",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chez-le-poivron",
+      "icon": "ruler",
+      "title": {
+        "fr": "Chez de jeunes poivrons"
+      },
+      "text": {
+        "fr": "Chez de jeunes poivrons doux, une nuit plus chaude que le jour a donné des plants plus courts. Exemple : 18 °C le jour et 22 °C la nuit, contre l'inverse."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Jour 22 °C, nuit 18 °C : tige de 13 cm, feuilles de 140 cm²"
+          },
+          {
+            "fr": "Jour 18 °C, nuit 22 °C : tige de 10,4 cm, 20 % de moins"
+          },
+          {
+            "fr": "Feuilles aussi 26 % moins étendues, plus pâles"
+          },
+          {
+            "fr": "Une variété, six semaines en petite alvéole, chambre de culture"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Si et Heins 1996 (texte intégral lu) : poivron doux Capsicum annuum 'Resistant Giant no. 4', en plaquettes de 128 alvéoles, six semaines, seize combinaisons de températures du jour et de la nuit entre 14 et 26 °C, lumière de 250 µmol par mètre carré et par seconde pendant 11 heures. Tableau 1 : 22/18 °C donne une tige de 13,0 cm et une surface foliaire de 140 cm² ; 18/22 °C donne 10,4 cm et 104 cm². Les plants sous DIF négatif étaient visiblement plus chlorotiques : les auteurs le déduisent aussi de la réflectance des feuilles, plus haute de 50 % à 550 nm quand le DIF passait de +12 à −12. Le texte de l'article donne aussi 39 % de matière sèche des tiges et feuilles en moins ; le tableau 1 donne 324 contre 440, soit 26 % : nous gardons le tableau. Les auteurs notent que ce sont les mêmes tendances que sur d'autres plantes, et que la température moyenne pèse davantage que l'écart."
+        },
+        "sources": [
+          {
+            "label": "Si et Heins 1996, Influence of day and night temperatures on sweet pepper seedling development (J. Amer. Soc. Hort. Sci. 121:699-704)",
+            "url": "https://doi.org/10.21273/JASHS.121.4.699",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-moyenne",
+      "icon": "thermometer",
+      "title": {
+        "fr": "La température moyenne compte plus"
+      },
+      "text": {
+        "fr": "La température moyenne du jour et de la nuit a pesé plus que l'écart. Entre 14 et 26 °C de moyenne, la tige a été multipliée par trois."
+      },
+      "details": {
+        "text": {
+          "fr": "Si et Heins 1996 : longueur de tige, surface foliaire, volume du plant, diamètre de tige, matière sèche et nombre de feuilles dépendent surtout de la température moyenne ; l'écart a un effet plus petit mais significatif sur la longueur de la tige, la surface foliaire, le volume et le diamètre, et aucun sur le nombre de feuilles ni sur la matière sèche de la partie aérienne. La tige fait 4,8 cm à 14/14 °C et 14,8 cm à 26/26 °C (tableau 1), soit environ trois fois plus ; le texte écrit +210 % pour la longueur de tige entre 14 et 26 °C de moyenne. Le nombre de nœuds avant la première fleur baisse d'environ un nœud quand la nuit passe de 14 à 26 °C (plaquettes) : la page « Floraison » donne les repères de chaleur pour fleurir, qui ne se déduisent pas de cet essai de plaquettes."
+        },
+        "sources": [
+          {
+            "label": "Si et Heins 1996, Influence of day and night temperatures on sweet pepper seedling development (J. Amer. Soc. Hort. Sci. 121:699-704)",
+            "url": "https://doi.org/10.21273/JASHS.121.4.699",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "apres-le-repiquage",
+      "icon": "plant",
+      "title": {
+        "fr": "Après le repiquage"
+      },
+      "text": {
+        "fr": "Après la mise en place des plants, une nuit plus chaude que le jour a ralenti la croissance dans un autre essai. Les plants avaient aussi moins de poids frais."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Jour 20 °C, nuit 26 °C : poivrons plus bas, environ trois quarts du poids frais"
+          },
+          {
+            "fr": "Jour 26 °C, nuit 20 °C : poivrons plus hauts"
+          },
+          {
+            "fr": "Essai de dix semaines sur poivron coloré"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Kim et collègues 2013 (résumé lu, texte intégral non lu), poivron Capsicum annuum, dix semaines après plantation : DIF de −6 (20 °C le jour, 26 °C la nuit), 0 (23 °C), +3 (24,5 et 21,5 °C) et +6 (26 et 20 °C). Les DIF +3 et +6 ont donné des plants plus hauts que −6 et 0. Le poids frais du plant sous −6 était d'environ 74 à 77 % de celui des autres traitements (le résumé coréen écrit « à 74-77 % »). Les auteurs concluent qu'un DIF très marqué freine la croissance après plantation, surtout quand la nuit est plus chaude que le jour. Résumé seul : rien au-delà."
+        },
+        "sources": [
+          {
+            "label": "Kim et al. 2013, Early growth of sweet pepper by difference between day and night temperature after planting (Hort. Sci. Technol., résumé)",
+            "url": "https://doi.org/10.7235/hort.2013.13044",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chez-toi",
+      "icon": "pot",
+      "title": {
+        "fr": "Et pour ton piment ?"
+      },
+      "text": {
+        "fr": "Aucun essai lu ne donne un écart jour-nuit à viser pour un piment en pot. Pour une plantule qui file, vérifie d'abord la lumière."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Lis « Éviter les plantules qui filent » et « Pas assez de lumière »."
+          },
+          {
+            "fr": "Pose un thermomètre près des feuilles et note la nuit comme le jour."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne compte pas sur une nuit plus chaude pour raccourcir un plant : dans l'essai, il était plus pâle et plus léger."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les deux essais lus sur le poivron portent sur des plaquettes de laboratoire et sur un essai de plantation ; ils ne disent rien d'un piment fort en pot à la maison. Les auteurs de 1996 suggèrent, pour des plaquettes de poivron destinées à la plantation, une température de jour de 18 à 20 °C et une température de nuit de 22 à 26 °C : c'est un résultat de chambre de culture, que la page ne reprend pas comme geste. Science in Hydroponics (grade D, non testé sur le piment) décrit pour d'autres plantes une baisse de température d'environ 10 °C pendant les deux premières heures de lumière, commencée une demi-heure avant le lever du jour : la page ne la conseille pas. Le thermomètre et la conclusion « il devient plus pâle et plus léger » reprennent Si et Heins 1996 ; le conseil de noter la nuit est une prudence de la page. Li 2004 (revue de l'université du Zhejiang, serre, DIF de +4 et −4 °C) n'a pas pu être ouvert."
+        },
+        "sources": [
+          {
+            "label": "Si et Heins 1996, Influence of day and night temperatures on sweet pepper seedling development (J. Amer. Soc. Hort. Sci. 121:699-704)",
+            "url": "https://doi.org/10.21273/JASHS.121.4.699",
+            "grade": "A"
+          },
+          {
+            "label": "Kim et al. 2013, Early growth of sweet pepper by difference between day and night temperature after planting (Hort. Sci. Technol., résumé)",
+            "url": "https://doi.org/10.7235/hort.2013.13044",
+            "grade": "A"
+          },
+          {
+            "label": "Science in Hydroponics, Keeping plants short: using day/night temperature differences (DIF)",
+            "url": "https://scienceinhydroponics.com/2020/07/keeping-plants-short-using-day-night-temperature-differences-dif.html",
+            "grade": "D"
+          }
+        ]
+      }
+    }
+  ]
+}

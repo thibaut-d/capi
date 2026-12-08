@@ -1,0 +1,245 @@
+{
+  "id": "lumiere-laterale",
+  "domain": "06-lumiere",
+  "title": {
+    "fr": "Lumière latérale : éclairer les côtés du plant"
+  },
+  "level": 3,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que disent les essais sur la lumière latérale, et ce qui vaut pour une étagère."
+  },
+  "brief": {
+    "fr": "Page de chapitre Lumière, niveau 3. Lumière latérale = interéclairage (lampes dans ou sur le côté du feuillage). Essais lus en texte intégral, tous sur poivron de serre : Kim et Son 2022 (Corée, rouge et bleu 71 µmol, 12 h, rendement rouge +22 %, jaune +2 %, surtout quand le soleil est faible), Tiwari 2022 (Israël, tunnel passif d'hiver, tubes LED blanc froid entre les rangs, nouaison d'hiver +55 % ou +74 %, rendement de printemps surtout non significatif, côté ouest plus marqué), Stadler 2026 (Islande, lampes au sodium, effet surtout quand le soleil est faible, un peu plus de pourriture apicale et de brûlures). Aucun essai sur piment en pot ni sur étagère ; Iowa State (B) suggère réflecteurs ou lampes latérales quand seules les parties éloignées souffrent, sans mesure. Aucun réflecteur testé sur piment. Les doses d'une serre à 2 m de haut ne se transposent pas à 30 cm. Schéma de positionnement : image à faire (todo). Pas d'image libre : picto."
+  },
+  "body": [],
+  "related": [
+    "distance-entre-lampe-et-plante",
+    "cultiver-sur-une-etagere",
+    "quelle-puissance-de-led",
+    "lire-une-carte-ppfd",
+    "trop-de-lumiere",
+    "pas-assez-de-lumiere",
+    "dli",
+    "securite-electrique-et-eau",
+    "rouge-lointain-et-etirement"
+  ],
+  "tags": [
+    "lumière",
+    "interéclairage",
+    "lumière latérale",
+    "réflecteur",
+    "étagère",
+    "feuilles du bas"
+  ],
+  "screens": [
+    {
+      "id": "c-est-quoi",
+      "icon": "sun",
+      "title": {
+        "fr": "Éclairer aussi par le côté"
+      },
+      "text": {
+        "fr": "Une lampe au-dessus d'un plant éclaire surtout le haut. Une lampe sur le côté, ou dans le feuillage, atteint aussi les feuilles du bas."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "En serre, on dit interéclairage : des lampes au milieu des plants"
+          },
+          {
+            "fr": "Poivrons de 2 m, sans lampe au milieu : moins de 50 µmol sous 1,5 m, souvent moins de 20"
+          },
+          {
+            "fr": "Avec des tubes LED au milieu : 225 µmol en moyenne près des tubes"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Stadler 2026 (texte intégral lu) écrit que l'éclairage de serre vient traditionnellement du dessus, ce qui limite la lumière des feuilles du bas, alors que ces feuilles restent capables de photosynthèse. Tiwari et collègues 2022 (texte intégral lu) : poivrons Capsicum annuum 'Cannon' de 2 m de haut dans un tunnel de serre non chauffé de la vallée du Jourdain ; sans lampe, la lumière à l'intérieur du feuillage sous 1,5 m était en général sous 50 µmol par mètre carré et par seconde, le plus souvent sous 20 ; avec des tubes LED blanc froid de 32 W par mètre posés dos à dos entre les deux rangs d'une planche, une zone d'environ 1 m de haut (de 30 à 120 cm au-dessus du sol) atteignait en moyenne 225 µmol près des tubes. Les mesures sont celles de ce montage de serre, pas d'une étagère."
+        },
+        "sources": [
+          {
+            "label": "Stadler 2026, Enhanced sweet pepper yield through high-intensity artificial lighting and optimized plant density in high-latitude winter production (PeerJ 14:e21491)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13330742/",
+            "grade": "A"
+          },
+          {
+            "label": "Tiwari et al. 2022, Daytime or edge-of-daytime intra-canopy illumination improves the fruit set of bell pepper at passive conditions in the winter (Plants 11:424)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8838261/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quand-ca-aide",
+      "icon": "snowflake",
+      "title": {
+        "fr": "Surtout quand le soleil manque"
+      },
+      "text": {
+        "fr": "Dans les essais sur poivron, la lumière dans le feuillage a surtout aidé quand le soleil était faible. Avec plus de soleil, l'effet était petit."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Corée : lumière rouge et bleu dans le feuillage, poivrons rouges 22 % plus productifs"
+          },
+          {
+            "fr": "Israël, tunnel d'hiver : fruits noués 55 à 74 % plus nombreux en hiver"
+          },
+          {
+            "fr": "Islande : plus de fruits sous soleil faible, effet minime sous soleil plus fort"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Kim et Son 2022 (texte intégral lu) : serre vitrée en Corée, deux niveaux de lampes placés à 90 et 110 cm au-dessus des planches, 71 µmol de rouge et bleu pendant 12 h, début à 50 jours après la plantation quand les plants atteignaient environ 80 cm ; lumière naturelle moyenne de 336 µmol puis 105 µmol en plein hiver ; rendement du poivron rouge de 1,207 kg par mètre carré (lumière naturelle) à 1,477 (+22 %) et du poivron jaune de +2 % ; le rouge lointain en plus donne +33 % et +21 % (voir « Rouge lointain et étirement »). Les auteurs notent que la part de lumière apportée par les lampes passe de 13 % à 40 % quand le soleil baisse. Tiwari et collègues 2022 : sur une fenêtre de trois mois d'hiver, la nouaison a augmenté de 55 % (lampes de jour) et 74 % (lampes en bord de journée) et les fruits restants de 51 % et 67 %, par rapport aux sections sans lampe ; au printemps, l'écart de récolte n'était significatif que pour les plants côté ouest sous éclairage en bord de journée (+43 %). Stadler 2026 : poivron 'Ferrari' sous lampes au sodium, en cabine ; sous faible lumière naturelle, le rendement commercial augmente avec l'intensité et la densité, sous plus de lumière naturelle les effets sont minimes. Trois essais de serre sur poivron doux : pas de mesure sur piment."
+        },
+        "sources": [
+          {
+            "label": "Kim et Son 2022, Adding far-red to red, blue supplemental LED interlighting improved sweet pepper yield but attenuated carotenoid content (Front. Plant Sci. 13:938199)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9253827/",
+            "grade": "A"
+          },
+          {
+            "label": "Tiwari et al. 2022, Daytime or edge-of-daytime intra-canopy illumination improves the fruit set of bell pepper at passive conditions in the winter (Plants 11:424)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8838261/",
+            "grade": "A"
+          },
+          {
+            "label": "Stadler 2026, Enhanced sweet pepper yield through high-intensity artificial lighting and optimized plant density in high-latitude winter production (PeerJ 14:e21491)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13330742/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-limites",
+      "icon": "heat",
+      "title": {
+        "fr": "Ce qui peut mal tourner"
+      },
+      "text": {
+        "fr": "Les lampes dans le feuillage ont un coût. En Islande, elles ont un peu augmenté la pourriture du bout des fruits et les dégâts de lumière."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Les LED chauffent un peu : la chaleur entre dans le feuillage"
+          },
+          {
+            "fr": "Effet plus marqué d'un côté du plant que de l'autre, selon le soleil reçu"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Stadler 2026 : l'association éclairage du dessus et éclairage dans le feuillage était liée à un peu plus de fruits non commercialisables, par pourriture apicale (le bout du fruit noircit) et dégâts causés par la lumière ; les auteurs y voient un effet possible d'un excès de lumière ou de chaleur localisé. Tiwari et collègues 2022 écrivent que les LED chauffent moins que d'autres lampes mais ajoutent quand même de la chaleur dans le feuillage, ce qui peut être un inconvénient en journée chaude, et que l'effet sur la nouaison était plus fort côté ouest, plus ensoleillé l'après-midi. Les différences de récolte de printemps entre sections éclairées et témoin n'étaient pas toutes significatives : la lumière dans le feuillage n'est pas une recette garantie."
+        },
+        "sources": [
+          {
+            "label": "Stadler 2026, Enhanced sweet pepper yield through high-intensity artificial lighting and optimized plant density in high-latitude winter production (PeerJ 14:e21491)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13330742/",
+            "grade": "A"
+          },
+          {
+            "label": "Tiwari et al. 2022, Daytime or edge-of-daytime intra-canopy illumination improves the fruit set of bell pepper at passive conditions in the winter (Plants 11:424)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8838261/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sur-une-etagere",
+      "icon": "window",
+      "title": {
+        "fr": "Et sur une étagère ?"
+      },
+      "text": {
+        "fr": "Ces essais portent sur des poivrons de 2 m en serre. Aucun n'a testé une lampe sur le côté d'un piment en pot."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Iowa State : si seules les parties loin de la lampe souffrent, essayer réflecteurs ou lampes sur le côté"
+          },
+          {
+            "fr": "Un réflecteur renvoie la lumière : aucun essai lu sur piment"
+          },
+          {
+            "fr": "La bonne puissance et la bonne distance restent inconnues pour un piment en pot"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Iowa State (fiche d'extension, grade B) : quand les signes de manque de lumière (tiges qui s'étirent, feuilles qui tombent ou jaunissent, fleurs absentes) n'apparaissent que sur les parties les plus éloignées de la lampe, on peut utiliser des réflecteurs ou des lampes latérales. La fiche parle de plantes d'intérieur en général, sans mesure et sans parler du piment. Aucune source lue ne mesure un réflecteur ni une lampe latérale sur un piment en pot, ni ne dit à quelle distance ou avec quelle puissance. Pour les mesures de lumière à la hauteur des feuilles, voir « Lire une carte PPFD » et « Mesurer le PPFD avec son téléphone »."
+        },
+        "sources": [
+          {
+            "label": "Iowa State University Extension, How to determine how much supplemental light to provide for indoor plants",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/how-determine-how-much-supplemental-light-provide-indoor-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "shield",
+      "title": {
+        "fr": "Une lampe près des feuilles"
+      },
+      "text": {
+        "fr": "Une lampe sur le côté est près des feuilles, donc elle les chauffe. Un adulte l'installe et la branche, loin de l'eau."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Suis la distance de la notice : voir « Distance entre lampe et plante »."
+          },
+          {
+            "fr": "Regarde les feuilles proches de la lampe chaque jour."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Par prudence, ne regarde pas une LED de près : posée sur le côté, elle peut être à hauteur des yeux."
+          },
+          {
+            "fr": "Ne touche pas une lampe allumée et ne la pose pas contre les feuilles : elle chauffe."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Stadler 2026 observe des dégâts de lumière sur des fruits sous éclairage dans le feuillage ; Tiwari et collègues 2022 notent la chaleur ajoutée dans le feuillage. La distance de sécurité, le regard à éviter, le débranchement et l'installation par un adulte sont des prudences de la page, sans source. Voir « Sécurité électrique et eau » pour la prise, la minuterie et les rallonges."
+        },
+        "sources": [
+          {
+            "label": "Stadler 2026, Enhanced sweet pepper yield through high-intensity artificial lighting and optimized plant density in high-latitude winter production (PeerJ 14:e21491)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13330742/",
+            "grade": "A"
+          },
+          {
+            "label": "Tiwari et al. 2022, Daytime or edge-of-daytime intra-canopy illumination improves the fruit set of bell pepper at passive conditions in the winter (Plants 11:424)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8838261/",
+            "grade": "A"
+          }
+        ]
+      }
+    }
+  ]
+}
