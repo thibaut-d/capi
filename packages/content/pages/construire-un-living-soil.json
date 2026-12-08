@@ -1,0 +1,372 @@
+{
+  "id": "construire-un-living-soil",
+  "domain": "13-living-soil-et-no-till",
+  "title": {
+    "fr": "Construire un sol vivant"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que contiennent les recettes de sol vivant, ce qui est mesuré, et comment les préparer sans risque."
+  },
+  "brief": {
+    "fr": "Page du chapitre Sol vivant et pleine terre, niveau 2. Distingue ce qui est mesuré (compost mûr : BC Ministry ; biochar en pot de piment : Yu 2024, grade A ; sécurité : Maryland, UNH) de la pratique de cultivateurs (recettes en parts égales, grade D, qui se contredisent : compost au tiers, 5 à 15 % ou majoritaire). Aucune dose d’amendement : les recettes de poudres viennent de vendeurs et de forums, sans mesure sur piment. Sécurité : gants, lavage des mains, pas de fumier frais, poussières. Renvoie à « Démarrer un sol vivant » pour le repos du mélange et à « Quel volume de pot ? »."
+  },
+  "body": [],
+  "related": [
+    "demarrer-un-living-soil",
+    "arroser-un-living-soil",
+    "faire-son-melange",
+    "compost",
+    "vermicompost",
+    "perlite-pouzzolane-ou-pierre-ponce",
+    "biochar",
+    "quel-volume-de-pot",
+    "sol-vivant-en-petit-pot-possible",
+    "utiliser-des-gants",
+    "produits-de-culture-et-securite",
+    "passer-du-terreau-au-sol-vivant"
+  ],
+  "tags": [
+    "sol vivant",
+    "living soil",
+    "recette",
+    "compost",
+    "aération",
+    "biochar"
+  ],
+  "screens": [
+    {
+      "id": "s-recette",
+      "icon": "book",
+      "title": {
+        "fr": "Une recette, pas une règle"
+      },
+      "text": {
+        "fr": "Les recettes de sol vivant viennent de cultivateurs et de vendeurs. Aucun essai lu ne les a testées sur un piment en pot."
+      },
+      "details": {
+        "text": {
+          "fr": "Les recettes lues (Coot, BuildASoil, KIS, Ecothrive) viennent de vendeurs, de blogs ou de forums de cultivateurs, dont un forum de cannabis (Percy’s Grow Room) : grade D, jamais seules pour un geste. Aucune des recettes n’est reprise ici comme dose."
+        },
+        "sources": [
+          {
+            "label": "Growing Organic, How to Make Coots Soil Mix (guide de cultivateurs)",
+            "url": "https://growingorganic.com/soil-guide/coots-soil-mix/",
+            "grade": "D"
+          },
+          {
+            "label": "BuildASoil, Make Your Own Soil From Scratch with 3 Proven Recipes (vendeur)",
+            "url": "https://buildasoil.com/blogs/news/17627464-build-a-soil-from-scratch-in-2-simple-steps",
+            "grade": "D"
+          },
+          {
+            "label": "Mixing Your Own Soil Using the KIS Nutrient Pack (texte d’un cultivateur, sur le site du vendeur KiS Organics)",
+            "url": "https://www.kisorganics.com/blogs/news/98112897-mixing-your-own-soil-using-the-kis-nutrient-pack",
+            "grade": "D"
+          },
+          {
+            "label": "Ecothrive, How to Make Living Soil at Home (vendeur)",
+            "url": "https://ecothrive.co.uk/blogs/news/how-to-make-living-soil-at-home",
+            "grade": "D"
+          },
+          {
+            "label": "Percy’s Grow Room, KIS Organics Living Soil Base Recipe (forum de cultivateurs)",
+            "url": "https://percysgrowroom.com/forum/living-soil/kis-organics-living-soil-base-recipe/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-parts",
+      "icon": "cube",
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Coot : un tiers de compost"
+          },
+          {
+            "fr": "BuildASoil : souvent 5 à 15 % de compost du pays"
+          },
+          {
+            "fr": "ChilliChump (piment) : surtout du compost"
+          },
+          {
+            "fr": "Grow Hot Peppers (piment) : 4 de coco ou tourbe, 2 de compost"
+          }
+        ]
+      },
+      "title": {
+        "fr": "Trois parts égales ? Pas toujours"
+      },
+      "text": {
+        "fr": "Beaucoup de recettes mélangent trois matières : du compost, une matière qui garde l’eau et une matière qui aère. Les parts de compost varient beaucoup."
+      },
+      "details": {
+        "text": {
+          "fr": "Coot (Growing Organic, D) : un tiers de compost, un tiers de tourbe, un tiers de matière d’aération. BuildASoil (D) donne la même recette mais prévient que la plupart des composts locaux conviennent mieux à 5-15 % qu’à un tiers, et propose aussi 5 parts de tourbe pour 2 d’aération et 1 de compost. Deux blogs de piment (D) vont à l’opposé : ChilliChump met surtout du compost (10 parts pour 1 de perlite, 1 de vermiculite, 1 de lombricompost) et déconseille la coco, Grow Hot Peppers met 4 parts de coco ou de tourbe pour 2 de compost. Pour un mélange de plants de serre, voir « Faire son mélange » : un cinquième à un tiers de compost."
+        },
+        "sources": [
+          {
+            "label": "Growing Organic, How to Make Coots Soil Mix (guide de cultivateurs)",
+            "url": "https://growingorganic.com/soil-guide/coots-soil-mix/",
+            "grade": "D"
+          },
+          {
+            "label": "BuildASoil, Make Your Own Soil From Scratch with 3 Proven Recipes (vendeur)",
+            "url": "https://buildasoil.com/blogs/news/17627464-build-a-soil-from-scratch-in-2-simple-steps",
+            "grade": "D"
+          },
+          {
+            "label": "ChilliChump, The Best Potting Soil Mix For Chilli Pepper Plants (blog de cultivateurs de piment)",
+            "url": "https://chillichump.com/proven-potting-soil-mix-for-chilli-pepper-plants/",
+            "grade": "D"
+          },
+          {
+            "label": "Grow Hot Peppers, Best Soil Mix For Peppers In Pots (blog)",
+            "url": "https://growhotpeppers.com/organic-potting-soil/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-compost",
+      "icon": "check",
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Sent la terre, reste froid quand on le remue"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Sent l’ammoniac, l’aigre ou le pourri"
+          },
+          {
+            "fr": "Chauffe quand on le remue"
+          }
+        ]
+      },
+      "title": {
+        "fr": "Un compost mûr, et rien d’autre"
+      },
+      "text": {
+        "fr": "Le compost fait presque tout le travail. Un compost pas fini peut brûler les racines et prendre l’azote aux plants."
+      },
+      "details": {
+        "text": {
+          "fr": "BC Ministry of Agriculture (B) : un compost immature peut contenir de l’ammoniac, des sels et des acides, retenir l’azote et brûler les racines, surtout celles des jeunes plants. Tests de la fiche : un compost mûr reste à la température de l’air, sent la terre (pas l’ammoniac, l’aigre ou le pourri) et, laissé 2 à 3 jours dans un sac fermé, ne sent pas mauvais. Growing Organic (D) insiste aussi : un compost de mauvaise qualité peut gâcher toute la recette."
+        },
+        "sources": [
+          {
+            "label": "BC Ministry of Agriculture and Food, Assessing Compost (fiche, 2025)",
+            "url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/agriculture-and-seafood/agricultural-land-and-environment/waste-management/compost-management/assessing_compost_-_factsheet.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Growing Organic, How to Make Coots Soil Mix (guide de cultivateurs)",
+            "url": "https://growingorganic.com/soil-guide/coots-soil-mix/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-securite",
+      "icon": "glove",
+      "title": {
+        "fr": "Gants et mains lavées"
+      },
+      "text": {
+        "fr": "Un adulte mélange le compost et les poudres. Gants, mains lavées après, et pas de fumier frais : il peut porter des germes dangereux."
+      },
+      "details": {
+        "text": {
+          "fr": "Maryland Extension (FS-1077, B) : porter des gants pour manipuler les matériaux, laver les mains avant de manger, et mouiller le terreau avant de l’appliquer pour limiter la poussière ou porter un masque. Ne pas mettre de fumier, de déjections d’animaux ni de restes de cuisine au compost du potager. UNH (B) : des experts recommandent des gants pour le compost et un bon lavage des mains nues après. Ecothrive (D) conseille un masque anti-poussière pour peser des poudres. Aucun produit n’est pour l’enfant : seul un adulte dose et mélange."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Food safety in your school gardens, classrooms and greenhouses (FS-1077)",
+            "url": "https://extension.umd.edu/resource/food-safety-your-school-gardens-classrooms-and-greenhouses-fs-1077",
+            "grade": "B"
+          },
+          {
+            "label": "UNH Extension, Purchasing compost tip sheet",
+            "url": "https://extension.unh.edu/resource/purchasing-compost-tip-sheet",
+            "grade": "B"
+          },
+          {
+            "label": "Ecothrive, How to Make Living Soil at Home (vendeur)",
+            "url": "https://ecothrive.co.uk/blogs/news/how-to-make-living-soil-at-home",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-air",
+      "icon": "cube",
+      "title": {
+        "fr": "De l’air dans toute la terre"
+      },
+      "text": {
+        "fr": "Mélange la roche légère, comme la perlite ou la pouzzolane, dans toute la terre. Une couche de cailloux au fond ne sert pas à drainer."
+      },
+      "details": {
+        "text": {
+          "fr": "Les recettes mêlent de la roche volcanique (perlite, pouzzolane, pierre ponce) à l’ensemble du mélange. Pavlis (C) : toute terre en pot garde une zone saturée d’eau au fond, et une couche de cailloux la monte plus haut tout en prenant la place de la terre. Il juge pourtant le mythe « les cailloux pourrissent les racines » exagéré. La perlite fait une poussière qui irrite : mouille-la avant de la verser, voir « Perlite, pouzzolane ou pierre ponce »."
+        },
+        "sources": [
+          {
+            "label": "Robert Pavlis, Garden Myths, What Is a Perched Water Table?",
+            "url": "https://www.gardenmyths.com/perched-water-table/",
+            "grade": "C"
+          },
+          {
+            "label": "Growing Organic, How to Make Coots Soil Mix (guide de cultivateurs)",
+            "url": "https://growingorganic.com/soil-guide/coots-soil-mix/",
+            "grade": "D"
+          },
+          {
+            "label": "Mixing Your Own Soil Using the KIS Nutrient Pack (texte d’un cultivateur, sur le site du vendeur KiS Organics)",
+            "url": "https://www.kisorganics.com/blogs/news/98112897-mixing-your-own-soil-using-the-kis-nutrient-pack",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-poudres",
+      "icon": "flask",
+      "title": {
+        "fr": "Poudres et engrais : aucune dose"
+      },
+      "text": {
+        "fr": "Les recettes ajoutent des poudres minérales et des engrais organiques. Aucune étude lue ne les a mesurés sur un piment en pot."
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune dose n’est donnée : les quantités des recettes lues viennent de vendeurs et de forums de cultivateurs, sans mesure sur piment. BuildASoil (D) conseille d’en mettre peu au départ et d’en rajouter plus tard en surface, car « plus » n’est pas toujours mieux. UNH (B) explique la logique : les plantes ne peuvent pas prendre les grosses molécules des engrais organiques, que les bactéries et champignons doivent d’abord décomposer, ce qui est lent dans un mélange sans terre. Un adulte suit l’étiquette du produit acheté, ou demande conseil à un service de conseil agricole."
+        },
+        "sources": [
+          {
+            "label": "BuildASoil, Make Your Own Soil From Scratch with 3 Proven Recipes (vendeur)",
+            "url": "https://buildasoil.com/blogs/news/17627464-build-a-soil-from-scratch-in-2-simple-steps",
+            "grade": "D"
+          },
+          {
+            "label": "UNH Extension, Using fertilizers and potting soil to grow plants",
+            "url": "https://extension.unh.edu/resource/using-fertilizers-potting-soil-grow-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Ecothrive, How to Make Living Soil at Home (vendeur)",
+            "url": "https://ecothrive.co.uk/blogs/news/how-to-make-living-soil-at-home",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-biochar",
+      "icon": "science",
+      "title": {
+        "fr": "Du biochar ? Un essai"
+      },
+      "text": {
+        "fr": "Un essai en serre a mélangé du biochar, un charbon de bois, à de la tourbe. De 30 à 50 % du mélange, les plants ont poussé un peu plus."
+      },
+      "details": {
+        "text": {
+          "fr": "Yu et coll. (Scientific Reports 2024, A) : piments en pots de serre dans un substrat de tourbe et de perlite, avec 10 à 70 % de biochar de bois dur. À 30 % et 50 %, l’indice de croissance (hauteur et largeur) dépasse celui du témoin à partir de la cinquième semaine, et à 70 % le poids sec des tiges baisse. Avec le microbe Phytophthora capsici, 50 et 70 % ont réduit la part de plants malades (25,0 % de moins au septième jour après transplantation, d’après l’article). Un seul essai, en serre, avec du biochar de bois dur dans un substrat de tourbe : on ne sait pas si cela vaut pour un sol vivant. Voir la page « Biochar »."
+        },
+        "sources": [
+          {
+            "label": "Yu et coll. 2024, Biochar reduces containerized pepper blight caused by Phytophthora capsici, Scientific Reports 14:30664",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11681239/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-volume",
+      "icon": "container",
+      "title": {
+        "fr": "Choisis d’abord le pot"
+      },
+      "text": {
+        "fr": "Un sol vivant demande de la place. Personne n’a mesuré un volume minimum pour un piment."
+      },
+      "details": {
+        "text": {
+          "fr": "Ecothrive (D) écrit que les grands pots gardent mieux l’humidité et que les petits sèchent vite, sans mesure. Pour les piments, voir « Quel volume de pot ? » et « Sol vivant en petit pot : possible ? », qui donnent les seuls chiffres lus : un essai sans terre où 2,4 litres ont donné environ 23 % de poids de fruits en moins que 9,6 litres. Aucun pot n’est ici garanti."
+        },
+        "sources": [
+          {
+            "label": "Ecothrive, Watering in Living Soil: Getting It Right (vendeur, 2026)",
+            "url": "https://ecothrive.co.uk/blogs/living-soil-academy/watering-in-living-soil-getting-it-right",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-etapes",
+      "icon": "timer",
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Choisis le pot et sa place"
+          },
+          {
+            "fr": "Choisis un compost mûr"
+          },
+          {
+            "fr": "Un adulte mélange compost, matière qui garde l’eau et roche légère"
+          },
+          {
+            "fr": "Mouille le mélange en le remuant"
+          },
+          {
+            "fr": "Laisse-le reposer avant de planter"
+          }
+        ]
+      },
+      "title": {
+        "fr": "Dans l’ordre"
+      },
+      "text": {
+        "fr": "On prépare le sol avant de planter. Le repos du mélange est expliqué dans la page « Démarrer un sol vivant »."
+      },
+      "details": {
+        "text": {
+          "fr": "Ordre résumé d’après les recettes lues (grade D) et les fiches de compost (B). Le repos du mélange, sa chaleur et sa durée sont discutés dans « Démarrer un sol vivant » : les cultivateurs ne sont pas d’accord entre eux. Pour passer d’un terreau déjà en pot à un sol vivant, voir « Passer du terreau au sol vivant »."
+        },
+        "sources": [
+          {
+            "label": "BC Ministry of Agriculture and Food, Assessing Compost (fiche, 2025)",
+            "url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/agriculture-and-seafood/agricultural-land-and-environment/waste-management/compost-management/assessing_compost_-_factsheet.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Growing Organic, How to Make Coots Soil Mix (guide de cultivateurs)",
+            "url": "https://growingorganic.com/soil-guide/coots-soil-mix/",
+            "grade": "D"
+          },
+          {
+            "label": "Ecothrive, How to Make Living Soil at Home (vendeur)",
+            "url": "https://ecothrive.co.uk/blogs/news/how-to-make-living-soil-at-home",
+            "grade": "D"
+          }
+        ]
+      }
+    }
+  ]
+}

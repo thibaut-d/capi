@@ -1,0 +1,324 @@
+{
+  "id": "demarrer-un-living-soil",
+  "domain": "13-living-soil-et-no-till",
+  "title": {
+    "fr": "Démarrer un sol vivant"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras pourquoi un mélange neuf repose, combien de temps, et comment voir qu’il est prêt."
+  },
+  "brief": {
+    "fr": "Page du chapitre Sol vivant et pleine terre, niveau 2. Pourquoi attendre : compost immature (BC Ministry, B) et compost chaud qui donne une mauvaise croissance (Dowding, E). Durées et températures : cultivateurs en désaccord (7 à 14 jours en tas, 10 à 15 jours Ecothrive, une semaine sans cuisson BuildASoil, 1 à 4 semaines Couple of Plants ; 50 °C ou 71 °C maximum), tous grade D. Tests de maturité du BC Ministry (température, odeur, sac, germination). Aucune durée mesurée sur piment. Jeunes plants : prudence. Sécurité : gants, mains lavées."
+  },
+  "body": [],
+  "related": [
+    "construire-un-living-soil",
+    "arroser-un-living-soil",
+    "compost",
+    "faire-son-melange",
+    "passer-du-terreau-au-sol-vivant",
+    "terreau-qui-reste-mouille",
+    "racines-asphyxiees",
+    "utiliser-des-gants",
+    "pourquoi-pailler",
+    "les-erreurs-du-debutant-en-sol-vivant"
+  ],
+  "tags": [
+    "sol vivant",
+    "living soil",
+    "démarrage",
+    "cuisson",
+    "compost",
+    "repos du mélange"
+  ],
+  "screens": [
+    {
+      "id": "s-pourquoi",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Pourquoi attendre ?"
+      },
+      "text": {
+        "fr": "Un mélange neuf peut chauffer et brûler les racines. Mieux vaut le laisser se calmer avant de planter."
+      },
+      "details": {
+        "text": {
+          "fr": "BC Ministry of Agriculture (B) : un compost qui n’a pas fini de se décomposer continue de le faire dans le sol. Cela peut brûler les racines (ammoniac, sels), retenir l’azote et manquer d’oxygène, surtout pour les jeunes plants. Charles Dowding (E, ses propres essais au jardin) rapporte que des composts livrés encore chauds, vers 50 à 60 °C, ont donné une mauvaise croissance. Ce sont des constats de jardin et de ferme, pas de pot de piment."
+        },
+        "sources": [
+          {
+            "label": "BC Ministry of Agriculture and Food, Assessing Compost (fiche, 2025)",
+            "url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/agriculture-and-seafood/agricultural-land-and-environment/waste-management/compost-management/assessing_compost_-_factsheet.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Charles Dowding, No Dig FAQs",
+            "url": "https://charlesdowding.co.uk/blogs/no-dig-resources/faqs",
+            "grade": "E"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-mouiller",
+      "icon": "droplet",
+      "title": {
+        "fr": "Mouille comme une éponge essorée"
+      },
+      "text": {
+        "fr": "Mouille le mélange en le remuant, sans le détremper. Une poignée serrée ne doit laisser couler qu’une goutte ou deux."
+      },
+      "details": {
+        "text": {
+          "fr": "KIS Organics (texte d’un cultivateur, D) et Percy’s Grow Room (forum, D) : serrer une poignée, une ou deux gouttes signalent le bon niveau d’humidité. BC Ministry (B) conseille de garder un compost qu’on laisse mûrir humide « comme une éponge essorée ». BuildASoil (D) recommande de mouiller au fur et à mesure du mélange, car la tourbe sèche repousse l’eau. Le cultivateur de KIS écrit qu’un mélange laissé dans un récipient fermé manque d’air et sent très mauvais."
+        },
+        "sources": [
+          {
+            "label": "BC Ministry of Agriculture and Food, Assessing Compost (fiche, 2025)",
+            "url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/agriculture-and-seafood/agricultural-land-and-environment/waste-management/compost-management/assessing_compost_-_factsheet.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Mixing Your Own Soil Using the KIS Nutrient Pack (texte d’un cultivateur, sur le site du vendeur KiS Organics)",
+            "url": "https://www.kisorganics.com/blogs/news/98112897-mixing-your-own-soil-using-the-kis-nutrient-pack",
+            "grade": "D"
+          },
+          {
+            "label": "Percy’s Grow Room, KIS Organics Living Soil Base Recipe (forum de cultivateurs)",
+            "url": "https://percysgrowroom.com/forum/living-soil/kis-organics-living-soil-base-recipe/",
+            "grade": "D"
+          },
+          {
+            "label": "BuildASoil, Make Your Own Soil From Scratch with 3 Proven Recipes (vendeur)",
+            "url": "https://buildasoil.com/blogs/news/17627464-build-a-soil-from-scratch-in-2-simple-steps",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-chaleur",
+      "icon": "thermometer",
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Ecothrive : éviter plus de 50 °C"
+          },
+          {
+            "fr": "KIS Organics : jamais plus de 71 °C"
+          },
+          {
+            "fr": "Aucune mesure sur un piment en pot"
+          }
+        ]
+      },
+      "title": {
+        "fr": "Il peut chauffer"
+      },
+      "text": {
+        "fr": "Un mélange frais peut chauffer comme un petit tas de compost. Des cultivateurs disent de ne pas dépasser 50 °C, d’autres 71 °C."
+      },
+      "details": {
+        "text": {
+          "fr": "Ecothrive (D) : éviter plus de 50 °C, et le mélange atteint plutôt 20 à 30 °C pour 100 litres. KIS Organics et Percy’s Grow Room (D) : ne pas dépasser 71 °C (160 °F), car cela tue une part de la vie qu’on veut installer. BuildASoil (D) écrit que des tas d’au moins un yard cube (environ 0,8 m³) peuvent monter à 71 °C, mais que ses recettes sans sang ni guano ne brûlent pas les plantes. Le cultivateur de KIS remue le tas quand le centre est désagréablement chaud. Aucune mesure sur un pot de piment."
+        },
+        "sources": [
+          {
+            "label": "Ecothrive, How to Make Living Soil at Home (vendeur)",
+            "url": "https://ecothrive.co.uk/blogs/news/how-to-make-living-soil-at-home",
+            "grade": "D"
+          },
+          {
+            "label": "Mixing Your Own Soil Using the KIS Nutrient Pack (texte d’un cultivateur, sur le site du vendeur KiS Organics)",
+            "url": "https://www.kisorganics.com/blogs/news/98112897-mixing-your-own-soil-using-the-kis-nutrient-pack",
+            "grade": "D"
+          },
+          {
+            "label": "Percy’s Grow Room, KIS Organics Living Soil Base Recipe (forum de cultivateurs)",
+            "url": "https://percysgrowroom.com/forum/living-soil/kis-organics-living-soil-base-recipe/",
+            "grade": "D"
+          },
+          {
+            "label": "BuildASoil, Make Your Own Soil From Scratch with 3 Proven Recipes (vendeur)",
+            "url": "https://buildasoil.com/blogs/news/17627464-build-a-soil-from-scratch-in-2-simple-steps",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-duree",
+      "icon": "timer",
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "7 à 14 jours : KIS Organics, Percy’s Grow Room"
+          },
+          {
+            "fr": "Environ 2 semaines : Ecothrive"
+          },
+          {
+            "fr": "Une semaine, sans cuisson : BuildASoil"
+          },
+          {
+            "fr": "1 à 4 semaines : Couple of Plants"
+          }
+        ]
+      },
+      "title": {
+        "fr": "Combien de temps ?"
+      },
+      "text": {
+        "fr": "Les cultivateurs ne sont pas d’accord. Les durées vont d’une semaine à quatre semaines, sans mesure derrière."
+      },
+      "details": {
+        "text": {
+          "fr": "KIS Organics et Percy’s Grow Room (D) : remuer tous les deux jours pendant 7 à 14 jours (10 à 14 dans le texte du cultivateur de KIS). Ecothrive (D) : 3 à 4 jours, remuer, encore 3 à 4 jours, puis une semaine de refroidissement. BuildASoil (D) : pas de cuisson avec ses ingrédients, une semaine de repos. Couple of Plants (D) : au moins une semaine, idéalement deux à quatre, pour un sol qu’on recharge, et ses passages donnent d’autres durées. Aucune durée n’a été mesurée sur piment. La durée dépend sûrement du compost et de la matière : le test, plus bas, vaut mieux que le calendrier."
+        },
+        "sources": [
+          {
+            "label": "Mixing Your Own Soil Using the KIS Nutrient Pack (texte d’un cultivateur, sur le site du vendeur KiS Organics)",
+            "url": "https://www.kisorganics.com/blogs/news/98112897-mixing-your-own-soil-using-the-kis-nutrient-pack",
+            "grade": "D"
+          },
+          {
+            "label": "Percy’s Grow Room, KIS Organics Living Soil Base Recipe (forum de cultivateurs)",
+            "url": "https://percysgrowroom.com/forum/living-soil/kis-organics-living-soil-base-recipe/",
+            "grade": "D"
+          },
+          {
+            "label": "Ecothrive, How to Make Living Soil at Home (vendeur)",
+            "url": "https://ecothrive.co.uk/blogs/news/how-to-make-living-soil-at-home",
+            "grade": "D"
+          },
+          {
+            "label": "BuildASoil, Make Your Own Soil From Scratch with 3 Proven Recipes (vendeur)",
+            "url": "https://buildasoil.com/blogs/news/17627464-build-a-soil-from-scratch-in-2-simple-steps",
+            "grade": "D"
+          },
+          {
+            "label": "Couple of Plants, Living Soil richtig anwenden (fabricant)",
+            "url": "https://www.couple-of-plants.de/post/living-soil-anleitung",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-pret",
+      "icon": "check",
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Température de l’air"
+          },
+          {
+            "fr": "Odeur de terre"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Chaud quand on le remue"
+          },
+          {
+            "fr": "Odeur d’ammoniac, d’aigre ou de pourri"
+          }
+        ]
+      },
+      "title": {
+        "fr": "Est-il prêt ?"
+      },
+      "text": {
+        "fr": "Un mélange prêt reste à la température de l’air et sent la terre. S’il chauffe ou sent mauvais, laisse-le mûrir."
+      },
+      "details": {
+        "text": {
+          "fr": "BC Ministry (B) : mûr = à la température de l’air (pas plus de 5 °C au-dessus quand on le remue), odeur neutre de terre, sans odeur forte après 2 à 3 jours dans un sac fermé. La fiche donne aussi un test de germination : 100 graines à germination rapide, comme le radis, dans le compost et dans un terreau stérile, comparées après 5 à 10 jours. KIS Organics (D) : prêt quand le sol reste 48 heures sans chauffer. Pour un mélange à semer en pot, voir le test de graines dans « Faire son mélange »."
+        },
+        "sources": [
+          {
+            "label": "BC Ministry of Agriculture and Food, Assessing Compost (fiche, 2025)",
+            "url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/agriculture-and-seafood/agricultural-land-and-environment/waste-management/compost-management/assessing_compost_-_factsheet.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Mixing Your Own Soil Using the KIS Nutrient Pack (texte d’un cultivateur, sur le site du vendeur KiS Organics)",
+            "url": "https://www.kisorganics.com/blogs/news/98112897-mixing-your-own-soil-using-the-kis-nutrient-pack",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-jeunes",
+      "icon": "plant",
+      "title": {
+        "fr": "Les jeunes plants : prudence"
+      },
+      "text": {
+        "fr": "Les jeunes plants supportent mal un compost pas fini. Par prudence, ne sème pas dans ce mélange, rempote un plant déjà formé."
+      },
+      "details": {
+        "text": {
+          "fr": "BC Ministry (B) : plantules et jeunes plants sont les plus sensibles au compost immature, et la fiche conseille de ne pas l’utiliser dans les mélanges à semis ni près de jeunes plants. « Rempote un plant déjà formé » est une prudence de la page, pas une règle de la fiche. Pour semer, voir les pages sur le terreau de semis."
+        },
+        "sources": [
+          {
+            "label": "BC Ministry of Agriculture and Food, Assessing Compost (fiche, 2025)",
+            "url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/agriculture-and-seafood/agricultural-land-and-environment/waste-management/compost-management/assessing_compost_-_factsheet.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-pailler",
+      "icon": "shield",
+      "title": {
+        "fr": "Couvre la terre"
+      },
+      "text": {
+        "fr": "Après la plantation, couvre la terre d’un paillis de paille ou de feuilles. Laisse un espace libre autour de la tige."
+      },
+      "details": {
+        "text": {
+          "fr": "Voir la page « Pourquoi pailler ? », qui donne les sources du paillis et l’espace libre autour de la tige. Sur un sol vivant en pot de piment, aucune étude lue ne compare avec ou sans paillis."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "s-surveiller",
+      "icon": "eye",
+      "title": {
+        "fr": "Surveille les premiers jours"
+      },
+      "text": {
+        "fr": "Sens la terre et touche-la. Une odeur de pourri veut dire trop d’eau, ou un sol pas prêt."
+      },
+      "details": {
+        "text": {
+          "fr": "Couple of Plants (D) : l’odeur est le signe le plus honnête, « terreuse et fraîche » est bon, « pourrie » signale trop d’eau ou un sol pas prêt. Un sol frais qui sent « la ferme » est normal pour ce fabricant, mais jamais pourri. BC Ministry (B) range l’odeur pourrie parmi les signes d’un compost non mûr. Si le pot reste détrempé, voir « Terreau qui reste mouillé » et « Racines asphyxiées »."
+        },
+        "sources": [
+          {
+            "label": "Couple of Plants, Living Soil richtig anwenden (fabricant)",
+            "url": "https://www.couple-of-plants.de/post/living-soil-anleitung",
+            "grade": "D"
+          },
+          {
+            "label": "BC Ministry of Agriculture and Food, Assessing Compost (fiche, 2025)",
+            "url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/agriculture-and-seafood/agricultural-land-and-environment/waste-management/compost-management/assessing_compost_-_factsheet.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

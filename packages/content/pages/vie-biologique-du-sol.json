@@ -1,0 +1,249 @@
+{
+  "id": "vie-biologique-du-sol",
+  "domain": "13-living-soil-et-no-till",
+  "title": {
+    "fr": "La vie biologique du sol"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras qui vit dans la terre, ce que chacun y fait, et ce qu’on ignore en pot."
+  },
+  "brief": {
+    "fr": "Page du chapitre Sol vivant et pleine terre, niveau 2. Complète « Qui vit dans le sol ? » (quatre familles de microbes) sans le répéter : réseau alimentaire, rôle des broyeurs (cloportes, collemboles), des vers, place des organismes (racines, surface), puis ce qui est discuté (rapport champignons/bactéries du Soil Food Web School) et ce qu’on ne sait pas pour un pot. Source principale : Soil Biology Primer de l’USDA NRCS (grade B, fiche officielle, auteurs dont Ingham et Moldenke). Aucune étude lue ne compte la vie d’un pot de piment. Pas de produit, pas de dose."
+  },
+  "body": [],
+  "related": [
+    "qui-vit-dans-le-sol",
+    "les-bacteries-du-sol",
+    "les-champignons-du-sol",
+    "les-mycorhizes",
+    "trichoderma-et-bacteries-utiles",
+    "compost",
+    "vermicompost",
+    "rapport-carbone-azote",
+    "qu-est-ce-que-le-living-soil",
+    "sol-vivant-en-petit-pot-possible"
+  ],
+  "tags": [
+    "sol vivant",
+    "living soil",
+    "réseau alimentaire du sol",
+    "vers de terre",
+    "collemboles",
+    "cloportes"
+  ],
+  "screens": [
+    {
+      "id": "s-reseau",
+      "icon": "leaf",
+      "title": {
+        "fr": "Un réseau où chacun mange l’autre"
+      },
+      "text": {
+        "fr": "Dans la terre, les êtres vivants se mangent les uns les autres. On parle de réseau alimentaire du sol."
+      },
+      "details": {
+        "text": {
+          "fr": "Le Soil Biology Primer de l’USDA (Natural Resources Conservation Service) décrit un réseau d’organismes qui va des bactéries, champignons et protozoaires, aux nématodes et micro-arthropodes, puis aux vers de terre, insectes et plantes. Il part des plantes, qui captent l’énergie du soleil, et chaque organisme se nourrit de plantes, de matière morte ou d’un autre organisme. Les auteurs écrivent que les chercheurs n’ont pas encore défini quelle complexité du réseau est la meilleure dans les milieux cultivés. Fiche de sol agricole et de jardin : pas une mesure sur un pot de piment."
+        },
+        "sources": [
+          {
+            "label": "USDA NRCS, Soil Biology Primer (chapitres 1 à 8, Ingham, Moldenke et coll.)",
+            "url": "https://www.envirothonpa.org/wp-content/uploads/2014/04/7-Soil-Biology-Primer.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-decomposeurs",
+      "icon": "recycle",
+      "title": {
+        "fr": "Bactéries et champignons ouvrent la table"
+      },
+      "text": {
+        "fr": "Bactéries et champignons mangent les restes de plantes. Les bactéries préfèrent les restes frais, les champignons les fibres dures comme le bois."
+      },
+      "details": {
+        "text": {
+          "fr": "NRCS : les bactéries utilisent plutôt des composés simples, comme les sucres rejetés par les racines et les restes frais. Les champignons utilisent plutôt des composés complexes : résidus fibreux, bois, humus. Les filaments des champignons peuvent aussi « tuyauter » l’azote du sol vers des déchets riches en carbone posés en surface, ce que les bactéries ne font pas. Détails sur chaque famille : pages « Les bactéries du sol » et « Les champignons du sol »."
+        },
+        "sources": [
+          {
+            "label": "USDA NRCS, Soil Biology Primer (chapitres 1 à 8, Ingham, Moldenke et coll.)",
+            "url": "https://www.envirothonpa.org/wp-content/uploads/2014/04/7-Soil-Biology-Primer.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-brouteurs",
+      "icon": "drop",
+      "title": {
+        "fr": "Les brouteurs rendent l’azote"
+      },
+      "text": {
+        "fr": "Des animaux minuscules, les protozoaires et les nématodes, mangent bactéries et champignons. Ils rejettent de l’azote que la plante peut prendre."
+      },
+      "details": {
+        "text": {
+          "fr": "NRCS : les protozoaires et les nématodes ont moins d’azote dans leurs cellules que les bactéries qu’ils mangent. Ils rejettent l’excès sous forme d’ammonium, surtout près des racines, où une partie est prise par la plante. Un petit broutage stimule la croissance des proies, un broutage trop fort la réduit : les auteurs le comparent à la taille d’un arbre. La plupart des nématodes du sol ne parasitent pas les plantes."
+        },
+        "sources": [
+          {
+            "label": "USDA NRCS, Soil Biology Primer (chapitres 1 à 8, Ingham, Moldenke et coll.)",
+            "url": "https://www.envirothonpa.org/wp-content/uploads/2014/04/7-Soil-Biology-Primer.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-broyeurs",
+      "icon": "scissors",
+      "title": {
+        "fr": "Cloportes, mille-pattes et collemboles"
+      },
+      "text": {
+        "fr": "Cloportes et mille-pattes coupent les feuilles mortes en morceaux. Les collemboles, eux, broutent surtout les champignons."
+      },
+      "details": {
+        "text": {
+          "fr": "NRCS : les arthropodes se rangent en broyeurs, prédateurs, herbivores et mangeurs de champignons. Les broyeurs les plus nombreux sont les mille-pattes et les cloportes. Dans les sols cultivés, ils peuvent s’attaquer aux racines vivantes s’il manque de la matière morte. UC IPM : les cloportes sont des décomposeurs importants mais mangent parfois semis, jeunes racines et fruits posés sur la terre humide, et la solution est de réduire l’humidité de surface et les restes de plantes. Les collemboles vivent dans une terre enrichie de compost et sont surtout inoffensifs : ils piquent des petits trous sur des semis, jamais de façon sérieuse sur des plants adultes."
+        },
+        "sources": [
+          {
+            "label": "USDA NRCS, Soil Biology Primer (chapitres 1 à 8, Ingham, Moldenke et coll.)",
+            "url": "https://www.envirothonpa.org/wp-content/uploads/2014/04/7-Soil-Biology-Primer.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pillbugs and Sowbugs",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/pillbugs-and-sowbugs/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Springtails",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/springtails/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-vers",
+      "icon": "plant",
+      "title": {
+        "fr": "Les vers de terre"
+      },
+      "text": {
+        "fr": "Les vers mélangent la terre et creusent des passages pour l’air et l’eau. Leurs crottes, les turricules, forment de petits agrégats solides."
+      },
+      "details": {
+        "text": {
+          "fr": "NRCS : les vers stimulent l’activité des microbes, mélangent et agrègent la terre, augmentent l’infiltration de l’eau et peuvent améliorer sa capacité de rétention. Le texte précise qu’ils ne sont pas indispensables à tous les sols sains, mais que leur présence est en général un bon signe. Les vers de compost sont des vers de surface qui, d’après le même texte, survivent mal dans une terre pauvre en matière organique. Ces constats viennent de sols de jardin et de champ : pour un pot de piment, voir « Sol vivant en petit pot : possible ? » et « Vermicompost »."
+        },
+        "sources": [
+          {
+            "label": "USDA NRCS, Soil Biology Primer (chapitres 1 à 8, Ingham, Moldenke et coll.)",
+            "url": "https://www.envirothonpa.org/wp-content/uploads/2014/04/7-Soil-Biology-Primer.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-ou",
+      "icon": "magnifier",
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Autour des racines : bactéries, protozoaires, nématodes"
+          },
+          {
+            "fr": "Dans les feuilles mortes : champignons, broyeurs"
+          },
+          {
+            "fr": "Dans les premiers centimètres : l’essentiel de la vie"
+          }
+        ]
+      },
+      "title": {
+        "fr": "Où vivent-ils ?"
+      },
+      "text": {
+        "fr": "Les êtres du sol se rassemblent là où il y a de la nourriture. C’est surtout autour des racines et dans les premiers centimètres."
+      },
+      "details": {
+        "text": {
+          "fr": "NRCS : les organismes sont concentrés autour des racines (la rhizosphère, riche en bactéries qui se nourrissent des cellules et des sucres rejetés par la racine), dans la litière de feuilles, sur l’humus et à la surface des agrégats. On les trouve surtout dans les quelques premiers pouces de terre. D’après le texte, une grande part du recyclage des éléments nutritifs et de la protection contre les maladies se joue juste contre les racines. Cela décrit le sol de terrains naturels et cultivés, pas un pot."
+        },
+        "sources": [
+          {
+            "label": "USDA NRCS, Soil Biology Primer (chapitres 1 à 8, Ingham, Moldenke et coll.)",
+            "url": "https://www.envirothonpa.org/wp-content/uploads/2014/04/7-Soil-Biology-Primer.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-rapport",
+      "icon": "scales",
+      "title": {
+        "fr": "Un bon rapport champignons-bactéries ?"
+      },
+      "text": {
+        "fr": "Des formateurs disent qu’il faut un rapport précis entre champignons et bactéries. D’autres répondent qu’aucune étude ne le montre."
+      },
+      "details": {
+        "text": {
+          "fr": "Le texte de l’USDA, rédigé en partie par Elaine Ingham, dit seulement que ce rapport est caractéristique de chaque milieu : prairies et sols cultivés plutôt dominés par les bactéries, forêts par les champignons, et que le travail du sol réduit la part des champignons. Le Soil Food Web School, fondé par Ingham, en fait un levier : chaque plante aurait son rapport idéal. Robert Pavlis (grade C, auteur de jardinage à formation scientifique) répond qu’on ne sait pas comment ce rapport agit sur la croissance, que les plantes modifient le sol et non l’inverse, et que rien ne soutient l’idée qu’un jardinier doive le corriger. Ni l’un ni l’autre ne parle d’un piment en pot : la page ne donne donc aucun rapport à viser."
+        },
+        "sources": [
+          {
+            "label": "USDA NRCS, Soil Biology Primer (chapitres 1 à 8, Ingham, Moldenke et coll.)",
+            "url": "https://www.envirothonpa.org/wp-content/uploads/2014/04/7-Soil-Biology-Primer.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Robert Pavlis, Garden Myths, Dr. Elaine Ingham and The Soil Food Web School (article critique)",
+            "url": "https://www.gardenmyths.com/dr-elaine-ingham-and-the-soil-food-web-school/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-pot",
+      "icon": "pot",
+      "title": {
+        "fr": "Et dans un pot ?"
+      },
+      "text": {
+        "fr": "On ne sait pas qui vit dans un pot de piment, ni en quel nombre. Les connaissances viennent surtout de champs, de prairies et de forêts."
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune des sources lues pour cette page ne compte la vie d’un pot de piment. NRCS dit que chaque réseau dépend du sol, des plantes, du climat et de la façon de cultiver : un pot rempli de terreau sans terre de jardin n’a pas le même point de départ. UNH Extension (B) ajoute que, dans un mélange sans terre, les microbes qui décomposent les engrais organiques peuvent mettre du temps à s’installer, et que mettre une part de bon compost, environ 10 %, aide. Pour savoir si un mélange vit, lis plutôt les signes de « Reconnaître un sol en bonne santé »."
+        },
+        "sources": [
+          {
+            "label": "USDA NRCS, Soil Biology Primer (chapitres 1 à 8, Ingham, Moldenke et coll.)",
+            "url": "https://www.envirothonpa.org/wp-content/uploads/2014/04/7-Soil-Biology-Primer.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UNH Extension, Using fertilizers and potting soil to grow plants",
+            "url": "https://extension.unh.edu/resource/using-fertilizers-potting-soil-grow-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
