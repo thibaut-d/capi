@@ -11,7 +11,7 @@
     "fr": "Tu sauras pourquoi un pH trop bas peut donner trop de fer ou de manganèse, et quoi vérifier."
   },
   "brief": {
-    "fr": "Excès de Mn, Zn, Cu, Fe : le pH bas rend le fer et le manganèse plus solubles (Oklahoma State, MSU, Purdue, UC IPM : cuivre et manganèse) ; le zinc n'est lié qu'à un pH haut dans les sources lues. Signes lus : manganèse et zinc sur concombre (NSW), fer sur piment jeune en eau (Xu 2026, A). Aucun signe lu pour le cuivre sur piment. Sosies : manque de fer, pH haut. Correction : pH d'abord (adulte), rinçage, source de zinc ou de tuyaux galvanisés. Aucune dose, aucun seuil de pot. Sources : sources/guide/10-nutrition/sources.md, section Pages du lot Nutrition, excès (2026-12-08)."
+    "fr": "Excès de Mn, Zn, Cu, Fe : le pH bas rend le fer et le manganèse plus solubles (Oklahoma State, MSU, Purdue, UC IPM : cuivre et manganèse) ; le zinc est lié à un pH très bas par NC State (sols), et à un pH haut pour le manque. Signes lus : manganèse et zinc sur concombre (NSW), fer sur piment jeune en eau (Xu 2026, A). Aucun signe lu pour le cuivre sur piment. Sosies : manque de fer, pH haut. Correction : pH d'abord (adulte), rinçage, source de zinc ou de tuyaux galvanisés. Aucune dose, aucun seuil de pot. Sources : sources/guide/10-nutrition/sources.md, section Pages du lot Nutrition, excès (2026-12-08)."
   },
   "body": [],
   "related": [
@@ -77,7 +77,7 @@
       },
       "details": {
         "text": {
-          "fr": "Oklahoma State (terreaux de serre) : quand le pH monte, la plupart des oligoéléments deviennent moins disponibles ; un pH haut peut donner des manques et un pH bas, sous 5,5, des toxicités ; garder le pH dans la plage est la meilleure parade. MSU (géranium) : le géranium, qui absorbe très bien le fer, montre à pH bas des bords jaunes, des taches brunes et des feuilles en coupe. Purdue et MSU : le risque touche les plantes qui absorbent bien le fer (géranium, œillet d'Inde, lisianthus, pentas) ; on ne sait pas si le piment en fait partie. Le zinc n'est lié qu'à un pH haut (manque) dans les sources lues. UC IPM (plantes de paysage) : sous environ 5,5, des toxicités au cuivre et au manganèse peuvent apparaître. Ces seuils viennent de plantes de serre et de jardin, pas du piment : la plage visée en pot est dans « Comprendre le pH ». La page ne chiffre pas un excès pour un piment en pot."
+          "fr": "Oklahoma State (terreaux de serre) : quand le pH monte, la plupart des oligoéléments deviennent moins disponibles ; un pH haut peut donner des manques et un pH bas, sous 5,5, des toxicités ; garder le pH dans la plage est la meilleure parade. MSU (géranium) : le géranium, qui absorbe très bien le fer, montre à pH bas des bords jaunes, des taches brunes et des feuilles en coupe. Purdue et MSU : le risque touche les plantes qui absorbent bien le fer (géranium, œillet d'Inde, lisianthus, pentas) ; on ne sait pas si le piment en fait partie. Pour le zinc, NC State dit qu'il est plus soluble sous pH 6,0 et que des conditions très acides peuvent en faire prendre trop, ce qui peut déséquilibrer le phosphore, le fer et le manganèse. Ce texte parle de sols de jardin et de champ, pas de terreau. UC IPM (plantes de paysage) : sous environ 5,5, des toxicités au cuivre et au manganèse peuvent apparaître. Ces seuils viennent de plantes de serre et de jardin, pas du piment : la plage visée en pot est dans « Comprendre le pH ». La page ne chiffre pas un excès pour un piment en pot."
         },
         "sources": [
           {
@@ -98,6 +98,11 @@
           {
             "label": "UC IPM, pH problems (plantes de paysage)",
             "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISORDERS/phproblems.html",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension, The importance of zinc in vegetable crop nutrition in North Carolina",
+            "url": "https://content.ces.ncsu.edu/the-importance-of-zinc-in-vegetable-crop-nutrition-in-north-carolina",
             "grade": "B"
           }
         ]
