@@ -1184,3 +1184,14 @@ Quatre pages : « Reconnaître un sol en bonne santé », « Sol vivant en petit
 - UC Marin Master Gardeners, What is healthy soil (https://ucanr.edu/sites/MarinMG/BASICS/SOIL_813/What_Is_Healthy_Soil/) : 403 par WebFetch et par Chrome ; non citée.
 - Jardinons Sol Vivant, Comment avoir un terreau vivant dans une jardinière (https://jardinonssolvivant.fr/comment-avoir-un-terreau-vivant-dans-une-jardiniere/) : 503 ; non citée.
 - Aucune fiche d'extension lue ne dit comment reconnaître à l'œil un bon terreau de pot ni un sol vivant de piment en pot.
+
+### Relecture du 2026-12-08 : sources ajoutées ou relues
+
+- [University of Maryland Extension — FS-1077, Food safety in your school gardens, classrooms and greenhouses](https://extension.umd.edu/resource/food-safety-your-school-gardens-classrooms-and-greenhouses-fs-1077) — fiche ★★ (B) · WebFetch · pages : les-erreurs-du-debutant-en-sol-vivant, passer-du-terreau-au-sol-vivant
+  · Ce qu'on y prend : gants pour manipuler le compost, lavage des mains après, terreau mouillé avant usage contre la poussière, pas de fumier ni de déjections.
+- [UNH Extension — Purchasing compost tip sheet](https://extension.unh.edu/resource/purchasing-compost-tip-sheet) — fiche ★★ (B) · WebFetch · mêmes pages
+  · Ce qu'on y prend : des experts recommandent des gants pour le compost, et de bien se frotter les mains nues après.
+- [UConn Extension — Do Home Gardens Need Mycorrhizal Inoculants?](https://homegarden.cahnr.uconn.edu/2026/08/09/mycorrhizae/) — fiche ★★ (B) · WebFetch (déjà citée par « Les mycorhizes ») · page : passer-du-terreau-au-sol-vivant
+  · Ce qu'on y prend : environ 80 % des traitements du commerce donnent peu ou pas de colonisation ; inoculation plus plausible en terreaux sans terre ; améliorer d'abord le sol. La fiche ne parle pas de compost.
+- Colorado State PlantTalk (chlore), University of Kentucky HO-119 (chaleur des pots), Oklahoma State et LSU AgCenter (terreau réutilisé) : cités comme dans les pages « Chlore et chloramine », « Le pot qui chauffe au soleil » et « Réutiliser le terreau », qui les ont lues.
+- Relecture indépendante (tmp/review-solvivant-fixes.md) : Zakaria 2020 relu en texte intégral, limites de l'essai ramenées à des constats de la page ; Cannabis Fabric Pots relu (le conseil « les racines trouveront l'eau » est une phrase d'un cultivateur qui conseille d'arroser peu).

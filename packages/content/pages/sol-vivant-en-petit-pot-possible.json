@@ -11,7 +11,7 @@
     "fr": "Tu sauras ce qui change dans un petit pot, et ce que montrent les essais et les cultivateurs."
   },
   "brief": {
-    "fr": "Page du chapitre Sol vivant et pleine terre, niveau 2. Message : la réponse honnête est « on ne sait pas, mais un petit volume laisse moins de marge ». Mesuré : piment en 2,4 L contre 9,6 L, environ 23 % de fruits en moins en poids, 17 % en nombre (Zakaria 2020, un essai, une variété, substrat coco-compost sans terre, deux diamètres différents) ; substrat lombricompost-coco réutilisé quatre cultures en serre (Mejia Guerra 2018, taille de conteneur non donnée, apports non précisés). Pratique de cultivateurs, grades D : un petit pot sèche plus vite, la vie du sol ralentit à sec, moins de tampon (Ecothrive) ; petit pot et grande plante arrosés chaque jour (BuildASoil) ; 15 à 20 L minimum par plante, vers inutiles en 15-20 L (Couple of Plants) ; 45 à 60 L pour du cannabis (Ecothrive, non repris comme règle). Aucun volume minimum n’est donné comme règle : aucune source A à C sur le sol vivant en pot. La chaleur renvoie à « Le pot qui chauffe au soleil ». Picto à la place d’images."
+    "fr": "Page du chapitre Sol vivant et pleine terre, niveau 2. Message : la réponse honnête est « on ne sait pas, un petit volume laisse moins de marge d’après des cultivateurs ». Mesuré : piment en 2,4 L contre 9,6 L, 23 % de poids de fruits en moins, 17 % en nombre (Zakaria 2020, un essai, une variété, substrat coco-compost sans terre, colonnes de 10 et 20 cm de large) ; substrat lombricompost-coco réutilisé quatre cultures en serre (Mejia Guerra 2018, taille des conteneurs non donnée, apports non précisés). Pratique de cultivateurs, grades D : un petit pot sèche plus vite, la vie du sol ralentit à sec (Ecothrive) ; petit pot et grande plante arrosés chaque jour (BuildASoil) ; 15 à 20 L minimum par plante (Couple of Plants), 45 à 60 L (Ecothrive), jamais repris comme règle ; recoupement avec UMD 19 L pour un piment (page Quel volume de pot). La chaleur renvoie à « Le pot qui chauffe au soleil ». Picto. Relue le 2026-12-08."
   },
   "body": [],
   "related": [
@@ -19,7 +19,8 @@
     "pot-trop-petit",
     "choisir-son-pot",
     "le-pot-qui-chauffe-au-soleil",
-    "arroser-en-terreau",
+    "le-test-du-poids-du-pot",
+    "le-test-du-doigt",
     "pourquoi-pailler",
     "qu-est-ce-que-le-living-soil",
     "nourrir-le-sol-plutot-que-la-plante",
@@ -34,17 +35,39 @@
   ],
   "screens": [
     {
-      "id": "s-reponse",
-      "icon": "pot",
+      "id": "s-definition",
+      "icon": "leaf",
       "title": {
-        "fr": "Possible, mais avec moins de marge"
+        "fr": "C’est quoi un sol vivant ?"
       },
       "text": {
-        "fr": "On peut essayer le sol vivant dans un petit pot, mais une erreur y pèse plus lourd. Aucune étude lue n’a suivi un piment ainsi."
+        "fr": "Un sol vivant est une terre pleine de petits êtres vivants, nourrie de compost et de matière végétale."
       },
       "details": {
         "text": {
-          "fr": "Ecothrive (vendeur de sol vivant, grade D) : les petits pots peuvent bien marcher mais demandent une gestion plus fine, car ils tamponnent moins les écarts d’eau et d’engrais. Cet avis n’est pas mesuré. Aucune source A à C lue ne suit un piment en sol vivant dans un petit pot. Le plus proche : Mejia Guerra et coll. (2018), un substrat de lombricompost et de fibre de coco réutilisé pour quatre cultures de suite en serre, melon, tomate, melon, laitue ; la taille des conteneurs n’est pas donnée."
+          "fr": "Définition reprise de « Qu’est-ce que le living soil ? » : le sol est un écosystème où bactéries et champignons décomposent les restes de plantes et d’animaux en nutriments pour la plante (Minnesota). « Living soil » est le mot des cultivateurs."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Living soil, healthy garden",
+            "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-reponse",
+      "icon": "pot",
+      "title": {
+        "fr": "Possible ? On ne sait pas"
+      },
+      "text": {
+        "fr": "Des cultivateurs disent qu’un petit pot pardonne moins les erreurs d’eau. On ne sait pas si un piment y pousse bien en sol vivant."
+      },
+      "details": {
+        "text": {
+          "fr": "Ecothrive (vendeur de sol vivant, grade D) : les petits pots peuvent bien marcher mais demandent une gestion plus fine, car ils tamponnent moins les écarts d’eau et d’engrais. Cet avis n’est pas mesuré. Un appui indirect existe dans « Pot trop petit » : une grande plante en petit pot sèche vite (extension du Nebraska, RHS). L’essai de Zakaria montre seulement qu’un petit volume réduit la récolte, pas qu’une erreur y pèse plus. Aucune source A à C lue ne suit un piment en sol vivant dans un petit pot. Le plus proche : Mejia Guerra et coll. (2018), un substrat de lombricompost et de fibre de coco réutilisé pour quatre cultures de suite en serre, melon, tomate, melon, laitue ; la taille des conteneurs n’est pas donnée."
         },
         "sources": [
           {
@@ -71,7 +94,7 @@
       },
       "details": {
         "text": {
-          "fr": "Ecothrive (D) : moins de sol garde moins d’eau et de nutriments et sèche plus vite ; une période sèche, même courte, peut ralentir ou arrêter l’activité biologique. Ce dernier point n’est pas mesuré dans la source. BuildASoil (D) : un petit conteneur avec une grande plante demande de l’eau chaque jour, un grand conteneur avec une petite plante environ une fois par semaine. Ces deux sources parlent surtout de cannabis. Pour juger quand arroser, voir « Arroser en terreau » : soupeser le pot ou toucher la terre."
+          "fr": "Ecothrive (D) : moins de sol garde moins d’eau et de nutriments et sèche plus vite ; une période sèche, même courte, peut ralentir ou arrêter l’activité biologique. Ce dernier point n’est pas mesuré dans la source. BuildASoil (D) : un petit conteneur avec une grande plante demande de l’eau chaque jour, un grand conteneur avec une petite plante environ une fois par semaine. Ces deux sources ne nomment pas de plante et viennent de vendeurs de sol vivant. Pour juger quand arroser, voir « Le test du poids du pot » et « Le test du doigt »."
         },
         "sources": [
           {
@@ -94,13 +117,19 @@
         "fr": "Un pot au soleil chauffe fort"
       },
       "text": {
-        "fr": "Un petit pot au soleil monte vite en température. On ne sait pas ce que cette chaleur fait à la vie du sol."
+        "fr": "Un petit pot de jardinerie au soleil monte vite en température. On ne sait pas ce que cela fait à la vie du sol."
       },
       "details": {
         "text": {
-          "fr": "Voir « Le pot qui chauffe au soleil » : des mesures sur des pots de jardinerie et sur des piments sans terre. Aucune source lue ne mesure la chaleur et la vie du sol dans un pot de piment. Une zone racinaire plus froide en petit volume la nuit existe aussi dans une étude de poivron en hydroponie, mais elle n’est pas reprise ici faute de lecture directe."
+          "fr": "Voir « Le pot qui chauffe au soleil » : University of Kentucky (HO-119) a mesuré, dans des pots de pépinière au soleil, une partie de la terre au-dessus de 40 °C pendant 5 à 10 heures par jour ; la même fiche note que le grand volume garde le centre du pot plus frais, au moins tant que les racines n’ont pas atteint la paroi. Ces mesures portent sur des plantes de jardinerie. Aucune source lue ne mesure la chaleur et la vie du sol dans un pot de piment."
         },
-        "sources": []
+        "sources": [
+          {
+            "label": "University of Kentucky Extension, HO-119, Reducing heat stress to container-grown plants",
+            "url": "https://publications.mgcafe.uky.edu/files/HO119.pdf",
+            "grade": "B"
+          }
+        ]
       }
     },
     {
@@ -110,22 +139,22 @@
         "value": "23",
         "unit": "%",
         "label": {
-          "fr": "de fruits en moins en 2,4 L qu’en 9,6 L (un essai)"
+          "fr": "de poids de fruits en moins en 2,4 L qu’en 9,6 L (un essai)"
         }
       },
       "title": {
         "fr": "Un piment à l’étroit rend moins"
       },
       "text": {
-        "fr": "Dans un essai sans terre, un piment dans 2,4 litres a donné environ 23 % de fruits en moins que dans 9,6 litres."
+        "fr": "Dans un essai sans terre, un piment dans 2,4 litres a donné 23 % de poids de fruits en moins qu’avec 9,6 litres."
       },
       "details": {
         "text": {
-          "fr": "Zakaria et coll. (2020, Malaisie) : piment « Kulai » en colonnes de 2,4 L et de 9,6 L, un mélange de poussière de coco et de compost, avec goutte-à-goutte et solution nutritive, sous abri contre la pluie. À 112 jours après repiquage, le poids frais de fruits par plant était de 1 396 g contre 1 071 g (moins 23 %), le nombre de fruits de 114 contre 94 (moins 17 %), la surface de feuilles réduite de 25 %. Limites des auteurs : deux volumes seulement, deux diamètres différents, une saison, une variété, peu de plants. Ce n’est pas un sol vivant : voir « Pot trop petit »."
+          "fr": "Zakaria et coll. (2020, Malaisie) : piment « Kulai » en colonnes de 2,4 L et de 9,6 L, un mélange de poussière de coco et de compost, avec goutte-à-goutte et solution nutritive, sous abri contre la pluie. À 112 jours après repiquage, le poids frais de fruits par plant était de 1 396 g contre 1 071 g (moins 23 %), le nombre de fruits de 114 contre 94 (moins 17 %), la surface de feuilles réduite de 25 %. Limites de l’essai (constat de la page, pas des auteurs) : deux volumes seulement, colonnes de 20 cm et de 10 cm de large pour la même profondeur, une saison, une variété, 4 plants par volume. Nuance des auteurs : la part de fruits dans la plante augmente un peu en pot serré. Ce n’est pas un sol vivant : voir « Pot trop petit »."
         },
         "sources": [
           {
-            "label": "Zakaria et coll. 2020, Effect of root restriction on chilli grown in soilless culture, BioMed Research International",
+            "label": "Zakaria et coll. 2020, Effect of Root Restriction on the Growth, Photosynthesis Rate, and Source and Sink Relationship of Chilli (Capsicum annuum L.) Grown in Soilless Culture, BioMed Research International",
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7008264/",
             "grade": "A"
           }
@@ -139,11 +168,11 @@
         "fr": "Quel volume minimum ?"
       },
       "text": {
-        "fr": "Aucune étude ne donne de volume minimum pour un sol vivant. Des vendeurs et des cultivateurs annoncent au moins 15 à 20 litres par plante."
+        "fr": "Personne n’a mesuré de volume minimum pour un sol vivant. Un fabricant conseille au moins 15 à 20 litres par plante, un autre bien plus."
       },
       "details": {
         "text": {
-          "fr": "Couple of Plants (fabricant, grade D, cannabis et cultures gourmandes) : 15 à 20 L au moins par plante, 20 L ou plus de préférence, 30 à 50 L pour un système plus stable. Ecothrive (D) : 45 à 60 L par pot pour du cannabis, ce qui ne se transpose pas à un piment. Ce sont des avis de vendeurs, jamais des mesures : ils ne servent pas de règle. Pour le volume d’un pot de piment en général, voir « Quel volume de pot ? »."
+          "fr": "Couple of Plants (fabricant, grade D) : 15 à 20 L au moins par plante, 20 L ou plus de préférence, 30 à 50 L pour un système plus stable ; surtout écrit pour le cannabis, il cite aussi tomates et piments. Ecothrive (D) : 45 à 60 L par pot, un volume de grands pots qui ne se transpose pas à un piment sans mesure. Ce sont des avis de vendeurs, jamais des mesures : ils ne servent pas de règle. À titre de recoupement seulement, « Quel volume de pot ? » cite UMD (B) : au moins 19 L pour un piment en pot, ce qui rejoint l’ordre de grandeur du fabricant sans en faire une règle du sol vivant."
         },
         "sources": [
           {
@@ -166,11 +195,11 @@
         "fr": "Des vers en petit pot ?"
       },
       "text": {
-        "fr": "Un fabricant juge les vers peu utiles dans un pot de 15 à 20 litres, secoué par l’humidité et la chaleur. Rien ne le vérifie."
+        "fr": "Un fabricant juge les vers peu utiles dans un pot de 15 à 20 litres, où humidité et chaleur varient trop. Rien ne le vérifie."
       },
       "details": {
         "text": {
-          "fr": "Couple of Plants (D) : les vers sont facultatifs ; très utiles dans de grands pots, vers 30 à 50 L, ou en bac ; moins intéressants dans des pots de 15 à 20 L, où les écarts d’humidité et de température les stressent. Aucun essai lu ne compare. Pour un lombricompost en mélange plutôt que des vers vivants, voir « Vermicompost »."
+          "fr": "Couple of Plants (D) : les vers sont facultatifs ; très utiles dans de grands pots, vers 30 à 50 L, ou en bac ; moins intéressants dans des pots de 15 à 20 L, où les vers sont stressés par les écarts d’humidité et de chaleur. Aucun essai lu ne compare. Pour un lombricompost en mélange plutôt que des vers vivants, voir « Vermicompost »."
         },
         "sources": [
           {
@@ -188,13 +217,18 @@
         "fr": "Si tu essaies quand même"
       },
       "text": {
-        "fr": "Soupèse le pot et touche la terre avant d’arroser. Un paillis en surface ralentit le séchage."
+        "fr": "Soupèse le pot et touche la terre avant d’arroser. Au jardin, un paillis garde l’eau : en pot, on ne l’a pas vérifié."
       },
       "details": {
         "text": {
-          "fr": "Soupeser le pot est le geste de « Arroser en terreau ». BuildASoil (D) propose aussi de soupeser ou d’écouter le pot : léger et creux, il manque d’eau ; ses « 5 à 10 % du volume de terre par arrosage » viennent d’un vendeur et ne sont pas retenus comme règle. Le paillis est décrit dans « Pourquoi pailler ? » : dans un essai sur piment, la terre était plus fraîche et plus humide sous un paillis ; ce n’était pas en pot. Si le plant flétrit ou jaunit, regarde d’abord l’eau et les racines avant de toucher à la terre."
+          "fr": "Soupeser le pot et enfoncer un doigt sont décrits dans « Le test du poids du pot » et « Le test du doigt ». BuildASoil (D) propose aussi de soupeser ou d’écouter le pot : léger et creux, il manque d’eau ; ses « 5 à 10 % du volume de terre par arrosage » viennent d’un vendeur et ne sont pas retenus comme règle. Minnesota (B) : paillis et plantes de couverture conservent l’humidité du sol. « Pourquoi pailler ? » cite un essai sur piment en champ où la terre était plus fraîche et plus humide sous paillis ; rien n’est mesuré en pot. Si le plant flétrit ou jaunit, regarde d’abord l’eau et les racines avant de toucher à la terre."
         },
         "sources": [
+          {
+            "label": "University of Minnesota Extension, Living soil, healthy garden",
+            "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden",
+            "grade": "B"
+          },
           {
             "label": "BuildASoil, How To Water Living Soil (vendeur)",
             "url": "https://buildasoil.com/blogs/news/how-to-water-living-soil-over-water-vs-under-water",
