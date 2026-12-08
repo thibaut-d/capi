@@ -10,52 +10,18 @@
   "summary": {
     "fr": "Tu comprendras les quatre grands rôles d'une racine et les zones qui assurent sa croissance."
   },
-  "body": [
-    {
-      "kind": "keyPoints",
-      "items": [
-        {
-          "fr": "Ancrer la plante"
-        },
-        {
-          "fr": "Absorber eau et ions minéraux"
-        },
-        {
-          "fr": "Stocker des réserves"
-        },
-        {
-          "fr": "Échanger avec les organismes du sol"
-        }
-      ]
-    },
-    {
-      "kind": "infoRow",
-      "items": [
-        {
-          "fr": "Coiffe : protège l'extrémité"
-        },
-        {
-          "fr": "Zone de division : produit de nouvelles cellules"
-        },
-        {
-          "fr": "Zone d'élongation : allonge la racine"
-        },
-        {
-          "fr": "Zone pilifère : multiplie les contacts avec le substrat"
-        }
-      ]
-    },
-    {
-      "kind": "callout",
-      "text": {
-        "fr": "La couleur d'une racine ne suffit pas à diagnostiquer sa santé. Observe aussi son odeur, sa fermeté, le drainage et l'état de la plante."
-      }
-    }
-  ],
+  "brief": {
+    "fr": "Niveau 1, universel. Réécrite en écrans le 2026-12-08. Sources lues : manuel ouvert de botanique (LibreTexts, B) pour les rôles, les zones, les poils, l'endoderme. Aucune source lue ne décrit les racines du piment : dit dans la page. Le rôle « échanger avec les organismes du sol » de l'ancien brouillon n'est pas repris faute de source lue, renvoi vers Les mycorhizes. La couleur des racines reste dans Reconnaître des racines saines et Racines brunes. Sources : sources/guide/04-racines/sources.md, section Pages Racines, conversion en écrans."
+  },
+  "body": [],
   "related": [
     "reconnaitre-des-racines-saines",
+    "racines-brunes",
     "racines-a-l-etroit",
+    "les-racines-ont-besoin-d-oxygene",
+    "comment-les-racines-absorbent-l-eau",
     "temperature-de-la-zone-racinaire",
+    "les-mycorhizes",
     "anatomie-d-un-plant-de-piment",
     "croissance-vegetative",
     "stimulateurs-racinaires"
@@ -63,5 +29,160 @@
   "tags": [
     "racines",
     "biologie"
+  ],
+  "screens": [
+    {
+      "id": "trois-roles",
+      "icon": "plant",
+      "title": {
+        "fr": "À quoi servent les racines ?"
+      },
+      "text": {
+        "fr": "Les racines tiennent la plante dans la terre. Elles prennent l'eau et les minéraux du sol, et gardent des réserves de nourriture."
+      },
+      "details": {
+        "text": {
+          "fr": "Le manuel de botanique lu dit que le système racinaire ancre la plante dans le sol, absorbe l'eau et les minéraux et sert de lieu de stockage de nourriture. Le stockage est surtout montré par les racines de carotte, de navet ou de betterave, qui stockent l'amidon. Aucune source lue ne dit ce que stocke une racine de piment. Texte de botanique générale, pas une étude sur le piment."
+        },
+        "sources": [
+          {
+            "label": "Ha, Morrow et Algiers, Botany (LibreTexts), 3.2.1 Organs and Organ Systems",
+            "url": "https://bio.libretexts.org/Bookshelves/Botany/Botany_(Ha_Morrow_and_Algiers)/03:_Plant_Structure/3.02:_Roots/3.2.01:_Organs_and_Organ_Systems",
+            "grade": "B"
+          },
+          {
+            "label": "Ha, Morrow et Algiers, Botany (LibreTexts), 3.2.4 Root Modifications",
+            "url": "https://bio.libretexts.org/Bookshelves/Botany/Botany_(Ha_Morrow_and_Algiers)/03:_Plant_Structure/3.02:_Roots/3.2.04:_Root_Modifications",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-bout",
+      "icon": "science",
+      "title": {
+        "fr": "Une racine pousse par le bout"
+      },
+      "text": {
+        "fr": "Le bout de la racine porte une coiffe qui le protège, comme un casque. Juste derrière, les cellules se multiplient puis s'allongent."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "La coiffe protège le bout."
+          },
+          {
+            "fr": "Les cellules se multiplient."
+          },
+          {
+            "fr": "Elles s'allongent : la racine rallonge."
+          },
+          {
+            "fr": "Plus haut, des poils apparaissent."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le manuel décrit la coiffe, qui est remplacée en continu parce qu'elle s'abîme dans la terre, puis trois zones : division cellulaire, élongation, maturation. La maturation commence au premier poil absorbant. Les trois zones tiennent dans le premier centimètre environ du bout. L'image du casque est de la page."
+        },
+        "sources": [
+          {
+            "label": "Ha, Morrow et Algiers, Botany (LibreTexts), 3.2.3 Internal Root Structure",
+            "url": "https://bio.libretexts.org/Bookshelves/Botany/Botany_(Ha_Morrow_and_Algiers)/03:_Plant_Structure/3.02:_Roots/3.2.03:_Internal_Root_Structure",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-poils",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Les poils absorbants"
+      },
+      "text": {
+        "fr": "De très fins poils sortent de la peau de la racine. Ils agrandissent la surface de contact avec la terre, pour mieux boire."
+      },
+      "details": {
+        "text": {
+          "fr": "Le manuel : les poils absorbants prolongent des cellules de l'épiderme et augmentent beaucoup la surface qui absorbe l'eau et les minéraux. Pour le trajet de l'eau, voir « Comment les racines absorbent l'eau »."
+        },
+        "sources": [
+          {
+            "label": "Ha, Morrow et Algiers, Botany (LibreTexts), 3.2.3 Internal Root Structure",
+            "url": "https://bio.libretexts.org/Bookshelves/Botany/Botany_(Ha_Morrow_and_Algiers)/03:_Plant_Structure/3.02:_Roots/3.2.03:_Internal_Root_Structure",
+            "grade": "B"
+          },
+          {
+            "label": "Ha, Morrow et Algiers, Botany (LibreTexts), 4.5.1.4 Water Absorption",
+            "url": "https://bio.libretexts.org/Bookshelves/Botany/Botany_(Ha_Morrow_and_Algiers)/04:_Plant_Physiology_and_Regulation/4.05:_Transport/4.5.01:_Water_Transport/4.5.1.04:_Water_Absorption",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-tri",
+      "icon": "shield",
+      "title": {
+        "fr": "Un poste de contrôle"
+      },
+      "text": {
+        "fr": "Au centre de la racine, une couche de cellules trie ce qui entre dans les tuyaux de la plante. Elle laisse passer ce qui est utile et arrête en général les substances nocives."
+      },
+      "details": {
+        "text": {
+          "fr": "Le manuel : l'endoderme, propre aux racines, est un point de contrôle. Une bande cireuse, la bande de Caspary, force l'eau et les substances dissoutes à traverser les membranes des cellules. Le texte dit que les substances toxiques et les agents de maladie sont « généralement » exclus : ce n'est pas une barrière absolue."
+        },
+        "sources": [
+          {
+            "label": "Ha, Morrow et Algiers, Botany (LibreTexts), 3.2.3 Internal Root Structure",
+            "url": "https://bio.libretexts.org/Bookshelves/Botany/Botany_(Ha_Morrow_and_Algiers)/03:_Plant_Structure/3.02:_Roots/3.2.03:_Internal_Root_Structure",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chez-le-piment",
+      "icon": "pepper",
+      "title": {
+        "fr": "Et chez le piment ?"
+      },
+      "text": {
+        "fr": "Ces explications valent pour les plantes en général. Aucune source lue ne décrit en détail les racines du piment."
+      },
+      "details": {
+        "text": {
+          "fr": "Toutes les sources de cette page sont un manuel de botanique générale. Les gestes pour un piment viennent d'autres pages, qui disent d'où viennent leurs chiffres. Le rôle des champignons du sol, souvent cité pour les racines, n'est pas décrit par la source lue ici : voir la page sur les mycorhizes."
+        },
+        "sources": [
+          {
+            "label": "Ha, Morrow et Algiers, Botany (LibreTexts), 3.2.1 Organs and Organ Systems",
+            "url": "https://bio.libretexts.org/Bookshelves/Botany/Botany_(Ha_Morrow_and_Algiers)/03:_Plant_Structure/3.02:_Roots/3.2.01:_Organs_and_Organ_Systems",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-suite",
+      "icon": "book",
+      "title": {
+        "fr": "Pour aller plus loin"
+      },
+      "text": {
+        "fr": "Pour regarder de vraies racines, lis « Reconnaître des racines saines ». Pour leur besoin d'air, lis « Les racines ont besoin d'oxygène »."
+      },
+      "details": {
+        "text": {
+          "fr": "La couleur d'une racine ne suffit pas à juger sa santé : ce point est développé, avec ses sources, dans « Racines brunes » et « Reconnaître des racines saines ». La température de la zone racinaire est traitée dans sa propre page."
+        },
+        "sources": []
+      }
+    }
   ]
 }

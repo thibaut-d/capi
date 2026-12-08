@@ -10,41 +10,196 @@
   "summary": {
     "fr": "Tu suivras le trajet de l'eau depuis le substrat jusqu'aux vaisseaux qui l'emportent vers les feuilles."
   },
-  "body": [
-    {
-      "kind": "text",
-      "text": {
-        "fr": "L'eau se déplace selon des différences de potentiel hydrique. Elle entre surtout près des jeunes zones racinaires, traverse ou contourne les cellules, puis rejoint le xylème."
-      }
-    },
-    {
-      "kind": "infoRow",
-      "items": [
-        {
-          "fr": "Poils absorbants : grande surface de contact"
-        },
-        {
-          "fr": "Apoplaste : trajet entre les parois"
-        },
-        {
-          "fr": "Symplaste : trajet de cellule en cellule"
-        },
-        {
-          "fr": "Xylème : transport vers les parties aériennes"
-        }
-      ]
-    },
-    {
-      "kind": "callout",
-      "text": {
-        "fr": "Une racine n'aspire pas comme une paille. Le gradient d'eau, les membranes et la transpiration participent ensemble au mouvement."
-      }
-    }
+  "brief": {
+    "fr": "Niveau 2, universel. Réécrite en écrans le 2026-12-08. Source principale : chapitre Water Absorption du manuel ouvert de botanique (LibreTexts, B), complété par UC IPM pour le manque d'air. Aucune source lue sur l'absorption d'eau du piment en pot. Vocabulaire : potentiel hydrique, apoplaste, symplaste, xylème expliqués en mots simples. Pas de chiffre."
+  },
+  "body": [],
+  "related": [
+    "comprendre-les-racines",
+    "les-racines-ont-besoin-d-oxygene",
+    "temperature-de-la-zone-racinaire",
+    "racines-asphyxiees",
+    "reconnaitre-des-racines-saines",
+    "combien-arroser"
   ],
-  "related": [],
   "tags": [
     "racines",
     "eau",
     "xyleme"
+  ],
+  "screens": [
+    {
+      "id": "de-la-terre-aux-feuilles",
+      "icon": "droplet",
+      "title": {
+        "fr": "De la terre aux feuilles"
+      },
+      "text": {
+        "fr": "Les racines boivent assez d'eau pour remplacer celle que les feuilles perdent. Cette perte s'appelle la transpiration : de la vapeur d'eau sort par les feuilles."
+      },
+      "details": {
+        "text": {
+          "fr": "Manuel de botanique : l'eau va du sol vers les racines, les tiges, puis les feuilles, où a lieu la transpiration. Les racines absorbent assez d'eau pour compenser celle perdue par transpiration. Texte général, pas une mesure sur le piment."
+        },
+        "sources": [
+          {
+            "label": "Ha, Morrow et Algiers, Botany (LibreTexts), 4.5.1.4 Water Absorption",
+            "url": "https://bio.libretexts.org/Bookshelves/Botany/Botany_(Ha_Morrow_and_Algiers)/04:_Plant_Physiology_and_Regulation/4.05:_Transport/4.5.01:_Water_Transport/4.5.1.04:_Water_Absorption",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pourquoi-elle-entre",
+      "icon": "science",
+      "title": {
+        "fr": "Pourquoi l'eau entre"
+      },
+      "text": {
+        "fr": "L'eau passe de la terre vers la racine quand la racine la retient plus fort que la terre. Une grande part de cette force vient de la transpiration des feuilles."
+      },
+      "details": {
+        "text": {
+          "fr": "Le manuel dit que l'eau entre parce que la racine a un potentiel hydrique plus bas que le sol, la force avec laquelle l'eau est retenue. Une grande part de cette différence est un effet indirect de la transpiration, et la racine peut aussi l'accentuer en concentrant des substances dissoutes. Une racine n'aspire donc pas comme avec une paille."
+        },
+        "sources": [
+          {
+            "label": "Ha, Morrow et Algiers, Botany (LibreTexts), 4.5.1.4 Water Absorption",
+            "url": "https://bio.libretexts.org/Bookshelves/Botany/Botany_(Ha_Morrow_and_Algiers)/04:_Plant_Physiology_and_Regulation/4.05:_Transport/4.5.01:_Water_Transport/4.5.1.04:_Water_Absorption",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-poils",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Les poils font la différence"
+      },
+      "text": {
+        "fr": "Les poils absorbants sont de petits prolongements des cellules de la racine. Ils agrandissent la surface de contact et aident à boire vite."
+      },
+      "details": {
+        "text": {
+          "fr": "Manuel : l'absorption rapide est aidée par les poils absorbants, extensions des cellules de l'épiderme qui augmentent la surface. Le manuel les montre sur de jeunes racines de radis. Rien n'est dit sur la place des poils chez le piment."
+        },
+        "sources": [
+          {
+            "label": "Ha, Morrow et Algiers, Botany (LibreTexts), 4.5.1.4 Water Absorption",
+            "url": "https://bio.libretexts.org/Bookshelves/Botany/Botany_(Ha_Morrow_and_Algiers)/04:_Plant_Physiology_and_Regulation/4.05:_Transport/4.5.01:_Water_Transport/4.5.1.04:_Water_Absorption",
+            "grade": "B"
+          },
+          {
+            "label": "Ha, Morrow et Algiers, Botany (LibreTexts), 3.2.3 Internal Root Structure",
+            "url": "https://bio.libretexts.org/Bookshelves/Botany/Botany_(Ha_Morrow_and_Algiers)/03:_Plant_Structure/3.02:_Roots/3.2.03:_Internal_Root_Structure",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trois-chemins",
+      "icon": "ruler",
+      "title": {
+        "fr": "Trois chemins dans la racine"
+      },
+      "text": {
+        "fr": "Dans la racine, l'eau avance par trois chemins possibles. Elle peut passer entre les cellules, de cellule en cellule, ou à travers chaque cellule."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Entre les cellules : voie de l'apoplaste"
+          },
+          {
+            "fr": "De cellule en cellule : voie du symplaste"
+          },
+          {
+            "fr": "À travers chaque cellule : voie transmembranaire"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Manuel : l'apoplaste est l'espace entre les cellules et dans leurs parois, le symplaste relie les cytoplasmes par de petits ponts, les plasmodesmes, et la voie transmembranaire traverse les membranes de chaque cellule."
+        },
+        "sources": [
+          {
+            "label": "Ha, Morrow et Algiers, Botany (LibreTexts), 4.5.1.4 Water Absorption",
+            "url": "https://bio.libretexts.org/Bookshelves/Botany/Botany_(Ha_Morrow_and_Algiers)/04:_Plant_Physiology_and_Regulation/4.05:_Transport/4.5.01:_Water_Transport/4.5.1.04:_Water_Absorption",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-barrage",
+      "icon": "shield",
+      "title": {
+        "fr": "Un barrage au centre"
+      },
+      "text": {
+        "fr": "Près du centre, une bande cireuse force l'eau à entrer dans les cellules vivantes. L'eau rejoint ensuite les tuyaux qui montent vers les feuilles, le xylème."
+      },
+      "details": {
+        "text": {
+          "fr": "Manuel : l'endoderme est imperméable à l'eau à cause de la bande de Caspary, donc l'eau doit entrer dans le cytoplasme des cellules endodermiques avant de rejoindre le cylindre central, puis le xylème, qui la porte jusqu'aux nervures des feuilles."
+        },
+        "sources": [
+          {
+            "label": "Ha, Morrow et Algiers, Botany (LibreTexts), 4.5.1.4 Water Absorption",
+            "url": "https://bio.libretexts.org/Bookshelves/Botany/Botany_(Ha_Morrow_and_Algiers)/04:_Plant_Physiology_and_Regulation/4.05:_Transport/4.5.01:_Water_Transport/4.5.1.04:_Water_Absorption",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-gouttes",
+      "icon": "drop",
+      "title": {
+        "fr": "Quand les feuilles transpirent peu"
+      },
+      "text": {
+        "fr": "Par temps frais et humide, la racine peut pousser l'eau plus vite que les feuilles ne la perdent. Des gouttes sortent alors au bord des feuilles."
+      },
+      "details": {
+        "text": {
+          "fr": "Manuel : la pression racinaire joue un petit rôle dans la montée de l'eau, et la transpiration est en général le moteur principal. Quand la transpiration est très faible, comme par temps frais et humide, la pression racinaire peut faire sortir des gouttes au bord des feuilles, un phénomène appelé guttation. Ce ne sont pas des gouttes de rosée."
+        },
+        "sources": [
+          {
+            "label": "Ha, Morrow et Algiers, Botany (LibreTexts), 4.5.1.4 Water Absorption",
+            "url": "https://bio.libretexts.org/Bookshelves/Botany/Botany_(Ha_Morrow_and_Algiers)/04:_Plant_Physiology_and_Regulation/4.05:_Transport/4.5.01:_Water_Transport/4.5.1.04:_Water_Absorption",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dans-ton-pot",
+      "icon": "pot",
+      "title": {
+        "fr": "Dans ton pot"
+      },
+      "text": {
+        "fr": "Des racines qui manquent d'air boivent mal, même dans un terreau mouillé. Lis « Les racines ont besoin d'oxygène » et « Température de la zone racinaire »."
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : les racines ont besoin d'oxygène pour grandir et pour absorber nutriments et eau, et un manque d'oxygène dans la zone racinaire les asphyxie. Aucune source lue ici ne mesure l'absorption d'eau d'un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Aeration deficit",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/ENVIRON/aeration.html",
+            "grade": "B"
+          }
+        ]
+      }
+    }
   ]
 }

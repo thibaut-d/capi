@@ -10,66 +10,207 @@
   "summary": {
     "fr": "Tu verras pourquoi un substrat gorgé d'eau peut étouffer les racines même quand la plante ne manque pas d'eau."
   },
-  "body": [
-    {
-      "kind": "text",
-      "text": {
-        "fr": "Les cellules racinaires respirent. Quand l'eau remplit durablement les pores du substrat, l'oxygène y circule mal et la racine perd progressivement ses fonctions."
-      }
-    },
-    {
-      "kind": "keyPoints",
-      "items": [
-        {
-          "fr": "Croissance racinaire ralentie"
-        },
-        {
-          "fr": "Absorption d'eau et de nutriments perturbée"
-        },
-        {
-          "fr": "Feuilles molles malgré un substrat humide"
-        },
-        {
-          "fr": "Risque accru de dégâts racinaires"
-        }
-      ]
-    },
-    {
-      "kind": "doDont",
-      "do": [
-        {
-          "fr": "Utilise un contenant percé."
-        },
-        {
-          "fr": "Laisse l'excès d'eau s'écouler."
-        },
-        {
-          "fr": "Adapte la fréquence au séchage réel."
-        }
-      ],
-      "dont": [
-        {
-          "fr": "Ne laisse pas le pot tremper en permanence."
-        },
-        {
-          "fr": "Ne juge pas par la surface seule : enfonce un doigt dans le terreau, ou soupèse le pot."
-        }
-      ]
-    },
-    {
-      "kind": "callout",
-      "text": {
-        "fr": "Ajouter encore de l'eau à une plante flétrie peut aggraver le problème si ses racines manquent déjà d'air."
-      }
-    }
-  ],
+  "brief": {
+    "fr": "Niveau 1, universel. Réécrite en écrans le 2026-12-08. Sources lues : UC IPM, Aeration deficit (B, plantes de jardin et d'ornement), Gong et al. 2022 (A, piment, résumé et introduction) pour les produits toxiques de la respiration sans air, Illinois Extension pour arroser jusqu'à l'écoulement. Aucune durée sûre pour un piment en pot. L'article de Plant Physiology (PMC5812745) n'a pas pu être ouvert (contrôle anti-robot) : non cité."
+  },
+  "body": [],
   "related": [
     "racines-asphyxiees",
-    "drainage-et-eau-stagnante"
+    "drainage-et-eau-stagnante",
+    "racines-brunes",
+    "reconnaitre-des-racines-saines",
+    "comprendre-les-racines",
+    "comment-les-racines-absorbent-l-eau",
+    "le-test-du-doigt",
+    "combien-arroser"
   ],
   "tags": [
     "racines",
     "oxygene",
     "arrosage"
+  ],
+  "screens": [
+    {
+      "id": "elles-respirent",
+      "icon": "science",
+      "title": {
+        "fr": "Les racines respirent"
+      },
+      "text": {
+        "fr": "Les racines ont besoin d'oxygène pour grandir et pour prendre l'eau et les nutriments. Les nutriments sont la nourriture minérale de la plante."
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : les racines requièrent de l'oxygène pour la croissance et l'absorption des nutriments et de l'eau. Fiche sur les plantes de jardin et d'ornement en général."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Aeration deficit",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/ENVIRON/aeration.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-petits-trous",
+      "icon": "cube",
+      "title": {
+        "fr": "L'air est dans les petits trous"
+      },
+      "text": {
+        "fr": "Le terreau est plein de petits trous. Quand l'eau les remplit, il ne reste presque plus de place pour l'air."
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : l'excès d'eau freine le déplacement de l'oxygène dans le sol et laisse peu de pores libres d'eau pour l'oxygène. Le texte décrit des sols de jardin, mais le principe vaut pour un terreau en pot."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Aeration deficit",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/ENVIRON/aeration.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trop-d-eau",
+      "icon": "droplet",
+      "title": {
+        "fr": "Trop d'eau étouffe"
+      },
+      "text": {
+        "fr": "Un sol gorgé d'eau trop longtemps étouffe les racines. Au jardin, la cause la plus courante est d'arroser trop souvent quand l'eau s'écoule mal."
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : arroser trop souvent ou en excès, surtout avec un drainage lent, est la cause la plus courante. Gong et al. : l'excès d'eau prive les racines d'oxygène, ce qui fait s'accumuler des substances toxiques comme l'éthanol et l'acétaldéhyde produits par la respiration sans oxygène, et le piment est décrit comme sensible à l'inondation. Étude de champ et de gènes, pas de pot."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Aeration deficit",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/ENVIRON/aeration.html",
+            "grade": "B"
+          },
+          {
+            "label": "Gong et al. 2022, Antioxidant activation, cell wall reinforcement and ROS regulation promote resistance to waterlogging stress in hot pepper, BMC Plant Biology",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9434832/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "molle-malgre-l-eau",
+      "icon": "plant",
+      "title": {
+        "fr": "Molle malgré l'eau"
+      },
+      "text": {
+        "fr": "Un plant dont les racines manquent d'air peut flétrir, même quand le terreau est mouillé. Remettre de l'eau risque alors d'aggraver le problème."
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : un manque d'air bref, de quelques heures à quelques jours, cause flétrissement et chute précoce des feuilles. Le risque d'aggraver par un nouvel arrosage est un raisonnement de la page à partir de la cause décrite, non une mesure : par prudence, on regarde le terreau avant d'arroser. Pour savoir si c'est ce cas, voir « Racines asphyxiées »."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Aeration deficit",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/ENVIRON/aeration.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-gestes",
+      "icon": "check",
+      "title": {
+        "fr": "Garde de l'air autour des racines"
+      },
+      "text": {
+        "fr": "Ces gestes aident l'air à circuler dans le pot."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Utilise un pot percé."
+          },
+          {
+            "fr": "Arrose jusqu'à ce que l'eau sorte par le fond."
+          },
+          {
+            "fr": "Enfonce un doigt dans le terreau avant d'arroser."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne laisse pas le pot tremper dans l'eau en permanence."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Illinois Extension : arroser assez pour que l'eau s'écoule par les trous, puis laisser l'excès sortir ; le doigt dans la terre est le test conseillé. Le conseil de ne pas laisser le pot tremper en permanence est une prudence tirée du mécanisme décrit par UC IPM, non d'un essai sur le piment. Voir « Drainage et eau stagnante » et « Le test du doigt »."
+        },
+        "sources": [
+          {
+            "label": "University of Illinois Extension, Container gardens: watering",
+            "url": "https://extension.illinois.edu/container-gardens/watering",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Aeration deficit",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/ENVIRON/aeration.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "combien-de-temps",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Combien de temps ça tient ?"
+      },
+      "text": {
+        "fr": "Pour un pot de piment, aucune durée sûre n'est connue. Pour des plantes de jardin, quelques heures à quelques jours suffisent déjà à les faire flétrir."
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : un manque d'air de quelques heures à quelques jours cause flétrissement et chute des feuilles, parfois la mort ; sur des semaines à des mois, les racines meurent et la croissance est freinée. Gong et al. : après dix jours d'inondation, près de la moitié des feuilles d'une variété sensible étaient flétries, contre environ dix pour cent pour une variété tolérante. Essai sur deux variétés chinoises : pas une durée pour ton pot."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Aeration deficit",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/ENVIRON/aeration.html",
+            "grade": "B"
+          },
+          {
+            "label": "Gong et al. 2022, Antioxidant activation, cell wall reinforcement and ROS regulation promote resistance to waterlogging stress in hot pepper, BMC Plant Biology",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9434832/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-suite",
+      "icon": "book",
+      "title": {
+        "fr": "Et ensuite ?"
+      },
+      "text": {
+        "fr": "Pour reconnaître le problème, lis « Racines asphyxiées ». Pour l'eau qui reste dans le pot, lis « Drainage et eau stagnante »."
+      },
+      "details": {
+        "text": {
+          "fr": "Ces deux pages détaillent les signes, les causes et les gestes avec leurs propres sources."
+        },
+        "sources": []
+      }
+    }
   ]
 }

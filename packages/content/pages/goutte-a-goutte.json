@@ -1,33 +1,271 @@
 {
   "id": "goutte-a-goutte",
   "domain": "08-eau-et-arrosage",
-  "title": { "fr": "Goutte-à-goutte" },
+  "title": {
+    "fr": "Goutte-à-goutte"
+  },
   "level": 2,
   "scope": "universel",
   "status": "published",
-  "summary": { "fr": "Tu installeras un goutte-à-goutte et vérifieras l’eau réellement reçue par chaque racine." },
-  "body": [
-    { "kind": "stepFlow", "items": [
-      { "fr": "Une réserve ou une arrivée d’eau alimente le tuyau principal." },
-      { "fr": "Chaque goutteur apporte l’eau près de la zone racinaire." },
-      { "fr": "Le substrat répartit l’eau autour des racines." },
-      { "fr": "Le drainage évacue l’excédent." }
-    ] },
-    { "kind": "keyPoints", "items": [
-      { "fr": "EAU CIBLÉE · Au pied de chaque plante" },
-      { "fr": "RÉGULARITÉ · Apports fractionnables" },
-      { "fr": "AUTOMATISATION · Programmateur possible" }
-    ] },
-    { "kind": "doDont", "do": [
-      { "fr": "Mesure le débit réel de plusieurs goutteurs." },
-      { "fr": "Vérifie jusqu’où le substrat est humide." },
-      { "fr": "Adapte la durée à la météo, au pot et à la plante." }
-    ], "dont": [
-      { "fr": "Ne suppose pas que tous les goutteurs donnent le même volume." },
-      { "fr": "Ne garde pas une durée fixe toute la saison." }
-    ] },
-    { "kind": "callout", "text": { "fr": "Un système automatique distribue l’eau ; il ne mesure pas seul les besoins de la plante." } }
+  "summary": {
+    "fr": "Tu installeras un goutte-à-goutte et vérifieras l’eau réellement reçue par chaque racine."
+  },
+  "brief": {
+    "fr": "Niveau 2, universel. Réécrite en écrans le 2026-12-08. Sources lues : Clemson HGIC (goutteurs, filtres, régulateurs, B), Penn State (maintenance, bouchage, B), WSU (horaire fixe, minuteur, B), Illinois (arroser jusqu'à l'écoulement, B). Aucune source lue ne donne un débit ou une durée pour un piment en pot : dit dans la page. Mesure du débit réel : prudence de la page. Sécurité électrique : renvoi à securite-electrique-et-eau, un adulte branche."
+  },
+  "body": [],
+  "related": [
+    "combien-arroser",
+    "mesurer-l-humidite-du-sol",
+    "tensiometre",
+    "partir-en-vacances",
+    "reserve-d-eau-meches-et-ollas",
+    "securite-electrique-et-eau",
+    "minuterie-et-programmateur"
   ],
-  "related": [],
-  "tags": ["arrosage", "irrigation", "goutte-a-goutte"]
+  "tags": [
+    "arrosage",
+    "irrigation",
+    "goutte-a-goutte"
+  ],
+  "screens": [
+    {
+      "id": "le-principe",
+      "icon": "droplet",
+      "title": {
+        "fr": "L'eau arrive goutte à goutte"
+      },
+      "text": {
+        "fr": "Un tuyau amène l'eau, et chaque goutteur la laisse tomber près d'une plante. Le goutteur règle le débit, c'est-à-dire la quantité d'eau par heure."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "L'eau arrive du robinet."
+          },
+          {
+            "fr": "Un filtre retient les saletés."
+          },
+          {
+            "fr": "Un tuyau porte l'eau jusqu'aux pots."
+          },
+          {
+            "fr": "Chaque goutteur la laisse tomber près de la plante."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Clemson : le goutteur est le coeur du système et régule le débit. Tout système goutte-à-goutte demande une filtration et une régulation de pression. Le trajet « du robinet au pot » est une description de la page, pour un montage simple. Aucun essai lu ne porte sur un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Clemson HGIC, Landscape irrigation equipment, part 2: drip irrigation",
+            "url": "https://hgic.clemson.edu/factsheet/landscape-irrigation-equipment-part-2-drip-irrigation",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson HGIC, Landscape irrigation equipment, part 5: filters and pressure regulators",
+            "url": "https://hgic.clemson.edu/factsheet/landscape-irrigation-equipment-part-5-filters-pressure-regulators/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-debit",
+      "icon": "drop",
+      "title": {
+        "fr": "Trois débits courants"
+      },
+      "text": {
+        "fr": "Les goutteurs se vendent surtout en trois débits. Une heure à 2 litres par heure donne donc 2 litres."
+      },
+      "figure": {
+        "value": "2, 4 ou 8",
+        "unit": "litres par heure",
+        "label": {
+          "fr": "les trois débits courants"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Clemson : trois débits standard, un demi-gallon, un gallon ou deux gallons par heure, soit 2, 4 ou 8 litres par heure, vendus dans le monde entier. Le numéro est parfois gravé sur le goutteur ou donné par sa couleur. Penn State : les rubans pour rangs de légumes se comptent autrement, en gallons par minute pour 100 pieds, et ne sont pas pensés pour des pots. Aucune source lue ne dit quel débit convient à un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Clemson HGIC, Landscape irrigation equipment, part 2: drip irrigation",
+            "url": "https://hgic.clemson.edu/factsheet/landscape-irrigation-equipment-part-2-drip-irrigation",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Drip irrigation for vegetable production",
+            "url": "https://extension.psu.edu/drip-irrigation-for-vegetable-production",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mesurer",
+      "icon": "ruler",
+      "title": {
+        "fr": "Mesure ce qui sort vraiment"
+      },
+      "text": {
+        "fr": "Le débit écrit est un repère. Pour vérifier, place un récipient sous plusieurs goutteurs pendant un temps noté, puis compare."
+      },
+      "details": {
+        "text": {
+          "fr": "Clemson : le débit d'un goutteur varie peu avec la pression s'il est autorégulant, un peu plus s'il est à flux turbulent. Sans goutteur, chaque trou donnerait un peu moins d'eau que le précédent le long du tuyau. Penn State : le bouchage est la menace la plus sérieuse pour un goutte-à-goutte. Le geste de recueillir l'eau pour la comparer est une prudence de la page, aucune fiche lue ne le détaille pour des pots."
+        },
+        "sources": [
+          {
+            "label": "Clemson HGIC, Landscape irrigation equipment, part 2: drip irrigation",
+            "url": "https://hgic.clemson.edu/factsheet/landscape-irrigation-equipment-part-2-drip-irrigation",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Drip irrigation for vegetable production",
+            "url": "https://extension.psu.edu/drip-irrigation-for-vegetable-production",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "filtre-et-regulateur",
+      "icon": "shield",
+      "title": {
+        "fr": "Un filtre et un régulateur"
+      },
+      "text": {
+        "fr": "Les ouvertures des goutteurs sont minuscules et se bouchent vite. Un filtre fin et un régulateur de pression, qui garde l'eau à une force douce, les protègent."
+      },
+      "details": {
+        "text": {
+          "fr": "Clemson : il faut un filtre de 150 mailles, parfois 200 pour certains goutteurs, car les filtres à sédiments ménagers ne suffisent pas. Un système marche bien entre 20 et 30 psi, et au-delà de 40 psi les tuyaux peuvent se rompre. Un régulateur de 30 psi convient à la plupart des systèmes de jardin, un de 10 psi à du ruban. Le fer dissous d'une eau de puits peut aussi boucher les goutteurs malgré le filtre. Un adulte monte et règle le système."
+        },
+        "sources": [
+          {
+            "label": "Clemson HGIC, Landscape irrigation equipment, part 5: filters and pressure regulators",
+            "url": "https://hgic.clemson.edu/factsheet/landscape-irrigation-equipment-part-5-filters-pressure-regulators/",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson HGIC, Landscape irrigation equipment, part 2: drip irrigation",
+            "url": "https://hgic.clemson.edu/factsheet/landscape-irrigation-equipment-part-2-drip-irrigation",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-terre",
+      "icon": "pot",
+      "title": {
+        "fr": "Regarde jusqu'où la terre est mouillée"
+      },
+      "text": {
+        "fr": "Après un arrosage, vérifie que l'eau a mouillé toute la terre du pot. Dans un pot, l'eau doit finir par sortir au fond."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Mesure le débit réel de plusieurs goutteurs."
+          },
+          {
+            "fr": "Change la durée selon la chaleur, le pot et la plante."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne suppose pas que tous les goutteurs donnent la même eau."
+          },
+          {
+            "fr": "Ne garde pas une durée fixe toute la saison."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Illinois : arroser assez pour mouiller toute la motte, jusqu'à ce que l'eau coule des trous. WSU : ne pas arroser selon un horaire fixe, mais vérifier la terre tous les quelques jours. Aucune source lue ne donne une durée ou un volume pour un piment en pot. Voir « Combien arroser ? » et « Mesurer l'humidité du sol »."
+        },
+        "sources": [
+          {
+            "label": "University of Illinois Extension, Container gardens: watering",
+            "url": "https://extension.illinois.edu/container-gardens/watering",
+            "grade": "B"
+          },
+          {
+            "label": "Washington State University Extension, Vacation time and watering containers (2019)",
+            "url": "https://wpcdn.web.wsu.edu/extension/uploads/sites/57/2019/09/Vacation-Time-Watering-Containers.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-programmateur",
+      "icon": "timer",
+      "title": {
+        "fr": "Il ne voit pas la plante"
+      },
+      "text": {
+        "fr": "Un programmateur ouvre l'eau à des heures fixes. Il ne sait pas si la plante a soif, alors regarde ton pot de temps en temps."
+      },
+      "details": {
+        "text": {
+          "fr": "WSU : un goutte-à-goutte à minuteur est efficace pour de nombreux pots, par exemple réglé sur dix minutes par jour. Que le programmateur ne mesure pas les besoins de la plante est un raisonnement de la page. Pour un tensiomètre qui déclenche l'arrosage, voir « Tensiomètre ». Pour les absences, voir « Partir en vacances »."
+        },
+        "sources": [
+          {
+            "label": "Washington State University Extension, Vacation time and watering containers (2019)",
+            "url": "https://wpcdn.web.wsu.edu/extension/uploads/sites/57/2019/09/Vacation-Time-Watering-Containers.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "glove",
+      "title": {
+        "fr": "Eau et électricité"
+      },
+      "text": {
+        "fr": "Un adulte branche le programmateur ou la pompe. Garde l'eau loin des prises : si ça mouille, n'y touche plus et préviens un adulte."
+      },
+      "details": {
+        "text": {
+          "fr": "Les règles de branchement, de différentiel et de câbles sont dans « Sécurité électrique et eau »."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "entretien",
+      "icon": "clock",
+      "title": {
+        "fr": "Entretiens le système"
+      },
+      "text": {
+        "fr": "Un goutteur bouché est la panne la plus grave d'un goutte-à-goutte. Un adulte nettoie le filtre et vérifie que chaque pot est bien mouillé."
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State : le bouchage est la menace la plus sérieuse, causée par des particules, des algues ou des dépôts de minéraux. Entretien courant : contrôler et nettoyer le filtre, chercher les fuites, vider régulièrement le bout des lignes. Ces conseils viennent de la culture de légumes en rangs : la fréquence pour un balcon n'est pas connue."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Drip irrigation for vegetable production",
+            "url": "https://extension.psu.edu/drip-irrigation-for-vegetable-production",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
 }

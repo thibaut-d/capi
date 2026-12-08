@@ -137,3 +137,20 @@ Copies de lecture dans `tmp/pt/` (hors git).
 
 - Gosselin et Trudel 1986, Root-zone temperature effects on pepper (JASHS 111(2) 220-224) : résumé masqué sur le site (accès libre mais PDF non capturé), non lu, non cité. Gough 2001 (HortScience 36(1), couleur du paillage et racines du piment) : résumé non visible, non cité.
 - Le repère « sous 15 °C environ, l'absorption ralentit nettement » de la fiche brouillon n'est confirmé par aucune source lue sur le piment : il n'est pas écrit.
+
+## Pages « Comprendre les racines », « Comment les racines absorbent l'eau », « Les racines ont besoin d'oxygène » — conversion en écrans (2026-12-08)
+
+Copies de lecture dans `tmp/conv-racines/` (hors git). Lecture : requête HTTP directe (200), texte extrait relu ; Gong et al. lu par le texte intégral de Europe PMC. Droits : inspiration seule, texte réécrit.
+
+- [Ha, Morrow, Algiers, Botany, 3.2.1 Organs and Organ Systems](https://bio.libretexts.org/Bookshelves/Botany/Botany_(Ha_Morrow_and_Algiers)/03:_Plant_Structure/3.02:_Roots/3.2.01:_Organs_and_Organ_Systems) — manuel ouvert (B), texte complet : le système racinaire ancre la plante, absorbe eau et minéraux, stocke de la nourriture.
+- [Id., 3.2.3 Internal Root Structure](https://bio.libretexts.org/Bookshelves/Botany/Botany_(Ha_Morrow_and_Algiers)/03:_Plant_Structure/3.02:_Roots/3.2.03:_Internal_Root_Structure) — (B) : coiffe, trois zones dans le premier centimètre, poils absorbants, endoderme et bande de Caspary.
+- [Id., 3.2.4 Root Modifications](https://bio.libretexts.org/Bookshelves/Botany/Botany_(Ha_Morrow_and_Algiers)/03:_Plant_Structure/3.02:_Roots/3.2.04:_Root_Modifications) — (B) : racines de stockage (carotte, navet, betterave).
+- [Id., 4.5.1.4 Water Absorption](https://bio.libretexts.org/Bookshelves/Botany/Botany_(Ha_Morrow_and_Algiers)/04:_Plant_Physiology_and_Regulation/4.05:_Transport/4.5.01:_Water_Transport/4.5.1.04:_Water_Absorption) — (B) : potentiel hydrique, trois voies, xylème, pression racinaire et guttation.
+- [UC IPM, Aeration deficit](https://ipm.ucanr.edu/PMG/GARDEN/ENVIRON/aeration.html) — (B) relu en entier : besoin d'oxygène des racines, pores remplis d'eau, cause la plus courante, durées courtes et longues (plantes de jardin).
+- [Gong et al. 2022, BMC Plant Biology](https://pmc.ncbi.nlm.nih.gov/articles/PMC9434832/) — (A) via Europe PMC : éthanol et acétaldéhyde, variété sensible près de 50 % de feuilles flétries après 10 jours, variété tolérante environ 10 %.
+- [Illinois Extension, Container gardens: watering](https://extension.illinois.edu/container-gardens/watering) — (B) : arroser jusqu'à l'écoulement par les trous, doigt dans la terre.
+
+### Tentés sans succès
+
+- Regulation of Root Traits for Internal Aeration and Tolerance to Soil Waterlogging-Flooding Stress (PMC5812745) : page PMC bloquée par un contrôle anti-robot, texte Europe PMC non disponible ; non citée.
+- Aucune source lue ne décrit les racines du piment ni le rôle des microbes du sol : le rôle « échanger avec les organismes du sol » de l'ancien brouillon n'est pas repris.

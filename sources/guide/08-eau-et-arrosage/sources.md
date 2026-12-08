@@ -220,3 +220,22 @@ Pages : `eau-du-robinet`, `chlore-et-chloramine`, `eau-de-pluie`, `eau-osmosee-e
 
 - Texas A&M, « Monitoring the Quality of Irrigation Water » (403 à curl et à Chrome) ; NC State, « Mosquito control for rainwater harvesting systems » (403) ; Missouri Extension EQ104 (403) ; UNL G1704 en HTML (404, le PDF a été lu) ; eaudupotable.sante.gouv.fr (connexion refusée) ; l'étude J-Stage sur la chloramine et la laitue (PDF illisible) : non citées.
 - Aucune source A à C lue ne décrit ce que retire une carafe filtrante à résine ; seules des fiches de fabricant sont sorties d'une recherche, non ouvertes, non citées. Aucune fiche lue ne mesure le calcium, le magnésium ou l'alcalinité d'une eau de pluie, ni une nuit de repos de l'eau du robinet, ni l'un de ces sujets sur un piment.
+
+## Pages « Goutte-à-goutte » et « Réserve d'eau, mèches et ollas » — conversion en écrans (2026-12-08)
+
+Copies de lecture dans `tmp/conv-racines/` (hors git). Lecture : requête HTTP directe (200), PDF par `pdftotext`, texte relu. Droits : inspiration seule, texte réécrit. Aucun article à DOI : pas de vérification de retrait.
+
+- [Clemson HGIC, Landscape irrigation equipment part 2, drip irrigation](https://hgic.clemson.edu/factsheet/landscape-irrigation-equipment-part-2-drip-irrigation) — (B) : goutteur, trois débits (2, 4, 8 L/h), autorégulant ou à flux turbulent, 20 à 30 psi, plus de 40 psi risque de rupture.
+- [Clemson HGIC, part 5, filters and pressure regulators](https://hgic.clemson.edu/factsheet/landscape-irrigation-equipment-part-5-filters-pressure-regulators/) — (B) : filtre de 150 mailles, régulateur de 30 psi ou 10 psi pour ruban, fer d'eau de puits.
+- [Penn State Extension, Drip irrigation for vegetable production](https://extension.psu.edu/drip-irrigation-for-vegetable-production) — (B, légumes en rangs) : bouchage première menace, entretien du filtre, rinçage des lignes, débits de ruban.
+- [WSU Extension, Vacation time and watering containers](https://wpcdn.web.wsu.edu/extension/uploads/sites/57/2019/09/Vacation-Time-Watering-Containers.pdf) — (B), texte du PDF relu : mèche de tissu à environ 3 pouces dans la terre, tester plusieurs semaines avant, pas d'horaire fixe, goutte-à-goutte à minuteur, petit pot à remplir plus souvent.
+- [UF/IFAS, Vacation plant care](https://gardeningsolutions.ifas.ufl.edu/design/outdoor-living/vacation-plant-care/) — (B, plantes d'intérieur) : pot à réserve une à deux semaines, mèche depuis un réservoir environ deux semaines de plus.
+- [Kentucky, AEN-157, Self-watering wicking container](https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/AEN-157-Self-Watering-Wicking-Container--Remediated.pdf) — (B), PDF relu : remontée d'environ 4 pouces au-dessus du trou d'écoulement, mieux avec des particules fines, trou d'écoulement qui fixe le niveau.
+- [Mississippi State Extension, Subirrigated containers](https://extension.msstate.edu/publications/subirrigated-containers-for-the-mississippi-gardener) — (B) : capillarité comme une éponge, réserve vide arrête la montée, pas d'engrais soluble dans la réserve.
+- [Arizona Extension, AZ1911, Irrigating with ollas](https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1911-2021.pdf) — (B), PDF relu : olla enterrée, remplie à la main, plantes jeunes arrosées en plus un mois ou plus.
+- Illinois Extension, Container gardens: watering (voir section Pages débutants).
+
+### Tentés sans succès
+
+- Oklahoma State, « Drip irrigation systems » et UC Master Gardeners de Sonoma, « Drip irrigation basics » : 403 à la requête directe, non lus, non cités. NDSU, « Olla watering » : page récupérée mais sans texte exploitable sur l'olla, non citée.
+- Aucune source lue ne donne un débit, une durée ou une fréquence de goutte-à-goutte pour un piment en pot, ni ne compare mèche, bac à réserve et olla sur un piment.

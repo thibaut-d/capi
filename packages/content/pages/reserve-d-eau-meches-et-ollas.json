@@ -10,68 +10,270 @@
   "summary": {
     "fr": "Tu compareras trois réserves passives qui livrent l'eau lentement, sans pompe."
   },
-  "body": [
-    {
-      "kind": "infoRow",
-      "items": [
-        {
-          "fr": "Mèche : relie un réservoir au substrat"
-        },
-        {
-          "fr": "Bac à réserve : l'eau remonte depuis un faux fond"
-        },
-        {
-          "fr": "Olla : une paroi poreuse diffuse l'eau dans le sol"
-        }
-      ]
-    },
-    {
-      "kind": "keyPoints",
-      "items": [
-        {
-          "fr": "Prévois un trop-plein sur un bac à réserve."
-        },
-        {
-          "fr": "Mouille d'abord le substrat par le dessus, le temps que les racines descendent."
-        },
-        {
-          "fr": "Garde le réservoir opaque et propre."
-        },
-        {
-          "fr": "Une olla arrose surtout autour d'elle."
-        }
-      ]
-    },
-    {
-      "kind": "callout",
-      "text": {
-        "fr": "La remontée capillaire a une hauteur limitée. Un substrat trop haut ou trop grossier peut rester sec au-dessus du réservoir."
-      }
-    },
-    {
-      "kind": "doDont",
-      "do": [
-        {
-          "fr": "Contrôle l'humidité avant de remplir."
-        },
-        {
-          "fr": "Vérifie que la mèche touche toujours l'eau."
-        }
-      ],
-      "dont": [
-        {
-          "fr": "Ne promets pas une autonomie fixe."
-        },
-        {
-          "fr": "Ne laisse pas d'eau stagnante sans trop-plein."
-        }
-      ]
-    }
+  "brief": {
+    "fr": "Niveau 2, universel. Réécrite en écrans le 2026-12-08. Page de carrefour : elle compare mèche, bac à réserve et olla en une phrase chacun et renvoie vers culture-en-coco-par-meches, bac-auto-irrigant-sip-earthbox, olla et cones-d-arrosage-en-ceramique sans répéter leur contenu. Sources lues : WSU et UF (mèche, durée, plantes d'intérieur), Kentucky AEN-157 et Mississippi State (remontée capillaire, réserve), Arizona AZ1911 (olla). Aucune source lue ne compare ces systèmes sur un piment ni ne donne une autonomie fixe."
+  },
+  "body": [],
+  "related": [
+    "olla",
+    "cones-d-arrosage-en-ceramique",
+    "culture-en-coco-par-meches",
+    "bac-auto-irrigant-sip-earthbox",
+    "mesurer-l-humidite-du-sol",
+    "partir-en-vacances",
+    "goutte-a-goutte",
+    "combien-arroser"
   ],
-  "related": ["olla", "cones-d-arrosage-en-ceramique", "mesurer-l-humidite-du-sol"],
   "tags": [
     "arrosage",
     "reserve",
     "olla"
+  ],
+  "screens": [
+    {
+      "id": "le-point-commun",
+      "icon": "droplet",
+      "title": {
+        "fr": "Une réserve qui donne lentement"
+      },
+      "text": {
+        "fr": "Mèche, bac à réserve et olla gardent de l'eau de côté et la donnent peu à peu, sans pompe. Il faut quand même les remplir et regarder la plante."
+      },
+      "details": {
+        "text": {
+          "fr": "Chaque montage a sa propre page, avec ses sources : cette page aide à choisir. Mississippi State : même avec une réserve, les plantes demandent à être suivies, et la réserve vide arrête la montée de l'eau. Aucune source lue ne compare ces systèmes sur un piment."
+        },
+        "sources": [
+          {
+            "label": "Mississippi State University Extension, Subirrigated containers for the Mississippi gardener",
+            "url": "https://extension.msstate.edu/publications/subirrigated-containers-for-the-mississippi-gardener",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "meche",
+      "icon": "ruler",
+      "title": {
+        "fr": "La mèche"
+      },
+      "text": {
+        "fr": "Une mèche est une bande de tissu : un bout trempe dans l'eau, l'autre est enfoncé dans la terre. Dans la fibre de coco, lis « Culture en coco par mèches »."
+      },
+      "details": {
+        "text": {
+          "fr": "WSU : bandes de coton ou de vieux t-shirt, un bout dans le récipient d'eau, l'autre à environ trois pouces, soit sept centimètres, dans la terre humide, à tester plusieurs semaines avant un départ. UF : cordons de coton depuis un réservoir placé plus haut que les pots, conseillés pour des plantes d'intérieur."
+        },
+        "sources": [
+          {
+            "label": "Washington State University Extension, Vacation time and watering containers (2019)",
+            "url": "https://wpcdn.web.wsu.edu/extension/uploads/sites/57/2019/09/Vacation-Time-Watering-Containers.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Florida IFAS, Vacation plant care",
+            "url": "https://gardeningsolutions.ifas.ufl.edu/design/outdoor-living/vacation-plant-care/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bac",
+      "icon": "container",
+      "title": {
+        "fr": "Le bac à réserve"
+      },
+      "text": {
+        "fr": "Dans un bac à réserve, l'eau attend au fond et la terre la boit par le dessous, comme une éponge. Le détail est dans « Bac auto-irrigant »."
+      },
+      "details": {
+        "text": {
+          "fr": "Mississippi State : un puits d'eau au fond du contenant, d'où le mélange tire l'eau par capillarité, comme une éponge dans une assiette. Si la réserve se vide, la montée s'arrête."
+        },
+        "sources": [
+          {
+            "label": "Mississippi State University Extension, Subirrigated containers for the Mississippi gardener",
+            "url": "https://extension.msstate.edu/publications/subirrigated-containers-for-the-mississippi-gardener",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "olla",
+      "icon": "pot",
+      "title": {
+        "fr": "L'olla"
+      },
+      "text": {
+        "fr": "Une olla est un pot en terre cuite enterré et plein d'eau, qui suinte dans la terre autour. Elle arrose surtout autour d'elle : voir « Olla »."
+      },
+      "details": {
+        "text": {
+          "fr": "Arizona : l'eau traverse la paroi poreuse de la poterie non vernie et remplit la terre voisine, remplie à la main. Les plantes jeunes ont besoin d'un arrosage en plus pendant un mois ou plus. Source écrite pour des jardins désertiques, pas pour un pot de piment."
+        },
+        "sources": [
+          {
+            "label": "Nickel et Brischke, University of Arizona Cooperative Extension, Irrigating with ollas (AZ1911, 2021)",
+            "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1911-2021.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-hauteur",
+      "icon": "mountain",
+      "title": {
+        "fr": "L'eau ne monte pas très haut"
+      },
+      "text": {
+        "fr": "Par capillarité, l'eau monte dans la terre d'une dizaine de centimètres seulement. Plus les grains sont fins, plus elle monte."
+      },
+      "details": {
+        "text": {
+          "fr": "Kentucky AEN-157 : l'eau monte d'environ quatre pouces, soit dix centimètres, au-dessus du niveau du trou d'écoulement, et plus les particules sont petites, mieux elle défie la gravité. Cette mesure vient d'un bac de terreau avec tourbe, pas d'une coco ni d'une mèche. Une terre trop haute ou trop grossière peut donc rester sèche en haut : par prudence, touche la terre avant de te fier au système."
+        },
+        "sources": [
+          {
+            "label": "University of Kentucky Extension, AEN-157, Self-watering wicking container (Higgins)",
+            "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/AEN-157-Self-Watering-Wicking-Container--Remediated.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "choisir",
+      "icon": "scales",
+      "title": {
+        "fr": "Lequel choisir ?"
+      },
+      "text": {
+        "fr": "Choisis selon ton montage, pas selon un classement. Aucun test lu ne compare ces systèmes sur un piment."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Mèche : un seau à côté d'un pot."
+          },
+          {
+            "fr": "Bac à réserve : un pot conçu avec un fond d'eau."
+          },
+          {
+            "fr": "Olla : un pot de terre cuite enterré."
+          },
+          {
+            "fr": "Cône en céramique : voir « Cônes d'arrosage en céramique »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cette liste décrit seulement le montage de chaque système, d'après les fiches lues. Elle ne dit pas lequel donne la meilleure récolte."
+        },
+        "sources": [
+          {
+            "label": "Washington State University Extension, Vacation time and watering containers (2019)",
+            "url": "https://wpcdn.web.wsu.edu/extension/uploads/sites/57/2019/09/Vacation-Time-Watering-Containers.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Mississippi State University Extension, Subirrigated containers for the Mississippi gardener",
+            "url": "https://extension.msstate.edu/publications/subirrigated-containers-for-the-mississippi-gardener",
+            "grade": "B"
+          },
+          {
+            "label": "Nickel et Brischke, University of Arizona Cooperative Extension, Irrigating with ollas (AZ1911, 2021)",
+            "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1911-2021.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "combien-de-jours",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Combien de jours tiennent-ils ?"
+      },
+      "text": {
+        "fr": "Pour des plantes d'intérieur, une mèche ou une réserve gagne une à deux semaines. Pour un piment dehors, aucun chiffre sûr : essaie avant de partir."
+      },
+      "details": {
+        "text": {
+          "fr": "UF : un pot à réserve donne environ une à deux semaines, et une mèche depuis un seau ajoute environ deux semaines, pour des plantes d'intérieur. WSU : plus le pot est petit, plus il faut remplir souvent. Ces chiffres viennent de plantes d'intérieur et ne sont pas une autonomie à promettre. Voir « Partir en vacances »."
+        },
+        "sources": [
+          {
+            "label": "University of Florida IFAS, Vacation plant care",
+            "url": "https://gardeningsolutions.ifas.ufl.edu/design/outdoor-living/vacation-plant-care/",
+            "grade": "B"
+          },
+          {
+            "label": "Washington State University Extension, Vacation time and watering containers (2019)",
+            "url": "https://wpcdn.web.wsu.edu/extension/uploads/sites/57/2019/09/Vacation-Time-Watering-Containers.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a-surveiller",
+      "icon": "eye",
+      "title": {
+        "fr": "À surveiller"
+      },
+      "text": {
+        "fr": "Ces gestes évitent les pannes de ces systèmes."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Touche la terre avant de remplir."
+          },
+          {
+            "fr": "Vérifie que la mèche trempe toujours dans l'eau."
+          },
+          {
+            "fr": "Remplis la réserve avant qu'elle soit vide."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne laisse pas l'eau stagner sans trop-plein."
+          },
+          {
+            "fr": "N'ajoute pas d'engrais soluble dans la réserve."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Mississippi State : remplir la réserve avant qu'elle sèche, car la capillarité s'arrête sinon, et ne pas verser d'engrais soluble dans la réserve, qui peut faire monter les sels et brûler les racines. Kentucky : le trou d'écoulement fixe le niveau et empêche de surarroser. Toucher la terre avant de remplir est une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "Mississippi State University Extension, Subirrigated containers for the Mississippi gardener",
+            "url": "https://extension.msstate.edu/publications/subirrigated-containers-for-the-mississippi-gardener",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky Extension, AEN-157, Self-watering wicking container (Higgins)",
+            "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/AEN-157-Self-Watering-Wicking-Container--Remediated.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Washington State University Extension, Vacation time and watering containers (2019)",
+            "url": "https://wpcdn.web.wsu.edu/extension/uploads/sites/57/2019/09/Vacation-Time-Watering-Containers.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    }
   ]
 }
