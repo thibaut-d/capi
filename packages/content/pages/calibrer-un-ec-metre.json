@@ -39,7 +39,7 @@
         "fr": "Le liquide étalon"
       },
       "text": {
-        "fr": "Un EC-mètre se règle avec un liquide étalon, dont l'EC est connue et écrite sur le flacon. La valeur la plus courante est environ 1,41 mS/cm."
+        "fr": "Régler un EC-mètre s'appelle aussi le calibrer. On utilise un liquide étalon, dont l'EC est écrite sur le flacon, le plus souvent environ 1,41 mS/cm."
       },
       "block": {
         "kind": "infoRow",
@@ -57,7 +57,7 @@
       },
       "details": {
         "text": {
-          "fr": "Oklahoma State (hydroponie, B) : chaque solution étalon a une EC précise, le plus souvent 1,41 mS/cm ; on met la sonde dedans et on règle l'appareil à cette valeur. USDA ARS (B) : l'étalon le plus courant est le chlorure de potassium 0,01 M, qui vaut 1 412 µS/cm à 25 °C (certaines sources écrivent 1 409 ou 1 413, écart sans importance en usage normal) ; l'étalonnage sert à compenser le fait que la constante de la cellule n'est pas connue exactement et qu'elle change quand l'électrode vieillit. UMass (B) : tous les stylos d'EC et de pH doivent être calibrés. Le chiffre de ton flacon est celui de la notice."
+          "fr": "Oklahoma State (hydroponie, B) : chaque solution étalon a une EC précise, le plus souvent 1,41 mS/cm ; on met la sonde dedans et on règle l'appareil à cette valeur. USDA ARS (B) : l'étalon le plus courant est le chlorure de potassium 0,01 M, qui vaut 1 412 µS/cm à 25 °C (certaines sources écrivent 1 409 ou 1 413, écart sans importance pour un réglage normal en laboratoire) ; l'étalonnage sert à compenser le fait que la constante de la cellule n'est pas connue exactement et qu'elle change quand l'électrode vieillit. UMass (B) : tous les stylos d'EC et de pH doivent être calibrés. Le chiffre de ton flacon est celui de la notice."
         },
         "sources": [
           {
@@ -148,7 +148,7 @@
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Une fiche de serre accepte 5 % d'écart au plus"
+            "fr": "Dans une serre, on accepte 5 % d'écart au plus"
           },
           {
             "fr": "Au-delà : règle de nouveau"
@@ -183,7 +183,7 @@
         "fr": "La température"
       },
       "text": {
-        "fr": "L'EC change avec la chaleur : environ 2 % de plus par degré. Beaucoup d'appareils corrigent seuls vers 25 °C, d'autres non : la notice le dit."
+        "fr": "L'EC change avec la chaleur : environ 2 % de plus par degré. Beaucoup d'appareils corrigent seuls vers une température de référence, souvent 25 °C."
       },
       "block": {
         "kind": "infoRow",
@@ -201,7 +201,7 @@
       },
       "details": {
         "text": {
-          "fr": "USDA ARS (B) : la conductivité d'une solution change avec la température ; on la ramène à une température de référence, 25 °C ou 20 °C, avec un coefficient d'environ 2,1 % par degré pour la plupart des eaux (la valeur apparente est trop haute de 2,1 % par degré au-dessus de la référence, trop basse en dessous) ; beaucoup de conductimètres compensent seuls si la sonde porte une thermistance, mais une thermistance inexacte ou un mauvais étalonnage sont une source d'erreur majeure. Les calculs manuels de la page ARS ne sont pas repris. Les deux conseils « liquides à peu près à la même température » et « note la température » sont des prudences de la page, cohérentes avec « Mesurer l'EC »."
+          "fr": "USDA ARS (B) : la conductivité d'une solution change avec la température ; on la ramène à une température de référence, 25 °C ou 20 °C, avec un coefficient d'environ 2,1 % par degré pour la plupart des eaux (la valeur apparente est trop haute de 2,1 % par degré au-dessus de la référence, trop basse en dessous) ; beaucoup de conductimètres compensent seuls si la sonde porte une thermistance, mais une thermistance inexacte ou un mauvais étalonnage sont une source d'erreur majeure. Les calculs manuels de la page ARS ne sont pas repris. La page ARS est un texte de laboratoire sur les eaux : aucune fiche lue ne mesure l'effet de la température sur un stylo de culture dans un terreau. Le « 2 % » du visible arrondit 2,1 % par degré Celsius. Les deux conseils « liquides à peu près à la même température » et « note la température » sont des prudences de la page, cohérentes avec « Mesurer l'EC »."
         },
         "sources": [
           {

@@ -39,7 +39,7 @@
         "fr": "Après chaque mesure"
       },
       "text": {
-        "fr": "Rince le bout de la sonde après chaque mesure. Essuie-le sans frotter : la partie sensible est fragile."
+        "fr": "La sonde est le bout du stylo qui touche le liquide. Rince-la après chaque mesure, sans frotter : la partie sensible est fragile."
       },
       "block": {
         "kind": "doDont",
@@ -51,12 +51,12 @@
             "fr": "Essuie-le avec un papier doux, en tapotant"
           },
           {
-            "fr": "Par prudence, évite de toucher le bulbe de verre avec les doigts"
+            "fr": "Par prudence, évite de toucher la petite boule de verre du bout avec les doigts"
           }
         ],
         "dont": [
           {
-            "fr": "Ne frotte pas le bout"
+            "fr": "Ne frotte pas le bout pour l'essuyer"
           },
           {
             "fr": "Ne laisse pas sécher du liquide sur la sonde"
@@ -98,7 +98,7 @@
         "fr": "Ranger la sonde de pH"
       },
       "text": {
-        "fr": "Une sonde de pH se range humide, dans un liquide de conservation. Jamais au sec, jamais dans de l'eau pure."
+        "fr": "Une sonde de pH à bulbe de verre se range humide, dans un liquide de conservation. Jamais dans de l'eau pure."
       },
       "block": {
         "kind": "doDont",
@@ -115,7 +115,7 @@
         ],
         "dont": [
           {
-            "fr": "Ne la range pas sèche"
+            "fr": "Ne la laisse pas sécher, sauf si ta notice dit qu'elle se range à sec"
           },
           {
             "fr": "Ne la range pas dans de l'eau distillée ou du robinet"
@@ -166,7 +166,7 @@
             "fr": "Rince-la à l'eau après chaque mesure"
           },
           {
-            "fr": "Garde-la propre : sels, huile et saleté faussent le chiffre"
+            "fr": "Garde-la propre : sels, huile et saleté peuvent fausser le chiffre"
           },
           {
             "fr": "Rien ne dit que le liquide de conservation du pH convient aussi à l'EC"
@@ -175,7 +175,7 @@
       },
       "details": {
         "text": {
-          "fr": "Oklahoma State (hydroponie, B) : rincer la sonde d'EC à l'eau du robinet puis la ranger dans un liquide de nettoyage de sonde. Bluelab (D) : des dépôts de saleté, d'huile et de sels s'accumulent sur les capteurs et faussent les chiffres ; le liquide de conservation KCl n'est décrit que pour la sonde de pH. USDA ARS (B) : la constante de la cellule change quand l'électrode vieillit, ce que l'étalonnage compense (voir « Calibrer un EC-mètre »). Aucune fiche de grade A à C lue ne donne de liquide de rangement précis pour une sonde d'EC de stylo."
+          "fr": "Oklahoma State (hydroponie, B) : rincer la sonde d'EC à l'eau du robinet puis la ranger dans un liquide de nettoyage de sonde. Bluelab (D) : des dépôts de saleté, d'huile et de sels s'accumulent sur les capteurs et faussent les chiffres ; le liquide de conservation KCl n'est décrit que pour la sonde de pH. USDA ARS (B) : la constante de la cellule change quand l'électrode vieillit, ce que l'étalonnage compense (voir « Calibrer un EC-mètre »). Aucune source de grade A à C lue n'écrit que la saleté fausse une sonde d'EC, ni ne donne de liquide de rangement précis pour une sonde d'EC de stylo."
         },
         "sources": [
           {
@@ -203,7 +203,7 @@
         "fr": "Nettoyer une sonde sale"
       },
       "text": {
-        "fr": "Une sonde sale répond lentement ou saute. Un adulte la nettoie doucement, avec de l'eau, avant tout produit."
+        "fr": "Une sonde sale répond lentement ou saute. Un adulte la nettoie doucement à l'eau, sans autre produit que ceux de la notice."
       },
       "block": {
         "kind": "stepFlow",
@@ -215,7 +215,7 @@
             "fr": "Rince le bout sous l'eau du robinet pendant quelques minutes."
           },
           {
-            "fr": "Frotte les saletés visibles avec une brosse très douce, sans forcer."
+            "fr": "Si de la saleté reste visible, un adulte la retire en tapotant avec une brosse très douce, sans forcer."
           },
           {
             "fr": "Rince encore, puis règle l'appareil de nouveau."
@@ -274,11 +274,11 @@
         "fr": "Durée de vie d'une sonde"
       },
       "text": {
-        "fr": "Une sonde de pH s'use : on compte un à trois ans de bon service. Un adulte la remplace quand elle ne se règle plus, même propre."
+        "fr": "Une sonde de pH s'use : au mieux un à trois ans. Quand elle ne se règle plus, même propre, un adulte remplace la sonde ou le stylo."
       },
       "details": {
         "text": {
-          "fr": "Oklahoma State (aliments, B) : toutes les sondes de pH ont une durée de vie finie ; même dans le meilleur cas, on peut compter environ un à trois ans, et l'usage, bon ou mauvais, pèse beaucoup. Les appareils à sonde détachable permettent de ne changer que la sonde. Bluelab (D) : une bonne tenue et un réglage régulier prolongent la vie, mais le verre et la jonction changent avec le temps ; la page ne donne ni durée ni critère de remplacement. NMSU (B) : avec de bons soins, la sonde dure la vie prévue du produit. Ces durées sont celles de laboratoires alimentaires, pas de stylos de culture : aucune fiche de grade A à C lue ne donne la durée d'une sonde d'EC."
+          "fr": "Oklahoma State (aliments, B) : toutes les sondes de pH ont une durée de vie finie ; même dans le meilleur cas, on peut compter environ un à trois ans, et l'usage, bon ou mauvais, pèse beaucoup. Les appareils à sonde détachable permettent de ne changer que la sonde. Bluelab (D) : une bonne tenue et un réglage régulier prolongent la vie, mais le verre et la jonction changent avec le temps ; la page ne donne ni durée ni critère de remplacement. NMSU (B) : avec de bons soins, la sonde dure la vie prévue du produit. Le critère de remplacement est une prudence de la page : Oklahoma State conseille de nettoyer d'abord, aucune fiche lue ne donne un critère de remplacement. Ces durées sont celles de laboratoires alimentaires, pas de stylos de culture : aucune fiche de grade A à C lue ne donne la durée d'une sonde d'EC."
         },
         "sources": [
           {
