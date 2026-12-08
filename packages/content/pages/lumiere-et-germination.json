@@ -1,0 +1,216 @@
+{
+  "id": "lumiere-et-germination",
+  "domain": "02-graines-et-germination",
+  "title": {
+    "fr": "Lumière et germination"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras si une graine de piment a besoin de lumière pour germer, et quand la pousse en a besoin."
+  },
+  "brief": {
+    "fr": "Précise que la graine de piment germe dans le noir sous le terreau, ce que disent les rares essais de lumière sur Capsicum (lumière rouge de laboratoire, un chinense de Bolivie), et que la lumière devient essentielle dès la levée (étiolement). Message principal : le noir ne gêne pas la germination du piment, l'attente sans lampe après la levée si. Forme attendue : écrans courts, comparaison piment / cas particuliers."
+  },
+  "body": [],
+  "related": [
+    "premiere-lumiere",
+    "eviter-les-plantules-qui-filent",
+    "le-germoir-ideal",
+    "comment-germe-une-graine",
+    "que-faire-juste-apres-la-levee",
+    "duree-d-eclairage",
+    "germination"
+  ],
+  "tags": [
+    "germination",
+    "lumière",
+    "semis"
+  ],
+  "screens": [
+    {
+      "id": "dans-le-noir",
+      "icon": "sun",
+      "title": {
+        "fr": "Dans le noir, ça germe"
+      },
+      "text": {
+        "fr": "Une graine de piment n'a pas besoin de lumière pour germer. Enterrée sous le terreau, elle germe très bien dans le noir."
+      },
+      "details": {
+        "text": {
+          "fr": "Chile Pepper Institute (NMSU) : les graines elles-mêmes n'ont pas besoin de lumière pour germer, alors que les plantules, une fois germées, en ont besoin. Zaghdoud et al. 2023 : des graines de piment mises à tremper dans le noir à 25 °C ont germé à 88 % au bout de 96 heures (graines témoins, sur papier filtre humide, cinq lots de 50 graines). Une germination élevée s'obtient donc dans le noir. L'étude ne porte pas sur toutes les espèces de piment, et la variété n'est pas relevée ici. Aucune source lue ne compare des graines enterrées et des graines à la lumière dans un godet.",
+          "en": "Chile Pepper Institute (NMSU): the seeds themselves do not need light to germinate, whereas the seedlings need it once germinated. Zaghdoud et al. 2023: pepper seeds kept in darkness at 25 °C germinated at 88% after 96 hours (control seeds, on moist filter paper, five lots of 50 seeds). No source read compares buried seeds with seeds in light in a pot."
+        },
+        "sources": [
+          {
+            "label": "Chile Pepper Institute (NMSU), Special seed starting instructions",
+            "url": "https://cpi.nmsu.edu/chile-info/growing-chile-pages/special-seed-starting-instructions.html",
+            "grade": "B"
+          },
+          {
+            "label": "Zaghdoud et al. 2023, Red LED light improves pepper seed radicle emergence and growth (IJMS 24:4779)",
+            "url": "https://doi.org/10.3390/ijms24054779",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lumiere-rouge",
+      "icon": "science",
+      "figure": {
+        "value": "15",
+        "unit": "min",
+        "label": {
+          "fr": "de lumière rouge, en laboratoire"
+        }
+      },
+      "title": {
+        "fr": "Un coup de lumière rouge"
+      },
+      "text": {
+        "fr": "En laboratoire, un court éclairage rouge a fait sortir la racine un peu plus vite. Ce n'est pas nécessaire, et tu n'as rien à faire à la maison."
+      },
+      "details": {
+        "text": {
+          "fr": "Zaghdoud et al. 2023 : les auteurs rappellent que la germination des petites graines, piment compris, est sous le contrôle du phytochrome, un pigment qui perçoit la lumière. Ils ont éclairé des graines imbibées sur papier filtre avec une LED rouge de 660 nm pendant 15 minutes, puis les ont gardées dans le noir à 25 °C. À 96 heures, 93 % des graines éclairées avaient germé contre 88 % des graines témoins. À 67 heures, il y avait 2,4 fois plus de racines sorties. Le test de viabilité ne différait pas de façon significative (90 % contre 86 %). C'est un essai de laboratoire sur papier, avec une LED précise : il ne dit pas qu'une lampe de semis allumée sur un godet aide, ni qu'elle ne nuit pas.",
+          "en": "Zaghdoud et al. 2023: red LED (660 nm) for 15 minutes on imbibed seeds on filter paper, then darkness at 25 °C. At 96 hours, 93% germination against 88% for controls, and 2.4 times more emerged radicles at 67 hours. Laboratory trial, not a pot."
+        },
+        "sources": [
+          {
+            "label": "Zaghdoud et al. 2023, Red LED light improves pepper seed radicle emergence and growth (IJMS 24:4779)",
+            "url": "https://doi.org/10.3390/ijms24054779",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-piment-sensible",
+      "icon": "flask",
+      "title": {
+        "fr": "Un piment sensible à la lumière"
+      },
+      "text": {
+        "fr": "Un essai sur un chinense de Bolivie a vu presque la moitié des graines germer sous lumière à 30 °C. Sans cet éclairage, elles ne germaient pas : c'est un cas particulier."
+      },
+      "details": {
+        "text": {
+          "fr": "Sato, Yazawa et Namiki 1984, résumé lu seulement : sur une accession bolivienne de Capsicum chinense, des graines trempées ne germaient pas à 30 °C constants. Sous lumière, presque la moitié germaient, et les auteurs les ont classées « sensibles à la lumière ». Des changements répétés de température faisaient germer des graines aussi dans le noir. Ce résultat porte sur une seule accession : il ne contredit pas la règle générale du Chile Pepper Institute et ne dit rien sur les autres chinense. Le texte intégral n'a pas été lu.",
+          "en": "Sato, Yazawa and Namiki 1984, abstract only: a Bolivian Capsicum chinense accession did not germinate at a constant 30 °C; nearly half germinated under light; temperature alternations also induced germination in the dark. One accession only."
+        },
+        "sources": [
+          {
+            "label": "Sato, Yazawa et Namiki 1984, Germination Characteristics of the Bolivian Pepper No. 3341 (Environ. Control Biol. 22)",
+            "url": "https://www.jstage.jst.go.jp/article/ecb1963/22/2-3/22_2-3_25/_article",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-de-lampe-avant",
+      "icon": "eye",
+      "title": {
+        "fr": "Pas de lampe avant la levée"
+      },
+      "text": {
+        "fr": "Pour la germination, la lampe n'apporte rien de nécessaire. Garde-la pour le moment où la pousse sort du terreau."
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State : si aucune lampe n'a servi pendant la germination, il faut en ajouter dès que la germination a eu lieu. Chile Pepper Institute : les graines n'ont pas besoin de lumière, les plantules oui. Aucune source lue n'interdit d'éclairer un plateau avant la levée, ni ne dit que cela abîme les graines : « pas de lampe » est une consigne de simplicité de la page « Première lumière », où la discussion est faite.",
+          "en": "Utah State: if no light was used during germination, add it as soon as germination has occurred. No source read forbids lighting a tray before emergence."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors IV, seedling culture and transplanting",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-seeding-culture-and-transplanting",
+            "grade": "B"
+          },
+          {
+            "label": "Chile Pepper Institute (NMSU), Special seed starting instructions",
+            "url": "https://cpi.nmsu.edu/chile-info/growing-chile-pages/special-seed-starting-instructions.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "des-la-levee",
+      "icon": "sun",
+      "title": {
+        "fr": "Dès la levée, il en faut"
+      },
+      "text": {
+        "fr": "Dès que la pousse sort de terre, elle a besoin de beaucoup de lumière. Une fenêtre en donne souvent trop peu."
+      },
+      "details": {
+        "text": {
+          "fr": "Chile Pepper Institute : les plantules ont besoin de lumière suffisante, le rebord de fenêtre en donne souvent trop peu, et une fenêtre claire plein sud, ensoleillée toute la journée, suffit en général. Clemson : 16 à 18 heures de lumière vive pour des plants trapus. Utah State : ajouter une lampe dès la germination. « Plein sud » vaut pour l'hémisphère nord, ces fiches venant des États-Unis. Les durées d'éclairage sont dans « Durée d'éclairage ».",
+          "en": "Chile Pepper Institute: seedlings need adequate light, a windowsill is often insufficient, a bright south-facing window with sun all day is usually sufficient. Clemson: 16 to 18 hours of bright light."
+        },
+        "sources": [
+          {
+            "label": "Chile Pepper Institute (NMSU), Special seed starting instructions",
+            "url": "https://cpi.nmsu.edu/chile-info/growing-chile-pages/special-seed-starting-instructions.html",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson HGIC, Starting seeds indoors (HGIC 1259)",
+            "url": "https://hgic.clemson.edu/factsheet/starting-seeds-indoors/",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors IV, seedling culture and transplanting",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-seeding-culture-and-transplanting",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "si-tu-attends",
+      "icon": "clock",
+      "title": {
+        "fr": "Si tu attends, elle s'étire"
+      },
+      "text": {
+        "fr": "Une pousse laissée dans la pénombre cherche la lumière : elle devient longue, fine et penchée. On dit qu'elle s'étiole."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Regarde ton plateau chaque jour pour voir la première pousse."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne laisse pas une pousse sortie dans le noir en attendant les autres."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Clemson : une lumière faible donne des plantules longues, faibles, qui tombent, et les plants sur un rebord de fenêtre ont tendance à devenir très hauts. Utah State : une lumière trop faible est souvent la cause de plants hauts et maigres, difficiles à tenir droits. Aucune source lue ne dit en combien de jours une pousse sans lumière s'étire, ni si elle s'en remet. Regarder chaque jour est une prudence de la page. Pour la suite, voir « Éviter les plantules qui filent ».",
+          "en": "Clemson: low light gives long, weak seedlings that topple. Utah State: poor light is often the cause of tall, skinny plants. No source read says how many days it takes."
+        },
+        "sources": [
+          {
+            "label": "Clemson HGIC, Starting seeds indoors (HGIC 1259)",
+            "url": "https://hgic.clemson.edu/factsheet/starting-seeds-indoors/",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors IV, seedling culture and transplanting",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-seeding-culture-and-transplanting",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

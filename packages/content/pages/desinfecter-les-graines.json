@@ -1,0 +1,343 @@
+{
+  "id": "desinfecter-les-graines",
+  "domain": "02-graines-et-germination",
+  "title": {
+    "fr": "Désinfecter les graines"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras pourquoi et comment un adulte peut désinfecter des graines, et ce que cela risque pour leur germination."
+  },
+  "brief": {
+    "fr": "Explique pourquoi désinfecter des graines (maladies transmises par la graine : tache bactérienne, virus de la mosaïque), les méthodes documentées sur piment (eau chaude, Javel diluée, phosphate trisodique) avec leurs risques pour la germination, et ce qu'on ne sait pas. Aucune dose ni durée sans source A ou B lue ; Javel alignée sur « Hygiène du matériel » (étiquette, dilution lue, jamais de mélange) ; un adulte manipule, gants ; produit jamais pour l'enfant. Les sources lues sont des fiches américaines de producteurs : la page le dit. Forme attendue : écrans courts, étapes pour l'eau chaude."
+  },
+  "body": [],
+  "related": [
+    "hygiene-du-materiel",
+    "tester-la-viabilite-d-un-lot",
+    "moisissure-sur-les-graines",
+    "fonte-des-semis",
+    "virus-tmv-tswv",
+    "extraire-les-graines",
+    "secher-ses-graines",
+    "lire-un-sachet-de-graines"
+  ],
+  "tags": [
+    "graines",
+    "désinfection",
+    "sécurité",
+    "maladies"
+  ],
+  "screens": [
+    {
+      "id": "pourquoi",
+      "icon": "shield",
+      "title": {
+        "fr": "Pourquoi désinfecter ?"
+      },
+      "text": {
+        "fr": "Certaines maladies du piment voyagent avec la graine, collées dessus ou cachées dedans. Un lot infecté peut les apporter dans ton semis."
+      },
+      "details": {
+        "text": {
+          "fr": "UConn : la bactérie de la tache bactérienne du piment, Xanthomonas campestris pv. vesicatoria, arrive dans les cultures par des graines et des plants infectés, et peut survivre un ou deux hivers sur des débris ou des mauvaises herbes. Cornell cite la tache bactérienne du piment parmi les maladies portées par la graine. OSU Extension : les principales bactéries de la tache bactérienne et de la tache à Pseudomonas sont portées à la surface de la graine. UC IPM : une graine contaminée est une source importante de virus de la mosaïque, qui se trouve sur la coque de la graine et ne passe pas par des insectes ni des champignons. Ces fiches sont écrites pour des producteurs, surtout américains. Aucune source lue ne dit quelle part des semis de piment d'un jardin vient d'une graine infectée.",
+          "en": "UConn: the bacterial spot bacterium arrives in infected seed and transplants. Cornell lists bacterial spot of pepper among seed-borne diseases. OSU: the main pathogens are carried on the seed surface. UC IPM: contaminated seed is a major source of tobamoviruses, on the seed coat."
+        },
+        "sources": [
+          {
+            "label": "UConn IPM, Preventing bacterial diseases of vegetables with hot-water seed treatment",
+            "url": "https://ipm.cahnr.uconn.edu/?p=1859",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell Vegetables (McGrath), Treatments for managing bacterial pathogens in vegetable seed",
+            "url": "https://www.vegetables.cornell.edu/?p=859",
+            "grade": "B"
+          },
+          {
+            "label": "OSU Extension, Hot water and chlorine treatments eradicate bacterial plant pathogens on vegetable seeds",
+            "url": "https://cfaes.osu.edu/fact-sheet/hot-water-and-chlorine-treatments-eradicate-bacterial-plant-pathogens-vegetable-seeds",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Peppers: tobamovirus diseases",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/tobamovirus-diseases/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-adulte",
+      "icon": "glove",
+      "title": {
+        "fr": "Un adulte s'en occupe"
+      },
+      "text": {
+        "fr": "Cette page est pour un adulte. L'enfant ne touche ni les produits ni l'eau chaude."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "L'adulte porte des gants et lit l'étiquette du produit."
+          },
+          {
+            "fr": "Il range les produits hors de portée des enfants."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne mélange jamais la Javel avec un autre produit."
+          },
+          {
+            "fr": "Ne mets jamais un produit dans une bouteille de boisson."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Ces consignes sont des prudences de bon sens, les mêmes que dans « Hygiène du matériel » : l'adulte prépare et manipule, l'enfant ne touche à rien. Les fiches lues ici décrivent des gestes de producteurs et ne parlent pas d'enfants. Cornell et OSU n'ont aucun conseil sur les gants ou l'aération pour la Javel : « gants » et « étiquette » sont notre prudence. Le risque d'ébouillantage de l'eau chaude n'est pas non plus écrit dans les fiches lues.",
+          "en": "Common-sense precautions, same as the page on cleaning equipment. The sources read describe grower practice and say nothing about children, gloves or ventilation."
+        },
+        "sources": [
+          {
+            "label": "Cornell Vegetables (McGrath), Treatments for managing bacterial pathogens in vegetable seed",
+            "url": "https://www.vegetables.cornell.edu/?p=859",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eau-chaude",
+      "icon": "thermometer",
+      "figure": {
+        "value": "50",
+        "unit": "°C",
+        "label": {
+          "fr": "pendant 25 minutes, très précis"
+        }
+      },
+      "title": {
+        "fr": "L'eau chaude"
+      },
+      "text": {
+        "fr": "L'eau chaude évite tout produit, mais exige une température très précise. Compte de 50 à 51 °C pendant 25 à 30 minutes."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "L'adulte chauffe l'eau à la bonne température, avec un thermomètre précis."
+          },
+          {
+            "fr": "Il y plonge les graines dans un linge ou une boule à thé."
+          },
+          {
+            "fr": "Il remue et surveille la température tout le temps."
+          },
+          {
+            "fr": "Il refroidit les graines sous l'eau du robinet."
+          },
+          {
+            "fr": "Il les sèche sur du papier absorbant."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell et UConn : graines de piment à 50 °C (122 °F) pendant 25 minutes. OSU Extension : 51 °C (125 °F) pendant 30 minutes, après 10 minutes de préchauffage à 37 °C, avec une température tenue à plus ou moins 0,5 °C, ce que la fiche appelle critique, puis un rinçage de 5 minutes à l'eau froide. Cornell : bain-marie de précision si possible, sinon plaque chauffante avec thermomètre de laboratoire ou grande casserole ; graines dans une boule à thé ou un linge avec un poids, sans toucher le fond ; compter le temps seulement quand la température est stable ; refroidir sous l'eau du robinet, sécher à l'air sur du papier absorbant vers 21 à 24 °C (70 à 75 °F). UConn : ne pas dépasser la température conseillée. Les deux réglages (50 °C pendant 25 minutes, 51 °C pendant 30 minutes) viennent de fiches différentes qui ne s'expliquent pas. L'eau chaude peut atteindre les bactéries à l'intérieur de la graine, que la Javel n'atteint pas (UConn, Cornell). Les fiches décrivent un matériel de producteur : aucune ne teste une casserole de cuisine.",
+          "en": "Cornell and UConn: 50 °C (122 °F) for 25 minutes. OSU: 51 °C (125 °F) for 30 minutes after 10 minutes at 37 °C, tolerance 0.5 °C, then cold rinse 5 minutes. Hot water can reach bacteria inside the seed, chlorine cannot."
+        },
+        "sources": [
+          {
+            "label": "Cornell Vegetables (McGrath), Treatments for managing bacterial pathogens in vegetable seed",
+            "url": "https://www.vegetables.cornell.edu/?p=859",
+            "grade": "B"
+          },
+          {
+            "label": "UConn IPM, Preventing bacterial diseases of vegetables with hot-water seed treatment",
+            "url": "https://ipm.cahnr.uconn.edu/?p=1859",
+            "grade": "B"
+          },
+          {
+            "label": "OSU Extension, Hot water and chlorine treatments eradicate bacterial plant pathogens on vegetable seeds",
+            "url": "https://cfaes.osu.edu/fact-sheet/hot-water-and-chlorine-treatments-eradicate-bacterial-plant-pathogens-vegetable-seeds",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "javel",
+      "icon": "flask",
+      "title": {
+        "fr": "La Javel diluée"
+      },
+      "text": {
+        "fr": "La Javel diluée n'agit qu'à la surface de la graine. Les durées conseillées vont de 1 à 40 minutes, et la dose dépend de la Javel."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "L'adulte lit sur l'étiquette le chlore actif et la dilution."
+          },
+          {
+            "fr": "Il rince longuement les graines à l'eau claire."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Sans dilution indiquée sur l'étiquette, n'utilise pas de Javel."
+          },
+          {
+            "fr": "Ne traite pas des graines enrobées ou déjà traitées."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell : seulement des Clorox américains précis (7,85 % et 5,84 % de chlore disponible), à 10 000 ppm environ, soit 16,7 ou 22,2 onces liquides par gallon d'eau, un gallon par livre de graines, 40 minutes en remuant, 5 minutes de rinçage, séchage, graines remises dans un emballage neuf, solution refaite à chaque lot. OSU Extension : 25 onces de Clorox pour 100 onces d'eau avec une cuillère à café d'un agent mouillant, une minute en remuant, 5 minutes de rinçage à l'eau froide courante ; après l'eau chaude, un trempage d'une minute dans de l'eau de Javel à 20 % (une part de Javel à 5,25 % pour quatre parts d'eau). Ces deux fiches se contredisent sur la durée, 40 minutes ou une minute, sans l'expliquer. Elles ne valent que pour la force de la Javel qu'elles citent : la Javel d'ici est en général moins concentrée, d'après « Hygiène du matériel », donc ces rapports ne s'y appliquent pas tels quels et la page n'en donne pas. Même règle que pour les pots : sans dilution lue sur l'étiquette, pas de Javel. OSU recommande le chlore pour le piment parce que les bactéries sont à la surface de la graine. Cornell : la solution n'atteint pas les bactéries sous la coque.",
+          "en": "Cornell: labeled Clorox formulations only, about 10,000 ppm, 40 minutes, rinse 5 minutes. OSU: 25 oz Clorox with 100 oz water and surfactant, 1 minute, rinse 5 minutes. They disagree on duration. Strength differs by country: read the label."
+        },
+        "sources": [
+          {
+            "label": "Cornell Vegetables (McGrath), Treatments for managing bacterial pathogens in vegetable seed",
+            "url": "https://www.vegetables.cornell.edu/?p=859",
+            "grade": "B"
+          },
+          {
+            "label": "OSU Extension, Hot water and chlorine treatments eradicate bacterial plant pathogens on vegetable seeds",
+            "url": "https://cfaes.osu.edu/fact-sheet/hot-water-and-chlorine-treatments-eradicate-bacterial-plant-pathogens-vegetable-seeds",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "phosphate-trisodique",
+      "icon": "science",
+      "title": {
+        "fr": "Le phosphate trisodique"
+      },
+      "text": {
+        "fr": "Un lavage dans une solution diluée de phosphate trisodique peut ôter le virus de la mosaïque collé sur la graine. Cette page ne donne aucune dose, faute de source fiable."
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : le virus est sur la coque de la graine, et une graine contaminée se nettoie en la lavant avec des solutions diluées de phosphate trisodique. La fiche ne donne ni concentration, ni durée, ni mode d'emploi. Le résumé d'une étude de 1981 sur le virus de la mosaïque du tabac dans la graine de piment (revue Plant Disease, APS) n'a pas pu être ouvert : il est noté dans les tentatives sans succès. Aucune dose n'est donc donnée ici. Le produit est un produit chimique : un adulte, avec les gants et l'étiquette du fabricant, comme pour la Javel (prudence de la page).",
+          "en": "UC IPM: virus sits on the seed coat, contaminated seed can be cleaned by washing with dilute trisodium phosphate; no concentration or time given. No dose is given on this page."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Peppers: tobamovirus diseases",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/tobamovirus-diseases/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-risque",
+      "icon": "scales",
+      "title": {
+        "fr": "Le risque pour la germination"
+      },
+      "text": {
+        "fr": "Le traitement peut abîmer des graines vieilles ou fragiles. Teste d'abord quelques graines traitées et non traitées : elles doivent lever à peu près pareil."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Pas sur des graines enrobées ou déjà traitées."
+          },
+          {
+            "fr": "Pas sur de vieilles graines."
+          },
+          {
+            "fr": "Jamais deux fois à l'eau chaude : ça peut les tuer."
+          },
+          {
+            "fr": "Traite peu avant de semer."
+          },
+          {
+            "fr": "Compare toujours avec des graines non traitées."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "OSU Extension : l'eau chaude peut abîmer des graines pré-traitées, vieilles ou de mauvaise qualité ; traiter 50 graines sur 100 de chaque lot, semer les deux groupes séparément et comparer : ils devraient être à moins de 5 % l'un de l'autre. UConn : tester un échantillon de 100 graines de chaque lot avant de traiter tout le lot ; le piment est considéré comme plus fragile, et dans un essai d'UConn, des graines de piment traitées ont levé à 95 % contre 94 % pour les non traitées. Cornell : un lot venu de plantes stressées peut mal supporter l'eau chaude, ce qui est rare pour le piment ; ne pas traiter une graine enrobée, traitée à un fongicide ou déjà traitée à l'eau chaude, car un second traitement peut la tuer ; ne pas traiter de vieilles graines ; la Javel peut stimuler la germination, mais des graines séchées et gardées trop longtemps perdent en germination ; traiter peu avant le semis ; traiter soi-même annule la garantie du semencier. « Compare toujours » est la règle de ces fiches reprise par la page. Pour compter la levée, voir « Tester la viabilité d'un lot ».",
+          "en": "OSU: treat 50 of 100 seeds, the groups should be within 5%. UConn: test a 100-seed sample, treated pepper 95% vs 94% untreated. Cornell: no coated, fungicide-treated, old or already hot-water-treated seed; treat shortly before sowing."
+        },
+        "sources": [
+          {
+            "label": "OSU Extension, Hot water and chlorine treatments eradicate bacterial plant pathogens on vegetable seeds",
+            "url": "https://cfaes.osu.edu/fact-sheet/hot-water-and-chlorine-treatments-eradicate-bacterial-plant-pathogens-vegetable-seeds",
+            "grade": "B"
+          },
+          {
+            "label": "UConn IPM, Preventing bacterial diseases of vegetables with hot-water seed treatment",
+            "url": "https://ipm.cahnr.uconn.edu/?p=1859",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell Vegetables (McGrath), Treatments for managing bacterial pathogens in vegetable seed",
+            "url": "https://www.vegetables.cornell.edu/?p=859",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "search",
+      "title": {
+        "fr": "Ce qu'on ne sait pas"
+      },
+      "text": {
+        "fr": "Plusieurs gestes courants n'ont pas de dose fiable. Le plus sûr reste de semer des graines saines dans un terreau neuf et des pots propres."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Eau oxygénée : aucune dose pour désinfecter n'est donnée ici."
+          },
+          {
+            "fr": "Phosphate trisodique : aucune dose n'est donnée ici."
+          },
+          {
+            "fr": "Javel d'ici : lis l'étiquette, sans dilution lue, pas de Javel."
+          },
+          {
+            "fr": "On ne sait pas si cela change quoi que ce soit pour un semis en pot."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State : pour la fonte des semis, partir de graines saines, d'un milieu stérile et de pots désinfectés ; la fiche ne décrit pas de désinfection de graines. Cornell mentionne ensuite un fongicide en poudre ou en bouillie contre la fonte, dont aucune dose n'est reprise ici. L'eau oxygénée est utilisée en recherche pour faire germer plus vite des graines de piment, pas pour les désinfecter : aucune source lue ne lui donne une dose de désinfection. Voir « Hygiène du matériel » pour les pots et les outils.",
+          "en": "Penn State: start from healthy seed, sterile medium and disinfected pots; it does not describe seed disinfection. No source read gives a disinfecting dose for hydrogen peroxide, and none measures the benefit for a potted seedling."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Safeguard your seedlings from damping-off",
+            "url": "https://extension.psu.edu/safeguard-your-seedlings-from-damping-off",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell Vegetables (McGrath), Treatments for managing bacterial pathogens in vegetable seed",
+            "url": "https://www.vegetables.cornell.edu/?p=859",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

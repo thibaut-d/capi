@@ -2816,3 +2816,21 @@ Trois pages reprennent une photo libre déjà au manifeste (toile de tétranyque
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Prompt : Photographie éditoriale réaliste, lumière douce de fin de journée. Un jeune plant de piment en pot dehors, sur une feuille de grands trous irréguliers aux bords lisses et une traînée brillante qui sèche en argent, et une limace grise sur le bord du pot. Fond calme. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
+
+## Lot Graines et germination du 2026-12-08
+
+### guide/quand-retirer-le-dome/buee-sur-le-couvercle.webp
+- Statut : todo
+- Écran : quand-retirer-le-dome / la-buee (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Un plateau de semis avec un dôme transparent dont l'intérieur est couvert de buée et de gouttes, et en dessous de petits godets de terreau humide. Fond neutre calme. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
+
+### guide/tester-la-viabilite-d-un-lot/essuie-tout-roule.webp
+- Statut : todo
+- Écran : tester-la-viabilite-d-un-lot / prepare-le-test (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Un essuie-tout humide déroulé sur une table, avec dix graines de piment pâles et plates, bien espacées, dont trois ont une petite racine blanche sortie. À côté, un sachet refermable transparent. Fond neutre calme. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
