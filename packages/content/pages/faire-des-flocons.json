@@ -11,7 +11,7 @@
     "fr": "Tu sauras faire des flocons de piment avec des piments bien secs, sans te brûler."
   },
   "brief": {
-    "fr": "Flocons de piment : piments secs émiettés. Sources B : University of Illinois Extension 2025 (queues retirées, mixeur ou robot par petits coups, graines au choix, bocal étiqueté, température ambiante, six mois pour le meilleur goût), NMSU H-236 (les flocons gardent mieux la couleur que la poudre, lumière et oxygène blanchissent, chaleur accélère la perte ; contexte commercial), CSU et NCHFP (séchage cassant, rangement sec), NIOSH et Poison Control (poussière au broyage). Tamisage : Pepper Geek (C) seul. Aucune source B lue sur le tamis, le temps d'attente, ni la durée en bocal au-delà d'Illinois : prudences dites. Pas de photo libre : picto."
+    "fr": "Flocons de piment : piments secs émiettés. Sources B : University of Illinois Extension 2025 (queues retirées, mixeur ou robot par petits coups, graines au choix, bocal étiqueté, température ambiante, six mois pour le meilleur goût), NMSU H-236 (les flocons gardent mieux la couleur que la poudre, lumière et oxygène blanchissent, chaleur accélère la perte ; contexte commercial), CSU et NCHFP (séchage cassant, rangement sec), NIOSH et Poison Control (poussière au broyage). Tamisage : Pepper Geek (C) seul, donc seulement dans les détails. Aucune source B lue sur le tamis, le temps d'attente, ni la durée en bocal au-delà d'Illinois : prudences dites. Pas de photo libre : picto."
   },
   "body": [],
   "screens": [
@@ -55,13 +55,13 @@
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Rince tout de suite à l'eau, et appelle un adulte en même temps."
+            "fr": "Si ça touche l'œil : rince tout de suite à l'eau, et appelle un adulte en même temps."
           },
           {
             "fr": "Ne frotte pas ton œil."
           },
           {
-            "fr": "Tous les gestes de protection : « Faire de la poudre »"
+            "fr": "Tous les gestes : « Que faire en cas de contact avec les yeux ? »"
           }
         ]
       },
@@ -83,6 +83,16 @@
           {
             "label": "NIOSH, Health Hazard Evaluation Report 2016-0098-3288, Evaluation of Dust Exposures in a Spice Shop",
             "url": "https://stacks.cdc.gov/view/cdc/172382",
+            "grade": "B"
+          },
+          {
+            "label": "NHS (Royaume-Uni), Eye injuries",
+            "url": "https://www.nhs.uk/conditions/eye-injuries/",
+            "grade": "B"
+          },
+          {
+            "label": "CNESST (Québec), fiche complète Capsaïcine",
+            "url": "https://reptox.cnesst.gouv.qc.ca/Pages/fiche-complete.aspx?no_produit=149591",
             "grade": "B"
           }
         ]
@@ -171,25 +181,25 @@
         "kind": "stepFlow",
         "items": [
           {
-            "fr": "Vérifie que les piments sont durs ou cassants."
+            "fr": "L'adulte vérifie que les piments sont durs ou cassants."
           },
           {
-            "fr": "Mets gants, lunettes fermées et masque."
+            "fr": "Il met gants, lunettes fermées et masque N95."
           },
           {
-            "fr": "Ouvre la fenêtre, mets un peu de piments, ferme le couvercle."
+            "fr": "Il ouvre la fenêtre, met un peu de piments, ferme le couvercle."
           },
           {
-            "fr": "Donne de courts coups, puis attends que la poussière retombe."
+            "fr": "Il donne de courts coups, puis attend que la poussière retombe."
           },
           {
-            "fr": "Retire les gants sans toucher le dehors, puis lave-toi les mains."
+            "fr": "Il retire les gants sans toucher le dehors, puis se lave les mains."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Illinois : mettre les morceaux secs dans un mixeur ou un robot et pulser jusqu'à de petits morceaux. USU : un piment séché peut être réduit en poudre au mixeur ou émietté. Pepper Geek (C) : trop longtemps, on obtient de la poudre plutôt que des flocons. « Petites quantités », « attendre que la poussière retombe » et la fenêtre ouverte sont des prudences de la page, reprises de « Faire de la poudre » : aucune fiche ne donne de quantité ni de temps d'attente."
+          "fr": "Illinois : mettre les morceaux secs dans un mixeur ou un robot et pulser jusqu'à de petits morceaux. USU : un piment séché peut être réduit en poudre au mixeur ou émietté. Pepper Geek (C) : trop longtemps, on obtient de la poudre plutôt que des flocons. « Petites quantités », « attendre que la poussière retombe » et la fenêtre ouverte sont des prudences de la page, reprises de « Faire de la poudre » : aucune fiche ne donne de quantité ni de temps d'attente. Un blog (Pepper Geek, C) passe les flocons dans une passoire fine pour retirer la poudre ; aucune source B ne le dit, et cela lève de la poussière : si un adulte le fait, même protection et même pièce aérée, par prudence. Un masque N95 est un masque qui filtre la poussière fine (NIOSH : N95 ou mieux)."
         },
         "sources": [
           {
@@ -211,50 +221,23 @@
       }
     },
     {
-      "id": "tamiser",
-      "icon": "magnifier",
-      "title": {
-        "fr": "Tamiser, si tu veux"
-      },
-      "text": {
-        "fr": "Pour des flocons plus nets, un adulte peut tamiser. La poudre fine passe, les flocons restent."
-      },
-      "details": {
-        "text": {
-          "fr": "Seule une source de blog le dit : Pepper Geek (C) tamise dans une passoire fine, ce qui donne des flocons plus purs et laisse une poudre fine de type cayenne. Aucune source de rang B lue ne parle de tamis. Tamiser lève de la poussière : la page demande le même adulte, la même protection et la même pièce aérée que pour le broyage, par prudence."
-        },
-        "sources": [
-          {
-            "label": "Pepper Geek, How to make red pepper flakes",
-            "url": "https://peppergeek.com/how-to-make-red-pepper-flakes/",
-            "grade": "C"
-          },
-          {
-            "label": "NIOSH, Health Hazard Evaluation Report 2016-0098-3288, Evaluation of Dust Exposures in a Spice Shop",
-            "url": "https://stacks.cdc.gov/view/cdc/172382",
-            "grade": "B"
-          }
-        ]
-      }
-    },
-    {
       "id": "ranger",
       "icon": "container",
       "title": {
         "fr": "Au sec, loin de la lumière"
       },
       "text": {
-        "fr": "Mets les flocons dans un bocal propre, sec et bien fermé, loin de la lumière. Pour le meilleur goût, finis-les en six mois."
+        "fr": "Mets les flocons dans un bocal propre, sec et bien fermé, loin de la lumière. Écris le nom et la date dessus."
       },
       "block": {
         "kind": "callout",
         "text": {
-          "fr": "Duvet, taches ou mauvaise odeur : jette tout le bocal, sans le respirer de près."
+          "fr": "Pour le meilleur goût, finis-les en six mois. Hors de portée des petits. Duvet, taches ou mauvaise odeur : jette tout le bocal."
         }
       },
       "details": {
         "text": {
-          "fr": "Illinois : mettre dans un bocal couvert, étiqueter nom et date, ranger à température ambiante, utiliser sous 6 mois pour le meilleur goût. NCHFP : contenants propres et secs, petites quantités, endroit frais, sec et sombre ; vérifier souvent. NMSU (H-236) : lumière et oxygène blanchissent le pigment, la chaleur accélère la perte de couleur. Penn State : la lumière fait pâlir les piments séchés. Les six mois valent pour le goût, pas pour la sécurité : un bocal moisi se jette quelle que soit sa date. Pour les autres durées : « Stocker les piments séchés »."
+          "fr": "Illinois : mettre dans un bocal couvert, étiqueter nom et date, ranger à température ambiante, utiliser sous 6 mois pour le meilleur goût. NCHFP : contenants propres et secs, petites quantités, endroit frais, sec et sombre ; vérifier souvent. NMSU (H-236) : lumière et oxygène blanchissent le pigment, la chaleur accélère la perte de couleur. Penn State : la lumière fait pâlir les piments séchés. Les six mois valent pour le goût, pas pour la sécurité : un bocal moisi se jette quelle que soit sa date. Pour les autres durées : « Stocker les piments séchés ». Nom et date sur le bocal : Illinois et CSU. « Hors de portée des petits » : prudence reprise de « Stocker les piments séchés »."
         },
         "sources": [
           {
@@ -276,6 +259,11 @@
             "label": "Penn State Extension, Preserving those colorful garden peppers",
             "url": "https://extension.psu.edu/preserving-those-colorful-garden-peppers",
             "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, Preserve Smart: Drying hot peppers",
+            "url": "https://apps.chhs.colostate.edu/preservesmart/produce/drying/peppers-hot",
+            "grade": "B"
           }
         ]
       }
@@ -284,20 +272,31 @@
       "id": "gouter",
       "icon": "taste",
       "title": {
-        "fr": "Goûter : un adulte d’abord"
+        "fr": "Goûter : une toute petite pincée"
       },
       "text": {
-        "fr": "Un adulte goûte en premier, une pincée seulement. Ensuite, il dose les flocons dans le plat."
+        "fr": "Retire tes gants et lave-toi les mains avant de goûter. Goûte une toute petite pincée, puis attends quelques minutes."
       },
       "details": {
         "text": {
-          "fr": "Même règle que « Manger un piment frais » : un adulte goûte en premier, après avoir retiré les gants et s'être lavé les mains. Aucune source lue ne traite des enfants : prudence de la page. Pour doser dans un plat : « Doser le piment dans un plat »."
+          "fr": "Même règle que « Manger un piment frais » : un adulte coupe un petit morceau, gants retirés et mains lavées pour goûter, et un enfant ne goûte jamais un piment très fort. Trop de piquant peut donner nausées et mal au ventre (Poison Control). Aucune source lue ne traite des enfants : ces gestes sont des prudences de la page."
         },
         "sources": [
           {
             "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
             "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
             "grade": "B"
+          }
+        ]
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Des flocons de piment très fort ? Un enfant n'en goûte jamais."
+          },
+          {
+            "fr": "Pour doser dans un plat : « Doser le piment dans un plat »"
           }
         ]
       }
