@@ -1,0 +1,352 @@
+{
+  "id": "choisir-son-support-de-germination",
+  "domain": "02-graines-et-germination",
+  "title": {
+    "fr": "Choisir son support de germination"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que les sources disent des supports : terreau, papier, pastilles, coco, laine de roche."
+  },
+  "brief": {
+    "fr": "Compare les supports : essuie-tout, terreau de semis, cubes et pastilles, fibre de coco, laine de roche. Aucune source lue ne compare ces supports pour le piment (germination, coût, reprise) : la page dit ce que chaque fiche décrit (Utah State, Minnesota, Maryland, Alabama, Arizona CEAC, B) et le dit visiblement. Aucun prix ni classement. Niveau 2. Pas de photo libre : picto."
+  },
+  "body": [],
+  "related": [
+    "le-germoir-ideal",
+    "semer-une-graine-de-piment",
+    "tester-la-viabilite-d-un-lot",
+    "choisir-son-terreau",
+    "humidite-et-germination",
+    "arroser-pendant-la-germination",
+    "coco-trop-humide"
+  ],
+  "tags": [
+    "germination",
+    "semis",
+    "substrat",
+    "terreau",
+    "coco",
+    "laine de roche"
+  ],
+  "screens": [
+    {
+      "id": "cinq-supports",
+      "icon": "pot",
+      "title": {
+        "fr": "Cinq supports possibles"
+      },
+      "text": {
+        "fr": "On peut semer dans du terreau, sur du papier, dans des pastilles, de la fibre de coco ou de la laine de roche. Les sources lues ne disent pas lequel est le meilleur pour le piment."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Terreau de semis : le plus courant"
+          },
+          {
+            "fr": "Essuie-tout : pour tester des graines"
+          },
+          {
+            "fr": "Pastilles et cubes : prêts à semer"
+          },
+          {
+            "fr": "Fibre de coco : terreau, pastille ou pot"
+          },
+          {
+            "fr": "Laine de roche : cubes de serre"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune des fiches lues ne compare ces supports sur des graines de piment, ni leur prix, ni leur effet sur la durée de levée. Cette page résume ce que chaque fiche décrit, sans classement. Arizona CEAC liste les supports utilisés pour semer : sol, sable, tourbe, vermiculite, perlite, laine de roche, balles de riz, fibre de coco, compost, et du papier humide pour la recherche ou la classe."
+        },
+        "sources": [
+          {
+            "label": "University of Arizona CEAC, Hydroponics, chapitre 6 (propagation)",
+            "url": "https://ceac.arizona.edu/sites/default/files/Ch6_1.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors II, materials",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-materials",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "terreau-de-semis",
+      "icon": "pot",
+      "title": {
+        "fr": "Le terreau de semis"
+      },
+      "text": {
+        "fr": "Un terreau de semis est léger, fin et sans vraie terre. Les fiches d'extension le conseillent pour semer."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Choisis un mélange « semis » ou « plants »."
+          },
+          {
+            "fr": "Prends-le neuf, léger et propre."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Pas de terre du jardin : elle est trop lourde."
+          },
+          {
+            "fr": "Pas de gros morceaux de bois."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Minnesota : des mélanges du commerce faits de tourbe et de vermiculite, sans vraie terre, stériles, légers et sans graines d'herbes. Utah State : tourbe ou fibre de coco, avec vermiculite ou perlite, et éviter les mélanges à gros copeaux de bois pour les semis ; chercher « seed mix » ou « plug mix ». Maryland : les mélanges sans terre sont légers (environ 10 livres par pied cube contre 75 pour la terre), et un mélange « semis » à texture plus fine n'est pas indispensable pour des légumes en général. Kentucky : un milieu bien drainé, aéré, pauvre en engrais et stérile. Le choix du terreau de culture est dans « Choisir son terreau »."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors II, materials",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-materials",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Starting seeds indoors",
+            "url": "https://extension.umd.edu/resource/started-seed-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky Cooperative Extension, Starting plants from seed at home (HO-56)",
+            "url": "https://publications.mgcafe.uky.edu/sites/publications.ca.uky.edu/files/ho56.htm",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-papier",
+      "icon": "search",
+      "title": {
+        "fr": "L'essuie-tout : pour tester"
+      },
+      "text": {
+        "fr": "Un papier humide sert surtout à tester des graines. Tu y vois la racine sortir, mais ce n'est pas un endroit où élever un plant."
+      },
+      "details": {
+        "text": {
+          "fr": "Les fiches lues décrivent le papier pour tester la germination d'un lot : essuie-tout humide roulé, au chaud, lecture en 7 à 14 jours (Alabama, Oregon State). Arizona CEAC le range avec la recherche et la classe, en demandant un papier ni trop mouillé ni trop sec. Aucune fiche lue ne décrit le passage d'un piment du papier au pot : « élever un plant » vient de la lecture de ces usages, non d'une source. Voir « Tester la viabilité d'un lot »."
+        },
+        "sources": [
+          {
+            "label": "Alabama Cooperative Extension, Test seed germination rate",
+            "url": "https://www.aces.edu/blog/topics/lawn-garden/seed-germination-test/",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Collecting and storing seeds from your garden",
+            "url": "https://extension.oregonstate.edu/gardening/techniques/collecting-storing-seeds-your-garden",
+            "grade": "B"
+          },
+          {
+            "label": "University of Arizona CEAC, Hydroponics, chapitre 6 (propagation)",
+            "url": "https://ceac.arizona.edu/sites/default/files/Ch6_1.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pastilles-et-cubes",
+      "icon": "cube",
+      "title": {
+        "fr": "Pastilles et cubes"
+      },
+      "text": {
+        "fr": "Une pastille sèche gonfle dans l'eau, puis tu y poses la graine. Plus tard, tu passes la jeune plante dans un pot plus grand."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Laisse la pastille gonfler dans l'eau."
+          },
+          {
+            "fr": "Manipule-la doucement."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne la laisse pas détrempée."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State : les pastilles de tourbe compressées gonflent à l'eau, on y sème directement puis on transplante, en les gardant humides sans les détremper et en les manipulant doucement. Clemson : le contenant peut être un pot ou une pastille de tourbe. Iowa State : mettre deux ou trois graines par contenant (pots de tourbe, pastilles, blocs de terreau). Arizona CEAC : des cubes (laine de roche, fibre de coco, mousse) ont en général un petit trou en haut pour la graine, et des planches de cubes à moitié séparées en bas limitent la casse des racines au repiquage. Aucune fiche lue ne teste les pastilles sur le piment. Alabama : pour des contenants de 3 ou 4 pouces, passer la plantule de tomate ou de piment dans le contenant plus grand quand elle a une ou deux vraies feuilles."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors II, materials",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-materials",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson HGIC, Starting seeds indoors (HGIC 1259)",
+            "url": "https://hgic.clemson.edu/factsheet/starting-seeds-indoors/",
+            "grade": "B"
+          },
+          {
+            "label": "Iowa State University Extension, How to successfully start seed indoors",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/how-successfully-start-seed-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "University of Arizona CEAC, Hydroponics, chapitre 6 (propagation)",
+            "url": "https://ceac.arizona.edu/sites/default/files/Ch6_1.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Alabama Cooperative Extension, Transplant production for hydroponic and greenhouse systems (ANR-2954)",
+            "url": "https://www.aces.edu/wp-content/uploads/2023/02/ANR-2954_TransplantProductionforHydroponicandGreenhouseSystems_022223-GL.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fibre-de-coco",
+      "icon": "leaf",
+      "title": {
+        "fr": "La fibre de coco"
+      },
+      "text": {
+        "fr": "La fibre de coco entre dans des terreaux de semis, des pastilles et des petits pots. Les fiches lues ne l'ont pas testée sur le piment."
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State : les mélanges de semis contiennent surtout de la tourbe ou de la fibre de coco avec d'autres ajouts, vermiculite, perlite. Maryland : des contenants biodégradables en fibre de coco ou en tourbe peuvent être plantés tels quels, mais se décomposent lentement : retirer le fond et le bord au-dessus du sol. Arizona CEAC : cubes et blocs de fibre de coco sont cités avec la laine de roche pour semer en culture hydroponique. Ces textes décrivent l'usage, pas la germination du piment. Les arguments de vendeurs (grade D) sur la fibre de coco et la fonte des semis ne sont pas repris. Pour le piment adulte en coco, voir « Coco trop humide »."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors II, materials",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-materials",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Starting seeds indoors",
+            "url": "https://extension.umd.edu/resource/started-seed-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "University of Arizona CEAC, Hydroponics, chapitre 6 (propagation)",
+            "url": "https://ceac.arizona.edu/sites/default/files/Ch6_1.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "laine-de-roche",
+      "icon": "cube",
+      "title": {
+        "fr": "La laine de roche"
+      },
+      "text": {
+        "fr": "Des cubes de laine de roche gardent beaucoup d'air. Ils ne contiennent aucun engrais et servent surtout en serre."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Demande à un adulte de les manipuler, et lave-toi les mains."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne compte pas sur eux pour nourrir la plante."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Alabama (plants de serre et d'hydroponie) : les cubes de laine de roche ou de mousse ont beaucoup d'air, ce qui compense en partie un arrosage excessif, et on n'a en général pas besoin de couvrir la graine. Ils ne contiennent aucun nutriment : fertiliser quand les premières vraies feuilles apparaissent. Les plants trop grands perdent des racines quand le cube est détaché de la planche. Arizona CEAC : en zone sèche, saupoudrer de vermiculite sur le trou garde l'humidité autour de la graine. Ces fiches parlent de production commerciale en serre. Le conseil de manipulation (adulte, mains lavées) est une prudence de la page, non tirée d'une source : aucune fiche lue ne parle du risque du matériau sec."
+        },
+        "sources": [
+          {
+            "label": "Alabama Cooperative Extension, Transplant production for hydroponic and greenhouse systems (ANR-2954)",
+            "url": "https://www.aces.edu/wp-content/uploads/2023/02/ANR-2954_TransplantProductionforHydroponicandGreenhouseSystems_022223-GL.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Arizona CEAC, Hydroponics, chapitre 6 (propagation)",
+            "url": "https://ceac.arizona.edu/sites/default/files/Ch6_1.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "comment-choisir",
+      "icon": "check",
+      "title": {
+        "fr": "Comment choisir ?"
+      },
+      "text": {
+        "fr": "Pour commencer, un terreau de semis fin et des godets percés suffisent. Les pastilles et les cubes servent surtout à changer de pot plus facilement."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Terreau de semis et godets percés : voir « Semer »"
+          },
+          {
+            "fr": "Papier : pour tester, voir « Tester la viabilité d'un lot »"
+          },
+          {
+            "fr": "Dans tous les cas : humide, jamais détrempé"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "La page « Semer » et « Le germoir idéal » reposent sur un terreau de semis (Minnesota, Utah State). Les cubes séparables et les pastilles sont décrits comme un moyen de transplanter avec moins de casse (Arizona CEAC, Utah State), sans mesure sur le piment. Aucune source lue ne donne de prix : le coût n'est pas comparé ici. Humidité : voir « Humidité et germination »."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors II, materials",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-materials",
+            "grade": "B"
+          },
+          {
+            "label": "University of Arizona CEAC, Hydroponics, chapitre 6 (propagation)",
+            "url": "https://ceac.arizona.edu/sites/default/files/Ch6_1.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

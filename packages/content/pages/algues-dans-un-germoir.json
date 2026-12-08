@@ -1,0 +1,248 @@
+{
+  "id": "algues-dans-un-germoir",
+  "domain": "02-graines-et-germination",
+  "title": {
+    "fr": "Algues dans un germoir"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras reconnaître une couche verte sur ton semis, pourquoi elle vient et quoi faire."
+  },
+  "brief": {
+    "fr": "Algues vertes en surface du terreau d'un germoir : cause (surface qui reste mouillée, air immobile), gravité (pas de danger direct, signal d'excès d'eau, risque de fonte et de moucherons), gestes (dessus plus sec, air, pas de produit ménager), prévention. Sources : Utah State IV et Maryland (B), RHS (B). La lumière n'est pas retenue comme cause : aucune source lue ne la relie aux algues d'un germoir, et le RHS cite l'ombre. Page voisine : Du vert sur le terreau (plantes en pot). Pas de photo libre : picto."
+  },
+  "body": [],
+  "related": [
+    "du-vert-sur-le-terreau",
+    "moisissure-sur-les-graines",
+    "terreau-qui-reste-mouille",
+    "humidite-et-germination",
+    "arroser-pendant-la-germination",
+    "cultiver-sous-mini-serre",
+    "graines-qui-pourrissent",
+    "moucherons-du-terreau-sciarides",
+    "hygiene-du-materiel"
+  ],
+  "tags": [
+    "germination",
+    "algues",
+    "semis",
+    "humidité"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "leaf",
+      "title": {
+        "fr": "Une couche verte sur le terreau"
+      },
+      "text": {
+        "fr": "Une fine couche verte peut couvrir le terreau d'un semis. C'est le plus souvent une algue, un petit être vivant des endroits mouillés."
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State : une couche verte sur le mélange sans terre est une algue. Maryland : les algues sont des plantes aquatiques, simples ou à plusieurs cellules, qui forment une couche verdâtre sur un substrat humide. La couche peut aussi être une mousse ou une hépatique, ou une gelée verte appelée Nostoc : voir « Du vert sur le terreau », qui les distingue (RHS). Les deux premières fiches parlent de plantes d'intérieur ou de plants de légumes, pas du piment."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors IV, seedling culture and transplanting",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-seeding-culture-and-transplanting",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Algae and fungal growth on the soil of indoor plants",
+            "url": "https://extension.umd.edu/resource/algae-and-fungal-growth-soil-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, Algae, liverworts and moss on borders and containers",
+            "url": "https://www.rhs.org.uk/biodiversity/algae-liverworts-moss-on-borders-containers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pourquoi",
+      "icon": "droplet",
+      "title": {
+        "fr": "Pourquoi elle vient"
+      },
+      "text": {
+        "fr": "Elle vient quand le dessus du terreau reste mouillé trop longtemps. Un air immobile l'aide."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le dessus du terreau ne sèche jamais"
+          },
+          {
+            "fr": "Les godets sont serrés, l'air bouge peu"
+          },
+          {
+            "fr": "De la buée reste sous le couvercle"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Maryland : algues et champignons poussent sur un substrat humide, et laisser la surface sécher entre les arrosages et faire circuler l'air entre les pots empêche leur croissance. Utah State : la couche peut indiquer trop d'humidité. UVM : de la buée sous le couvercle signale trop d'humidité. Le rôle de la lumière n'est lu dans aucune de ces fiches, et le RHS (plantes en pot) relie plutôt mousses et hépatiques à l'ombre : la page ne le retient pas."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Algae and fungal growth on the soil of indoor plants",
+            "url": "https://extension.umd.edu/resource/algae-and-fungal-growth-soil-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors IV, seedling culture and transplanting",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-seeding-culture-and-transplanting",
+            "grade": "B"
+          },
+          {
+            "label": "UVM Extension, Seed-starting basics",
+            "url": "https://www.uvm.edu/extension/news/seed-starting-basics",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, Algae, liverworts and moss on borders and containers",
+            "url": "https://www.rhs.org.uk/biodiversity/algae-liverworts-moss-on-borders-containers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "est-ce-grave",
+      "icon": "shield",
+      "title": {
+        "fr": "Est-ce grave ?"
+      },
+      "text": {
+        "fr": "L'algue ne blesse pas directement les graines. Mais elle montre un excès d'eau, qui peut mener à la fonte des semis."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Fine couche : surveille et corrige l'eau"
+          },
+          {
+            "fr": "Tapis épais qui sèche en croûte : l'eau passe mal"
+          },
+          {
+            "fr": "Un tapis peut attirer des moucherons"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State : la couche verte n'est pas directement nuisible, mais elle peut augmenter la présence de microbes qui causent la fonte des semis. Maryland : la croissance n'est en général pas nuisible, mais un tapis épais qui sèche peut gêner l'entrée de l'eau et attirer des moucherons dont les larves mangent les racines. Aucune fiche lue ne dit si une graine encore sous le terreau lève quand même : par prudence, garde le délai normal de « Combien de temps pour germer ? ». La fonte des semis est dans « Graines qui pourrissent »."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors IV, seedling culture and transplanting",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-seeding-culture-and-transplanting",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Algae and fungal growth on the soil of indoor plants",
+            "url": "https://extension.umd.edu/resource/algae-and-fungal-growth-soil-indoor-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "que-faire",
+      "icon": "check",
+      "title": {
+        "fr": "Que faire ?"
+      },
+      "text": {
+        "fr": "Laisse le dessus du terreau sécher un peu et fais circuler l'air. Avant la levée, garde pourtant le fond du godet humide."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Soulève le couvercle quand il y a de la buée."
+          },
+          {
+            "fr": "Écarte les godets pour que l'air passe."
+          },
+          {
+            "fr": "Si un tapis épais se forme, demande à un adulte de le briser ou de retirer le dessus du terreau."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne verse ni vinaigre, ni javel, ni sel, ni bicarbonate sur le terreau."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Maryland : laisser la surface sécher entre les arrosages, bien aérer entre les pots, et si un tapis se forme, le briser avec un petit outil ou retirer et jeter la couche avec le tapis. Utah State : s'assurer que le mélange sèche entre les arrosages. RHS : ne pas appliquer de produits ménagers (liquide vaisselle, sel, bicarbonate, vinaigre, eau de Javel) sur le sol. Avant la levée, le Minnesota veut un terreau humide qui ne sèche pas à l'intérieur : « le dessus un peu plus sec, le fond humide » est la prudence de la page, tirée de cette tension. Les gestes sur le tapis sont confiés à un adulte par prudence."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Algae and fungal growth on the soil of indoor plants",
+            "url": "https://extension.umd.edu/resource/algae-and-fungal-growth-soil-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors IV, seedling culture and transplanting",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-seeding-culture-and-transplanting",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, Algae, liverworts and moss on borders and containers",
+            "url": "https://www.rhs.org.uk/biodiversity/algae-liverworts-moss-on-borders-containers",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-prochaine-fois",
+      "icon": "recycle",
+      "title": {
+        "fr": "Pour les prochains semis"
+      },
+      "text": {
+        "fr": "Prends un terreau de semis neuf et des godets propres et percés. Vide l'eau du plateau et ne ferme pas le couvercle sans le soulever."
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State (fonte des semis) et Iowa State : milieu stérile, contenants propres, terreau bien drainé, semis pas trop serrés. Minnesota : trous de drainage, eau en trop vidée du plateau. Aucune fiche lue ne dit combien de temps un terreau neuf reste sans algues. Nettoyage des godets avec un adulte : voir « Hygiène du matériel ». Voir aussi « Moisissure sur les graines » pour le duvet blanc."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Safeguard your seedlings from damping-off",
+            "url": "https://extension.psu.edu/safeguard-your-seedlings-from-damping-off",
+            "grade": "B"
+          },
+          {
+            "label": "Iowa State University Extension, Addressing issues with starting seeds indoors",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/addressing-issues-starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

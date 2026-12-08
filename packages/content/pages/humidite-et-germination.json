@@ -1,0 +1,276 @@
+{
+  "id": "humidite-et-germination",
+  "domain": "02-graines-et-germination",
+  "title": {
+    "fr": "Humidité et germination"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras pourquoi une graine veut un terreau humide, jamais détrempé, et comment le régler."
+  },
+  "brief": {
+    "fr": "Rôle de l'humidité dans la germination : l'eau entre dans la graine, mais un terreau détrempé la prive d'air et la fait pourrir. Message : humide et constant, jamais détrempé. Sources : Penn State (B), Zaghdoud 2023 (A), Watkins et Cantliffe 1983 (A), Iowa State, Utah State, Minnesota, Alabama (B). Aucun pourcentage d'humidité du terreau n'existe dans les sources lues : la page donne le geste de l'éponge essorée. L'infographie du dossier source n'est pas utilisée. Pas de photo libre : picto."
+  },
+  "body": [],
+  "related": [
+    "arroser-pendant-la-germination",
+    "le-germoir-ideal",
+    "comment-germe-une-graine",
+    "moisissure-sur-les-graines",
+    "graines-qui-pourrissent",
+    "terreau-qui-reste-mouille",
+    "cultiver-sous-mini-serre",
+    "temperature-de-germination"
+  ],
+  "tags": [
+    "germination",
+    "humidité",
+    "semis",
+    "eau"
+  ],
+  "screens": [
+    {
+      "id": "l-eau-reveille",
+      "icon": "droplet",
+      "title": {
+        "fr": "L'eau réveille la graine"
+      },
+      "text": {
+        "fr": "Une graine sèche doit d'abord boire. En buvant, elle gonfle, sa coque s'amollit et la germination démarre."
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State : la graine absorbe l'eau, sa coque gonfle et s'amollit, puis la racine sort. Zaghdoud et coll. 2023 décrivent trois temps d'absorption d'eau : une entrée rapide, un palier où la graine se prépare, puis une nouvelle absorption quand la racine sort. Watkins et Cantliffe 1983, sur le poivron : l'endosperme, le tissu de réserve qui retient la racine, devient moins résistant à mesure que la graine reste imbibée. Ces trois textes décrivent la graine, pas un taux d'humidité du terreau."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Seed and seedling biology",
+            "url": "https://extension.psu.edu/seed-and-seedling-biology",
+            "grade": "B"
+          },
+          {
+            "label": "Zaghdoud et coll. 2023, Red LED light improves pepper seed radicle emergence and growth, IJMS 24:4779",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10002511/",
+            "grade": "A"
+          },
+          {
+            "label": "Watkins et Cantliffe 1983, Plant Physiology 72 (résumé)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1066184/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "elle-respire",
+      "icon": "leaf",
+      "title": {
+        "fr": "Elle a aussi besoin d'air"
+      },
+      "text": {
+        "fr": "Une graine qui germe respire. Dans un terreau détrempé, l'eau remplit les petits vides et l'air ne passe plus."
+      },
+      "details": {
+        "text": {
+          "fr": "Iowa State : les graines ont besoin d'oxygène et peuvent pourrir si elles baignent dans l'eau. Alabama (production de plants) : les petits pores d'un substrat retiennent l'eau, les grands laissent passer l'air, et un substrat plus tassé a moins de pores. Ce sont des textes généraux sur les graines et les substrats, aucun ne mesure l'oxygène autour d'une graine de piment dans un godet. Watkins et Cantliffe 1983 : en laboratoire, un air très riche en oxygène hâte la levée du poivron à 25 °C et la ralentit à 15 °C. Ce n'est pas un réglage de germoir. Sallaku et coll. 2020 : les auteurs citent un manque d'oxygène possible après un trempage très long chez d'autres plantes (soja, pois chiche) et ne trouvent rien de plus au-delà de 48 heures sur le poivron."
+        },
+        "sources": [
+          {
+            "label": "Iowa State University Extension, How to successfully start seed indoors",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/how-successfully-start-seed-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "Alabama Cooperative Extension, Transplant production for hydroponic and greenhouse systems (ANR-2954)",
+            "url": "https://www.aces.edu/wp-content/uploads/2023/02/ANR-2954_TransplantProductionforHydroponicandGreenhouseSystems_022223-GL.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Watkins et Cantliffe 1983, Plant Physiology 72 (résumé)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1066184/",
+            "grade": "A"
+          },
+          {
+            "label": "Sallaku, Vuksani et Balliu 2020, Journal of Agricultural Studies 8(4)",
+            "url": "https://doi.org/10.5296/jas.v8i4.17831",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trop-ou-pas-assez",
+      "icon": "droplet",
+      "title": {
+        "fr": "Trop sec, trop mouillé"
+      },
+      "text": {
+        "fr": "Si le terreau sèche, la graine peut mourir. S'il est détrempé, elle manque d'air et peut pourrir."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Humide partout, comme une éponge essorée."
+          },
+          {
+            "fr": "Une graine qui a bu a besoin que le terreau reste humide."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Pas de terreau qui laisse couler de l'eau quand on le serre."
+          },
+          {
+            "fr": "Pas de terreau qui sèche en profondeur."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Iowa State : si le milieu sèche, la graine perd l'eau qu'elle avait bue et meurt. Utah State : mélange semblable à une éponge essorée, trop mouillé si l'on peut en presser de l'eau, et pas de zones sèches avant la levée. Penn State (fonte des semis) : le risque est le plus fort avec un terreau très humide et un air très humide. Les deux colonnes viennent de ces fiches écrites pour les légumes en général. Aucune ne chiffre le « trop » en pourcentage d'eau."
+        },
+        "sources": [
+          {
+            "label": "Iowa State University Extension, How to successfully start seed indoors",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/how-successfully-start-seed-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors III, germination",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-germination.php",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-bon-geste",
+      "icon": "check",
+      "title": {
+        "fr": "Le bon niveau d'eau"
+      },
+      "text": {
+        "fr": "Mouille le terreau avant de semer, puis laisse l'eau en trop s'écouler. Remplis les godets sans tasser."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Mouille et mélange le terreau dans un bac."
+          },
+          {
+            "fr": "Serre une poignée : elle reste humide et ne coule pas."
+          },
+          {
+            "fr": "Remplis les godets sans tasser le terreau."
+          },
+          {
+            "fr": "Vide l'eau qui reste sous les godets."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State : un mélange déjà mouillé rend l'arrosage plus facile et empêche les graines d'être emportées. Minnesota : trous de drainage au fond, eau en trop vidée du plateau. Alabama : plus un substrat est tassé, moins il garde d'air. « Sans tasser » est la lecture de cette dernière phrase. La page « Semer » dit pourtant de tasser doucement du bout du doigt la graine posée : les deux gestes ne portent pas sur la même chose, ici le remplissage des godets. Pour l'arrosage après le semis, voir « Arroser pendant la germination »."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors III, germination",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-germination.php",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "Alabama Cooperative Extension, Transplant production for hydroponic and greenhouse systems (ANR-2954)",
+            "url": "https://www.aces.edu/wp-content/uploads/2023/02/ANR-2954_TransplantProductionforHydroponicandGreenhouseSystems_022223-GL.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "couvercle-et-tapis",
+      "icon": "heat",
+      "title": {
+        "fr": "Couvercle et tapis changent tout"
+      },
+      "text": {
+        "fr": "Un couvercle garde l'humidité, un tapis chauffant assèche le terreau plus vite. De la buée sous le couvercle dit qu'il fait très humide."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Soulève le couvercle un moment s'il y a de la buée."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne laisse pas de l'eau dans le plateau."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Minnesota : un dôme garde l'humidité et la chaleur, les tapis assèchent le mélange plus vite. UVM : de la buée invite à aérer, car trop d'humidité peut faire pourrir les graines. Clemson : les graines sont très sensibles au dessèchement. Le détail des gestes est dans « Arroser pendant la germination » et « Cultiver sous mini-serre »."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "UVM Extension, Seed-starting basics",
+            "url": "https://www.uvm.edu/extension/news/seed-starting-basics",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson HGIC, Starting seeds indoors (HGIC 1259)",
+            "url": "https://hgic.clemson.edu/factsheet/starting-seeds-indoors/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pour-le-piment",
+      "icon": "chili",
+      "title": {
+        "fr": "Pour le piment"
+      },
+      "text": {
+        "fr": "Une graine de piment lève en une à quatre semaines au chaud. Pendant ce temps, le terreau doit rester humide, sans être détrempé."
+      },
+      "details": {
+        "text": {
+          "fr": "Durée : Chile Pepper Institute (2 à 4 semaines, jusqu'à 5 pour certains chinense), voir « Combien de temps pour germer ? ». Le même institut conseille de ne pas trop arroser pendant la germination, au risque de fonte des semis, et de laisser le dessus sécher un peu avant de réarroser, alors que le Minnesota veut un terreau humide qui ne sèche pas pendant la germination. Les deux textes s'accordent sur « humide, pas détrempé » et divergent sur le dessus : la page garde le terreau humide partout. Aucune source lue ne compare le piment à d'autres plantes pour l'eau."
+        },
+        "sources": [
+          {
+            "label": "Chile Pepper Institute (NMSU), Special seed starting instructions",
+            "url": "https://cpi.nmsu.edu/chile-info/growing-chile-pages/special-seed-starting-instructions.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
