@@ -1,71 +1,208 @@
 {
   "id": "moucherons-du-terreau-sciarides",
   "domain": "24-maladies-ravageurs-lutte",
-  "title": {
-    "fr": "Moucherons du terreau (sciarides)"
-  },
+  "title": { "fr": "Moucherons du terreau (sciarides)" },
   "level": 1,
   "scope": "universel",
   "status": "published",
-  "summary": {
-    "fr": "Tu identifieras les sciarides et agiras d'abord sur leur milieu humide, puis sur les larves si nécessaire."
+  "summary": { "fr": "Tu sauras reconnaître les sciarides et agir d'abord sur le terreau humide, puis sur les larves." },
+  "brief": {
+    "fr": "Page du plan § 2.24 (chapitre Les bêtes du jardin), réécrite en écrans le 2026-12-08 depuis l'ancien body. Sources B relues : UC IPM (Pest Notes Fungus gnats), UNH (Fungus gnats fact sheet), UConn IPM (Biological control of fungus gnats). Cycle : UC IPM donne environ 17 jours de femelle à femelle à 75 °F (24 °C) et UNH donne 4 à 6 jours pour l'éclosion des œufs, sans température : les deux sont gardés dans les détails. Voisines : « Pourquoi ils sont là » (causes) et « Si les moucherons continuent » (Bti, nématodes, acarien prédateur) : cette page renvoie vers elles au lieu de les répéter. Les sources décrivent surtout des serres, aucune ne teste un pot isolé. Ancien body : « les pièges jaunes ne règlent pas seuls les larves » gardé. Produits seulement dans les détails, sans dose."
   },
-  "body": [
+  "body": [],
+  "related": [
+    "sciaride",
+    "collembole",
+    "enchytreide",
+    "drosophile",
+    "bti",
+    "stratiolaelaps-scimitus",
+    "steinernema-feltiae",
+    "pourquoi-des-moucherons",
+    "si-les-moucherons-continuent",
+    "nematodes-auxiliaires",
+    "pieges-jaunes-et-bleus",
+    "reconnaitre-des-racines-saines",
+    "petites-betes-sous-les-feuilles",
+    "produits-de-culture-et-securite",
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "quel-ravageur-reconnaitre-en-un-coup-d-oeil"
+  ],
+  "tags": ["sciarides", "ravageurs", "ipm"],
+  "screens": [
     {
-      "kind": "keyPoints",
-      "items": [
-        {
-          "fr": "Petits adultes noirs près du terreau"
-        },
-        {
-          "fr": "Larves translucides dans la couche humide"
-        },
-        {
-          "fr": "Cycle possible en environ dix-sept jours"
-        },
-        {
-          "fr": "Racines surtout menacées chez les jeunes plants"
-        }
-      ]
-    },
-    {
-      "kind": "stepFlow",
-      "items": [
-        {
-          "fr": "Laisse sécher la surface entre deux arrosages."
-        },
-        {
-          "fr": "Améliore le drainage."
-        },
-        {
-          "fr": "Utilise les pièges jaunes pour suivre les adultes."
-        },
-        {
-          "fr": "Cible les larves avec Bti ou auxiliaires adaptés si l'infestation continue."
-        }
-      ]
-    },
-    {
-      "kind": "callout",
-      "text": {
-        "fr": "Les pièges jaunes capturent des adultes mais ne règlent pas seuls la population de larves dans le substrat."
+      "id": "adulte",
+      "icon": "magnifier",
+      "title": { "fr": "De petits moucherons sombres" },
+      "text": { "fr": "Les sciarides sont de petits moucherons sombres qui restent près du pot. Les adultes ne piquent pas et n'abîment pas le plant." },
+      "image": "organisms/sciaride/adulte.webp",
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Longs de 1,6 à 3 mm, sombres, aux longues antennes" },
+          { "fr": "Faibles voleurs : ils courent sur le terreau ou se posent sur les feuilles" },
+          { "fr": "Ils vont vers la lumière, près des fenêtres" },
+          { "fr": "Ils ne font que gêner : les dégâts viennent des larves" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UC IPM : les adultes sont des mouches sombres, fines, qui ressemblent à des moustiques, avec des pattes minces et des antennes plus longues que la tête, ce qui les distingue des mouches des rivages (antennes courtes, en soie). Ils mesurent couramment 1/16 à 1/8 de pouce, soit 1,6 à 3,2 mm, quelques espèces allant jusqu'à 1/2 pouce. Les ailes sont gris clair à transparentes, avec une nervure en Y chez les Bradysia courants. Ils sont attirés par la lumière, volent mal, restent près des pots et courent sur le terreau et le feuillage. Les adultes ne piquent pas et n'abîment pas les plantes : ils sont surtout une gêne. UNH : les adultes sont de faibles voleurs qui ressemblent un peu à des moustiques. La photo vient de Wikimedia Commons (Mike Palmer, CC0) : un adulte vu de côté, décrit sur le fichier. Aucune source lue ne décrit ces bêtes sur un piment en pot." },
+        "sources": [
+          { "label": "UC IPM, Pest Notes : Fungus gnats", "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7448.html", "grade": "B" },
+          { "label": "University of New Hampshire Extension, Fungus gnats (fact sheet)", "url": "https://extension.unh.edu/resource/fungus-gnats-fact-sheet", "grade": "B" }
+        ]
       }
     },
     {
-      "kind": "lookalikes",
-      "items": [
-        { "organism": "sciaride", "verdict": "watch", "sign": { "fr": "Larve claire, tête noire brillante." } },
-        { "organism": "collembole", "verdict": "harmless", "sign": { "fr": "Saute quand on arrose, sans tête noire." } },
-        { "organism": "enchytreide", "verdict": "harmless", "sign": { "fr": "Petit ver blanc, sans tête noire." } },
-        { "organism": "stratiolaelaps-scimitus", "verdict": "useful", "sign": { "fr": "Acarien brun, huit pattes, court vite." } },
-        { "organism": "drosophile", "verdict": "harmless", "sign": { "fr": "Œil rouge, vole autour des fruits mûrs et du compost." } }
-      ]
+      "id": "larve",
+      "icon": "pot",
+      "title": { "fr": "La larve vit dans le terreau" },
+      "text": { "fr": "La larve est blanche et translucide, sans pattes, avec une petite tête noire brillante. Elle vit dans le terreau humide, où elle mange des restes de plantes et des champignons." },
+      "image": "organisms/sciaride/hero.webp",
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Longue d'environ 6 mm quand elle est grande" },
+          { "fr": "Elle mange aussi les poils des racines" },
+          { "fr": "Quand les larves sont très nombreuses, des traînées luisantes peuvent marquer le dessus du terreau" },
+          { "fr": "Une génération dure environ 17 jours à 24 °C" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UC IPM : la larve a une tête noire brillante et un corps allongé, blanchâtre à transparent, sans pattes. Elle mange du paillis, du compost, de l'herbe de tonte, des poils de racines et des champignons. Quand ils sont nombreux et le milieu très humide, les larves peuvent laisser sur le terreau des traînées luisantes qui ressemblent à celles de petits escargots. À 75 °F (24 °C) les œufs éclosent en environ 3 jours, les larves mettent environ 10 jours pour devenir nymphes, et les adultes sortent 4 jours plus tard : une génération, de femelle à femelle, dure environ 17 jours, plus vite par temps plus chaud, avec plusieurs générations qui se chevauchent. UNH : les œufs éclosent en 4 à 6 jours (sans température indiquée), la larve mesure environ 1/4 de pouce (6 mm) et une femelle peut pondre plus de 100 œufs la première semaine. Les œufs, ronds et minuscules, et les nymphes sont dans le terreau humide. La photo vient de Wikimedia Commons (Sciara fly fan, CC BY 4.0) : une larve vue au microscope." },
+        "sources": [
+          { "label": "UC IPM, Pest Notes : Fungus gnats", "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7448.html", "grade": "B" },
+          { "label": "University of New Hampshire Extension, Fungus gnats (fact sheet)", "url": "https://extension.unh.edu/resource/fungus-gnats-fact-sheet", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "degats",
+      "icon": "plant",
+      "title": { "fr": "Les racines des jeunes plants" },
+      "text": { "fr": "Quand les larves sont très nombreuses, elles peuvent abîmer les racines et freiner un semis ou un jeune plant. Un plant qui se fane a le plus souvent une autre cause." },
+      "block": {
+        "kind": "callout",
+        "text": { "fr": "Un plant qui se fane a souvent trop ou trop peu d'eau, ou des racines abîmées. Voir « Reconnaître des racines saines »." }
+      },
+      "details": {
+        "text": { "fr": "UC IPM : les larves, quand elles sont nombreuses, peuvent abîmer les racines et freiner la croissance, surtout des semis et des jeunes plants. Des dégâts graves et des plants morts ont été observés dans des plantes d'intérieur quand beaucoup de larves vivaient dans un terreau humide et riche en matière organique. Un plant qui se fane n'indique pas forcément un manque d'eau ou des larves : trop ou trop peu d'eau, des champignons qui pourrissent les racines et un mauvais terreau (drainage faible, engorgement) sont des causes bien plus courantes. UC IPM écrit aussi que les dégâts graves sont plus courants en serres, en pépinières et sur gazon, et que dehors les larves ne font en général pas de dégâts sérieux. UNH : les larves mangent les racines ou l'intérieur des tiges, ce qui donne une croissance faible, du jaunissement et un plant freiné, et elles peuvent aider des maladies à entrer. UNH ajoute qu'on peut tolérer quelques moucherons, mais qu'une population installée est difficile à maîtriser. Aucune source lue ne donne un nombre de larves à partir duquel le plant souffre." },
+        "sources": [
+          { "label": "UC IPM, Pest Notes : Fungus gnats", "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7448.html", "grade": "B" },
+          { "label": "University of New Hampshire Extension, Fungus gnats (fact sheet)", "url": "https://extension.unh.edu/resource/fungus-gnats-fact-sheet", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "pas-un-autre",
+      "icon": "eye",
+      "title": { "fr": "Est-ce bien un sciaride ?" },
+      "text": { "fr": "D'autres petites bêtes vivent dans le terreau ou autour. Beaucoup sont sans danger, certaines sont même des alliées." },
+      "block": {
+        "kind": "lookalikes",
+        "items": [
+          { "organism": "sciaride", "verdict": "watch", "sign": { "fr": "Larve claire, tête noire brillante." } },
+          { "organism": "collembole", "verdict": "harmless", "sign": { "fr": "Saute quand on arrose, sans tête noire." } },
+          { "organism": "enchytreide", "verdict": "harmless", "sign": { "fr": "Petit ver blanc, sans tête noire." } },
+          { "organism": "stratiolaelaps-scimitus", "verdict": "useful", "sign": { "fr": "Acarien brun, huit pattes, court vite." } },
+          { "organism": "drosophile", "verdict": "harmless", "sign": { "fr": "Œil rouge, vole autour des fruits mûrs et du compost." } }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Les repères viennent des fiches du guide « Sciaride », « Collembole », « Enchytréide », « Stratiolaelaps scimitus » et « Drosophile » : voir chacune pour ses sources. UC IPM : les adultes de sciarides se distinguent des mouches des rivages par leurs antennes longues, et UConn par la nervure en Y de l'aile sur un carton collant. UC IPM cite aussi les acariens Stratiolaelaps (Hypoaspis), des prédateurs de larves de sciarides, de collemboles et d'autres petites bêtes du sol. Voir « Quel ravageur ? Reconnaître en un coup d'œil »." },
+        "sources": [
+          { "label": "UC IPM, Pest Notes : Fungus gnats", "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7448.html", "grade": "B" },
+          { "label": "UConn IPM, Biological control of fungus gnats", "url": "https://ipm.cahnr.uconn.edu/ipm-biological-control-of-fungus-gnats/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "secher",
+      "icon": "drop",
+      "title": { "fr": "Laisse sécher le dessus du pot" },
+      "text": { "fr": "Les larves ont besoin d'un terreau humide. Laisse sécher la surface entre deux arrosages et aide l'eau en trop à s'écouler." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Laisse le dessus du terreau sécher entre deux arrosages." },
+          { "fr": "Améliore le drainage : par exemple plus de perlite dans le mélange." },
+          { "fr": "Vide l'eau qui reste dans la soucoupe." }
+        ],
+        "dont": [
+          { "fr": "N'utilise pas un terreau fait de compost de moins d'un an." },
+          { "fr": "Ne déplace pas un plant atteint : les moucherons iraient sur d'autres pots." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UC IPM : comme les sciarides aiment l'humidité, éviter l'excès d'arrosage et assurer un bon drainage, laisser la surface du terreau sécher entre deux arrosages, nettoyer l'eau qui stagne, améliorer le drainage du mélange (plus de perlite ou de sable), éviter la matière organique mal compostée sauf si elle est pasteurisée, et éviter beaucoup de fumier, de poudre de sang ou de matières organiques semblables. Ne pas déplacer les plants infestés vers d'autres endroits, où les mouches sortiraient et infesteraient d'autres pots, et jeter parfois un plant très atteint. UNH : garder le terreau humide mais sans excès d'eau, éviter les mélanges faits d'un compost de moins d'un an, éliminer les zones mouillées sous les tablettes. Les causes sont détaillées dans « Pourquoi ils sont là ». Les sources décrivent surtout des serres : aucune ne teste ces gestes sur un pot isolé de piment, ni ne dit en combien de temps ils suffisent. « Vide l'eau de la soucoupe » est une prudence de la page, tirée de « nettoyer l'eau qui stagne »." },
+        "sources": [
+          { "label": "UC IPM, Pest Notes : Fungus gnats", "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7448.html", "grade": "B" },
+          { "label": "University of New Hampshire Extension, Fungus gnats (fact sheet)", "url": "https://extension.unh.edu/resource/fungus-gnats-fact-sheet", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "surveiller",
+      "icon": "search",
+      "title": { "fr": "Compte les adultes et les larves" },
+      "text": { "fr": "Un carton jaune collant, posé à plat près du terreau, montre les adultes. Un morceau de pomme de terre montre les larves." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Pose un carton jaune collant à plat sur le terreau, ou juste au-dessus." },
+          { "fr": "Regarde-le et compte les moucherons une fois par semaine." },
+          { "fr": "Pose un morceau de pomme de terre crue, côté coupé contre le terreau." },
+          { "fr": "Relève-le après 2 jours : des larves claires s'y collent peut-être." },
+          { "fr": "Jette le morceau, puis recommence avec un neuf." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UConn : cartes jaunes collantes posées à plat sur le terreau, relevées chaque semaine, et morceaux de pomme de terre posés sur le terreau, à inspecter après 2 jours. UC IPM : des cartes jaunes découpées en carrés, fixées à des piques dans les pots, et des morceaux de pomme de terre crue, côté coupé vers le bas et sans la peau, qui servent à contrôler les larves ou à les piéger loin des racines : les retirer après quelques jours, les jeter et les remplacer. Les sciarides qu'on voit sont des adultes, qui vivent peu : UC IPM écrit que la lutte la plus efficace vise les stades jeunes dans le terreau et pas les adultes, et que les cartes servent à les réduire dans une maison. Voir « Pièges jaunes et bleus ». Les sources décrivent des serres, aucune ne donne un nombre de moucherons qui justifie d'agir." },
+        "sources": [
+          { "label": "UConn IPM, Biological control of fungus gnats", "url": "https://ipm.cahnr.uconn.edu/ipm-biological-control-of-fungus-gnats/", "grade": "B" },
+          { "label": "UC IPM, Pest Notes : Fungus gnats", "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7448.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "si-ca-continue",
+      "icon": "flask",
+      "title": { "fr": "Si les larves restent nombreuses" },
+      "text": { "fr": "Des alliés vivants ou une bactérie peuvent viser les larves. Un adulte choisit et applique, et un piège jaune seul ne règle rien." },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          { "fr": "Un adulte traite avec des gants, en suivant l'étiquette." },
+          { "fr": "Dans l'œil : rince à l'eau au moins 15 minutes, 20 si possible, sans frotter, et appelle un adulte." },
+          { "fr": "Sur la peau : enlève les vêtements touchés, rince à l'eau au moins 15 minutes et lave-toi les mains." },
+          { "fr": "Avalé ou respiré : un adulte appelle le centre antipoison et garde l'emballage." },
+          { "fr": "Range le produit hors de portée des enfants et des animaux." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UC IPM : trois moyens vivants existent pour des pots : des nématodes Steinernema, des acariens Hypoaspis (Stratiolaelaps) et la bactérie Bacillus thuringiensis israelensis (Bti), qui tue seulement des larves de mouches. Le Bti de cette sorte est différent de celui contre les chenilles, qui ne marche pas sur les larves de mouches. Le Bti ne se multiplie ni ne dure dans un terreau d'intérieur : il faut le renouveler environ tous les cinq jours (UNH : tous les 3 à 7 jours). Les nématodes et les acariens se commandent par correspondance, vivants et périssables : les acariens marchent probablement mal dans un pot isolé. UC IPM les dit presque sans danger pour les gens et compatibles entre eux. Les insecticides ne sont presque jamais justifiés autour d'une maison : UC IPM cite en dernier recours des pyréthrines ou des pyréthrinoïdes contre les adultes, rapides mais temporaires, à ne jamais vaporiser en l'air dans une pièce, et non repris ici. Aucun nom de produit ni aucune dose : la loi de ton pays fait règle. Voir « Si les moucherons continuent » et « Nématodes auxiliaires ». La durée de rinçage de l'œil est la consigne commune du guide : voir « Que faire en cas de contact avec les yeux ? » et « Produits de culture et sécurité ». « Un adulte traite », « lave-toi les mains » et « hors de portée » sont des prudences de la page. Le numéro du centre antipoison dépend du pays : aucun n'est donné ici." },
+        "sources": [
+          { "label": "UC IPM, Pest Notes : Fungus gnats", "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7448.html", "grade": "B" },
+          { "label": "University of New Hampshire Extension, Fungus gnats (fact sheet)", "url": "https://extension.unh.edu/resource/fungus-gnats-fact-sheet", "grade": "B" },
+          { "label": "UConn IPM, Biological control of fungus gnats", "url": "https://ipm.cahnr.uconn.edu/ipm-biological-control-of-fungus-gnats/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "aide",
+      "icon": "eye",
+      "title": { "fr": "Quand demander de l'aide ?" },
+      "text": { "fr": "Si tu hésites sur la bête, un adulte la fait identifier. Il s'adresse à un laboratoire, à un service de conseil agricole, ou envoie une photo à un service d'identification." },
+      "block": {
+        "kind": "callout",
+        "text": { "fr": "Un plant qui se fane ou jaunit sans moucherons, ou des larves en grand nombre ? Demande un avis avant de traiter." }
+      },
+      "details": {
+        "text": { "fr": "UC IPM : un plant qui se fane est le plus souvent un problème d'eau, de racines pourries ou de terreau, pas de larves : voir « Reconnaître des racines saines » et « Petites bêtes sous les feuilles ». Laboratoire, service de conseil agricole, photo envoyée à un service d'identification : ce sont les trois voies du guide, aucune source lue ne les décrit pour cette bête." },
+        "sources": [
+          { "label": "UC IPM, Pest Notes : Fungus gnats", "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7448.html", "grade": "B" }
+        ]
+      }
     }
-  ],
-  "related": ["sciaride", "collembole", "enchytreide", "bti", "stratiolaelaps-scimitus", "steinernema-feltiae", "drosophile"],
-  "tags": [
-    "sciarides",
-    "ravageurs",
-    "ipm"
   ]
 }

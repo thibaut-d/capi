@@ -5,28 +5,197 @@
   "level": 2,
   "scope": "universel",
   "status": "published",
-  "summary": { "fr": "Tu utiliseras un nématode vivant contre le bon ravageur, au bon stade et dans un substrat favorable." },
-  "body": [
-    { "kind": "keyPoints", "items": [
-      { "fr": "ORGANISME · Auxiliaire vivant" },
-      { "fr": "CIBLE · Larves sensibles dans le substrat" },
-      { "fr": "EXEMPLE · Steinernema feltiae contre les larves de sciarides" }
-    ] },
-    { "kind": "stepFlow", "items": [
-      { "fr": "Identifie le ravageur et le stade présent." },
-      { "fr": "Choisis l’espèce de nématode indiquée pour cette cible." },
-      { "fr": "Prépare et applique le produit selon son étiquette." },
-      { "fr": "Maintiens les conditions d’humidité et de température indiquées." }
-    ] },
-    { "kind": "doDont", "do": [
-      { "fr": "Traite le substrat où vivent les larves." },
-      { "fr": "Respecte stockage, dose et délai d’utilisation du produit vivant." }
-    ], "dont": [
-      { "fr": "Ne généralise pas S. feltiae à tous les ravageurs." },
-      { "fr": "Ne laisse pas sécher le milieu pendant l’action du traitement." }
-    ] },
-    { "kind": "callout", "text": { "fr": "Les pièges jaunes suivent les adultes de sciarides ; les nématodes visent leurs larves dans le substrat." } }
+  "summary": { "fr": "Tu sauras quand un nématode vivant peut aider, contre quelle bête et dans quelles conditions." },
+  "brief": {
+    "fr": "Page du plan § 2.24 (chapitre Les bêtes du jardin), réécrite en écrans le 2026-12-08 depuis l'ancien body. Sources B lues : Cornell IPM (Steinernema feltiae, WebFetch), UConn IPM (Biological control of fungus gnats), UC IPM (Pest Notes Fungus gnats), UNH (Fungus gnats fact sheet). La fiche de Kansas State (MF3649) n'a pas pu être ouverte (certificat expiré) : les chiffres qui en viennent seulement (8 à 30 °C, au mieux 15 à 26 °C, noyade en terreau détrempé, efficacité de 4 semaines) ne sont pas repris, et la fiche « Nématode Steinernema » est signalée au coordinateur. Désaccords montrés : plage de température (UC IPM 16 à 32 °C, Cornell 13 à 29 °C). Les nématodes à galles, qui abîment les racines, sont une autre page : « Nématodes à galles ». Aucune dose reprise. Aucune source lue ne teste ces nématodes sur un pot isolé de piment."
+  },
+  "body": [],
+  "related": [
+    "steinernema-feltiae",
+    "sciaride",
+    "moucherons-du-terreau-sciarides",
+    "si-les-moucherons-continuent",
+    "pourquoi-des-moucherons",
+    "bti",
+    "stratiolaelaps-scimitus",
+    "nematodes",
+    "pieges-jaunes-et-bleus",
+    "auxiliaires-acariens-predateurs-et-parasitoides",
+    "biodiversite-et-auxiliaires-au-jardin",
+    "produits-de-culture-et-securite",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
   ],
-  "related": [],
-  "tags": ["auxiliaires", "nematodes", "sciarides", "ipm"]
+  "tags": ["auxiliaires", "nematodes", "sciarides", "ipm"],
+  "screens": [
+    {
+      "id": "ce-que-cest",
+      "icon": "science",
+      "title": { "fr": "Un ver minuscule qui chasse" },
+      "text": { "fr": "Un nématode auxiliaire est un ver rond minuscule, vendu vivant. Il chasse certaines larves dans la terre et ne fait pas de mal aux plantes." },
+      "image": "organisms/steinernema-feltiae/hero.webp",
+      "block": {
+        "kind": "callout",
+        "text": { "fr": "Ne le confonds pas avec les nématodes à galles, qui abîment les racines : voir « Nématodes à galles »." }
+      },
+      "details": {
+        "text": { "fr": "UConn : les nématodes sont de petits vers ronds, incolores et cylindriques, présents naturellement dans les sols du monde entier. Cornell : les nématodes bénéfiques ne nuisent ni aux plantes ni aux animaux et ont montré peu d'effet sur les autres arthropodes qui ne sont pas visés. Le nématode de cette page est Steinernema feltiae, vendu contre des larves du sol. La photo vient de Wikimedia Commons (Dirk8B, CC BY-SA 4.0) : un nématode sur une pièce de un euro, pour l'échelle, décrit sur le fichier. Les nématodes à galles, qui sont des parasites des plantes, n'ont rien à voir avec lui : voir « Nématodes à galles »." },
+        "sources": [
+          { "label": "UConn IPM, Biological control of fungus gnats", "url": "https://ipm.cahnr.uconn.edu/ipm-biological-control-of-fungus-gnats/", "grade": "B" },
+          { "label": "Cornell IPM, Steinernema feltiae, beneficial nematode (Sf)", "url": "https://cals.cornell.edu/integrated-pest-management/outreach-education/fact-sheets/steinernema-feltiae-beneficial-nematode-sf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "comment-il-tue",
+      "icon": "flask",
+      "title": { "fr": "Il entre dans la larve" },
+      "text": { "fr": "Le nématode entre dans la larve par ses ouvertures. Il libère une bactérie qui la tue en un à deux jours." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Il se multiplie dans la larve morte" },
+          { "fr": "Les nouveaux nématodes sortent et cherchent d'autres larves" },
+          { "fr": "Ils restent actifs dans le terreau environ 10 à 14 jours" },
+          { "fr": "Ils visent surtout les stades jeunes de la bête" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UConn : S. feltiae entre dans l'insecte par les ouvertures du corps, se multiplie dedans et libère une bactérie symbiotique (Xenorhabdus) dont la toxine tue la larve de sciaride en un à deux jours par septicémie. Plus d'une génération de nématodes peut se développer dans l'insecte mort, et les jeunes nématodes infectieux en sortent pour chercher d'autres hôtes. Ils restent actifs dans le terreau environ 10 à 14 jours. Cornell : les stades jeunes (larves et nymphes) sont les plus sensibles. Aucune source lue ne dit comment un jardinier peut voir que l'action a eu lieu." },
+        "sources": [
+          { "label": "UConn IPM, Biological control of fungus gnats", "url": "https://ipm.cahnr.uconn.edu/ipm-biological-control-of-fungus-gnats/", "grade": "B" },
+          { "label": "Cornell IPM, Steinernema feltiae, beneficial nematode (Sf)", "url": "https://cals.cornell.edu/integrated-pest-management/outreach-education/fact-sheets/steinernema-feltiae-beneficial-nematode-sf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "cible",
+      "icon": "check",
+      "title": { "fr": "Le bon nématode, la bonne bête" },
+      "text": { "fr": "Chaque espèce de nématode vise certaines bêtes. Contre les larves de sciarides, l'espèce vendue est Steinernema feltiae." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Identifie la bête et son stade avant d'acheter." },
+          { "fr": "Lis sur l'étiquette que l'espèce vise bien ta bête." }
+        ],
+        "dont": [
+          { "fr": "Ne pense pas qu'un nématode agit contre toutes les bêtes." },
+          { "fr": "Ne compte pas sur lui contre les adultes qui volent : il agit dans le terreau." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UC IPM : S. feltiae est plus efficace contre les sciarides que les autres espèces de nématodes vendues. UConn : il sert surtout contre les larves de sciarides et les nymphes de thrips dans le sol. Cornell liste d'autres cibles pour cette espèce (chenilles de papillons foreurs, vers blancs) en cultures, et écrit de ne pas employer une espèce qui ne correspond pas à la bête visée. « Il agit dans le terreau, pas sur les adultes qui volent » est une déduction de la page : les sources décrivent seulement l'action dans le sol. Voir « Moucherons du terreau (sciarides) » pour reconnaître la bête." },
+        "sources": [
+          { "label": "UC IPM, Pest Notes : Fungus gnats", "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7448.html", "grade": "B" },
+          { "label": "UConn IPM, Biological control of fungus gnats", "url": "https://ipm.cahnr.uconn.edu/ipm-biological-control-of-fungus-gnats/", "grade": "B" },
+          { "label": "Cornell IPM, Steinernema feltiae, beneficial nematode (Sf)", "url": "https://cals.cornell.edu/integrated-pest-management/outreach-education/fact-sheets/steinernema-feltiae-beneficial-nematode-sf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "humide",
+      "icon": "droplet",
+      "title": { "fr": "Un terreau humide" },
+      "text": { "fr": "Les nématodes ont besoin d'un terreau humide avant, pendant et après l'application. Ils craignent le sec et le plein soleil." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Mouille le terreau avant de verser les nématodes" },
+          { "fr": "Garde-le humide ensuite : s'il sèche, ils souffrent" },
+          { "fr": "Pas de plein soleil : la lumière du soleil leur nuit" },
+          { "fr": "Température : celle que dit l'étiquette" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UConn : le terreau doit être humide avant d'appliquer. UC IPM : S. feltiae agit entre 60 et 90 °F (environ 16 à 32 °C) en milieu humide. Cornell : il attaque même dans un sol frais, jusqu'à 50 °F (10 °C), est en général efficace entre 55 et 85 °F (environ 13 à 29 °C) en suivant les consignes du fournisseur, craint le dessèchement, et le sol doit rester humide au moins deux semaines après l'application, ce qui est écrit pour des sols de plein champ. La lumière du soleil, par ses UV, est très nocive pour les nématodes, qu'il faut aussi empêcher de sécher trop vite. Les plages de température des trois sources ne sont pas les mêmes : l'étiquette du produit fait règle. Aucune source lue ne dit si un pot d'intérieur chauffé ou froid convient." },
+        "sources": [
+          { "label": "UConn IPM, Biological control of fungus gnats", "url": "https://ipm.cahnr.uconn.edu/ipm-biological-control-of-fungus-gnats/", "grade": "B" },
+          { "label": "UC IPM, Pest Notes : Fungus gnats", "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7448.html", "grade": "B" },
+          { "label": "Cornell IPM, Steinernema feltiae, beneficial nematode (Sf)", "url": "https://cals.cornell.edu/integrated-pest-management/outreach-education/fact-sheets/steinernema-feltiae-beneficial-nematode-sf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "appliquer",
+      "icon": "pot",
+      "title": { "fr": "Comment les verser ?" },
+      "text": { "fr": "Les nématodes sont vivants : suis l'étiquette du fournisseur. Un adulte les mélange à l'eau et les verse sur le terreau humide." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Un adulte garde le produit comme le dit l'étiquette et l'emploie avant sa date." },
+          { "fr": "Il le mélange à l'eau, comme le dit l'étiquette." },
+          { "fr": "Il le verse sur le terreau humide, le matin ou le soir, loin du plein soleil." },
+          { "fr": "Garde ensuite le terreau humide." },
+          { "fr": "Il recommence comme le dit l'étiquette : souvent plusieurs fois au début." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UC IPM : les nématodes se commandent par correspondance, sont vivants et périssables, demandent une application immédiate, se versent sur le terreau ou se pulvérisent avec un petit pulvérisateur, en suivant l'étiquette. Cornell : appliquer tôt le matin ou le soir pour limiter le soleil, respecter le stockage du fabricant et la date limite, et ne pas employer le produit si un contrôle de viabilité montre plus de 20 % de mortalité : il faut alors contacter le fournisseur. UConn : les applications préventives sur sol humide marchent mieux par temps nuageux. UNH : première application à la plantation, répétée deux ou trois fois à une semaine d'écart, avec un contrôle parfois irrégulier. Aucune dose n'est reprise : elle dépend du produit et du fournisseur, voir l'étiquette. Aucune source lue ne dit comment un jardinier fait le contrôle de viabilité à la maison. « Un adulte » est une prudence de la page." },
+        "sources": [
+          { "label": "UC IPM, Pest Notes : Fungus gnats", "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7448.html", "grade": "B" },
+          { "label": "Cornell IPM, Steinernema feltiae, beneficial nematode (Sf)", "url": "https://cals.cornell.edu/integrated-pest-management/outreach-education/fact-sheets/steinernema-feltiae-beneficial-nematode-sf", "grade": "B" },
+          { "label": "UConn IPM, Biological control of fungus gnats", "url": "https://ipm.cahnr.uconn.edu/ipm-biological-control-of-fungus-gnats/", "grade": "B" },
+          { "label": "University of New Hampshire Extension, Fungus gnats (fact sheet)", "url": "https://extension.unh.edu/resource/fungus-gnats-fact-sheet", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "duree",
+      "icon": "timer",
+      "title": { "fr": "Combien de temps ça agit ?" },
+      "text": { "fr": "Les nématodes restent actifs environ dix à quatorze jours, alors prévois plusieurs applications au début. Si les conditions sont bonnes, ils peuvent s'installer dans le terreau." },
+      "block": {
+        "kind": "callout",
+        "text": { "fr": "Pour voir si les larves baissent, pose un morceau de pomme de terre : voir « Moucherons du terreau (sciarides) »." }
+      },
+      "details": {
+        "text": { "fr": "UConn : les nématodes restent actifs dans le terreau environ 10 à 14 jours. UC IPM : les nématodes se reproduisent et cherchent leurs hôtes, et après plusieurs applications de départ qui installent la population, ils peuvent protéger toute une saison en milieu humide. UNH : le contrôle peut être irrégulier, et cette espèce est moins facile à trouver. Les trois textes ne sont pas d'accord sur la durée : l'un parle de deux semaines, l'autre d'une saison. Les sources décrivent des serres : aucune ne dit combien de temps le contrôle dure dans un pot isolé de piment. Le morceau de pomme de terre est décrit par UConn et UC IPM pour repérer les larves." },
+        "sources": [
+          { "label": "UConn IPM, Biological control of fungus gnats", "url": "https://ipm.cahnr.uconn.edu/ipm-biological-control-of-fungus-gnats/", "grade": "B" },
+          { "label": "UC IPM, Pest Notes : Fungus gnats", "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7448.html", "grade": "B" },
+          { "label": "University of New Hampshire Extension, Fungus gnats (fact sheet)", "url": "https://extension.unh.edu/resource/fungus-gnats-fact-sheet", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "glove",
+      "title": { "fr": "Sans danger, mais prudence" },
+      "text": { "fr": "Ces nématodes ne font pas de mal aux plantes ni aux animaux. Un adulte les prépare quand même avec des gants." },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          { "fr": "Un adulte prépare et verse le produit avec des gants, en suivant l'étiquette." },
+          { "fr": "Dans l'œil : rince à l'eau au moins 15 minutes, 20 si possible, sans frotter, et appelle un adulte." },
+          { "fr": "Sur la peau : rince à l'eau et lave-toi les mains." },
+          { "fr": "Avalé : un adulte appelle le centre antipoison et garde l'emballage." },
+          { "fr": "Range le produit hors de portée des enfants et des animaux." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Cornell : les nématodes bénéfiques ne nuisent ni aux plantes ni aux animaux, et il faut lire et suivre l'étiquette de tout produit. UC IPM : ces produits sont presque sans danger pour les gens et peuvent s'employer ensemble. Les gants, le rinçage de la peau, le lavage des mains, l'appel au centre antipoison et le rangement hors de portée sont des prudences de la page : aucune source lue ne les écrit pour les nématodes. La durée de rinçage de l'œil est la consigne commune du guide : voir « Que faire en cas de contact avec les yeux ? » et « Produits de culture et sécurité ». Le numéro du centre antipoison dépend du pays : aucun n'est donné ici." },
+        "sources": [
+          { "label": "Cornell IPM, Steinernema feltiae, beneficial nematode (Sf)", "url": "https://cals.cornell.edu/integrated-pest-management/outreach-education/fact-sheets/steinernema-feltiae-beneficial-nematode-sf", "grade": "B" },
+          { "label": "UC IPM, Pest Notes : Fungus gnats", "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7448.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "aide",
+      "icon": "eye",
+      "title": { "fr": "Quand demander de l'aide ?" },
+      "text": { "fr": "Si tu hésites sur la bête, un adulte la fait identifier. Il s'adresse à un laboratoire, à un service de conseil agricole, ou envoie une photo à un service d'identification." },
+      "block": {
+        "kind": "callout",
+        "text": { "fr": "Un doute sur le produit, sa date ou la façon de l'employer ? Un adulte appelle le fournisseur." }
+      },
+      "details": {
+        "text": { "fr": "Cornell : en cas de doute sur la viabilité du produit, contacter le fournisseur. Laboratoire, service de conseil agricole, photo envoyée à un service d'identification : ce sont les trois voies du guide, aucune source lue ne les décrit pour cette bête. Voir « Si les moucherons continuent » pour les autres aides contre les larves." },
+        "sources": [
+          { "label": "Cornell IPM, Steinernema feltiae, beneficial nematode (Sf)", "url": "https://cals.cornell.edu/integrated-pest-management/outreach-education/fact-sheets/steinernema-feltiae-beneficial-nematode-sf", "grade": "B" }
+        ]
+      }
+    }
+  ]
 }

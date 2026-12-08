@@ -1,64 +1,203 @@
 {
   "id": "thrips",
   "domain": "24-maladies-ravageurs-lutte",
-  "title": {
-    "fr": "Thrips"
-  },
+  "title": { "fr": "Thrips" },
   "level": 1,
   "scope": "universel",
   "status": "published",
-  "summary": {
-    "fr": "Tu reconnaîtras les traces argentées des thrips et interviendras avant qu'ils transmettent un virus."
+  "summary": { "fr": "Tu sauras reconnaître les traces argentées des thrips et agir tôt, d'abord sans produit." },
+  "brief": {
+    "fr": "Page du plan § 2.24 (chapitre Les bêtes du jardin), réécrite en écrans le 2026-12-08 depuis l'ancien body. Sources B lues : UC IPM (Pest Notes Thrips), UC IPM (piment : tomato spotted wilt), Utah State (TSWV). Le nom de l'espèce ne change pas les gestes et seul un expert la donne. Ne pas dire que le thrips californien est le seul vecteur du TSWV : UC IPM (piment) et Utah State citent aussi le thrips de l'oignon, et UC IPM le thrips du piment (chili thrips). « Un thrips acquiert le virus à l'état de larve puis le garde toute sa vie » vient d'Utah State. Aucune source lue ne donne un seuil ni ne teste voile, pièges ou produits sur un piment en pot. Ancien body : « utilise des auxiliaires adaptés » nuancé (UC IPM : lâcher d'auxiliaires achetés peu probant au jardin) ; « isole un plant suspect de virus » gardé comme prudence de la page. Gestes sans produit d'abord, produits seulement dans les détails, sans dose."
   },
-  "body": [
+  "body": [],
+  "related": [
+    "thrips-californien",
+    "chrysope",
+    "fruits-deformes",
+    "cloques-sous-les-feuilles",
+    "feuilles-tordues",
+    "virus-tmv-tswv",
+    "petites-betes-sous-les-feuilles",
+    "araignees-rouges-tetranyques",
+    "pieges-jaunes-et-bleus",
+    "auxiliaires-acariens-predateurs-et-parasitoides",
+    "biodiversite-et-auxiliaires-au-jardin",
+    "savon-noir-et-savons-insecticides",
+    "huile-de-neem",
+    "traiter-sans-nuire-aux-pollinisateurs",
+    "rotation-des-traitements",
+    "mettre-un-nouveau-plant-en-quarantaine",
+    "produits-de-culture-et-securite",
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "quel-ravageur-reconnaitre-en-un-coup-d-oeil"
+  ],
+  "tags": ["thrips", "ravageurs", "virus", "ipm"],
+  "screens": [
     {
-      "kind": "keyPoints",
-      "items": [
-        {
-          "fr": "Mouchetures ou plages argentées"
-        },
-        {
-          "fr": "Petits points noirs d'excréments"
-        },
-        {
-          "fr": "Jeunes feuilles ou fleurs déformées"
-        },
-        {
-          "fr": "Insectes très fins et mobiles"
-        }
-      ]
+      "id": "ce-que-tu-vois",
+      "icon": "leaf",
+      "title": { "fr": "Des traces argentées" },
+      "text": { "fr": "Les thrips laissent des taches argentées ou brunes sur les feuilles et les pétales. On voit souvent leurs traces avant de voir les bêtes." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Taches argentées ou brunes, ou petits points pâles sur les feuilles" },
+          { "fr": "Petits points noirs et luisants : ce sont leurs crottes" },
+          { "fr": "Pousses ou fleurs tordues, pétales tachés" },
+          { "fr": "Une feuille déjà abîmée ne redevient pas lisse" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UC IPM : les thrips percent la surface des feuilles et des fleurs et aspirent le contenu des cellules, ce qui donne un piquetage, des plages argentées ou brunes et des petits points noirs vernis, qui sont leurs excréments. Les pousses peuvent se tordre, s'enrouler ou mourir, et les pétales se tacher. Les dégâts n'apparaissent souvent que quand le tissu grandit : quand on les voit, les thrips qui les ont causés sont souvent déjà partis. Un produit ne rend pas son aspect à un tissu abîmé : la plante reste abîmée jusqu'à la chute de la feuille, la taille ou la repousse. UC IPM écrit aussi que le mauvais temps, des soins insuffisants, des maladies et d'autres bêtes laissent des dégâts semblables. Aucune source lue ne décrit ces signes sur un piment en pot." },
+        "sources": [
+          { "label": "UC IPM, Pest Notes : Thrips", "url": "https://ipm.ucanr.edu/home-and-landscape/thrips/", "grade": "B" }
+        ]
+      }
     },
     {
-      "kind": "stepFlow",
-      "items": [
-        {
-          "fr": "Inspecte fleurs et jeunes pousses."
-        },
-        {
-          "fr": "Place un panneau bleu pour surveiller les adultes."
-        },
-        {
-          "fr": "Retire les parties très atteintes."
-        },
-        {
-          "fr": "Utilise voiles ou auxiliaires adaptés au contexte."
-        },
-        {
-          "fr": "Isole un plant suspect de virus."
-        }
-      ]
+      "id": "la-bete",
+      "icon": "magnifier",
+      "title": { "fr": "Un insecte tout fin" },
+      "text": { "fr": "Un thrips est un insecte très fin, qui mesure en général moins de 1,3 mm. Il se cache dans les bourgeons, au bout des pousses et sous les sépales, les petites feuilles vertes sous la fleur." },
+      "image": "organisms/thrips/hero.webp",
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Corps mince et allongé, quatre ailes étroites bordées de franges" },
+          { "fr": "Les jeunes n'ont pas d'ailes" },
+          { "fr": "La couleur va du blanc jaunâtre au noir : elle ne dit pas l'espèce" },
+          { "fr": "Seul un expert nomme l'espèce, et les gestes sont les mêmes" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UC IPM : la plupart des thrips adultes sont minces, allongés, de moins de 1/20 de pouce (environ 1,3 mm : un plafond, pas une mesure), avec de longues franges au bord des deux paires d'ailes. Les larves n'ont pas d'ailes. La couleur va du blanc translucide ou jaunâtre au brun foncé ou au noir et ne distingue pas les espèces : seul un expert les identifie avec certitude, sur des détails microscopiques. Le cycle compte l'œuf, deux stades de larves qui mangent, puis deux stades qui ne mangent pas, et dure environ 2 semaines par temps chaud, avec jusqu'à environ huit générations par an. La plupart des thrips nuisibles mangent cachés, dans les bourgeons, au bout des pousses ou sous les sépales. UC IPM cite le thrips californien (Frankliniella occidentalis) sur piment, et le thrips de l'oignon (Thrips tabaci) sur piment aussi. La photo vient de Wikimedia Commons (Frank Peairs, Colorado State University, Bugwood.org, CC BY 3.0) : un thrips californien adulte sur une feuille." },
+        "sources": [
+          { "label": "UC IPM, Pest Notes : Thrips", "url": "https://ipm.ucanr.edu/home-and-landscape/thrips/", "grade": "B" }
+        ]
+      }
     },
     {
-      "kind": "callout",
-      "text": {
-        "fr": "Un thrips peut acquérir le virus TSWV au stade larvaire puis le transmettre toute sa vie. Agir tôt compte."
+      "id": "verifier",
+      "icon": "search",
+      "title": { "fr": "Comment vérifier ?" },
+      "text": { "fr": "Des thrips sur une fleur ne veulent pas dire qu'il y aura des dégâts. Vérifie que ce sont bien eux avant d'agir." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Tiens une feuille de papier blanc sous une fleur ou une pousse." },
+          { "fr": "Secoue doucement la fleur ou la pousse au-dessus du papier." },
+          { "fr": "Regarde avec une loupe : de minuscules traits qui bougent sont peut-être des thrips." },
+          { "fr": "Pose un carton collant jaune ou bleu près du plant pour voir les adultes qui volent." },
+          { "fr": "Tu hésites ? Voir « Quand demander de l'aide ? »" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UC IPM : secouer le feuillage ou les fleurs sur une feuille de papier blanc ou un plateau clair pour voir si des thrips tombent, et accrocher des cartons collants bleus ou jaune vif pour repérer les adultes qui volent (le texte détaillé ne parle que de jaune vif). Avoir des thrips sur un piège ou des adultes dans une fleur, où ils mangent du pollen, ne veut pas dire qu'il faut agir. Il faut vérifier que des thrips nuisibles sont bien là et causent les dégâts avant d'agir : le mauvais temps, des soins insuffisants, des maladies et d'autres bêtes (acariens, punaises) laissent des traces semblables. UC IPM décrit aussi, pour les professionnels, un tri de pousses dans de l'alcool à 70 % : non repris. Voir « Pièges jaunes et bleus » et « Araignées rouges (tétranyques) ». Aucune source lue ne dit combien de thrips justifient d'agir, ni ne teste un carton sur un piment en pot." },
+        "sources": [
+          { "label": "UC IPM, Pest Notes : Thrips", "url": "https://ipm.ucanr.edu/home-and-landscape/thrips/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "virus",
+      "icon": "eye",
+      "title": { "fr": "Un thrips peut passer un virus" },
+      "text": { "fr": "Certains thrips passent un virus, le TSWV, d'un plant à l'autre en piquant. Un thrips qui le prend étant larve le garde toute sa vie." },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          { "fr": "Les premiers signes viennent souvent 7 à 10 jours après la piqûre" },
+          { "fr": "Un plant infecté ne se soigne pas" },
+          { "fr": "Un virus ne passe pas par la graine ni par les mains : seulement par les thrips" },
+          { "fr": "Seul un laboratoire confirme un virus : voir « Virus (TMV, TSWV) »" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Utah State : le TSWV est un tospovirus transmis par des thrips, le thrips californien et le thrips de l'oignon. Les thrips doivent l'acquérir à l'état de larve pour le transmettre, puis le transmettent toute leur vie. Les premiers signes viennent souvent 7 à 10 jours après la piqûre, il n'y a aucun remède pour un plant infecté, et des mauvaises herbes hébergent le virus et les thrips. UC IPM (piment) : le TSWV est transmis par plusieurs thrips (le thrips californien, le thrips de l'oignon, et le thrips du piment, Scirtothrips dorsalis), il infecte aussi le thrips, il n'est ni transmis par la graine ni par contact. UC IPM (thrips) : les insecticides tuent les thrips trop lentement pour empêcher la transmission, et empêcher les thrips d'arriver, par un voile par exemple, est le meilleur moyen. Seul un laboratoire pose un diagnostic sûr. Les thrips ne portent pas tous le virus : aucune source lue ne dit quelle part en est porteuse." },
+        "sources": [
+          { "label": "Utah State University Extension, Tomato spotted wilt virus", "url": "https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/TSWV", "grade": "B" },
+          { "label": "UC IPM, Peppers : Tomato spotted wilt", "url": "https://ipm.ucanr.edu/agriculture/peppers/tomato-spotted-wilt/", "grade": "B" },
+          { "label": "UC IPM, Pest Notes : Thrips", "url": "https://ipm.ucanr.edu/home-and-landscape/thrips/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "sans-produit",
+      "icon": "scissors",
+      "title": { "fr": "D'abord sans produit" },
+      "text": { "fr": "Coupe ce qui est très abîmé et empêche les thrips d'arriver. Un produit ne répare pas une feuille déjà abîmée." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Coupe les pousses très abîmées et mets-les dans un sac fermé, puis à la poubelle." },
+          { "fr": "Sur un jeune plant dehors, pose un voile fin avant l'arrivée des thrips. Retire-le quand le plant grandit ou qu'il fait chaud." },
+          { "fr": "Évite trop d'engrais riche en azote et trop d'eau." }
+        ],
+        "dont": [
+          { "fr": "Ne jette pas le plant avant qu'un adulte ait confirmé la cause." },
+          { "fr": "Un plant aux taches inconnues : mets-le à l'écart des autres, par prudence." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UC IPM : couper et détruire les pousses abîmées ou infestées, couvrir les jeunes plants de voiles fins ou de cages avant l'arrivée des thrips et les retirer quand le plant grandit ou qu'il fait plus chaud, pour lui laisser de la place et éviter la surchauffe. Éviter l'excès d'eau et d'azote, qui peut faire augmenter les thrips, tout en gardant les plantes bien arrosées et vigoureuses : aucun texte ne chiffre l'arrosage. Un paillis réfléchissant repousse les thrips volants tant que les feuilles couvrent moins de la moitié du sol. Le voile se pose sur de jeunes légumes de jardin : sur un piment en pot à l'intérieur, personne ne l'a testé. « Mets à l'écart un plant aux taches inconnues » est une prudence de la page. « Sac fermé, puis poubelle, pas au compost » et « ne pas jeter avant confirmation » sont les règles communes du guide, aucune source lue ne les écrit pour les thrips. Voir « Mettre un nouveau plant en quarantaine »." },
+        "sources": [
+          { "label": "UC IPM, Pest Notes : Thrips", "url": "https://ipm.ucanr.edu/home-and-landscape/thrips/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "allies",
+      "icon": "ornamental",
+      "title": { "fr": "Des alliés, mais pas à acheter" },
+      "text": { "fr": "Des chrysopes, de petites punaises et des acariens prédateurs mangent les thrips. Lâcher des alliés achetés donne probablement peu de résultats au jardin." },
+      "block": {
+        "kind": "callout",
+        "text": { "fr": "Beaucoup de thrips mangent du pollen sans gêner, et certains mangent d'autres bêtes. Leur présence ne veut pas dire qu'il faut agir." }
+      },
+      "details": {
+        "text": { "fr": "UC IPM : des thrips prédateurs, des chrysopes, de petites punaises Orius (minute pirate bugs), des acariens et certaines guêpes parasites aident à contrôler les thrips qui mangent les plantes. Pour les garder, on évite la poussière, les produits persistants et on cultive plusieurs espèces de plantes. Il y a peu de recherches sur l'effet de lâchers d'alliés dans les jardins, et lâcher des alliés achetés ne donne dans la plupart des cas probablement pas un résultat satisfaisant. De nombreux thrips mangent des spores de champignons et du pollen et sont souvent sans danger, et certains sont des prédateurs d'insectes et d'acariens. Aucune source lue ne teste ces alliés sur un piment en pot. Voir « Auxiliaires : acariens prédateurs et parasitoïdes » et « Biodiversité et auxiliaires au jardin »." },
+        "sources": [
+          { "label": "UC IPM, Pest Notes : Thrips", "url": "https://ipm.ucanr.edu/home-and-landscape/thrips/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "produits",
+      "icon": "flask",
+      "title": { "fr": "Et les produits ?" },
+      "text": { "fr": "Un produit ne fait qu'un contrôle temporaire, et il faut bien couvrir les bourgeons et les bouts de pousses. Un adulte lit l'étiquette et suit la loi du pays." },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          { "fr": "Un adulte traite avec des gants, sans respirer le brouillard, en suivant l'étiquette." },
+          { "fr": "Il traite de une heure après le coucher du soleil jusqu'à deux heures avant le lever. Pas sur des fleurs ouvertes." },
+          { "fr": "Dans l'œil : rince à l'eau au moins 15 minutes, 20 si possible, sans frotter, et appelle un adulte." },
+          { "fr": "Sur la peau : enlève les vêtements touchés, rince à l'eau au moins 15 minutes et lave-toi les mains." },
+          { "fr": "Avalé ou respiré : un adulte appelle le centre antipoison et garde l'emballage. Range le produit hors de portée." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UC IPM : les savons, les huiles (horticole, neem) et les pyréthrines donnent un contrôle temporaire des thrips qui vivent à découvert, à condition de couvrir à fond les bourgeons et les bouts de pousses, et de recommencer tant que des thrips et des parties tendres sont là. Ils ne laissent pas de résidu qui tue les alliés qui arrivent ensuite. Les pesticides seuls donnent rarement un bon contrôle et ne servent à rien contre un virus. Le spinosad est plus efficace mais dure plus d'une semaine, nuit aux abeilles pendant environ un jour et ne doit jamais être mis sur des plantes en fleurs. Les produits qui passent dans la plante nuisent aux abeilles et aux alliés : non repris. Aucun nom de produit ni aucune dose ne sont repris : la loi de ton pays fait règle. Voir « Savon noir et savons insecticides » (pas au-dessus de 32 °C, ni sur un plant qui manque d'eau), « Huile de neem » et « Rotation des traitements ». L'heure est la règle commune du guide : voir « Traiter sans nuire aux pollinisateurs ». La durée de rinçage de l'œil est la consigne commune du guide : voir « Que faire en cas de contact avec les yeux ? » et « Produits de culture et sécurité ». « Un adulte traite », « lave-toi les mains », « hors de portée » et « sans respirer le brouillard » sont des prudences de la page. Le numéro du centre antipoison dépend du pays : aucun n'est donné ici." },
+        "sources": [
+          { "label": "UC IPM, Pest Notes : Thrips", "url": "https://ipm.ucanr.edu/home-and-landscape/thrips/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "aide",
+      "icon": "eye",
+      "title": { "fr": "Quand demander de l'aide ?" },
+      "text": { "fr": "Si tu hésites sur la bête ou sur un virus, un adulte demande un avis. Il s'adresse à un laboratoire, à un service de conseil agricole, ou envoie une photo à un service d'identification." },
+      "block": {
+        "kind": "callout",
+        "text": { "fr": "Des taches ou des déformations sans thrips visibles ? Demande un avis avant de traiter." }
+      },
+      "details": {
+        "text": { "fr": "UC IPM : les plants soupçonnés d'être infectés par un virus transmis par les thrips ne se diagnostiquent sûrement que par l'envoi d'échantillons à un laboratoire qui teste les agents pathogènes. Les taches et les déformations ont aussi d'autres causes : voir « Petites bêtes sous les feuilles », « Feuilles tordues », « Cloques sous les feuilles » et « Fruits déformés ». Les tarsonèmes et les tétranyques, plus petits, laissent des signes proches : voir « Tarsonèmes (broad mites) » et « Araignées rouges (tétranyques) ». Laboratoire, service de conseil agricole, photo envoyée à un service d'identification : ce sont les trois voies du guide, aucune source lue ne les décrit pour cette bête." },
+        "sources": [
+          { "label": "UC IPM, Pest Notes : Thrips", "url": "https://ipm.ucanr.edu/home-and-landscape/thrips/", "grade": "B" }
+        ]
       }
     }
-  ],
-  "related": ["thrips-californien", "chrysope", "fruits-deformes", "cloques-sous-les-feuilles", "virus-tmv-tswv"],
-  "tags": [
-    "thrips",
-    "ravageurs",
-    "virus"
   ]
 }
