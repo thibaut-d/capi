@@ -1,0 +1,130 @@
+{
+  "id": "ga-et-germination",
+  "domain": "02-graines-et-germination",
+  "title": { "fr": "Acide gibbérellique (GA₃) et germination" },
+  "level": 3,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras ce que les essais disent du GA₃ sur les graines de piment, et pourquoi c'est un dernier recours." },
+  "brief": { "fr": "Page expert, outil de dernier recours, jamais une routine. Essais A lus : Watkins et Cantliffe 1983 (le frein est l'endosperme devant la racine, la gibbérelline l'affaiblit), Alcalá-Rico 2019 (piquin sauvage, GA seul meilleur traitement, 40 % contre 23 %), Sosa-Coronel et Motes 1982 (colonnes aérées : vitesse et uniformité, doses plus fortes sans gain, baisse de levée chez certains cultivars), essai habanero 2021 (B : vitesse, pas de gain final). Effets secondaires (plantules filiformes) seulement chez d'autres plantes (Pavlis, D) : non mesurés sur piment, dit tel quel. Doses et concentrations seulement en détails, comme conditions d'essai. Règle principale : une graine de piment germe très bien sans produit, à la bonne chaleur. Sécurité : adulte, gants et lunettes, hors de portée, jamais en récipient alimentaire, rinçage œil." },
+  "body": [],
+  "related": ["kno-et-germination", "trempage-des-graines", "reveiller-une-vieille-graine", "pourquoi-une-graine-ne-germe-pas", "combien-de-temps-pour-germer", "temperature-de-germination", "tester-la-viabilite-d-un-lot", "eviter-les-plantules-qui-filent", "produits-de-culture-et-securite", "que-faire-en-cas-de-contact-avec-les-yeux", "germination"],
+  "tags": ["germination", "graine", "ga3", "gibberelline", "dormance", "securite"],
+  "screens": [
+    {
+      "id": "c-est-quoi",
+      "icon": "flask",
+      "title": { "fr": "Le GA₃, c'est quoi ?" },
+      "text": { "fr": "Le GA₃ est une hormone de plante vendue en poudre. Chez le piment, il affaiblit la couche de la graine qui retient la racine, dans un essai de laboratoire." },
+      "details": {
+        "text": { "fr": "Watkins et Cantliffe 1983, Plant Physiology (résumé lu) : chez Capsicum annuum, le tégument ne freine pas mécaniquement la germination ; c'est l'endosperme devant la radicule qui résiste, et la radicule sort quand la force nécessaire pour le percer tombe à environ 0,3 à 0,4 newton. Cette résistance baisse plus vite à 25 °C qu'à 15 °C. Une gibbérelline a accéléré la germination et affaibli l'endosperme aux deux températures (le résumé lu parle d'acide gibbérellique ; une notice PubMed lue plus tôt précise GA₄₊₇ à 100 µL/L). Un seul essai de laboratoire, sur du poivron annuum, non reproduit ici." },
+        "sources": [
+          { "label": "Watkins et Cantliffe 1983, Plant Physiology 72(1)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1066184/", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "la-ou-ca-a-aide",
+      "icon": "science",
+      "title": { "fr": "Là où ça a aidé" },
+      "text": { "fr": "Sur du piquin, un piment sauvage, le GA₃ a fait lever 40 % des graines contre 23 % sans traitement. Il a aussi accéléré la levée." },
+      "details": {
+        "text": { "fr": "Conditions d'essai, jamais des consignes : la page ne donne aucune dose à utiliser. Alcalá-Rico et coll. 2019, Agronomy (texte intégral lu) : génotypes sauvages de Capsicum annuum var. glabriusculum, graines semées directement : 23,3 % de levée sans traitement. Un trempage de 24 heures à 5 000 ppm d'« acide gibbérellique » (l'article ne précise pas GA₃) a donné 40,0 % et une vitesse de levée de 1,52 contre 0,38 (sans unité). Poncer la graine 30 secondes avant le GA a donné 34,2 %. Cette dose est très élevée et vaut pour ce piment sauvage seulement. Sosa-Coronel et Motes 1982, Journal of the American Society for Horticultural Science (texte intégral lu) : cinq cultivars de piment et poivron en colonnes d'eau aérée à 30 °C ; le GA₃ a accéléré la germination et amélioré l'uniformité ; au-dessus de 200 à 400 ppm, la levée n'augmentait plus sensiblement. Le procédé sert à pré-germer des graines pour un semis en gel, pas à un semis en terreau." },
+        "sources": [
+          { "label": "Alcalá-Rico et coll. 2019, Agronomy 9(6), piquin et traitements de pré-germination", "url": "https://www.mdpi.com/2073-4395/9/6/325", "grade": "A" },
+          { "label": "Sosa-Coronel et Motes 1982, J. Amer. Soc. Hort. Sci. 107(2)", "url": "https://doi.org/10.21273/JASHS.107.2.290", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "pas-toujours",
+      "icon": "scales",
+      "title": { "fr": "Pas toujours" },
+      "text": { "fr": "Sur un habanero, le GA₃ n'a pas fait lever plus de graines que sans rien. Dans un autre essai, trop de GA₃ a fait baisser la levée de certains piments." },
+      "details": {
+        "text": { "fr": "Essai sur un habanero (Capsicum chinense, Journal of Agronomy 2021, texte lu, grade B car l'article se contredit par endroits) : GA₃ à 400 ppm pendant 20 heures, 80 % de levée contre 86 % sans traitement, sans différence significative ; 56 % des graines levées douze jours après la première contre 36 % pour le témoin, donc une levée plus rapide mais pas plus complète. Sosa-Coronel et Motes 1982 : des doses plus fortes en colonne aérée ont réduit le pourcentage de levée chez certains cultivars. Pavlis (Garden Myths, grade D, article de jardinier sur d'autres plantes) écrit que trop de GA₃, ou un trempage trop long, peut tuer la graine ; dans son test maison sur des graines de piment de supermarché, le GA₃ a donné une levée plus régulière mais pas plus rapide, et il le juge peu utile à un jardinier." },
+        "sources": [
+          { "label": "Scarification of Seeds of Capsicum chinense Jacq., Journal of Agronomy 2021", "url": "https://scialert.net/fulltext/?doi=ja.2021.25.34", "grade": "B" },
+          { "label": "Sosa-Coronel et Motes 1982, J. Amer. Soc. Hort. Sci. 107(2)", "url": "https://doi.org/10.21273/JASHS.107.2.290", "grade": "A" },
+          { "label": "Pavlis, 10 ways to germinate pepper seed faster, Garden Myths (test maison)", "url": "https://www.gardenmyths.com/germinate-pepper-seed-faster/", "grade": "D" },
+          { "label": "Pavlis, GA3 speeds up seed germination, Garden Myths", "url": "https://www.gardenmyths.com/ga3-gibberellic-acid-speeds-up-seed-germination/", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "plantules-qui-filent",
+      "icon": "leaf",
+      "title": { "fr": "Des plantules qui filent ?" },
+      "text": { "fr": "Avec le GA₃, d'autres plantes ont donné des plantules qui poussent trop vite et restent faibles. Pour le piment, on n'a pas trouvé de mesure." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Plantules qui filent, quelle qu'en soit la cause : voir « Éviter les plantules qui filent »." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Pavlis (Garden Myths, grade D) écrit qu'on peut obtenir une bonne germination mais des plantules qui poussent trop vite, faibles et allongées ; il parle de ses essais sur d'autres plantes, pas du piment, et n'a pas vu ce défaut sur l'une d'elles. Aucun essai lu sur le piment ne mesure l'allongement des plantules après un traitement au GA₃. Les seules mesures de plantules lues sont un habanero à 53 jours (3,86 cm avec GA₃, 3,05 cm sans traitement, hauteur d'une plantule en pot, sans mention de port filé) et Sosa-Coronel et Motes 1982, où la croissance des plantules était stimulée chez certains cultivars. Le lien avec les plantules qui filent reste donc une hypothèse venue d'autres plantes." },
+        "sources": [
+          { "label": "Pavlis, GA3 speeds up seed germination, Garden Myths", "url": "https://www.gardenmyths.com/ga3-gibberellic-acid-speeds-up-seed-germination/", "grade": "D" },
+          { "label": "Scarification of Seeds of Capsicum chinense Jacq., Journal of Agronomy 2021", "url": "https://scialert.net/fulltext/?doi=ja.2021.25.34", "grade": "B" },
+          { "label": "Sosa-Coronel et Motes 1982, J. Amer. Soc. Hort. Sci. 107(2)", "url": "https://doi.org/10.21273/JASHS.107.2.290", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "dernier-recours",
+      "icon": "hourglass",
+      "title": { "fr": "Un dernier recours" },
+      "text": { "fr": "Une graine de piment germe très bien sans aucun produit, à la bonne chaleur. Le GA₃ ne se discute, au mieux, que pour des graines très lentes, ou dormantes, c'est-à-dire qui attendent avant de germer." },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          { "fr": "D'abord la chaleur du terreau : voir « Température de germination »." },
+          { "fr": "Un vieux lot ? Voir « Tester la viabilité d'un lot »." },
+          { "fr": "Un piment lent ? Voir « Combien de temps pour germer ? »." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "« Dernier recours » est le message de la page, tiré de ce qui précède : les essais lus montrent un gain de vitesse ou, sur un piment sauvage, de levée, mais pas un gain constant, et aucun ne compare le GA₃ à un simple réglage de la chaleur ou à un peu de patience. Sur de vieilles graines de piment gardées un an à la pièce, tous les traitements de laboratoire, GA₃ compris, ont amélioré la levée, le KNO₃ le plus, sans rattraper les graines gardées au frais (Hagroo et Johal 2019, grade C ; voir « Réveiller une vieille graine »). À un lecteur qui lui demandait s'il fallait en donner à du cayenne, Pavlis répond qu'il n'est pas sûr, et demande pourquoi ne pas simplement semer quelques semaines plus tôt (commentaire, grade D)." },
+        "sources": [
+          { "label": "Hagroo et Johal 2019, Journal of Pharmacognosy and Phytochemistry", "url": "https://www.phytojournal.com/archives/2019/vol8issue1S/PartM/Sp-8-1-137-649.pdf", "grade": "C" },
+          { "label": "Pavlis, GA3 speeds up seed germination, Garden Myths", "url": "https://www.gardenmyths.com/ga3-gibberellic-acid-speeds-up-seed-germination/", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "un-adulte",
+      "icon": "glove",
+      "title": { "fr": "Un adulte, jamais l'enfant" },
+      "text": { "fr": "Le GA₃ est une poudre de chimie dont on connaît mal les risques : seul un adulte la prépare, avec gants et lunettes. Rien n'est pour l'enfant." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "L'adulte met gants et lunettes avant d'ouvrir la poudre." },
+          { "fr": "Il la range dans son emballage d'origine, hors de portée des enfants." }
+        ],
+        "dont": [
+          { "fr": "Ne mets jamais le GA₃ dans un récipient alimentaire ou une bouteille de boisson." },
+          { "fr": "L'enfant ne touche ni la poudre ni le bain." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Ces consignes sont des prudences de la page, les mêmes que dans « Produits de culture et sécurité » (gants et lunettes pour ouvrir une poudre, emballage d'origine, jamais dans une bouteille de boisson, risques du GA₃ mal connus). Les essais lus ne parlent pas de sécurité. L'étiquette et la fiche de sécurité du produit acheté font foi." },
+        "sources": []
+      }
+    },
+    {
+      "id": "si-ca-touche-l-oeil",
+      "icon": "eye",
+      "title": { "fr": "Si ça touche l'œil" },
+      "text": { "fr": "Rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "La suite est dans « Que faire en cas de contact avec les yeux ? »." },
+          { "fr": "Ensuite, un adulte appelle un médecin ou le centre antipoison." }
+        ]
+      }
+    }
+  ]
+}
