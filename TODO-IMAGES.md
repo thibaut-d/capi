@@ -2680,3 +2680,39 @@ Trois photos libres posées (chiltepin de Sonora, chacoense en pot, cardenasii d
 - Taille : 1200 × 900, paysage 4:3
 - Source préférée : photo libre d'un Capsicum cardenasii identifié avec certitude (fleur campanulée violette, feuilles petites), licence à lire sur la page du fichier. À défaut, photoréaliste généré et signalé.
 - Brief : un arbuste dressé de piment sauvage sur une pente sèche, entre des cactus, avec de petits fruits rouges pendants et une fleur violette en cloche. Aucun texte, aucune personne. La photo posée à Tarija sur la page est à l'identification non confirmée : elle illustre l'eximium.
+
+## Pages Histoire : domestication, Europe, Afrique, Asie (2026-12-08)
+
+Aucune photo libre posée. Quatre cartes seraient utiles, à dessiner à la main : aucune carte libre dont le contenu colle n'a été trouvée. Toutes les routes et zones sont des hypothèses : traits en pointillés, bords flous.
+
+### guide/domestication-des-capsicum/foyers-de-domestication.webp
+- Statut : todo
+- Écran : domestication-des-capsicum / mexique-trois-recits
+- Taille : 1200 × 900, paysage 4:3
+- Style : carte simple, fond ivoire, pinceau (charte § 2), aucun texte dans l'image
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief : carte des Amériques, du Mexique au sud du Pérou, avec quelques taches douces et floues : deux zones de plaines au Mexique (péninsule du Yucatán et côte sud du Guerrero), une zone dans les Andes et une dans le bassin amazonien. Aucune flèche, aucune date : ce sont des zones possibles, pas des centres prouvés.
+
+### guide/arrivee-du-piment-en-europe/entree-par-l-iberie.webp
+- Statut : todo
+- Écran : arrivee-du-piment-en-europe / par-l-iberie
+- Taille : 1200 × 900, paysage 4:3
+- Style : carte simple, fond ivoire, pinceau (charte § 2), aucun texte dans l'image
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief : carte de l'Europe de l'Ouest et de la Méditerranée avec un point à l'Espagne et au Portugal et trois traits en pointillés fins qui partent vers la Méditerranée, les Balkans et l'Europe centrale. Traits incertains, sans flèche pleine ni date.
+
+### guide/arrivee-du-piment-en-afrique/trois-voies.webp
+- Statut : todo
+- Écran : arrivee-du-piment-en-afrique / trois-voies
+- Taille : 1200 × 900, paysage 4:3
+- Style : carte simple, fond ivoire, pinceau (charte § 2), aucun texte dans l'image
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief : carte de l'Afrique avec la côte ouest, le bassin du Congo et la côte est en teinte plus douce, et des traits en pointillés qui arrivent de l'Atlantique et du cap de Bonne-Espérance. Aucune date, aucune flèche pleine : voies proposées, non datées.
+
+### guide/arrivee-du-piment-en-asie/deux-routes.webp
+- Statut : todo
+- Écran : arrivee-du-piment-en-asie / deux-routes
+- Taille : 1200 × 900, paysage 4:3
+- Style : carte simple, fond ivoire, pinceau (charte § 2), aucun texte dans l'image
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief : carte de l'Asie avec deux traits en pointillés : la route portugaise (côte de l'Inde, Asie du Sud-Est, côte de la Chine) et la route de l'argent depuis l'Amérique espagnole vers la Chine. Pas de frontières modernes, aucune date.
