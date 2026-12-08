@@ -1,0 +1,377 @@
+{
+  "id": "corriger-le-ph-vers-le-haut",
+  "domain": "09-ph-et-ec",
+  "title": {
+    "fr": "Corriger le pH vers le haut"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras quelles options remontent un pH trop bas, de la plus douce à la plus forte, sans risque."
+  },
+  "brief": {
+    "fr": "Page de niveau 2 (pH et EC). Ordre : cause d'abord (engrais acide, arrêter d'acidifier l'eau), puis chaux et dolomie pour le sol et le mélange, pot déjà planté (eau chaulée, bicarbonate de potassium), hydro (pH-up). Aucune dose pour un pot : les doses lues (MSU : chaux fluide 1 à 2 quarts, bicarbonate de potassium 2 livres pour 100 gallons) sont de serre, le bicarbonate étant toxique au-delà. Sources B lues : MSU (low pH, corrective procedures), Purdue HO-242-W (bicarbonate de potassium seulement cas sévères, engrais basiques, arrêter d'acidifier), Penn State et Mississippi State (chaux calcitique ou dolomitique, 2 à 3 mois avant plantation, sol de jardin), Clemson (chaux, hydratée prudence), Oklahoma State (hydroponie, pH-up). Fiche de sécurité d'un pH-down (D) pour la réaction avec les bases. Terreau de sac : demander au fabricant (MSU). Plage identique à Comprendre le pH. Sources : sources/guide/09-ph-et-ec/sources.md, lot Corrections du pH (2026-12-08)."
+  },
+  "body": [],
+  "related": [
+    "ph-trop-bas",
+    "comprendre-le-ph",
+    "mesurer-le-ph",
+    "ph-metre-choisir",
+    "ph-en-hydroponie",
+    "solution-nutritive",
+    "faire-son-melange",
+    "sol-calcaire",
+    "calcium",
+    "magnesium",
+    "corriger-le-ph-vers-le-bas",
+    "produits-de-culture-et-securite",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
+  ],
+  "tags": [
+    "ph",
+    "correction",
+    "securite"
+  ],
+  "screens": [
+    {
+      "id": "avant",
+      "icon": "ruler",
+      "title": {
+        "fr": "Avant de remonter le pH"
+      },
+      "text": {
+        "fr": "Remonte le pH seulement s'il est vraiment sous la plage de « Comprendre le pH ». Mesure d'abord, puis note le chiffre."
+      },
+      "figure": {
+        "value": "5,5 – 6,5",
+        "unit": "pH",
+        "label": {
+          "fr": "repère général en terreau, pas propre au piment"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Le repère de 5,5 à 6,5 est celui de « Comprendre le pH » (terreau de pot, repère général de serre, pas propre au piment), avec 5,5 à 6,0 pour un piment en solution sans terre (Oklahoma State). Au jardin, Mississippi State juge 6,0 à 6,5 idéal pour les légumes et Penn State 6,2 à 6,8 pour la plupart des plantes : ce sont des sols de jardin, pas des pots, et les avis y divergent, comme dans « Comprendre le pH ». Mississippi State : un sol limé au bon pH redevient acide avec le temps, donc on retest de temps en temps. Aucune source lue ne dit de combien remonter le pH d'un pot de piment."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Mississippi State University Extension, Test soil to find its pH value",
+            "url": "https://extension.msstate.edu/lawn-and-garden/vegetable-gardens/test-soil-find-its-ph-value",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Understanding soil pH",
+            "url": "https://extension.psu.edu/understanding-soil-ph",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "shield",
+      "title": {
+        "fr": "Une base, un travail d’adulte"
+      },
+      "text": {
+        "fr": "Certains produits qui remontent le pH sont des bases fortes, qui brûlent la peau et les yeux. Seul un adulte les manipule, avec gants et lunettes."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte met gants et lunettes, lit l'étiquette et range le flacon fermé, hors de portée des petits."
+          },
+          {
+            "fr": "Un adulte verse toujours le produit dans l'eau, jamais l'eau dans le produit."
+          },
+          {
+            "fr": "Produit dans l'œil ? Rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil. Voir « Que faire en cas de contact avec les yeux ? »"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne mélange jamais un produit « pH plus » avec un produit « pH moins »."
+          },
+          {
+            "fr": "Ne verse pas le produit pur sur le terreau ni sur la plante."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "MSU : la chaux hydratée est « caustique » : rincer le feuillage au plus vite et éviter tout contact avec la peau. Oklahoma State cite comme produits « pH plus » l'hydroxyde de potassium et le carbonate de potassium : le premier est une base caustique, ce qui justifie gants et lunettes, prudence de la page, aucune source lue ne les écrit pour ces produits. « Toujours verser le produit dans l'eau » est la règle des acides (UMass : toujours l'acide dans l'eau, parce que le mélange chauffe fort) étendue ici par prudence aux bases. La fiche de sécurité d'un acidifiant du commerce (grade D, un seul produit) dit que cet acide réagit violemment avec les bases : d'où « jamais pH plus avec pH moins », et un rinçage d'au moins 20 minutes de l'œil, la page vise 15 à 20."
+        },
+        "sources": [
+          {
+            "label": "Michigan State University Extension, Testing and corrective procedures for low substrate pH",
+            "url": "https://www.canr.msu.edu/news/testing_and_corrective_procedures_for_low_substrate_ph",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, Adjusting Alkalinity with Acids",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/adjusting-alkalinity-with-acids",
+            "grade": "B"
+          },
+          {
+            "label": "Emerald Harvest, pH Down Premium pH Acidifier, fiche de sécurité (2019)",
+            "url": "https://s3.amazonaws.com/hydrofarmpubdocs/480-ph-down-sds-2019-10-22.pdf",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-cause",
+      "icon": "droplet",
+      "title": {
+        "fr": "S'attaquer d'abord à la cause"
+      },
+      "text": {
+        "fr": "Le plus doux est de traiter la cause. Un engrais plus basique, ou l'arrêt d'une eau acidifiée, remonte le pH sans produit fort."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un engrais plus basique : un adulte lit l'étiquette"
+          },
+          {
+            "fr": "Si on acidifiait l'eau d'arrosage, on arrête"
+          },
+          {
+            "fr": "Un engrais acide en cause : voir « pH trop bas »"
+          },
+          {
+            "fr": "Un terreau neuf déjà acide : à signaler au fabricant"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue (HO-242-W), mesures pour remonter le pH d'un substrat : arrêter d'acidifier l'eau, utiliser des engrais à résidu basique, injecter du bicarbonate de potassium, ce dernier seulement dans les cas sévères car il peut causer des problèmes de toxicité. MSU : pour un substrat acheté prêt et trop acide avant plantation, contacter le fournisseur du substrat. Purdue : une eau très peu alcaline fait baisser le pH, surtout avec des engrais acides à ammonium. Aucun engrais n'est nommé : aucune source lue ne compare des produits pour le piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, Alkalinity Management in Soilless Substrates (HO-242-W)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Michigan State University Extension, Testing and corrective procedures for low substrate pH",
+            "url": "https://www.canr.msu.edu/news/testing_and_corrective_procedures_for_low_substrate_ph",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "melange",
+      "icon": "pot",
+      "title": {
+        "fr": "La chaux, dans le mélange"
+      },
+      "text": {
+        "fr": "La chaux est une roche moulue qui remonte le pH, lentement. On la mêle au terreau avant de planter, avec un adulte, en petits essais."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Mesure le pH du terreau : voir « Mesurer le pH »."
+          },
+          {
+            "fr": "Terreau de sac prêt : demande au fabricant avant d'ajouter quoi que ce soit."
+          },
+          {
+            "fr": "Mélange maison : un adulte ajoute la chaux par petits essais, en notant ce qu'il met."
+          },
+          {
+            "fr": "Laisse la chaux réagir quelques jours, puis remesure avant de remplir les pots."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "MSU : avant plantation, pour un substrat mélangé soi-même, ajouter de la chaux dolomitique ou calcitique si besoin, en testant d'abord de petites quantités avant de traiter un gros volume ; pour un substrat prêt, contacter le fournisseur. Pour mesurer, MSU laisse le substrat humidifié dans un sac fermé trois à quatre jours pour que la chaux réagisse. Penn State et Mississippi State (sols de jardin) : la chaux calcitique apporte du calcium, la dolomitique en plus du magnésium, et l'analyse du sol dit laquelle choisir ; mal mélangée ou en excès, elle peut trop faire monter le pH et nuire aux plantes ; en pleine terre on la met deux à trois mois avant plantation. Aucune dose n'est donnée : aucune source lue ne la fixe pour un pot. Les fiches parlent de producteurs qui fabriquent leur mélange, pas d'un sac acheté en magasin."
+        },
+        "sources": [
+          {
+            "label": "Michigan State University Extension, Testing and corrective procedures for low substrate pH",
+            "url": "https://www.canr.msu.edu/news/testing_and_corrective_procedures_for_low_substrate_ph",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Understanding soil pH",
+            "url": "https://extension.psu.edu/understanding-soil-ph",
+            "grade": "B"
+          },
+          {
+            "label": "Mississippi State University Extension, Test soil to find its pH value",
+            "url": "https://extension.msstate.edu/lawn-and-garden/vegetable-gardens/test-soil-find-its-ph-value",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pot-plante",
+      "icon": "search",
+      "title": {
+        "fr": "Si le pot est déjà planté"
+      },
+      "text": {
+        "fr": "Les fiches de serre arrosent alors avec de l'eau chaulée ou du bicarbonate de potassium. Elles donnent des doses de cuve, pas de pot."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Les doses de serre ne se réduisent pas à un pot"
+          },
+          {
+            "fr": "Trop de produit brûle les feuilles : cas sévères seulement"
+          },
+          {
+            "fr": "Un adulte rince les feuilles juste après"
+          },
+          {
+            "fr": "Remesure quelques jours après, sans recommencer d'un coup"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "MSU (e-GRO, serre), pour un substrat déjà planté, à apporter en arrosant assez pour faire couler de l'eau par le fond du pot : de la chaux fluide à 1 à 2 quarts pour 100 gallons d'eau (environ 380 litres), soit environ 0,5 unité de pH pour 2 quarts ; de la chaux hydratée mise dans de l'eau tiède, laissée décanter, liquide clair utilisé, « caustique » ; du bicarbonate de potassium (KHCO3) à 2 livres pour 100 gallons, soit environ 0,8 unité de pH, qui apporte du potassium (933 ppm), à suivre le lendemain d'un arrosage abondant avec un engrais complet, et toxique au-delà de 2 livres. Il faut rincer le feuillage tout de suite. Purdue : le bicarbonate de potassium est réservé aux cas sévères, à cause de la toxicité. Ces doses sont celles d'une serre qui traite des cuves de centaines de litres : elles ne se réduisent pas à un pot sans erreur, et la page n'en donne aucune pour un piment."
+        },
+        "sources": [
+          {
+            "label": "Michigan State University Extension, Testing and corrective procedures for low substrate pH",
+            "url": "https://www.canr.msu.edu/news/testing_and_corrective_procedures_for_low_substrate_ph",
+            "grade": "B"
+          },
+          {
+            "label": "Michigan State University Extension, Corrective procedures for high and low substrate pH and EC",
+            "url": "https://www.canr.msu.edu/news/corrective_procedures_for_high_and_low_substrate_ph_and_ec",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, Alkalinity Management in Soilless Substrates (HO-242-W)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hydro",
+      "icon": "flask",
+      "title": {
+        "fr": "En hydro ou en coco"
+      },
+      "text": {
+        "fr": "Sans terre, un adulte remonte le pH avec très peu de produit du commerce à la fois. Il attend, mesure, puis recommence si besoin."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Mesure d'abord l'EC, puis le pH, chaque jour"
+          },
+          {
+            "fr": "Un adulte ajoute très peu, attend plusieurs minutes, puis mesure"
+          },
+          {
+            "fr": "Il s'arrête dès que la plage est atteinte"
+          },
+          {
+            "fr": "Coco : aucune méthode de correction propre n'est décrite"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (hydroponie) : si le pH est bas, ajouter lentement de l'hydroxyde de potassium, du carbonate de potassium ou un produit « pH plus » (pH-up), attendre plusieurs minutes entre deux ajouts et recommencer jusqu'à la plage voulue ; le pH se vérifie après l'EC, chaque jour à la même heure. Aucune dose n'est donnée : aucune source lue ne la fixe pour un volume de piment, elle dépend de l'eau et de l'engrais, et l'étiquette du produit fait foi. Pour la coco, aucune fiche lue ne décrit une correction propre : les conseils de serre sur les substrats sans terre sont les repères les plus proches, sans preuve sur un piment. Voir « pH en hydroponie »."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "doucement",
+      "icon": "timer",
+      "title": {
+        "fr": "Un petit pas, puis on remesure"
+      },
+      "text": {
+        "fr": "Corrige peu à la fois, puis remesure quelques jours plus tard. Trop corriger fait monter le pH trop haut : voir « pH trop haut »."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Corrige par petites touches, puis remesure."
+          },
+          {
+            "fr": "Note chaque chiffre et chaque jour."
+          },
+          {
+            "fr": "Reviens à « pH trop bas » si les signes persistent."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne rattrape pas un pH d'un seul coup."
+          },
+          {
+            "fr": "Ne corrige pas sans avoir mesuré avant."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "MSU : remesurer le pH quelques jours après un apport de chaux fluide ou de bicarbonate, et ne pas dépasser les doses de serre, sinon le feuillage et les racines brûlent. Oklahoma State : attendre plusieurs minutes entre deux ajouts. Mississippi State : en sol de jardin, la chaux commence à réagir dès qu'elle est incorporée mais se perd peu à peu, d'où un retest de temps en temps. Passer au-dessus de la plage rend le fer, le manganèse, le zinc et le phosphore moins disponibles (Cornell). « Remesure quelques jours plus tard » est une conséquence de ces délais, pas une règle propre au piment."
+        },
+        "sources": [
+          {
+            "label": "Michigan State University Extension, Testing and corrective procedures for low substrate pH",
+            "url": "https://www.canr.msu.edu/news/testing_and_corrective_procedures_for_low_substrate_ph",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Mississippi State University Extension, Test soil to find its pH value",
+            "url": "https://extension.msstate.edu/lawn-and-garden/vegetable-gardens/test-soil-find-its-ph-value",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Mattson, Testing container media (document de cours)",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

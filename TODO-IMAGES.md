@@ -2906,3 +2906,23 @@ Aucune photo libre posée. Deux images seraient utiles.
 - Style : illustration pinceau sur fond ivoire, aucun texte dans l'image
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Brief : une plante de piment sous une lampe, avec une pile de petits grains de lumière dorés qui s'accumulent comme des gouttes dans un verre du matin au soir. Pour montrer qu'un jour de lumière est une somme, sans chiffre ni unité.
+
+## Pages pH et EC, corrections du pH (2026-12-08)
+
+Aucune photo libre posée. Deux images seraient utiles.
+
+### guide/ph-trop-haut/jeunes-feuilles-nervures-vertes.webp
+- Statut : todo
+- Écran : ph-trop-haut / les-signes (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Gros plan sur le haut d'un plant de piment en pot : les jeunes feuilles sont jaune pâle entre les nervures, qui restent bien vertes, tandis que les feuilles du bas sont vertes. Fond calme. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
+
+### guide/corriger-le-ph-vers-le-bas/gobelet-et-ph-metre.webp
+- Statut : todo
+- Écran : corriger-le-ph-vers-le-bas / doucement (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière claire sur un plan de travail de cuisine. Un gobelet transparent d'eau avec un stylo pH-mètre plongé dedans, à côté d'un pot de piment et de gants de protection posés à plat. Aucun flacon étiqueté, aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.

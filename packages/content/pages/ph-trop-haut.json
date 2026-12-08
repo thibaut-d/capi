@@ -1,0 +1,340 @@
+{
+  "id": "ph-trop-haut",
+  "domain": "09-ph-et-ec",
+  "title": {
+    "fr": "pH trop haut"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras reconnaître un pH trop haut, savoir d'où il vient et quoi vérifier avant d'agir."
+  },
+  "brief": {
+    "fr": "Page de niveau 2 (pH et EC). Sources B lues : Purdue HO-242-W (alcalinité de l'eau, effet de chaux de l'eau, fer et jeunes feuilles, petits pots, engrais basiques), Cornell (phosphore, fer, manganèse, zinc et bore moins disponibles à pH haut), UMass (alcalinité contre pH de l'eau, eau haute en pH mais douce sans effet, test de l'eau), MSU et UMass (composants du mélange, chaux). Tous les signes viennent de plantes d'ornement de serre : aucun signe de pH haut décrit sur piment, dit visiblement. Seul le fer est lié au pH haut dans les sources lues, comme dans la page Fer. Plage identique à Comprendre le pH (5,5 à 6,5 en terreau, repère général). Aucun seuil de pH « trop haut » pour un piment en pot. Correction : page Corriger le pH vers le bas. Sécurité : formule des pages pH publiées. Sources : sources/guide/09-ph-et-ec/sources.md, lot Corrections du pH (2026-12-08)."
+  },
+  "body": [],
+  "related": [
+    "comprendre-le-ph",
+    "mesurer-le-ph",
+    "ph-metre-choisir",
+    "carence-ou-probleme-de-ph",
+    "fer",
+    "oligoelements",
+    "corriger-le-ph-vers-le-bas",
+    "ph-trop-bas",
+    "feuilles-jaunes",
+    "sol-calcaire",
+    "produits-de-culture-et-securite",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
+  ],
+  "tags": [
+    "ph",
+    "ph-trop-haut",
+    "carence"
+  ],
+  "screens": [
+    {
+      "id": "c-est-quoi",
+      "icon": "flask",
+      "title": {
+        "fr": "Trop haut, c'est quoi ?"
+      },
+      "text": {
+        "fr": "Un pH trop haut veut dire que l'eau du pot est trop basique, le contraire d'acide. Le chiffre dépasse la plage de « Comprendre le pH »."
+      },
+      "figure": {
+        "value": "5,5 – 6,5",
+        "unit": "pH",
+        "label": {
+          "fr": "repère général en terreau, pas propre au piment"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell (plantes de serre en terreau) : à pH haut, la faible solubilité du phosphore, du fer, du manganèse, du zinc et du bore les rend moins disponibles, et des signes de manque peuvent apparaître. Le repère de 5,5 à 6,5 est le même que dans « Comprendre le pH » : Cornell 5,5 à 6,5, Purdue 5,4 à 6,6 pour la plupart des cultures de serre (HO-255-W), UMass 5,5 à 6,0 pour un terreau sans terre et 6,2 à 6,5 avec au moins 20 % de vraie terre, Oklahoma State 5,5 à 6,0 pour un piment en solution sans terre. Purdue (HO-242-W) donne en plus des plages par plante : 5,4 à 6,2 pour les plantes qui absorbent mal le fer (pétunia), 6,0 à 6,6 pour celles qui l'absorbent bien (géranium). Le piment n'est dans aucun de ces tableaux. Aucune source lue ne dit à partir de quel chiffre un pH est « trop haut » pour un piment en pot : la page ne fixe donc pas de seuil et renvoie à la plage de « Comprendre le pH »."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Mattson, Testing container media (document de cours)",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, Alkalinity Management in Soilless Substrates (HO-242-W)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, Evaluating container substrates and their components (HO-255-W)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-signes",
+      "icon": "leaf",
+      "title": {
+        "fr": "Les signes sur les feuilles"
+      },
+      "text": {
+        "fr": "Un pH trop haut peut empêcher de prendre le fer. Les jeunes feuilles jaunissent alors entre les nervures, qui restent vertes."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Jeunes feuilles du haut : jaunes entre les nervures vertes"
+          },
+          {
+            "fr": "Cas fort : jeunes feuilles presque blanches"
+          },
+          {
+            "fr": "Le fer peut être dans le pot, mais les racines le prennent mal"
+          },
+          {
+            "fr": "Pour le piment en pot, aucun signe sûr n'est décrit"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue (HO-242-W, serre et pépinière) : la carence la plus courante due à un pH haut du substrat est celle du fer, un jaune entre les nervures surtout sur les feuilles nouvelles, qui vire au blanc des feuilles entières si elle est forte. Le fer ne se déplace pas dans la plante : une feuille déjà formée ne le prête pas aux nouvelles, qui montrent donc le signe en premier. Cornell cite le pétunia : le fer est souvent présent dans l'engrais ou le terreau, mais le pH est trop haut pour que les racines le prennent. Cornell cite aussi le phosphore, le manganèse, le zinc et le bore comme moins disponibles, sans décrire leur signe : cette page n'en décrit aucun. Les exemples sont des plantes d'ornement (pétunia, calibrachoa), pas des piments. Voir la page « Fer » pour les sosies du manque de fer, comme le magnésium (feuilles du bas)."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, Alkalinity Management in Soilless Substrates (HO-242-W)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Mattson, Testing container media (document de cours)",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "autres-causes",
+      "icon": "search",
+      "title": {
+        "fr": "Ce jaune a d’autres causes"
+      },
+      "text": {
+        "fr": "Le même jaune vient aussi du froid, de l'eau en trop ou de racines abîmées. Seule la mesure dit si le pH est en cause."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Froid : le jaune passe quand le pot se réchauffe"
+          },
+          {
+            "fr": "Eau en trop ou racines abîmées : les racines prennent mal le fer"
+          },
+          {
+            "fr": "Manque d'engrais : voir « Feuilles jaunes »"
+          },
+          {
+            "fr": "Magnésium : jaune aussi, mais sur les feuilles du bas"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue : parfois il manque vraiment un élément dans le substrat, parfois il est présent mais le pH haut le rend indisponible. L'œil seul ne les sépare pas. Les autres causes du manque de fer (froid, eau en trop, racines abîmées, trop de phosphore) et les sosies (magnésium, zinc, manganèse, azote, soufre) sont celles de la page publiée « Fer », qui s'appuie sur Cornell e-GRO, UC IPM, Arizona et Montana (grade B). Aucune source lue ne mesure, sur un piment en pot, la part du pH dans un jaune."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, Alkalinity Management in Soilless Substrates (HO-242-W)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d-ou-ca-vient",
+      "icon": "droplet",
+      "title": {
+        "fr": "D'où vient ce pH haut ?"
+      },
+      "text": {
+        "fr": "Une eau dure, riche en calcaire, fait monter le pH du pot, un peu comme si on ajoutait de la chaux. Plus le pot est petit, plus vite ça joue."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Eau riche en bicarbonate, un sel qui rend l'eau basique : l'effet vient de lui, pas du pH de l'eau seul"
+          },
+          {
+            "fr": "Trop de chaux, du calcaire moulu, dans le mélange du terreau"
+          },
+          {
+            "fr": "Certains engrais rendent le pot plus basique"
+          },
+          {
+            "fr": "Un terreau neuf peut déjà être trop haut : mesure-le"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue (HO-242-W) : irriguer avec une eau riche en alcalinité (carbonates et bicarbonates) a le même effet que d'ajouter de la chaux au substrat, et c'est l'alcalinité de l'eau, non son pH, qui décide : le pH de l'eau d'irrigation a un effet minime sur celui du substrat. La dureté (calcium et magnésium) donne souvent une bonne idée de l'alcalinité sans lui être strictement liée. Une eau de plus de 120 ppm d'alcalinité (en carbonate de calcium) risque de causer des problèmes de pH haut, mais Purdue précise que ces valeurs ne sont pas absolues. Les petits volumes de substrat tamponnent moins : dans un petit pot, une eau très alcaline agit vite. L'eau de surface est moins souvent très alcaline que l'eau de puits. UMass : une eau de pH haut mais peu alcaline n'a presque pas d'effet, tandis qu'une eau à la fois de pH haut et très alcaline agit comme une solution diluée de calcaire et peut forcer à réduire de moitié les apports de chaux. UMass (pH et EC) : la quantité et le type de calcaire, l'eau, la nature acide ou basique de l'engrais et les composants du mélange sont les grandes influences sur le pH. Purdue cite les engrais à résidu basique parmi ce qui remonte le pH. Cornell donne des pH de matériaux : sable 7,5, vermiculite 7 à 9, compost de vache laitière 6,8. MSU conseille de mesurer le pH de départ d'un substrat, même acheté prêt. Tous ces seuils viennent de serres, pas de pots de maison. Aucun texte lu ne mesure ces effets sur un piment."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, Alkalinity Management in Soilless Substrates (HO-242-W)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, Water Quality: pH and Alkalinity",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/water-quality-ph-alkalinity",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Mattson, Testing container media (document de cours)",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Michigan State University Extension, Testing and corrective procedures for low substrate pH",
+            "url": "https://www.canr.msu.edu/news/testing_and_corrective_procedures_for_low_substrate_ph",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verifier",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Vérifie avant d'agir"
+      },
+      "text": {
+        "fr": "Mesure d'abord, car le jaune a d'autres causes. Un adulte peut aussi faire tester l'eau d'arrosage."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Mesure le pH de l'eau qui sort du pot : voir « Mesurer le pH »."
+          },
+          {
+            "fr": "Mesure toujours de la même façon, et note le chiffre et le jour."
+          },
+          {
+            "fr": "Compare le chiffre à la plage de « Comprendre le pH »."
+          },
+          {
+            "fr": "Un adulte fait tester l'eau d'arrosage : son pH et son bicarbonate, qu'on appelle l'alcalinité."
+          },
+          {
+            "fr": "Regarde le froid, l'eau en trop et les racines : voir « Fer »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass : un test d'eau d'irrigation doit toujours comprendre le pH et l'alcalinité, car un pH seul n'indique pas l'alcalinité. Oklahoma State (hydroponie) : faire analyser l'eau par un laboratoire, pour le pH, l'EC et l'alcalinité. UMass (acides) : on peut faire mesurer l'alcalinité en laboratoire ou avec un kit vendu aux professionnels. Purdue : l'alcalinité d'une eau change avec le temps, surtout pour l'eau de puits, qu'il faut tester au moins une fois par an. La méthode du liquide qui sort du pot est celle de « Mesurer le pH » : elle est contestée, donc on ne compare que des chiffres pris de la même façon. Aucune fiche lue ne donne la précision d'un pH-mètre de poche."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, Water Quality: pH and Alkalinity",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/water-quality-ph-alkalinity",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, Adjusting Alkalinity with Acids",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/adjusting-alkalinity-with-acids",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, Alkalinity Management in Soilless Substrates (HO-242-W)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "puis-un-adulte",
+      "icon": "shield",
+      "title": {
+        "fr": "Puis, un adulte décide"
+      },
+      "text": {
+        "fr": "Si le pH est dans la plage, il n'explique sans doute pas le jaune : lis « Feuilles jaunes ». S'il est trop haut, un adulte le corrige."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Montre le chiffre à un adulte, qui lit l'étiquette et met gants et lunettes."
+          },
+          {
+            "fr": "Pour baisser le pH, lis « Corriger le pH vers le bas »."
+          },
+          {
+            "fr": "Produit dans l'œil ? Rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil. Voir « Que faire en cas de contact avec les yeux ? »"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N'ajoute ni engrais ni fer pour un jaune avant d'avoir mesuré."
+          },
+          {
+            "fr": "Ne mélange jamais deux produits."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue : un chélate de fer, un produit qui apporte du fer, fait reverdir vite mais ne règle pas la cause, un pH haut du substrat, donc la carence revient, et il n'apporte que du fer, pas le manganèse, le zinc ou le cuivre qui peuvent aussi manquer. Les gants et les lunettes viennent de la fiche de sécurité d'un acidifiant du commerce (grade D, un seul produit : acide phosphorique à 40-45 %, « Danger », brûlures graves de la peau et lésions des yeux) et d'UMass (acides : lunettes, gants résistants). « Ne mélange jamais deux produits » est une prudence : la même fiche de sécurité dit qu'un acide réagit violemment avec les bases. Le rinçage de l'œil suit la page « Que faire en cas de contact avec les yeux ? »."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, Alkalinity Management in Soilless Substrates (HO-242-W)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Emerald Harvest, pH Down Premium pH Acidifier, fiche de sécurité (2019)",
+            "url": "https://s3.amazonaws.com/hydrofarmpubdocs/480-ph-down-sds-2019-10-22.pdf",
+            "grade": "D"
+          },
+          {
+            "label": "UMass Amherst, Adjusting Alkalinity with Acids",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/adjusting-alkalinity-with-acids",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

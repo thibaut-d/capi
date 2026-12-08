@@ -1,0 +1,383 @@
+{
+  "id": "corriger-le-ph-vers-le-bas",
+  "domain": "09-ph-et-ec",
+  "title": {
+    "fr": "Corriger le pH vers le bas"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras quelles options baissent un pH trop haut, de la plus douce à la plus forte, sans risque."
+  },
+  "brief": {
+    "fr": "Page de niveau 2 (pH et EC). Ordre : cause d'abord (eau, engrais), puis eau d'arrosage acidifiée (terreau), hydro et coco, soufre au sol. Aucune dose pour un pot : les doses lues (MSU : acide sulfurique à pH 4,0 à 4,5 avec 5 à 10 % de drainage ; UMass : acide pour 100 gallons ; Clemson et USU : soufre au jardin) sont de serre ou de jardin et divergent entre elles. Sources B lues : UMass (acides, hazard, toujours l'acide dans l'eau), MSU, Purdue HO-242-W (alcalinité, aluminium sulfate seulement cas sévère), Oklahoma State (hydroponie, pH-down), Clemson et USU (soufre au sol), Cornell. Fiche de sécurité d'un pH-down (D) pour le danger et la réaction avec les bases. Coco : aucune méthode de correction propre lue, dit. Eau de pluie : aucune fiche lue ne la mesure, dit. Plage identique à Comprendre le pH. Sources : sources/guide/09-ph-et-ec/sources.md, lot Corrections du pH (2026-12-08)."
+  },
+  "body": [],
+  "related": [
+    "ph-trop-haut",
+    "comprendre-le-ph",
+    "mesurer-le-ph",
+    "ph-metre-choisir",
+    "ph-en-hydroponie",
+    "solution-nutritive",
+    "rincer-la-coco",
+    "carence-ou-probleme-de-ph",
+    "fer",
+    "sol-calcaire",
+    "soufre",
+    "corriger-le-ph-vers-le-haut",
+    "produits-de-culture-et-securite",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
+  ],
+  "tags": [
+    "ph",
+    "correction",
+    "securite"
+  ],
+  "screens": [
+    {
+      "id": "avant",
+      "icon": "ruler",
+      "title": {
+        "fr": "Avant de baisser le pH"
+      },
+      "text": {
+        "fr": "Baisse le pH seulement s'il est vraiment au-dessus de la plage de « Comprendre le pH ». Mesure d'abord, puis note le chiffre."
+      },
+      "figure": {
+        "value": "5,5 – 6,5",
+        "unit": "pH",
+        "label": {
+          "fr": "repère général en terreau, pas propre au piment"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Le repère de 5,5 à 6,5 est celui de « Comprendre le pH » (terreau de pot, repère général de serre, pas propre au piment), avec 5,5 à 6,0 pour un piment en solution sans terre (Oklahoma State). Au jardin les fiches divergent : Utah State juge 6,0 à 7,2 optimal pour la plupart des plantes, 7 à 8 acceptable pour beaucoup, et vivre avec un sol un peu basique plus facile que de le baisser ; Clemson vise 5,8 à 6,5 pour la plupart des légumes. Ces chiffres sont des sols de jardin, pas des pots. Clemson : toujours tester le sol avant de changer son pH. Purdue : un produit à base de fer ne règle pas la cause, un pH haut. Aucune source lue ne dit de combien baisser le pH d'un pot de piment."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Solutions to soil problems II : high pH",
+            "url": "https://extension.usu.edu/yardandgarden/research/solutions-to-soil-problems-ii-high-ph",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson Cooperative Extension, Changing the pH of your soil (HGIC 1650)",
+            "url": "https://hgic.clemson.edu/factsheet/changing-the-ph-of-your-soil/",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, Alkalinity Management in Soilless Substrates (HO-242-W)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "shield",
+      "title": {
+        "fr": "Un acide, un travail d’adulte"
+      },
+      "text": {
+        "fr": "Un acide concentré brûle la peau et les yeux. Seul un adulte le manipule, avec gants et lunettes."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte met gants et lunettes, lit l'étiquette et range le flacon fermé, hors de portée des petits."
+          },
+          {
+            "fr": "Un adulte verse toujours l'acide dans l'eau, jamais l'eau dans l'acide."
+          },
+          {
+            "fr": "Produit dans l'œil ? Rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil. Voir « Que faire en cas de contact avec les yeux ? »"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne mélange jamais un produit « pH moins » avec un produit « pH plus »."
+          },
+          {
+            "fr": "Ne verse pas le produit pur sur le terreau ni sur la plante."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass (acides, serre) : un acide concentré mélangé à l'eau dégage beaucoup de chaleur, qui peut déformer ou fondre du plastique, et un mauvais mélange peut blesser. Il faut toujours ajouter l'acide à l'eau, lentement, et porter lunettes, écran facial, tablier et gants résistants aux acides. La fiche de sécurité d'un acidifiant du commerce (grade D, un seul produit : acide phosphorique à 40-45 %) indique « Danger », des brûlures graves de la peau et des lésions des yeux, un rinçage d'au moins 20 minutes pour l'œil comme pour la peau, un stockage sous clef, et une réaction violente avec les bases : d'où « jamais pH moins avec pH plus ». Les 15 minutes au moins de la page « Que faire en cas de contact avec les yeux ? » et les 20 minutes de cette fiche sont deux chiffres proches, la page vise 15 à 20. « Pas sur la plante » est une prudence : MSU conseille de rincer le feuillage après une eau acidifiée, pour éviter des brûlures."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, Adjusting Alkalinity with Acids",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/adjusting-alkalinity-with-acids",
+            "grade": "B"
+          },
+          {
+            "label": "Emerald Harvest, pH Down Premium pH Acidifier, fiche de sécurité (2019)",
+            "url": "https://s3.amazonaws.com/hydrofarmpubdocs/480-ph-down-sds-2019-10-22.pdf",
+            "grade": "D"
+          },
+          {
+            "label": "Michigan State University Extension, Corrective procedures for high and low substrate pH and EC",
+            "url": "https://www.canr.msu.edu/news/corrective_procedures_for_high_and_low_substrate_ph_and_ec",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-cause",
+      "icon": "droplet",
+      "title": {
+        "fr": "S'attaquer d'abord à la cause"
+      },
+      "text": {
+        "fr": "Le plus doux est de traiter la cause. Une eau moins calcaire ou un engrais qui acidifie baisse le pH sans acide fort."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Une eau moins calcaire, par exemple filtrée par osmose inverse"
+          },
+          {
+            "fr": "Un engrais qui acidifie : un adulte lit l'étiquette"
+          },
+          {
+            "fr": "Eau de pluie : on ne sait pas si elle convient, mesure-la d'abord"
+          },
+          {
+            "fr": "Un pH trop haut venu d'un sol calcaire : voir « Sol calcaire »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue : la cause d'un pH de substrat haut est l'alcalinité de l'eau, qu'on peut baisser en acidifiant l'eau ; les engrais à résidu acide (azote ammoniacal ou soufre) baissent le pH si la plante les tolère. MSU : si le pH commence juste à monter, passer à un engrais acide d'azote ammoniacal, qui est naturellement acide, aide à le calmer en une à deux semaines. Oklahoma State (hydroponie) : on peut retirer l'alcalinité avec un engrais acide, un acide ajouté ou l'osmose inverse, un filtre qui retire presque tous les sels. Purdue : l'eau de surface est moins souvent très alcaline que l'eau de puits. Aucune fiche lue n'a mesuré l'eau de pluie : la page ne dit donc pas qu'elle convient. Aucun engrais n'est nommé, car aucune source lue ne compare des produits pour le piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, Alkalinity Management in Soilless Substrates (HO-242-W)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Michigan State University Extension, Corrective procedures for high and low substrate pH and EC",
+            "url": "https://www.canr.msu.edu/news/corrective_procedures_for_high_and_low_substrate_ph_and_ec",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "terreau",
+      "icon": "pot",
+      "title": {
+        "fr": "Dans un terreau"
+      },
+      "text": {
+        "fr": "En terreau, un adulte acidifie un peu l'eau d'arrosage, puis on remesure l'eau qui sort du pot. Aucune dose pour un pot n'est connue."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Mesure le pH de l'eau qui sort du pot."
+          },
+          {
+            "fr": "Un adulte acidifie un peu l'eau d'arrosage, produit lu à l'étiquette."
+          },
+          {
+            "fr": "Arrose, puis remesure l'eau qui sort du pot quelques jours plus tard."
+          },
+          {
+            "fr": "Recommence seulement si le pH reste trop haut."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "MSU (e-GRO, serre) : pour un pH de substrat pas trop haut et qu'on veut baisser vite, acidifier l'eau d'irrigation à un pH de 4,0 à 4,5 avec de l'acide sulfurique, l'apporter en laissant s'écouler 5 à 10 % d'eau en plus, rincer le feuillage, voir l'effet en cinq jours, remesurer le substrat et répéter si besoin. Ce sont des gestes de serre et d'acide sulfurique : la page ne les chiffre pas pour un pot. UMass (acides) : on calcule l'acide d'après l'alcalinité de l'eau, non son pH. Les acides courants sont le phosphorique, le sulfurique, le nitrique et le citrique. Le sulfurique est le plus répandu mais l'un des plus dangereux. Le phosphorique convient pour retirer peu d'alcalinité, mais apporte du phosphore, et UMass déconseille plus de 2,25 onces liquides pour 100 gallons. Purdue juge au contraire le sulfurique peu cher et « relativement sûr » : les deux sources ne s'accordent pas sur son danger. UMass prévient aussi que l'acide peut dissoudre des oligoéléments qui deviennent toxiques. Les produits « pH moins » du commerce, souvent à base d'acide phosphorique (40-45 % pour la fiche de sécurité lue, grade D), servent le même but. Purdue réserve le sulfate d'aluminium aux cas sévères, à cause du risque de toxicité : la page ne le propose pas."
+        },
+        "sources": [
+          {
+            "label": "Michigan State University Extension, Corrective procedures for high and low substrate pH and EC",
+            "url": "https://www.canr.msu.edu/news/corrective_procedures_for_high_and_low_substrate_ph_and_ec",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, Adjusting Alkalinity with Acids",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/adjusting-alkalinity-with-acids",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, Alkalinity Management in Soilless Substrates (HO-242-W)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Emerald Harvest, pH Down Premium pH Acidifier, fiche de sécurité (2019)",
+            "url": "https://s3.amazonaws.com/hydrofarmpubdocs/480-ph-down-sds-2019-10-22.pdf",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "coco-et-hydro",
+      "icon": "flask",
+      "title": {
+        "fr": "En coco ou sans terre"
+      },
+      "text": {
+        "fr": "Sans terre, le pH bouge vite. Un adulte ajoute très peu de produit, attend quelques minutes, puis mesure de nouveau."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Hydroponie : mesure d'abord l'EC, puis le pH, chaque jour"
+          },
+          {
+            "fr": "Un adulte recommence jusqu'à la plage voulue, en petites touches"
+          },
+          {
+            "fr": "Coco : aucune méthode de correction propre n'est décrite"
+          },
+          {
+            "fr": "Pour l'hydroponie : voir « pH en hydroponie »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (hydroponie) : si le pH est haut, ajouter lentement de l'acide phosphorique, de l'acide citrique, du vinaigre ou un produit « pH moins » (pH-down), attendre plusieurs minutes avant d'en ajouter, et recommencer jusqu'à la plage voulue. Le pH se vérifie après l'EC, chaque jour à la même heure. Oklahoma State cite des acides doux (vinaigre, citrique) et des acides forts (phosphorique). Aucune dose n'est donnée ici : aucune source lue n'en fixe pour un volume de piment, elle dépend de l'eau et de l'engrais, et l'étiquette du produit fait foi. Pour la coco, aucune fiche lue ne décrit une correction propre : la coco étant un milieu sans terre, les conseils de serre sur les substrats sans terre sont les repères les plus proches, sans preuve sur un piment. Voir « Rincer la coco » pour le rinçage."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "au-sol",
+      "icon": "tree",
+      "title": {
+        "fr": "Au sol : le soufre, lentement"
+      },
+      "text": {
+        "fr": "Dans un sol de jardin, le soufre acidifie lentement, en plusieurs mois. Un adulte le manipule, avec gants et lunettes, puis teste le sol."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le sol doit être testé avant, puis de temps en temps"
+          },
+          {
+            "fr": "Effet lent : des bactéries du sol transforment le soufre"
+          },
+          {
+            "fr": "Un sol très calcaire se laisse difficilement baisser : voir « Sol calcaire »"
+          },
+          {
+            "fr": "Pour un pot de terreau, aucune fiche lue ne décrit le soufre"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Clemson : le soufre élémentaire est transformé en acide sulfurique par les bactéries du sol, donc il agit progressivement, parfois en plusieurs mois, selon l'humidité et la température, et plus vite si la poudre est fine. Le sulfate d'aluminium baisse le pH vite mais peut blesser les racines et faire s'accumuler de l'aluminium. Les engrais à ammonium ou à urée acidifient aussi. Utah State : le soufre se met chaque année, on teste le sol de temps en temps et on s'arrête quand le pH voulu est atteint ; la tourbe acide baisse plus le pH que les autres amendements ; la chaux libre des sols calcaires les rend très difficiles à changer. Les doses des deux fiches divergent largement (jardin, par surface) et ne se transposent pas à un pot : la page n'en donne aucune, comme « Sol calcaire ». Ce sont des sols de jardin, aucune fiche n'y teste un piment."
+        },
+        "sources": [
+          {
+            "label": "Clemson Cooperative Extension, Changing the pH of your soil (HGIC 1650)",
+            "url": "https://hgic.clemson.edu/factsheet/changing-the-ph-of-your-soil/",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Solutions to soil problems II : high pH",
+            "url": "https://extension.usu.edu/yardandgarden/research/solutions-to-soil-problems-ii-high-ph",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "doucement",
+      "icon": "timer",
+      "title": {
+        "fr": "Un petit pas, puis on remesure"
+      },
+      "text": {
+        "fr": "Corrige peu à la fois, puis remesure quelques jours plus tard. Trop corriger fait passer le pH sous la plage : voir « pH trop bas »."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Corrige par petites touches, puis remesure."
+          },
+          {
+            "fr": "Note chaque chiffre et chaque jour."
+          },
+          {
+            "fr": "Reviens à « pH trop haut » si le jaune persiste."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne rattrape pas un pH d'un seul coup."
+          },
+          {
+            "fr": "Ne corrige pas sans avoir mesuré avant."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State : attendre plusieurs minutes entre deux ajouts. MSU : l'effet d'une eau acidifiée se voit en cinq jours, d'où le nouveau test ensuite. Purdue : tous les nutriments sont disponibles entre 5,4 et 6,2 en substrat sans terre. Passer sous la plage rend le fer et le manganèse trop solubles (Cornell) : un pH bas est un autre problème. « Remesure quelques jours plus tard » est une conséquence de ces délais, pas une règle propre au piment. Aucune source lue ne fixe un rythme pour un pot de piment."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Michigan State University Extension, Corrective procedures for high and low substrate pH and EC",
+            "url": "https://www.canr.msu.edu/news/corrective_procedures_for_high_and_low_substrate_ph_and_ec",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, Alkalinity Management in Soilless Substrates (HO-242-W)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Mattson, Testing container media (document de cours)",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
