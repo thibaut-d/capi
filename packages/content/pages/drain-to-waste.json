@@ -1,0 +1,205 @@
+{
+  "id": "drain-to-waste",
+  "domain": "14-hydroponie",
+  "title": { "fr": "Drain-to-waste : la solution n'est servie qu'une fois" },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras ce qu'est un système où la solution est perdue après usage, ce qu'il évite et ce qu'il coûte." },
+  "brief": { "fr": "Drain-to-waste (système ouvert, non recirculant) comparé au recirculant : Oklahoma State HLA-6442 (ouvert = solution jamais réutilisée ; fermé = récupérée et recyclée ; recyclage = coûts d'eau et d'engrais plus bas, maladies qui voyagent ; cultures longues ou fragiles aux maladies des racines : support sans recirculation), UF IFAS HS405 (tomate et piment : support en flux traversant, infection des racines localisée ; effluent stérilisable et recyclable), UF IFAS HS1274 (un peu de drainage, environ 10 %, 20 % au plus ; excès = souci pour l'environnement s'il n'est pas recueilli), Frontiers Plant Sci. 2022 éditorial (recyclage, pathogènes, rejets d'azote et de phosphore des systèmes ouverts). Aucun essai de piment fort en drain-to-waste, aucun chiffre d'économie d'eau lu. Sécurité : engrais et produits de pH = adulte seul. Sources : sources/guide/14-hydroponie/sources.md, section du 2026-12-08 (hydro4)." },
+  "body": [],
+  "related": ["les-systemes-hydroponiques", "dutch-bucket-seau-hollandais", "goutte-a-goutte", "mesurer-le-runoff", "solution-nutritive", "ec-en-hydroponie", "ph-en-hydroponie", "pourquoi-choisir-l-hydroponie", "securite-electrique-et-eau", "produits-de-culture-et-securite", "cultiver-en-coco", "rdwc"],
+  "tags": ["hydroponie", "drain-to-waste", "système ouvert", "recirculation"],
+  "screens": [
+    {
+      "id": "le-principe",
+      "icon": "drop",
+      "title": { "fr": "On sert, puis on laisse partir" },
+      "text": { "fr": "La solution nutritive, l'eau avec l'engrais, arrive aux racines. Ce qui ressort par le bas n'est pas renvoyé dans la cuve : il est perdu ou recueilli à part." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Une solution neuve est préparée." },
+          { "fr": "Elle arrive au pied de la plante, dans son support." },
+          { "fr": "Un peu d'eau ressort par le bas du pot." },
+          { "fr": "Cette eau ne retourne jamais dans la cuve." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Oklahoma State (HLA-6442, B) : les systèmes sont dits ouverts quand, une fois la solution apportée aux racines, elle n'est pas réutilisée, et fermés quand le surplus est récupéré, complété et recyclé. Le drain-to-waste (aussi dit run-to-waste) est un système ouvert : le nom anglais veut dire « drainer vers le déchet ». Les trois étapes sont la définition de la source. L'ordre « solution neuve, au pied, un peu qui ressort » suit aussi UF IFAS (HS1274, B) : on apporte assez de solution pour remplir le support, plus un peu qui s'écoule." },
+        "sources": [
+          { "label": "Oklahoma State University Extension, Hydroponics (HLA-6442)", "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html", "grade": "B" },
+          { "label": "University of Florida IFAS Extension, Water and Nutrient Management Guidelines for Greenhouse Hydroponic Vegetable Production in Florida (HS1274)", "url": "https://ask.ifas.ufl.edu/publication/HS1274", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "contre-la-recirculation",
+      "icon": "recycle",
+      "title": { "fr": "Face à la recirculation" },
+      "text": { "fr": "Un système recirculant renvoie le surplus dans la cuve et le réutilise. Le drain-to-waste fait l'inverse : chaque apport est neuf." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Recirculant : le surplus revient dans la cuve (DWC, NFT, marée)" },
+          { "fr": "Drain-to-waste : le surplus ne revient pas" },
+          { "fr": "Goutte-à-goutte et seau hollandais : l'un ou l'autre, selon le montage" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Oklahoma State (HLA-6442, B) range le film d'eau, le radeau flottant et l'aéroponie parmi les systèmes à liquide, généralement fermés, et le goutte-à-goutte parmi les systèmes à support, ouverts ou fermés. UF IFAS (HS405, B) cite le sac couché, le seau hollandais et la laine de roche comme des systèmes sans recirculation, et ajoute que l'effluent d'un rang de laine de roche peut être stérilisé et recirculé, ou servir à autre chose. La page Dutch bucket décrit un seau dont le surplus retourne à la cuve : les deux cas existent, selon le montage. Que le goutte-à-goutte puisse être l'un ou l'autre est donc dans les sources ; classer chaque modèle du commerce est hors de la page." },
+        "sources": [
+          { "label": "Oklahoma State University Extension, Hydroponics (HLA-6442)", "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html", "grade": "B" },
+          { "label": "University of Florida IFAS Extension, Hydroponic Vegetable Production in Florida (HS405, Tyson, Hochmuth & Cantliffe)", "url": "https://ask.ifas.ufl.edu/publication/HS405", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "ce-que-ca-evite",
+      "icon": "shield",
+      "title": { "fr": "Ce que ça évite" },
+      "text": { "fr": "Chaque pot a sa propre solution. Une maladie des racines reste donc dans son pot, au lieu de voyager dans l'eau commune." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Une infection des racines reste localisée" },
+          { "fr": "Pas de sels qui s'accumulent dans une cuve réutilisée" },
+          { "fr": "Un peu d'eau qui sort évite aussi les sels dans le pot" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UF IFAS (HS405, B) : à cause du risque de propagation d'un agent des racines dans toute une serre, la plupart des producteurs de tomate n'emploient plus de recirculation sans moyen de stériliser l'eau, et de nombreux producteurs de tomate et de piment utilisent un système à support sans recirculation, où « les infections des racines restent localisées ». Oklahoma State (HLA-6442, B) : des maladies comme le fusarium ou le verticillium peuvent se propager vite dans un système, et pour les cultures longues ou très exposées aux maladies des racines, le choix courant est un support sans recirculation. L'éditorial de Frontiers in Plant Science (2022, C) dit que la maladie est la principale crainte du recyclage, et qu'avec une eau du robinet alcaline, le recyclage a fait monter l'EC d'une laitue de serre et ralenti sa pousse. La ligne sur les sels dans le pot vient d'UF IFAS (HS1274, B) : un peu de drainage à chaque arrosage empêche les sels de monter dans le support. « Pas de sels dans une cuve » est un raisonnement de la page : sans cuve réutilisée, il n'y en a pas." },
+        "sources": [
+          { "label": "University of Florida IFAS Extension, Hydroponic Vegetable Production in Florida (HS405, Tyson, Hochmuth & Cantliffe)", "url": "https://ask.ifas.ufl.edu/publication/HS405", "grade": "B" },
+          { "label": "Oklahoma State University Extension, Hydroponics (HLA-6442)", "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html", "grade": "B" },
+          { "label": "University of Florida IFAS Extension, Water and Nutrient Management Guidelines for Greenhouse Hydroponic Vegetable Production in Florida (HS1274)", "url": "https://ask.ifas.ufl.edu/publication/HS1274", "grade": "B" },
+          { "label": "Asaduzzaman, Niu & Asao (2022), Editorial: Nutrients recycling in hydroponics, Frontiers in Plant Science 13:845472", "url": "https://doi.org/10.3389/fpls.2022.845472", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "ce-que-ca-coute",
+      "icon": "scales",
+      "title": { "fr": "Ce que ça coûte" },
+      "text": { "fr": "Tout ce qui sort est de l'eau et de l'engrais payés pour rien. Un arrosage trop généreux gaspille vite." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Plus d'eau et plus d'engrais qu'un système recirculant" },
+          { "fr": "Aucun chiffre d'économie lu pour un piment" },
+          { "fr": "Chaque arrosage demande du réglage : trop et c'est du gaspillage" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Oklahoma State (HLA-6442, B) cite, parmi les avantages de l'hydroponie, des coûts d'eau et d'engrais plus bas grâce au recyclage : un système sans recyclage ne les a pas. UF IFAS (HS1274, B) : bien régler l'arrosage évite de gaspiller une solution chère par excès d'arrosage, et un excès d'engrais est coûteux et inutile. « Plus que le recirculant » est donc la conséquence de ces deux sources, non une mesure : aucune source lue ne chiffre l'eau ou l'engrais perdus par un drain-to-waste, ni sur un piment ni sur un autre légume. Des vendeurs de matériel annoncent des chiffres : ils ne sont pas repris ici." },
+        "sources": [
+          { "label": "Oklahoma State University Extension, Hydroponics (HLA-6442)", "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html", "grade": "B" },
+          { "label": "University of Florida IFAS Extension, Water and Nutrient Management Guidelines for Greenhouse Hydroponic Vegetable Production in Florida (HS1274)", "url": "https://ask.ifas.ufl.edu/publication/HS1274", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "combien-laisser-sortir",
+      "icon": "droplet",
+      "figure": {
+        "value": "10 à 20",
+        "unit": "%",
+        "label": { "fr": "de l'eau apportée peut ressortir, d'après une fiche de serre" }
+      },
+      "title": { "fr": "Combien laisser sortir ?" },
+      "text": { "fr": "Il faut en laisser sortir un peu, pas beaucoup. Une fiche de serre en Floride dit environ 10 %, et pas plus de 20 %." },
+      "details": {
+        "text": { "fr": "UF IFAS (HS1274, B, petits producteurs de légumes de serre en Floride, avec une simple minuterie) : l'arrosage doit remplir le support, puis produire un peu d'écoulement, environ 10 % et pas plus de 20 % du volume apporté. Ce petit écoulement évite que les sels montent dans le support et assure que chaque pot reçoit assez de solution. La fiche note que les solutions de Floride sont bien moins concentrées que celles du nord et que cet écoulement dépend du support et de la plante. C'est un repère pour des légumes de serre, non pour un piment en pot arrosé à la main : voir Mesurer le runoff, qui donne d'autres fourchettes. Aucune source lue ne donne un pourcentage pour un piment fort en drain-to-waste." },
+        "sources": [
+          { "label": "University of Florida IFAS Extension, Water and Nutrient Management Guidelines for Greenhouse Hydroponic Vegetable Production in Florida (HS1274)", "url": "https://ask.ifas.ufl.edu/publication/HS1274", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "ou-va-l-eau",
+      "icon": "pot",
+      "title": { "fr": "Où va l'eau qui sort ?" },
+      "text": { "fr": "L'eau qui sort contient encore de l'engrais. Un excès qui n'est pas recueilli pose un problème pour l'environnement." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Par prudence, recueille-la dans un bac plutôt que de la verser dans un fossé ou un cours d'eau" },
+          { "fr": "Que faire de cet engrais récupéré : aucune source lue ne le dit pour un pot" },
+          { "fr": "Ne laisse pas le pot tremper dans l'eau qui sort" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UF IFAS (HS1274, B) : un excès d'écoulement peut devenir un souci pour l'environnement s'il n'est pas recueilli et réutilisé d'une façon ou d'une autre. Le conteneur ne doit jamais rester dans une flaque d'écoulement, qui noierait le support, et peut mener à une pousse faible ou à la mort de la plante. L'éditorial de Frontiers (C) dit qu'une cascade de recirculation a réduit les rejets d'azote et de phosphore d'un système ouvert, dans un essai de serre sur toit avec tomate et laitue. Recueillir dans un bac est une prudence de la page, tirée de ces textes : aucune source lue ne dit quoi faire de l'eau recueillie par un amateur, ni si elle est réutilisable pour un piment." },
+        "sources": [
+          { "label": "University of Florida IFAS Extension, Water and Nutrient Management Guidelines for Greenhouse Hydroponic Vegetable Production in Florida (HS1274)", "url": "https://ask.ifas.ufl.edu/publication/HS1274", "grade": "B" },
+          { "label": "Asaduzzaman, Niu & Asao (2022), Editorial: Nutrients recycling in hydroponics, Frontiers in Plant Science 13:845472", "url": "https://doi.org/10.3389/fpls.2022.845472", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "glove",
+      "title": { "fr": "Engrais et courant : un adulte" },
+      "text": { "fr": "Préparer la solution d'engrais et régler le pH est un travail d'adulte. S'il y a une pompe ou une minuterie, un adulte la branche sur une prise protégée." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Un adulte prépare l'engrais et règle le pH, avec des gants, selon la notice." },
+          { "fr": "Débranche pompe et minuterie avant de toucher l'eau." },
+          { "fr": "Fais brancher tout sur une prise protégée par un différentiel, qui coupe le courant s'il passe là où il ne doit pas." },
+          { "fr": "Si un produit touche la peau ou les yeux, rince tout de suite à l'eau, et appelle un adulte en même temps." }
+        ],
+        "dont": [
+          { "fr": "Ne touche jamais une pompe branchée avec les mains mouillées." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Les règles sur les engrais et les produits de pH sont celles des pages Produits de culture et sécurité et pH en hydroponie, qui détaillent leurs sources. Celles sur l'eau et le courant sont celles de la page Sécurité électrique et eau (Ohio State Extension, B, et Electrical Safety First, C). Aucune source lue ne traite du drain-to-waste en particulier. Débrancher avant de toucher l'eau est une prudence de la page, sans source lue." },
+        "sources": [
+          { "label": "Ohio State University Extension, Grounding and GFCI protection (AEX-790.21, 2015)", "url": "https://ohioline.osu.edu/factsheet/aex-79021", "grade": "B" },
+          { "label": "Electrical Safety First, Staying safe in the garden", "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "pour-un-piment",
+      "icon": "chili",
+      "title": { "fr": "Et pour un piment ?" },
+      "text": { "fr": "Des producteurs de piment en serre utilisent ce principe, avec un support. Pour un piment fort, aucun essai ne le compare à un système recirculant." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Piment et tomate en serre : souvent un support sans recirculation" },
+          { "fr": "Un petit essai : poivron « Eros » en seau de perlite avec récupération de l'écoulement" },
+          { "fr": "Piment fort en drain-to-waste : on ne sait pas" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UF IFAS (HS405, B) : de nombreux producteurs de tomate et de piment utilisent un système à support sans recirculation, comme le sac couché, le seau hollandais ou la laine de roche. Virginia Cooperative Extension (SPES-466, B) : poivron « Eros » (type non décrit, pas un piment fort) en seau hollandais de perlite avec récupération de l'écoulement, petit essai sans statistiques, où les sacs de support ont donné le plus. L'éditorial de Frontiers (C) mentionne une comparaison de systèmes ouvert, semi-fermé et fermé pour un poivron doux, sans en rapporter le résultat : elle n'est pas utilisée. Aucune étude lue ne mesure un piment fort en drain-to-waste." },
+        "sources": [
+          { "label": "University of Florida IFAS Extension, Hydroponic Vegetable Production in Florida (HS405, Tyson, Hochmuth & Cantliffe)", "url": "https://ask.ifas.ufl.edu/publication/HS405", "grade": "B" },
+          { "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: System and Crop Comparisons (SPES-466)", "url": "https://www.pubs.ext.vt.edu/SPES/spes-466/spes-466.html", "grade": "B" },
+          { "label": "Asaduzzaman, Niu & Asao (2022), Editorial: Nutrients recycling in hydroponics, Frontiers in Plant Science 13:845472", "url": "https://doi.org/10.3389/fpls.2022.845472", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "pour-qui",
+      "icon": "person",
+      "title": { "fr": "Pour qui ?" },
+      "text": { "fr": "C'est pour qui veut éviter qu'une maladie des racines gagne tous ses plants, et accepte de perdre un peu d'eau et d'engrais." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Pour : plusieurs plants, avec un support, et l'envie de limiter la maladie" },
+          { "fr": "Pour : ne pas gérer une cuve réutilisée" },
+          { "fr": "Pas pour : qui veut économiser l'eau et l'engrais au maximum" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Avis de la page, déduit des deux côtés relevés (maladie localisée contre eau et engrais perdus) et non d'une étude : aucune source ne dit pour qui le drain-to-waste convient. Un pot de support arrosé à la main, dont l'eau ressort par le bas, suit le même principe : voir Cultiver en coco et Mesurer le runoff. Pour comparer avec un montage recirculant, voir Les systèmes hydroponiques et RDWC." },
+        "sources": []
+      }
+    }
+  ]
+}
