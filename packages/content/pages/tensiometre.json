@@ -1,12 +1,18 @@
 {
   "id": "tensiometre",
   "domain": "13-living-soil-et-no-till",
-  "title": { "fr": "Tensiomètre" },
+  "title": {
+    "fr": "Tensiomètre"
+  },
   "level": 3,
   "scope": "universel",
   "status": "published",
-  "summary": { "fr": "Tu comprendras ce que lit un tensiomètre, ses limites, et ce que les essais disent sur le piment." },
-  "brief": { "fr": "Instrument qui mesure la tension de l'eau du sol (kPa, centibars), pas sa quantité. Sources : Hensley et Deputy (Hawaii, 1999, B) et Cahn et Farrara (Californie, B) pour le principe, la lecture, la plage de 0 à environ 80, l'entretien, la pose ; Almeida et coll. (Irriga, 2024, piments en terre sous abri, B) et Coolong et coll. (2012, poblano, résumé lu, B) pour le piment. Aucun seuil sourcé pour un piment en pot : le repère personnel est une prudence dite comme telle ; la méthode de calibrage de Hawaii laisse la plante se faner, elle n'est pas reprise. Pas de mbar sourcé (le brouillon du dossier cite un cultivateur, non repris). Sources : sources/guide/13-living-soil-et-no-till/sources.md, section Pages Mesurer l'humidité, Tensiomètre, Cônes d'arrosage en céramique et Olla (2026-12-08)." },
+  "summary": {
+    "fr": "Tu comprendras ce que lit un tensiomètre, ses limites, et ce que les essais disent sur le piment."
+  },
+  "brief": {
+    "fr": "Instrument qui mesure la tension de l'eau du sol (kPa, centibars), pas sa quantité. Sources : Hensley et Deputy (Hawaii, 1999, B) et Cahn et Farrara (Californie, B) pour le principe, la lecture (tableau 1 de Cahn et Farrara : poivron doux 15 à 25 puis 25 à 35 cbar), la plage de 0 à environ 80, l'entretien, la pose ; Almeida et coll. (Irriga, 2024, piments en terre sous abri, B) et Coolong et coll. (2012, poblano, résumé lu, B) pour le piment. Aucun seuil sourcé pour un piment en pot : le repère personnel est une prudence dite comme telle ; la méthode de calibrage de Hawaii laisse la plante se faner, elle n'est pas reprise. Pas de mbar sourcé (le brouillon du dossier cite un cultivateur, non repris). Sources : sources/guide/13-living-soil-et-no-till/sources.md, section Pages Mesurer l'humidité, Tensiomètre, Cônes d'arrosage en céramique et Olla (2026-12-08)."
+  },
   "body": [],
   "related": [
     "mesurer-l-humidite-du-sol",
@@ -14,112 +20,229 @@
     "le-test-du-poids-du-pot",
     "quand-arroser",
     "arroser-un-living-soil",
-    "blumat",
+    "cones-d-arrosage-en-ceramique",
     "securite-electrique-et-eau"
   ],
-  "tags": ["arrosage", "tensiomètre", "humidité", "kPa"],
+  "tags": [
+    "arrosage",
+    "tensiomètre",
+    "humidité",
+    "kPa"
+  ],
   "screens": [
     {
       "id": "la-tension",
       "icon": "droplet",
-      "title": { "fr": "Il mesure l'effort de la plante" },
-      "text": { "fr": "Un tensiomètre ne dit pas combien d'eau contient la terre. Il mesure l'effort qu'il faut pour en tirer l'eau, la tension." },
+      "title": {
+        "fr": "Il mesure l'effort de la plante"
+      },
+      "text": {
+        "fr": "Un tensiomètre ne dit pas combien d'eau contient la terre. Il mesure l'effort qu'il faut pour en tirer l'eau, la tension."
+      },
       "details": {
-        "text": { "fr": "Hawaii (Hensley et Deputy) : la mesure n'est pas celle de la teneur en eau, mais de la tension de l'eau du sol, qui indique l'énergie dont la plante a besoin pour extraire l'eau. Plus le sol est sec, plus la tension est haute. Cahn et Farrara : une tension de 40 cbar a le même sens physiologique pour la plante dans un sol sableux ou argileux, alors que les capteurs de teneur en eau dépendent de la texture du sol. Ces fiches parlent de légumes et de paysage en pleine terre." },
+        "text": {
+          "fr": "Hawaii (Hensley et Deputy) : la mesure n'est pas celle de la teneur en eau, mais de la tension de l'eau du sol, qui indique l'énergie dont la plante a besoin pour extraire l'eau. Plus le sol est sec, plus la tension est haute. Cahn et Farrara : une tension de 40 cbar a le même sens physiologique pour la plante dans un sol sableux ou argileux, alors que les capteurs de teneur en eau dépendent de la texture du sol. Ces fiches parlent de légumes et de paysage en pleine terre."
+        },
         "sources": [
-          { "label": "Hensley et Deputy, University of Hawaii CTAHR, Using tensiometers for measuring soil water and scheduling irrigation (L-10, 1999)", "url": "https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/L-10.pdf", "grade": "B" },
-          { "label": "Cahn et Farrara, University of California Cooperative Extension, Using tensiometers for scheduling irrigations of coastal vegetables", "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2013-08/171009.pdf", "grade": "B" }
+          {
+            "label": "Hensley et Deputy, University of Hawaii CTAHR, Using tensiometers for measuring soil water and scheduling irrigation (L-10, 1999)",
+            "url": "https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/L-10.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Cahn et Farrara, University of California Cooperative Extension, Using tensiometers for scheduling irrigations of coastal vegetables",
+            "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2013-08/171009.pdf",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "le-principe",
       "icon": "science",
-      "title": { "fr": "Un tube d'eau, une pointe poreuse" },
-      "text": { "fr": "Un tube rempli d'eau se termine par une pointe en céramique poreuse enfoncée dans la terre. La terre tire l'eau du tube, et un cadran montre cette traction." },
+      "title": {
+        "fr": "Un tube d'eau et une pointe"
+      },
+      "text": {
+        "fr": "Un tube rempli d'eau se termine par une pointe en céramique, pleine de trous minuscules, enfoncée dans la terre. La terre tire l'eau du tube, et un cadran montre cette traction."
+      },
       "details": {
-        "text": { "fr": "Hawaii : un manomètre à vide relié par un tube rempli d'eau à une pointe de céramique poreuse. Comme le sol n'est pas saturé, l'eau passe du tube vers le sol et crée un vide partiel que le cadran mesure. Cahn et Farrara : instrument peu technique, sans électricité ni électronique, avec une option de relevé automatique." },
+        "text": {
+          "fr": "Hawaii : un manomètre à vide relié par un tube rempli d'eau à une pointe de céramique poreuse. Comme le sol n'est pas saturé, l'eau passe du tube vers le sol et crée un vide partiel que le cadran mesure. Cahn et Farrara : instrument peu technique, sans électricité ni électronique, avec une option de relevé automatique."
+        },
         "sources": [
-          { "label": "Hensley et Deputy, University of Hawaii CTAHR, Using tensiometers for measuring soil water and scheduling irrigation (L-10, 1999)", "url": "https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/L-10.pdf", "grade": "B" },
-          { "label": "Cahn et Farrara, University of California Cooperative Extension, Using tensiometers for scheduling irrigations of coastal vegetables", "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2013-08/171009.pdf", "grade": "B" }
+          {
+            "label": "Hensley et Deputy, University of Hawaii CTAHR, Using tensiometers for measuring soil water and scheduling irrigation (L-10, 1999)",
+            "url": "https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/L-10.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Cahn et Farrara, University of California Cooperative Extension, Using tensiometers for scheduling irrigations of coastal vegetables",
+            "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2013-08/171009.pdf",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "lire-le-cadran",
       "icon": "ruler",
-      "title": { "fr": "Zéro, c'est détrempé" },
-      "text": { "fr": "Le cadran va de 0 à 100. Près de 0, la terre est détrempée, et plus le chiffre monte, plus la terre est sèche." },
+      "title": {
+        "fr": "Zéro, c'est détrempé"
+      },
+      "text": {
+        "fr": "Le cadran donne souvent un chiffre de 0 à 100, en kilopascals ou kPa. Près de 0, la terre est détrempée, et plus il monte, plus elle est sèche."
+      },
       "details": {
-        "text": { "fr": "Les unités sont le kilopascal (kPa) et le centibar (cbar), qui sont équivalents : 1 kPa = 1 cbar. Cahn et Farrara : 0 correspond à un sol saturé et 1 500 cbar au point de flétrissement permanent ; la croissance des salades ralentit entre 30 et 40 cbar. Hawaii : pour un sol sableux, 10 cbar correspond à la capacité au champ, la rétention après drainage, et 30 cbar à une eau moins disponible. Ces valeurs viennent de légumes et d'espaces verts, pas de terreau en pot." },
+        "text": {
+          "fr": "Les unités sont le kilopascal (kPa) et le centibar (cbar), qui sont équivalents : 1 kPa = 1 cbar. Cahn et Farrara : 0 correspond à un sol saturé et 1 500 cbar au point de flétrissement permanent ; la croissance des salades ralentit entre 30 et 40 cbar. Hawaii : pour un sol sableux, 10 cbar correspond à la capacité au champ, la rétention après drainage, et 30 cbar à une eau moins disponible. Ces valeurs viennent de légumes et d'espaces verts, pas de terreau en pot. Un modèle à échelle comprimée va de 0 à 40 (Hawaii)."
+        },
         "sources": [
-          { "label": "Cahn et Farrara, University of California Cooperative Extension, Using tensiometers for scheduling irrigations of coastal vegetables", "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2013-08/171009.pdf", "grade": "B" },
-          { "label": "Hensley et Deputy, University of Hawaii CTAHR, Using tensiometers for measuring soil water and scheduling irrigation (L-10, 1999)", "url": "https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/L-10.pdf", "grade": "B" }
+          {
+            "label": "Cahn et Farrara, University of California Cooperative Extension, Using tensiometers for scheduling irrigations of coastal vegetables",
+            "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2013-08/171009.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Hensley et Deputy, University of Hawaii CTAHR, Using tensiometers for measuring soil water and scheduling irrigation (L-10, 1999)",
+            "url": "https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/L-10.pdf",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "la-limite",
       "icon": "hourglass",
-      "title": { "fr": "Il lâche en terre très sèche" },
-      "text": { "fr": "Au-delà d'environ 80 sur le cadran, de l'air entre dans le tube et l'appareil ne lit plus. Il convient mieux à une terre gardée humide." },
+      "title": {
+        "fr": "Il lâche en terre très sèche"
+      },
+      "text": {
+        "fr": "Au-delà d'environ 80 sur le cadran, de l'air entre dans le tube et l'appareil ne lit plus. Il convient mieux à une terre gardée humide."
+      },
       "details": {
-        "text": { "fr": "Cahn et Farrara : les tensiomètres fuient généralement quand la tension dépasse 70 ou 80 cbar, car l'eau commence à se vaporiser à 80 cbar de pression négative ; ils peuvent ne pas convenir aux cultures cultivées plus sèches que les légumes d'hiver. Hawaii : plage utile de 0 à 85 cbar, et au-delà, des bulles de vapeur se forment et le cadran cesse de fonctionner. Pour des tensions plus fortes, des blocs à résistance électrique existent, mais ils sont moins justes en dessous de 40 cbar." },
+        "text": {
+          "fr": "Cahn et Farrara : les tensiomètres fuient généralement quand la tension dépasse 70 ou 80 cbar, car l'eau commence à se vaporiser à 80 cbar de pression négative ; ils peuvent ne pas convenir aux cultures cultivées plus sèches que les légumes de saison fraîche. Hawaii : plage utile de 0 à 85 cbar, et au-delà, des bulles de vapeur se forment et le cadran cesse de fonctionner. Pour des tensions plus fortes, des blocs à résistance électrique existent, mais ils sont moins justes en dessous de 40 cbar. Hawaii rapporte aussi que le tube se vide si le sol dépasse 100 cb, et qu'il faut alors le remplir."
+        },
         "sources": [
-          { "label": "Cahn et Farrara, University of California Cooperative Extension, Using tensiometers for scheduling irrigations of coastal vegetables", "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2013-08/171009.pdf", "grade": "B" },
-          { "label": "Hensley et Deputy, University of Hawaii CTAHR, Using tensiometers for measuring soil water and scheduling irrigation (L-10, 1999)", "url": "https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/L-10.pdf", "grade": "B" }
+          {
+            "label": "Cahn et Farrara, University of California Cooperative Extension, Using tensiometers for scheduling irrigations of coastal vegetables",
+            "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2013-08/171009.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Hensley et Deputy, University of Hawaii CTAHR, Using tensiometers for measuring soil water and scheduling irrigation (L-10, 1999)",
+            "url": "https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/L-10.pdf",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "les-essais-piment",
       "icon": "pepper",
-      "title": { "fr": "Deux essais, deux réponses" },
-      "text": { "fr": "Dans une serre du Brésil, des piments ont donné la meilleure récolte arrosés dès 15 kPa. Au Kentucky, des seuils de 30 à 60 kPa ont donné la même récolte." },
+      "title": {
+        "fr": "Deux essais, deux réponses"
+      },
+      "text": {
+        "fr": "Dans une serre du Brésil, des piments ont donné la meilleure récolte arrosés dès 15 kPa. Au Kentucky, des seuils de 30 à 60 kPa n'ont montré aucun écart de récolte."
+      },
       "details": {
-        "text": { "fr": "Almeida et coll. (Irriga, 2024) : piments de type pimenta-de-cheiro (Capsicum frutescens et C. chinense) en serre non climatisée, dans le sol d'un site de l'Amazonie, cinq seuils de départ de l'arrosage de 15 à 75 kPa, cinq répétitions : la productivité baisse quand la tension monte, et le meilleur seuil est 15 kPa. Le traitement à 15 kPa était suivi avec un autre type de capteur, les autres avec des tensiomètres à pointe. Coolong et coll. (2012, résumé lu) : poblano (C. annuum) en champ au Kentucky, quatre schémas automatiques de −30/−25 à −60/−55 kPa et un schéma manuel : le rendement et la qualité des fruits ne diffèrent pas, et la tension du sol est peu liée à l'état d'eau de la plante. Les deux essais sont en pleine terre, pas en pot. Le premier article n'est pas retiré (contrôle Crossref : aucune notice de rétractation), le second non plus." },
+        "text": {
+          "fr": "Almeida et coll. (Irriga, 2024) : piments de type pimenta-de-cheiro (Capsicum frutescens et C. chinense) en serre non climatisée, dans le sol d'un site de l'Amazonie, cinq seuils de départ de l'arrosage de 15 à 75 kPa, cinq répétitions : la productivité baisse quand la tension monte, et le meilleur seuil est 15 kPa. Le traitement à 15 kPa était suivi avec un autre type de capteur, les autres avec des tensiomètres à pointe. Coolong et coll. (2012, résumé lu) : poblano (C. annuum) en champ au Kentucky, quatre schémas automatiques de −30/−25 à −60/−55 kPa et un schéma manuel : le rendement et la qualité des fruits ne diffèrent pas, et la tension du sol est peu liée à l'état d'eau de la plante. Les deux essais sont en pleine terre, pas en pot. Le premier article n'est pas retiré (contrôle Crossref : aucune notice de rétractation), le second non plus. Cahn et Farrara donnent aussi, pour du poivron doux en goutte-à-goutte en plein champ en Californie, un critère d'arrosage de 15 à 25 cbar à l'installation, puis de 25 à 35 cbar. C'est un repère de conseiller dans un tableau de légumes, pas un essai, et il ne vaut pas pour un pot."
+        },
         "sources": [
-          { "label": "Almeida et coll., Irrigação de pimentas-de-cheiro Capsicum frutescens e C. chinense em ambiente amazônico, Irriga 29, 2024", "url": "https://doi.org/10.15809/irriga.2024v29p343-355", "grade": "B" },
-          { "label": "Coolong et coll., Soil water potential, environmental factors and plant moisture status for poblano pepper grown using tensiometer-scheduled irrigation, International Journal of Vegetable Science 18(2), 2012 (résumé)", "url": "https://doi.org/10.1080/19315260.2011.591483", "grade": "B" }
+          {
+            "label": "Almeida et coll., Irrigação de pimentas-de-cheiro Capsicum frutescens e C. chinense em ambiente amazônico, Irriga 29, 2024",
+            "url": "https://doi.org/10.15809/irriga.2024v29p343-355",
+            "grade": "B"
+          },
+          {
+            "label": "Coolong et coll., Soil water potential, environmental factors and plant moisture status for poblano pepper grown using tensiometer-scheduled irrigation, International Journal of Vegetable Science 18(2), 2012 (résumé)",
+            "url": "https://doi.org/10.1080/19315260.2011.591483",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "en-pot",
       "icon": "pot",
-      "title": { "fr": "Pour un pot, ton propre repère" },
-      "text": { "fr": "Aucun chiffre n'est sourcé pour un piment en pot. Note ce que lit l'appareil le jour où ton doigt dit « sec » : ce sera ton repère." },
+      "title": {
+        "fr": "Pour un pot, ton propre repère"
+      },
+      "text": {
+        "fr": "Aucun chiffre n'est connu pour un piment en pot. Par prudence, note ce que lit l'appareil le jour où ton doigt dit « sec » : ce sera ton repère."
+      },
       "details": {
-        "text": { "fr": "Aucune des sources lues ne donne une tension d'arrosage pour un piment en pot. Hawaii et Cahn et Farrara rappellent que le tensiomètre dit quand arroser, pas combien : la quantité reste à décider, et il faut relier les lectures aux symptômes observés sur la plante. Hawaii propose de laisser la plante montrer son stress pour trouver le seuil : cette méthode n'est pas reprise ici, car laisser faner un piment est un risque. Prendre le chiffre du jour où le doigt dit « sec » est une prudence de bon sens, non sourcée, à confirmer avec la page « Mesurer l'humidité du sol »." },
+        "text": {
+          "fr": "Aucune des sources lues ne donne une tension d'arrosage pour un piment en pot. Hawaii et Cahn et Farrara rappellent que le tensiomètre dit quand arroser, pas combien : la quantité reste à décider, et il faut relier les lectures aux symptômes observés sur la plante. Hawaii propose de laisser la plante montrer son stress pour trouver le seuil : cette méthode n'est pas reprise ici, car laisser faner un piment est un risque. Prendre le chiffre du jour où le doigt dit « sec » est une prudence de bon sens, non sourcée, à confirmer avec la page « Mesurer l'humidité du sol »."
+        },
         "sources": [
-          { "label": "Hensley et Deputy, University of Hawaii CTAHR, Using tensiometers for measuring soil water and scheduling irrigation (L-10, 1999)", "url": "https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/L-10.pdf", "grade": "B" },
-          { "label": "Cahn et Farrara, University of California Cooperative Extension, Using tensiometers for scheduling irrigations of coastal vegetables", "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2013-08/171009.pdf", "grade": "B" }
+          {
+            "label": "Hensley et Deputy, University of Hawaii CTAHR, Using tensiometers for measuring soil water and scheduling irrigation (L-10, 1999)",
+            "url": "https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/L-10.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Cahn et Farrara, University of California Cooperative Extension, Using tensiometers for scheduling irrigations of coastal vegetables",
+            "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2013-08/171009.pdf",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "pose-et-entretien",
       "icon": "check",
-      "title": { "fr": "Bien posé, bien entretenu" },
-      "text": { "fr": "La pointe doit toucher la terre de tous les côtés, dans la zone des racines. Remplis le tube d'eau souvent, au moins une fois par mois." },
+      "title": {
+        "fr": "Bien posé, bien entretenu"
+      },
+      "text": {
+        "fr": "La pointe doit toucher la terre de tous les côtés, dans la zone des racines. Un adulte remplit le tube d'eau bouillie puis refroidie, au moins une fois par mois."
+      },
       "details": {
-        "text": { "fr": "Cahn et Farrara : un trou pilote un peu moins profond que la pointe, de la boue de terre pour assurer le contact, environ un jour avant que la lecture soit fiable ; remplir avec de l'eau dégazée (bouillie puis refroidie) au moins une fois par mois et vérifier les joints. Hawaii : les bulles d'air s'accumulent en usage normal, et l'appareil doit être contrôlé à chaque lecture. L'installation dans un pot, sans abîmer les racines, est laissée à un adulte par prudence." },
+        "text": {
+          "fr": "Cahn et Farrara : un trou pilote un peu moins profond que la pointe, de la boue de terre pour assurer le contact, environ un jour avant que la lecture soit fiable ; remplir avec de l'eau dégazée (bouillie puis refroidie) au moins une fois par mois et vérifier les joints. Hawaii : les bulles d'air s'accumulent en usage normal, et l'appareil doit être contrôlé à chaque lecture. L'installation dans un pot, sans abîmer les racines, et l'eau bouillie sont laissées à un adulte par prudence."
+        },
         "sources": [
-          { "label": "Cahn et Farrara, University of California Cooperative Extension, Using tensiometers for scheduling irrigations of coastal vegetables", "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2013-08/171009.pdf", "grade": "B" },
-          { "label": "Hensley et Deputy, University of Hawaii CTAHR, Using tensiometers for measuring soil water and scheduling irrigation (L-10, 1999)", "url": "https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/L-10.pdf", "grade": "B" }
+          {
+            "label": "Cahn et Farrara, University of California Cooperative Extension, Using tensiometers for scheduling irrigations of coastal vegetables",
+            "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2013-08/171009.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Hensley et Deputy, University of Hawaii CTAHR, Using tensiometers for measuring soil water and scheduling irrigation (L-10, 1999)",
+            "url": "https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/L-10.pdf",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "arrosage-automatique",
       "icon": "shield",
-      "title": { "fr": "Un tensiomètre qui arrose seul" },
-      "text": { "fr": "Certains modèles allument un arrosage tout seuls. Un adulte les branche, loin de l'eau, en suivant la page de sécurité." },
+      "title": {
+        "fr": "Un tensiomètre qui arrose seul"
+      },
+      "text": {
+        "fr": "Certains modèles allument un arrosage tout seuls. Un adulte les branche, en gardant prises et câbles loin de l'eau, d'après la page de sécurité."
+      },
       "details": {
-        "text": { "fr": "Hawaii : des tensiomètres peuvent déclencher une irrigation quand le cadran atteint une valeur fixée, puis la couper après une durée fixée. Cahn et Farrara : certains modèles sont reliés à un enregistreur et à internet. La règle du guide pour l'eau et l'électricité est détaillée dans « Sécurité électrique et eau »." },
+        "text": {
+          "fr": "Hawaii : des tensiomètres peuvent déclencher une irrigation quand le cadran atteint une valeur fixée, puis la couper après une durée fixée. Cahn et Farrara : certains modèles sont reliés à un enregistreur et à internet. La règle du guide pour l'eau et l'électricité est détaillée dans « Sécurité électrique et eau »."
+        },
         "sources": [
-          { "label": "Hensley et Deputy, University of Hawaii CTAHR, Using tensiometers for measuring soil water and scheduling irrigation (L-10, 1999)", "url": "https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/L-10.pdf", "grade": "B" },
-          { "label": "Cahn et Farrara, University of California Cooperative Extension, Using tensiometers for scheduling irrigations of coastal vegetables", "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2013-08/171009.pdf", "grade": "B" }
+          {
+            "label": "Hensley et Deputy, University of Hawaii CTAHR, Using tensiometers for measuring soil water and scheduling irrigation (L-10, 1999)",
+            "url": "https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/L-10.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Cahn et Farrara, University of California Cooperative Extension, Using tensiometers for scheduling irrigations of coastal vegetables",
+            "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2013-08/171009.pdf",
+            "grade": "B"
+          }
         ]
       }
     }

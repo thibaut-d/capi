@@ -1,119 +1,214 @@
 {
   "id": "olla",
   "domain": "13-living-soil-et-no-till",
-  "title": { "fr": "Olla" },
+  "title": {
+    "fr": "Olla"
+  },
   "level": 2,
   "scope": "universel",
   "status": "published",
-  "summary": { "fr": "Tu comprendras comment un pot en terre cuite enterré arrose, et ce que les essais ont mesuré." },
-  "brief": { "fr": "Olla = pot en terre cuite non émaillée, enterré et rempli d'eau. Sources lues : University of Arizona AZ1911 (B, fiche d'extension : principe, rayon d'environ deux fois le pot, racines, inconvénients) et Kefa et coll. 2013 (C, résumé lu : essai de champ au Kenya contre le sillon, petites parcelles). Les pourcentages d'économie d'eau viennent de comparaisons avec l'arrosoir ou le sillon, jamais avec un piment ni un pot. Bainbridge 2001 non lu (résumé indisponible), non cité ; NDSU Dakota Gardener illisible (redirigé), non cité. Olla automatique reliée à un réservoir : autre page. Sources : sources/guide/13-living-soil-et-no-till/sources.md, section Pages Mesurer l'humidité, Tensiomètre, Cônes d'arrosage en céramique et Olla (2026-12-08)." },
+  "summary": {
+    "fr": "Tu comprendras comment un pot en terre cuite enterré arrose, et ce que les essais ont mesuré."
+  },
+  "brief": {
+    "fr": "Olla = pot en terre cuite non émaillée, enterré et rempli d'eau. Sources lues : University of Arizona AZ1911 (B, fiche d'extension : principe, rayon d'environ deux fois le pot, racines, inconvénients) et Kefa et coll. 2013 (C, résumé lu : essai de champ au Kenya contre le sillon, petites parcelles). Les pourcentages d'économie d'eau viennent de comparaisons avec l'arrosoir ou le sillon, jamais avec un piment ni un pot. Bainbridge 2001 non lu (résumé indisponible), non cité ; NDSU Dakota Gardener illisible (redirigé), non cité. Olla automatique reliée à un réservoir : autre page. Sources : sources/guide/13-living-soil-et-no-till/sources.md, section Pages Mesurer l'humidité, Tensiomètre, Cônes d'arrosage en céramique et Olla (2026-12-08)."
+  },
   "body": [],
   "related": [
     "reserve-d-eau-meches-et-ollas",
     "mesurer-l-humidite-du-sol",
-    "blumat",
+    "cones-d-arrosage-en-ceramique",
     "goutte-a-goutte",
     "arroser-un-living-soil",
     "partir-en-vacances",
     "accumulation-de-sels",
     "securite-electrique-et-eau"
   ],
-  "tags": ["arrosage", "olla", "terre-cuite", "réserve"],
+  "tags": [
+    "arrosage",
+    "olla",
+    "terre-cuite",
+    "réserve"
+  ],
   "screens": [
     {
       "id": "le-principe",
       "icon": "pot",
-      "title": { "fr": "Un pot en terre cuite enterré" },
-      "text": { "fr": "Une olla (on dit « oy-ya ») est un pot en terre cuite sans émail, enterré et rempli d'eau. L'eau suinte lentement par sa paroi dans la terre." },
+      "title": {
+        "fr": "Un pot en terre cuite enterré"
+      },
+      "text": {
+        "fr": "Une olla, qu'on prononce « oy-ya », est un pot en terre cuite sans vernis, enterré et rempli d'eau. L'eau passe lentement à travers sa paroi, dans la terre."
+      },
       "details": {
-        "text": { "fr": "University of Arizona (Nickel et Brischke, AZ1911, 2021) : olla veut dire pot d'argile en espagnol. Les pots en argile non émaillée sont assez poreux pour laisser l'eau traverser la paroi et remplir les pores de la terre autour jusqu'à la capacité au champ. Le pot est entièrement enterré, l'ouverture dehors mais couverte, et se remplit à la main ou par un tuyau relié à un réservoir. Une olla n'a pas de prise ni de pièce électrique." },
+        "text": {
+          "fr": "University of Arizona (Nickel et Brischke, AZ1911, 2021) : olla veut dire pot d'argile en espagnol. Les pots en argile non émaillée sont assez poreux pour laisser l'eau traverser la paroi et remplir les pores de la terre autour jusqu'à la capacité au champ. Le pot est entièrement enterré, l'ouverture dehors mais couverte, et se remplit à la main ou par un tuyau relié à un réservoir. Une olla n'a pas de prise ni de pièce électrique. La fiche parle de jardins en terre, en climat sec."
+        },
         "sources": [
-          { "label": "Nickel et Brischke, University of Arizona Cooperative Extension, Irrigating with Ollas (AZ1911, 2021)", "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1911-2021.pdf", "grade": "B" }
+          {
+            "label": "Nickel et Brischke, University of Arizona Cooperative Extension, Irrigating with Ollas (AZ1911, 2021)",
+            "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1911-2021.pdf",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "la-terre-tire",
       "icon": "droplet",
-      "title": { "fr": "La terre sèche tire l'eau" },
-      "text": { "fr": "Plus la terre autour est sèche, plus elle tire l'eau du pot. Quand elle est mouillée, l'eau sort peu." },
+      "title": {
+        "fr": "La terre sèche tire l'eau"
+      },
+      "text": {
+        "fr": "Plus la terre autour est sèche, plus elle tire l'eau du pot. Quand elle est mouillée, l'eau sort peu."
+      },
       "details": {
-        "text": { "fr": "Arizona : la terre sèche tire l'eau à travers le pot poreux et humidifie la terre autour, ce qui arrose les plantes. La fiche l'explique par la tension de l'humidité du sol, et ajoute que, si les ollas restent assez pleines, la terre de la zone reste à la capacité au champ. Les tests de débit ne sont pas donnés dans la fiche : « l'eau sort peu » quand la terre est mouillée est la lecture du principe, non une mesure." },
+        "text": {
+          "fr": "Arizona : la terre sèche tire l'eau à travers le pot poreux et humidifie la terre autour, ce qui arrose les plantes. La fiche l'explique par la tension de l'humidité du sol, et ajoute que, si les ollas restent assez pleines, la terre de la zone reste à la capacité au champ. Les tests de débit ne sont pas donnés dans la fiche : « l'eau sort peu » quand la terre est mouillée est la lecture du principe, non une mesure."
+        },
         "sources": [
-          { "label": "Nickel et Brischke, University of Arizona Cooperative Extension, Irrigating with Ollas (AZ1911, 2021)", "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1911-2021.pdf", "grade": "B" }
+          {
+            "label": "Nickel et Brischke, University of Arizona Cooperative Extension, Irrigating with Ollas (AZ1911, 2021)",
+            "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1911-2021.pdf",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "la-zone",
       "icon": "ruler",
-      "title": { "fr": "Deux fois la largeur du pot" },
-      "text": { "fr": "Un pot de 20 cm de large arrose à peu près 40 cm de large. C'est une estimation, pas une mesure." },
+      "title": {
+        "fr": "Deux fois la largeur du pot"
+      },
+      "text": {
+        "fr": "Au jardin, une olla de 20 cm de large arrose à peu près 40 cm de large. C'est une estimation, pas une mesure."
+      },
       "details": {
-        "text": { "fr": "Arizona : la recherche est limitée sur l'espacement idéal ; une étude sur le maïs suggère jusqu'à 20 à 30 cm, et d'autres indications anecdotiques donnent un diamètre d'environ deux fois celui de l'olla (un pot de fleur de 8 pouces arrose des plantes jusqu'à 16 pouces). L'espacement dépend du sol, de la plante et du climat. Aucun chiffre pour un piment." },
+        "text": {
+          "fr": "Arizona : la recherche est limitée sur l'espacement idéal ; une étude sur le maïs suggère jusqu'à 20 à 30 cm, et d'autres indications anecdotiques donnent un diamètre d'environ deux fois celui de l'olla (un pot de fleur de 8 pouces arrose des plantes jusqu'à 16 pouces). L'espacement dépend du sol, de la plante et du climat. Aucun chiffre pour un piment. La fiche parle de jardins en terre, en climat sec."
+        },
         "sources": [
-          { "label": "Nickel et Brischke, University of Arizona Cooperative Extension, Irrigating with Ollas (AZ1911, 2021)", "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1911-2021.pdf", "grade": "B" }
+          {
+            "label": "Nickel et Brischke, University of Arizona Cooperative Extension, Irrigating with Ollas (AZ1911, 2021)",
+            "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1911-2021.pdf",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "les-racines",
       "icon": "plant",
-      "title": { "fr": "Les racines viennent vers l'olla" },
-      "text": { "fr": "Les racines s'enroulent autour du pot et boivent à même sa paroi. Une jeune plante a besoin d'arrosage par le dessus pendant des semaines." },
+      "title": {
+        "fr": "Les racines viennent vers l'olla"
+      },
+      "text": {
+        "fr": "Les racines s'enroulent autour du pot et boivent à même sa paroi. Une jeune plante a besoin d'arrosage en plus pendant un mois ou plus."
+      },
       "details": {
-        "text": { "fr": "Arizona : de nombreuses racines trouvent leur chemin jusqu'à la source et encerclent l'olla, et les semis et les plants repiqués ont besoin d'eau en plus jusqu'à ce que les racines atteignent la source, ce qui peut prendre un mois ou plus. La fiche conseille les plantes herbacées et déconseille les arbres et arbustes, dont les racines risquent de casser les pots. Aucune observation sur le piment." },
+        "text": {
+          "fr": "Arizona : de nombreuses racines trouvent leur chemin jusqu'à la source et encerclent l'olla, et les semis et les plants repiqués ont besoin d'eau en plus jusqu'à ce que les racines atteignent la source, ce qui peut prendre un mois ou plus. La fiche conseille les plantes herbacées et déconseille les arbres et arbustes, dont les racines risquent de casser les pots. Aucune observation sur le piment."
+        },
         "sources": [
-          { "label": "Nickel et Brischke, University of Arizona Cooperative Extension, Irrigating with Ollas (AZ1911, 2021)", "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1911-2021.pdf", "grade": "B" }
+          {
+            "label": "Nickel et Brischke, University of Arizona Cooperative Extension, Irrigating with Ollas (AZ1911, 2021)",
+            "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1911-2021.pdf",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "remplir",
       "icon": "hourglass",
-      "title": { "fr": "Il faut la remplir" },
-      "text": { "fr": "Il faut la remplir à la main, et un oubli laisse la terre sécher. Garde l'ouverture couverte." },
+      "title": {
+        "fr": "Il faut la remplir"
+      },
+      "text": {
+        "fr": "Il faut la remplir à la main, et un oubli laisse la terre sécher. Garde l'ouverture couverte."
+      },
       "details": {
-        "text": { "fr": "Arizona : la fréquence de remplissage varie avec le sol, la météo et la plante ; remplir à la main peut être long et peu fiable si on oublie de vérifier ou si on part en vacances. Des tuyaux relient des ollas à un grand réservoir par gravité pour ceux qui veulent moins d'entretien. Ouverture exposée mais couverte : c'est la description de la fiche. Une olla reliée à une pompe ou à un programmateur suit la règle de la page « Sécurité électrique et eau »." },
+        "text": {
+          "fr": "Arizona : la fréquence de remplissage varie avec le sol, la météo et la plante ; remplir à la main peut être long et peu fiable si on oublie de vérifier ou si on part en vacances. Des tuyaux relient des ollas à un grand réservoir par gravité pour ceux qui veulent moins d'entretien. Ouverture exposée mais couverte : c'est la description de la fiche. Une olla reliée à une pompe ou à un programmateur suit la règle de la page « Sécurité électrique et eau ». Par prudence, le couvercle sert aussi contre les moustiques et les petits enfants, ce qu'aucune des sources lues ne dit."
+        },
         "sources": [
-          { "label": "Nickel et Brischke, University of Arizona Cooperative Extension, Irrigating with Ollas (AZ1911, 2021)", "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1911-2021.pdf", "grade": "B" }
+          {
+            "label": "Nickel et Brischke, University of Arizona Cooperative Extension, Irrigating with Ollas (AZ1911, 2021)",
+            "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1911-2021.pdf",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "les-sels",
       "icon": "flask",
-      "title": { "fr": "Les sels peuvent boucher le pot" },
-      "text": { "fr": "Des sels peuvent s'accumuler dans le pot et boucher ses pores. L'eau passe alors moins bien." },
+      "title": {
+        "fr": "Les sels peuvent boucher le pot"
+      },
+      "text": {
+        "fr": "Des sels peuvent s'accumuler dans le pot et boucher ses petits trous. L'eau passe alors moins bien."
+      },
       "details": {
-        "text": { "fr": "Arizona : les sels peuvent s'accumuler dans l'olla et boucher ses pores. La conséquence « l'eau passe moins bien » est la lecture du risque, non une mesure. La fiche ne dit rien du rinçage ni du nettoyage d'une olla." },
+        "text": {
+          "fr": "Arizona : les sels peuvent s'accumuler dans l'olla et boucher ses pores. La conséquence « l'eau passe moins bien » est la lecture du risque, non une mesure. La fiche ne dit rien du rinçage ni du nettoyage d'une olla."
+        },
         "sources": [
-          { "label": "Nickel et Brischke, University of Arizona Cooperative Extension, Irrigating with Ollas (AZ1911, 2021)", "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1911-2021.pdf", "grade": "B" }
+          {
+            "label": "Nickel et Brischke, University of Arizona Cooperative Extension, Irrigating with Ollas (AZ1911, 2021)",
+            "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1911-2021.pdf",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "les-essais",
       "icon": "science",
-      "title": { "fr": "Ce que mesurent les essais" },
-      "text": { "fr": "Des essais annoncent beaucoup d'eau économisée face à l'arrosoir ou au sillon. Aucun essai lu ne concerne un piment ni un pot." },
+      "title": {
+        "fr": "Ce que mesurent les essais"
+      },
+      "text": {
+        "fr": "Des essais annoncent beaucoup d'eau économisée face à l'arrosoir ou à des rigoles dans un champ. Aucun essai connu ne concerne un piment ni un pot."
+      },
       "details": {
-        "text": { "fr": "Arizona : économie d'eau de 60 à 70 % par rapport à l'arrosage à l'arrosoir, chiffre cité d'après des travaux que cette fiche ne détaille pas ; un spécialiste de l'université d'État du Nouveau-Mexique juge la technique égale ou un peu supérieure au goutte-à-goutte, selon son emploi, sans chiffre. Kefa et coll. (Kenya, 2013, résumé lu) : au bord du lac Bogoria, essai de champ avec de l'eau un peu salée (0,85 g/L) : 97,1 % d'eau en moins pour le maïs et 97,8 % pour la tomate face au sillon, avec 32,2 % de grain de maïs et 43,7 % de tomates en plus ; le résumé ne décrit ni répétitions ni disposition des parcelles. Le sillon est une base de comparaison peu économe : ces chiffres ne disent pas ce que donne une olla face à un pot bien arrosé. Grade C pour Kefa." },
+        "text": {
+          "fr": "Arizona : économie d'eau de 60 à 70 % par rapport à l'arrosage à l'arrosoir, chiffre repris d'une étude sur le maïs que la fiche cite sans détail, face à l'arrosoir ; un spécialiste de l'université d'État du Nouveau-Mexique juge la technique égale ou un peu supérieure au goutte-à-goutte, selon son emploi, sans chiffre. Kefa et coll. (Kenya, 2013, résumé lu) : au bord du lac Bogoria, essai de champ avec de l'eau un peu salée (0,85 g/L) : 97,1 % d'eau en moins pour le maïs et 97,8 % pour la tomate face au sillon, avec 32,2 % de grain de maïs et 43,7 % de tomates en plus ; le résumé ne décrit ni répétitions ni disposition des parcelles. Le sillon est une base de comparaison peu économe : ces chiffres ne disent pas ce que donne une olla face à un pot bien arrosé. Grade C pour Kefa."
+        },
         "sources": [
-          { "label": "Nickel et Brischke, University of Arizona Cooperative Extension, Irrigating with Ollas (AZ1911, 2021)", "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1911-2021.pdf", "grade": "B" },
-          { "label": "Kefa et coll., Comparison of water use savings and crop yields for clay pot and furrow irrigation methods in Lake Bogoria, Kenya, Journal of Natural Sciences Research 3(8), 2013 (résumé)", "url": "https://iiste.org/Journals/index.php/JNSR/article/view/6896", "grade": "C" }
+          {
+            "label": "Nickel et Brischke, University of Arizona Cooperative Extension, Irrigating with Ollas (AZ1911, 2021)",
+            "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1911-2021.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Kefa et coll., Comparison of water use savings and crop yields for clay pot and furrow irrigation methods in Lake Bogoria, Kenya, Journal of Natural Sciences Research 3(8), 2013 (résumé)",
+            "url": "https://iiste.org/Journals/index.php/JNSR/article/view/6896",
+            "grade": "C"
+          }
         ]
       }
     },
     {
       "id": "en-pot",
       "icon": "container",
-      "title": { "fr": "Dans un petit pot ?" },
-      "text": { "fr": "Une olla prend de la place dans la terre, et un pot de piment est petit. Pour une réserve adaptée aux pots, vois la page des réserves d'eau." },
+      "title": {
+        "fr": "Dans un petit pot ?"
+      },
+      "text": {
+        "fr": "Une olla prend de la place dans la terre, et un pot de piment est petit. Pour une réserve adaptée aux pots, vois la page des réserves d'eau."
+      },
       "details": {
-        "text": { "fr": "Arizona : enterrées, les ollas prennent leur part d'espace, ce qui peut être un défi pour de très petits jardins. Aucune source lue ne teste une olla dans un pot de piment : la page « Réserve d'eau, mèches et ollas » compare les réserves passives." },
+        "text": {
+          "fr": "Arizona : enterrées, les ollas prennent leur part d'espace, ce qui peut être un défi pour de très petits jardins. Aucune source lue ne teste une olla dans un pot de piment : la page « Réserve d'eau, mèches et ollas » compare les réserves passives."
+        },
         "sources": [
-          { "label": "Nickel et Brischke, University of Arizona Cooperative Extension, Irrigating with Ollas (AZ1911, 2021)", "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1911-2021.pdf", "grade": "B" }
+          {
+            "label": "Nickel et Brischke, University of Arizona Cooperative Extension, Irrigating with Ollas (AZ1911, 2021)",
+            "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1911-2021.pdf",
+            "grade": "B"
+          }
         ]
       }
     }
