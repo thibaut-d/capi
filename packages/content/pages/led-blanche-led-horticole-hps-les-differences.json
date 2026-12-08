@@ -1,0 +1,315 @@
+{
+  "id": "led-blanche-led-horticole-hps-les-differences",
+  "domain": "25-materiel-et-equipement",
+  "title": {
+    "fr": "LED blanche, horticole ou HPS"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qui distingue une ampoule de maison, une LED horticole et une lampe HPS."
+  },
+  "brief": {
+    "fr": "Comparer trois lumières sans marque ni prix. Ampoule de maison : faite pour l'œil, intensité trop faible pour une plante (RHS, UMD, Kusuma : lumens pondérés par l'œil). « Horticole » n'est pas un spectre : beaucoup de lampes horticoles sont blanches (puce bleue plus couche de phosphore, OSU, Kusuma ; plus de 60 % de blanc dans certains luminaires), le premier luminaire bleu plus rouge avait un rendement plus haut mais une lumière violette. HPS : lampe à décharge, 1,72 µmol/J mesuré (1 000 W), chaleur énorme, air à extraire, loin des feuilles (RHS, Kusuma, OSU : 24 000 h contre 50 000 h). Coût : LED 3 à 18 fois plus chère par photon à l'achat, économie d'électricité rattrapant l'écart en 3 à 5 ans (chiffres américains de 2020, non repris comme prix). Aucune source lue ne compare ces lampes sur un piment. Sources : sources/guide/25-materiel-et-equipement/sources.md, section Pages du lot materiel (2026-12-08). Copies de lecture dans tmp/materiel/ et tmp/installer/. Aucune marque ni prix. Chiffres de fabricants : grade D, jamais seuls."
+  },
+  "body": [],
+  "related": [
+    "lire-la-fiche-technique-d-une-lampe",
+    "choisir-une-led-horticole",
+    "quelle-puissance-de-led",
+    "lire-une-carte-ppfd",
+    "cultiver-sous-led",
+    "distance-entre-lampe-et-plante",
+    "extraction-d-air",
+    "cultiver-en-tente",
+    "armoire-ou-placard-de-culture",
+    "securite-electrique-et-eau"
+  ],
+  "tags": [
+    "lampe",
+    "LED",
+    "HPS",
+    "sodium",
+    "spectre",
+    "chaleur"
+  ],
+  "screens": [
+    {
+      "id": "trois-lampes",
+      "icon": "sun",
+      "title": {
+        "fr": "Trois lampes, trois usages"
+      },
+      "text": {
+        "fr": "Une ampoule de maison éclaire des gens. Une LED horticole et une lampe HPS sont faites pour éclairer des plantes."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Ampoule de maison : faite pour l'œil"
+          },
+          {
+            "fr": "LED horticole : faite pour les plantes, avec un PPF annoncé"
+          },
+          {
+            "fr": "HPS : une lampe au sodium, qui chauffe beaucoup"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "HPS veut dire « high-pressure sodium », sodium à haute pression ; c'est une lampe à décharge (HID), comme le métal-halogénure (RHS). Kusuma et collègues 2020 : le lumen pèse les photons selon la sensibilité de l'œil humain, alors que la plante répond au nombre de photons : ce n'est pas la bonne unité pour une lampe de culture. La comparaison à trois est celle du plan de la page, non d'une source unique. Le mot « horticole » n'est lui-même pas défini par les sources lues."
+        },
+        "sources": [
+          {
+            "label": "Kusuma, Pattison et Bugbee 2020, From physics to fixtures to food: current and potential LED efficacy (Horticulture Research)",
+            "url": "https://doi.org/10.1038/s41438-020-0283-7",
+            "grade": "A"
+          },
+          {
+            "label": "RHS, Artificial lighting for houseplants",
+            "url": "https://www.rhs.org.uk/plants/types/houseplants/artificial-lighting",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ampoule-de-maison",
+      "icon": "eye",
+      "title": {
+        "fr": "L'ampoule de maison"
+      },
+      "text": {
+        "fr": "La plupart des lampes de maison donnent trop peu de lumière à une plante. Elles sont faites pour que tu voies, pas pour que la plante pousse."
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Maryland : la plupart des lampes de maison ou de bureau, surtout les ampoules à incandescence et leurs imitations économes, ne donnent pas assez d'énergie pour qu'une plante survive ou prospère longtemps. RHS : les ampoules domestiques ordinaires ne conviennent pas, car l'intensité est insuffisante et elles sont moins économes ; mieux vaut un éclairage horticole spécialisé. Pour des semis, une réglette du commerce peut suffire : voir « Cultiver sous LED ». Aucune de ces sources ne mesure une ampoule LED blanche de maison en particulier."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Why light levels are important for indoor plant growth",
+            "url": "https://marylandgrows.umd.edu/2021/12/29/why-light-levels-are-important-for-indoor-plant-growth/",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, Artificial lighting for houseplants",
+            "url": "https://www.rhs.org.uk/plants/types/houseplants/artificial-lighting",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "led-blanche-ou-horticole",
+      "icon": "leaf",
+      "title": {
+        "fr": "Horticole : un mot vague"
+      },
+      "text": {
+        "fr": "Beaucoup de lampes horticoles sont elles-mêmes blanches. Ce qui compte, ce sont leurs nombres : le PPF et les µmol/J."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "LED blanche : une puce bleue, couverte d'une couche qui change une partie du bleu en d'autres couleurs"
+          },
+          {
+            "fr": "Bleu plus rouge : une lumière violette, au rendement un peu plus haut"
+          },
+          {
+            "fr": "Blanc plus rouge : le blanc aide à bien voir les feuilles"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "OSU : on fait de la lumière blanche en mélangeant des couleurs, grâce à une couche de phosphore qui absorbe les courtes longueurs d'onde et les ré-émet plus longues. Kusuma et collègues 2020 : les premiers luminaires horticoles étaient bleu plus rouge, d'aspect magenta, et avaient un rendement plus haut que les blancs ; les puces blanches coûtent aujourd'hui environ 20 % du prix des rouges, et dépassent 60 % des LED de certains luminaires. Les photons verts, que le blanc fournit, laissent mieux voir insectes, maladies et carences. Tableau 2 : mesures indépendantes de 2,55 à 3,0 µmol/J en bleu plus rouge, de 2,59 à 2,78 en blanc plus rouge. Aucune source lue ne compare ces spectres sur un piment."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, LED grow lights for plant production (HLA-6450)",
+            "url": "https://extension.okstate.edu/fact-sheets/led-grow-lights-for-plant-production",
+            "grade": "B"
+          },
+          {
+            "label": "Kusuma, Pattison et Bugbee 2020, From physics to fixtures to food: current and potential LED efficacy (Horticulture Research)",
+            "url": "https://doi.org/10.1038/s41438-020-0283-7",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hps-chaud",
+      "icon": "heat",
+      "title": {
+        "fr": "La HPS : puissante, chaude"
+      },
+      "text": {
+        "fr": "Une lampe HPS chauffe beaucoup. À la maison, il faut évacuer l'air chaud, et la tenir loin des feuilles."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : les lampes HID, qui comprennent le métal-halogénure et le sodium haute pression, dégagent énormément de chaleur ; leur usage à la maison est limité parce qu'il faut un équipement d'extraction, et on ne peut pas placer les ampoules près des plantes, ce qui demande plus de place. Kusuma et collègues 2020 : une HPS de forte puissance se monte plus haut au-dessus des plantes qu'une LED pour répartir la lumière de façon égale. OSU : durée de vie moyenne de 24 000 h pour une lampe HID, de 50 000 h pour une LED. Pour l'extraction, voir « Extraction d'air ». Aucune source lue ne mesure la chaleur d'une HPS dans une tente ou un placard."
+        },
+        "sources": [
+          {
+            "label": "RHS, Artificial lighting for houseplants",
+            "url": "https://www.rhs.org.uk/plants/types/houseplants/artificial-lighting",
+            "grade": "B"
+          },
+          {
+            "label": "Kusuma, Pattison et Bugbee 2020, From physics to fixtures to food: current and potential LED efficacy (Horticulture Research)",
+            "url": "https://doi.org/10.1038/s41438-020-0283-7",
+            "grade": "A"
+          },
+          {
+            "label": "Oklahoma State University Extension, LED grow lights for plant production (HLA-6450)",
+            "url": "https://extension.okstate.edu/fact-sheets/led-grow-lights-for-plant-production",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tableau",
+      "icon": "scales",
+      "title": {
+        "fr": "Les trois, côte à côte"
+      },
+      "text": {
+        "fr": "Voici des repères tirés de la recherche, pas des prix de magasin. Compare surtout les nombres de la fiche de chaque lampe."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Achat : une LED coûte plus cher qu'une HPS pour la même lumière"
+          },
+          {
+            "fr": "Électricité : une LED en consomme moins"
+          },
+          {
+            "fr": "Rendement mesuré : HPS 1,7 µmol/J, LED de 2,1 à 3,0"
+          },
+          {
+            "fr": "Chaleur : faible pour une LED, très forte pour une HPS"
+          },
+          {
+            "fr": "Durée : LED jusqu'à 50 000 h, HID 24 000 h"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Kusuma et collègues 2020 : à lumière émise égale, le coût d'achat est de 3 à 18 fois plus élevé pour une LED que pour une HPS (chiffres américains de la revue, non repris comme prix) ; l'économie d'électricité rattrape l'écart en 3 à 5 ans pour un éclairage unique, 5 à 8 ans pour un complément. Tableau 2 : 1,72 µmol/J pour une HPS de 1 000 W à double culot, de 2,13 à 3,0 pour des LED mesurées de façon indépendante. OSU (tableau 1) : prix à l'unité le plus haut pour la LED, consommation et coût d'usage les plus bas, durées de vie de 50 000 h et 24 000 h. RHS : les lampes HID chauffent énormément ; les LED fonctionnent à basse température. Ces repères ne sont pas des règles d'achat."
+        },
+        "sources": [
+          {
+            "label": "Kusuma, Pattison et Bugbee 2020, From physics to fixtures to food: current and potential LED efficacy (Horticulture Research)",
+            "url": "https://doi.org/10.1038/s41438-020-0283-7",
+            "grade": "A"
+          },
+          {
+            "label": "Oklahoma State University Extension, LED grow lights for plant production (HLA-6450)",
+            "url": "https://extension.okstate.edu/fact-sheets/led-grow-lights-for-plant-production",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, Artificial lighting for houseplants",
+            "url": "https://www.rhs.org.uk/plants/types/houseplants/artificial-lighting",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pour-un-piment",
+      "icon": "pepper",
+      "title": {
+        "fr": "Et pour un piment ?"
+      },
+      "text": {
+        "fr": "Aucune source lue ne compare ces lampes sur un piment. Demande un avis à une jardinerie, en disant que c'est pour un piment."
+      },
+      "details": {
+        "text": {
+          "fr": "Les sources lues (Kusuma 2020, OSU, RHS) mesurent des lampes ou décrivent des cultures de serre et de plantes d'intérieur, pas un piment en pot sous lampe. Aucune ne donne de PPFD, de puissance ni de distance pour un piment adulte : voir « Choisir une LED horticole », « Distance entre lampe et plante » et « Pas assez de lumière ». Les vendeurs jugent leur propre lampe : leur avis est un chiffre de vendeur (grade D)."
+        },
+        "sources": [
+          {
+            "label": "Kusuma, Pattison et Bugbee 2020, From physics to fixtures to food: current and potential LED efficacy (Horticulture Research)",
+            "url": "https://doi.org/10.1038/s41438-020-0283-7",
+            "grade": "A"
+          },
+          {
+            "label": "Oklahoma State University Extension, LED grow lights for plant production (HLA-6450)",
+            "url": "https://extension.okstate.edu/fact-sheets/led-grow-lights-for-plant-production",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chaud-et-branche",
+      "icon": "shield",
+      "title": {
+        "fr": "Chaud et branché : un adulte"
+      },
+      "text": {
+        "fr": "Un adulte installe la lampe et la branche. Une lampe allumée chauffe : ne la touche pas."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Une prise protégée, une multiprise peu chargée."
+          },
+          {
+            "fr": "Débranche, puis attends que la lampe refroidisse avant de la bouger."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne laisse rien qui brûle contre la lampe."
+          },
+          {
+            "fr": "Ne mets pas de prise près de l'eau d'arrosage."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "U.S. Fire Administration : ne pas surcharger les prises ni les multiprises, garder tout ce qui peut brûler loin des lampes. ESFI : ne jamais utiliser un cordon qui paraît chaud ou abîmé. Electrical Safety First : l'électricité et l'eau ne font pas bon ménage. OSU : certaines LED ont un dissipateur de chaleur lourd. Attendre que la lampe refroidisse est une prudence de la page, sans source lue. Voir « Sécurité électrique et eau »."
+        },
+        "sources": [
+          {
+            "label": "U.S. Fire Administration, Appliance and electrical fire safety",
+            "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/appliance-and-electrical",
+            "grade": "B"
+          },
+          {
+            "label": "ESFI, Extension cord safety",
+            "url": "https://www.esfi.org/extension-cord-safety/",
+            "grade": "B"
+          },
+          {
+            "label": "Electrical Safety First, Garden safety",
+            "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, LED grow lights for plant production (HLA-6450)",
+            "url": "https://extension.okstate.edu/fact-sheets/led-grow-lights-for-plant-production",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

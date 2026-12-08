@@ -1,0 +1,283 @@
+{
+  "id": "lire-la-fiche-technique-d-une-lampe",
+  "domain": "25-materiel-et-equipement",
+  "title": {
+    "fr": "Lire la fiche technique d'une lampe"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras relire la fiche d'une lampe : watts du mur, température des mesures, durée de vie, protection contre l'eau."
+  },
+  "brief": {
+    "fr": "Angle nouveau : relire une fiche ligne par ligne, sans répéter PPF, PPFD et µmol/J (déjà dans « Quelle puissance de LED ? » et « Lire la carte PPFD »). Watts pris au mur et pertes de l'alimentation (Kusuma 85 à 95 %), rendement de la puce contre rendement de la lampe (Kusuma tableau 1, 2 à 3 µmol/J typiques), mesure à 25 ou 85 °C (baisse d'environ 10 %), L70 de 50 000 h et ses limites (Kusuma, OSU), indice IP (Wikipédia, grade C), chiffres de fabricant grade D contre mesures indépendantes (Kusuma tableau 2, DLC). Aucune source lue ne donne de PPFD, de puissance ni de distance pour un piment adulte. Cannabis Tech et LEDSupply : illisibles (502, connexion refusée), jamais cités. Sources : sources/guide/25-materiel-et-equipement/sources.md, section Pages du lot materiel (2026-12-08). Copies de lecture dans tmp/materiel/ et tmp/installer/. Aucune marque ni prix. Chiffres de fabricants : grade D, jamais seuls."
+  },
+  "body": [],
+  "related": [
+    "quelle-puissance-de-led",
+    "choisir-une-led-horticole",
+    "lire-une-carte-ppfd",
+    "led-blanche-led-horticole-hps-les-differences",
+    "lux-ou-ppfd",
+    "unites-et-conversions",
+    "distance-entre-lampe-et-plante",
+    "cultiver-sous-led",
+    "securite-electrique-et-eau",
+    "cultiver-en-tente"
+  ],
+  "tags": [
+    "lampe",
+    "fiche technique",
+    "LED",
+    "watts",
+    "durée de vie",
+    "sécurité"
+  ],
+  "screens": [
+    {
+      "id": "cinq-lignes",
+      "icon": "search",
+      "title": {
+        "fr": "Une fiche, cinq lignes"
+      },
+      "text": {
+        "fr": "Sur la fiche d'une lampe, cherche cinq lignes. Les trois premières sont expliquées dans « Quelle puissance de LED ? »."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Les watts pris au mur"
+          },
+          {
+            "fr": "Le PPF : la lumière émise, en µmol par seconde"
+          },
+          {
+            "fr": "Le rendement, en µmol/J"
+          },
+          {
+            "fr": "La durée de vie, et comment elle est mesurée"
+          },
+          {
+            "fr": "La protection contre l'eau (indice IP)"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le choix de ces cinq lignes est celui de la page. Kusuma et collègues 2020 (revue en libre accès) listent, parmi les critères d'achat d'un luminaire horticole en plus du rendement : le coût par photon émis, la qualité du spectre, la fiabilité et la protection des LED, la température de fonctionnement, l'uniformité et la distribution de la lumière. Les définitions du PPF, du PPFD et des µmol/J sont dans « Quelle puissance de LED ? » et « Lire la carte PPFD d'une lampe ». Les articles de blog de vendeurs sur le même sujet n'ont pas pu être lus (page en erreur) et ne sont pas cités."
+        },
+        "sources": [
+          {
+            "label": "Kusuma, Pattison et Bugbee 2020, From physics to fixtures to food: current and potential LED efficacy (Horticulture Research)",
+            "url": "https://doi.org/10.1038/s41438-020-0283-7",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "watts-du-mur",
+      "icon": "flask",
+      "title": {
+        "fr": "Les watts du mur"
+      },
+      "text": {
+        "fr": "Le rendement se calcule avec les watts que la lampe prend au mur. L'alimentation de la lampe en perd une petite partie."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Exemple inventé : une lampe prend 40 W au mur"
+          },
+          {
+            "fr": "Elle émet 100 µmol de lumière par seconde"
+          },
+          {
+            "fr": "100 divisé par 40 donne 2,5 µmol/J"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Kusuma et collègues 2020 : l'efficacité d'une lampe horticole est le nombre de µmol de photons par seconde et par watt d'électricité reçu. L'alimentation (le « driver ») convertit le courant du mur en courant continu : son rendement va de 85 à 95 %, et il baisse quand la lampe sert aussi à varier la lumière ou les couleurs. Le verre de protection laisse passer jusqu'à 92 % des photons et protège les LED, notamment à forte humidité. L'exemple de la page est un calcul inventé, pas une mesure."
+        },
+        "sources": [
+          {
+            "label": "Kusuma, Pattison et Bugbee 2020, From physics to fixtures to food: current and potential LED efficacy (Horticulture Research)",
+            "url": "https://doi.org/10.1038/s41438-020-0283-7",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "puce-ou-lampe",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Puce ou lampe entière ?"
+      },
+      "text": {
+        "fr": "Certaines fiches donnent le rendement de la puce seule, pas celui de la lampe finie. Cherche le chiffre qui parle de la lampe entière."
+      },
+      "figure": {
+        "value": "2 à 3",
+        "unit": "µmol/J",
+        "label": {
+          "fr": "rendement courant des lampes LED, repère de lecture et non règle d'achat"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Kusuma et collègues 2020 : les fabricants de puces publient le rendement de la puce nue, mesuré dans les meilleures conditions (25 °C). Tableau 1 : de 2,6 µmol/J (blanc chaud) à 4,5 (rouge). Mais les valeurs typiques des lampes finies sont de 2 à 3 µmol/J, après les pertes de l'alimentation, de l'optique et de la chaleur : un luminaire tout blanc fait de puces à 2,9 donne environ 2,7. Les chiffres de fiche viennent du fabricant (grade D) et ne servent jamais seuls à une règle. Le « chiffre courant » est un repère de lecture, pas une exigence."
+        },
+        "sources": [
+          {
+            "label": "Kusuma, Pattison et Bugbee 2020, From physics to fixtures to food: current and potential LED efficacy (Horticulture Research)",
+            "url": "https://doi.org/10.1038/s41438-020-0283-7",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "temperature-de-mesure",
+      "icon": "thermometer",
+      "title": {
+        "fr": "À quelle température ?"
+      },
+      "text": {
+        "fr": "Le rendement d'une LED est annoncé à 25 °C ou à 85 °C, au niveau de la puce. À 85 °C il est plus bas, d'environ 10 %."
+      },
+      "details": {
+        "text": {
+          "fr": "Kusuma et collègues 2020 : deux normes servent à annoncer le rendement, 25 et 85 °C de température de jonction (la puce) ; il baisse d'environ 10 % quand on passe de 25 à 85 °C. Dans un luminaire, la jonction est en général vers 85 °C ; une meilleure évacuation de la chaleur coûte plus cher mais améliore le rendement et la durée de vie. OSU : une température élevée autour de la lampe raccourcit la vie des LED et baisse leur rendement. Une tente chaude pèse donc sur la lampe : cette lecture est celle de la page, aucune source lue ne mesure une lampe en tente."
+        },
+        "sources": [
+          {
+            "label": "Kusuma, Pattison et Bugbee 2020, From physics to fixtures to food: current and potential LED efficacy (Horticulture Research)",
+            "url": "https://doi.org/10.1038/s41438-020-0283-7",
+            "grade": "A"
+          },
+          {
+            "label": "Oklahoma State University Extension, LED grow lights for plant production (HLA-6450)",
+            "url": "https://extension.okstate.edu/fact-sheets/led-grow-lights-for-plant-production",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "duree-de-vie",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Durée de vie : le L70"
+      },
+      "text": {
+        "fr": "Le L70 est le temps au bout duquel la lampe ne donne plus que 70 % de sa lumière de départ. Elle ne s'éteint pas à ce moment."
+      },
+      "figure": {
+        "value": "50 000",
+        "unit": "h",
+        "label": {
+          "fr": "L70 courant d'une LED, annoncé par le fabricant"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Kusuma et collègues 2020 : L70 est le temps où la sortie de lumière tombe à 70 % de l'origine ; un L70 typique de luminaire LED est de 50 000 h, et la lumière baisse plus vite quand la jonction est chaude. La plupart des fabricants le tirent d'un essai de la puce seule (norme LM-80) : on ne peut extrapoler qu'à six fois la durée de l'essai (60 000 h demandent 10 000 h d'essai), et beaucoup de lampes annoncent plus. Ces durées ignorent la panne de l'alimentation, qui survient souvent avant le L70. OSU : jusqu'à 50 000 h pour une LED (jusqu'à 70 % de la lumière initiale), 24 000 h pour une lampe à décharge. Notre calcul : à 12 h par jour, 50 000 h font un peu plus de 11 ans. Le DLC, liste de produits qualifiés, exige entre autres une garantie et une durée de vie d'alimentation."
+        },
+        "sources": [
+          {
+            "label": "Kusuma, Pattison et Bugbee 2020, From physics to fixtures to food: current and potential LED efficacy (Horticulture Research)",
+            "url": "https://doi.org/10.1038/s41438-020-0283-7",
+            "grade": "A"
+          },
+          {
+            "label": "Oklahoma State University Extension, LED grow lights for plant production (HLA-6450)",
+            "url": "https://extension.okstate.edu/fact-sheets/led-grow-lights-for-plant-production",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eau-et-poussiere",
+      "icon": "shield",
+      "title": {
+        "fr": "L'indice IP"
+      },
+      "text": {
+        "fr": "Un indice comme IP65 dit si la lampe est protégée de la poussière et de l'eau. Le deuxième chiffre parle de l'eau."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte lit l'indice et la marque d'un laboratoire sur l'étiquette."
+          },
+          {
+            "fr": "Lampe mouillée ou câble qui chauffe : n'y touche plus et préviens un adulte."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N'arrose pas près d'une lampe branchée, même avec un bon indice."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Wikipédia (en, IP Code, grade C) : l'indice IP, défini par la norme IEC 60529, indique la protection d'un boîtier contre la poussière et l'eau, avec plus de précision que des mots vagues comme « étanche » ; le premier chiffre (0 à 6) concerne les corps solides, le second (0 à 9) l'eau ; un X dit « non précisé ». Que ce soit l'indice à chercher sur une lampe de culture est le choix de la page : aucune source lue ne traite des lampes de culture. Electrical Safety First : l'électricité et l'eau ne font pas bon ménage. ESFI : ne jamais utiliser un cordon qui paraît chaud ou abîmé. Un adulte installe, branche et vérifie : voir « Sécurité électrique et eau »."
+        },
+        "sources": [
+          {
+            "label": "Wikipédia (en), IP Code",
+            "url": "https://en.wikipedia.org/wiki/IP_Code",
+            "grade": "C"
+          },
+          {
+            "label": "Electrical Safety First, Garden safety",
+            "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety",
+            "grade": "B"
+          },
+          {
+            "label": "ESFI, Extension cord safety",
+            "url": "https://www.esfi.org/extension-cord-safety/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "qui-a-mesure",
+      "icon": "scales",
+      "title": {
+        "fr": "Qui a mesuré ces chiffres ?"
+      },
+      "text": {
+        "fr": "Les chiffres d'une fiche viennent du fabricant : prends-les comme un point de départ. Une mesure faite par un laboratoire indépendant vaut davantage."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Pour un piment, aucune source lue ne donne la lumière qu'il lui faut : demande un avis à une jardinerie, en disant que c'est pour un piment."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Kusuma et collègues 2020 (tableau 2) citent des mesures indépendantes de lampes : de 2,13 à 3,0 µmol/J pour des LED, 1,72 pour une lampe au sodium de 1 000 W ; deux de ces mesures viennent d'un laboratoire accrédité. Le DLC tient une liste de luminaires horticoles qui passent ses exigences, dont un rendement minimal de 1,9 µmol/J. Les chiffres d'une fiche de fabricant sont de grade D. Aucune source lue ne donne de PPFD, de puissance ni de distance pour un piment adulte sous LED : voir « Choisir une LED horticole » et « Pas assez de lumière ». Le vendeur juge sa propre lampe : « demande un avis » vise d'abord une jardinerie."
+        },
+        "sources": [
+          {
+            "label": "Kusuma, Pattison et Bugbee 2020, From physics to fixtures to food: current and potential LED efficacy (Horticulture Research)",
+            "url": "https://doi.org/10.1038/s41438-020-0283-7",
+            "grade": "A"
+          }
+        ]
+      }
+    }
+  ]
+}

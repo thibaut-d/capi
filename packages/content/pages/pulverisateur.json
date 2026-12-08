@@ -1,0 +1,298 @@
+{
+  "id": "pulverisateur",
+  "domain": "25-materiel-et-equipement",
+  "title": {
+    "fr": "Pulvérisateur"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras à quoi sert un pulvérisateur, quoi regarder pour le choisir, et pourquoi un adulte tient les produits."
+  },
+  "brief": {
+    "fr": "Pulvérisateur à main, sans marque ni prix (page demandée par le plan : brumiser, traiter, engrais foliaire). Eau sur un semis en pluie fine, sans laver le terreau, fond du godet aussi (UMN, USU, UMD). Brumiser des feuilles : aucune source lue ne montre que ça aide un piment (voir « Humidité de l'air ») ; si on mouille, tôt pour sécher vite (UC IPM). Critères : pluie fine, buse et filtre démontables (Clemson), petit volume (NDSU : n'acheter que ce qu'il faut). Un pulvérisateur pour l'eau seule, jamais celui d'un produit : des traces dans les pièces peuvent abîmer des cultures (Montana State) ; règle par prudence. Produits : un adulte, étiquette, gants, loin des enfants et animaux, pas par vent de plus de 16 km/h (NDSU, 10 mph). Nettoyage : triple rinçage au quart du réservoir (Clemson). Aucune source lue ne compare gâchette et pression ; engrais sur les feuilles non traité. Sources : sources/guide/25-materiel-et-equipement/sources.md, section Pages du lot materiel (2026-12-08). Copies de lecture dans tmp/materiel/ et tmp/installer/. Aucune marque ni prix. Chiffres de fabricants : grade D, jamais seuls."
+  },
+  "body": [],
+  "related": [
+    "arroser-une-plantule",
+    "humidite-de-l-air",
+    "humidite-et-germination",
+    "le-germoir-ideal",
+    "pucerons",
+    "savon-noir-et-savons-insecticides",
+    "huile-de-neem",
+    "hygiene-du-materiel",
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "le-kit-de-depart"
+  ],
+  "tags": [
+    "pulvérisateur",
+    "brumisateur",
+    "arrosage",
+    "produits",
+    "sécurité"
+  ],
+  "screens": [
+    {
+      "id": "a-quoi-ca-sert",
+      "icon": "droplet",
+      "title": {
+        "fr": "Un pulvérisateur, pour quoi faire ?"
+      },
+      "text": {
+        "fr": "Un pulvérisateur envoie l'eau en fines gouttes. On s'en sert pour mouiller un semis, ou pour poser un produit sur les feuilles."
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Minnesota : arroser la surface des semis doucement avec un vaporisateur pour ne pas laver le terreau. Utah State : arroser au vaporisateur ou par le dessous. Université du Maryland : vaporiser de l'eau d'un flacon sur le terreau selon le besoin. Pour les produits sur les feuilles, voir l'écran « Les produits : un adulte ». Aucune source lue ne traite de l'engrais pulvérisé sur les feuilles d'un piment : la page n'en parle pas."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors II: Materials",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-materials.php",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Starting vegetable seeds indoors",
+            "url": "https://extension.umd.edu/resource/started-seed-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "semis",
+      "icon": "leaf",
+      "title": {
+        "fr": "Un semis en pluie fine"
+      },
+      "text": {
+        "fr": "Sur un semis, la pluie fine ne déplace pas le terreau. Mouille aussi le fond du godet : brumiser le dessus ne suffit pas."
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Minnesota : arroser la surface doucement avec un vaporisateur pour ne pas laver le terreau, mais ne pas laisser sécher le terreau dans le contenant ; il est facile de brumiser le dessus et de laisser le reste sec. Les autres façons d'arroser un semis (par le plateau) sont dans « Le germoir idéal » et « Arroser une plantule »."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-feuilles",
+      "icon": "eye",
+      "title": {
+        "fr": "Brumiser les feuilles ?"
+      },
+      "text": {
+        "fr": "On ne sait pas si brumiser aide un piment. Si tu mouilles des feuilles, fais-le tôt, pour qu'elles sèchent vite."
+      },
+      "details": {
+        "text": {
+          "fr": "« Humidité de l'air » le dit : aucune source lue ne montre qu'une brumisation aide un piment. UC IPM (pucerons) : doucher un plant d'un jet d'eau tôt dans la journée laisse les feuilles sécher vite au soleil et limite les maladies de champignons. Cette consigne vient d'un jet contre les pucerons : appliquée à une brume, c'est une prudence de la page. Un air humide et immobile favorise les moisissures : voir « Humidité et maladies »."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Aphids",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/aphids/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "choisir",
+      "icon": "search",
+      "title": {
+        "fr": "Que regarder pour choisir ?"
+      },
+      "text": {
+        "fr": "Prends un modèle simple, pas trop grand. Aucune source lue ne compare les modèles à gâchette et à pression."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Une buse qui donne une pluie fine"
+          },
+          {
+            "fr": "Une buse et un filtre faciles à démonter"
+          },
+          {
+            "fr": "Un petit réservoir : tu prépares peu à la fois"
+          },
+          {
+            "fr": "Un endroit pour écrire à quoi il sert"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Clemson (HGIC) : retirer et nettoyer à part les buses, les crépines et les filtres. NDSU : le pulvérisateur doit être en bon état de marche ; n'acheter que la quantité de produit nécessaire. Université du Minnesota : une pluie fine pour ne pas laver le terreau. Ces quatre critères sont le choix de la page, tirés de ces conseils. Le modèle à gâchette se presse à la main, le modèle à pression se pompe : aucune source lue ne dit lequel convient à quelques plants. Aucun prix ni marque."
+        },
+        "sources": [
+          {
+            "label": "Clemson HGIC, Sprayer clean-out",
+            "url": "https://hgic.clemson.edu/sprayer-clean-out/",
+            "grade": "B"
+          },
+          {
+            "label": "NDSU Extension, Pesticide safety: a guide for gardeners and homeowners",
+            "url": "https://www.ndsu.edu/agriculture/extension/publications/pesticide-safety-guide-gardeners-and-homeowners",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-pour-l-eau",
+      "icon": "label",
+      "title": {
+        "fr": "L'eau et les produits séparés"
+      },
+      "text": {
+        "fr": "Garde un pulvérisateur pour l'eau seule. Un autre, marqué, sert aux produits, et seul un adulte s'en occupe."
+      },
+      "details": {
+        "text": {
+          "fr": "Montana State (pulvérisateurs de champ) : de petites traces de produit restées dans les pièces peuvent abîmer des cultures pulvérisées ensuite. Un pulvérisateur d'eau qui n'a jamais contenu de produit évite ce risque : c'est la règle de la page, par prudence. Aucune source lue ne l'énonce ainsi pour un jardinier d'intérieur, et aucune ne dit combien de traces abîment un piment."
+        },
+        "sources": [
+          {
+            "label": "Montana State University Extension, Maintenance, cleaning and storage of ground sprayers (MontGuide)",
+            "url": "https://extension-store.montana.edu/montguides/maintenance-cleaning-and-storage-of-ground-sprayers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "produits",
+      "icon": "glove",
+      "title": {
+        "fr": "Les produits : un adulte"
+      },
+      "text": {
+        "fr": "Un adulte prépare et pulvérise tout produit. D'abord l'eau et les autres gestes, comme pour les pucerons."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Il lit l'étiquette et la suit, avec des gants."
+          },
+          {
+            "fr": "Il lave ses mains ensuite, et tient enfants et animaux loin."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Pas de pulvérisation par temps venteux."
+          },
+          {
+            "fr": "Il ne prépare pas plus de produit qu'il n'en faut."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NDSU : porter tout l'équipement de protection que l'étiquette liste (au minimum manches longues, pantalon, chaussettes et chaussures, des gants pour les produits plus toxiques), tenir enfants et animaux loin, ne pas pulvériser un jour de vent (plus de 10 miles à l'heure, environ 16 km/h, ou la limite de l'étiquette), se laver les mains à l'eau et au savon après, ranger hors de portée des enfants, ne pas acheter plus que nécessaire. Aucune dose ici : l'étiquette du produit la donne. Les produits un par un, avec leurs sources : « Savon noir et savons insecticides », « Huile de neem », « Pucerons »."
+        },
+        "sources": [
+          {
+            "label": "NDSU Extension, Pesticide safety: a guide for gardeners and homeowners",
+            "url": "https://www.ndsu.edu/agriculture/extension/publications/pesticide-safety-guide-gardeners-and-homeowners",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nettoyer",
+      "icon": "recycle",
+      "title": {
+        "fr": "Nettoyer après chaque usage"
+      },
+      "text": {
+        "fr": "Après un produit, un adulte rince le pulvérisateur trois fois. Il nettoie la buse et le filtre à part."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Remplir le réservoir d'eau, environ au quart."
+          },
+          {
+            "fr": "Fermer, puis tourner pour mouiller toutes les parois."
+          },
+          {
+            "fr": "Vider à l'endroit que l'étiquette du produit permet."
+          },
+          {
+            "fr": "Refaire deux fois, puis nettoyer buse et filtre à part."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Clemson (HGIC) : nettoyer après chaque usage, car des restes de produit abîment le pulvérisateur et des produits incompatibles peuvent former une boue ; triple rinçage avec de l'eau remplissant environ un cinquième à un quart du réservoir, vidée sur un site que l'étiquette approuve ; retirer et nettoyer à part buses, crépines et filtres ; nettoyer loin des enfants et des animaux ; manches longues, pantalon et gants. Cette fiche ne traite ni des pulvérisateurs réservés à un usage ni du rangement. NDSU : nettoyer tout le matériel après chaque usage selon l'étiquette."
+        },
+        "sources": [
+          {
+            "label": "Clemson HGIC, Sprayer clean-out",
+            "url": "https://hgic.clemson.edu/sprayer-clean-out/",
+            "grade": "B"
+          },
+          {
+            "label": "NDSU Extension, Pesticide safety: a guide for gardeners and homeowners",
+            "url": "https://www.ndsu.edu/agriculture/extension/publications/pesticide-safety-guide-gardeners-and-homeowners",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-oeil",
+      "icon": "shield",
+      "title": {
+        "fr": "Une éclaboussure dans l'œil"
+      },
+      "text": {
+        "fr": "Rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Voir « Que faire en cas de contact avec les yeux ? » pour la suite."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Consigne du guide pour tout contact avec l'œil : voir « Que faire en cas de contact avec les yeux ? », qui donne ses sources. Un jet ou une brume peut éclabousser le visage : par prudence, l'adulte pulvérise loin de ton visage et du sien. Cette prudence est celle de la page, sans source lue sur les pulvérisateurs à main."
+        },
+        "sources": [
+          {
+            "label": "NDSU Extension, Pesticide safety: a guide for gardeners and homeowners",
+            "url": "https://www.ndsu.edu/agriculture/extension/publications/pesticide-safety-guide-gardeners-and-homeowners",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
