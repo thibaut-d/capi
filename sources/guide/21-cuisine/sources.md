@@ -338,3 +338,19 @@ Copies de lecture dans `tmp/doux/` et `tmp/cu*/`. Aucune licence de réutilisati
 - Revue de l'université de Porto Rico sur l'ají dulce (`revistas.upr.edu`) : 403. Pour Trinidad Perfume, Ají dulce, Habanero Mellow et Aji Delight, aucune mesure indépendante n'a été lue : seul OSU EC-1227 (B) les range (sauf Habanero Mellow et Aji Delight) parmi les chinense peu piquants, sans chiffre ; leurs chiffres restent de grade D.
 - UMass, Solanaceous blossom end rot : 403. UF/IFAS SS497 : redirections sans fin par WebFetch (la page « Fruit noir au bout » la cite déjà).
 - Aucune recette de piment farci testée par une extension ou le NCHFP : la page n'en donne pas. Aucune source lue pour « un Corno cueilli vert est fade » : non repris.
+
+## Lot « cuisine3 » (2026-12-08) : condiments, concentré de superhots, accords culinaires, recettes par niveau de piquant
+
+Lectures par WebFetch le 2026-12-08, sauf mention. Les pages de sécurité (Poison Control, Penn State, CNESST, NCHFP, SDSU, CSU) et les articles Trovato 2022, Wu 2026, Nolden 2019 sont relus par les pages publiées déjà citées plus haut.
+
+- [NCHFP, Hot Pepper Relish](https://nchfp.uga.edu/how/pickle/relishes-salads/hot-pepper-relish/) — B · lue en entier : ingrédients, 30 minutes de cuisson, bain 10, 15 ou 20 minutes, part de poivrons doux et forts réglable jusqu'à 10 tasses · Pages : Condiments, Recettes par niveau de piquant.
+- [NCHFP, Golden Pepper Jelly](https://nchfp.uga.edu/how/make-jam-jelly/jellies/golden-pepper-jelly/) — B · lue en entier : poivrons jaunes, serranos, 5 tasses de sucre, pectine, bain 5, 10 ou 15 minutes (optionnel 10, 15, 20) ; ne pas réduire vinaigre ni sucre · Pages : Condiments, Recettes par niveau de piquant.
+- NCHFP, listes des rubriques Pickling et Jams & Jellies : les seules recettes de piment trouvées sont deux relishes (Hot Pepper, Pickled Pepper-Onion, Sweet Pepper) et deux gelées (Golden Pepper, Mayhaw-Pepper) ; seules Hot Pepper Relish et Golden Pepper Jelly ont été lues.
+- [Capsicums, Mise en garde piments extra forts](https://www.capsicums.fr/mise-en-garde-piments-extra-forts/) — D (vendeur) · extraits jamais consommés purs, très petites quantités diluées, hors de portée des enfants et animaux, prévenir un destinataire de cadeau, ventiler · Pages : Concentré de superhots.
+- Fiches 750g.com (ketchup à l'Espelette) et ChefSimon (confiture de piments) du dossier `condiments` : recettes de sites de cuisine, inspiration seule, non reprises.
+
+### Tentés sans succès (lot « cuisine3 »)
+
+- Chili Pepper Madness, « The Hottest Damn Hot Sauce I Ever Made » : 403 (WebFetch), non cité. NCHFP, page /how/can/pickled-and-fermented-foods/ : 404 (structure du site en réorganisation).
+- Aucune recette testée de concentré ou de sauce de superhots, ni de ketchup ou de confiture de piment sucrée-épicée par une source de rang B : les pages le disent.
+- Aucune étude lue ne relie un profil de piment à un plat, ni ne teste gras, sucre ou chocolat contre le piquant (recherche web et fiche brouillon « Piment et chocolat », sans source) : pas de tableau d'accords.

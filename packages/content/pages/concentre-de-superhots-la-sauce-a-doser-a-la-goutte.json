@@ -1,0 +1,289 @@
+{
+  "id": "concentre-de-superhots-la-sauce-a-doser-a-la-goutte",
+  "domain": "21-cuisine",
+  "title": {
+    "fr": "Concentré de superhots"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras pourquoi un concentré de superhots est un produit dangereux, et pourquoi cette page ne donne pas de recette."
+  },
+  "brief": {
+    "fr": "Page du plan § 2.21 (niveau 2 ; ◈ ✎). Règle du guide : recette seulement testée par une source B de sécurité alimentaire ; aucune recette de concentré de superhots testée trouvée : la page n’en donne pas et explique. Produit dangereux : adulte seul, gants, lunettes, jamais pour un enfant, jamais en défi (selon « Manipuler un superhot » et « Manger un piment frais »). Sources : Capsicums (vendeur, D, WebFetch 2026-12-08 : extraits jamais consommés purs, très petites quantités diluées, hors de portée des enfants et des animaux, prévenir un destinataire de cadeau) ; Poison Control, Penn State, CNESST, NCHFP, SDSU relus via les pages liées. Tentée sans succès : Chili Pepper Madness (403), non citée. Pas de photo : picto."
+  },
+  "body": [],
+  "related": [
+    "manipuler-un-superhot",
+    "qu-est-ce-qu-un-superhot",
+    "manger-un-piment-frais",
+    "le-defi-du-piment-pourquoi-on-dit-non",
+    "piments-forts-et-enfants",
+    "manipuler-un-piment-tres-fort",
+    "utiliser-des-gants",
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "que-faire-apres-avoir-mange-trop-fort",
+    "sauce-pimentee-simple",
+    "pate-et-puree-de-piment",
+    "superhot",
+    "capsaicine",
+    "echelle-de-scoville"
+  ],
+  "tags": [
+    "cuisine",
+    "superhot",
+    "concentre",
+    "securite",
+    "adulte"
+  ],
+  "screens": [
+    {
+      "id": "pas-de-recette",
+      "icon": "search",
+      "title": {
+        "fr": "Pas de recette ici"
+      },
+      "text": {
+        "fr": "Un concentré de superhots se dose à la goutte, tant il est fort. Cette page ne donne pas de recette : on n’en a trouvé aucune de testée."
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune recette de concentré ou de sauce de superhots testée par une source de rang B (extension universitaire, NCHFP) n’a été trouvée. La seule recette lue de ce type, celle de Chili Pepper Madness, n’a pas pu être ouverte (403) : elle n’est pas citée. Règle du guide : recette de conserve seulement si elle est testée (NCHFP, SDSU). Un produit vendu ou une recette de blog n’est pas une source de sécurité."
+        },
+        "sources": [
+          {
+            "label": "South Dakota State University Extension, How to make a safe hot sauce",
+            "url": "https://extension.sdstate.edu/how-make-safe-hot-sauce",
+            "grade": "B"
+          },
+          {
+            "label": "NCHFP, Ensuring safe canned foods",
+            "url": "https://nchfp.uga.edu/how/can/general-information/ensuring-safe-canned-foods/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dangereux",
+      "icon": "fire",
+      "title": {
+        "fr": "Un produit dangereux"
+      },
+      "text": {
+        "fr": "Un concentré contient énormément de capsaïcine, la molécule du piquant. Pur, il peut brûler la bouche, la peau et les yeux."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Jamais pur."
+          },
+          {
+            "fr": "Jamais à la cuillère."
+          },
+          {
+            "fr": "Aucune dose n’est donnée ici."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Un vendeur de produits extra forts (Capsicums, grade D) écrit que les extraits « ne doivent jamais être consommés purs », que seules de très petites quantités diluées s’emploient, et que les graines peuvent garder des traces de capsaïcine. Poison Control décrit le piquant comme potentiellement très irritant pour la peau, les yeux, l’estomac, l’intestin et, inhalé, la respiration. La page ne donne aucune dose : aucune source lue n’en fixe. Un superhot : voir « Qu’est-ce qu’un superhot ? »."
+        },
+        "sources": [
+          {
+            "label": "Capsicums (épicerie fine, vendeur), Mise en garde piments extra forts",
+            "url": "https://www.capsicums.fr/mise-en-garde-piments-extra-forts/",
+            "grade": "D"
+          },
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "adulte-seul",
+      "icon": "person",
+      "title": {
+        "fr": "Un adulte, et personne d’autre"
+      },
+      "text": {
+        "fr": "Seul un adulte prépare ou manie un concentré de superhots. Jamais un enfant, jamais pour un défi."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte seul, qui sait ce qu’il fait."
+          },
+          {
+            "fr": "Un flacon rangé hors de portée des enfants et des animaux."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Le donner à goûter à un enfant."
+          },
+          {
+            "fr": "S’en servir pour un défi."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Règle de « Manipuler un superhot » (un enfant ne coupe, ne gratte ni ne cuit un superhot), de « Manger un piment frais » (jamais de piment très fort par défi, un enfant n’en goûte jamais) et de « Le défi du piment : pourquoi on dit non ». Aucune source lue ne donne de consigne propre aux enfants : c’est une prudence de la page. Capsicums (D) : tenir ces produits hors de portée des jeunes enfants et des animaux, et prévenir toute personne qui en reçoit en cadeau."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Hot peppers: preserving the heat",
+            "url": "https://extension.psu.edu/hot-peppers-preserving-the-heat",
+            "grade": "B"
+          },
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          },
+          {
+            "label": "Capsicums (épicerie fine, vendeur), Mise en garde piments extra forts",
+            "url": "https://www.capsicums.fr/mise-en-garde-piments-extra-forts/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "protection",
+      "icon": "glove",
+      "title": {
+        "fr": "Gants, lunettes, air frais"
+      },
+      "text": {
+        "fr": "L’adulte met des gants et des lunettes. Il ouvre grand les fenêtres, et par prudence les enfants sortent de la cuisine."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Des gants et des lunettes."
+          },
+          {
+            "fr": "Des fenêtres grandes ouvertes."
+          },
+          {
+            "fr": "Un lavage des mains au savon, ensuite."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Toucher ton visage ou tes yeux."
+          },
+          {
+            "fr": "T’approcher de la casserole ou des bocaux chauds."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State, Poison Control et CNESST : gants, lavage des mains au savon, ne pas toucher le visage, protection des yeux pour la capsaïcine (irritant grave des yeux). Cuisson : fenêtres ouvertes, car la capsaïcine inhalée peut déclencher une crise d’asthme ou une gêne respiratoire chez les personnes sensibles (Poison Control) ; Capsicums (D) : hotte ou fenêtres ouvertes, voire cuisiner dehors pour les produits les plus intenses. Ces sources ne distinguent pas toujours un superhot d’un autre piment fort : lunettes « par prudence » et enfants hors de la cuisine sont des prudences de la page, comme dans « Manipuler un superhot »."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Hot peppers: preserving the heat",
+            "url": "https://extension.psu.edu/hot-peppers-preserving-the-heat",
+            "grade": "B"
+          },
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          },
+          {
+            "label": "CNESST (Québec), fiche complète Capsaïcine",
+            "url": "https://reptox.cnesst.gouv.qc.ca/Pages/fiche-complete.aspx?no_produit=149591",
+            "grade": "B"
+          },
+          {
+            "label": "Capsicums (épicerie fine, vendeur), Mise en garde piments extra forts",
+            "url": "https://www.capsicums.fr/mise-en-garde-piments-extra-forts/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "botulisme",
+      "icon": "flask",
+      "title": {
+        "fr": "Une sauce à garder en sécurité"
+      },
+      "text": {
+        "fr": "Piment et ail sont peu acides. Sans recette testée, un concentré en bocal peut donner le botulisme : ne le garde pas."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Une sauce testée : « Sauce pimentée simple »."
+          },
+          {
+            "fr": "Une pâte, une purée : « Pâte et purée de piment »."
+          },
+          {
+            "fr": "Un doute sur un pot : ne goûte pas."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NCHFP : les spores de Clostridium botulinum donnent une toxine mortelle dans un aliment humide, peu acide, sans air ; les aliments de pH 4,6 ou moins bloquent la bactérie. SDSU : une sauce pimentée doit être acide (pH sous 4,6) et suivre une recette testée. Concentrer ou faire cuire longtemps ne remplace pas l’acide (lecture de la page : aucune source lue ne dit que la concentration rend une sauce sûre). Aucune durée de frigo testée pour une sauce non traitée : aucune n’est donnée. Pour une sauce testée : « Sauce pimentée simple » ; pour une pâte : « Pâte et purée de piment »."
+        },
+        "sources": [
+          {
+            "label": "NCHFP, Ensuring safe canned foods",
+            "url": "https://nchfp.uga.edu/how/can/general-information/ensuring-safe-canned-foods/",
+            "grade": "B"
+          },
+          {
+            "label": "South Dakota State University Extension, How to make a safe hot sauce",
+            "url": "https://extension.sdstate.edu/how-make-safe-hot-sauce",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "si-ca-brule",
+      "icon": "eye",
+      "title": {
+        "fr": "Si ça brûle"
+      },
+      "text": {
+        "fr": "Œil : rince tout de suite à l’eau, et appelle un adulte en même temps. Ne frotte pas ton œil."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Peau ou bouche : dis-le vite à un adulte. Gêne pour respirer ou douleur dans la poitrine : appelle les secours."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : rincer l’œil à l’eau tiède abondante, 15 minutes ; en cas de gêne pour respirer ou de douleur dans la poitrine, appeler les secours. Aucune source lue ne donne de geste propre au concentré : la page renvoie à « Que faire en cas de contact avec les yeux ? » et « Que faire après avoir mangé trop fort ? ». Ne pas frotter l’œil est une prudence reprise de ces pages. Aucun numéro de téléphone : ils dépendent du pays."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
