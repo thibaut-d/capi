@@ -11,7 +11,7 @@
     "fr": "Tu sauras quels gestes réchauffent un coin pour ton piment, lesquels sont mesurés et lesquels ne le sont pas."
   },
   "brief": {
-    "fr": "Créer un microclimat (plan 2.7). Message : on choisit d'abord le coin, puis quelques gestes ; aucun n'est mesuré sur un piment en pot. Sources lues le 2026-12-08 dans tmp/mc/ : RHS (microclimats, piment, cloches, sol), Utah State (bâtiments, tubes d'eau), Nebraska (essai Virginia Tech sur tomate : bidons, papier ciré, tube d'eau), Connecticut (paillis colorés, piment), Maryland et New Hampshire (voile), MSU (tunnel bas). Tous B. Lecture du 2026-12-08 : l'essai de Nebraska ne teste pas des bouteilles pleines d'eau au pied du plant, mais des bidons de lait servant de capuchons ; la page dit « pas prouvé » pour les bouteilles. Désaccord montré : les chiffres du paillis diffèrent d'une source à l'autre. Renvois : proteger-du-froid, proteger-du-vent, chassis-froid. Pas d'image : pictos ; entrée TODO-IMAGES. Mur et pot contre un mur : aucune mesure sur un piment."
+    "fr": "Créer un microclimat (plan 2.7). Message : on choisit d'abord le coin, puis quelques gestes ; aucun n'est mesuré sur un piment en pot. Sources lues le 2026-12-08 dans tmp/mc/ : RHS (microclimats, piment, cloches, sol), Utah State (bâtiments, tubes d'eau), Nebraska (essai Virginia Tech sur tomate : bidons, papier ciré, tube d'eau), Connecticut (paillis colorés, piment), Maryland et New Hampshire (voile), MSU (tunnel bas). Tous B. Lecture du 2026-12-08 : l'essai de Nebraska ne teste pas des bouteilles pleines d'eau au pied du plant, mais des bidons de lait servant de capuchons ; la page dit « pas prouvé » pour les bouteilles. Paillis : les chiffres de Connecticut (5 cm) et de « Température du sol » (10 cm) sont le même essai à deux profondeurs. Renvois : proteger-du-froid, proteger-du-vent, chassis-froid. Pas d'image : pictos ; entrée TODO-IMAGES. Mur et pot contre un mur : aucune mesure sur un piment."
   },
   "body": [],
   "related": [
@@ -45,7 +45,7 @@
         "fr": "Mesuré, ou pas ?"
       },
       "text": {
-        "fr": "Choisis d'abord le bon coin : il compte plus que tout objet. Pour un piment en pot, aucun geste n'a de gain mesuré."
+        "fr": "Choisis d'abord le bon coin, avant tout objet. Pour un piment en pot, aucun geste n'a de gain mesuré."
       },
       "block": {
         "kind": "infoRow",
@@ -54,7 +54,7 @@
             "fr": "Mesuré sur d'autres cultures : voile, tunnel, plastique sur le sol, tube d'eau."
           },
           {
-            "fr": "Jamais mesuré sur un piment : mur, pot contre un mur."
+            "fr": "Pas de mesure sur un piment : mur, pot contre un mur."
           },
           {
             "fr": "Pas prouvé : bouteilles d'eau."
@@ -144,7 +144,7 @@
         "fr": "Un pot près d'un mur"
       },
       "text": {
-        "fr": "Pose le pot près d'un mur au soleil. Le mur peut donner quelques degrés, mais personne n'a mesuré un pot de piment."
+        "fr": "Pose le pot près d'un mur au soleil. Le mur peut donner quelques degrés, mais on ne connaît aucune mesure sur un pot de piment."
       },
       "block": {
         "kind": "callout",
@@ -177,7 +177,7 @@
         "fr": "Plastique ou paillis"
       },
       "text": {
-        "fr": "Au champ, un plastique sur le sol le réchauffe de quelques degrés. Un paillis de paille posé trop tôt retarde ce réchauffement."
+        "fr": "Au champ, un plastique sur le sol le réchauffe de quelques degrés. Un paillis, de la paille sur la terre, posé trop tôt retarde ce réchauffement."
       },
       "block": {
         "kind": "callout",
@@ -187,7 +187,7 @@
       },
       "details": {
         "text": {
-          "fr": "Connecticut : sous un plastique noir, le sol de jour est environ 5 °F (près de 3 °C) plus chaud à 5 cm, sous un plastique transparent 8 à 14 °F de plus (environ 4 à 8 °C) ; un air coincé entre le plastique et la terre réduit l'effet. « Température du sol » cite d'autres essais (environ 2 °C pour le noir, 3 à 5 °C pour le transparent) : les chiffres varient d'un essai à l'autre. Connecticut (piment) : pailler une fois le sol à 70 °F (environ 21 °C). RHS : couvrir le sol de cloches ou de voile le réchauffe le jour et ralentit la perte de chaleur la nuit. Ces essais sont faits en pleine terre : pour la terre d'un pot, on ne connaît pas l'effet."
+          "fr": "Connecticut : sous un plastique noir, le sol de jour est environ 5 °F (près de 3 °C) plus chaud à 5 cm, sous un plastique transparent 8 à 14 °F de plus (environ 4 à 8 °C) ; un air coincé entre le plastique et la terre réduit l'effet. À 10 cm de profondeur, le même essai donne environ 2 °C pour le noir et 3 à 5 °C pour le transparent, chiffres de « Température du sol » : l'écart vient de la profondeur, pas d'un autre essai. Connecticut (piment) : pailler une fois le sol à 70 °F (environ 21 °C). Une paille posée trop tôt retarde le réchauffement du sol : voir « Température du sol » et « Pourquoi pailler ? » (non relu ici : source eOrganic citée par ces pages). RHS : couvrir le sol de cloches ou de voile le réchauffe le jour et ralentit la perte de chaleur la nuit. Ces essais sont faits en pleine terre : pour la terre d'un pot, on ne connaît pas l'effet."
         },
         "sources": [
           {
@@ -215,11 +215,17 @@
         "fr": "Un voile, le soir"
       },
       "text": {
-        "fr": "Un voile posé le soir sur des arceaux garde un peu de chaleur. Il gagne environ 1 à 4 °C contre le gel, pas plus."
+        "fr": "Un voile, un tissu léger, posé le soir sur des arceaux, des barres courbées, garde un peu de chaleur. Sur des légumes, il a gagné 1 à 6 °C contre le gel."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Pour un gel annoncé, rentre le pot : lis « Premières gelées »."
+        }
       },
       "details": {
         "text": {
-          "fr": "Maryland : 2 °F (environ 1 °C) pour un voile léger, 4 à 6 °F pour un moyen, jusqu'à 8 °F (environ 4 °C) pour un lourd, contre le gel. New Hampshire : voile à retirer le jour. Ces gains viennent de légumes de jardin, jamais d'un piment en pot. Le détail des gestes est dans « Protéger du froid » et « Tunnel bas et voile »."
+          "fr": "Maryland : 2 °F (environ 1 °C) pour un voile léger, 4 à 6 °F pour un moyen, jusqu'à 8 °F (environ 4 °C) pour un lourd, contre le gel. New Hampshire : une couverture flottante épaisse protège de 6 à 10 °F (environ 3 à 6 °C). Utah State : 2 à 10 °F selon les couvertures. Ces gains viennent de légumes de jardin, jamais d'un piment en pot. New Hampshire : bâches, plastiques et couvertures de gel ne couvrent les plants que la nuit et se retirent le jour ; un voile de culture se retire quand les fleurs femelles s'ouvrent, pour la pollinisation. NMSU (reprise par « Protéger du froid ») : jamais de voile flottant posé directement sur un piment, la tige peut casser par vent. Le détail des gestes est dans « Protéger du froid » et « Tunnel bas et voile »."
         },
         "sources": [
           {
@@ -230,6 +236,11 @@
           {
             "label": "University of New Hampshire Extension, Using row covers in the garden (2020)",
             "url": "https://extension.unh.edu/blog/2020/10/using-row-covers-garden",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Extending the garden season",
+            "url": "https://extension.usu.edu/yardandgarden/research/extending-the-garden-season.pdf",
             "grade": "B"
           }
         ]
@@ -298,7 +309,7 @@
       },
       "details": {
         "text": {
-          "fr": "RHS : les bons écrans ralentissent le vent plutôt qu'ils ne le bloquent, et l'abri améliore les conditions jusqu'à 30 fois la hauteur de l'écran, davantage près de lui ; un écran plein fait des tourbillons. Rien n'est mesuré pour un piment en pot : voir « Protéger du vent ». Fixe un écran solidement, avec un adulte et l'accord du propriétaire ou du gérant de l'immeuble."
+          "fr": "RHS : les bons écrans ralentissent le vent plutôt qu'ils ne le bloquent ; un écran plein fait des tourbillons. Étendue de l'abri : RHS (page microclimats) dit jusqu'à 30 fois la hauteur, davantage près de l'écran ; les autres pages du guide donnent environ 10 fois (RHS, brise-vent) et un effet maximal entre 5 et 8 fois, plus faible jusqu'à 15 fois (Nebraska) : les sources ne s'accordent pas, et aucune ne vaut à l'échelle d'un balcon. Le visible reste à « plusieurs fois sa hauteur », comme « Protéger du vent ». Rien n'est mesuré pour un piment en pot : voir « Protéger du vent ». Fixe un écran solidement, avec un adulte et l'accord du propriétaire ou du gérant de l'immeuble."
         },
         "sources": [
           {
@@ -316,11 +327,11 @@
         "fr": "Pour aller plus loin"
       },
       "text": {
-        "fr": "Un châssis froid ou un tunnel bas chauffent plus que ces petits gestes, le jour. La nuit, on ne sait pas ce qu'ils gagnent."
+        "fr": "Le jour, un châssis froid chauffe souvent de 3 à 6 °C, un tunnel bas sous plastique de 11 à 17 °C. La nuit, on ne sait pas ce qu'ils gagnent."
       },
       "details": {
         "text": {
-          "fr": "Voir « Châssis froid » (souvent 3 à 6 °C de plus que dehors le jour, aucune mesure de nuit pour un piment) et « Tunnel bas et voile » (plastique : 11 à 17 °C de plus au soleil, à ouvrir). Un abri fermé garde aussi l'air humide : « Humidité et maladies ». Nebraska : sous les abris à tube d'eau, des plants sont devenus grêles faute d'air et de lumière."
+          "fr": "Ces chiffres viennent de légumes, comme dans les pages citées. Voir « Châssis froid » (souvent 3 à 6 °C de plus que dehors le jour, aucune mesure de nuit pour un piment) et « Tunnel bas et voile » (plastique : 11 à 17 °C de plus au soleil, à ouvrir). Un abri fermé garde aussi l'air humide : « Humidité et maladies ». Nebraska : sous les abris à tube d'eau, des plants sont devenus grêles faute d'air et de lumière."
         },
         "sources": [
           {

@@ -11,7 +11,7 @@
     "fr": "Tu sauras ce que veut dire la date moyenne des dernières gelées et comment t'en servir pour sortir ton piment."
   },
   "brief": {
-    "fr": "Dernières gelées (plan 2.7). Message : la date moyenne est une probabilité, pas une garantie ; on la cherche pour son coin, on sort après elle et quand les nuits et le sol sont doux. Sources lues le 2026-12-08 dans tmp/mc/ : NC State (tables NCEI, niveaux 10, 50 et 90 %), Maryland (page des dates de gel, tableau 10 à 90 %), Vermont (chance de gel 50, 20, 10 %, nuits au-dessus de 50 °F), RHS (12 °C la nuit), NMSU, Wisconsin, New England, Maryland piment. Tous B. Aucune source lue ne donne un nombre de semaines après la dernière gelée : la page le dit. Les services étiquettent les pourcentages à l'envers les uns des autres : la page ne s'appuie que sur « chance de gel ». Pas de nom de mois, pas de pays. Les outils nommés dans les détails sont des exemples américains lus. Pas d'image : pictos ; entrée TODO-IMAGES. Limites : aucune mesure sur un piment en pot ; la règle de gel (un seul Capsicum documenté, flexuosum) reste dans Premières gelées."
+    "fr": "Dernières gelées (plan 2.7). Message : la date moyenne est une probabilité, pas une garantie ; on la cherche pour son coin, on sort après elle et quand les nuits et le sol sont doux. Sources lues le 2026-12-08 dans tmp/mc/ : NC State (tables NCEI, niveaux 10, 50 et 90 %), Maryland (page des dates de gel, tableau 10 à 90 %), Vermont (chance de gel 50, 20, 10 %, nuits au-dessus de 50 °F), RHS (12 °C la nuit), NMSU, Wisconsin, New England, Maryland piment. Tous B. Aucune source lue ne donne un nombre de semaines après la dernière gelée : la page le dit. NC State donne ses dates de deux façons (chance d'un gel à cette date ou après, ou chance que la dernière gelée soit passée) : la page ne s'appuie que sur « chance de gel », comme Maryland et Vermont. Pas de nom de mois, pas de pays. Les outils nommés dans les détails sont des exemples américains lus. Pas d'image : pictos ; entrée TODO-IMAGES. Limites : aucune mesure sur un piment en pot ; la règle de gel (un seul Capsicum documenté, flexuosum) reste dans Premières gelées."
   },
   "body": [],
   "related": [
@@ -42,11 +42,11 @@
         "fr": "La date moyenne, c'est quoi ?"
       },
       "text": {
-        "fr": "C'est une moyenne tirée de nombreuses années de relevés. Une année sur deux, il gèle encore après cette date."
+        "fr": "C'est une moyenne calculée sur de nombreuses années de météo. Une année sur deux, il gèle encore après cette date."
       },
       "details": {
         "text": {
-          "fr": "NC State (tables de gel et de gelée tirées des relevés des stations, 1981-2010) : à un niveau de 50 %, un gel peut encore arriver à cette date ou après dans une année sur deux ; à 10 %, dans une année sur dix. Les chiffres sont « les meilleures estimations » d'après les années passées, pas une prévision. Maryland : la date moyenne de dernière gelée est une compilation d'années de relevés, une prédiction fondée sur la tendance, pas une garantie. Vermont : « la date moyenne indique quand les chances de gel ont assez baissé ». Les deux dernières pages sont américaines : aucune page lue ne parle d'un autre pays, mais le principe d'une probabilité par date vaut pour toute station de relevés. Aucune date ni aucun mois ne sont donnés ici : ils changent d'un endroit à l'autre."
+          "fr": "NC State (tables de gel et de gelée tirées des relevés des stations, 1981-2010) : à un niveau de 50 %, un gel peut encore arriver à cette date ou après dans une année sur deux ; à 10 %, dans une année sur dix. Les chiffres sont « les meilleures estimations » d'après les années passées, pas une prévision. Maryland : la date moyenne de dernière gelée est une compilation d'années de relevés, une prédiction fondée sur la tendance, pas une garantie. Vermont : « la date moyenne indique quand les chances de gel ont assez baissé ». Les deux dernières pages sont américaines : aucune page lue ne parle d'un autre pays, mais le principe d'une probabilité par date vaut pour toute station de relevés. Maryland et Vermont parlent de « date moyenne » ; NC State appelle le niveau de 50 % la médiane. Le guide les assimile (une année sur deux), ce qu'aucune des trois pages ne dit mot pour mot : la moyenne et la médiane ne sont pas toujours égales. Aucune date ni aucun mois ne sont donnés ici : ils changent d'un endroit à l'autre."
         },
         "sources": [
           {
@@ -78,7 +78,7 @@
       },
       "details": {
         "text": {
-          "fr": "Vermont : un gel tardif est toujours possible ; deux exemples montrent la chance de gel qui passe de 50 % à 10 % en 15 à 17 jours. Maryland, exemple pour une ville : la date à 10 % de chance de gel tombe 21 jours après celle à 90 %, et la page la juge « plus sûre » pour les plantes qui craignent le gel. NC State : un niveau de 10 % (gel peu probable) convient à qui évite le risque, un niveau de 50 % à qui accepte un risque moyen. Attention : les services ne nomment pas tous les pourcentages dans le même sens. NC State appelle 90 % la date de dernière gelée la plus tardive de son exemple, Maryland appelle 90 % la date la plus précoce. Lis donc la phrase du tableau, qui dit « chance de gel », pas l'étiquette seule. Aucune source lue ne mesure ce risque pour un piment en pot."
+          "fr": "Vermont : un gel tardif est toujours possible ; deux exemples montrent la chance de gel qui passe de 50 % à 10 % en 15 à 17 jours. Maryland, exemple pour une ville : la date à 10 % de chance de gel tombe 21 jours après celle à 90 %, et la page la juge « plus sûre » pour les plantes qui craignent le gel. NC State : un niveau de 10 % (gel peu probable) convient à qui évite le risque, un niveau de 50 % à qui accepte un risque moyen. Attention au sens des pourcentages. NC State donne les mêmes dates de deux façons : 90 % de chance d'un gel à cette date ou après (la date la plus précoce de l'exemple), ou 90 % de chance que la dernière gelée soit déjà passée (la plus tardive). Maryland et Vermont écrivent « chance de gel ». Lis donc la phrase du tableau, pas l'étiquette seule. Aucune source lue ne mesure ce risque pour un piment en pot."
         },
         "sources": [
           {
@@ -112,19 +112,19 @@
         "kind": "stepFlow",
         "items": [
           {
-            "fr": "Trouve la station de relevés la plus proche de chez toi."
+            "fr": "Trouve la station météo la plus proche de chez toi."
           },
           {
             "fr": "Lis la date à une chance sur deux et celle à une chance sur dix."
           },
           {
-            "fr": "Écris-les, puis compte les semaines à partir d'elles."
+            "fr": "Écris-les : elles te servent de repères pour semer et pour sortir ton plant."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Maryland : la probabilité de gel varie dans une même ville, parfois dans un même quartier, selon le vent, l'altitude, la proximité d'une étendue d'eau, d'un bâtiment ou d'un revêtement qui garde la chaleur. Les pages lues citent des outils américains (un outil de dates de gel par comté d'une université, un site par code postal) : ce sont des exemples, d'autres pays ont leurs services, que ces pages ne décrivent pas. Vermont : on lit la chance de gel par date sur le tableau de la station. Aucune source lue ne dit comment chiffrer l'écart d'un balcon : voir « Microclimats »."
+          "fr": "Maryland : la probabilité de gel varie dans une même ville, parfois dans un même quartier, selon le vent, l'altitude, la proximité d'une étendue d'eau, d'un bâtiment ou d'un revêtement qui garde la chaleur. Les pages lues citent des outils américains (un outil de dates de gel par comté d'une université, un site par code postal) : ce sont des exemples, d'autres pays ont leurs services, que ces pages ne décrivent pas. Vermont : on lit la chance de gel par date sur le tableau de la station. Aucune source lue ne dit comment chiffrer l'écart d'un balcon : voir « Microclimats ». Semaines avant la date : semis 8 à 10 semaines avant la date sans gel (Maryland, piment), 6 à 8 semaines avant le repiquage (Wisconsin), endurcissement deux semaines avant la date moyenne (Vermont). Les tables donnent plusieurs seuils : NC State 36 °F (2 °C, gelée blanche), 32 °F (0 °C) et 28 °F (−2 °C) ; Vermont lit 36 °F, Maryland 32 °F. Par prudence du guide, non lue, le seuil de 2 °C est le plus sûr pour un piment."
         },
         "sources": [
           {
@@ -162,7 +162,7 @@
       },
       "details": {
         "text": {
-          "fr": "Les sources posent deux conditions, jamais une seule. Vermont : les piments se plantent quand les nuits dépassent 50 °F (10 °C). Maryland : on évite de mettre les plantes qui craignent le gel trop tôt dehors. NMSU : un chile craint beaucoup le gel, on attend après la dernière gelée. Wisconsin : transplanter « après tout danger de gel », le piment étant retenu plus tard que la tomate, de 12 jours dans le calendrier donné. RHS : dehors quand la nuit reste à 12 °C au moins, après 2 à 3 semaines d'endurcissement. Aucune source lue ne dit « tant de semaines après la dernière gelée » : le nombre de jours vient des nuits et du sol, pas d'un décompte. Le guide garde 10 °C pour sortir et 12 °C pour être tranquille (« Température minimale »)."
+          "fr": "Les sources posent deux conditions, jamais une seule. Vermont : les piments se plantent quand les nuits dépassent 50 °F (10 °C). Maryland : on évite de mettre les plantes qui craignent le gel trop tôt dehors. NMSU : un chile craint beaucoup le gel, on attend après la dernière gelée. Wisconsin : transplanter « après tout danger de gel », le piment étant retenu plus tard que la tomate, de 12 jours dans le calendrier donné. RHS : « dans les endroits doux », dehors quand la nuit reste de façon fiable à 12 °C au moins ; endurcir 2 à 3 semaines. Aucune source lue ne dit « tant de semaines après la dernière gelée » : le nombre de jours vient des nuits et du sol, pas d'un décompte. Le guide garde 10 °C pour sortir et 12 °C pour être tranquille (« Température minimale »)."
         },
         "sources": [
           {
@@ -200,7 +200,13 @@
         "fr": "Le sol se réchauffe plus tard"
       },
       "text": {
-        "fr": "Après la dernière gelée, le sol reste froid plus longtemps que l'air. Un piment planté dans un sol froid « reste assis »."
+        "fr": "Après la dernière gelée, le sol se réchauffe plus lentement que l'air. Un piment planté dans un sol froid « reste assis » : il ne pousse pas."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Pour la terre d'un pot, on ne connaît pas de seuil : regarde les nuits."
+        }
       },
       "details": {
         "text": {
@@ -242,7 +248,7 @@
       },
       "details": {
         "text": {
-          "fr": "NC State : le gel abîme ou tue le feuillage des plantes de saison chaude comme le piment ; le gel se situe de 31 à 33 °F (environ −0,5 à +0,5 °C). Une seule espèce sauvage, Capsicum flexuosum, a une tolérance au gel documentée (page dédiée) : cela ne vaut pas pour les piments cultivés. Les gestes de protection et leurs gains sont dans « Premières gelées » et « Protéger du froid » : ils donnent peu de degrés, jamais une promesse."
+          "fr": "NC State : le gel abîme ou tue le feuillage des plantes de saison chaude comme le piment ; le gel se situe de 31 à 33 °F (environ −0,5 à +0,5 °C). Une seule espèce sauvage, Capsicum flexuosum, a une tolérance au gel documentée (page dédiée) : cela ne vaut pas pour un piment ordinaire. Rocoto et chiltepin : une nuit de gel au mieux, selon des cultivateurs (grade B), jamais deux ou trois. Les gestes de protection et leurs gains sont dans « Premières gelées » et « Protéger du froid » : ils donnent peu de degrés, jamais une promesse."
         },
         "sources": [
           {
