@@ -1,0 +1,256 @@
+{
+  "id": "enzymes",
+  "domain": "10-nutrition",
+  "title": {
+    "fr": "Enzymes"
+  },
+  "level": 3,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que font les enzymes vendues pour le substrat, et ce qu’on ignore sur le piment."
+  },
+  "brief": {
+    "fr": "Page du chapitre Nourrir, section Biostimulants et préparations. Produits « enzymes » vendus pour le substrat (détruire les vieilles racines mortes). Un seul essai lu : Han 2010 (A, résumé), cellulase sur paille de riz et de blé dans le sol, pots de riz, jugée peu économique ; rien sur racines de piment ni sur substrat de pot. Affirmations de vendeur (D, jamais seules) distinguées. Arizona 2012 (B) pour la méthode de jugement. Aucune dose, aucune marque, aucune promesse. Sécurité par prudence, sans source sur les poussières. Recherches PubMed, Consensus et web du 2026-12-08 : aucun essai indépendant sur racines mortes de piment ou de coco. Pas de photo libre : pictos."
+  },
+  "body": [],
+  "related": [
+    "racines-brunes",
+    "terreau-qui-reste-mouille",
+    "les-racines-ont-besoin-d-oxygene",
+    "racines-asphyxiees",
+    "qui-vit-dans-le-sol",
+    "engrais-mineral-ou-organique",
+    "produits-de-culture-et-securite",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
+  ],
+  "tags": [
+    "enzymes",
+    "substrat",
+    "racines",
+    "biostimulant",
+    "sécurité"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-c-est",
+      "icon": "science",
+      "title": {
+        "fr": "Des outils qui coupent"
+      },
+      "text": {
+        "fr": "Une enzyme est une petite machine faite par un être vivant. Elle coupe une grosse molécule en morceaux, comme la cellulose, la matière des parois des plantes."
+      },
+      "details": {
+        "text": {
+          "fr": "Une cellulase est une enzyme qui coupe la cellulose, la molécule des parois des plantes. Jayasekara et Ratnayake (2019, chapitre de revue, résumé lu) : les cellulases sont fabriquées par une grande variété de microbes (champignons, bactéries) et jouent un rôle écologique essentiel dans le recyclage de la cellulose. Han et coll. (2010) mesurent aussi l’activité de cellulase du sol. Les produits vendus pour le substrat ajoutent des enzymes fabriquées à part, en mélanges (la page d’un fabricant lue cite cellulases et hémicellulases). La liste exacte des enzymes d’un produit n’est donnée dans aucune source lue."
+        },
+        "sources": [
+          {
+            "label": "Han et coll. 2010, The application of exogenous cellulase to improve soil fertility and plant growth due to acceleration of straw decomposition, Bioresource Technology 101(10):3724 (résumé lu)",
+            "url": "https://doi.org/10.1016/j.biortech.2009.12.104",
+            "grade": "A"
+          },
+          {
+            "label": "Jayasekara et Ratnayake 2019, Microbial Cellulases: An Overview and Applications (chapitre de revue, résumé lu)",
+            "url": "https://doi.org/10.5772/intechopen.84531",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-que-promettent-les-vendeurs",
+      "icon": "label",
+      "title": {
+        "fr": "Ce que promettent les vendeurs"
+      },
+      "text": {
+        "fr": "Ces produits disent détruire les vieilles racines mortes du pot pour éviter la pourriture. Ils disent aussi libérer des aliments et aider de nouvelles racines."
+      },
+      "details": {
+        "text": {
+          "fr": "Une page de fabricant (grade D) dit que ses mélanges d’enzymes « accélèrent la décomposition des racines mortes et ouvrent de nouveaux sites de transport des nutriments sur les racines », que les cellulases « encouragent la croissance des racines » en pots Bato, qu’il n’y a « aucun effet indésirable » et « aucun danger pour des racines saines ». Elle ne cite aucun essai, aucun testeur, aucun chiffre. Ces phrases sont donc des affirmations de vendeur, pas des mesures. Les autres fiches de vendeurs ne sont pas citées."
+        },
+        "sources": [
+          {
+            "label": "Page d’un fabricant d’enzymes et de produits microbiens pour la culture hydroponique (vendeur, aucun essai cité)",
+            "url": "https://americanbiosystems.com/enzymes-for-hydroponic-applications/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qui-est-mesure",
+      "icon": "flask",
+      "title": {
+        "fr": "Ce qu’un essai a mesuré"
+      },
+      "text": {
+        "fr": "Un essai a montré qu’une enzyme, la cellulase, accélère la décomposition de la paille dans le sol. Les plants de riz en pot ont aussi été plus grands."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Paille de riz et de blé : de 6 à 28 % de décomposition en plus (sachets dans le sol)"
+          },
+          {
+            "fr": "Pots de riz : plus d’azote et de phosphore disponibles, plants plus grands"
+          },
+          {
+            "fr": "Les microbes du sol n’ont pas changé"
+          },
+          {
+            "fr": "L’enzyme est restée plus de 100 jours dans le sol"
+          },
+          {
+            "fr": "Les auteurs jugent l’apport pas rentable pour l’instant"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Han et coll. (2010, Bioresource Technology) : essais en sachets de nylon et en pots. L’apport de cellulase a augmenté la décomposition des pailles de riz (6,3 à 26,0 %) et de blé (6,8 à 28,0 %), l’azote et le phosphore disponibles, l’activité de cellulase du sol et la croissance de jeunes plants de riz. La respiration du sol et le nombre de microbes n’ont pas changé. Il existe une concentration optimale pour la croissance, qui n’est pas reprise ici. L’enzyme persistait plus de 100 jours. Conclusion des auteurs : effet de courte durée, approche « actuellement pas économique ». Seul le résumé a été lu. Le sujet de l’essai est la paille des champs, pas des racines mortes."
+        },
+        "sources": [
+          {
+            "label": "Han et coll. 2010, The application of exogenous cellulase to improve soil fertility and plant growth due to acceleration of straw decomposition, Bioresource Technology 101(10):3724 (résumé lu)",
+            "url": "https://doi.org/10.1016/j.biortech.2009.12.104",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-les-racines",
+      "icon": "plant",
+      "title": {
+        "fr": "Mais pas des racines de piment"
+      },
+      "text": {
+        "fr": "Cet essai porte sur de la paille et du riz. Aucun essai lu ne teste ces produits sur les vieilles racines d’un piment, en terreau ou en coco."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Une enzyme qui coupe de la paille prouve qu’elle agit, pas qu’elle aide un piment"
+          },
+          {
+            "fr": "Aucune mesure lue de la pourriture, de la récolte ou des racines d’un piment traité"
+          },
+          {
+            "fr": "Les chiffres de gain des vendeurs ne viennent d’aucun essai cité"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Recherche du 2026-12-08 dans PubMed, Consensus et le web : aucun essai indépendant ni contrôlé de produits enzymatiques pour substrat sur piment, tomate ou plantes en coco ou en terreau. Les pages trouvées sont des fiches de vendeurs. University of Arizona (2012) : les bienfaits de beaucoup d’additifs de sol n’ont pas été prouvés par une recherche indépendante, et leurs textes de vente reposent sur des témoignages ; ce guide ne mentionne pas les enzymes en particulier. Une affirmation plausible sur le mécanisme, comme la coupure de cellulose, ne vaut pas preuve sur la plante."
+        },
+        "sources": [
+          {
+            "label": "Wang, Loper, Nolte, Ottman (University of Arizona Cooperative Extension, 2012), Guidelines for Using Non-Traditional Soil Additives, az1582",
+            "url": "https://extension.arizona.edu/publication/guidelines-using-non-traditional-soil-additives",
+            "grade": "B"
+          },
+          {
+            "label": "Page d’un fabricant d’enzymes et de produits microbiens pour la culture hydroponique (vendeur, aucun essai cité)",
+            "url": "https://americanbiosystems.com/enzymes-for-hydroponic-applications/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "racines-brunes",
+      "icon": "drop",
+      "title": {
+        "fr": "La pourriture a d’abord d’autres causes"
+      },
+      "text": {
+        "fr": "Des racines brunes et molles viennent souvent d’un excès d’eau ou d’un manque d’air. Régler l’arrosage passe avant tout produit."
+      },
+      "details": {
+        "text": {
+          "fr": "Les pages « Racines brunes », « Terreau qui reste mouillé » et « Les racines ont besoin d’oxygène » du guide décrivent la marche à suivre : eau, trous et soucoupe, taille du pot. Pour une pourriture avérée, la page « Racines brunes » demande l’avis d’un service de conseil agricole ou d’un laboratoire avant tout produit. Les vendeurs d’enzymes disent que des racines mortes nourrissent les microbes qui font pourrir ; cette chaîne n’est vérifiée par aucun essai lu."
+        },
+        "sources": [
+          {
+            "label": "Page d’un fabricant d’enzymes et de produits microbiens pour la culture hydroponique (vendeur, aucun essai cité)",
+            "url": "https://americanbiosystems.com/enzymes-for-hydroponic-applications/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "glove",
+      "title": {
+        "fr": "Un adulte choisit et manipule"
+      },
+      "text": {
+        "fr": "Un adulte lit l’étiquette, mesure et verse le produit. Aucune dose n’est donnée ici."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte lit l’étiquette, dilue et verse. Il garde le produit fermé, hors de portée des enfants et des animaux"
+          },
+          {
+            "fr": "Par prudence, il met des gants et évite de respirer la poussière d’une poudre. Lave-toi les mains après"
+          },
+          {
+            "fr": "Rince tout de suite à l’eau, et appelle un adulte en même temps. Ne frotte pas ton œil. Pour l’œil, rince au moins 15 minutes"
+          },
+          {
+            "fr": "Si on l’avale, un adulte appelle un centre antipoison, un service de médecins"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne mélange jamais ce produit avec un autre, et ne dépasse jamais la dose de l’étiquette"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune source lue ne traite des risques de ces produits : les gestes de cet écran sont des prudences de bon sens données par la page. Le fabricant lu affirme qu’il n’y a aucun effet indésirable, ce qu’aucun document de sécurité lu ne vérifie. Règles générales : « Produits de culture et sécurité » et « Que faire en cas de contact avec les yeux ? »."
+        },
+        "sources": [
+          {
+            "label": "Page d’un fabricant d’enzymes et de produits microbiens pour la culture hydroponique (vendeur, aucun essai cité)",
+            "url": "https://americanbiosystems.com/enzymes-for-hydroponic-applications/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "et-ton-piment",
+      "icon": "pot",
+      "title": {
+        "fr": "Et ton piment en pot ?"
+      },
+      "text": {
+        "fr": "On ne sait pas si un produit à enzymes aide un piment en pot. Par prudence, règle d’abord l’eau et l’air des racines."
+      },
+      "details": {
+        "text": {
+          "fr": "Aucun essai lu sur piment. La page ne recommande aucun produit. Pour un pot qui reste mouillé ou des racines brunes, les pages du guide citées plus haut donnent d’abord des gestes sans achat : arroser selon le besoin du plant, laisser l’eau sortir, choisir un pot et un terreau qui laissent passer l’air."
+        },
+        "sources": [
+          {
+            "label": "Wang, Loper, Nolte, Ottman (University of Arizona Cooperative Extension, 2012), Guidelines for Using Non-Traditional Soil Additives, az1582",
+            "url": "https://extension.arizona.edu/publication/guidelines-using-non-traditional-soil-additives",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -394,3 +394,59 @@ Pages : `manganese`, `zinc`, `bore`, `cuivre`. Aucun DOI cité : pas de contrôl
 - Les seuils de sol et de feuille (DTPA, ppm) viennent de cultures de champ : aucun n'est repris pour un piment en pot ; les doses à l'acre ne sont reprises nulle part.
 - Aucune source lue ne dit si l'eau d'arrosage apporte ou bloque le manganèse, le zinc ou le cuivre dans un pot ; seul le pH lié à l'eau calcaire renvoie à la page « pH trop haut ».
 - Gants, lunettes, dosage par un adulte et non-mélange de deux produits sont donnés « par prudence » : aucune fiche lue ne les établit pour ces produits.
+
+## Lot Biostim (2026-12-08) : acides humiques et fulviques, enzymes, frass d'insectes, préparations maison KNF et JADAM
+
+Pages : `acides-humiques-et-fulviques`, `enzymes`, `frass-d-insectes`, `preparations-maison-knf-jadam`. Contrôle Crossref (champ `updated-by`, aucune rétractation) fait le 2026-12-08 sur tous les DOI cités ; l'identifiant Crossref d'un chapitre de revue (Jayasekara) n'a pas de champ de mise à jour. Les anciennes fiches visuelles du dossier (`.png`) n'ont servi que de questions, jamais de source. Modes de lecture : « texte entier » = lu en entier ; « résumé » = résumé PubMed ou Consensus seulement.
+
+### Acides humiques et fulviques
+
+- [Mohamed et coll. 2021, Plants 10(9):1927](https://doi.org/10.3390/plants10091927) — **A** · WebFetch du texte PMC, 100 000 premiers caractères sur 122 900 (`tmp/` non gardé) · poivron doux en serre égyptienne, acide fulvique au sol contre sol sans apport (plus 9,1 et 12,7 %), avec algues (33 à 35 %), thé de compost aussi bon ; un cultivar, une ferme ; aucun financement externe.
+- [Ma et coll. 2024, Agronomy 14(12):2763](https://doi.org/10.3390/agronomy14122763) — **A** · texte entier par WebFetch · 120 articles, 479 comparaisons de champ, rendement plus 12 %, azote plus 27 % ; incohérences internes sur le pH, aucune catégorie « légumes », pas de test de biais.
+- [Kulikova et coll. 2026, Lomonosov Soil Science Journal](https://doi.org/10.55959/msu0137-0944-17-2026-81-2-27-43) — **B** · résumé russe seul (page de la revue, texte complet non lu) · 687 mesures, médiane de 12 %, solanacées « significativement plus basses ».
+- [Li et coll. 2022, Frontiers in Plant Science 13:836702](https://doi.org/10.3389/fpls.2022.836702) — **A** · résumé · 180 études, gain moyen de 17,9 %, biostimulants non microbiens.
+- [Ampong et coll. 2022, Frontiers in Agronomy 4:848621](https://doi.org/10.3389/fagro.2022.848621) et [Rouphael et coll. 2020, Frontiers in Plant Science 11:40](https://doi.org/10.3389/fpls.2020.00040) — **B** · résumés · définition et facteurs de variation.
+- [Yildiztekin et coll. 2018, Acta Biologica Hungarica 69(3):325](https://doi.org/10.1556/018.68.2018.3.8) — **B** · résumé PubMed · piment sous sel, acide humique et algues ; substrat et dose non lus.
+- [University of Arizona, az1582 (2012)](https://extension.arizona.edu/publication/guidelines-using-non-traditional-soil-additives) — **B** · texte entier par WebFetch · additifs de sol non prouvés, témoignages, absence d'analyse garantie.
+- [USDA ARS, Recommendations for a safer compost tea (2006)](https://www.ars.usda.gov/news-events/news/research-news/2006/recommendations-for-a-safer-compost-tea/) — **B** · texte entier · les additifs du commerce, dont l'acide humique, font multiplier Salmonella et E. coli dans un thé de compost ; [Ingram et Millner 2007](https://doi.org/10.4315/0362-028x-70.4.828) (**A**, lue seulement par la fiche de l'ARS dans ce lot).
+- [UConn Extension, Compost, compost tea, and manure : food safety](https://homegarden.cahnr.uconn.edu/wp-content/uploads/sites/3479/2022/07/foodsafetycompostfactsheet6-14.pdf) — **B** · PDF converti par `pdftotext` (`tmp/biostim-uconn.txt`) · compost non chauffé, fumier, thés réservés aux plantes non comestibles.
+- Aussi vue : Sun et coll. 2004 (Ying Yong Sheng Tai Xue Bao 15(1):81, résumé PubMed, engrais composé à l'acide humique sur piment en pot, en chinois) : non citée dans la page : c'est un engrais composé contenant de l'acide humique, pas un produit humique seul.
+
+### Enzymes
+
+- [Han et coll. 2010, Bioresource Technology 101(10):3724](https://doi.org/10.1016/j.biortech.2009.12.104) — **A** · résumé PubMed · cellulase sur paille de riz et de blé, pots de riz ; jugée peu économique.
+- [Jayasekara et Ratnayake 2019, Microbial Cellulases (IntechOpen)](https://doi.org/10.5772/intechopen.84531) — **B** · résumé · cellulases fabriquées par des microbes.
+- [Page d'un fabricant d'enzymes pour la culture hydroponique](https://americanbiosystems.com/enzymes-for-hydroponic-applications/) — **D** · WebFetch · promesses (racines mortes, croissance, « aucun effet indésirable »), aucun essai cité.
+- Arizona az1582 (voir plus haut) pour la méthode de jugement.
+
+### Frass d'insectes
+
+- [Platis et coll. 2026, Crops 6(3):51](https://doi.org/10.3390/crops6030051) — **A** · texte entier par WebFetch (`mdpi.com/2673-7655/6/3/51`) · piment Lamuyo, pots de 10 L, tourbe pauvre ou riche, 120 jours ; aucun financement, aucun conflit ; limites des auteurs reprises.
+- [Salomon et coll. 2025, Plant and Soil 513:417](https://doi.org/10.1007/s11104-024-07187-4) — **A** · PDF en libre accès converti (`tmp/biostim-salomon.txt`) · germination, toxicité de l'ammonium, mycorhizes quasi supprimées.
+- [Beesigamukama et coll. 2022, Scientific Reports 12:7182](https://doi.org/10.1038/s41598-022-11336-z) — **A** · PDF converti (`tmp/biostim-bees.txt`) · neuf insectes, phytotoxicité de huit frass ; aucun conflit déclaré.
+- [Malheiro et coll. 2024](https://doi.org/10.1016/j.jenvman.2024.123234), [Zhou et coll. 2025](https://doi.org/10.1016/j.apsoil.2024.105838), [Amelia et coll. 2024](https://doi.org/10.15575/biodjati.v9i1.33656) — **A**, **B**, **B** · résumés seuls · germination et tomate, piment long, piment cayenne (vitamine C en baisse).
+- [Safitri et coll. 2024](https://doi.org/10.1163/23524588-00001224) (**B**, revue), [De Volder et coll. 2025](https://doi.org/10.1002/mbo3.70020) (**A**), [Gómez-Brandón et coll. 2025](https://doi.org/10.1016/j.jenvman.2025.125774) (**A**) — résumés seuls · sécurité microbienne, chauffage à 70 °C pendant 1 h exigé en Europe.
+- [Blog d'un fabricant de frass](https://ecothrive.co.uk/blogs/news/insect-frass-as-a-fertiliser-and-crop-quality-enhancer) — **D** · WebFetch · chitine, « défenses », rendements, sans donnée ; seule étude citée : orge (Houben 2020).
+
+### Préparations maison KNF et JADAM
+
+- [University of Hawai'i CTAHR, SA-7, Natural Farming: Fermented Plant Juice (2013)](https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/sa-7.pdf) — **C** · PDF converti par `pdftotext` (`tmp/biostim-sa7.txt`) · fabrication, gaz et couvercle desserré, feuilles brûlées ; aucun essai de récolte ; auteurs liés à une organisation de KNF.
+- [JADAM, Introduction](https://en.jadam.kr/com/com-1.html) — **D** · WebFetch · JLF et JMS en une ligne, promesses sans essai ni sécurité.
+- [Pavlis, Korean Natural Farming : what is it ? Does it work ?](https://www.gardenmyths.com/korean-natural-farming-knf/) — **C** · WebFetch · « aucune preuve scientifique » ; l'essai de maïs doux n'est lu que par cet article.
+- [Abdul Rahman et coll. 2025, Sarjana Int. J. Sust. Food Agric. 1(1):1](https://doi.org/10.37934/sijsfa.1.1.17) — **C** · résumé · revue de petits essais sur légumes feuilles.
+- ARS, Ingram et Millner, UConn (voir plus haut) pour le risque microbien des thés.
+
+### Tentés sans succès (lot Biostim)
+
+- `https://csanr.wsu.edu/?p=22932` (WSU, enzymes et produits de sol) — 403 par WebFetch, « not captured » par `fetch-with-chrome.mjs`. Non citée.
+- `https://htgsupply.com/…/Hygrozyme-US-Technical-SS.pdf` et `hydrobuilder.com/…/HZ-Hygrozyme-concentrate-tech-sheet.pdf` (fiches de fabricant d'enzymes) — 404 ou page HTML au lieu du PDF. Non citées.
+- `https://goodfruit.com/be-skeptical-of-nontraditional-products` — début seul lisible, texte derrière un mur d'abonnement. Non citée.
+- `https://doi.org/10.15575/biodjati.v9i1.33656` et la page de la revue (Amelia 2024) — PDF non obtenu : résumé seul.
+- Rose et coll. 2014, Advances in Agronomy (méta-analyse des substances humiques) — résumé non obtenu. Non citée.
+
+### Limites (lot Biostim)
+
+- Aucun essai lu sur un piment en pot à la maison pour les quatre sujets ; piquant et goût non mesurés. Les pages le disent.
+- Aucune source lue ne donne de règle de sécurité pour les produits humiques, les enzymes ni les préparations KNF et JADAM : gants, lavage des mains, rangement, conduite en cas de contact ou d'ingestion sont des prudences de la page. Le risque microbien des jus fermentés est extrapolé des thés de compost (ARS, Ingram) par prudence, et la page le dit.
+- Les bilans sur les acides humiques portent surtout sur des champs ; seul Mohamed 2021 concerne un poivron, en serre.
+- Aucune dose n'est reprise : celles des essais (kg N par ha, %, g/L) ne valent que pour leur produit, leur sol et leur plante.
