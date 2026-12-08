@@ -2589,3 +2589,28 @@ Quatre photos libres posées (Commons, licence et auteur lus par l'API). Un sch�
 - Style : schéma simple, fond ivoire, pinceau (charte § 2), aucun texte dans l'image
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Brief : un arbre aux branches en éventail, onze rameaux. Trois rameaux voisins, plus fournis, portent des piments cultivés (rouge, jaune, orange). Les huit autres portent de petits fruits sauvages de couleurs variées. Les contours sont flous : le classement peut encore changer.
+
+
+## Pages Comprendre le piment : formes, couleurs, arômes, comment naît une variété (2026-12-08)
+
+Trois photos libres posées (Commons, licence et auteur lus par l'API). Un schéma serait utile pour les arômes.
+
+### guide/formes-des-fruits/des-piments-de-toutes-formes.webp
+- Statut : done — 2026-12-08, 1200 × 952. [Wilfredo Rodríguez, CC-BY-SA-4.0](https://commons.wikimedia.org/wiki/File:Capsicum_baccatum_in_Sa%C3%BAde_flea_market,_S%C3%A3o_Paulo,_Brazil.jpg)
+- Écran : formes-des-fruits / des-formes-tres-variees
+
+### guide/couleurs-des-fruits/trois-poivrons.webp
+- Statut : done — 2026-12-08, 1200 × 906. [Nikodem Nijaki, CC-BY-SA-3.0](https://commons.wikimedia.org/wiki/File:Capsicum_annuum_fruits_IMGP0044.jpg)
+- Écran : couleurs-des-fruits / une-palette
+
+### guide/comment-nait-une-variete/trois-reapers.webp
+- Statut : done — 2026-12-08, 1200 × 674, même photo que « Changement de couleur ». [Tpinion3, CC-BY-4.0](https://commons.wikimedia.org/wiki/File:Carolina_Reaper_Stages_of_Ripening.jpg)
+- Écran : comment-nait-une-variete / un-exemple-le-carolina-reaper
+
+### guide/aromes-des-piments/des-familles-de-molecules.webp
+- Statut : todo
+- Écran : aromes-des-piments / des-familles
+- Taille : 1200 × 900, paysage 4:3
+- Style : schéma simple, fond ivoire, pinceau (charte § 2), aucun texte dans l'image
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief : un piment coupé en deux d'où s'échappent trois petits nuages de formes différentes. Le premier évoque le fruit (une pomme, un agrume), le deuxième l'herbe et le concombre, le troisième une fleur et un morceau de bois. Aucun nuage plus grand que les autres : ce n'est pas un classement.

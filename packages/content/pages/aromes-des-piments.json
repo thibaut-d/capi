@@ -1,0 +1,113 @@
+{
+  "id": "aromes-des-piments",
+  "domain": "29-botanique",
+  "title": { "fr": "Arômes des piments" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras ce que mesure un laboratoire quand on parle de l'arôme d'un piment, et ce qu'il ne dit pas." },
+  "brief": { "fr": "Page explicative, sans classement de goût. Ce que mesurent les laboratoires : Wu et collègues, Food Chemistry X 2026 (A, texte intégral lu : huit piments de trois espèces, trois stades, 122 composés, esters et terpènes en tête, génétique plus influente que la maturité, vert herbacé vers sucré et fruité) et Trovato et collègues, Molecules 2022 (A, texte intégral lu : 17 variétés de trois espèces, 269 composés, analyse sensorielle de 10 personnes). Cohérence : « Le piquant n'est pas tout » (maturité, résumé des mêmes études), « Déguster et noter un piment » (note personnelle) et la note de goût des fiches, dérivée par script d'un fichier de preuves (taste-reputation-notes.md § 9), qui ne vient pas de dosages de molécules. Aucune de ces études ne classe les piments ni ne porte sur les superhots. Pas d'image libre pertinente : picto et entrée TODO-IMAGES. Pas de nom de mois." },
+  "body": [],
+  "related": ["le-piquant-n-est-pas-tout", "deguster-et-noter-un-piment", "changement-de-couleur", "maturation", "capsaicine", "les-especes-cultivees", "capsicum-chinense", "annuum", "chinense", "baccatum"],
+  "tags": ["arôme", "composés volatils", "goût", "espèces", "maturité", "analyse sensorielle"],
+  "screens": [
+    {
+      "id": "piquant-et-arome",
+      "icon": "nose",
+      "title": { "fr": "Le piquant n'est pas l'arôme" },
+      "text": { "fr": "Le piquant vient de la capsaïcine, qu'on ressent en bouche. L'arôme vient de petites molécules qui s'envolent du fruit et arrivent au nez." },
+      "details": {
+        "text": { "fr": "Wu et collègues (2026, Food Chemistry X, A) : la saveur d'un piment est un caractère complexe, fait du goût (sucres, acides organiques, capsaïcinoïdes) et de l'arôme (composés organiques volatils). Les capsaïcinoïdes sont responsables du piquant, et des centaines de composés volatils ont été identifiés dans les piments. Un composé volatil est une molécule qui passe facilement dans l'air. Le piquant a sa propre page : « Le piquant n'est pas tout »." },
+        "sources": [
+          { "label": "Wu et al. 2026, Dynamic evolution of pungency and aroma profiles in eight pepper cultivars of three Capsicum species at different fruit maturation, Food Chemistry X 38", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13544332/", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "ce-que-mesure-un-laboratoire",
+      "icon": "flask",
+      "title": { "fr": "Ce que mesure un laboratoire" },
+      "text": { "fr": "Un appareil sépare les molécules qui s'envolent d'un fruit et les compte. On en a trouvé 122 dans huit piments, et 269 dans dix-sept piments." },
+      "details": {
+        "text": { "fr": "Wu et collègues (2026, A) : huit piments de trois espèces (six annuum, un chinense, un frutescens), à trois stades de maturité, soit 24 échantillons, analysés par chromatographie en phase gazeuse couplée à la spectrométrie de masse après capture de l'air au-dessus du fruit. 122 composés volatils sont identifiés et rangés en 13 familles, dont 45 esters et 26 terpènes. Trovato et collègues (2022, Molecules, A) : 17 variétés de trois espèces (annuum, chinense, baccatum) analysées de la même façon, 269 composés volatils identifiés. Les deux nombres ne se comparent pas : ni les piments ni les méthodes ne sont les mêmes. Ces études ne portent pas sur les superhots en particulier." },
+        "sources": [
+          { "label": "Wu et al. 2026, Dynamic evolution of pungency and aroma profiles in eight pepper cultivars of three Capsicum species at different fruit maturation, Food Chemistry X 38", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13544332/", "grade": "A" },
+          { "label": "Trovato et al. 2022, Elucidation of Analytical-Compositional Fingerprinting of Three Different Species of Chili Pepper by HS-SPME-GC-MS, and Sensory Profile Evaluation, Molecules 27", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9040714/", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "des-familles",
+      "icon": "magnifier",
+      "title": { "fr": "Des familles de molécules" },
+      "text": { "fr": "Ces molécules forment des familles, et chaque famille a ses notes. Les esters et les terpènes sont les plus nombreux." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Esters : des notes fruitées" },
+          { "fr": "Terpènes : des notes de bois, de fleur, de fruit ou d'épice" },
+          { "fr": "Aldéhydes : des notes vertes, d'herbe ou de concombre" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Trovato et collègues (2022, A) : les esters méthyliques et éthyliques donnent de fortes notes fruitées dans les aliments, les terpènes des notes boisées, florales, fruitées et épicées, et les aldéhydes, dont le seuil d'odeur est bas, des notes vertes, de concombre, piquantes ou herbacées, d'après des analyses par reniflage du piment. Ces correspondances sont générales pour les aliments, elles ne disent pas ce que sent un piment donné. Wu et collègues (2026, A) : esters et terpènes dominent en nombre, comme dans d'autres travaux." },
+        "sources": [
+          { "label": "Trovato et al. 2022, Elucidation of Analytical-Compositional Fingerprinting of Three Different Species of Chili Pepper by HS-SPME-GC-MS, and Sensory Profile Evaluation, Molecules 27", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9040714/", "grade": "A" },
+          { "label": "Wu et al. 2026, Dynamic evolution of pungency and aroma profiles in eight pepper cultivars of three Capsicum species at different fruit maturation, Food Chemistry X 38", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13544332/", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "vert-ou-mur",
+      "icon": "clock",
+      "title": { "fr": "Vert ou mûr ?" },
+      "text": { "fr": "Dans huit piments étudiés, le fruit vert sentait l'herbe, le fruit mûr plutôt le sucré et le fruité. La variété comptait plus que la maturité." },
+      "details": {
+        "text": { "fr": "Wu et collègues (2026, A) : la maturation décale les profils de composés volatils du vert herbacé, avec l'hexanal et des pyrazines, vers des notes sucrées et fruitées. Les auteurs écrivent que la génétique et le stade de maturité pèsent tous deux sur les composés volatils, la génétique pesant davantage. Cette description est tirée de mesures, sans dégustation. La page « Le piquant n'est pas tout » donne le même résultat en une phrase. La page « Changement de couleur » suit les stades de couleur d'un fruit." },
+        "sources": [
+          { "label": "Wu et al. 2026, Dynamic evolution of pungency and aroma profiles in eight pepper cultivars of three Capsicum species at different fruit maturation, Food Chemistry X 38", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13544332/", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "selon-l-espece",
+      "icon": "species",
+      "title": { "fr": "Selon l'espèce" },
+      "text": { "fr": "Dix personnes ont senti dix-sept piments de trois espèces. Les chinense sentaient surtout le fruit exotique et le sucré, plus fort que les annuum et les baccatum." },
+      "details": {
+        "text": { "fr": "Trovato et collègues (2022, A) : dans l'analyse sensorielle, les piments chinense étaient décrits surtout par des notes exotiques, fruitées ou sucrées, et leurs arômes étaient les plus intenses de tous les échantillons. Les annuum et les baccatum montraient un mélange d'intensité moyenne de notes fruitées et végétales. Les profils viennent de dix personnes (n = 10) qui notent sur une échelle, et l'article parle aussi d'un test de reniflage. Chez les baccatum, l'article dit que le fruité domine et que l'arôme est en général léger. La page ne sait pas comment ces personnes ont été choisies ni entraînées. C'est une étude, sur 17 variétés : elle ne dit pas que tout chinense sent le fruit exotique. Une odeur plus intense n'est pas un meilleur goût." },
+        "sources": [
+          { "label": "Trovato et al. 2022, Elucidation of Analytical-Compositional Fingerprinting of Three Different Species of Chili Pepper by HS-SPME-GC-MS, and Sensory Profile Evaluation, Molecules 27", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9040714/", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "des-notes-precises",
+      "icon": "taste",
+      "title": { "fr": "Des notes plus précises" },
+      "text": { "fr": "Chez certains piments, les participants ont noté de la vanille, du beurre ou du fromage. Les chercheurs relient chaque note à des molécules précises." },
+      "details": {
+        "text": { "fr": "Trovato et collègues (2022, A) : une note de vanille chez le Scotch Bonnet, confirmée par la présence du gaïacol, une molécule qui caractérise la vanille. Des notes de produits laitiers, de beurre et de crème chez des chinense comme le Naga Morich, le Habanero Fatalii et un Naga chocolat, liées à une cétone, l'acétoïne, et à un acide gras, l'acide décanoïque. Une note finale de fromage chez des annuum, liée à l'acide isovalérique. Des notes de laitage et de fromage bleu chez quelques baccatum, dont un piment banane, liées à l'acide hexanoïque, mais l'article dit qu'elles n'influencent pas vraiment l'arôme perçu. Ces notes sont des odeurs décrites dans l'étude, pas des ingrédients : le piment ne contient ni vanille ni fromage." },
+        "sources": [
+          { "label": "Trovato et al. 2022, Elucidation of Analytical-Compositional Fingerprinting of Three Different Species of Chili Pepper by HS-SPME-GC-MS, and Sensory Profile Evaluation, Molecules 27", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9040714/", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "pas-un-classement",
+      "icon": "scales",
+      "title": { "fr": "Pas un classement" },
+      "text": { "fr": "Ces mesures décrivent des arômes, elles ne disent pas quel piment est meilleur. La note de goût d'une fiche ne vient pas de ces dosages." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Goûter et noter ton piment : « Déguster et noter un piment »." },
+          { "fr": "Ce que le chiffre de piquant ne dit pas : « Le piquant n'est pas tout »." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Aucune des deux études ne classe les piments du meilleur au moins bon, et l'étude de 2026 n'a pas de dégustation. Raisonnement du guide : la note de goût d'une fiche est dérivée par script d'un fichier de preuves, avec une règle publique. Elle compte des sources qui disent avoir goûté la variété, comme une appellation officielle, un jury entraîné ou un jardinier identifié, et jamais des mesures de molécules. Une odeur mesurée en laboratoire ne devient donc pas une note. La note personnelle de « Déguster et noter un piment » ne la remplace pas non plus." }
+      }
+    }
+  ]
+}

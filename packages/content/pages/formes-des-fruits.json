@@ -1,0 +1,124 @@
+{
+  "id": "formes-des-fruits",
+  "domain": "29-botanique",
+  "title": { "fr": "Formes des fruits" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras reconnaître et décrire la forme d'un fruit de piment, de la petite boule au fruit très long." },
+  "brief": { "fr": "Page explicative. Formes de base : liste officielle des caractères du piment (IPGRI, AVRDC et CATIE, 1995, B), cinq formes plus « autre », puis bout du fruit, base, appendice, mesures. Diversité : monographie de Barboza et collègues 2022 (A), fruits des espèces cultivées très variés, sauvages plus semblables, plus de cent noms de forme, près de cent types de fruits. Chinense : relevés cités par Barboza, formes allongée, en cloche et en bloc plus fréquentes. Aucune source lue ne relie la forme au piquant ni au goût : dit dans les détails. Aucune variété n'est nommée sous la photo, elle montre des fruits de types variés. Photo libre CC BY-SA 4.0. Pas de nom de mois." },
+  "body": [],
+  "related": ["couleurs-des-fruits", "les-especes-cultivees", "le-monde-des-capsicum", "capsicum-annuum", "capsicum-chinense", "especes-sauvages-de-capsicum", "reconnaitre-un-piment-mur", "annuum", "chinense"],
+  "tags": ["forme", "fruit", "descripteurs", "diversité", "types de fruits"],
+  "screens": [
+    {
+      "id": "des-formes-tres-variees",
+      "icon": "shape",
+      "image": "guide/formes-des-fruits/des-piments-de-toutes-formes.webp",
+      "title": { "fr": "Des formes très variées" },
+      "text": { "fr": "Chez les piments cultivés, les fruits sont très variés : fins ou épais, ronds ou longs. Chez les sauvages, ils se ressemblent davantage." },
+      "details": {
+        "text": { "fr": "Barboza et collègues (2022, monographie, A) : les fruits sont extrêmement variés en forme, en taille et en couleur chez les espèces cultivées, et plus homogènes chez les espèces sauvages et semi-domestiquées. Les baies sauvages sont rondes ou presque rondes, de moins de 15 mm de diamètre, ou courtement ovales de 0,6 à 14 mm de long. Photo : Wilfredo Rodríguez (Wikimedia Commons, CC BY-SA 4.0), des bacs de piments de types variés sur un marché de São Paulo, vus d'en haut. Le titre du fichier cite le baccatum, mais sa description dit seulement « piments de types variés » : la page ne nomme donc aucune espèce ni variété pour ces fruits." },
+        "sources": [
+          { "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/", "grade": "A" },
+          { "label": "Wikimedia Commons, Capsicum baccatum in Saúde flea market, São Paulo, Brazil (Wilfredo Rodríguez, CC BY-SA 4.0)", "url": "https://commons.wikimedia.org/wiki/File:Capsicum_baccatum_in_Sa%C3%BAde_flea_market,_S%C3%A3o_Paulo,_Brazil.jpg", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "cinq-formes",
+      "icon": "shape",
+      "title": { "fr": "Cinq formes de base" },
+      "text": { "fr": "Pour décrire un fruit mûr, on le range d'abord dans l'une de ces cinq formes. Si aucune ne va, on note « autre »." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Allongée : longue et fine, parfois courbe" },
+          { "fr": "Presque ronde : comme une petite boule" },
+          { "fr": "Triangulaire : large près de la queue, étroite au bout" },
+          { "fr": "En cloche : large et évasée, comme une cloche" },
+          { "fr": "En bloc : épaisse et presque rectangulaire" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Liste officielle des caractères du piment (IPGRI, AVRDC et CATIE, 1995) : la forme du fruit se note sur des fruits mûrs, au premier prélèvement, avec cinq valeurs, allongée (elongate), presque ronde (almost round), triangulaire (triangular), en cloche (campanulate) et en bloc (blocky), plus « autre ». Les mots français qui décrivent chaque forme viennent d'une lecture des dessins de la liste, qui ne les définit pas par une phrase. Chez le chinense, des relevés cités par Barboza et collègues (2022) disent que les formes allongée, en cloche et en bloc sont plus fréquentes que les formes triangulaire ou ronde. Cette remarque ne vaut que pour cette espèce." },
+        "sources": [
+          { "label": "IPGRI, AVRDC et CATIE (1995), Descriptors for Capsicum (Capsicum spp.)", "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/bf9e057f-3ed5-4677-8d4a-9be190ed021c/content", "grade": "B" },
+          { "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "le-bout-et-la-base",
+      "icon": "magnifier",
+      "title": { "fr": "Le bout et la base" },
+      "text": { "fr": "On regarde aussi le bout du fruit, à l'opposé de la queue. On regarde enfin la base, là où la queue s'attache." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Bout du fruit : pointu, arrondi, creusé, ou creusé avec une pointe" },
+          { "fr": "Base : la queue part d'un fruit qui se rétrécit en col, ou non" },
+          { "fr": "Attache de la queue : en pointe, arrondie, coupée droit, en cœur ou en lobes" },
+          { "fr": "Un petit appendice au bout du fruit : présent ou absent" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Liste officielle des caractères du piment (IPGRI, AVRDC et CATIE, 1995) : forme à l'attache du pédicelle, la queue du fruit, aiguë, obtuse, tronquée, en cœur ou lobée. Col à la base du fruit, absent ou présent. Forme du bout du fruit, pointue, obtuse, creusée, ou creusée et pointue. Appendice au bout du fruit, absent ou présent. Chaque valeur est illustrée par un dessin dans la liste. Les phrases du visible résument ces dessins, la liste ne les décrit pas en mots." },
+        "sources": [
+          { "label": "IPGRI, AVRDC et CATIE (1995), Descriptors for Capsicum (Capsicum spp.)", "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/bf9e057f-3ed5-4677-8d4a-9be190ed021c/content", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "mesurer-pour-comparer",
+      "icon": "ruler",
+      "title": { "fr": "Mesurer pour comparer" },
+      "text": { "fr": "Pour comparer des fruits, on mesure la longueur, la largeur et le poids. On mesure aussi l'épaisseur de la chair." },
+      "details": {
+        "text": { "fr": "Liste officielle des caractères du piment (IPGRI, AVRDC et CATIE, 1995) : longueur, largeur au point le plus large, poids et épaisseur de la paroi du fruit, chacun en moyenne sur dix fruits mûrs de la deuxième récolte, l'épaisseur étant prise au point de largeur maximale. La liste ne donne aucune valeur typique : elle dit seulement comment mesurer. Elle décrit aussi le nombre de jours jusqu'au fruit mûr et la longueur de la queue. La page ne demande pas au lecteur de mesurer ses fruits, elle explique comment on compare." },
+        "sources": [
+          { "label": "IPGRI, AVRDC et CATIE (1995), Descriptors for Capsicum (Capsicum spp.)", "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/bf9e057f-3ed5-4677-8d4a-9be190ed021c/content", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "de-15-mm-a-30-cm",
+      "icon": "size",
+      "title": { "fr": "De 15 mm à 30 cm" },
+      "text": { "fr": "Des espèces sauvages ont des fruits de moins de 15 millimètres. Chez l'annuum cultivé, les plus longs fruits atteignent 30 centimètres ou plus." },
+      "figure": { "value": "30", "unit": "cm et plus", "label": { "fr": "longueur des fruits les plus allongés de l'annuum cultivé" } },
+      "details": {
+        "text": { "fr": "Barboza et collègues (2022, monographie, A) : les baies sauvages sont rondes ou presque rondes, de moins de 15 mm de diamètre, ou courtement ovales de 0,6 à 14 mm de long. Les fruits des espèces cultivées sont beaucoup plus longs et plus larges, avec les plus allongés, de 300 mm ou plus, chez Capsicum annuum var. annuum. La monographie cite Bosland et Votava (2000) pour ce dernier chiffre. Ces deux chiffres encadrent la variation, ils ne décrivent pas un fruit moyen." },
+        "sources": [
+          { "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "pres-de-cent-types",
+      "icon": "label",
+      "title": { "fr": "Près de cent types de fruits" },
+      "text": { "fr": "Les horticulteurs décrivent près de cent types de fruits cultivés. Chaque type mêle forme, couleur, piquant, arôme ou usage." },
+      "details": {
+        "text": { "fr": "Barboza et collègues (2022, monographie, A) : la grande variation des formes a conduit à proposer plus de 100 noms pour les espèces cultivées. Les horticulteurs et les sélectionneurs utilisent un système de types de fruits, chacun défini par une forme et une couleur, un niveau de piquant, un arôme ou un goût et des usages. Près de 100 types sont connus, les plus fréquents étant décrits par Bosland et Votava (2000) et DeWitt et Bosland (1997, 2009), que la page n'a pas lus. Aucune source lue ne relie la forme au piquant ni au goût : la page n'en tire rien." },
+        "sources": [
+          { "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "pour-aller-plus-loin",
+      "icon": "book",
+      "title": { "fr": "Pour aller plus loin" },
+      "text": { "fr": "La forme n'est qu'un signe parmi d'autres. Regarde aussi la couleur et la fleur." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "La couleur du fruit : « Couleurs des fruits »." },
+          { "fr": "Les signes qui distinguent les espèces : « Les espèces cultivées »." },
+          { "fr": "Savoir si un fruit est mûr : « Reconnaître un piment mûr »." }
+        ]
+      }
+    }
+  ]
+}

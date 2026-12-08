@@ -132,3 +132,15 @@ Tentés sans succès :
 - Kraft et al. 2014 en texte complet : l'API Europe PMC répond « 500 » et pnas.org est bloqué par un contrôle anti-robot. Seul le résumé est cité.
 - Dillehay et al. 2017 et Powis et al. 2013 : non ouverts, cités seulement comme « d'après la monographie ».
 - Dates d'arrivée en Italie, en Hongrie, en Angleterre, en Chine, au Japon et en Corée, qu'on lit sur Wikipédia : non retenues, aucune source A ou B ouverte pour les confirmer.
+
+## Page « Comment naît une variété » (2026-12-08)
+
+- Gomes et al. 2025, *Horticulturae* 11(7):789, https://www.mdpi.com/2311-7524/11/7/789/htm — niveau **A**. Lu avec WebFetch (extraits cités : croisement biparental de deux accessions d'annuum, F1 autofécondée pour l'F2, 30 descendances retenues en F2:3, 48 lignées retenues, « homozygosity level (F6 or F7) », méthode généalogique). L'essai s'arrête à F2:3 et F3:4. Piments d'ornement.
+- Wang et al. 2023, *Plants* (revue), https://pmc.ncbi.nlm.nih.gov/articles/PMC10255413/ — niveau **A**. Texte complet relu, voir le domaine 29 : F2 d'un croisement rouge par blanc (Hernandez et coll. 1985 rapporté par la revue), gène CCS des piments jaunes.
+- Barboza et al. 2022, monographie, https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/ — niveau **A**. Texte complet relu : sélection vers des fruits qui ne tombent pas et plus gros, « Carolina Reaper » parmi les noms de cultivars de chinense.
+- Guinness World Records, Smokin Ed's Carolina Reaper sets new record (2013), https://www.guinnessworldrecords.com/news/2013/11/confirmed-smokin-eds-carolina-reaper-sets-new-record-for-hottest-chilli-53033 — niveau **B**. Lu avec WebFetch (citations) : « ten years in the making », « a crossing between Sweet Habanero and Naga Viper chillies », création attribuée à Ed Currie. C'est le récit du créateur relayé : dit comme tel dans les détails.
+
+Tentés sans succès ou non utilisés :
+- Aji Charapita : aucune source B lue sur son origine. L'abrégé Tropentag 2014 (Perry et Dávila) est un PDF sans texte lisible par WebFetch, la page Springer *Genetic Resources and Crop Evolution* 2024 redirige vers une connexion, PLoS One 2015 (van Zonneveld) ne cite pas la charapita dans la partie lue. La monographie de Barboza ne donne que des noms vernaculaires. Page non écrite pour ce piment.
+- Quickfire et Aji Fantasy Stripey : seules des fiches de sélectionneurs et de vendeurs (grade C/D) sont disponibles, aucune ne fonde un fait visible. Non traités.
+- Wikipédia (Carolina Reaper) et le site du sélectionneur : non utilisés (grades C et D).

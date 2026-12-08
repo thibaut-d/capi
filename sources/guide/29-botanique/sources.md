@@ -189,3 +189,20 @@ Tentés sans succès ou non utilisés :
 - Manuel INIA Pérou sur le rocoto : PDF local abîmé, illisible. Reddy et Kakani 2007 (chaleur par espèce) : 403, non cité. Agnello et al. 2024 (porte-greffes) : aucun résumé accessible, non cité.
 - Aucune mesure de gel sur le rocoto n'a été lue : les observations de cultivateurs restent en grade B, une nuit.
 - Aucune source ne dit comment reconnaître un piment d'ornement comestible, ni ce que les plants de jardinerie ont reçu.
+
+## Pages « Formes des fruits », « Couleurs des fruits », « Arômes des piments » (2026-12-08)
+
+Copies de lecture dans `tmp/ft/`.
+
+- IPGRI, AVRDC et CATIE 1995, *Descriptors for Capsicum*, https://cgspace.cgiar.org/server/api/core/bitstreams/bf9e057f-3ed5-4677-8d4a-9be190ed021c/content — niveau **B**. PDF rouvert et relu en local (`tmp/ft/ipgri.pdf`, `tmp/ft/ipgri.txt`, mêmes 610 950 octets que la copie du 2026-12-03) : forme du fruit en cinq valeurs plus « autre » (descripteur 7.2.2.7, figure 11 regardée), attache de la queue, col à la base, bout du fruit, appendice, ondulation, mesures sur dix fruits mûrs de la deuxième récolte, douze couleurs de fruit mûr. La liste ne définit pas les formes par des phrases : les mots du visible viennent des dessins.
+- Barboza et al. 2022, monographie, https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/ — niveau **A**. Texte complet relu (`tmp/barboza2022.txt`) : section « Fruits » (variété extrême des espèces cultivées, baies sauvages de moins de 15 mm, 300 mm et plus chez l'annuum, plus de 100 noms de forme, près de 100 types de fruits), couleurs les plus fréquentes du chinense et des sauvages, formes allongée, en cloche et en bloc plus fréquentes chez le chinense, syndrome de domestication.
+- Wang et al. 2023, *Plants* 12(11):2156, https://pmc.ncbi.nlm.nih.gov/articles/PMC10255413/ — niveau **A** (revue). Texte complet Europe PMC (`tmp/ft/PMC10255413.txt`) : trois familles de pigments, vert et chlorophylle, capsanthine et capsorubine du rouge mûr, gène CCS des jaunes, désaccord PSY et CHY2 pour l'orange, anthocyanes des fruits violets et presque noirs (14 fois plus de chlorophylle), brun et olive par mélange, croisement rouge par blanc à huit types de couleur. La revue écrit « capsaicin » pour capsanthine à plusieurs endroits : ces phrases sont lues d'après le nom de l'enzyme CCS.
+- Kovács et al. 2022, *Antioxidants* 11(4):637, https://pmc.ncbi.nlm.nih.gov/articles/PMC9027134/ — niveau **A**. Texte complet Europe PMC (`tmp/ft/PMC9027134.txt`), introduction : trois familles de pigments et leur rangement dans la cellule, capsanthine propre aux Capsicum.
+- Wu et al. 2026, *Food Chemistry X* 38:104336, https://pmc.ncbi.nlm.nih.gov/articles/PMC13544332/ — niveau **A**. Texte complet Europe PMC (`tmp/ft/PMC13544332.txt`) : huit piments de trois espèces, 24 échantillons, 122 composés volatils en 13 familles (45 esters, 26 terpènes), du vert herbacé au sucré et fruité, génétique plus influente que la maturité, aucune dégustation.
+- Trovato et al. 2022, *Molecules* 27(7):2355, https://pmc.ncbi.nlm.nih.gov/articles/PMC9040714/ — niveau **A**. Texte complet Europe PMC (`tmp/ft/PMC9040714.txt`) : 17 variétés de trois espèces, 269 composés, analyse sensorielle de dix personnes, chinense plus intense et exotique, notes de vanille, de beurre et de fromage, laitage et fromage bleu des baccatum sans effet sur l'arôme perçu.
+- Photos Commons, licence et auteur lus par l'API : *Capsicum baccatum in Saúde flea market, São Paulo, Brazil.jpg* (Wilfredo Rodríguez, CC BY-SA 4.0, description « piments de types variés »), *Capsicum annuum fruits IMGP0044.jpg* (Nikodem Nijaki, CC BY-SA 3.0).
+
+Tentés sans succès ou non utilisés :
+- Aucune source lue ne relie la forme ou la couleur d'un fruit à son piquant ni à son goût : les pages le disent.
+- Bosland et Votava 2000 et DeWitt et Bosland 1997 et 2009 (types de fruits) : cités seulement d'après la monographie, non ouverts.
+- La note de goût des fiches ne dépend d'aucune mesure d'arôme (règle de `docs/content/taste-reputation-notes.md`, document interne : il explique le raisonnement du guide, il n'est pas cité comme source).
