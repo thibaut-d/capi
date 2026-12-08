@@ -26,7 +26,8 @@
     "changer-une-solution-nutritive",
     "produits-de-culture-et-securite",
     "que-faire-en-cas-de-contact-avec-les-yeux",
-    "securite-electrique-et-eau"
+    "securite-electrique-et-eau",
+    "temperature-de-la-solution"
   ],
   "tags": [
     "hydroponie",
@@ -53,17 +54,23 @@
           },
           {
             "fr": "Si le produit touche la peau ou les yeux, rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil."
+          },
+          {
+            "fr": "Pour l'œil, rince au moins 15 minutes, 20 si possible, et ne le frotte pas."
           }
         ],
         "dont": [
           {
             "fr": "Ne verse jamais un concentré dans l'autre, et ne mélange jamais deux produits purs."
+          },
+          {
+            "fr": "Un adulte ne verse jamais d'eau dans un acide : il verse l'acide dans l'eau."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Penn State : les engrais sont des sels qui peuvent corroder certains matériaux, d'où deux bacs pour les concentrés. Les gants, les lunettes, le rangement fermé et étiqueté hors de portée des enfants sont donnés par prudence, sans source A à C lue sur les engrais de culture. Pour les produits de pH, la fiche de sécurité d'un acidifiant du commerce (grade D, un seul produit) indique de l'acide phosphorique à 40-45 %, « Danger », corrosif pour la peau, les yeux et les métaux, gants et protection des yeux, rinçage d'au moins 20 minutes. Le geste pour l'œil est celui de la page Que faire en cas de contact avec les yeux."
+          "fr": "Penn State : les engrais sont des sels qui peuvent corroder certains matériaux, d'où de l'inox pour agiter. Pour les concentrés, deux bacs, car à forte concentration certains nutriments forment des précipités qui peuvent boucher les goutteurs. Les gants, les lunettes, le rangement fermé et étiqueté hors de portée des enfants sont donnés par prudence, sans source A à C lue sur les engrais de culture. Pour les produits de pH, la fiche de sécurité d'un acidifiant du commerce (grade D, un seul produit) indique de l'acide phosphorique à 40-45 %, « Danger », corrosif pour la peau, les yeux et les métaux, gants et protection des yeux, rinçage d'au moins 20 minutes. Le geste pour l'œil est celui de la page Que faire en cas de contact avec les yeux. Les 15 à 20 minutes de rinçage de l'œil et la règle de verser l'acide dans l'eau sont celles des pages EC en hydroponie et pH en hydroponie (Comprendre le pH)."
         },
         "sources": [
           {
@@ -72,7 +79,7 @@
             "grade": "B"
           },
           {
-            "label": "Emerald Harvest, pH Down Premium pH Acidifier, fiche de sécurité (SDS), 22 octobre 2019",
+            "label": "Fiche de sécurité d'un acidifiant du commerce (fabricant, 2019)",
             "url": "https://s3.amazonaws.com/hydrofarmpubdocs/480-ph-down-sds-2019-10-22.pdf",
             "grade": "D"
           }
@@ -139,7 +146,7 @@
       },
       "details": {
         "text": {
-          "fr": "Oklahoma State : brasser la solution et laisser la lecture se stabiliser, ce qui peut prendre quelques minutes. Penn State : l'agitation améliore la dissolution, et la solubilité dépend de la température de l'eau (un engrais se dissout mieux dans une eau plus chaude). Pour de grands bacs, un agitateur à moteur est cité. La page ne fixe aucune durée de brassage : elle suit la notice et l'aspect de l'eau, claire quand tout est dissous (bon sens, par prudence)."
+          "fr": "Oklahoma State : brasser la solution et laisser la lecture se stabiliser, ce qui peut prendre quelques minutes. Penn State : l'agitation améliore la dissolution, et la solubilité dépend de la température de l'eau (un engrais se dissout mieux dans une eau plus chaude). Pour de grands bacs, un agitateur à moteur est cité. La page ne fixe aucune durée de brassage : elle suit la notice et l'aspect de l'eau, claire quand tout est dissous (bon sens, par prudence). Une solution trop chaude garde moins d'oxygène : la laisser revenir à 20-24 °C avant de remplir le bac (repère de la page Température de la solution)."
         },
         "sources": [
           {
@@ -168,6 +175,9 @@
         "kind": "stepFlow",
         "items": [
           {
+            "fr": "Étalonne l'appareil avec son liquide de réglage : un adulte choisit le liquide."
+          },
+          {
             "fr": "Mesure l'EC. Trop haute, ajoute de l'eau. Trop basse, un adulte ajoute un peu de concentré."
           },
           {
@@ -177,16 +187,13 @@
             "fr": "Quand l'EC est dans la plage, mesure le pH."
           },
           {
-            "fr": "Un adulte corrige le pH petit à petit, en attendant entre deux ajouts."
-          },
-          {
-            "fr": "Remesure le lendemain, à la même heure."
+            "fr": "Un adulte corrige le pH petit à petit, en attendant entre deux ajouts. Remesure le lendemain, à la même heure."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Oklahoma State : le pH se vérifie toujours après avoir amené l'EC dans la plage. Si la lecture d'EC est trop haute, on dilue avec de l'eau ; si elle est trop basse, on ajoute du concentré, en brassant et en attendant que la lecture se stabilise. Pour le pH trop haut : acide phosphorique, acide citrique, vinaigre ou produit « pH moins » ajoutés lentement, en attendant plusieurs minutes entre deux ajouts ; trop bas : hydroxyde ou carbonate de potassium, ou « pH plus ». Aucune dose : suivre l'étiquette. Confier ces produits à un adulte est une prudence de la page."
+          "fr": "Oklahoma State : le pH se vérifie toujours après avoir amené l'EC dans la plage. Si la lecture d'EC est trop haute, on dilue avec de l'eau ; si elle est trop basse, on ajoute du concentré, en brassant et en attendant que la lecture se stabilise. Pour le pH trop haut : acide phosphorique, acide citrique, vinaigre ou produit « pH moins » ajoutés lentement, en attendant plusieurs minutes entre deux ajouts ; trop bas : hydroxyde ou carbonate de potassium, ou « pH plus ». Aucune dose : suivre l'étiquette. Confier ces produits à un adulte est une prudence de la page. Oklahoma State commence par étalonner les sondes avec une solution tampon : voir Mesurer l'EC et Mesurer le pH."
         },
         "sources": [
           {
@@ -204,13 +211,13 @@
         "fr": "Un repère pour le piment"
       },
       "text": {
-        "fr": "Pour les piments, une fiche donne une EC de 0,8 à 1,8 mS/cm et un pH de 5,5 à 6. C'est un repère, pas une règle."
+        "fr": "Pour les piments, on donne souvent une EC de 0,8 à 1,8 mS/cm et un pH de 5,5 à 6. C'est un repère, pas une règle."
       },
       "figure": {
         "value": "0,8 – 1,8",
         "unit": "mS/cm",
         "label": {
-          "fr": "EC souvent donnée pour les piments (pH 5,5 à 6)"
+          "fr": "EC souvent donnée pour les piments, avec un pH de 5,5 à 6"
         }
       },
       "details": {
