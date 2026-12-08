@@ -1,126 +1,266 @@
 {
   "id": "kno-et-germination",
   "domain": "02-graines-et-germination",
-  "title": { "fr": "Nitrate de potassium (KNO₃) et germination" },
+  "title": {
+    "fr": "Nitrate de potassium (KNO₃) et germination"
+  },
   "level": 2,
   "scope": "piment",
   "status": "published",
-  "summary": { "fr": "Tu sauras ce que les essais disent du KNO₃ sur les graines, et pourquoi un adulte s'en occupe." },
-  "brief": { "fr": "Page d'honnêteté sur le priming au nitrate de potassium : essais de laboratoire A lus en entier (Maphalaphathwa 2025 sur un hybride annuum ; Granata 2024 sur quatre variétés italiennes ; Sundstrom 1989 jalapeño et tabasco ; essai sur un habanero, Journal of Agronomy 2021, grade B pour ses incohérences internes) : le KNO₃ accélère la levée, il ne sauve pas un lot, et frutescens ne réagit pas comme annuum. Hagroo 2019 (C) sur vieilles graines. Aucune dose visible ; conditions d'essai seulement dans les détails, jamais présentées comme consigne. Règle principale : une graine de piment germe très bien sans produit, à la bonne chaleur. Sécurité : adulte, gants et lunettes, hors de portée, jamais en récipient alimentaire, rinçage œil." },
+  "summary": {
+    "fr": "Tu sauras ce que les essais disent du KNO₃ sur les graines, et pourquoi un adulte s'en occupe."
+  },
+  "brief": {
+    "fr": "Page d'honnêteté sur le priming au nitrate de potassium : essais de laboratoire A lus en entier (Maphalaphathwa 2025 sur un hybride annuum ; Granata 2024 sur quatre variétés italiennes ; Sundstrom 1989 jalapeño et tabasco ; essai sur un habanero, Journal of Agronomy 2021, grade B pour ses incohérences internes) : le KNO₃ accélère la levée, il ne sauve pas un lot, et frutescens ne réagit pas comme annuum. Hagroo 2019 (C) sur vieilles graines. Aucune dose visible ; conditions d'essai seulement dans les détails, jamais présentées comme consigne. Règle principale : une graine de piment germe très bien sans produit, à la bonne chaleur. Sécurité : adulte, gants et lunettes, hors de portée, jamais en récipient alimentaire, rinçage œil."
+  },
   "body": [],
-  "related": ["trempage-des-graines", "reveiller-une-vieille-graine", "pourquoi-une-graine-ne-germe-pas", "combien-de-temps-pour-germer", "temperature-de-germination", "produits-de-culture-et-securite", "que-faire-en-cas-de-contact-avec-les-yeux", "ga-et-germination", "germination"],
-  "tags": ["germination", "graine", "kno3", "nitrate-de-potassium", "priming", "securite"],
+  "related": [
+    "trempage-des-graines",
+    "reveiller-une-vieille-graine",
+    "pourquoi-une-graine-ne-germe-pas",
+    "combien-de-temps-pour-germer",
+    "temperature-de-germination",
+    "produits-de-culture-et-securite",
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "ga-et-germination",
+    "germination"
+  ],
+  "tags": [
+    "germination",
+    "graine",
+    "kno3",
+    "nitrate-de-potassium",
+    "priming",
+    "securite"
+  ],
   "screens": [
     {
       "id": "c-est-quoi",
       "icon": "flask",
-      "title": { "fr": "Le KNO₃, c'est quoi ?" },
-      "text": { "fr": "Le nitrate de potassium, ou KNO₃, est une poudre de chimie. En laboratoire, on y trempe des graines avant de les semer : c'est l'amorçage." },
+      "title": {
+        "fr": "Le KNO₃, c'est quoi ?"
+      },
+      "text": {
+        "fr": "Le nitrate de potassium, ou KNO₃, est un sel de chimie vendu en poudre. En laboratoire, on y trempe des graines avant de les semer : c'est l'amorçage."
+      },
       "details": {
-        "text": { "fr": "L'amorçage (priming en anglais) est un trempage dans l'eau ou dans une solution, qui prépare la graine à germer. Dans l'essai de Granata et coll. 2024, les graines sont plongées dans l'eau ou dans la solution, puis séchées à 30 °C avant le test de germination. Le KNO₃ est l'un des sels testés ; l'eau seule est une autre forme d'amorçage (voir « Trempage des graines »)." },
+        "text": {
+          "fr": "L'amorçage (priming en anglais) est un trempage dans l'eau ou dans une solution, qui prépare la graine à germer. Dans l'essai de Granata et coll. 2024, les graines sont plongées dans l'eau ou dans la solution, puis séchées à 30 °C avant le test de germination. Le KNO₃ est l'un des sels testés ; l'eau seule est une autre forme d'amorçage (voir « Trempage des graines »)."
+        },
         "sources": [
-          { "label": "Granata et coll. 2024, PeerJ, seed priming in four neglected cultivars of Capsicum annuum", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11526797/", "grade": "A" }
+          {
+            "label": "Granata et coll. 2024, PeerJ, seed priming in four neglected cultivars of Capsicum annuum",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11526797/",
+            "grade": "A"
+          }
         ]
       }
     },
     {
       "id": "ce-que-disent-les-essais",
       "icon": "science",
-      "title": { "fr": "Ce que disent les essais" },
-      "text": { "fr": "Dans des essais de laboratoire, des graines de piment amorcées au KNO₃ ont levé plus vite que des graines non traitées. Le nombre final de graines levées n'a pas toujours changé." },
+      "title": {
+        "fr": "Ce que disent les essais"
+      },
+      "text": {
+        "fr": "Dans des essais de laboratoire, des graines de piment amorcées au KNO₃ ont germé plus vite que des graines non traitées. Le nombre final de graines germées n'a pas toujours changé."
+      },
       "details": {
-        "text": { "fr": "Conditions d'essai, jamais des consignes : cette page ne donne aucune dose à utiliser. Maphalaphathwa et Nciizah 2025, Frontiers in Plant Science (texte intégral lu) : hybride F1 de Capsicum annuum, 30 graines par répétition sur papier à 25 °C, KNO₃ à 2,5, 5 et 10 g/L pendant 6, 12 ou 24 heures, comparé à l'eau seule. Énergie germinative (graines levées tôt) : 48,9 % pour 10 g/L, 41,1 % pour 5 g/L, 36,3 % pour 2,5 g/L, contre 28,1 % pour l'eau. Le résumé de l'article met pourtant l'oxyde de zinc en tête, et le texte contient des incohérences de chiffres : à lire avec prudence. Granata et coll. 2024, PeerJ (texte intégral lu) : quatre variétés italiennes d'annuum, KNO₃ à 2, 4 et 6 % pendant 24, 48 ou 96 heures, séchage à 30 °C, papier à 20 °C dans le noir ; tous les amorçages ont raccourci le temps moyen de germination, surtout 6 % pendant 96 heures et 4 % pendant 48 heures, mais les pourcentages ne sont pas donnés dans le texte. Essai sur un habanero (C. chinense, Journal of Agronomy 2021, texte lu, grade B car ses tableaux et son texte ne concordent pas toujours) : KNO₃ à 3 % pendant 24 heures, 62 % des graines levées cinq jours après la première, contre 16 % sans traitement ; au final 86 % contre 86 %, sans différence significative. Sundstrom et Edwards 1989, HortScience (texte intégral lu) : sur un jalapeño, l'amorçage n'a pas changé le pourcentage de levée mais a augmenté la vitesse." },
+        "text": {
+          "fr": "Conditions d'essai, jamais des consignes : cette page ne donne aucune dose à utiliser. Maphalaphathwa et Nciizah 2025, Frontiers in Plant Science (texte intégral lu) : hybride F1 de Capsicum annuum, 30 graines par répétition sur papier à 25 °C, KNO₃ à 2,5, 5 et 10 g/L pendant 6, 12 ou 24 heures, comparé à l'eau seule. Énergie germinative (graines levées tôt) : 48,9 % pour 10 g/L, 41,1 % pour 5 g/L, 36,3 % pour 2,5 g/L, contre 28,1 % pour l'eau ; seule la dose la plus faible ne se distingue pas de l'eau. Le résumé de l'article met pourtant l'oxyde de zinc en tête, et le texte contient des incohérences de chiffres : à lire avec prudence. Granata et coll. 2024, PeerJ (texte intégral lu) : quatre variétés italiennes d'annuum, KNO₃ à 2, 4 et 6 % pendant 24, 48 ou 96 heures, séchage à 30 °C, papier à 20 °C dans le noir ; tous les amorçages à l'eau ou au sel ont raccourci le temps moyen de germination (l'amorçage à l'acide, lui, a empêché la germination et a été écarté), surtout 6 % pendant 96 heures et 4 % pendant 48 heures, mais les pourcentages ne sont pas donnés dans le texte. Essai sur un habanero (C. chinense, Journal of Agronomy 2021, texte lu, grade B car ses tableaux et son texte ne concordent pas toujours) : KNO₃ à 3 % pendant 24 heures, 62 % des graines levées cinq jours après la première, contre 16 % sans traitement ; au final 86 % contre 86 %, sans différence significative. Sundstrom et Edwards 1989, HortScience (texte intégral lu) : sur un jalapeño, l'amorçage n'a pas changé le pourcentage de levée mais a augmenté la vitesse."
+        },
         "sources": [
-          { "label": "Maphalaphathwa et Nciizah 2025, Frontiers in Plant Science, KNO₃ et ZnO sur un hybride annuum", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12162978/", "grade": "A" },
-          { "label": "Granata et coll. 2024, PeerJ", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11526797/", "grade": "A" },
-          { "label": "Scarification of Seeds of Capsicum chinense Jacq., Journal of Agronomy 2021", "url": "https://scialert.net/fulltext/?doi=ja.2021.25.34", "grade": "B" },
-          { "label": "Sundstrom et Edwards 1989, HortScience 24(2)", "url": "https://doi.org/10.21273/hortsci.24.2.343", "grade": "A" }
+          {
+            "label": "Maphalaphathwa et Nciizah 2025, Frontiers in Plant Science, KNO₃ et ZnO sur un hybride annuum",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12162978/",
+            "grade": "A"
+          },
+          {
+            "label": "Granata et coll. 2024, PeerJ",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11526797/",
+            "grade": "A"
+          },
+          {
+            "label": "Scarification of Seeds of Capsicum chinense Jacq., Journal of Agronomy 2021",
+            "url": "https://scialert.net/fulltext/?doi=ja.2021.25.34",
+            "grade": "B"
+          },
+          {
+            "label": "Sundstrom et Edwards 1989, HortScience 24(2)",
+            "url": "https://doi.org/10.21273/hortsci.24.2.343",
+            "grade": "A"
+          }
         ]
       }
     },
     {
       "id": "en-labo",
       "icon": "search",
-      "title": { "fr": "Des essais de laboratoire" },
-      "text": { "fr": "Ces essais se font en laboratoire, sur papier humide ou en eau aérée, avec une ou quelques variétés. Ce que ça donne chez toi, avec ton terreau et ton lot, reste inconnu." },
+      "title": {
+        "fr": "Des essais de laboratoire"
+      },
+      "text": {
+        "fr": "Ces essais se font en laboratoire, sur papier humide ou en eau aérée, avec une ou quelques variétés. Ce que ça donne chez toi, avec ton terreau et ton lot, reste inconnu."
+      },
       "details": {
-        "text": { "fr": "Les quatre essais lus utilisent du papier humide ou de l'eau aérée à 20 ou 25 °C, des graines souvent séchées après le bain, et un ou quatre lots de graines (un hybride annuum, quatre variétés italiennes, un jalapeño et un tabasco, un habanero). Maphalaphathwa et Nciizah ont aussi semé en pots de serre, mais le texte lu ne donne pas l'effet du KNO₃ seul à cette étape. Aucun essai lu n'a testé un piment très fort en pot de maison. Rien ne permet donc de promettre un gain pour un semis ordinaire." },
+        "text": {
+          "fr": "Les quatre essais lus utilisent du papier humide ou de l'eau aérée à 20 ou 25 °C, des graines souvent séchées après le bain, et un ou quatre lots de graines (un hybride annuum, quatre variétés italiennes, un jalapeño et un tabasco, un habanero). Maphalaphathwa et Nciizah ont aussi semé en pots de serre, mais le texte lu ne donne pas l'effet du KNO₃ seul à cette étape. Aucun essai lu n'a testé un piment très fort en pot de maison. Rien ne permet donc de promettre un gain pour un semis ordinaire."
+        },
         "sources": [
-          { "label": "Maphalaphathwa et Nciizah 2025, Frontiers in Plant Science", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12162978/", "grade": "A" },
-          { "label": "Granata et coll. 2024, PeerJ", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11526797/", "grade": "A" },
-          { "label": "Sundstrom et Edwards 1989, HortScience 24(2)", "url": "https://doi.org/10.21273/hortsci.24.2.343", "grade": "A" }
+          {
+            "label": "Maphalaphathwa et Nciizah 2025, Frontiers in Plant Science",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12162978/",
+            "grade": "A"
+          },
+          {
+            "label": "Granata et coll. 2024, PeerJ",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11526797/",
+            "grade": "A"
+          },
+          {
+            "label": "Sundstrom et Edwards 1989, HortScience 24(2)",
+            "url": "https://doi.org/10.21273/hortsci.24.2.343",
+            "grade": "A"
+          }
         ]
       }
     },
     {
       "id": "pas-pareil-pour-tous",
       "icon": "species",
-      "title": { "fr": "Pas pareil pour tous" },
-      "text": { "fr": "Tous les piments ne réagissent pas pareil. Sur un tabasco, les auteurs jugent l'amorçage inutile pour lever des plants au champ." },
+      "title": {
+        "fr": "Pas pareil pour tous"
+      },
+      "text": {
+        "fr": "Tous les piments ne réagissent pas pareil : sur un tabasco, l'amorçage ne sert pas au champ. Sur un piment sauvage, un long bain a baissé la germination."
+      },
       "details": {
-        "text": { "fr": "Sundstrom et Edwards 1989 : jalapeño (Capsicum annuum) et tabasco (C. frutescens) amorcés 144 heures en solution aérée de KNO₃ à 3,0 et 2,75 %, à 25 °C, dans le noir. Le jalapeño lève plus vite sans lever davantage. Le tabasco lève davantage et plus vite, mais sa respiration est freinée par l'amorçage, et les auteurs écrivent que ces données confirment des observations plus anciennes : l'amorçage n'est pas utile à la levée au champ du tabasco. Granata et coll. 2024 rappellent aussi un essai plus ancien où l'amorçage au KNO₃ avait baissé la levée finale (88 % contre 95 %) : repris de leur texte, non relu à la source, espèce non précisée." },
+        "text": {
+          "fr": "Sundstrom et Edwards 1989 : jalapeño (Capsicum annuum) et tabasco (C. frutescens) amorcés 144 heures en solution aérée de KNO₃ à 3,0 et 2,75 %, à 25 °C, dans le noir. Le jalapeño lève plus vite sans lever davantage. Le tabasco lève davantage et plus vite : son lot non traité ne germait qu'à 48 % sur papier, contre 93 % amorcé, et le jalapeño témoin était à 98 % contre 94 % amorcé. Mais les auteurs notent que la germination sur papier ne se retrouve ni en serre ni au champ, et sa respiration est freinée par l'amorçage, et les auteurs écrivent que ces données confirment des observations plus anciennes : l'amorçage n'est pas utile à la levée au champ du tabasco. Alcalá-Rico et coll. 2019 (texte intégral lu) : sur du piquin sauvage semé directement, un trempage de 168 heures dans du KNO₃ à 3 % a donné 8,7 % de levée, contre 23,3 % sans traitement. Granata et coll. 2024 rappellent aussi un essai plus ancien (Smith et Cobb 1991) où l'amorçage au KNO₃ avait baissé la levée finale de graines de piment (88 % contre 95 %) : repris de leur texte, non relu à la source, espèce non précisée."
+        },
         "sources": [
-          { "label": "Sundstrom et Edwards 1989, HortScience 24(2)", "url": "https://doi.org/10.21273/hortsci.24.2.343", "grade": "A" },
-          { "label": "Granata et coll. 2024, PeerJ", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11526797/", "grade": "A" }
+          {
+            "label": "Sundstrom et Edwards 1989, HortScience 24(2)",
+            "url": "https://doi.org/10.21273/hortsci.24.2.343",
+            "grade": "A"
+          },
+          {
+            "label": "Granata et coll. 2024, PeerJ",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11526797/",
+            "grade": "A"
+          },
+          {
+            "label": "Alcalá-Rico et coll. 2019, Agronomy 9(6), piquin et traitements de pré-germination",
+            "url": "https://www.mdpi.com/2073-4395/9/6/325",
+            "grade": "A"
+          }
         ]
       }
     },
     {
       "id": "vieilles-graines",
       "icon": "hourglass",
-      "title": { "fr": "Et une vieille graine ?" },
-      "text": { "fr": "Sur des graines gardées un an à la pièce, le KNO₃ a fait lever 52 % des graines contre 38 %. Des graines gardées au frigo en donnaient 79 %." },
+      "title": {
+        "fr": "Et une vieille graine ?"
+      },
+      "text": {
+        "fr": "Dans un essai sur des graines gardées un an à la pièce, le KNO₃ a fait germer 52 % des graines contre 38 %. Des graines gardées au frigo en donnaient 79 %."
+      },
       "details": {
-        "text": { "fr": "Hagroo et Johal 2019 (actes de conférence, texte intégral lu, grade C) : hybride CH-27, graines gardées 12 mois à la pièce, 38 % de levée, puis trempées 12 ou 24 heures dans quatre solutions, dont le KNO₃, le meilleur, à 52 % ; les graines gardées au frigo atteignaient 79 %. Deux génotypes, un laboratoire : un ordre de grandeur. Voir « Réveiller une vieille graine » pour l'ensemble de l'essai ; la page ne donne ici aucune dose." },
+        "text": {
+          "fr": "Hagroo et Johal 2019 (actes de conférence, texte intégral lu, grade C) : hybride CH-27, graines gardées 12 mois à la pièce, 38 % de levée, puis trempées 12 ou 24 heures dans quatre solutions, dont le KNO₃, le meilleur, à 52 % ; les graines gardées au frigo atteignaient 79 %. Deux génotypes, un laboratoire : un ordre de grandeur. Voir « Réveiller une vieille graine » pour l'ensemble de l'essai ; la page ne donne ici aucune dose."
+        },
         "sources": [
-          { "label": "Hagroo et Johal 2019, Journal of Pharmacognosy and Phytochemistry, effet de l'amorçage sur des graines vieillies de piment", "url": "https://www.phytojournal.com/archives/2019/vol8issue1S/PartM/Sp-8-1-137-649.pdf", "grade": "C" }
+          {
+            "label": "Hagroo et Johal 2019, Journal of Pharmacognosy and Phytochemistry, effet de l'amorçage sur des graines vieillies de piment",
+            "url": "https://www.phytojournal.com/archives/2019/vol8issue1S/PartM/Sp-8-1-137-649.pdf",
+            "grade": "C"
+          }
         ]
       }
     },
     {
       "id": "chaleur-d-abord",
       "icon": "thermometer",
-      "figure": { "value": "8", "unit": "jours", "label": { "fr": "à 25 °C, sans aucun produit" } },
-      "title": { "fr": "La chaleur d'abord" },
-      "text": { "fr": "Une graine de piment germe très bien sans aucun produit, à la bonne chaleur. Règle d'abord la chaleur du terreau, avant de penser à un produit." },
+      "figure": {
+        "value": "1 à 4",
+        "unit": "semaines",
+        "label": {
+          "fr": "pour un piment, selon la chaleur"
+        }
+      },
+      "title": {
+        "fr": "La chaleur d'abord"
+      },
+      "text": {
+        "fr": "Une graine de piment germe très bien sans aucun produit, à la bonne chaleur. Règle d'abord la chaleur du terreau, avant de penser à un produit."
+      },
       "details": {
-        "text": { "fr": "INRAE ePhytia, fiche Poivron (grade B) : durée de germination de 25 jours à 15 °C, 13 jours à 20 °C, 8 jours à 25-30 °C et 9 jours à 35 °C. Un poivron n'est pas un piment fort : voir « Température de germination » et « Combien de temps pour germer ? ». « Avant de penser à un produit » est une prudence de la page : aucun essai lu ne compare le KNO₃ à un simple réglage de la chaleur." },
+        "text": {
+          "fr": "La page « Combien de temps pour germer ? » donne une à quatre semaines pour un piment selon la chaleur du terreau, jusqu'à cinq pour certains chinense. INRAE ePhytia, fiche Poivron (grade B), pour le poivron seulement : durée de germination de 25 jours à 15 °C, 13 jours à 20 °C, 8 jours à 25-30 °C et 9 jours à 35 °C. Ces 8 jours sont un meilleur cas de poivron, pas un délai de piment fort : voir « Température de germination » et « Combien de temps pour germer ? ». « Avant de penser à un produit » est une prudence de la page : aucun essai lu ne compare le KNO₃ à un simple réglage de la chaleur."
+        },
         "sources": [
-          { "label": "INRAE ePhytia / Tropilég, fiche Poivron (2021)", "url": "https://ephytia.inrae.fr/fr/C/23963/Tropileg-Poivron", "grade": "B" }
+          {
+            "label": "INRAE ePhytia / Tropilég, fiche Poivron (2021)",
+            "url": "https://ephytia.inrae.fr/fr/C/23963/Tropileg-Poivron",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "un-adulte",
       "icon": "glove",
-      "title": { "fr": "Un adulte, jamais l'enfant" },
-      "text": { "fr": "Le KNO₃ est une poudre de chimie : seul un adulte la prépare et la manipule, avec gants et lunettes. Aucun produit n'est pour l'enfant." },
+      "title": {
+        "fr": "Un adulte, jamais l'enfant"
+      },
+      "text": {
+        "fr": "Le KNO₃ est une poudre de chimie : seul un adulte la prépare et la manipule, avec gants et lunettes. Aucun produit n'est pour l'enfant."
+      },
       "block": {
         "kind": "doDont",
         "do": [
-          { "fr": "L'adulte met gants et lunettes avant d'ouvrir la poudre." },
-          { "fr": "Il la range dans son emballage d'origine, hors de portée, loin de tout ce qui brûle." }
+          {
+            "fr": "L'adulte met gants et lunettes avant d'ouvrir la poudre."
+          },
+          {
+            "fr": "Il la range dans son emballage d'origine, hors de portée, loin de tout ce qui brûle."
+          }
         ],
         "dont": [
-          { "fr": "Ne mets jamais le KNO₃ dans un récipient alimentaire ou une bouteille de boisson." },
-          { "fr": "L'enfant ne touche ni la poudre ni le bain." }
+          {
+            "fr": "Ne mets jamais le KNO₃ dans un récipient alimentaire ou une bouteille de boisson."
+          },
+          {
+            "fr": "L'enfant ne touche ni la poudre ni le bain."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Ces consignes sont des prudences de la page, les mêmes que dans « Produits de culture et sécurité » (gants et lunettes pour ouvrir une poudre, emballage d'origine, jamais dans une bouteille de boisson, KNO₃ qui peut aggraver un incendie). Les essais lus ne parlent pas de sécurité. L'étiquette et la fiche de sécurité du produit acheté font foi." },
+        "text": {
+          "fr": "Ces consignes sont des prudences de la page, les mêmes que dans « Produits de culture et sécurité » (gants et lunettes pour ouvrir une poudre, emballage d'origine, jamais dans une bouteille de boisson, KNO₃ qui peut aggraver un incendie). Les essais lus ne parlent pas de sécurité. L'étiquette et la fiche de sécurité du produit acheté font foi."
+        },
         "sources": []
       }
     },
     {
       "id": "si-ca-touche-l-oeil",
       "icon": "eye",
-      "title": { "fr": "Si ça touche l'œil" },
-      "text": { "fr": "Rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil." },
+      "title": {
+        "fr": "Si ça touche l'œil"
+      },
+      "text": {
+        "fr": "Rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "La suite est dans « Que faire en cas de contact avec les yeux ? »." },
-          { "fr": "Ensuite, un adulte appelle un médecin ou le centre antipoison." }
+          {
+            "fr": "La suite est dans « Que faire en cas de contact avec les yeux ? »."
+          },
+          {
+            "fr": "Ensuite, un adulte appelle un médecin ou le centre antipoison."
+          }
         ]
       }
     }

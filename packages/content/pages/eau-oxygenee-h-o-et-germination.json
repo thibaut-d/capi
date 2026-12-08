@@ -1,127 +1,254 @@
 {
   "id": "eau-oxygenee-h-o-et-germination",
   "domain": "02-graines-et-germination",
-  "title": { "fr": "Eau oxygénée (H₂O₂) et germination" },
+  "title": {
+    "fr": "Eau oxygénée (H₂O₂) et germination"
+  },
   "level": 2,
   "scope": "piment",
   "status": "published",
-  "summary": { "fr": "Tu sauras ce que les essais disent de l'eau oxygénée sur les graines, et pourquoi un adulte s'en occupe." },
-  "brief": { "fr": "Page d'honnêteté, usage ponctuel jamais systématique. Gammoudi et coll. 2021 (A, résumé lu) : H₂O₂ très dilué, levée plus rapide et plus régulière sous sel ou sécheresse simulée, annuum. Alcalá-Rico 2019 (A, texte lu) : H₂O₂ bien plus concentré, 5,2 % contre 23,3 % sans traitement sur du piquin sauvage. Pavlis (D, test maison) : aucun gain de vitesse. Aucune dose de désinfection lue (cohérent avec « Désinfecter les graines »). Concentrations seulement dans les détails, comme conditions d'essai A. Règle principale : une graine de piment germe très bien sans aucun produit, à la bonne chaleur. Sécurité (Poison Control, B) : adulte, gants et lunettes, hors de portée, jamais en récipient alimentaire, rinçage œil." },
+  "summary": {
+    "fr": "Tu sauras ce que les essais disent de l'eau oxygénée sur les graines, et pourquoi un adulte s'en occupe."
+  },
+  "brief": {
+    "fr": "Page d'honnêteté, usage ponctuel jamais systématique. Gammoudi et coll. 2021 (A, résumé lu) : H₂O₂ très dilué, levée plus rapide et plus régulière sous sel ou sécheresse simulée, annuum. Alcalá-Rico 2019 (A, texte lu) : H₂O₂ bien plus concentré, 5,2 % contre 23,3 % sans traitement sur du piquin sauvage. Pavlis (D, test maison) : aucun gain de vitesse. Aucune dose de désinfection lue (cohérent avec « Désinfecter les graines »). Concentrations seulement dans les détails, comme conditions d'essai A. Règle principale : une graine de piment germe très bien sans aucun produit, à la bonne chaleur. Sécurité (Poison Control, B) : adulte, gants et lunettes, hors de portée, jamais en récipient alimentaire, rinçage œil."
+  },
   "body": [],
-  "related": ["desinfecter-les-graines", "trempage-des-graines", "reveiller-une-vieille-graine", "pourquoi-une-graine-ne-germe-pas", "temperature-de-germination", "combien-de-temps-pour-germer", "produits-de-culture-et-securite", "que-faire-en-cas-de-contact-avec-les-yeux", "kno-et-germination", "ga-et-germination", "germination"],
-  "tags": ["germination", "graine", "eau-oxygenee", "h2o2", "peroxyde", "securite"],
+  "related": [
+    "desinfecter-les-graines",
+    "trempage-des-graines",
+    "reveiller-une-vieille-graine",
+    "pourquoi-une-graine-ne-germe-pas",
+    "temperature-de-germination",
+    "combien-de-temps-pour-germer",
+    "produits-de-culture-et-securite",
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "kno-et-germination",
+    "ga-et-germination",
+    "germination"
+  ],
+  "tags": [
+    "germination",
+    "graine",
+    "eau-oxygenee",
+    "h2o2",
+    "peroxyde",
+    "securite"
+  ],
   "screens": [
     {
       "id": "c-est-quoi",
       "icon": "flask",
-      "title": { "fr": "L'eau oxygénée, c'est quoi ?" },
-      "text": { "fr": "L'eau oxygénée, c'est de l'eau avec du peroxyde d'hydrogène, le H₂O₂. Certains jardiniers y trempent les graines pour les aider à germer." },
+      "title": {
+        "fr": "L'eau oxygénée, c'est quoi ?"
+      },
+      "text": {
+        "fr": "L'eau oxygénée, c'est de l'eau avec du peroxyde d'hydrogène, le H₂O₂. Certains jardiniers y trempent les graines pour les aider à germer."
+      },
       "details": {
-        "text": { "fr": "ChilliChump (guide de jardinier, grade E) décrit l'eau oxygénée comme un trempage courant et écrit qu'elle n'a pas fait mieux que le thé selon son expérience, sans donnée. Pavlis (Garden Myths, grade D, test maison de 15 graines par traitement à 29-31 °C) a essayé l'eau oxygénée à 3 % pendant 10 minutes puis 1 heure : aucun traitement du test, ce produit compris, n'a raccourci le temps de germination." },
+        "text": {
+          "fr": "ChilliChump (guide de jardinier, grade E) décrit l'eau oxygénée comme un trempage courant et écrit qu'elle n'a pas fait mieux que le thé selon son expérience, sans donnée. Pavlis (Garden Myths, grade D, test maison de 15 graines par traitement à 29-31 °C) a essayé l'eau oxygénée à 3 % pendant 10 minutes puis 1 heure : aucun traitement du test, ce produit compris, n'a raccourci le temps de germination."
+        },
         "sources": [
-          { "label": "ChilliChump, Germinate chilli pepper seeds like a pro", "url": "https://chillichump.com/germinate-chilli-pepper-seeds-like-a-pro/", "grade": "E" },
-          { "label": "Pavlis, 10 ways to germinate pepper seed faster, Garden Myths (test maison)", "url": "https://www.gardenmyths.com/germinate-pepper-seed-faster/", "grade": "D" }
+          {
+            "label": "ChilliChump, Germinate chilli pepper seeds like a pro",
+            "url": "https://chillichump.com/germinate-chilli-pepper-seeds-like-a-pro/",
+            "grade": "E"
+          },
+          {
+            "label": "Pavlis, 10 ways to germinate pepper seed faster, Garden Myths (test maison)",
+            "url": "https://www.gardenmyths.com/germinate-pepper-seed-faster/",
+            "grade": "D"
+          }
         ]
       }
     },
     {
       "id": "un-bain-tres-dilue",
       "icon": "science",
-      "title": { "fr": "Un bain très dilué" },
-      "text": { "fr": "Dans un essai de laboratoire, un bain très dilué d'eau oxygénée a rendu la levée plus rapide et plus régulière. Les graines subissaient du sel ou une sécheresse simulée : sans ce stress, l'effet est inconnu." },
+      "title": {
+        "fr": "Un bain très dilué"
+      },
+      "text": {
+        "fr": "Dans un essai de laboratoire, un bain très dilué d'eau oxygénée a rendu la germination plus rapide et plus régulière. Les graines subissaient du sel ou une sécheresse simulée : sans ce stress, on ne sait pas."
+      },
       "details": {
-        "text": { "fr": "Conditions d'essai, jamais des consignes : la page ne donne aucune dose à utiliser. Gammoudi, Nagaz et Ferchichi 2021, Plant Physiology and Biochemistry (résumé lu, texte intégral non lu) : graines de Capsicum annuum trempées 24 heures dans du H₂O₂ à 1 ou 10 mM, puis mises à germer sous sel (NaCl) ou sous un produit qui simule la sécheresse (PEG). La constante d'hydrotemps, une mesure de la lenteur de levée, a baissé, surtout sous PEG ; la dispersion a baissé dans les deux cas, donc une levée plus régulière ; sous sel, l'amorçage semble améliorer la tolérance. Conversion de la page : 10 mM équivaut à environ 0,03 % de H₂O₂, 1 mM à environ 0,003 %. Le résumé lu ne parle ni de graines sans stress ni de la levée finale." },
+        "text": {
+          "fr": "Conditions d'essai, jamais des consignes : la page ne donne aucune dose à utiliser. Gammoudi, Nagaz et Ferchichi 2021, Plant Physiology and Biochemistry (résumé lu, texte intégral non lu) : graines de Capsicum annuum trempées 24 heures dans du H₂O₂ à 1 ou 10 mM, puis mises à germer sous sel (NaCl) ou sous un produit qui simule la sécheresse (PEG). La constante d'hydrotemps, une mesure de la lenteur de levée, a baissé, surtout sous PEG ; la dispersion a baissé dans les deux cas, donc une levée plus régulière ; sous sel, l'amorçage semble améliorer la tolérance, alors que l'effet sur le seuil de tolérance à l'eau est opposé sous PEG. Conversion de la page : 10 mM équivaut à environ 0,03 % de H₂O₂, 1 mM à environ 0,003 %. Le résumé lu ne parle ni de graines sans stress ni de la levée finale."
+        },
         "sources": [
-          { "label": "Gammoudi, Nagaz et Ferchichi 2021, Plant Physiology and Biochemistry 167", "url": "https://doi.org/10.1016/j.plaphy.2021.09.025", "grade": "A" }
+          {
+            "label": "Gammoudi, Nagaz et Ferchichi 2021, Plant Physiology and Biochemistry 167",
+            "url": "https://doi.org/10.1016/j.plaphy.2021.09.025",
+            "grade": "A"
+          }
         ]
       }
     },
     {
       "id": "trop-concentre",
       "icon": "scales",
-      "title": { "fr": "Quand c'est trop fort" },
-      "text": { "fr": "Dans un autre essai, avec un bain bien plus concentré, 5 % des graines ont levé contre 23 % sans traitement. C'était du piment sauvage, mais la dose compte." },
+      "title": {
+        "fr": "Quand c'est trop fort"
+      },
+      "text": {
+        "fr": "Dans un autre essai, avec un bain bien plus concentré, 5 % des graines ont germé contre 23 % sans traitement. C'était du piment sauvage, mais la dose compte."
+      },
       "details": {
-        "text": { "fr": "Alcalá-Rico et coll. 2019, Agronomy (texte intégral lu) : génotypes sauvages de Capsicum annuum var. glabriusculum, graines semées directement après 24 heures de trempage dans du H₂O₂ à 3 % : 5,2 % de levée, contre 23,3 % pour les graines non traitées ; H₂O₂ puis hormone : 13,8 %. L'article ne précise pas si les 3 % sont en masse ou en volume. 3 % est environ 90 fois la concentration forte de l'essai précédent (10 mM). Deux essais sur deux piments différents, avec des conditions différentes : on ne peut pas tracer de courbe, seulement dire que la dose change le résultat. Pavlis (grade D) n'a vu aucun gain de vitesse avec 3 % pendant 10 minutes ou 1 heure." },
+        "text": {
+          "fr": "Alcalá-Rico et coll. 2019, Agronomy (texte intégral lu) : génotypes sauvages de Capsicum annuum var. glabriusculum, graines semées directement après 24 heures de trempage dans du H₂O₂ à 3 % : 5,2 % de levée, contre 23,3 % pour les graines non traitées ; H₂O₂ puis hormone : 13,8 %. L'article ne précise pas si les 3 % sont en masse ou en volume. 3 % est environ 90 fois la concentration forte de l'essai précédent (10 mM). Deux essais sur deux piments différents, avec des conditions différentes : on ne peut pas tracer de courbe, seulement dire que la dose change le résultat. Pavlis (grade D) n'a vu aucun gain de vitesse avec 3 % pendant 10 minutes ou 1 heure."
+        },
         "sources": [
-          { "label": "Alcalá-Rico et coll. 2019, Agronomy 9(6), piquin et traitements de pré-germination", "url": "https://www.mdpi.com/2073-4395/9/6/325", "grade": "A" },
-          { "label": "Pavlis, 10 ways to germinate pepper seed faster, Garden Myths (test maison)", "url": "https://www.gardenmyths.com/germinate-pepper-seed-faster/", "grade": "D" }
+          {
+            "label": "Alcalá-Rico et coll. 2019, Agronomy 9(6), piquin et traitements de pré-germination",
+            "url": "https://www.mdpi.com/2073-4395/9/6/325",
+            "grade": "A"
+          },
+          {
+            "label": "Pavlis, 10 ways to germinate pepper seed faster, Garden Myths (test maison)",
+            "url": "https://www.gardenmyths.com/germinate-pepper-seed-faster/",
+            "grade": "D"
+          }
         ]
       }
     },
     {
       "id": "desinfecter",
       "icon": "shield",
-      "title": { "fr": "Et pour désinfecter ?" },
-      "text": { "fr": "Aucun essai lu ne donne une dose d'eau oxygénée pour désinfecter des graines de piment. Les gestes décrits sont dans « Désinfecter les graines »." },
+      "title": {
+        "fr": "Et pour désinfecter ?"
+      },
+      "text": {
+        "fr": "On ne connaît pas de dose d'eau oxygénée pour désinfecter des graines de piment. Les gestes décrits sont dans « Désinfecter les graines »."
+      },
       "details": {
-        "text": { "fr": "Les essais lus ci-dessus mesurent la levée, pas la désinfection. Cela concorde avec « Désinfecter les graines », où aucune source lue ne donne de dose de désinfection pour l'eau oxygénée. Ne pas avoir de dose ne dit pas que le produit ne désinfecte pas : cela dit seulement qu'on n'a rien à proposer." },
+        "text": {
+          "fr": "Les essais lus ci-dessus mesurent la levée, pas la désinfection. Cela concorde avec « Désinfecter les graines », où aucune source lue ne donne de dose de désinfection pour l'eau oxygénée. Ne pas avoir de dose ne dit pas que le produit ne désinfecte pas : cela dit seulement qu'on n'a rien à proposer."
+        },
         "sources": [
-          { "label": "Gammoudi, Nagaz et Ferchichi 2021, Plant Physiology and Biochemistry 167", "url": "https://doi.org/10.1016/j.plaphy.2021.09.025", "grade": "A" },
-          { "label": "Alcalá-Rico et coll. 2019, Agronomy 9(6)", "url": "https://www.mdpi.com/2073-4395/9/6/325", "grade": "A" }
+          {
+            "label": "Gammoudi, Nagaz et Ferchichi 2021, Plant Physiology and Biochemistry 167",
+            "url": "https://doi.org/10.1016/j.plaphy.2021.09.025",
+            "grade": "A"
+          },
+          {
+            "label": "Alcalá-Rico et coll. 2019, Agronomy 9(6)",
+            "url": "https://www.mdpi.com/2073-4395/9/6/325",
+            "grade": "A"
+          }
         ]
       }
     },
     {
       "id": "la-regle",
       "icon": "thermometer",
-      "title": { "fr": "La règle d'abord" },
-      "text": { "fr": "Une graine de piment germe très bien sans aucun produit, à la bonne chaleur. L'eau oxygénée n'est jamais un passage obligé." },
+      "title": {
+        "fr": "La règle d'abord"
+      },
+      "text": {
+        "fr": "Une graine de piment germe très bien sans aucun produit, à la bonne chaleur. L'eau oxygénée n'est jamais un passage obligé."
+      },
       "block": {
         "kind": "keyPoints",
         "items": [
-          { "fr": "La chaleur du terreau : voir « Température de germination »." },
-          { "fr": "Un lot qui ne lève pas : voir « Pourquoi une graine ne germe pas ? »." },
-          { "fr": "Le temps normal : voir « Combien de temps pour germer ? »." }
+          {
+            "fr": "La chaleur du terreau : voir « Température de germination »."
+          },
+          {
+            "fr": "Un lot qui ne lève pas : voir « Pourquoi une graine ne germe pas ? »."
+          },
+          {
+            "fr": "Le temps normal : voir « Combien de temps pour germer ? »."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "« Jamais un passage obligé » est le message de la page : les essais de laboratoire lus donnent au mieux une levée plus régulière sous stress, un essai à forte dose a nui, un test maison n'a rien vu. Les commentaires de lecteurs qui rapportent de meilleurs résultats avec de l'eau oxygénée suivie de KNO₃ sont des anecdotes (grade E) sans témoin séparé pour chaque produit : ils ne sont pas repris." },
+        "text": {
+          "fr": "« Jamais un passage obligé » est le message de la page : les essais de laboratoire lus donnent au mieux une levée plus régulière sous stress, un essai à forte dose a nui, un test maison n'a rien vu. Les commentaires de lecteurs qui rapportent de meilleurs résultats avec de l'eau oxygénée suivie de KNO₃ sont des anecdotes (grade E) sans témoin séparé pour chaque produit : ils ne sont pas repris."
+        },
         "sources": [
-          { "label": "Pavlis, 10 ways to germinate pepper seed faster, Garden Myths (test maison)", "url": "https://www.gardenmyths.com/germinate-pepper-seed-faster/", "grade": "D" }
+          {
+            "label": "Pavlis, 10 ways to germinate pepper seed faster, Garden Myths (test maison)",
+            "url": "https://www.gardenmyths.com/germinate-pepper-seed-faster/",
+            "grade": "D"
+          }
         ]
       }
     },
     {
       "id": "un-adulte",
       "icon": "glove",
-      "title": { "fr": "Un adulte, jamais l'enfant" },
-      "text": { "fr": "L'eau oxygénée peut piquer les yeux et la peau, et brûler si elle est plus forte. Seul un adulte la prépare et la manipule, avec gants et lunettes." },
+      "title": {
+        "fr": "Un adulte, jamais l'enfant"
+      },
+      "text": {
+        "fr": "L'eau oxygénée peut piquer les yeux et la peau, et brûler si elle est plus forte. Seul un adulte la prépare et la manipule, avec gants et lunettes."
+      },
       "block": {
         "kind": "doDont",
         "do": [
-          { "fr": "L'adulte met gants et lunettes, et garde le flacon d'origine, hors de portée des enfants." },
-          { "fr": "Il achète seulement la version à 3 %." }
+          {
+            "fr": "L'adulte met gants et lunettes, et garde le flacon d'origine, hors de portée des enfants."
+          },
+          {
+            "fr": "Il prend seulement l'eau oxygénée vendue pour la maison, jamais une version plus forte ou « alimentaire »."
+          }
         ],
         "dont": [
-          { "fr": "Ne mets jamais l'eau oxygénée dans un récipient alimentaire ou une bouteille de boisson." },
-          { "fr": "Ne la mélange avec aucun autre produit." },
-          { "fr": "L'enfant ne touche ni le flacon ni le bain." }
+          {
+            "fr": "Ne mets jamais l'eau oxygénée dans un récipient alimentaire ou une bouteille de boisson."
+          },
+          {
+            "fr": "Ne la mélange avec aucun autre produit."
+          },
+          {
+            "fr": "L'enfant ne touche ni le flacon ni le bain."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Poison Control (grade B) : l'eau oxygénée ménagère à 3 % cause d'ordinaire une irritation légère, et peut piquer et faire pleurer l'œil ; les produits plus forts peuvent brûler la peau et les yeux ; une eau oxygénée dite « alimentaire », vers 35 %, n'est pas un aliment et peut causer de graves brûlures internes si on l'avale. Conseils de stockage de la même fiche : hors de la vue et de la portée des enfants, dans son flacon d'origine opaque, version à 3 % seulement pour la maison. « Ne la mélange avec aucun autre produit » est une prudence de la page, la même que dans « Produits de culture et sécurité » ; la fiche de Poison Control ne traite pas des mélanges. « Il achète seulement la version à 3 % » reprend le conseil de Poison Control pour la maison." },
+        "text": {
+          "fr": "Poison Control (grade B) : l'eau oxygénée ménagère à 3 % cause d'ordinaire une irritation légère, et peut piquer et faire pleurer l'œil ; les produits plus forts peuvent brûler la peau et les yeux ; une eau oxygénée dite « alimentaire », vers 35 %, n'est pas un aliment et peut causer de graves brûlures internes si on l'avale. Conseils de stockage de la même fiche : hors de la vue et de la portée des enfants, dans son flacon d'origine opaque, version à 3 % seulement pour la maison. « Ne la mélange avec aucun autre produit » est une prudence de la page, la même que dans « Produits de culture et sécurité » ; la fiche de Poison Control ne traite pas des mélanges. « L'eau oxygénée vendue pour la maison » est, d'après Poison Control, la version à 3 % ; les versions plus fortes, dont celle dite « alimentaire » (vers 35 %), sont à éviter."
+        },
         "sources": [
-          { "label": "Poison Control (poison.org), Hydrogen peroxide", "url": "https://www.poison.org/articles/hydrogen-peroxide", "grade": "B" }
+          {
+            "label": "Poison Control (poison.org), Hydrogen peroxide",
+            "url": "https://www.poison.org/articles/hydrogen-peroxide",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "si-ca-touche-l-oeil",
       "icon": "eye",
-      "title": { "fr": "Si ça touche l'œil" },
-      "text": { "fr": "Rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil." },
+      "title": {
+        "fr": "Si ça touche l'œil"
+      },
+      "text": {
+        "fr": "Rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "La suite est dans « Que faire en cas de contact avec les yeux ? »." },
-          { "fr": "Ensuite, un adulte appelle un médecin ou le centre antipoison." }
+          {
+            "fr": "La suite est dans « Que faire en cas de contact avec les yeux ? »."
+          },
+          {
+            "fr": "Ensuite, un adulte appelle un médecin ou le centre antipoison."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Poison Control : pour un œil touché par de l'eau oxygénée, rincer à grande eau courante pendant 15 à 20 minutes, puis appeler le centre antipoison ; à 3 %, les dégâts graves sont improbables, mais les produits plus forts peuvent brûler les yeux. La page « Que faire en cas de contact avec les yeux ? » donne la marche à suivre complète." },
+        "text": {
+          "fr": "Poison Control : pour un œil touché par de l'eau oxygénée, rincer à grande eau courante pendant 15 à 20 minutes, puis appeler le centre antipoison ; à 3 %, les dégâts graves sont improbables, mais les produits plus forts peuvent brûler les yeux. La page « Que faire en cas de contact avec les yeux ? » donne la marche à suivre complète."
+        },
         "sources": [
-          { "label": "Poison Control (poison.org), Hydrogen peroxide", "url": "https://www.poison.org/articles/hydrogen-peroxide", "grade": "B" }
+          {
+            "label": "Poison Control (poison.org), Hydrogen peroxide",
+            "url": "https://www.poison.org/articles/hydrogen-peroxide",
+            "grade": "B"
+          }
         ]
       }
     }

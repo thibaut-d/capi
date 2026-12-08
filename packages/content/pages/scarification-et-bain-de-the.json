@@ -1,103 +1,208 @@
 {
   "id": "scarification-et-bain-de-the",
   "domain": "02-graines-et-germination",
-  "title": { "fr": "Scarification et bain de thé" },
+  "title": {
+    "fr": "Scarification et bain de thé"
+  },
   "level": 2,
   "scope": "piment",
   "status": "published",
-  "summary": { "fr": "Tu sauras ce qu'on a testé en limant une graine ou en la trempant dans du thé." },
-  "brief": { "fr": "Page d'honnêteté, sans produit chimique. Watkins et Cantliffe 1983 (A) : chez le piment, la peau de la graine n'est pas le frein, c'est l'endosperme devant la radicule. Alcalá-Rico 2019 (A) : poncer seul, 9,7 % contre 23,3 % sans traitement, sur du piquin sauvage. Essais maison (D) : entailler n'apporte rien et peut faire pourrir (Pavlis) ; thé noir froid sans gain (Pavlis) ; camomille 61 % contre 78 % sans bain (Pepper Joe). Le mécanisme des tanins n'est testé nulle part (ChilliChump, E, anecdote). Aucune dose, aucun produit pour l'enfant. Règle principale : une graine de piment germe très bien sans aucun produit, à la bonne chaleur." },
+  "summary": {
+    "fr": "Tu sauras ce qu'on a testé en limant une graine ou en la trempant dans du thé."
+  },
+  "brief": {
+    "fr": "Page d'honnêteté, sans produit chimique. Watkins et Cantliffe 1983 (A) : chez le piment, la peau de la graine n'est pas le frein, c'est l'endosperme devant la radicule. Alcalá-Rico 2019 (A) : poncer seul, 9,7 % contre 23,3 % sans traitement, sur du piquin sauvage. Essais maison (D) : entailler n'apporte rien et peut faire pourrir (Pavlis) ; thé noir froid sans gain (Pavlis) ; camomille 61 % contre 78 % sans bain (Pepper Joe). Le mécanisme des tanins n'est testé nulle part (ChilliChump, E, anecdote). Aucune dose, aucun produit pour l'enfant. Règle principale : une graine de piment germe très bien sans aucun produit, à la bonne chaleur."
+  },
   "body": [],
-  "related": ["trempage-des-graines", "reveiller-une-vieille-graine", "pourquoi-une-graine-ne-germe-pas", "combien-de-temps-pour-germer", "temperature-de-germination", "tester-la-viabilite-d-un-lot", "kno-et-germination", "ga-et-germination", "germination"],
-  "tags": ["germination", "graine", "scarification", "the", "camomille", "mythe"],
+  "related": [
+    "trempage-des-graines",
+    "reveiller-une-vieille-graine",
+    "pourquoi-une-graine-ne-germe-pas",
+    "combien-de-temps-pour-germer",
+    "temperature-de-germination",
+    "tester-la-viabilite-d-un-lot",
+    "kno-et-germination",
+    "ga-et-germination",
+    "germination"
+  ],
+  "tags": [
+    "germination",
+    "graine",
+    "scarification",
+    "the",
+    "camomille",
+    "mythe"
+  ],
   "screens": [
     {
       "id": "deux-gestes",
       "icon": "scissors",
-      "title": { "fr": "Deux gestes de jardinier" },
-      "text": { "fr": "Limer ou entailler l'enveloppe d'une graine, c'est la scarifier. Tremper la graine dans du thé ou de la camomille est un autre geste censé l'aider à germer." },
+      "title": {
+        "fr": "Deux gestes de jardinier"
+      },
+      "text": {
+        "fr": "Limer ou entailler l'enveloppe d'une graine, c'est la scarifier. Tremper la graine dans du thé ou de la camomille est un autre geste censé l'aider à germer."
+      },
       "details": {
-        "text": { "fr": "ChilliChump (guide de jardinier, grade E, aucune donnée ni contrôle) conseille pour de vieilles graines un bain de thé ou de camomille de 24 à 48 heures : les tanins amolliraient l'enveloppe, et la camomille limiterait les moisissures. L'auteur cite son expérience et promet une comparaison plus tard. Le guide ne parle ni de limer ni d'entailler. Cette page regarde ce que des essais, même modestes, ont mesuré." },
+        "text": {
+          "fr": "ChilliChump (guide de jardinier, grade E, aucune donnée ni contrôle) conseille pour de vieilles graines un bain de thé ou de camomille de 24 à 48 heures : les tanins amolliraient l'enveloppe, et la camomille limiterait les moisissures. L'auteur cite son expérience et promet une comparaison plus tard. Le guide ne parle ni de limer ni d'entailler. Cette page regarde ce que des essais, même modestes, ont mesuré."
+        },
         "sources": [
-          { "label": "ChilliChump, Germinate chilli pepper seeds like a pro", "url": "https://chillichump.com/germinate-chilli-pepper-seeds-like-a-pro/", "grade": "E" }
+          {
+            "label": "ChilliChump, Germinate chilli pepper seeds like a pro",
+            "url": "https://chillichump.com/germinate-chilli-pepper-seeds-like-a-pro/",
+            "grade": "E"
+          }
         ]
       }
     },
     {
       "id": "ce-qui-freine",
       "icon": "magnifier",
-      "title": { "fr": "Ce qui freine vraiment" },
-      "text": { "fr": "Chez le piment, la peau de la graine ne freine pas la racine. C'est une couche en dessous, devant la racine, qui résiste." },
+      "title": {
+        "fr": "Ce qui freine vraiment"
+      },
+      "text": {
+        "fr": "Chez le piment, la peau de la graine ne semble pas freiner la racine. C'est une couche en dessous, devant la racine, qui résiste."
+      },
       "details": {
-        "text": { "fr": "Watkins et Cantliffe 1983, Plant Physiology (résumé lu) : chez Capsicum annuum, retirer le tégument a hâté la germination à 25 °C mais pas à 15 °C, et le tégument ne semble pas imposer de frein mécanique ; la résistance vient de l'endosperme devant la radicule, qui s'affaiblit en s'imbibant, plus vite à 25 °C. Entamer l'endosperme devant la radicule au laboratoire a raccourci le temps de germination aux deux températures. C'est un geste fin, sous loupe, qui ne se transpose pas à la maison. Un seul essai, sur du poivron annuum." },
+        "text": {
+          "fr": "Watkins et Cantliffe 1983, Plant Physiology (résumé lu) : chez Capsicum annuum, retirer le tégument a hâté la germination à 25 °C mais pas à 15 °C, et le tégument ne semble pas imposer de frein mécanique ; la résistance vient de l'endosperme devant la radicule, qui s'affaiblit en s'imbibant, plus vite à 25 °C. Entamer l'endosperme devant la radicule au laboratoire a raccourci le temps de germination aux deux températures. C'est un geste fin, sous loupe, qui ne se transpose pas à la maison. Un seul essai, sur du poivron annuum."
+        },
         "sources": [
-          { "label": "Watkins et Cantliffe 1983, Plant Physiology 72(1)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1066184/", "grade": "A" }
+          {
+            "label": "Watkins et Cantliffe 1983, Plant Physiology 72(1)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1066184/",
+            "grade": "A"
+          }
         ]
       }
     },
     {
       "id": "limer-ou-entailler",
       "icon": "scissors",
-      "title": { "fr": "Limer ou entailler ?" },
-      "text": { "fr": "Sur du piment sauvage, poncer la graine seule a fait lever 10 % des graines contre 23 % sans rien faire. Dans un essai maison, entailler les graines n'a rien apporté, et certaines ont pourri." },
+      "title": {
+        "fr": "Limer ou entailler ?"
+      },
+      "text": {
+        "fr": "Sur du piment sauvage, poncer a fait germer 10 % des graines contre 23 % sans rien faire. Entailler n'a rien apporté dans un essai maison et pourrait faire pourrir des graines."
+      },
       "block": {
         "kind": "doDont",
         "dont": [
-          { "fr": "Par prudence, ne lime pas et n'entaille pas la graine : aucun essai lu ne montre un gain." },
-          { "fr": "Une lame ne se confie pas à un enfant." }
+          {
+            "fr": "Par prudence, ne lime pas et n'entaille pas la graine : rien ne montre qu'elle germe mieux."
+          },
+          {
+            "fr": "Une lame ne se confie pas à un enfant."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Alcalá-Rico et coll. 2019, Agronomy (texte intégral lu) : génotypes sauvages de Capsicum annuum var. glabriusculum ; 30 secondes de ponçage au papier de grain 1500 : 9,7 % de levée, contre 23,3 % pour les graines non traitées ; poncer puis tremper dans un traitement hormonal a donné 34,2 %, un peu moins que l'hormone seule (40,0 %). Pavlis (Garden Myths, grade D, test maison sur 15 graines de piment de supermarché par traitement, à 29-31 °C) : graines entaillées au coupe-ongles, aucun gain de vitesse, et il avertit que certaines peuvent pourrir. « Par prudence » : la consigne est une prudence de la page, ajoutée parce qu'aucun essai lu ne montre un bénéfice et que les graines sont fragiles ; la lame est une prudence de bon sens." },
+        "text": {
+          "fr": "Alcalá-Rico et coll. 2019, Agronomy (texte intégral lu) : génotypes sauvages de Capsicum annuum var. glabriusculum ; 30 secondes de ponçage au papier de grain 1500 : 9,7 % de levée, contre 23,3 % pour les graines non traitées ; poncer puis tremper dans un traitement hormonal a donné 34,2 %, un peu moins que l'hormone seule (40,0 %). Pavlis (Garden Myths, grade D, test maison sur 15 graines de piment de supermarché par traitement, à 29-31 °C) : graines entaillées au coupe-ongles, aucun gain de vitesse, et il avertit que l'entaille peut faire pourrir des graines (il le dit d'après d'autres graines, pas d'après son test de piment). « Par prudence » : la consigne est une prudence de la page, ajoutée parce qu'rien ne montre un bénéfice et que les graines sont fragiles ; la lame est une prudence de bon sens."
+        },
         "sources": [
-          { "label": "Alcalá-Rico et coll. 2019, Agronomy 9(6), piquin et traitements de pré-germination", "url": "https://www.mdpi.com/2073-4395/9/6/325", "grade": "A" },
-          { "label": "Pavlis, 10 ways to germinate pepper seed faster, Garden Myths (test maison)", "url": "https://www.gardenmyths.com/germinate-pepper-seed-faster/", "grade": "D" }
+          {
+            "label": "Alcalá-Rico et coll. 2019, Agronomy 9(6), piquin et traitements de pré-germination",
+            "url": "https://www.mdpi.com/2073-4395/9/6/325",
+            "grade": "A"
+          },
+          {
+            "label": "Pavlis, 10 ways to germinate pepper seed faster, Garden Myths (test maison)",
+            "url": "https://www.gardenmyths.com/germinate-pepper-seed-faster/",
+            "grade": "D"
+          }
         ]
       }
     },
     {
       "id": "bain-de-the",
       "icon": "droplet",
-      "title": { "fr": "Le bain de thé" },
-      "text": { "fr": "Dans deux essais maison, un bain de thé ou de camomille n'a pas fait lever les graines plus vite. Avec la camomille, 61 % des graines ont levé, contre 78 % sans bain." },
+      "title": {
+        "fr": "Le bain de thé"
+      },
+      "text": {
+        "fr": "Dans deux essais maison, un bain de thé ou de camomille n'a pas fait germer les graines plus vite. Avec la camomille, 61 % ont germé, contre 65 % avec de l'eau seule et 78 % sans bain."
+      },
       "details": {
-        "text": { "fr": "Pepper Joe's (vendeur, grade D) : graines de la variété Kristian, 72 par groupe, bain de 8 à 12 heures puis semis tout de suite ; 56 graines levées sans bain (78 %), 47 avec l'eau du robinet (65 %), 44 avec une tisane de camomille (61 %). Un seul lot, pas de test statistique, température non indiquée : un chiffre de vendeur, jamais une règle. Pavlis (Garden Myths, grade D) : 24 heures dans du thé noir froid, 15 graines, 29-31 °C : aucune levée plus rapide que le témoin. Ces deux tests sont modestes et n'ont pas été répétés ; ils ne permettent pas de dire que le thé gêne, seulement qu'ils n'ont vu aucun gain." },
+        "text": {
+          "fr": "Pepper Joe's (vendeur, grade D) : graines de la variété Kristian, 72 par groupe, bain de 8 à 12 heures puis semis tout de suite ; 56 graines levées sans bain (78 %), 47 avec l'eau du robinet (65 %), 44 avec une tisane de camomille (61 %). Un seul lot, pas de test statistique, température non indiquée : un chiffre de vendeur, jamais une règle. Pavlis (Garden Myths, grade D) : 24 heures dans du thé noir froid, 15 graines, 29-31 °C : aucune levée plus rapide que le témoin. Ces deux tests sont modestes et n'ont pas été répétés ; ils ne permettent pas de dire que le thé gêne, seulement qu'ils n'ont vu aucun gain."
+        },
         "sources": [
-          { "label": "Pepper Joe's, Should you soak pepper seeds before growing", "url": "https://pepperjoe.com/blogs/grow-with-joe/should-you-soak-pepper-seeds-before-growing", "grade": "D" },
-          { "label": "Pavlis, 10 ways to germinate pepper seed faster, Garden Myths (test maison)", "url": "https://www.gardenmyths.com/germinate-pepper-seed-faster/", "grade": "D" }
+          {
+            "label": "Pepper Joe's, Should you soak pepper seeds before growing",
+            "url": "https://pepperjoe.com/blogs/grow-with-joe/should-you-soak-pepper-seeds-before-growing",
+            "grade": "D"
+          },
+          {
+            "label": "Pavlis, 10 ways to germinate pepper seed faster, Garden Myths (test maison)",
+            "url": "https://www.gardenmyths.com/germinate-pepper-seed-faster/",
+            "grade": "D"
+          }
         ]
       }
     },
     {
       "id": "le-mythe",
       "icon": "search",
-      "title": { "fr": "Le thé ramollit-il la graine ?" },
-      "text": { "fr": "On lit que les tanins, des substances du thé, ramollissent l'enveloppe. On n'a trouvé aucun essai qui le montre pour une graine de piment." },
+      "title": {
+        "fr": "Le thé ramollit-il la graine ?"
+      },
+      "text": {
+        "fr": "On lit que les tanins, des substances du thé, ramollissent l'enveloppe. Rien ne montre que ce soit vrai pour une graine de piment."
+      },
       "details": {
-        "text": { "fr": "L'idée vient de guides de jardiniers (ChilliChump, grade E) et reste une hypothèse : aucun essai lu ne mesure le ramollissement d'une enveloppe de piment par le thé. Raisonnement de la page, non testé : si, chez le piment, le frein est l'endosperme et non la peau (Watkins et Cantliffe 1983), amollir la peau ne viserait pas la bonne couche. Les essais maison lus (Pepper Joe, Pavlis) n'ont vu aucun gain de vitesse." },
+        "text": {
+          "fr": "L'idée vient de guides de jardiniers (ChilliChump, grade E) et reste une hypothèse : aucun essai lu ne mesure le ramollissement d'une enveloppe de piment par le thé. Raisonnement de la page, non testé : si, chez le piment, le frein est l'endosperme et non la peau (Watkins et Cantliffe 1983), amollir la peau ne viserait pas la bonne couche. Les essais maison lus (Pepper Joe, Pavlis) n'ont vu aucun gain de vitesse."
+        },
         "sources": [
-          { "label": "ChilliChump, Germinate chilli pepper seeds like a pro", "url": "https://chillichump.com/germinate-chilli-pepper-seeds-like-a-pro/", "grade": "E" },
-          { "label": "Watkins et Cantliffe 1983, Plant Physiology 72(1)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1066184/", "grade": "A" }
+          {
+            "label": "ChilliChump, Germinate chilli pepper seeds like a pro",
+            "url": "https://chillichump.com/germinate-chilli-pepper-seeds-like-a-pro/",
+            "grade": "E"
+          },
+          {
+            "label": "Watkins et Cantliffe 1983, Plant Physiology 72(1)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1066184/",
+            "grade": "A"
+          }
         ]
       }
     },
     {
       "id": "ce-qui-aide",
       "icon": "thermometer",
-      "title": { "fr": "Ce qui aide vraiment" },
-      "text": { "fr": "Une graine de piment germe très bien sans aucun produit, à la bonne chaleur. Dans un essai sur un habanero, aucun des sept traitements n'a changé le nombre final de graines levées." },
+      "title": {
+        "fr": "Ce qui aide vraiment"
+      },
+      "text": {
+        "fr": "Une graine de piment germe très bien sans aucun produit, à la bonne chaleur. Dans un essai sur un habanero, aucun des sept traitements n'a changé le nombre final de graines germées."
+      },
       "block": {
         "kind": "keyPoints",
         "items": [
-          { "fr": "La chaleur du terreau : voir « Température de germination »." },
-          { "fr": "Des graines fraîches, testées : voir « Tester la viabilité d'un lot »." },
-          { "fr": "De la patience : voir « Combien de temps pour germer ? »." }
+          {
+            "fr": "La chaleur du terreau : voir « Température de germination »."
+          },
+          {
+            "fr": "Des graines fraîches, testées : voir « Tester la viabilité d'un lot »."
+          },
+          {
+            "fr": "De la patience : voir « Combien de temps pour germer ? »."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Essai sur un habanero (Capsicum chinense, Journal of Agronomy 2021, texte lu, grade B car l'article se contredit par endroits) : sept traitements (eau chaude, produit hormonal du commerce, sel, acide gibbérellique, froid, nitrate de potassium, témoin) ; levée finale de 80 à 96 %, sans différence significative. Le nitrate de potassium et le produit du commerce ont levé plus vite. Limer et thé ne faisaient pas partie des traitements. Voir « Nitrate de potassium (KNO₃) et germination » et « Acide gibbérellique (GA₃) et germination »." },
+        "text": {
+          "fr": "Essai sur un habanero (Capsicum chinense, Journal of Agronomy 2021, texte lu, grade B car l'article se contredit par endroits) : sept traitements (eau chaude, produit hormonal du commerce, sel, acide gibbérellique, froid, nitrate de potassium, témoin) ; levée finale de 80 à 96 %, sans différence significative. Le nitrate de potassium et le produit du commerce ont levé plus vite. Limer et thé ne faisaient pas partie des traitements. Voir « Nitrate de potassium (KNO₃) et germination » et « Acide gibbérellique (GA₃) et germination »."
+        },
         "sources": [
-          { "label": "Scarification of Seeds of Capsicum chinense Jacq., Journal of Agronomy 2021", "url": "https://scialert.net/fulltext/?doi=ja.2021.25.34", "grade": "B" }
+          {
+            "label": "Scarification of Seeds of Capsicum chinense Jacq., Journal of Agronomy 2021",
+            "url": "https://scialert.net/fulltext/?doi=ja.2021.25.34",
+            "grade": "B"
+          }
         ]
       }
     }
