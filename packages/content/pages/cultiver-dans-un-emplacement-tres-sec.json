@@ -1,12 +1,18 @@
 {
   "id": "cultiver-dans-un-emplacement-tres-sec",
   "domain": "15-pleine-terre-et-sol",
-  "title": { "fr": "Cultiver dans un emplacement très sec" },
+  "title": {
+    "fr": "Cultiver dans un emplacement très sec"
+  },
   "level": 2,
   "scope": "universel",
   "status": "published",
-  "summary": { "fr": "Tu sauras ce qui change sur un toit, près d'un mur ou avec un pot en plein soleil." },
-  "brief": { "fr": "Page « emplacement » : toit, balcon, mur, pot en plein soleil. Ne répète pas « Le coin négligé » (ce que des essais montrent sur un piment laissé sans soin), « Le pot qui chauffe au soleil » (chaleur du pot), « Protéger de la chaleur », « Pourquoi pailler » et « Réserve d'eau, mèches et ollas » : elle renvoie vers elles. Sources lues le 2026-12-10 : Royal Horticultural Society, Roof gardens and balconies (grade B : vent et soleil, contenants qui sèchent vite, arrosage deux fois par jour en été, poids, écrans ajourés), Brooklyn Botanic Garden, Start a rooftop container garden (grade C : toit noir très chaud, arrosage quotidien, réservoir du pot, accord de l'immeuble, vent), Harvest to Table, Balcony and rooftop vegetable garden basics (grade C : vent, filet d'ombre, ingénieur pour le poids). Ces sources parlent de plantes de toit en général, pas du piment : dit dans les écrans. Aucune source lue ne mesure la chaleur renvoyée par un mur sur un piment en pot : dit. Les pages Arizona (ollas) et Scientific Reports (épaisseur du paillis) du dossier ne sont pas citées : non relues. Aucun prix, aucune marque. Pas d'image : picto." },
+  "summary": {
+    "fr": "Tu sauras ce qui change sur un toit, près d'un mur ou avec un pot en plein soleil."
+  },
+  "brief": {
+    "fr": "Page « emplacement » : toit, balcon, mur, pot en plein soleil. Ne répète pas « Le coin négligé » (ce que des essais montrent sur un piment laissé sans soin), « Le pot qui chauffe au soleil » (chaleur du pot), « Protéger de la chaleur », « Pourquoi pailler » et « Réserve d'eau, mèches et ollas » : elle renvoie vers elles. Sources lues le 2026-12-10 : Royal Horticultural Society, Roof gardens and balconies (grade B : vent et soleil, contenants qui sèchent vite, arrosage deux fois par jour en été, poids, écrans ajourés), Brooklyn Botanic Garden, Start a rooftop container garden (grade C : toit noir très chaud, arrosage quotidien, réservoir du pot, accord de l'immeuble, vent), Harvest to Table, Balcony and rooftop vegetable garden basics (grade C : vent, filet d'ombre, ingénieur pour le poids). Ces sources parlent de plantes de toit en général, pas du piment : dit dans les écrans. Aucune source lue ne mesure la chaleur renvoyée par un mur sur un piment en pot : dit. Les pages Arizona (ollas) et Scientific Reports (épaisseur du paillis) du dossier ne sont pas citées : non relues. Aucun prix, aucune marque. Pas d'image : picto. Corrigé après relecture : recentré sur le sec ; le toit (poids, bord, accord) et le vent sont dans « Cultiver sur un toit » et « Protéger du vent », où la page renvoie."
+  },
   "body": [],
   "related": [
     "le-coin-neglige-cultiver-sans-s-en-occuper",
@@ -22,126 +28,261 @@
     "proteger-du-vent",
     "cultiver-en-pot-exterieur",
     "choisir-son-emplacement",
-    "microclimats"
+    "microclimats",
+    "cultiver-sur-un-toit",
+    "balcon-peu-ensoleille",
+    "arroser-en-pleine-terre",
+    "cultiver-en-pleine-terre"
   ],
-  "tags": ["emplacement", "sec", "toit", "mur", "pot", "soleil", "arrosage"],
+  "tags": [
+    "emplacement",
+    "sec",
+    "toit",
+    "mur",
+    "pot",
+    "soleil",
+    "arrosage"
+  ],
   "screens": [
     {
       "id": "sec-c-est-quoi",
       "icon": "desert",
-      "title": { "fr": "Un emplacement très sec" },
-      "text": { "fr": "C'est un coin où l'eau du pot ou de la terre part vite : toit, balcon, mur au soleil, endroit venté. Ici, on voit comment s'y prendre." },
+      "title": {
+        "fr": "Un emplacement très sec"
+      },
+      "text": {
+        "fr": "Un emplacement très sec fait partir vite l'eau du pot : toit, balcon, mur au soleil, endroit venté. Au jardin, voir « Arroser en pleine terre »."
+      },
       "details": {
-        "text": { "fr": "Royal Horticultural Society (grade B) : les principales limites des toits et des balcons sont le vent et le soleil, et les contenants y sèchent vite par temps chaud et venteux. Ces conseils parlent de plantes de jardin en général, pas du piment. Pour ce que des essais disent d'un piment laissé sans soin, voir « Le coin négligé ». Les gestes d'arrosage, de chaleur et de paillis sont dans les pages liées." },
+        "text": {
+          "fr": "Royal Horticultural Society (grade B) : les principales limites des toits et des balcons sont le vent et le soleil, et les contenants y sèchent vite par temps chaud et venteux. Ces conseils parlent de plantes de jardin en général, pas du piment. Pour ce que des essais disent d'un piment laissé sans soin, voir « Le coin négligé ». Les gestes d'arrosage, de chaleur et de paillis sont dans les pages liées."
+        },
         "sources": [
-          { "label": "Royal Horticultural Society, Roof gardens and balconies", "url": "https://www.rhs.org.uk/advice/profile?PID=674", "grade": "B" }
+          {
+            "label": "Royal Horticultural Society, Roof gardens and balconies",
+            "url": "https://www.rhs.org.uk/advice/profile?PID=674",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "toit",
       "icon": "sun",
-      "title": { "fr": "Sur un toit ou un balcon" },
-      "text": { "fr": "Le vent et le soleil sont les deux grandes limites d'un toit. Un toit noir peut devenir très chaud." },
+      "title": {
+        "fr": "Sur un toit ou un balcon"
+      },
+      "text": {
+        "fr": "Le vent et le soleil sont les deux grandes limites d'un toit. Un sol dur et sombre peut aussi chauffer un pot : voir « Le pot qui chauffe au soleil »."
+      },
       "details": {
-        "text": { "fr": "Royal Horticultural Society : les principales limites des toits et balcons sont les vents forts et le soleil. Brooklyn Botanic Garden (grade C) : la plupart des toits reçoivent plus de six heures de plein soleil, et à New York un toit noir peut atteindre 170 °F, environ 77 °C, un jour très chaud ; les plantes y ont besoin d'être tolérantes à la chaleur extrême. Ce sont des chiffres d'un toit de grande ville, pas d'un balcon, et rien n'est mesuré sur un piment. Par prudence, ne pose pas un pot directement sur un toit très chaud : le conseil du Jardin botanique est un tapis ou un support sous les pots, pour le drainage et la protection du toit." },
+        "text": {
+          "fr": "Royal Horticultural Society : les principales limites des toits et balcons sont les vents forts et le soleil. Brooklyn Botanic Garden (grade C) : la plupart des toits reçoivent plus de six heures de plein soleil, et à New York un toit noir peut atteindre 170 °F, environ 77 °C, un jour très chaud ; les plantes y ont besoin d'être tolérantes à la chaleur extrême. Ce sont des chiffres d'un toit de grande ville, pas d'un balcon, et rien n'est mesuré sur un piment. Par prudence, ne pose pas un pot directement sur un toit très chaud : le conseil du Jardin botanique est un tapis ou un support sous les pots, pour le drainage et la protection du toit. Pour le toit lui-même, voir « Cultiver sur un toit ». Le chiffre du Jardin botanique de Brooklyn est de grade C et vient d'un toit de grande ville : il n'est pas repris dans le texte visible."
+        },
         "sources": [
-          { "label": "Royal Horticultural Society, Roof gardens and balconies", "url": "https://www.rhs.org.uk/advice/profile?PID=674", "grade": "B" },
-          { "label": "Brooklyn Botanic Garden, Start a rooftop container garden", "url": "https://www.bbg.org/gardening/article/start_a_rooftop_container_garden", "grade": "C" }
+          {
+            "label": "Royal Horticultural Society, Roof gardens and balconies",
+            "url": "https://www.rhs.org.uk/advice/profile?PID=674",
+            "grade": "B"
+          },
+          {
+            "label": "Brooklyn Botanic Garden, Start a rooftop container garden",
+            "url": "https://www.bbg.org/gardening/article/start_a_rooftop_container_garden",
+            "grade": "C"
+          }
         ]
       }
     },
     {
       "id": "pres-d-un-mur",
       "icon": "width",
-      "title": { "fr": "Près d'un mur" },
-      "text": { "fr": "Un mur ou une clôture peut abriter du vent et donner un peu d'ombre. Un mur plein peut créer des tourbillons de l'autre côté." },
+      "title": {
+        "fr": "Près d'un mur"
+      },
+      "text": {
+        "fr": "Un mur au soleil abrite du vent, mais personne n'a mesuré la chaleur qu'il renvoie sur un piment en pot. Pour l'écran à lattes, voir « Protéger du vent »."
+      },
       "details": {
-        "text": { "fr": "Royal Horticultural Society : profiter des murs ou clôtures qui donnent abri et ombre ; les murs pleins posent des problèmes de turbulences du côté sous le vent, et des écrans ajourés ou en treillis, qui filtrent le vent, créent un microclimat plus doux. Brooklyn Botanic Garden : les climatiseurs et ventilateurs d'immeuble sont de mauvais brise-vent, leur chaleur peut brûler les plantes. Personne n'a mesuré la chaleur que renvoie un mur sur un piment en pot : aucune source lue n'en parle, et le guide ne l'invente pas. Pour le vent, voir « Protéger du vent » ; pour la chaleur du pot, voir « Le pot qui chauffe au soleil »." },
+        "text": {
+          "fr": "Royal Horticultural Society : profiter des murs ou clôtures qui donnent abri et ombre ; les murs pleins posent des problèmes de turbulences du côté sous le vent, et des écrans ajourés ou en treillis, qui filtrent le vent, créent un microclimat plus doux. Brooklyn Botanic Garden : ne pas placer de plantes contre un climatiseur ou une prise d'air d'immeuble, leur chaleur peut les brûler. Personne n'a mesuré la chaleur que renvoie un mur sur un piment en pot : aucune source lue n'en parle, aucune source lue n'en parle. Pour le vent, voir « Protéger du vent » ; pour la chaleur du pot, voir « Le pot qui chauffe au soleil »."
+        },
         "sources": [
-          { "label": "Royal Horticultural Society, Roof gardens and balconies", "url": "https://www.rhs.org.uk/advice/profile?PID=674", "grade": "B" },
-          { "label": "Brooklyn Botanic Garden, Start a rooftop container garden", "url": "https://www.bbg.org/gardening/article/start_a_rooftop_container_garden", "grade": "C" }
+          {
+            "label": "Royal Horticultural Society, Roof gardens and balconies",
+            "url": "https://www.rhs.org.uk/advice/profile?PID=674",
+            "grade": "B"
+          },
+          {
+            "label": "Brooklyn Botanic Garden, Start a rooftop container garden",
+            "url": "https://www.bbg.org/gardening/article/start_a_rooftop_container_garden",
+            "grade": "C"
+          }
         ]
       }
     },
     {
       "id": "pot-plein-soleil",
       "icon": "pot",
-      "title": { "fr": "Un pot en plein soleil" },
-      "text": { "fr": "Un pot assez large et profond sèche moins vite. Le plastique perd moins d'eau que la terre cuite." },
+      "title": {
+        "fr": "Un pot en plein soleil"
+      },
+      "text": {
+        "fr": "Un pot assez large et profond sèche moins vite. Le plastique perd moins d'eau que la terre cuite, mais prends-le de couleur claire."
+      },
       "details": {
-        "text": { "fr": "Royal Horticultural Society, pour des plantes de toit et de balcon : par temps chaud et venteux, les contenants sèchent vite, il faut donc une bonne largeur et une bonne profondeur ; les matières non poreuses, plastique, métal et fibre de verre, réduisent la perte d'eau par rapport à la terre cuite ; un pot doit avoir de nombreux trous de drainage et rester léger. Le métal peut chauffer, et un pot sombre chauffe plus au soleil : la chaleur des racines et la couleur du pot sont dans « Le pot qui chauffe au soleil ». Choisir son pot : voir « Choisir son pot »." },
+        "text": {
+          "fr": "Royal Horticultural Society, pour des plantes de toit et de balcon : par temps chaud et venteux, les contenants sèchent vite, il faut donc une bonne largeur et une bonne profondeur ; les matières non poreuses, plastique, métal et fibre de verre, réduisent la perte d'eau par rapport à la terre cuite ; un pot doit avoir de nombreux trous de drainage et rester léger. Le métal peut chauffer, et un pot sombre chauffe plus au soleil : la chaleur des racines et la couleur du pot sont dans « Le pot qui chauffe au soleil ». Choisir son pot : voir « Choisir son pot ». La couleur claire ne vient pas de cette source mais de « Le pot qui chauffe au soleil » : un pot noir en plastique y est le plus chaud."
+        },
         "sources": [
-          { "label": "Royal Horticultural Society, Roof gardens and balconies", "url": "https://www.rhs.org.uk/advice/profile?PID=674", "grade": "B" }
+          {
+            "label": "Royal Horticultural Society, Roof gardens and balconies",
+            "url": "https://www.rhs.org.uk/advice/profile?PID=674",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "arroser",
       "icon": "droplet",
-      "title": { "fr": "Arroser, sans noyer" },
-      "text": { "fr": "En été, des pots de toit peuvent demander de l'eau deux fois par jour. Touche toujours le terreau avant d'arroser." },
+      "title": {
+        "fr": "Arroser, sans noyer"
+      },
+      "text": {
+        "fr": "En été, des pots de toit peuvent demander de l'eau deux fois par jour. Touche toujours le terreau avant d'arroser."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Quand arroser : voir « Quand arroser ? »." },
-          { "fr": "Combien d'eau : voir « Combien arroser ? »." },
-          { "fr": "Un réservoir dans le pot espace les arrosages : voir « Réserve d'eau, mèches et ollas »." },
-          { "fr": "Trop d'eau freine aussi : un pot ne doit jamais baigner." }
+          {
+            "fr": "Quand arroser : voir « Quand arroser ? »."
+          },
+          {
+            "fr": "Combien d'eau : voir « Combien arroser ? »."
+          },
+          {
+            "fr": "Un réservoir dans le pot espace les arrosages : voir « Réserve d'eau, mèches et ollas »."
+          },
+          {
+            "fr": "Trop d'eau freine aussi : surélève le pot pour que l'eau sorte."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Royal Horticultural Society, plantes de toit et de balcon en général : en été, elles demandent souvent un arrosage deux fois par jour, voire plus, et les feuilles peuvent brûler même bien arrosées ; les pots doivent être surélevés pour que les racines ne baignent pas. Brooklyn Botanic Garden (grade C) : la plupart des plantes de toit en pot demandent un arrosage quotidien, et les bacs à réserve d'eau peuvent espacer les arrosages. Rien de tout cela n'est mesuré sur un piment : les fréquences réelles dépendent du pot, du terreau et du temps, d'où le test du doigt. Un excès d'eau est aussi un risque, voir « Le coin négligé »." },
+        "text": {
+          "fr": "Royal Horticultural Society, plantes de toit et de balcon en général : en été, elles demandent souvent un arrosage deux fois par jour, voire plus, et les feuilles peuvent brûler même bien arrosées ; les pots doivent être surélevés pour que les racines ne baignent pas. Brooklyn Botanic Garden (grade C) : la plupart des plantes de toit en pot demandent un arrosage quotidien, et les bacs à réserve d'eau peuvent espacer les arrosages. Rien de tout cela n'est mesuré sur un piment : les fréquences réelles dépendent du pot, du terreau et du temps, d'où le test du doigt. Un excès d'eau est aussi un risque, voir « Le coin négligé ». Les fréquences varient avec le pot et le temps."
+        },
         "sources": [
-          { "label": "Royal Horticultural Society, Roof gardens and balconies", "url": "https://www.rhs.org.uk/advice/profile?PID=674", "grade": "B" },
-          { "label": "Brooklyn Botanic Garden, Start a rooftop container garden", "url": "https://www.bbg.org/gardening/article/start_a_rooftop_container_garden", "grade": "C" }
+          {
+            "label": "Royal Horticultural Society, Roof gardens and balconies",
+            "url": "https://www.rhs.org.uk/advice/profile?PID=674",
+            "grade": "B"
+          },
+          {
+            "label": "Brooklyn Botanic Garden, Start a rooftop container garden",
+            "url": "https://www.bbg.org/gardening/article/start_a_rooftop_container_garden",
+            "grade": "C"
+          }
         ]
       }
     },
     {
       "id": "ombre-et-paillis",
       "icon": "leaf",
-      "title": { "fr": "Ombre et paillis" },
-      "text": { "fr": "Un tissu d'ombrage peut être utile sur un toit exposé. Un paillis garde l'humidité : en pot, c'est à essayer, par prudence." },
+      "title": {
+        "fr": "Ombre et paillis"
+      },
+      "text": {
+        "fr": "Sur un toit exposé, un tissu d'ombrage est parfois conseillé. Pour un piment en pot, les essais sont partagés : voir « Protéger de la chaleur »."
+      },
       "details": {
-        "text": { "fr": "Harvest to Table (grade C, horticulteur) : des filets ou écrans d'ombre peuvent être nécessaires pour protéger les cultures de toit. Un adulte qui tend un tissu le garde loin des feuilles, comme dans « Protéger de la chaleur ». Pour le paillis : « Stress dû à la chaleur » dit qu'au jardin un paillis aide à garder l'humidité et qu'en pot c'est à essayer, par prudence ; « Pourquoi pailler » et « Choisir son paillage » détaillent le geste. Aucune source lue ne mesure l'effet d'un filet d'ombre ni d'un paillis sur un piment en pot sur un toit." },
+        "text": {
+          "fr": "Harvest to Table (grade C, horticulteur) : des filets ou écrans d'ombre peuvent être nécessaires pour protéger les cultures de toit. Un adulte qui tend un tissu le garde loin des feuilles, comme dans « Protéger de la chaleur ». Pour le paillis : « Stress dû à la chaleur » dit qu'au jardin un paillis aide à garder l'humidité et qu'en pot c'est à essayer, par prudence ; « Pourquoi pailler » et « Choisir son paillage » détaillent le geste. Aucune source lue ne mesure l'effet d'un filet d'ombre ni d'un paillis sur un piment en pot sur un toit. Les pages publiées sont plus nuancées que ce conseil de toit : « Protéger de la chaleur » rapporte une ombre qui a baissé l'air de 1 à 2 °C sans effet net sur la plante, et « Le pot qui chauffe au soleil » un filet léger utile au poivron doux mais pas au jalapeño."
+        },
         "sources": [
-          { "label": "Harvest to Table, Balcony and rooftop vegetable garden basics", "url": "https://harvesttotable.com/balcony-and-rooftop-vegetable-garden-basics/", "grade": "C" }
+          {
+            "label": "Harvest to Table, Balcony and rooftop vegetable garden basics",
+            "url": "https://harvesttotable.com/balcony-and-rooftop-vegetable-garden-basics/",
+            "grade": "C"
+          }
+        ]
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un paillis garde l'humidité de la terre : en pot, c'est à essayer, par prudence."
+          },
+          {
+            "fr": "Voir « Pourquoi pailler » et « Choisir son paillage »."
+          }
         ]
       }
     },
     {
       "id": "securite-toit",
       "icon": "shield",
-      "title": { "fr": "Toit et balcon : un adulte" },
-      "text": { "fr": "Un adulte vérifie que le toit ou le balcon porte le poids des pots mouillés. Il demande aussi l'accord de l'immeuble." },
+      "title": {
+        "fr": "Toit et balcon : un adulte"
+      },
+      "text": {
+        "fr": "Un adulte fait vérifier par un professionnel que le toit ou le balcon porte des pots mouillés. Il demande aussi l'accord de l'immeuble."
+      },
       "block": {
         "kind": "doDont",
         "do": [
-          { "fr": "Un adulte fixe les pots et les écrans, pour que le vent ne les emporte pas." },
-          { "fr": "Choisis un terreau léger et des pots légers." }
+          {
+            "fr": "Un adulte fixe les pots et les écrans, pour que le vent ne les emporte pas."
+          },
+          {
+            "fr": "Choisis un terreau léger et des pots légers."
+          }
         ],
         "dont": [
-          { "fr": "Ne monte pas seul sur un toit." },
-          { "fr": "Ne laisse pas traîner un objet léger qui peut s'envoler." }
+          {
+            "fr": "Ne monte pas sur un toit sans un adulte, et reste loin du bord."
+          },
+          {
+            "fr": "Ne pose aucun pot sur le rebord ni sur la barrière."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Royal Horticultural Society : des limites de poids strictes sur les balcons, les gros pots pleins de terreau lourds, et le conseil de faire appel à un ingénieur en structures ou à un expert ; les contenants peuvent devoir être fixés pour ne pas être renversés par le vent. Brooklyn Botanic Garden (grade C) : demander à son propriétaire ou syndic, les droits sur le toit n'étant pas toujours inclus ; un terreau léger ; les objets légers peuvent s'envoler au vent. Harvest to Table : faire vérifier la charge par un ingénieur ou un entrepreneur. « Ne monte pas seul sur un toit » est une prudence du guide, sans source." },
+        "text": {
+          "fr": "Royal Horticultural Society : des limites de poids strictes sur les balcons, les gros pots pleins de terreau lourds, et le conseil de faire appel à un ingénieur en structures ou à un expert ; les contenants peuvent devoir être fixés pour ne pas être renversés par le vent. Brooklyn Botanic Garden (grade C) : demander à son propriétaire ou syndic, les droits sur le toit n'étant pas toujours inclus ; un terreau léger ; les objets légers peuvent s'envoler au vent. Harvest to Table : faire vérifier la charge par un ingénieur ou un entrepreneur. Chute, bord et pot qui tombe : voir « Cultiver sur un toit ». L'accord de l'immeuble est une démarche, dite par prudence comme dans cette page. « Sans un adulte » et « rebord » sont des prudences du guide, sans source."
+        },
         "sources": [
-          { "label": "Royal Horticultural Society, Roof gardens and balconies", "url": "https://www.rhs.org.uk/advice/profile?PID=674", "grade": "B" },
-          { "label": "Brooklyn Botanic Garden, Start a rooftop container garden", "url": "https://www.bbg.org/gardening/article/start_a_rooftop_container_garden", "grade": "C" },
-          { "label": "Harvest to Table, Balcony and rooftop vegetable garden basics", "url": "https://harvesttotable.com/balcony-and-rooftop-vegetable-garden-basics/", "grade": "C" }
+          {
+            "label": "Royal Horticultural Society, Roof gardens and balconies",
+            "url": "https://www.rhs.org.uk/advice/profile?PID=674",
+            "grade": "B"
+          },
+          {
+            "label": "Brooklyn Botanic Garden, Start a rooftop container garden",
+            "url": "https://www.bbg.org/gardening/article/start_a_rooftop_container_garden",
+            "grade": "C"
+          },
+          {
+            "label": "Harvest to Table, Balcony and rooftop vegetable garden basics",
+            "url": "https://harvesttotable.com/balcony-and-rooftop-vegetable-garden-basics/",
+            "grade": "C"
+          }
         ]
       }
     },
     {
       "id": "ce-qu-on-ne-sait-pas",
       "icon": "search",
-      "title": { "fr": "Ce qu'on ne sait pas" },
-      "text": { "fr": "Personne n'a mesuré un piment en pot sur un toit ou contre un mur chaud. Observe ton plant et ton terreau chaque jour." },
+      "title": {
+        "fr": "Ce qu'on ne sait pas"
+      },
+      "text": {
+        "fr": "Personne n'a mesuré un piment en pot sur un toit ou contre un mur chaud. Observe ton plant et ton terreau chaque jour."
+      },
       "details": {
-        "text": { "fr": "Les conseils de cette page viennent de guides de jardinage de toits et de balcons, sur des plantes en général. Aucune source lue ne mesure la chaleur d'un mur, la température d'un pot ou la fréquence d'arrosage d'un piment à cet endroit. Pour ce que des mesures montrent chez un piment, voir « Le coin négligé » et « Le pot qui chauffe au soleil »." },
+        "text": {
+          "fr": "Les conseils de cette page viennent de guides de jardinage de toits et de balcons, sur des plantes en général. Aucune source lue ne mesure la chaleur d'un mur, la température d'un pot ou la fréquence d'arrosage d'un piment à cet endroit. Pour ce que des mesures montrent chez un piment, voir « Le coin négligé » et « Le pot qui chauffe au soleil »."
+        },
         "sources": []
       }
     }

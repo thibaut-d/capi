@@ -1,12 +1,18 @@
 {
   "id": "ventilateur-oscillant",
   "domain": "25-materiel-et-equipement",
-  "title": { "fr": "Ventilateur oscillant" },
+  "title": {
+    "fr": "Ventilateur oscillant"
+  },
   "level": 1,
   "scope": "universel",
   "status": "published",
-  "summary": { "fr": "Tu sauras quoi regarder pour choisir un petit ventilateur, le brancher sans danger et ce que personne n'a mesuré." },
-  "brief": { "fr": "Page matériel : choisir un ventilateur de brassage pour une culture d'intérieur. Aucune marque, aucun prix, aucune puissance conseillée. Renvoie vers ventilation-et-brassage (à quoi sert le brassage) et un-ventilateur-pour-renforcer-les-tiges (tiges) sans les répéter. Sources lues le 2026-12-10 : UMass (HAF, serre : de petits ventilateurs suffisent, air qui avance en motif horizontal ; texte local tmp/espaces/umass-haf.txt), Electrical Safety First (fiche « electric fans », grade C : acheter neuf chez un vendeur connu, pas de ventilateur la nuit ni maison vide, débrancher, nettoyer les pales, inscrire l'appareil, odeur de brûlé ou bruit : débrancher). Aucune source lue ne compare des ventilateurs pour un piment en pot ou une tente : le choix est dit « par prudence ». Le conseil de ne pas laisser tourner la nuit vient d'une fiche pour la maison, pas d'une culture : dit dans les détails. Pas d'image : picto." },
+  "summary": {
+    "fr": "Tu sauras quoi regarder pour choisir un petit ventilateur, le brancher sans danger et ce que personne n'a mesuré."
+  },
+  "brief": {
+    "fr": "Page matériel : choisir un ventilateur de brassage pour une culture d'intérieur. Aucune marque, aucun prix, aucune puissance conseillée. Renvoie vers ventilation-et-brassage (à quoi sert le brassage) et un-ventilateur-pour-renforcer-les-tiges (tiges) sans les répéter. Sources lues le 2026-12-10 : UMass (HAF, serre : de petits ventilateurs suffisent, air qui avance en motif horizontal ; texte local tmp/espaces/umass-haf.txt), Electrical Safety First (fiche « electric fans », grade C : acheter neuf chez un vendeur connu, pas de ventilateur la nuit ni maison vide, débrancher, nettoyer les pales, inscrire l'appareil, odeur de brûlé ou bruit : débrancher). Aucune source lue ne compare des ventilateurs pour un piment en pot ou une tente : le choix est dit « par prudence ». Le conseil de ne pas laisser tourner la nuit vient d'une fiche pour la maison, pas d'une culture : dit dans les détails. Pas d'image : picto."
+  },
   "body": [],
   "related": [
     "ventilation-et-brassage",
@@ -18,110 +24,205 @@
     "thermo-hygrometre",
     "consommation-electrique-d-une-culture"
   ],
-  "tags": ["ventilateur", "materiel", "brassage", "electricite"],
+  "tags": [
+    "ventilateur",
+    "materiel",
+    "brassage",
+    "electricite"
+  ],
   "screens": [
     {
       "id": "a-quoi-il-sert",
       "icon": "width",
-      "title": { "fr": "Un ventilateur, pour quoi faire ?" },
-      "text": { "fr": "Un ventilateur de culture fait bouger l'air autour des plants. Il ne remplace ni la lumière, ni l'aération." },
+      "title": {
+        "fr": "Un ventilateur, pour quoi faire ?"
+      },
+      "text": {
+        "fr": "Un ventilateur de culture fait bouger l'air autour des plants. Il ne remplace ni la lumière, ni l'aération."
+      },
       "details": {
-        "text": { "fr": "UMass (serre) : des ventilateurs de circulation font avancer l'air en un mouvement horizontal et uniformisent la température et l'humidité. Le renouvellement de l'air est une autre fonction, détaillée dans « Ventilation et brassage » et « Extraction d'air ». Cette page ne répète pas ces pages : elle parle du choix de l'appareil. Qu'un ventilateur ne remplace pas la lumière est une déduction du guide, voir « Un ventilateur pour renforcer les tiges »." },
+        "text": {
+          "fr": "UMass (serre) : des ventilateurs de circulation font avancer l'air en un mouvement horizontal et rendent la température plus uniforme, et le mouvement de l'air enlève l'humidité de la canopée. Le renouvellement de l'air est une autre fonction, détaillée dans « Ventilation et brassage » et « Extraction d'air ». Qu'un ventilateur ne remplace pas la lumière est une déduction du guide, voir « Un ventilateur pour renforcer les tiges »."
+        },
         "sources": [
-          { "label": "UMass Extension, Horizontal air flow is best for greenhouse air circulation", "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/horizontal-air-flow-is-best-for-greenhouse-air-circulation", "grade": "B" }
+          {
+            "label": "UMass Extension, Horizontal air flow is best for greenhouse air circulation",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/horizontal-air-flow-is-best-for-greenhouse-air-circulation",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "pourquoi-oscillant",
       "icon": "cube",
-      "title": { "fr": "Pourquoi un modèle oscillant ?" },
-      "text": { "fr": "Un ventilateur oscillant tourne lentement de gauche à droite. Il brasse l'air sans viser toujours la même feuille." },
+      "title": {
+        "fr": "Pourquoi un modèle oscillant ?"
+      },
+      "text": {
+        "fr": "Un ventilateur oscillant balaie de gauche à droite. Par prudence, on évite de viser toujours la même feuille."
+      },
       "details": {
-        "text": { "fr": "Choix du guide, par prudence : aucune source lue ne compare un ventilateur oscillant et un ventilateur fixe sur un piment. UMass (serre) décrit un air qui se déplace en grand mouvement horizontal, et dit qu'un petit ventilateur suffit à l'entretenir une fois l'air lancé ; l'oscillation n'y est pas discutée. L'idée d'éviter un jet toujours dirigé sur la même feuille est un raisonnement de bon sens, qui rejoint le conseil de « Ventilation et brassage » : pas de jet fort sur les feuilles." },
+        "text": {
+          "fr": "Choix du guide, par prudence : aucune source lue ne compare un ventilateur oscillant et un ventilateur fixe sur un piment. UMass (serre) décrit un air qui se déplace en grand mouvement horizontal, et dit qu'un petit ventilateur suffit à l'entretenir une fois l'air lancé ; l'oscillation n'y est pas discutée. L'idée d'éviter un jet toujours dirigé sur la même feuille est un raisonnement de bon sens, qui rejoint le conseil de « Ventilation et brassage » : pas de jet fort sur les feuilles. UMass dit, pour des paniers suspendus, que placer le ventilateur au-dessus ou au-dessous évite le dessèchement du feuillage par un jet d'air direct : un appui pour cette prudence, en serre."
+        },
         "sources": [
-          { "label": "UMass Extension, Horizontal air flow is best for greenhouse air circulation", "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/horizontal-air-flow-is-best-for-greenhouse-air-circulation", "grade": "B" }
+          {
+            "label": "UMass Extension, Horizontal air flow is best for greenhouse air circulation",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/horizontal-air-flow-is-best-for-greenhouse-air-circulation",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "quoi-regarder",
       "icon": "scales",
-      "title": { "fr": "Ce qu'on regarde avant d'acheter" },
-      "text": { "fr": "Pour un petit espace, prends un petit ventilateur avec plusieurs vitesses. Tu pourras ainsi choisir la plus lente." },
+      "title": {
+        "fr": "Ce qu'on regarde avant d'acheter"
+      },
+      "text": {
+        "fr": "Pour un petit espace, prends un petit ventilateur avec plusieurs vitesses. Tu pourras ainsi choisir la plus lente."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Plusieurs vitesses, dont une très lente." },
-          { "fr": "Une base stable, ou une pince solide, pour qu'il ne tombe pas." },
-          { "fr": "Une grille devant les pales, pour tenir les doigts loin." },
-          { "fr": "Un câble qui arrive à la prise du mur sans rallonge." },
-          { "fr": "Une taille adaptée à ton espace : on ne connaît pas la taille juste." }
+          {
+            "fr": "Plusieurs vitesses, dont une très lente."
+          },
+          {
+            "fr": "Une base stable, ou une pince solide, pour qu'il ne tombe pas."
+          },
+          {
+            "fr": "Une grille devant les pales, pour tenir les doigts loin."
+          },
+          {
+            "fr": "Un câble qui arrive à la prise du mur sans rallonge."
+          },
+          {
+            "fr": "La taille : on ne connaît pas la bonne pour un piment en pot."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Ces critères sont des prudences du guide, sans source qui les compare pour un piment. Electrical Safety First (grade C) conseille de placer le ventilateur pour qu'il ne tombe pas et de garder le câble hors de portée ; la fiche ne parle pas de grille. La grille, les vitesses et la taille sont du bon sens du guide. UMass (serre) donne des tailles de serre, sans équivalent pour une tente ou une étagère. Aucune marque ni aucun prix ne sont donnés ici : les prix changent d'un magasin à l'autre." },
+        "text": {
+          "fr": "Ces critères sont des prudences du guide, sans source qui les compare pour un piment. Electrical Safety First (grade C) conseille de placer le ventilateur pour qu'il ne tombe pas et de garder le câble hors de portée ; la fiche ne parle pas de grille. La grille, les vitesses et la taille sont du bon sens du guide. UMass (serre) donne des tailles de serre, sans équivalent pour une tente ou une étagère. Aucune marque ni aucun prix ne sont donnés ici : les prix changent d'un magasin à l'autre. Le câble sans rallonge est plus strict que « Sécurité électrique et eau », qui tolère une rallonge provisoire : par prudence. UMass parle d'une grille de protection des pales sur les ventilateurs de serre."
+        },
         "sources": [
-          { "label": "Electrical Safety First, Electric fans", "url": "https://electricalsafetyfirst.org.uk/guidance/product-safety/electric-fans", "grade": "C" },
-          { "label": "UMass Extension, Horizontal air flow is best for greenhouse air circulation", "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/horizontal-air-flow-is-best-for-greenhouse-air-circulation", "grade": "B" }
+          {
+            "label": "Electrical Safety First, Electric fans",
+            "url": "https://electricalsafetyfirst.org.uk/guidance/product-safety/electric-fans",
+            "grade": "C"
+          },
+          {
+            "label": "UMass Extension, Horizontal air flow is best for greenhouse air circulation",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/horizontal-air-flow-is-best-for-greenhouse-air-circulation",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "neuf",
       "icon": "basket",
-      "title": { "fr": "Neuf, chez un vendeur connu" },
-      "text": { "fr": "Achète-le neuf, chez un vendeur connu. Un ventilateur d'occasion peut cacher un défaut." },
+      "title": {
+        "fr": "Neuf, chez un vendeur connu"
+      },
+      "text": {
+        "fr": "Par prudence, achète-le neuf, chez un vendeur connu. Un ventilateur d'occasion peut ne plus suivre les règles actuelles."
+      },
       "details": {
-        "text": { "fr": "Electrical Safety First (grade C, association britannique de sécurité électrique) : acheter chez un détaillant ou un fabricant connu, éviter les ventilateurs d'occasion qui peuvent ne pas respecter les règles actuelles, et inscrire l'appareil chez le fabricant pour être prévenu d'un rappel. La fiche s'adresse à un lecteur britannique et aucune autre source lue ne confirme ces points : par prudence, un adulte lit l'étiquette de l'appareil acheté." },
+        "text": {
+          "fr": "Electrical Safety First (grade C, association britannique de sécurité électrique) : acheter chez un détaillant ou un fabricant connu, éviter les ventilateurs d'occasion qui peuvent ne pas respecter les règles actuelles, et inscrire l'appareil chez le fabricant pour être prévenu d'un rappel. La fiche s'adresse à un lecteur britannique et aucune autre source lue ne confirme ces points : par prudence, un adulte lit l'étiquette de l'appareil acheté."
+        },
         "sources": [
-          { "label": "Electrical Safety First, Electric fans", "url": "https://electricalsafetyfirst.org.uk/guidance/product-safety/electric-fans", "grade": "C" }
+          {
+            "label": "Electrical Safety First, Electric fans",
+            "url": "https://electricalsafetyfirst.org.uk/guidance/product-safety/electric-fans",
+            "grade": "C"
+          }
         ]
       }
     },
     {
       "id": "securite",
       "icon": "shield",
-      "title": { "fr": "Branché : sécurité" },
-      "text": { "fr": "Un adulte branche le ventilateur, loin de l'eau, sur une prise protégée par un différentiel. Odeur de brûlé ou câble chaud : n'y touche plus et préviens un adulte." },
+      "title": {
+        "fr": "Branché : sécurité"
+      },
+      "text": {
+        "fr": "Un adulte branche le ventilateur, loin de l'eau, sur une prise protégée par un différentiel. Odeur de brûlé ou câble chaud : n'y touche plus et préviens un adulte."
+      },
       "block": {
         "kind": "doDont",
         "do": [
-          { "fr": "Un adulte le branche sur une prise du mur protégée par un différentiel." },
-          { "fr": "Un adulte le débranche avant l'arrosage, avant de le déplacer et avant de le nettoyer." }
+          {
+            "fr": "Un adulte le branche sur une prise du mur protégée par un différentiel."
+          },
+          {
+            "fr": "Un adulte le débranche avant l'arrosage, avant de le déplacer et avant de le nettoyer."
+          },
+          {
+            "fr": "Pour la nuit, un adulte lit la notice de l'appareil."
+          }
         ],
         "dont": [
-          { "fr": "Ne le touche pas les mains mouillées." },
-          { "fr": "Ne l'utilise pas s'il est abîmé, bruyant ou si le câble chauffe." },
-          { "fr": "Ne le laisse pas allumé quand personne n'est là, par prudence." }
+          {
+            "fr": "Ne le touche pas les mains mouillées, et ne l'utilise pas s'il est abîmé ou si le câble chauffe."
+          },
+          {
+            "fr": "Ne le laisse pas allumé quand personne n'est là."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Règles de « Sécurité électrique et eau » : adulte, eau loin des prises, différentiel. Electrical Safety First (grade C, ventilateurs de maison) : ne pas laisser un ventilateur tourner la nuit ni quand la maison est vide, le débrancher quand on ne s'en sert pas, ne pas l'utiliser s'il ou son câble est abîmé, le débrancher tout de suite en cas d'odeur de brûlé ou de bruit inhabituel, et penser à des détecteurs de fumée. Ce conseil vient de ventilateurs de maison, pas de culture : « Ventilation et brassage » dit qu'en serre les ventilateurs tournent longtemps quand l'air est humide. Combien de temps un ventilateur de culture peut tourner sans danger est donc une question pour un adulte et la notice de l'appareil, pas un chiffre de ce guide. Un adulte remplace aussi un ventilateur ancien : la fiche dit que de vieux moteurs peuvent surchauffer." },
+        "text": {
+          "fr": "Règles de « Sécurité électrique et eau » : adulte, eau loin des prises, différentiel. Electrical Safety First (grade C, ventilateurs de maison) : ne pas laisser un ventilateur tourner la nuit ni quand la maison est vide, le débrancher quand on ne s'en sert pas, ne pas l'utiliser s'il ou son câble est abîmé, le débrancher tout de suite en cas d'odeur de brûlé ou de bruit inhabituel, et penser à des détecteurs de fumée. Ce conseil vient de ventilateurs de maison, pas de culture : « Ventilation et brassage » dit qu'en serre les ventilateurs tournent longtemps quand l'air est humide. Combien de temps un ventilateur de culture peut tourner sans danger est donc une question pour un adulte et la notice de l'appareil, pas un chiffre de ce guide. Un adulte remplace aussi un ventilateur ancien : la fiche dit que de vieux moteurs peuvent surchauffer. La règle de la nuit est celle d'une fiche pour la maison. UMass fait tourner ses ventilateurs de circulation jour et nuit dans des serres de production équipées, et « Ventilation et brassage » dit de laisser tourner le ventilateur quand l'air est humide. Ce guide ne tranche pas pour une tente : la notice de l'appareil et un adulte décident."
+        },
         "sources": [
-          { "label": "Electrical Safety First, Electric fans", "url": "https://electricalsafetyfirst.org.uk/guidance/product-safety/electric-fans", "grade": "C" }
+          {
+            "label": "Electrical Safety First, Electric fans",
+            "url": "https://electricalsafetyfirst.org.uk/guidance/product-safety/electric-fans",
+            "grade": "C"
+          }
         ]
       }
     },
     {
       "id": "entretien",
       "icon": "leaf",
-      "title": { "fr": "Propre et au sec" },
-      "text": { "fr": "Un adulte le débranche, puis nettoie les pales comme dit la notice. Garde-le loin des éclaboussures d'arrosage." },
+      "title": {
+        "fr": "Propre et au sec"
+      },
+      "text": {
+        "fr": "Un adulte le débranche, puis nettoie les pales comme dit la notice. Garde-le loin des éclaboussures d'arrosage."
+      },
       "details": {
-        "text": { "fr": "Electrical Safety First : nettoyer les pales selon les instructions du fabricant, ranger l'appareil à l'abri de l'humidité, le contrôler après un rangement (câble effiloché, fils à nu) et le remplacer après quelques années. L'éclaboussure d'arrosage est une prudence du guide, reprise de « Sécurité électrique et eau »." },
+        "text": {
+          "fr": "Electrical Safety First : nettoyer les pales selon les instructions du fabricant, ranger l'appareil à l'abri de l'humidité, le contrôler après un rangement (câble effiloché, fils à nu) et le remplacer après quelques années. L'éclaboussure d'arrosage est une prudence du guide, reprise de « Sécurité électrique et eau »."
+        },
         "sources": [
-          { "label": "Electrical Safety First, Electric fans", "url": "https://electricalsafetyfirst.org.uk/guidance/product-safety/electric-fans", "grade": "C" }
+          {
+            "label": "Electrical Safety First, Electric fans",
+            "url": "https://electricalsafetyfirst.org.uk/guidance/product-safety/electric-fans",
+            "grade": "C"
+          }
         ]
       }
     },
     {
       "id": "ce-qu-on-ne-sait-pas",
       "icon": "search",
-      "title": { "fr": "Ce qu'on ne sait pas" },
-      "text": { "fr": "Personne n'a mesuré quel ventilateur convient à un piment en pot. Demande conseil à une jardinerie, en donnant la taille de ton espace." },
+      "title": {
+        "fr": "Ce qu'on ne sait pas"
+      },
+      "text": {
+        "fr": "Personne n'a mesuré quel ventilateur convient à un piment en pot. Demande conseil à une jardinerie, en donnant la taille de ton espace."
+      },
       "details": {
-        "text": { "fr": "Aucune source lue ne compare des ventilateurs pour un piment en pot, une tente ou un placard : puissance, taille, vitesse, durée. Les chiffres de UMass viennent de serres de production. Les tests de ventilateurs et les guides d'achat de vendeurs (grade D) donnent des règles d'achat, jamais retenues seules ici. Pour les tiges, voir « Un ventilateur pour renforcer les tiges » ; pour la facture, voir « Consommation électrique d'une culture »." },
+        "text": {
+          "fr": "Aucune source lue ne compare des ventilateurs pour un piment en pot, une tente ou un placard : puissance, taille, vitesse, durée. Les chiffres de UMass viennent de serres de production. Les tests de ventilateurs et les guides d'achat de vendeurs (grade D) donnent des règles d'achat, jamais retenues seules ici. Pour les tiges, voir « Un ventilateur pour renforcer les tiges » ; pour la facture, voir « Consommation électrique d'une culture »."
+        },
         "sources": []
       }
     }
