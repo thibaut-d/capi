@@ -1,0 +1,253 @@
+{
+  "id": "feuilles-violettes",
+  "domain": "23-diagnostic-lire-la-plante",
+  "title": {
+    "fr": "Feuilles violettes"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras distinguer un violet de froid, d'eau ou de racines d'un manque de phosphore, sans engrais au hasard."
+  },
+  "brief": {
+    "fr": "Page de Plant Doctor (action) pour le dessous des feuilles et les nervures violets ; la page « Tige violette » traite la tige, les nœuds et le trait de variété, celle-ci n'y revient que par un renvoi. Message central : le violet est un signe, pas un diagnostic. UConn (tomate) : feuilles basses et tiges vert foncé ou rouge-violet, surtout dessous et sur les nervures ; le sol froid est le sosie le plus courant, le choc de transplantation aussi ; seul un test de sol ou de feuille confirme ; pH 6,5 à 6,8. Cornell (pétunia, serre) : temps frais et gris, racines qui prennent moins d'eau et d'éléments même s'il y en a dans le terreau ; réchauffer d'abord. Maryland : planter avant 65 °F (environ 18 °C) de sol fait « rester sur place » le piment ; abri contre vent et froid. Ordre : variété, froid, eau et racines, pH, phosphore en dernier. Aucune source lue ne classe ces causes par fréquence chez le piment ni ne chiffre le froid qui violette un piment : dit. Pas de photo libre sûre : picto."
+  },
+  "body": [],
+  "related": [
+    "tige-violette",
+    "carence-ou-stress-thermique",
+    "carence-ou-probleme-de-ph",
+    "carence-ou-probleme-racinaire",
+    "terreau-qui-reste-mouille",
+    "le-test-du-doigt",
+    "racines-brunes",
+    "stress-du-au-froid",
+    "quand-sortir-les-plants",
+    "phosphore",
+    "plant-qui-ne-grandit-plus"
+  ],
+  "tags": [
+    "diagnostic",
+    "feuilles violettes",
+    "anthocyane",
+    "froid",
+    "phosphore",
+    "plant doctor"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "leaf",
+      "title": {
+        "fr": "Ce que tu vois"
+      },
+      "text": {
+        "fr": "Le dessous des feuilles, ou les nervures (les petites lignes de la feuille), virent au violet. Souvent ce sont les feuilles du bas."
+      },
+      "details": {
+        "text": {
+          "fr": "UConn (tomate, même famille que le piment) : les feuilles du bas et les tiges prennent une teinte vert foncé ou rouge-violet, souvent plus forte sous les feuilles et sur les nervures ; les racines grandissent moins et la floraison est retardée. Aucune photo libre sûre d'un piment à feuilles violettes n'a été trouvée : picto. Pour le violet de la tige ou des nœuds, qui peut être un trait de la variété, voir « Tige violette »."
+        },
+        "sources": [
+          {
+            "label": "UConn Extension (IPM), Tomato phosphorus deficiency",
+            "url": "https://ipm.cahnr.uconn.edu/tomato-phosphorous-deficiency/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regarde-le-violet",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Regarde où et quand"
+      },
+      "text": {
+        "fr": "Note où est le violet, depuis quand, et si les autres plants l'ont aussi. Le violet seul ne dit pas la cause."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Violet apparu après des nuits fraîches ou une sortie dehors : froid ou choc possibles"
+          },
+          {
+            "fr": "Terreau resté mouillé, pousse lente : eau et racines possibles"
+          },
+          {
+            "fr": "Feuilles du bas surtout, pousse lente, malgré chaud et eau juste : phosphore ou pH possibles"
+          },
+          {
+            "fr": "Tige et nœuds violets, feuilles vertes : voir « Tige violette »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UConn : un sol froid est le sosie le plus courant d'un manque de phosphore, et un choc de transplantation avec un brusque changement de température peut donner le même aspect. Cornell (pétunia, serre) : un temps frais et gris ralentit la pousse et l'absorption d'eau, donc les plants peuvent avoir faim avec de l'engrais dans le terreau. Aucune source lue ne donne un moyen sûr de distinguer ces causes à l'œil, ni leur fréquence chez le piment."
+        },
+        "sources": [
+          {
+            "label": "UConn Extension (IPM), Tomato phosphorus deficiency",
+            "url": "https://ipm.cahnr.uconn.edu/tomato-phosphorous-deficiency/",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, NYSIPM, Purple: not the new green in spring",
+            "url": "https://blogs.cornell.edu/nysipm/2014/05/08/purple-not-the-new-green-in-spring/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-causes",
+      "icon": "search",
+      "title": {
+        "fr": "Vérifie dans cet ordre"
+      },
+      "text": {
+        "fr": "Du plus simple à contrôler au plus compliqué. N'ajoute aucun engrais avant d'avoir fait les contrôles du froid, de l'eau et des racines."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Le froid. Nuits fraîches, plant sorti tôt, courant d'air ?"
+          },
+          {
+            "fr": "L'eau et les racines. Terreau mouillé trop longtemps ? Racines brunes ?"
+          },
+          {
+            "fr": "Le pH. Le terreau a-t-il été mesuré ?"
+          },
+          {
+            "fr": "Le phosphore. Seulement si les points précédents sont bons et que le violet reste."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune source lue ne classe ces causes par fréquence chez le piment : l'ordre suit la facilité du contrôle, comme dans « Tige violette » et « Carence ou stress thermique ». UConn : tester d'abord le pH et le phosphore, puis corriger selon les résultats. Le pH reste à contrôler avant de parler de carence : voir « Carence ou problème de pH ? »."
+        },
+        "sources": [
+          {
+            "label": "UConn Extension (IPM), Tomato phosphorus deficiency",
+            "url": "https://ipm.cahnr.uconn.edu/tomato-phosphorous-deficiency/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-froid",
+      "icon": "snowflake",
+      "title": {
+        "fr": "Si c'est le froid"
+      },
+      "text": {
+        "fr": "Mets le plant au chaud et à l'abri du vent froid. Le violet des feuilles déjà colorées ne disparaît pas forcément, regarde plutôt les nouvelles feuilles."
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell (pétunia en serre) : « réchauffer » d'abord, la chaleur aux racines aide l'absorption ; les nouvelles feuilles redeviennent vert vif. Maryland : planter avant que le sol atteigne environ 65 °F (18 °C) fait « rester sur place » le piment ; abriter du vent et du froid avec un voile, un châssis ou une cloche. Ces sources ne chiffrent pas la température qui violette un piment, et la reprise des feuilles nouvelles est celle du pétunia : par prudence, regarde plutôt la pousse que les vieilles feuilles. Voir « Quand sortir les plants ? » et « Stress dû au froid »."
+        },
+        "sources": [
+          {
+            "label": "Cornell, NYSIPM, Purple: not the new green in spring",
+            "url": "https://blogs.cornell.edu/nysipm/2014/05/08/purple-not-the-new-green-in-spring/",
+            "grade": "C"
+          },
+          {
+            "label": "Université du Maryland, Growing peppers in the home garden",
+            "url": "https://extension.umd.edu/resource/growing-peppers-home-garden",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Stunted young vegetable seedlings",
+            "url": "https://extension.umd.edu/resource/stunted-growth-vegetable-seedlings",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regle-l-eau",
+      "icon": "droplet",
+      "title": {
+        "fr": "Si c'est l'eau ou les racines"
+      },
+      "text": {
+        "fr": "Touche le terreau avant d'arroser et vide la soucoupe. Si les racines sont brunes et molles, lis « Racines brunes »."
+      },
+      "details": {
+        "text": {
+          "fr": "Maryland (plantes d'intérieur) : le premier signe d'un excès d'eau est un flétrissement ou un jaunissement des feuilles du bas et du centre ; soupeser le pot pour décider d'arroser ; arroser à fond puis vider la soucoupe. Cornell : des racines qui prennent moins d'eau prennent moins d'éléments. Aucune source lue ne relie directement le violet du piment à ces deux causes : c'est une déduction prudente, dite ici."
+        },
+        "sources": [
+          {
+            "label": "Université du Maryland, Houseplant dieback (excès d'eau)",
+            "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, NYSIPM, Purple: not the new green in spring",
+            "url": "https://blogs.cornell.edu/nysipm/2014/05/08/purple-not-the-new-green-in-spring/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-phosphore",
+      "icon": "flask",
+      "title": {
+        "fr": "Si c'est le phosphore"
+      },
+      "text": {
+        "fr": "Le phosphore est un élément de l'engrais. N'en ajoute pas sans test, car le froid et l'eau donnent le même aspect."
+      },
+      "details": {
+        "text": {
+          "fr": "UConn (tomate) : un test de sol ou de feuille est nécessaire pour confirmer ; tester pH et phosphore avant d'amender ; un pH de 6,5 à 6,8 améliore la disponibilité des éléments ; les engrais phosphatés se dégradent lentement ; les fumiers animaux sont riches en phosphore, donc à espacer. Cornell (pétunia) conseille un peu de phosphore en plus après avoir réchauffé : conseil de serre, sans dose lue. Aucune dose n'est donnée ici. Si un test le confirme, un adulte choisit le produit, lit l'étiquette et porte des gants. Aucune source lue ne dit où faire tester un pot : voir « Phosphore »."
+        },
+        "sources": [
+          {
+            "label": "UConn Extension (IPM), Tomato phosphorus deficiency",
+            "url": "https://ipm.cahnr.uconn.edu/tomato-phosphorous-deficiency/",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, NYSIPM, Purple: not the new green in spring",
+            "url": "https://blogs.cornell.edu/nysipm/2014/05/08/purple-not-the-new-green-in-spring/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-doute",
+      "icon": "shield",
+      "title": {
+        "fr": "Un doute ?"
+      },
+      "text": {
+        "fr": "Si le violet s'étend malgré la chaleur et l'eau juste, ou s'il vient avec des taches ou un flétrissement, demande un avis. Ne jette pas le plant avant."
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune source lue ne décrit une maladie qui violette le dessous des feuilles du piment : le violet seul n'est pas une raison de jeter. En cas de doute sur une maladie, un laboratoire ou un service de conseil agricole confirme ; un plant malade confirmé va dans un sac fermé puis à la poubelle, jamais au compost (prudence du guide). Voir « Taches sur les feuilles »."
+        },
+        "sources": [
+          {
+            "label": "UConn Extension (IPM), Tomato phosphorus deficiency",
+            "url": "https://ipm.cahnr.uconn.edu/tomato-phosphorous-deficiency/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

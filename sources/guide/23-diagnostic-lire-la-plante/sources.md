@@ -126,3 +126,18 @@ Pages : « Jeunes feuilles jaunes », « Feuilles qui tombent », « Pointes br�
 
 Tentées sans succès : OMAFRA, Micronutrients (403, non citée) ; Idaho, uiext31294 (PDF trop lourd pour la lecture, non citée) ; recherche web hors sources lues : non citée.
 - Relecture 2026-12-08 : Missouri Botanical Garden relue en texte intégral aussi (`tmp/diag2-full-mbg.txt`).
+
+## Lot diag3 : Feuilles violettes, Brûlure de vent (2026-12-09)
+
+Les quatre pages demandées (feuilles violettes, bords bruns, feuilles recroquevillées, œdème) : trois existaient déjà sous un autre nom (Bords des feuilles bruns, Feuilles tordues, Cloques sous les feuilles) ; les pages suivantes de la liste (déformées ou tordues, croissance bloquée, tiges noires, choc, tiges violettes, absence de fruits) sont aussi publiées. Écrites : Feuilles violettes et Brûlure de vent.
+
+- [UConn IPM, Tomato phosphorus deficiency](https://ipm.cahnr.uconn.edu/tomato-phosphorous-deficiency/) — grade B, lue par WebFetch. Feuilles basses et tiges vert foncé ou rouge-violet, sol froid « sosie le plus courant », choc de transplantation, test de sol ou de feuille, pH 6,5 à 6,8. Tomate, pas piment.
+- [Cornell NYSIPM, Purple: not the new green in spring](https://blogs.cornell.edu/nysipm/2014/05/08/purple-not-the-new-green-in-spring/) — grade C, lue par WebFetch. Temps frais et gris, racines qui prennent moins d'eau, réchauffer puis un peu de phosphore. Pétunia de serre.
+- [Université du Maryland, Growing peppers in the home garden](https://extension.umd.edu/resource/growing-peppers-home-garden) — grade B, lue par WebFetch. Planter avant 65 °F de sol : le piment « reste sur place ». Ne parle ni de violet ni de phosphore.
+- [Université du Maryland, Stunted young vegetable seedlings](https://extension.umd.edu/resource/stunted-growth-vegetable-seedlings) — grade B, lue par WebFetch. Vent soutenu, froid, abri avec voile, châssis ou cloche. Ne parle pas de violet.
+- [Université du Maryland, Houseplant dieback (excès d'eau)](https://extension.umd.edu/resource/overwatered-indoor-plants) — grade B, lue par WebFetch. Flétrissement ou jaunissement des feuilles du bas, soupeser le pot, vider la soucoupe.
+- [UC IPM, Leaf burn or scorch](https://ipm.ucanr.edu/home-and-landscape/leaf-burn-or-scorch/) — grade B, lue par WebFetch. Bords et bout jaunes ou bruns, causes non classées dont le vent.
+- [SDSU Extension, Leaf scorch and sunscald in the garden](https://extension.sdstate.edu/leaf-scorch-and-sunscald-garden) — grade B, lue par WebFetch. Chaleur, vent, sol sec ; l'eau part plus vite que les racines ne la remplacent ; ne pas retirer les feuilles brûlées ; arroser, paillis, ombre. Haricot et hosta, pas piment.
+- [Université du Nebraska (Lancaster), Hardening transplants](https://lancaster.unl.edu/hardening-transplants) — grade B, lue par WebFetch. Vent fort : feuilles déchirées, tiges cassées ; vent léger : terre projetée comme un sablage ; endurcir sur 7 à 10 jours.
+
+Tentées sans succès : MSU Extension, Purpling of leaves (`canr.msu.edu/resources/purple-leaves`) : WebFetch vide, curl bloqué (Incapsula), Chrome « not captured » ; non citée dans ces deux pages (elle reste citée par « Tige violette », relue par un autre lot) ; MSU, Phosphorus deficiency (PDF) : page vide, non citée ; Alabama ACES, Phosphorus basics (PDF) : binaire illisible par WebFetch, non citée ; UMN Extension, Growing peppers : 403, non citée ; UMN blog, Probing pepper production : 404, non citée ; web.archive.org : refusé par le garde-fou, non utilisé.

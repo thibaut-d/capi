@@ -1,0 +1,234 @@
+{
+  "id": "brulure-de-vent",
+  "domain": "23-diagnostic-lire-la-plante",
+  "title": {
+    "fr": "Brûlure de vent"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras reconnaître des feuilles abîmées par le vent, ne pas les prendre pour une maladie, et protéger le plant."
+  },
+  "brief": {
+    "fr": "Page de Plant Doctor (action) pour les feuilles desséchées, froissées ou griffées après du vent ; elle renvoie vers « Bords des feuilles bruns » (toutes les causes d'un bord brun : eau, sels, racines), « Protéger du vent » et « Acclimater au vent » (les gestes). Sources lues le 2026-12-09 : SDSU (brûlure causée par chaleur, vent et sol sec ; l'eau quitte les feuilles plus vite que les racines ne la remplacent ; commence aux bords ; peut ressembler à une maladie, regarder la météo avant de traiter ; la partie brûlée ne se rétablit pas ; ne pas retirer les feuilles brûlées, elles nourrissent encore ; arroser les jours chauds et venteux ; paillis organique ; ombre temporaire) ; UC IPM (bords et bout jaunes ou bruns, feuilles qui s'enroulent, noircissent ou tombent ; vent parmi des causes non classées) ; Nebraska Lancaster (vent fort : feuilles déchirées, tiges cassées ; même vent léger : particules de terre comme un sablage, perte d'eau, tissus morts ; endurcir en 7 à 10 jours à l'abri). Les exemples de SDSU sont le haricot et le hosta, pas le piment : dit. Aucune source lue ne donne une vitesse de vent qui brûle un piment : dit. Picto."
+  },
+  "body": [],
+  "related": [
+    "bords-des-feuilles-bruns",
+    "pointes-brulees",
+    "proteger-du-vent",
+    "acclimater-au-vent",
+    "vent",
+    "combien-arroser",
+    "le-test-du-doigt",
+    "stress-du-a-la-chaleur",
+    "feuilles-tordues",
+    "taches-sur-les-feuilles"
+  ],
+  "tags": [
+    "diagnostic",
+    "brûlure de vent",
+    "vent",
+    "dessèchement",
+    "plant doctor"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "leaf",
+      "title": {
+        "fr": "Ce que tu vois"
+      },
+      "text": {
+        "fr": "Après du vent, le bord ou le bout des feuilles devient brun, sec et froissé. Des feuilles peuvent aussi être déchirées."
+      },
+      "details": {
+        "text": {
+          "fr": "SDSU (brûlure des feuilles, exemples du haricot et du hosta, pas du piment) : le tissu brûlé devient brun, froissé ou décoloré, d'abord le long des bords. UC IPM : les feuilles jaunissent ou brunissent surtout aux bords et au bout, peuvent s'enrouler, noircir ou tomber tôt ; le vent y est une cause parmi d'autres, sans classement. Aucune photo libre d'un piment brûlé par le vent n'a été trouvée : picto."
+        },
+        "sources": [
+          {
+            "label": "SDSU Extension, Leaf scorch and sunscald in the garden",
+            "url": "https://extension.sdstate.edu/leaf-scorch-and-sunscald-garden",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Leaf burn or scorch",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/leaf-burn-or-scorch/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "comment-ca-brule",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Pourquoi le vent abîme"
+      },
+      "text": {
+        "fr": "Le vent fait perdre de l'eau aux feuilles plus vite que les racines ne peuvent en remplacer. Le bord sèche en premier."
+      },
+      "details": {
+        "text": {
+          "fr": "SDSU : la brûlure vient de la chaleur, du vent fort et d'un sol sec ; l'eau quitte la plante par les feuilles plus vite que les racines ne la remplacent, ce qui abîme les cellules ; même une plante à l'ombre peut en souffrir par temps très chaud et sec. Nebraska (Lancaster) : le vent soulève de la terre qui griffe feuilles et tiges comme un sablage, et la perte d'eau augmente. Ces pages parlent de légumes et de plantes de jardin en général, pas du piment seul."
+        },
+        "sources": [
+          {
+            "label": "SDSU Extension, Leaf scorch and sunscald in the garden",
+            "url": "https://extension.sdstate.edu/leaf-scorch-and-sunscald-garden",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Nebraska (Lancaster), Hardening transplants",
+            "url": "https://lancaster.unl.edu/hardening-transplants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regarde-le-degat",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Regarde le dégât"
+      },
+      "text": {
+        "fr": "Note si la feuille est déchirée, griffée ou seulement sèche au bord. Compare avec la météo des derniers jours."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Feuilles déchirées, tige pliée : vent fort"
+          },
+          {
+            "fr": "Petites griffures, bords secs : vent avec de la terre sèche, ou sec"
+          },
+          {
+            "fr": "Bord brun et froissé, journée chaude, terreau sec : brûlure par le sec"
+          },
+          {
+            "fr": "Brun sans vent ni chaleur récents : voir « Bords des feuilles bruns »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Nebraska (Lancaster) : un vent fort déchire les feuilles ou casse les tiges, un vent plus faible peut griffer. SDSU : la brûlure peut ressembler à une maladie ; il faut regarder la météo récente avant de traiter. UC IPM cite aussi gel, eau mal dosée, coup de soleil, carences, sel ou bore, blessure, sans moyen de les départager. Pour un bord brun sans vent récent, voir « Bords des feuilles bruns »."
+        },
+        "sources": [
+          {
+            "label": "Université du Nebraska (Lancaster), Hardening transplants",
+            "url": "https://lancaster.unl.edu/hardening-transplants",
+            "grade": "B"
+          },
+          {
+            "label": "SDSU Extension, Leaf scorch and sunscald in the garden",
+            "url": "https://extension.sdstate.edu/leaf-scorch-and-sunscald-garden",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Leaf burn or scorch",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/leaf-burn-or-scorch/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-causes",
+      "icon": "search",
+      "title": {
+        "fr": "Vérifie dans cet ordre"
+      },
+      "text": {
+        "fr": "Avant de penser à une carence ou à une maladie, regarde le vent, l'eau et le soleil. N'ajoute pas d'engrais."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Le vent. Le plant a-t-il passé un jour très venteux ou un courant d'air continu ?"
+          },
+          {
+            "fr": "L'eau. Le terreau était-il sec à fond ? Voir « Le test du doigt »."
+          },
+          {
+            "fr": "La chaleur et le soleil. Un jour très chaud, plein soleil ?"
+          },
+          {
+            "fr": "Si rien de tout cela : sels et racines, dans « Bords des feuilles bruns »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "SDSU : arroser suffisamment, surtout les jours chauds et venteux ; ombre temporaire les jours extrêmes ; paillis organique pour garder l'humidité et rafraîchir les racines. Aucune source lue ne classe les causes par fréquence : l'ordre suit la facilité du contrôle. Les autres causes d'un bord brun (sels, racines) sont dans « Bords des feuilles bruns »."
+        },
+        "sources": [
+          {
+            "label": "SDSU Extension, Leaf scorch and sunscald in the garden",
+            "url": "https://extension.sdstate.edu/leaf-scorch-and-sunscald-garden",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Leaf burn or scorch",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/leaf-burn-or-scorch/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "que-faire",
+      "icon": "shield",
+      "title": {
+        "fr": "Que faire"
+      },
+      "text": {
+        "fr": "Mets le plant à l'abri du vent et arrose s'il est sec. Laisse les feuilles abîmées : le brun ne redevient pas vert."
+      },
+      "details": {
+        "text": {
+          "fr": "SDSU : les parties brûlées ne récupèrent pas, mais la feuille abîmée fait encore de la photosynthèse et protège les pousses ; il conseille de résister à l'envie de les retirer et de les enlever doucement seulement quand de nouvelles feuilles sont sorties. Abri : « Protéger du vent » (pot) et « Acclimater au vent » (plant fraîchement sorti : Nebraska, endurcissement sur 7 à 10 jours, à l'ombre et à l'abri d'un vent fort au début). Déplacer un pot lourd : demande l'aide d'un adulte, par prudence."
+        },
+        "sources": [
+          {
+            "label": "SDSU Extension, Leaf scorch and sunscald in the garden",
+            "url": "https://extension.sdstate.edu/leaf-scorch-and-sunscald-garden",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Nebraska (Lancaster), Hardening transplants",
+            "url": "https://lancaster.unl.edu/hardening-transplants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-doute",
+      "icon": "eye",
+      "title": {
+        "fr": "Un doute ?"
+      },
+      "text": {
+        "fr": "Si les taches grandissent, si des feuilles jaunissent partout ou si le plant flétrit, demande un avis. Ne jette pas le plant avant."
+      },
+      "details": {
+        "text": {
+          "fr": "SDSU : un plant brûlé par le vent est stressé, pas mourant ; mais le dégât peut ressembler à une maladie. En cas de doute sur une maladie, un laboratoire ou un service de conseil agricole confirme ; un plant malade confirmé va dans un sac fermé puis à la poubelle, jamais au compost (prudence du guide). Voir « Taches sur les feuilles » et « Feuilles tordues »."
+        },
+        "sources": [
+          {
+            "label": "SDSU Extension, Leaf scorch and sunscald in the garden",
+            "url": "https://extension.sdstate.edu/leaf-scorch-and-sunscald-garden",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
