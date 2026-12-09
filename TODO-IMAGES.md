@@ -2629,7 +2629,7 @@ Aucune photo libre posée. Deux images seraient utiles.
 - Brief : une carte douce du continent, du nord du Mexique au sud du Pérou. Deux petits points sobres seulement, un sur la côte nord du Pérou et un groupe de points au Mexique et au sud des États-Unis. Aucun trajet, aucune flèche, aucune date : les traces sont dispersées.
 
 ### guide/anecdotes-et-records-du-piment/piments-dans-la-station-spatiale.webp
-- Statut : todo
+- Statut : done — 2026-12-09, photo libre au manifeste, convertie en WebP
 - Écran : anecdotes-et-records-du-piment / des-piments-dans-l-espace
 - Taille : 1200 × 900, paysage 4:3
 - Source préférée : photo libre de la NASA (domaine public) des piments Hatch dans la chambre de culture, licence à lire sur la page du fichier. À défaut, illustration pinceau sur fond ivoire.
@@ -2675,7 +2675,7 @@ Trois photos libres posées (chiltepin de Sonora, chacoense en pot, cardenasii d
 - Brief : un petit oiseau posé près de minuscules fruits rouges ronds sur un arbuste sauvage, fond de broussaille douce.
 
 ### guide/autres-especes-rustiques-eximium-cardenasii-chacoense/un-cardenasii-de-la-paz.webp
-- Statut : todo
+- Statut : done — 2026-12-09, photo libre au manifeste, convertie en WebP
 - Écran : autres-especes-rustiques-eximium-cardenasii-chacoense / cardenasii
 - Taille : 1200 × 900, paysage 4:3
 - Source préférée : photo libre d'un Capsicum cardenasii identifié avec certitude (fleur campanulée violette, feuilles petites), licence à lire sur la page du fichier. À défaut, photoréaliste généré et signalé.
@@ -2786,7 +2786,7 @@ Aucune photo libre posée : Commons n'a pas été fouillé pour ces signes, et a
 Trois pages reprennent une photo libre déjà au manifeste (toile de tétranyques sur un piment, cochenilles farineuses sur un clivia, limace sur de la sauge). Aucune photo libre de racines à galles, de cochenille à bouclier ni de limace sur un piment n'a été posée : Commons n'a pas été fouillé pour ces signes. Quatre images seraient utiles, photoréalistes et signalées comme générées, sans texte.
 
 ### guide/nematodes/racines-a-galles.webp
-- Statut : todo
+- Statut : done — 2026-12-09, photo libre au manifeste, convertie en WebP
 - Écran : nematodes / galles
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2794,7 +2794,7 @@ Trois pages reprennent une photo libre déjà au manifeste (toile de tétranyque
 - Prompt : Photographie éditoriale réaliste, objectif macro, lumière naturelle douce. Les racines lavées d'un plant de piment posées sur un fond neutre calme : des boules irrégulières, dures, de la couleur de la racine (blanc crème) et d'environ trois millimètres de large, collées le long des racines fines, à côté d'un plant sain aux racines lisses. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
 
 ### guide/nematodes/galle-ou-nodosite.webp
-- Statut : todo
+- Statut : done — 2026-12-09, photo libre au manifeste, convertie en WebP
 - Écran : nematodes / pas-une-nodosite
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
