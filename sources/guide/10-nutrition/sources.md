@@ -477,3 +477,18 @@ Anciennes pages à `body` sans source : chaque fait est repris d'une source relu
 - Aucune source lue ne donne un rapport N-P-K, une plage de pH, un seuil d'oligoélément ni un trajet interne pour un piment en pot : les pages le disent ou ne le disent pas. Aucune dose.
 - Les mots varient : Texas A&M met carbone, hydrogène et oxygène parmi les éléments primaires, le fabricant les met à part. Les détails de « Macroéléments » le notent.
 - Les gants, le lavage des mains et le non-mélange de deux produits sont des prudences : aucune fiche lue ne les établit pour ces produits.
+
+## Page « Le biochar, un charbon pour la terre ? » (lot divers1, 2026-12-09)
+
+Lectures du 2026-12-09. Aucun retrait Crossref (`updated-by` absent) pour les trois DOI.
+
+- [Yu et al., Biochar reduces containerized pepper blight caused by Phytophthora capsici, Sci. Rep. 14:30664 (2024)](https://doi.org/10.1038/s41598-024-76712-3) — **A** · texte entier via Europe PMC (copie `tmp/solvivant2/PMC11681239.txt`, d'un lot précédent) · pot de 375 mL, serre, piment cerise, biochar de bois dur remplaçant une partie de la tourbe, moins de plants malades ; CC BY-NC-ND.
+- [Berhe, Zergaw, Kebede, Organic Amendments, Sci. World J. 2022](https://doi.org/10.1155/2022/2805004) — **A** · WebFetch, 100 000 premiers caractères lus · champ en Éthiopie, piment fort, 15 t/ha, vermicompost devant biochar devant compost devant témoin ; chiffres du texte et du tableau parfois différents.
+- [Zhang et al., Plants 13(23):3387 (2024)](https://doi.org/10.3390/plants13233387) — **A** · résumé lu via Crossref (le site de l'éditeur renvoie une redirection) · champ en Chine du sud-ouest, engrais vert et biochar, 1 500 kg/ha, hausses de rendement 14,7 à 73 %.
+- [UGA Extension, C 1292-04, Biochar Basics, partie 4](https://extension.uga.edu/publications/detail.html?number=C1292-04) — **B** · page puis PDF converti par `pdftotext` (`tmp/divers1/uga.txt`) · propriétés physiques et chimiques, pH selon la matière, CE, composants riches sous 30 % ; ne parle ni de chargement ni de sécurité de fabrication.
+
+### Tentés sans succès (lot divers1)
+
+- Aucune source lue ne décrit ni ne mesure le « chargement » du biochar avant emploi sur piment : la page le dit non prouvé.
+- Aucune source lue sur une fabrication de biochar sûre à la maison : la page ne la conseille pas.
+- La page « Fiches produit et dosages : Plagron Cocos A+B » du plan n'est pas écrite : le guide n'a pas de page de marque et n'affiche aucune dose de fabricant.

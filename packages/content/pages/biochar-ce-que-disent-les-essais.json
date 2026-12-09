@@ -1,0 +1,140 @@
+{
+  "id": "biochar-ce-que-disent-les-essais",
+  "domain": "10-nutrition",
+  "title": { "fr": "Le biochar, un charbon pour la terre ?" },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras ce que les essais montrent du biochar avec des piments, en pot et au champ." },
+  "brief": { "fr": "Six écrans. Pot : Yu 2024 (A, texte lu : piment cerise en pots de 375 mL, serre, cinq semaines, biochar de bois dur en remplacement d'une partie de la tourbe, moins de plants malades du Phytophthora capsici). Champ : Berhe 2022 (A, texte lu : piment fort, Éthiopie, biochar de pulpe de café derrière le lombricompost et devant le compost, témoin = terre de surface) et Zhang 2024 (A, résumé lu : Chine du sud-ouest, engrais vert et biochar, rendement en hausse). Propriétés du biochar en substrat : UGA C 1292-04 (B, texte entier lu). Cohérent avec « Construire un living soil » et « Un sol qui produit depuis cinq ans » : même Yu, même Zhang, mêmes réserves. Aucune dose visible : les pourcentages d'essai sont dans les détails, dits conditions d'essai. Le « chargement » du biochar avant emploi (plan, readme) n'a aucune source lue : dit non prouvé. Fabrication maison : non conseillée, adulte, dehors. Aucun produit de marque." },
+  "body": [],
+  "related": ["biochar", "construire-un-living-soil", "un-sol-qui-produit-depuis-cinq-ans-que-faire-rien-ou-presque", "reamender-un-living-soil", "faire-son-melange", "choisir-son-terreau", "ph-trop-haut", "croute-dure-ou-blanche-sur-le-terreau", "engrais-mineral-ou-organique", "substrat"],
+  "tags": ["biochar", "charbon", "amendement", "substrat", "phytophthora"],
+  "screens": [
+    {
+      "id": "c-est-quoi",
+      "icon": "recycle",
+      "title": { "fr": "C'est quoi, le biochar ?" },
+      "text": { "fr": "Le biochar est un charbon de bois végétal, qu'on mélange à la terre. Il en existe de nombreuses sortes, et elles ne se comportent pas toutes pareil." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Il est fait à partir de bois ou d'autres matières végétales, chauffées très fort" },
+          { "fr": "Selon la plante de départ et la chaleur, il change" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UGA Extension (circulaire C 1292-04, partie 4, Yu et Gu, 2024, texte entier lu) : le biochar peut venir de matières de départ variées, chauffées à des températures différentes, avec des traitements avant ou après, ce qui donne des propriétés physiques différentes. Les mesures de leur tableau vont d'un pH de 5,4 (bois de pin) à 10,8–11,8 (bois dur mélangé). Un essai avec un seul biochar ne vaut donc pas pour tous. Le mot « pyrolyse » désigne ce chauffage sans air." },
+        "sources": [
+          { "label": "University of Georgia Extension, C 1292-04, Biochar Basics, partie 4", "url": "https://extension.uga.edu/publications/detail.html?number=C1292-04", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "en-pot",
+      "icon": "pot",
+      "title": { "fr": "En pot, un essai en serre" },
+      "text": { "fr": "Des piments cerises en tout petits pots ont poussé aussi bien avec du biochar à la place d'une partie de la tourbe. Il y avait aussi moins de plants malades d'un microbe du sol." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Un seul essai, en serre, sur cinq semaines environ" },
+          { "fr": "Des pots de moins d'un demi-litre, avec un mélange à base de tourbe" },
+          { "fr": "Un biochar très basique, de bois dur : un autre biochar peut agir autrement" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Yu et collègues (Scientific Reports 14:30664, 2024, texte lu via Europe PMC ; CC BY-NC-ND). Piment cerise « Capperino », pots de 375 mL, serre, environ cinq semaines après repiquage. Substrat de départ à base de tourbe, avec un biochar de bois dur (pH 10,1, CE 1,06 dS/m) ou de bagasse de canne (pH 5,9, CE 0,75 dS/m). Le biochar de bois dur remplaçait 10, 30, 50 ou 70 % du volume. Sans le microbe Phytophthora capsici, les plants à 30 et 50 % ont au moins égalé le témoin pour l'indice de croissance et le poids sec. Avec le microbe, 30, 50 et 70 % ont réduit la gravité et la fréquence de la maladie, sans nuire à la croissance. Ces pourcentages sont des conditions d'essai, pas des doses conseillées. Le champignon Trichoderma, testé en même temps, n'a pas aidé contre la maladie dans cet essai. Les auteurs écrivent que le biochar remplace une partie de la tourbe : ce n'est pas un ajout de quelques pour cent. Limite : jeunes plants, un seul cultivar de piment cerise, pas de saison complète, pas de sol vivant." },
+        "sources": [
+          { "label": "Yu et al., Biochar reduces containerized pepper blight caused by Phytophthora capsici, Scientific Reports 14:30664, 2024", "url": "https://doi.org/10.1038/s41598-024-76712-3", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "au-champ",
+      "icon": "plant",
+      "title": { "fr": "Au champ, plus de récolte" },
+      "text": { "fr": "Dans deux essais en plein champ, des piments cultivés avec du biochar ont donné plus que sans. Ce sont de grandes parcelles, très loin d'un pot de balcon." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Éthiopie : un piment fort, comparé à la terre seule. Le lombricompost a fait mieux que le biochar, et le biochar mieux que le compost" },
+          { "fr": "Chine du sud-ouest : biochar seul ou avec un engrais vert, plus de récolte que sans" },
+          { "fr": "Aucun des deux n'a été fait en pot" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Berhe, Zergaw et Kebede (Scientific World Journal, 2022, texte lu, CC BY 4.0) : essai au champ à environ 1 750 m d'altitude, sud de l'Éthiopie, piment fort, blocs répétés trois fois, amendements apportés à raison de 15 t/ha et mélangés aux 20 premiers centimètres. Le témoin est la terre de surface. Biochar de pulpe de café, de fumier ou les deux, fait par pyrolyse lente à 560 °C. Rendement : le lombricompost est devant (jusqu'à 26,2 t/ha), puis le biochar de pulpe de café (11,3 t/ha), puis les composts, puis le témoin (0,70 t/ha). Les valeurs de l'article ne sont pas toutes identiques entre le texte et le tableau : ce sont les chiffres des auteurs, sur un seul site. Zhang et collègues (Plants 13(23):3387, 2024, résumé lu, CC BY) : champ en région karstique du sud-ouest de la Chine, de 2020 à 2023, piment en culture continue. Rotation avec un engrais vert, biochar seul ou les deux : les rendements montent de 27 à 73 % pour le piment frais, de 21 à 66 % pour le piment séché, et de 15 à 73 % pour les gousses sèches selon l'année, par rapport à la culture continue avec engrais chimique seul. Ce n'est pas un sol vivant d'amateur, et rien dans ces essais ne dit ce que donnerait un pot." },
+        "sources": [
+          { "label": "Berhe, Zergaw et Kebede, Organic Amendments : Direct Application and Residual Effects on Hot Pepper, The Scientific World Journal, 2022", "url": "https://doi.org/10.1155/2022/2805004", "grade": "A" },
+          { "label": "Zhang et al., Green manure rotation combined with biochar application, Plants 13(23):3387, 2024", "url": "https://doi.org/10.3390/plants13233387", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "ses-effets",
+      "icon": "flask",
+      "title": { "fr": "Il peut changer la terre" },
+      "text": { "fr": "Selon le biochar, le mélange peut devenir plus basique ou plus chargé en sels. Un biochar trop basique peut gêner la plante." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Basique : le pH monte, voir « pH trop haut »" },
+          { "fr": "Plus de sels : le mélange peut devenir plus salé" },
+          { "fr": "Il pèse plus lourd que la tourbe et peut retenir plus d'eau" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UGA C 1292-04 : en général le biochar augmente le pH d'un substrat sans sol à cause de son alcalinité, mais cela dépend de la matière de départ et de la température (un biochar peut aussi être acide). Il augmente souvent la conductivité électrique (CE, une mesure des sels dissous). Un pH trop haut peut rendre des éléments moins disponibles. Le biochar est plus dense que la tourbe et la vermiculite, et peut augmenter la capacité de rétention d'eau, tandis que l'effet sur l'air dans le pot varie selon le biochar. Un essai cité par UGA a vu baisser l'azote et le potassium disponibles après ajout de biochar de déchets verts. UGA conseille de garder les composants riches en nutriments sous 30 % du volume du mélange, sinon la conductivité élevée peut intoxiquer les plants. Piment, mesure du pH : voir « Mesurer le pH »." },
+        "sources": [
+          { "label": "University of Georgia Extension, C 1292-04, Biochar Basics, partie 4", "url": "https://extension.uga.edu/publications/detail.html?number=C1292-04", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "charger",
+      "icon": "search",
+      "title": { "fr": "Faut-il le « charger » ?" },
+      "text": { "fr": "On lit souvent qu'il faut le « charger » d'engrais avant de s'en servir. Pour le piment, cela n'est pas prouvé." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Pars d'un biochar dont on te dit de quoi il est fait." },
+          { "fr": "Essaie sur un seul pot avant d'en remplir beaucoup, par prudence." }
+        ],
+        "dont": [
+          { "fr": "Ne l'ajoute pas en grande quantité sans avoir testé, ni en croyant qu'il « nourrit »." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Les trois essais lus (Yu, Berhe, Zhang) mettent du biochar tel quel, sans chargement décrit ni comparé. UGA ne traite pas du chargement. L'idée vient d'un résumé de plan et de vendeurs : aucune source lue ne la mesure sur piment. Essayer un seul pot avant d'en remplir beaucoup est une prudence de bon sens, pas un résultat d'étude. Aucune dose n'est donnée ici : les essais utilisent des remplacements de substrat ou des tonnes à l'hectare qui ne se transposent pas à un pot." },
+        "sources": [
+          { "label": "Yu et al., Scientific Reports 14:30664, 2024", "url": "https://doi.org/10.1038/s41598-024-76712-3", "grade": "A" },
+          { "label": "University of Georgia Extension, C 1292-04, Biochar Basics, partie 4", "url": "https://extension.uga.edu/publications/detail.html?number=C1292-04", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-faire-soi-meme",
+      "icon": "fire",
+      "title": { "fr": "Le fabriquer soi-même ? Pas ici" },
+      "text": { "fr": "Faire du charbon, c'est du feu, de la fumée et des brûlures possibles. C'est l'affaire d'un adulte, dehors, et le guide ne le conseille pas." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Demande à un adulte de choisir un biochar prêt à l'emploi." },
+          { "fr": "Mets des gants et lave-toi les mains après l'avoir manipulé, par prudence." }
+        ],
+        "dont": [
+          { "fr": "N'allume jamais de feu seul pour faire du charbon." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Aucune source lue ne décrit une fabrication sûre à la maison : UGA parle de biochar acheté et mélangé, avec ses propriétés mesurées. Le guide ne donne donc aucun mode d'emploi. Les gants et le lavage des mains sont des prudences de cette page (aucune source lue ne le formule pour le biochar). Un biochar du commerce peut être poussiéreux : l'humidifier un peu avant de le manipuler est aussi une prudence. En cas de doute sur un produit, demande conseil à une jardinerie ou à un service de conseil agricole." },
+        "sources": [
+          { "label": "University of Georgia Extension, C 1292-04, Biochar Basics, partie 4", "url": "https://extension.uga.edu/publications/detail.html?number=C1292-04", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

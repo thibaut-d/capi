@@ -1,0 +1,133 @@
+{
+  "id": "carence-ou-stress-lumineux",
+  "domain": "23-diagnostic-lire-la-plante",
+  "title": { "fr": "Carence ou stress lumineux ?" },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras si la lumière peut expliquer un plant pâle ou qui s'étire, avant de penser à l'engrais." },
+  "brief": { "fr": "Page de niveau 2 de Plant Doctor (question), sur le modèle de « Carence ou stress thermique ». Message central : trop peu de lumière peut allonger la tige et pâlir les feuilles, trop de lumière peut les brûler ou les blanchir (Université du Minnesota, plantes d'intérieur et semis, B ; Maryland Grows, plantes d'intérieur, B) ; une carence de certains éléments commence par les vieilles feuilles ou par les jeunes selon l'élément (Cornell Soil Health, B), et d'autres causes que l'engrais existent (humidité, température, pH). Ordre de lecture du plus simple au plus compliqué, jamais une probabilité : aucune source lue ne classe les causes par fréquence. Sources sur plantes d'intérieur : dit dans les détails, pas une mesure sur piment. En cas de doute : pépinière ou service de conseil agricole, test de sol pour les éléments. Renvois : « Pas assez de lumière », « Trop de lumière », « Carence ou stress thermique », « Carence ou manque d'eau », « Carence ou problème de pH », « Carence ou problème racinaire », « Carence ou excès d'engrais », « Corriger une carence », « Feuilles pâles ». Aucun produit, aucune dose, aucun nom de mois." },
+  "body": [],
+  "related": ["pas-assez-de-lumiere", "trop-de-lumiere", "eviter-les-plantules-qui-filent", "lumiere-derriere-une-vitre", "feuilles-pales", "feuilles-jaunes", "vieilles-feuilles-jaunes", "jeunes-feuilles-jaunes", "carence-ou-stress-thermique", "carence-ou-manque-d-eau", "carence-ou-probleme-de-ph", "carence-ou-probleme-racinaire", "carence-ou-exces-d-engrais", "corriger-une-carence-verifier-avant-d-agir", "securite-electrique-et-eau"],
+  "tags": ["diagnostic", "carence", "lumière", "étiolement", "plant doctor"],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "sun",
+      "title": { "fr": "Engrais ou lumière ?" },
+      "text": { "fr": "Une carence est un manque d'un élément dont la plante a besoin. Un plant pâle ou étiré peut aussi manquer de lumière, ou en avoir trop." },
+      "details": {
+        "text": { "fr": "Université du Minnesota (plantes d'intérieur et semis) : sans assez de lumière, les plantes produisent moins de chlorophylle (le pigment vert) et peuvent devenir vert pâle, jaunes ou blanches. Les tiges deviennent longues et fines, et semblent chercher la lumière. Des semis comme le piment et la tomate, qui restent longtemps à l'intérieur, peuvent filer sans lumière en plus. Trop de lumière peut brûler et blanchir les feuilles. Ces textes parlent de plantes d'intérieur en général, pas d'une mesure sur le piment. Aucune source lue ne classe ces causes par fréquence." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Lighting for indoor plants and starting seeds", "url": "https://extension.umn.edu/houseplants/light-requirements-houseplants", "grade": "B" },
+          { "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms", "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "indices-lumiere",
+      "icon": "eye",
+      "title": { "fr": "Les indices qui parlent de lumière" },
+      "text": { "fr": "Regarde la forme du plant, pas seulement la couleur. Un plant qui manque de lumière s'allonge, un plant qui en a trop montre des feuilles abîmées." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Trop peu : tige longue et fine, qui se penche vers la lumière" },
+          { "fr": "Trop peu : grands espaces entre les feuilles, parfois feuilles pâles" },
+          { "fr": "Trop : taches blanches ou sèches, comme brûlées, sur les feuilles du haut" },
+          { "fr": "Les feuilles du haut sont les plus proches de la lampe ou de la vitre" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Université du Minnesota : tiges « leggy » (longues et fines, qui cherchent la lumière) et feuilles pâles sans assez de lumière ; feuilles brûlées ou blanchies avec trop de lumière. Maryland Grows (plantes d'intérieur) : un manque de lumière donne de longs espaces entre les feuilles, une croissance clairsemée, et des plantes qui peuvent refuser de fleurir ; un excès donne des feuilles blanchies ou brûlées et une croissance courte et trapue. La phrase sur les feuilles du haut vient des pages « Trop de lumière » et « Pas assez de lumière » du guide. Ces sources décrivent des plantes d'intérieur variées, pas le piment." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Lighting for indoor plants and starting seeds", "url": "https://extension.umn.edu/houseplants/light-requirements-houseplants", "grade": "B" },
+          { "label": "University of Maryland Extension (Maryland Grows), Why light levels are important for indoor plant growth (2021)", "url": "https://marylandgrows.umd.edu/2021/12/29/why-light-levels-are-important-for-indoor-plant-growth/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "indices-carence",
+      "icon": "leaf",
+      "title": { "fr": "Les indices qui parlent d'un manque" },
+      "text": { "fr": "Un manque d'élément se lit sur l'âge des feuilles touchées. Selon l'élément, les vieilles feuilles du bas ou les jeunes feuilles du haut pâlissent d'abord." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Vieilles feuilles du bas qui pâlissent d'abord : voir « Vieilles feuilles jaunes »" },
+          { "fr": "Jeunes feuilles du haut qui pâlissent d'abord : voir « Jeunes feuilles jaunes »" },
+          { "fr": "Un plant à peine en manque est difficile à reconnaître à l'œil" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Cornell Soil Health : les symptômes des éléments mobiles dans la plante apparaissent d'abord sur les vieilles feuilles du bas, ceux des éléments peu mobiles sur les jeunes feuilles du haut. Un manque léger est difficile à diagnostiquer à l'œil, des symptômes semblables viennent de manques différents, et des problèmes sans rapport avec l'engrais peuvent aussi donner des symptômes. La page de Cornell ne parle pas de lumière : lier un symptôme à la lumière ou à l'engrais est un raisonnement de cette page, pas une règle sourcée. Le lien entre un élément précis et un symptôme est dans « Feuilles jaunes »." },
+        "sources": [
+          { "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms", "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-causes",
+      "icon": "magnifier",
+      "title": { "fr": "Vérifie dans cet ordre" },
+      "text": { "fr": "C'est un ordre de lecture, du plus simple au plus compliqué. Il ne dit pas quelle cause est la plus fréquente." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "La lumière. Combien d'heures de soleil, quelle fenêtre, quelle distance de la lampe ?" },
+          { "fr": "L'eau. Le terreau est-il sec ou trempé ? Voir « Carence ou manque d'eau ? »" },
+          { "fr": "La température des nuits et des jours. Voir « Carence ou stress thermique ? »" },
+          { "fr": "Les racines et le pH. Voir « Carence ou problème racinaire ? » et « Carence ou problème de pH ? »" },
+          { "fr": "L'engrais, seulement après les points d'avant. Voir « Carence ou excès d'engrais ? »" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Cornell Soil Health : l'humidité, la température et le pH du sol doivent convenir pour que les éléments soient absorbés, et des problèmes sans rapport avec la fertilité donnent aussi des symptômes sur les feuilles. L'ordre de la liste (lumière d'abord) est un ordre de lecture du guide, du geste le plus simple au plus long à vérifier : aucune source lue ne le classe, et aucune source lue ne dit quelle cause est la plus probable." },
+        "sources": [
+          { "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms", "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "si-c-est-la-lumiere",
+      "icon": "sun",
+      "title": { "fr": "Si c'est la lumière" },
+      "text": { "fr": "Change la lumière peu à peu, puis regarde les nouvelles feuilles, pas les anciennes. Lis « Pas assez de lumière » ou « Trop de lumière » pour le détail." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Rapproche le plant de la fenêtre, ou éloigne-le d'une vitre au soleil très fort." },
+          { "fr": "Si tu déplaces une lampe, débranche-la d'abord, avec un adulte. Voir « Sécurité électrique et eau »." }
+        ],
+        "dont": [
+          { "fr": "Ne passe pas d'un coup à plein soleil : voir « Acclimater au soleil »." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Les gestes détaillés, avec leurs sources, sont dans « Pas assez de lumière », « Trop de lumière », « Distance entre lampe et plante » et « Acclimater au soleil ». Les feuilles déjà abîmées ou étirées ne reviennent pas : on juge la nouvelle pousse (prudence de la page « Pas assez de lumière »). Débrancher une lampe avant de la déplacer est la règle de « Sécurité électrique et eau »." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Lighting for indoor plants and starting seeds", "url": "https://extension.umn.edu/houseplants/light-requirements-houseplants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "en-cas-de-doute",
+      "icon": "person",
+      "title": { "fr": "Un doute ? Demande un avis" },
+      "text": { "fr": "Si tu n'es pas sûr, demande à une pépinière ou à un service de conseil agricole. Ils peuvent aussi proposer un test de sol pour confirmer un manque." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Ne jette pas le plant et ne lui donne pas d'engrais en plus avant d'avoir un avis" },
+          { "fr": "Prends des photos de tout le plant, des feuilles du haut et du bas, et de la tige" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Cornell Soil Health : un test de sol peut vérifier ce qui se passe dans le sol, et un manque léger est difficile à voir. Prendre des photos et ne rien ajouter avant l'avis sont des prudences de cette page, aucune source lue ne les formule. Un adulte donne les produits éventuels : voir « Corriger une carence : vérifier avant d'agir »." },
+        "sources": [
+          { "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms", "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

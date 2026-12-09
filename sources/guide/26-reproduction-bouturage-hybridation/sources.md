@@ -309,3 +309,15 @@ Page réécrite en écrans. Lectures avec WebFetch le 2026-12-09, copie de lectu
 Tentés sans succès ou non utilisés :
 - Fiche Arizona Extension « Heirloom and Hybrid » : le PDF ne rend pas de texte lisible avec WebFetch, non citée dans cette page.
 - Aucune source lue ne chiffre une F2 de piment, ni ne dit ce qui se passe pour un F1 de piment en pot : la page le dit.
+
+## Page « Un pied, plusieurs variétés ? » (lot divers1, 2026-12-09)
+
+Lectures du 2026-12-09. Recherches PubMed et web : aucune étude sur plusieurs greffons de variétés de piment sur un même porte-greffe.
+
+- [Syngenta Participations AG, demande WO2012062672A1, Grafting method and grafted plants obtained thereof](https://patents.google.com/patent/WO2012062672A1/en) — **D** (brevet, affirmations de l'auteur) · WebFetch · au moins deux variétés de greffons sur un porte-greffe, surtout tomate, piment cité ; avantages de place, de coût et de vigueur affirmés sans mesure ; compatibilité comme seule limite ; exemple sans donnée.
+- [Washington State University Extension, Vegetable Grafting Workshop information packet](https://wpcdn.web.wsu.edu/extension/uploads/sites/25/Grafting_Training_Information_Packet.pdf) — **B** · PDF converti par `pdftotext` (`tmp/divers1/wsu.txt`) · lames de rasoir minces, coupe à 45 degrés ; ne traite pas de plusieurs greffons sur un pied.
+- [Ohio State University, Vegetable Production Systems Laboratory, Grafting Guide](https://u.osu.edu/vegprolab/grafting-guide/) — **B** · WebFetch · greffe de tomate et de piment par épissure ou en fente ; ne dit rien du nombre de greffons.
+
+### Réserves (lot divers1)
+
+- La page ne conseille rien : elle dit l'inconnu. Un schéma du plant à greffes multiples serait utile (voir `tmp/todo-images-divers1.md`).

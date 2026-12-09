@@ -141,3 +141,16 @@ Les quatre pages demandées (feuilles violettes, bords bruns, feuilles recroquev
 - [Université du Nebraska (Lancaster), Hardening transplants](https://lancaster.unl.edu/hardening-transplants) — grade B, lue par WebFetch. Vent fort : feuilles déchirées, tiges cassées ; vent léger : terre projetée comme un sablage ; endurcir sur 7 à 10 jours.
 
 Tentées sans succès : MSU Extension, Purpling of leaves (`canr.msu.edu/resources/purple-leaves`) : WebFetch vide, curl bloqué (Incapsula), Chrome « not captured » ; non citée dans ces deux pages (elle reste citée par « Tige violette », relue par un autre lot) ; MSU, Phosphorus deficiency (PDF) : page vide, non citée ; Alabama ACES, Phosphorus basics (PDF) : binaire illisible par WebFetch, non citée ; UMN Extension, Growing peppers : 403, non citée ; UMN blog, Probing pepper production : 404, non citée ; web.archive.org : refusé par le garde-fou, non utilisé.
+
+## Page « Carence ou stress lumineux ? » (lot divers1, 2026-12-09)
+
+Lectures du 2026-12-09.
+
+- [University of Minnesota Extension, Lighting for indoor plants and starting seeds](https://extension.umn.edu/houseplants/light-requirements-houseplants) — **B** · WebFetch 403 ; lu par `scripts/fetch-with-chrome.mjs` avec `DUMP` (`tmp/divers1/umn-light.html`, texte `tmp/divers1/umn-light.txt`) · peu de lumière : chlorophylle réduite, plantes vert pâle à jaune ou blanc, tiges longues et fines ; trop de lumière : feuilles brûlées et blanchies ; semis de piment et de tomate qui filent sans lumière en plus. Plantes d'intérieur, pas une mesure sur piment.
+- [University of Maryland Extension (Maryland Grows), Why light levels are important for indoor plant growth (2021)](https://marylandgrows.umd.edu/2021/12/29/why-light-levels-are-important-for-indoor-plant-growth/) — **B** · WebFetch · étiolement, croissance clairsemée, floraison refusée, couleurs vertes ; excès : blanchi, brûlé, trapu. Plantes d'intérieur.
+- [Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms](https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms) — **B** · WebFetch · vieilles feuilles pour les éléments mobiles, jeunes pour les peu mobiles, causes sans rapport avec la fertilité, test de sol ; ne parle pas de lumière.
+
+### Tentés sans succès (lot divers1)
+
+- `https://blogs.cornell.edu/healthysoils/how-to-diagnose-plant-nutrient-deficiencies/` : 404 (URL devinée, abandonnée au profit de l'URL ci-dessus).
+- Aucune source lue ne classe les causes (lumière, eau, température, pH, engrais) par fréquence : la page donne un ordre de lecture, pas une probabilité.

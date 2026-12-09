@@ -1,0 +1,118 @@
+{
+  "id": "un-pied-plusieurs-varietes",
+  "domain": "26-reproduction-bouturage-hybridation",
+  "title": { "fr": "Un pied, plusieurs variétés ?" },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras ce qu'on promet avec plusieurs variétés sur un pied, et ce qu'on ignore pour le piment." },
+  "brief": { "fr": "Cinq écrans, honnêtes sur un vide de preuves. L'idée : deux greffons de variétés différentes sur un même porte-greffe. Aucune étude A ou B lue sur le piment (recherches PubMed et web, 2026-12-09, rien) ; la seule description lue est une demande de brevet Syngenta (WO2012062672, D : un vendeur d'idée, sans aucune donnée de rendement, de vigueur ni de maturité, tomate surtout, piment seulement cité) ; le guide de greffe de l'Ohio State (B) ne parle pas de plusieurs greffons. Le protocole de greffe simple est dans « Greffer un piment : pourquoi et quand » : pas dupliqué ici. Sécurité : lame fine, un adulte coupe (WSU, B : lames de rasoir minces, coupe à 45 degrés). Rien n'est conseillé : la page dit l'inconnu et renvoie vers les gestes sûrs (bac partagé, pied mère, bouture). Image : un schéma serait utile, voir le fichier d'images du lot." },
+  "body": [],
+  "related": ["greffer-un-piment-pourquoi-et-quand", "porte-greffe", "greffon", "bouturer-un-piment", "garder-un-pied-mere", "volume-partage-plusieurs-plants-dans-un-bac", "preserver-une-variete", "comprendre-les-racines"],
+  "tags": ["greffe", "porte-greffe", "greffon", "plusieurs variétés"],
+  "screens": [
+    {
+      "id": "l-idee",
+      "icon": "plant",
+      "title": { "fr": "Deux variétés sur un seul pied" },
+      "text": { "fr": "On greffe deux tiges de variétés différentes sur les mêmes racines. Le plant qui en sort porte alors deux sortes de piments." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Les racines viennent d'un seul porte-greffe" },
+          { "fr": "Chaque variété est un greffon, comme dans « Greffer un piment »" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "La demande de brevet WO2012062672 (Syngenta Participations AG, Grafting method and grafted plants obtained thereof, D, page lue) décrit un porte-greffe qui porte au moins deux variétés de greffons, surtout de tomate, avec aussi des piments, aubergines et cucurbitacées cités comme possibles. Un brevet décrit une idée que son auteur veut protéger : ce n'est pas une preuve que la méthode donne de bons plants. « Porte-greffe » et « greffon » : voir les fiches du glossaire." },
+        "sources": [
+          { "label": "Syngenta Participations AG, demande WO2012062672A1, Grafting method and grafted plants obtained thereof", "url": "https://patents.google.com/patent/WO2012062672A1/en", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "shield",
+      "title": { "fr": "Une lame fine, donc un adulte" },
+      "text": { "fr": "Greffer demande de couper des tiges très fines avec une lame. Par prudence, c'est un adulte qui coupe." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Laisse un adulte manier la lame." },
+          { "fr": "Range la lame hors de portée dès que c'est fini." },
+          { "fr": "Si tu te coupes, dis-le tout de suite à un adulte." }
+        ],
+        "dont": [
+          { "fr": "Ne coupe pas seul, même pour essayer." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Le guide d'atelier de greffe de la Washington State University Extension (B, texte lu) liste des lames de rasoir très minces, à casser en deux, et une coupe en biais à 45 degrés de la tige du porte-greffe et du greffon. Plusieurs greffons veulent plusieurs coupes de ce genre sur un même plant. La règle « un adulte coupe » et celle de prévenir un adulte en cas de coupure sont des prudences de cette page, aucune source lue ne les formule." },
+        "sources": [
+          { "label": "Washington State University Extension, Vegetable Grafting Workshop information packet", "url": "https://wpcdn.web.wsu.edu/extension/uploads/sites/25/Grafting_Training_Information_Packet.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-promet",
+      "icon": "gift",
+      "title": { "fr": "Ce qu'on promet" },
+      "text": { "fr": "L'idée plaît pour la place : un seul pot, un seul porte-greffe, deux variétés. Ces avantages sont des promesses, pas des résultats mesurés." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Moins de place, utile sur un balcon" },
+          { "fr": "Un seul pot, un seul engrais, un seul porte-greffe" },
+          { "fr": "Deux couleurs ou deux formes de fruits sur le même pied" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Dans la demande de brevet de Syngenta (D), les avantages cités sont le gain de place (balcons et terrasses), un seul contenant, un seul substrat et un seul engrais, un seul porte-greffe et moins de travail de greffe, et la vigueur apportée par le porte-greffe aux deux greffons. Ce sont des affirmations de l'auteur : l'exemple décrit une procédure sur des tomates (porte-greffe « Arnold » et deux greffons) sans aucun rendement, aucune vigueur, aucune maturité mesurés. Le brevet cite la compatibilité de greffe comme seule limite au choix des variétés, sans dire comment la tester." },
+        "sources": [
+          { "label": "Syngenta Participations AG, demande WO2012062672A1, Grafting method and grafted plants obtained thereof", "url": "https://patents.google.com/patent/WO2012062672A1/en", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "search",
+      "title": { "fr": "Ce qu'on ne sait pas" },
+      "text": { "fr": "Aucune étude lue ne met deux variétés de piment sur un même pied. On ne sait pas si elles poussent et mûrissent au même rythme." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "L'une des deux variétés peut-elle prendre le dessus ? On ne sait pas" },
+          { "fr": "Mûrissent-elles en même temps ? On ne sait pas" },
+          { "fr": "Les deux greffes tiennent-elles ? Rien de lu pour le piment" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Recherches PubMed et web du 2026-12-09 : aucune étude lue sur plusieurs greffons de variétés de piment sur un même porte-greffe. Le guide de greffe de l'Ohio State (B, page lue) décrit la greffe par épissure et en fente sans dire combien de greffons on peut porter. Les essais de greffe lus sur le piment comparent des plants greffés et non greffés (voir « Greffer un piment : pourquoi et quand ») et ne testent pas ce cas. Le brevet de Syngenta (D) ne traite ni l'équilibre de vigueur ni la maturité. Ces trois questions sont donc ouvertes, ce ne sont pas des problèmes démontrés." },
+        "sources": [
+          { "label": "Ohio State University, Vegetable Production Systems Laboratory, Grafting Guide", "url": "https://u.osu.edu/vegprolab/grafting-guide/", "grade": "B" },
+          { "label": "Syngenta Participations AG, demande WO2012062672A1, Grafting method and grafted plants obtained thereof", "url": "https://patents.google.com/patent/WO2012062672A1/en", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "a-la-place",
+      "icon": "pot",
+      "title": { "fr": "Pour avoir deux variétés, autrement" },
+      "text": { "fr": "Pour deux variétés sans risque, tu peux planter deux plants dans un grand bac. Pour garder une variété, il y a la bouture et le pied mère." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Deux plants dans un bac : voir « Volume partagé »" },
+          { "fr": "Garder une variété : voir « Bouturer un piment » et « Garder un pied mère »" },
+          { "fr": "Une greffe simple : voir « Greffer un piment : pourquoi et quand »" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Ces renvois remplacent un conseil que les sources lues ne permettent pas de donner : le guide ne recommande pas de greffer plusieurs variétés sur un pied de piment, ni ne le déconseille, faute d'essai. Un projet de ce genre se discute avec une pépinière ou un service de conseil agricole, qui peut dire si le porte-greffe et les variétés sont compatibles." },
+        "sources": [
+          { "label": "Ohio State University, Vegetable Production Systems Laboratory, Grafting Guide", "url": "https://u.osu.edu/vegprolab/grafting-guide/", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}
