@@ -192,9 +192,10 @@ lecture et d'ergonomie ; faisons-le correctement avec Opus ».
      `tmp/writer-template.md`, `tmp/parallel-rules.md`), relecture indépendante par lot, corrections,
      puis gate complet sur une copie propre (`tmp/gate-worktree.sh`) et `bash scripts/deploy-local.sh` ;
    - état au 2026-12-09 (soir) : 622 pages sur main (le site en ligne est encore au commit dabab13e, gate et
-     déploiement après les relectures eau4, temp2, sol3) ; environ 180 pages du plan
-     ([guide-plan.md](docs/content/guide-plan.md) § 2) restent à écrire (`node tmp/missing-plan-pages.mjs`,
-     liste approximative : beaucoup existent sous un autre id, les rédacteurs écartent les doublons) ;
+     déploiement après les relectures eau4, temp2, sol3) ; sur les 175 ids du plan
+     ([guide-plan.md](docs/content/guide-plan.md) § 2) encore absents, le tri du 2026-12-09 en trouve 88 déjà
+     couverts sous un autre id, 30 partiels et 51 vraiment à écrire, dont les quatorze zones climatiques (en cours)
+     et le sol vivant de niveau 2 (tableau et lots : `tmp/plan-reste.md`, régénéré par `tmp/map-classify.mjs`) ;
    - les 45 pages à l'ancien format `body` sont toutes réécrites en écrans (dernier lot : conv-hydro,
      conv-culture, conv-especes) ;
    - question ouverte pour une page « température de croissance » : jugée couverte par temperature-ideale-du-piment,
