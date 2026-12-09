@@ -178,3 +178,19 @@ Copies de lecture relues : `tmp/sondes/purdue286.txt`, `tmp/ph/umass-pens.txt`, 
 
 - Les adresses exactes des fiches de l'Université du Maryland et de PlantTalk n'ont pas été rouvertes dans ce lot : les copies de lecture datent d'un lot précédent (titres et textes concordent). À reconfirmer si une adresse est contestée.
 - UC Davis (salts) : 403, non cité. Aucune source lue ne donne de seuil d'EC, de volume de rinçage ni de fréquence de mesure pour un piment en pot ; aucune ne compare des points de mesure dans un même bac hydroponique.
+
+## Lot phec (2026-12-09) : Alcalinité
+
+Les quatre pages prévues (« Pourquoi le pH est important », « Blocage des nutriments par le pH », « EC de la solution nutritive », « EC du drainage ») sont déjà couvertes par des pages publiées : Comprendre le pH et Carence ou problème de pH ?, EC en hydroponie et EC par stade, EC entrée et EC sortie. Aucun doublon écrit ; la page suivante non publiée du plan (§ 2.8) a été prise : **Alcalinité**. « Eau douce, eau dure » est en cours dans le lot eau4.
+
+- [Purdue, HO-242-W, Alkalinity Management in Soilless Substrates](https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf) — niveau **B** · PDF binaire pour WebFetch, copie lue en entier avec pdftotext (`tmp/ph2/purdue242.txt`) · définitions pH et alcalinité, carbonates et bicarbonates, effet « chaux », dureté approximation, conversion meq/L × 50,05, 120 mg/L et table 3 (non absolus), petits contenants, culture gardée des mois, eau de surface moins alcaline que puits, test annuel, carence en fer (jeunes feuilles), engrais acides, eau très peu alcaline qui laisse baisser le pH.
+- [UMass, Water Quality: pH and Alkalinity](https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/water-quality-ph-alkalinity) — niveau **B** · WebFetch 403, page entière lue par `scripts/fetch-with-chrome.mjs` (`tmp/ph2/umass-wq.txt`) · pH haut et peu d'alcalinité sans effet, eau « solution diluée de calcaire », chaux réduite jusqu'à 50 %, petits contenants, 0 à 100 et 30 à 60 mg/L, alcalinité modérée source de calcium et magnésium, test pH et alcalinité ensemble.
+- [UMass, Adjusting Alkalinity with Acids](https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/adjusting-alkalinity-with-acids) — niveau **B** · lu par Chrome (`tmp/ph2/umass-acids.txt`) · mesure par laboratoire ou kit, plages par taille de pot, sécurité des acides (équipement, acide versé dans l'eau). Doses de serre non reprises.
+- [Kentucky, HO-111, Irrigation Water Quality Criteria](https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/HO111.pdf) — niveau **B** · copie texte du lot eau (`tmp/eau/ky-ho111.txt`), sections alcalinité et gestion de l'alcalinité relues pour ce lot · composition, volume du substrat, 50 à 75 mg/L en hydroponie, 150 mg/L pour pots de 4 pouces et plus, engrais acidifiants, osmose inverse, sécurité des acides.
+- [Oklahoma State, HLA-6722, EC and pH Guide for Hydroponics](https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html) — niveau **B** · copie du lot hydro (`tmp/eau/okstate-hydro.txt`), paragraphe « Alkalinity » relu : plus de 75 mg/L, engrais acide, acide, osmose inverse.
+
+Aucun de ces documents n'a de DOI : pas de contrôle de rétractation à faire. Aucune source lue ne mesure l'alcalinité de l'eau, ni son effet, sur un piment en pot : la page le dit.
+
+### Tentés sans succès (lot phec)
+
+- Aucune fiche lue ne dit que le rapport d'un distributeur d'eau contient l'alcalinité ; la page ne l'affirme pas.

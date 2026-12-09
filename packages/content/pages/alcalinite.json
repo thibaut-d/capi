@@ -1,0 +1,404 @@
+{
+  "id": "alcalinite",
+  "domain": "08-eau-et-arrosage",
+  "title": {
+    "fr": "Alcalinité"
+  },
+  "level": 3,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qu’est l’alcalinité de l’eau, pourquoi elle fait monter le pH du pot et comment la connaître."
+  },
+  "brief": {
+    "fr": "Page avancée (niveau 3). Alcalinité = capacité de l’eau à neutraliser un acide, surtout carbonates et bicarbonates ; elle compte plus que le pH de l’eau pour le pH du substrat (Purdue, UMass, Kentucky). Effet « chaux », petit pot, usure du pouvoir tampon avec le temps. Eau très peu alcaline : le pH peut baisser (Purdue). Repères de serre et de pépinière divergents (UMass 30 à 60 mg/L optimum, Purdue 120 mg/L comme seuil de problème, Kentucky 150 mg/L pour des pots de 4 pouces et plus, 50 à 75 en hydroponie) : aucun chiffre pour un piment en pot, la page n’en retient pas un. Aucune dose. Acides et bases : adulte, gants et lunettes, jamais mélangés, loin des enfants ; œil : règle commune. Complète « Eau du robinet », « pH trop haut », « Corriger le pH vers le bas » sans les répéter. Sources : sources/guide/09-ph-et-ec/sources.md, section du lot phec (2026-12-09)."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "deux-mesures",
+      "icon": "science",
+      "title": {
+        "fr": "Alcalinité et pH, deux mesures"
+      },
+      "text": {
+        "fr": "Le pH dit si l’eau est acide ou basique. L’alcalinité dit combien d’acide elle peut absorber avant que son pH bouge."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "pH : l’eau est-elle acide ou basique ?"
+          },
+          {
+            "fr": "Alcalinité : combien d’acide l’eau absorbe"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue : le pH mesure la concentration en ions hydrogène (H+) sur une échelle de 0 à 14, et l’alcalinité la capacité de l’eau à neutraliser les acides, ce qu’on appelle aussi son pouvoir tampon. UMass : une eau est dite « basique » ou « alcaline » quand son pH dépasse 7, mot souvent confondu avec « alcalinité ». Kentucky : l’alcalinité neutralise aussi les acides des engrais et du substrat. Ces trois fiches parlent de serres et de pépinières, pas d’un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, HO-242-W, Alkalinity Management in Soilless Substrates",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst Extension, Water Quality: pH and Alkalinity",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/water-quality-ph-alkalinity",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky, HO-111, Irrigation Water Quality Criteria",
+            "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/HO111.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d-ou-ca-vient",
+      "icon": "drop",
+      "title": {
+        "fr": "D’où vient l’alcalinité ?"
+      },
+      "text": {
+        "fr": "Elle vient surtout de carbonates et de bicarbonates, des minéraux dissous dans l’eau. Une eau de puits en contient plus souvent qu’une eau de rivière ou de lac."
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue : parmi les bases qui comptent dans l’alcalinité figurent les carbonates, bicarbonates, l’ammoniac, les borates, phosphates et silicates, mais ce sont surtout les carbonates et les bicarbonates, courants dans l’eau souterraine. L’eau d’un lac ou d’une rivière est moins souvent très alcaline que celle d’un puits ou d’une nappe. Kentucky la décrit comme des bicarbonates de calcium, de magnésium ou de sodium et des carbonates de calcium ou de magnésium dissous. Purdue ajoute que l’alcalinité d’une eau n’est pas constante : elle peut varier avec les saisons ou, pour un puits, pendant une sécheresse ou de fortes pluies, et les producteurs la testent au moins une fois par an."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, HO-242-W, Alkalinity Management in Soilless Substrates",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky, HO-111, Irrigation Water Quality Criteria",
+            "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/HO111.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-le-ph",
+      "icon": "flask",
+      "title": {
+        "fr": "Le pH ne dit pas tout"
+      },
+      "text": {
+        "fr": "Une eau peut avoir un pH haut et peu d’alcalinité. Elle change alors peu le pH de ton pot."
+      },
+      "details": {
+        "text": {
+          "fr": "UMass : une eau très alcaline a toujours un pH de 7 ou plus, mais une eau de pH haut n’est pas toujours très alcaline, et c’est l’alcalinité qui pèse le plus sur la fertilité du substrat. Avec un pH haut et peu d’alcalinité, l’eau n’a presque aucune capacité à neutraliser l’acidité et change peu le pH du substrat, comme l’eau de ville de plusieurs régions du Massachusetts. Purdue : le pH de l’eau d’arrosage a un effet minime sur le pH de la solution du substrat, alors que son alcalinité peut en avoir un grand. Les deux fiches demandent donc de tester les deux. Voir « pH trop haut » pour les causes d’un pH haut dans le pot."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst Extension, Water Quality: pH and Alkalinity",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/water-quality-ph-alkalinity",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, HO-242-W, Alkalinity Management in Soilless Substrates",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "effet-chaux",
+      "icon": "texture",
+      "title": {
+        "fr": "Elle agit comme de la chaux"
+      },
+      "text": {
+        "fr": "Arroser avec une eau très alcaline revient à ajouter de la chaux, du calcaire moulu, au terreau. Son pH monte peu à peu."
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue : arroser avec une eau riche en alcalinité a le même effet que d’ajouter de la chaux au substrat. UMass : une telle eau agit « comme une solution diluée de calcaire », et les doses normales de chaux du mélange ont dû baisser jusqu’à 50 % quand l’eau est à la fois de pH et d’alcalinité hauts. Ces fiches visent des mélanges de serre qui contiennent de la chaux ; aucune ne mesure l’effet sur un piment en pot. Voir « Eau du robinet » pour juger ton eau."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, HO-242-W, Alkalinity Management in Soilless Substrates",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst Extension, Water Quality: pH and Alkalinity",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/water-quality-ph-alkalinity",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "petit-pot",
+      "icon": "pot",
+      "title": {
+        "fr": "Petit pot, effet rapide"
+      },
+      "text": {
+        "fr": "Un petit volume de terreau résiste peu aux changements de pH. Avec les mois, l’eau alcaline finit par user cette résistance."
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue : les petits volumes de substrat tamponnent moins, et l’eau très alcaline pèse surtout sur les cultures gardées des mois ou des années, parce que le pouvoir tampon initial du substrat finit par être débordé. Kentucky : plus le volume est grand, plus le pH change progressivement, et un substrat inerte comme celui de l’hydroponie ne tamponne presque pas, d’où des problèmes dès 50 à 75 mg/L d’alcalinité. UMass : les petites cellules de semis sont les plus exposées. Pour un piment sans terre, voir « pH en hydroponie »."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, HO-242-W, Alkalinity Management in Soilless Substrates",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky, HO-111, Irrigation Water Quality Criteria",
+            "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/HO111.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst Extension, Water Quality: pH and Alkalinity",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/water-quality-ph-alkalinity",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trop-peu",
+      "icon": "leaf",
+      "title": {
+        "fr": "Trop peu, ce n’est pas mieux"
+      },
+      "text": {
+        "fr": "Une eau un peu alcaline apporte du calcium et du magnésium. Une eau presque sans alcalinité peut laisser le pH du pot baisser."
+      },
+      "details": {
+        "text": {
+          "fr": "UMass : une alcalinité modérée, de 30 à 60 mg/L, peut être une source utile de calcium et de magnésium, que la plupart des engrais solubles n’apportent pas ; c’est un avantage pour les cultures sujettes aux carences en calcium ou en magnésium, comme le poinsettia. Purdue : si l’alcalinité est très basse, le pH du substrat peut baisser, surtout avec des engrais acidifiants comme ceux à base d’ammonium. Voir « Eau osmosée et filtrée » pour les eaux très douces. Aucune source lue ne le mesure sur un piment."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst Extension, Water Quality: pH and Alkalinity",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/water-quality-ph-alkalinity",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, HO-242-W, Alkalinity Management in Soilless Substrates",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-signe",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Un signe possible"
+      },
+      "text": {
+        "fr": "Quand le pH du pot monte trop, les jeunes feuilles peuvent jaunir entre les nervures, les traits de la feuille. Ce jaune a d’autres causes : mesure avant de conclure."
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue : la carence la plus courante à pH de substrat élevé est celle du fer, un jaune entre les nervures des feuilles, surtout des jeunes, parfois des feuilles entières presque blanches. Le fer ne se déplace pas dans la plante : les nouvelles feuilles montrent la carence en premier. Les photos et les plantes citées sont des plantes de serre comme le pétunia, pas un piment, et le même jaune a d’autres causes. Voir « Carence ou problème de pH ? » et « pH trop haut »."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, HO-242-W, Alkalinity Management in Soilless Substrates",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-connaitre",
+      "icon": "search",
+      "title": {
+        "fr": "Comment la connaître ?"
+      },
+      "text": {
+        "fr": "Le pH seul ne la dit pas. Un laboratoire ou un kit d’alcalinité la mesure : demande à un adulte de faire analyser ton eau."
+      },
+      "details": {
+        "text": {
+          "fr": "UMass : un test d’eau d’irrigation doit toujours comprendre le pH et l’alcalinité, car un pH seul n’indique pas l’alcalinité. UMass (acides) : on peut la faire mesurer par un laboratoire ou avec un kit vendu par des fournisseurs de serre ou de matériel scientifique. Résultats : en mg/L ou ppm de carbonate de calcium (CaCO3), parfois en meq/L, qu’on convertit en multipliant par 50,05 (Purdue), ou, pour la dureté (calcium plus magnésium), une approximation sans lien strict avec l’alcalinité. Voir « Eau du robinet » pour faire analyser son eau. Aucune source lue ne dit que le rapport d’un distributeur d’eau la contient."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst Extension, Water Quality: pH and Alkalinity",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/water-quality-ph-alkalinity",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst Extension, Adjusting Alkalinity with Acids",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/adjusting-alkalinity-with-acids",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, HO-242-W, Alkalinity Management in Soilless Substrates",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quel-chiffre",
+      "icon": "ruler",
+      "title": {
+        "fr": "Quel chiffre viser ?"
+      },
+      "text": {
+        "fr": "Aucun chiffre sûr n’existe pour un piment en pot. Les repères de serre varient avec la taille du pot, la plante et l’engrais."
+      },
+      "details": {
+        "text": {
+          "fr": "Les repères diffèrent parce qu’ils répondent à des questions différentes (le meilleur, le seuil de problème, le supportable), et la page n’en choisit aucun. UMass : 0 à 100 mg/L est la plage souhaitable pour l’irrigation, et 30 à 60 le meilleur pour la plupart des plantes ; son autre fiche donne des plages acceptables selon le pot, de 60 à 100 pour les plaques de mottes à 120 à 180 pour les pots de plus de 6 pouces. Purdue : environ 120 mg/L de carbonate de calcium risque de causer un pH haut, mais ces valeurs ne sont pas absolues, car l’engrais, la chaux du mélange, les composants et la culture comptent ; moins de 80 est une eau douce, plus de 200 une eau dure. Kentucky : jusqu’à 150 mg/L reste gérable pour des pots de 4 pouces et plus peu sensibles, et des problèmes apparaissent dès 50 à 75 mg/L en hydroponie. Oklahoma State : plus de 75 mg/L fait monter le pH d’une solution sans terre."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst Extension, Water Quality: pH and Alkalinity",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/water-quality-ph-alkalinity",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst Extension, Adjusting Alkalinity with Acids",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/adjusting-alkalinity-with-acids",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, HO-242-W, Alkalinity Management in Soilless Substrates",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky, HO-111, Irrigation Water Quality Criteria",
+            "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/HO111.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "si-haute",
+      "icon": "scales",
+      "title": {
+        "fr": "Si elle est haute"
+      },
+      "text": {
+        "fr": "Un engrais qui acidifie, ou une eau moins alcaline comme l’eau osmosée, peuvent aider. Un acide est possible, mais seulement avec un adulte."
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue : les engrais à résidu acide (azote ammoniacal ou soufre) baissent le pH du substrat si la plante les tolère, et acidifier l’eau baisse l’alcalinité. Kentucky : un engrais très acidifiant équilibre une alcalinité modérée, à condition de suivre le pH du substrat ; l’osmose inverse retire presque toute l’alcalinité mais coûte cher, et chercher une autre source d’eau est toujours conseillé. Oklahoma State : en hydroponie, on retire l’alcalinité avec un engrais acide, un acide ou l’osmose inverse. UMass : acidifier une eau de pH haut mais peu alcaline est rarement nécessaire, et les acides sont dangereux. Aucune dose n’est donnée ici : elle se calcule d’après l’alcalinité mesurée, non d’après le pH, et aucune fiche ne la fixe pour un piment en pot. Voir « Corriger le pH vers le bas » et « Eau osmosée et filtrée »."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, HO-242-W, Alkalinity Management in Soilless Substrates",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky, HO-111, Irrigation Water Quality Criteria",
+            "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/HO111.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst Extension, Water Quality: pH and Alkalinity",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/water-quality-ph-alkalinity",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "glove",
+      "title": {
+        "fr": "Acides et bases : un adulte"
+      },
+      "text": {
+        "fr": "Un produit « pH moins » (acide) ou « pH plus » (base) brûle la peau et les yeux. Un adulte seul s’en sert, avec gants et lunettes."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte met gants et lunettes, range le flacon fermé, loin des enfants."
+          },
+          {
+            "fr": "Si le produit touche l’œil, rince tout de suite à l’eau, et appelle un adulte en même temps."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne frotte pas ton œil."
+          },
+          {
+            "fr": "Un adulte ne mélange jamais deux produits, par exemple un acide et une base."
+          },
+          {
+            "fr": "Un adulte ne verse jamais d’eau dans un acide : il verse l’acide dans l’eau."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass (acides) : les acides sont des produits dangereux, qui demandent lunettes, écran facial, tablier, gants et bottes résistants aux acides, et on verse toujours l’acide dans l’eau, en remuant, car l’acide concentré dégage beaucoup de chaleur. UMass : le sulfurique est l’un des plus dangereux. Kentucky : le citrique est le plus sûr à manipuler. Ces règles visent des producteurs et des acides concentrés. Le « jamais mélanger deux produits » et les gants pour une base sont des prudences de la page, non des règles sourcées ici. Pour l’œil : voir « Que faire en cas de contact avec les yeux » et « Produits de culture et sécurité » pour la durée du rinçage."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst Extension, Adjusting Alkalinity with Acids",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/adjusting-alkalinity-with-acids",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky, HO-111, Irrigation Water Quality Criteria",
+            "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/HO111.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ],
+  "related": [
+    "comprendre-le-ph",
+    "ph-trop-haut",
+    "mesurer-le-ph",
+    "corriger-le-ph-vers-le-bas",
+    "carence-ou-probleme-de-ph",
+    "eau-du-robinet",
+    "eau-osmosee-et-filtree",
+    "ph-en-hydroponie",
+    "sol-calcaire",
+    "produits-de-culture-et-securite",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
+  ],
+  "tags": [
+    "eau",
+    "alcalinité",
+    "pH",
+    "bicarbonate",
+    "calcaire"
+  ]
+}
