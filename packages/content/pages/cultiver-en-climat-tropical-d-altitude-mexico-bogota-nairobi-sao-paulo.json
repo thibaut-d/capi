@@ -1,0 +1,314 @@
+{
+  "id": "cultiver-en-climat-tropical-d-altitude-mexico-bogota-nairobi-sao-paulo",
+  "domain": "07-temperature-humidite-et-climat",
+  "title": {
+    "fr": "Cultiver en climat tropical d’altitude (Mexico, Bogotá, Nairobi, São Paulo)"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que des nuits fraîches toute l’année demandent à un piment, et quoi faire."
+  },
+  "brief": {
+    "fr": "Zone tropicale d’altitude (plan 2.7), dernière des zones du lot zones4. Lu le 2026-12-09 : manuel péruvien du rocoto (INIA, texte local), revue éthiopienne sur le piment, RHS (piment), jeu de villes de référence du guide. Sources de la page Altitude et saison reprises sans les rouvrir (Barboza, Hernández-Hernández, Serna-Lagunes). Chiffres du climat : seulement la colonne des moyennes mensuelles de docs/content/climate-reference-cities.csv. La zone est un cas de climat (pas de saison chaude, nuits fraîches, gel possible selon l’altitude), pas une région ; les villes sont des exemples. Aucun nom de mois, aucun seuil de pépinière. L’altitude d’origine du rocoto ne fait pas sa rusticité. Pas d’image : pictos. Le chapitre n’est pas modifié par ce lot."
+  },
+  "body": [],
+  "related": [
+    "altitude-et-saison",
+    "le-rocoto-lent-frileux-de-la-chaleur-increvable-en-automne",
+    "capsicum-pubescens",
+    "resister-a-un-gel-leger-ce-que-rustique-veut-dire-pour-un-piment",
+    "capsicum-flexuosum-le-piment-qui-supporte-le-gel",
+    "temperature-minimale",
+    "temperature-ideale-du-piment",
+    "stress-du-au-froid",
+    "premieres-gelees",
+    "proteger-un-piment-d-un-gel-leger-voile-paillage-mur-pot-rentre-une-nuit",
+    "serre-non-chauffee",
+    "quand-sortir-les-plants",
+    "microclimats",
+    "cultiver-en-pot-exterieur",
+    "drainage-et-eau-stagnante",
+    "manger-un-piment-frais",
+    "cultiver-en-climat-tropical-de-plaine-bangkok-lagos-manaus-la-havane",
+    "cultiver-en-climat-subtropical-chaud-a-hiver-doux-canton-hong-kong-delhi-monterrey-houston"
+  ],
+  "tags": [
+    "climat tropical",
+    "altitude",
+    "nuits fraîches",
+    "rocoto",
+    "gel"
+  ],
+  "screens": [
+    {
+      "id": "jamais-de-vraie-chaleur",
+      "icon": "mountain",
+      "title": {
+        "fr": "Jamais de vraie saison chaude"
+      },
+      "text": {
+        "fr": "Au mois le plus chaud, le maximum moyen du jour va de 20,2 à 29 °C. Il n’y a pas de vraie saison chaude."
+      },
+      "figure": {
+        "value": "20,2-29",
+        "unit": "°C",
+        "label": {
+          "fr": "maximum moyen du jour au mois le plus chaud, selon la ville"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Jeu de villes de référence, maximum moyen du jour au mois le plus chaud : Bogotá 20,2 °C, Quito 21,6, Addis-Abeba 25,8, Mexico 27,5, Nairobi 28,0, São Paulo 29,0. Ce sont les villes de cet écran. Zone du guide : cas « sans saison thermique, sans chaleur », où l’écart entre les mois de l’année est faible. C’est un cas de climat, pas une région : ces villes ne sont que des exemples, et les villes d’altitude citées plus loin (Toluca, Cusco) en sont les bords froids. Voir « Altitude et saison » pour la baisse de température avec la hauteur."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuits-fraiches",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Des nuits fraîches"
+      },
+      "text": {
+        "fr": "Au mois le plus chaud, la nuit moyenne va de 9 °C à Quito à 19,6 °C à São Paulo. Plus on monte, plus elle est fraîche."
+      },
+      "details": {
+        "text": {
+          "fr": "Jeu de villes de référence, nuit moyenne du mois le plus chaud : Quito 9,0 °C, Bogotá 9,6, Addis-Abeba 12,2, Mexico 13,8, Nairobi 15,4, São Paulo 19,6. Ce sont des moyennes : certaines nuits sont plus fraîches. RHS : un piment supporte en général environ 12 °C la nuit et pousse mieux au-dessus de 15 °C. Quito et Bogotá sont donc sous ce minimum, Addis-Abeba et Mexico entre 12 et 15 °C, Nairobi et São Paulo au-dessus de 15 °C. Pour le rocoto, aucun seuil de nuit propre n’est publié : le manuel péruvien donne 13 °C comme minimum, 21 à 24 °C comme optimum et 35 °C comme maximum, mais en reprenant un tableau de deuxième main (une thèse citée par un article). Une revue en préprint place sa meilleure croissance entre 16 et 24 °C vers 2 400 m. Une revue éthiopienne (grade C) écrit que la nouaison du poivron est bloquée sous 16 °C et au-dessus de 32 °C : valeur du poivron, pas du piment. Voir « Température minimale »."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "INIA (Pérou), Manual de manejo agronómico de rocoto (2023)",
+            "url": "https://repositorio.inia.gob.pe/server/api/core/bitstreams/c53f1965-97cd-43c0-a486-2de0f568bda1/content",
+            "grade": "B"
+          },
+          {
+            "label": "Palombo, Scaldaferro et Carrizo García 2026, Capsicum pubescens : histoire évolutive et ressources (préprint, non relu par des pairs)",
+            "url": "https://ecoevorxiv.org/repository/object/13656/download/23979/",
+            "grade": "B"
+          },
+          {
+            "label": "Nigussie et Zewdie 2021, Achievements of hot pepper and its agro-ecological requirements in Ethiopia (revue)",
+            "url": "https://www.primescholarslibrary.org/articles/achievements-of-hot-pepper-and-it-agroecological-requirements-in-ethiopia-a-review-paper.pdf",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-gel",
+      "icon": "snowflake",
+      "title": {
+        "fr": "Selon l’altitude, il peut geler"
+      },
+      "text": {
+        "fr": "Au mois le plus froid, la nuit moyenne va de 12,8 °C à São Paulo à −0,4 °C à Toluca. Un piment ordinaire ne supporte pas le gel."
+      },
+      "details": {
+        "text": {
+          "fr": "Jeu de villes de référence, nuit moyenne du mois le plus froid : São Paulo 12,8 °C, Nairobi 11,9, Mexico 8,5, Quito 8,1, Addis-Abeba 7,5, Bogotá 6,4, Cusco 1,2, Toluca −0,4. Une moyenne de 1,2 ou de −0,4 °C laisse des nuits sous zéro : à Toluca et Cusco, le gel est possible, par ciel clair surtout. Le jeu de villes les range en bord de zone, avec un froid plus net que les autres. Un piment ordinaire ne supporte pas le gel. Seul Capsicum flexuosum est documenté pour y survivre (grade A, survies répétées par des cultivateurs différents). Le rocoto et le chiltepin survivent au mieux une nuit (grade B). Le guide ne donne jamais de seuil de pépinière : voir « Rustique, ça veut dire quoi ? ». Une revue éthiopienne (grade C) note que le gel limite la culture des hautes terres de ce pays. Voir « Premières gelées » et « Protéger d’un gel léger »."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          },
+          {
+            "label": "Nigussie et Zewdie 2021, Achievements of hot pepper and its agro-ecological requirements in Ethiopia (revue)",
+            "url": "https://www.primescholarslibrary.org/articles/achievements-of-hot-pepper-and-it-agroecological-requirements-in-ethiopia-a-review-paper.pdf",
+            "grade": "C"
+          },
+          {
+            "label": "Hot-Pain.de, forum, Rocotos / Locotos : wieviel Kälte vertragen sie ? (2017)",
+            "url": "https://chiliforum.hot-pain.de/threads/rocotos-locotos-wieviel-kaelte-vertragen-sie.32599/",
+            "grade": "E"
+          },
+          {
+            "label": "Hot-Pain.de, forum, Wie winterhart ist C. flexuosum ? Das Experiment",
+            "url": "https://chiliforum.hot-pain.de/threads/wie-winterhart-ist-c-flexuosum-das-experiment.34346/",
+            "grade": "E"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rocoto-pas-rustique",
+      "icon": "mountain",
+      "title": {
+        "fr": "Le rocoto n’est pas rustique"
+      },
+      "text": {
+        "fr": "Le rocoto vient des montagnes andines, mais il ne survit au gel qu’une nuit au mieux. Venir de l’altitude ne rend pas un piment résistant."
+      },
+      "details": {
+        "text": {
+          "fr": "Barboza et collègues 2022 : Capsicum pubescens est trouvé surtout de 1 200 à 3 500 m, sans population sauvage confirmée. Le manuel péruvien donne 2 400 m comme altitude optimale et 2 800 m comme maximum. Hernández-Hernández et collègues 2025 : le manzano est produit entre 1 700 et 2 200 m, mais « no es tolerante a heladas ». Serna-Lagunes et collègues 2020 : le gel en altitude peut limiter sa distribution, ce que le guide lit comme une limite et pas comme une tolérance. Des cultivateurs rapportent qu’un rocoto passe au mieux une nuit de gel, jamais deux ou trois (forum, grade B dans la grille de l’axe gel du guide, aucun seuil). À l’inverse, Capsicum flexuosum vit dès 30 m d’altitude et c’est lui dont on a vu la survie au gel (grade A). Un piment ordinaire ne supporte pas le gel. Seul Capsicum flexuosum est documenté pour y survivre (grade A, survies répétées par des cultivateurs différents). Le rocoto et le chiltepin survivent au mieux une nuit (grade B). Le guide ne donne jamais de seuil de pépinière : voir « Rustique, ça veut dire quoi ? ». Voir « Altitude et saison » et la page du rocoto."
+        },
+        "sources": [
+          {
+            "label": "Barboza et al. 2022, Monograph of wild and cultivated chili peppers, PhytoKeys 200",
+            "url": "https://doi.org/10.3897/phytokeys.200.71667",
+            "grade": "A"
+          },
+          {
+            "label": "Hernández-Hernández et al. 2025, Reynolito, nueva variedad de chile manzano",
+            "url": "https://doi.org/10.35196/rfm.2025.1.93",
+            "grade": "A"
+          },
+          {
+            "label": "Serna-Lagunes et al. 2020, Ecological niche of Capsicum pubescens, Veracruz",
+            "url": "https://doi.org/10.35196/rfm.2020.4.389",
+            "grade": "A"
+          },
+          {
+            "label": "INIA (Pérou), Manual de manejo agronómico de rocoto (2023)",
+            "url": "https://repositorio.inia.gob.pe/server/api/core/bitstreams/c53f1965-97cd-43c0-a486-2de0f568bda1/content",
+            "grade": "B"
+          },
+          {
+            "label": "Hot-Pain.de, forum, Rocotos / Locotos : wieviel Kälte vertragen sie ? (2017)",
+            "url": "https://chiliforum.hot-pain.de/threads/rocotos-locotos-wieviel-kaelte-vertragen-sie.32599/",
+            "grade": "E"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lent-mais-sans-hiver",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Lent, mais sans hiver"
+      },
+      "text": {
+        "fr": "Au Pérou, un rocoto commence à mûrir environ 178 jours après la plantation. Ensuite, on récolte tous les 7 à 14 jours."
+      },
+      "details": {
+        "text": {
+          "fr": "Manuel péruvien du rocoto (INIA) : la maturation commence à 178 jours après la transplantation, puis une nouvelle poussée de fleurs permet des récoltes tous les 7 à 14 jours. Le même manuel écrit que la récolte commence au quatrième ou cinquième mois après la plantation au champ, selon le climat et la conduite : les deux repères ne coïncident pas, le guide donne les deux. Salas-Zeta et collègues 2026 : 207 à 296 jours jusqu’à la maturité chez 78 rocotos péruviens, sur un site, point de départ du compte non précisé. Palombo et collègues 2026 (préprint, grade B) : plante vivace, productive dix ans ou plus dans des milieux sans gel. Ce sont des cultures de plein champ et du rocoto seulement : aucune mesure sur un piment en pot n’a été lue. Voir « Le rocoto : lent, frileux de la chaleur »."
+        },
+        "sources": [
+          {
+            "label": "INIA (Pérou), Manual de manejo agronómico de rocoto (2023)",
+            "url": "https://repositorio.inia.gob.pe/server/api/core/bitstreams/c53f1965-97cd-43c0-a486-2de0f568bda1/content",
+            "grade": "B"
+          },
+          {
+            "label": "Salas-Zeta et al. 2026, Peruvian Andean Capsicum pubescens germplasm, Plants 15(2)",
+            "url": "https://doi.org/10.3390/plants15020288",
+            "grade": "A"
+          },
+          {
+            "label": "Palombo, Scaldaferro et Carrizo García 2026, Capsicum pubescens : histoire évolutive et ressources (préprint, non relu par des pairs)",
+            "url": "https://ecoevorxiv.org/repository/object/13656/download/23979/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-pluies",
+      "icon": "droplet",
+      "title": {
+        "fr": "Les pluies donnent le rythme"
+      },
+      "text": {
+        "fr": "Il tombe de 728 à 1 594 mm de pluie par an, avec 0 à 6 mois secs. En Éthiopie, on plante au début de la grande saison des pluies."
+      },
+      "details": {
+        "text": {
+          "fr": "Jeu de villes de référence, pluie annuelle : Cusco 728 mm, Nairobi 749, Mexico 847, Bogotá 877, Toluca 981, Addis-Abeba 1 056, Quito 1 100, São Paulo 1 594. Mois secs (moins de 30 mm) : Bogotá 0, Quito 1, São Paulo 1, Addis-Abeba 3, Nairobi 4, Cusco 5, Toluca 5, Mexico 6. Revue éthiopienne (grade C, citant un rapport de 2019) : la plantation se fait au début de la grande saison des pluies, et la récolte commence cinq à six mois après la transplantation. Cet exemple vaut pour un pays, pas pour toute la zone. Le manuel péruvien du rocoto indique 800 à 1 000 mm de pluie par an. Aucun calendrier de pluies par ville n’a été lu : les mois secs sont ceux du jeu de villes. Pour l’eau stagnante, voir « Drainage et eau stagnante »."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          },
+          {
+            "label": "Nigussie et Zewdie 2021, Achievements of hot pepper and its agro-ecological requirements in Ethiopia (revue)",
+            "url": "https://www.primescholarslibrary.org/articles/achievements-of-hot-pepper-and-it-agroecological-requirements-in-ethiopia-a-review-paper.pdf",
+            "grade": "C"
+          },
+          {
+            "label": "INIA (Pérou), Manual de manejo agronómico de rocoto (2023)",
+            "url": "https://repositorio.inia.gob.pe/server/api/core/bitstreams/c53f1965-97cd-43c0-a486-2de0f568bda1/content",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "si-le-gel-menace",
+      "icon": "shield",
+      "title": {
+        "fr": "Si le gel menace"
+      },
+      "text": {
+        "fr": "Si une nuit proche de 0 °C est annoncée, rentre le pot ou abrite-le. Un abri non chauffé protège peu la nuit."
+      },
+      "details": {
+        "text": {
+          "fr": "Par prudence, le guide conseille de rentrer ou d’abriter un pot avant une nuit proche de 0 °C : c’est une prudence du guide, pas une règle mesurée en altitude. Pour sortir un plant, il faut au moins 10 °C la nuit, 12 °C pour être tranquille : à Quito, Bogotá et Addis-Abeba, la nuit moyenne du mois le plus chaud est déjà proche ou sous ce repère, donc un plant sorti n’y est jamais « tranquille » sans abri. La page « Serre non chauffée » dit pourquoi un abri non chauffé garde presque la température du dehors la nuit. Voir « Protéger d’un gel léger » pour les gestes, et « Premières gelées » pour la date."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "search",
+      "title": {
+        "fr": "Ce qu’on ne sait pas"
+      },
+      "text": {
+        "fr": "Aucune mesure ne donne la nuit la plus fraîche que supporte un rocoto. On n’a pas lu d’essai de piment en pot dans ces villes."
+      },
+      "details": {
+        "text": {
+          "fr": "Les chiffres de climat viennent de villes, pas de jardins. Le manuel péruvien et la revue éthiopienne décrivent des champs. Aucun seuil de nuit propre au rocoto n’est publié, et la revue en préprint dit seulement où il pousse le mieux. Aucune source lue n’a décrit la culture d’un piment au Kenya, à Madagascar ou à São Paulo : ces pays sont dans le jeu de villes, pas dans la documentation. La saison sèche, l’irrigation et les maladies de la saison des pluies ne sont pas chiffrées ici faute de source lue."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          },
+          {
+            "label": "INIA (Pérou), Manual de manejo agronómico de rocoto (2023)",
+            "url": "https://repositorio.inia.gob.pe/server/api/core/bitstreams/c53f1965-97cd-43c0-a486-2de0f568bda1/content",
+            "grade": "B"
+          },
+          {
+            "label": "Palombo, Scaldaferro et Carrizo García 2026, Capsicum pubescens : histoire évolutive et ressources (préprint, non relu par des pairs)",
+            "url": "https://ecoevorxiv.org/repository/object/13656/download/23979/",
+            "grade": "B"
+          },
+          {
+            "label": "Nigussie et Zewdie 2021, Achievements of hot pepper and its agro-ecological requirements in Ethiopia (revue)",
+            "url": "https://www.primescholarslibrary.org/articles/achievements-of-hot-pepper-and-it-agroecological-requirements-in-ethiopia-a-review-paper.pdf",
+            "grade": "C"
+          }
+        ]
+      }
+    }
+  ]
+}
