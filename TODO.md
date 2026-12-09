@@ -191,11 +191,14 @@ lecture et d'ergonomie ; faisons-le correctement avec Opus ».
    - méthode : lots de 4 pages, un rédacteur par chapitre (consignes `tmp/guide-pages-brief.md`,
      `tmp/writer-template.md`, `tmp/parallel-rules.md`), relecture indépendante par lot, corrections,
      puis gate complet sur une copie propre (`tmp/gate-worktree.sh`) et `bash scripts/deploy-local.sh` ;
-   - état au 2026-12-09 : 603 pages publiées (le site en ligne est au commit dabab13e) ; environ 197 pages du plan
+   - état au 2026-12-09 (soir) : 622 pages sur main (le site en ligne est encore au commit dabab13e, gate et
+     déploiement après les relectures eau4, temp2, sol3) ; environ 180 pages du plan
      ([guide-plan.md](docs/content/guide-plan.md) § 2) restent à écrire (`node tmp/missing-plan-pages.mjs`,
-     liste approximative : certaines existent sous un autre id) ;
-   - 16 pages publiées sont encore à l'ancien format `body` sans écrans : réécriture en cours par lots
-     (`tmp/convert-template.md`) ;
+     liste approximative : beaucoup existent sous un autre id, les rédacteurs écartent les doublons) ;
+   - les 45 pages à l'ancien format `body` sont toutes réécrites en écrans (dernier lot : conv-hydro,
+     conv-culture, conv-especes) ;
+   - question ouverte pour une page « température de croissance » : jugée couverte par temperature-ideale-du-piment,
+     croissance-vegetative et plant-qui-ne-grandit-plus (lot temp2) ;
    - articles retirés : vérifier chaque DOI sur Crossref (`updated-by` de type `retraction`) ; Butt 2021
      (PLoS ONE, salinité du piment) retiré le 2022-08-17, plus cité ;
    - images à faire des nouvelles pages : [TODO-IMAGES.md](TODO-IMAGES.md) (entrées `Statut : todo`).
