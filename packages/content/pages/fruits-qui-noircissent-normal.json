@@ -1,0 +1,160 @@
+{
+  "id": "fruits-qui-noircissent-normal",
+  "domain": "19-fructification-et-maturation",
+  "title": { "fr": "Fruits qui noircissent : normal ?" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras si un fruit sombre est une couleur normale ou un signe de maladie, et où chercher la suite." },
+  "brief": {
+    "fr": "Page du plan § 2.19, lot part1. Complète « Couleurs des fruits » (quel pigment fait le violet et le presque noir) et « Changement de couleur » (la couleur dans le temps) : ici, la question du lecteur « mon piment devient noir, est-ce grave ? ». Normal : Wang et coll. 2023 (A, revue), UGA Extension C1306 (B, poivrons, Géorgie : variétés à anthocyanes, froid ou chaleur, chocolat avant le rouge, stip), He et coll. 2025 (A, une variété, au champ, lue par WebFetch, résumé de la zone lue : face au soleil noire, face à l'ombre verte). Pas normal : renvois vers « Fruit noir au bout », « Coup de soleil sur les fruits », « Anthracnose des fruits » et « Botrytis », sans répéter leurs signes. Pour une maladie possible, règle commune : laboratoire ou service de conseil agricole, jamais jeter une plante sans confirmation. Pepper Geek (blog, droits : inspiration seule) non cité. Aucune source lue ne donne un test sûr entre fruit sain et fruit malade sur un piment en pot : les repères « ferme et lisse » sont une prudence de la page, dite dans les détails. Pas d'image libre trouvée : entrée d'image proposée."
+  },
+  "body": [],
+  "related": [
+    "couleurs-des-fruits",
+    "changement-de-couleur",
+    "fruits-qui-ne-murissent-pas",
+    "fruit-noir-au-bout",
+    "coup-de-soleil-sur-les-fruits",
+    "anthracnose-des-fruits",
+    "botrytis",
+    "tige-violette",
+    "liege-et-stries-sur-les-fruits-corking"
+  ],
+  "tags": ["couleur", "fruit", "anthocyanes", "diagnostic", "noir"],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "fruit",
+      "title": { "fr": "Noir : parfois normal" },
+      "text": { "fr": "Un fruit sombre n'est pas toujours malade. Regarde sa couleur, sa peau et l'endroit de la zone noire." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Souvent normal : violet foncé ou noir sur tout le fruit, peau ferme et lisse." },
+          { "fr": "À vérifier : creux, partie molle ou mouillée, duvet, ou une tache sur un seul côté." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Wang et coll. (2023, revue, A) : des fruits de piment jeunes sont violets ou presque noirs selon la variété, par un mélange d'anthocyanes et de chlorophylle. UGA Extension (circulaire C1306, B) décrit des poivrons qui expriment l'anthocyane et celle-ci peut colorer le fruit. « Ferme et lisse » et « creux, mou, mouillé, duvet » sont des repères de la page : aucune source lue ne propose un test simple entre un fruit sain et un fruit malade sur un piment en pot, et un fruit sombre dont la peau est molle mérite un avis. Les écrans qui suivent donnent les causes de couleur normales, puis les pages à lire pour les signes inquiétants." },
+        "sources": [
+          { "label": "Wang et al. 2023, Pigment Biosynthesis and Molecular Genetics of Fruit Color in Pepper, Plants", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10255413/", "grade": "A" },
+          { "label": "UGA Extension, circulaire C1306, What's wrong with my pepper? Common defects of bell peppers explained", "url": "https://fieldreport.caes.uga.edu/publications/C1306/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "un-pigment",
+      "icon": "flower",
+      "title": { "fr": "Un pigment violet foncé" },
+      "text": { "fr": "Certaines variétés fabriquent un pigment, l'anthocyane, qui rend les fruits violets ou presque noirs. Il colore aussi parfois leurs tiges." },
+      "block": {
+        "kind": "callout",
+        "text": { "fr": "Une variété à fruits sombres peut avoir d'autres traits violets, comme la tige. Voir « Couleurs des fruits » et « Tige violette »." }
+      },
+      "details": {
+        "text": { "fr": "Wang et coll. (2023, A) : l'anthocyane donne aux fruits de piment leur couleur violette ou presque noire ; elle est rangée dans de petites poches de la cellule, et les fruits presque noirs contiennent beaucoup plus de chlorophylle que les violets (14 fois dans un travail cité). Ces fruits sont rares dans les ressources de sélection. UGA Extension (B) : les variétés qui expriment l'anthocyane ont des anthères violettes, des tiges de semis violettes, des nœuds violets et, quand les conditions s'y prêtent, du violet sur le fruit ; celles qui n'en ont pas ont tiges et fruits verts et des anthères jaunes. Il existe des poivrons entièrement violets. « Peut avoir d'autres traits violets » reprend ce texte de poivrons ; la page « Tige violette » traite de la tige à part et ne parle pas de la couleur du fruit." },
+        "sources": [
+          { "label": "Wang et al. 2023, Pigment Biosynthesis and Molecular Genetics of Fruit Color in Pepper, Plants", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10255413/", "grade": "A" },
+          { "label": "UGA Extension, circulaire C1306, What's wrong with my pepper? Common defects of bell peppers explained", "url": "https://fieldreport.caes.uga.edu/publications/C1306/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "noir-puis-rouge",
+      "icon": "color",
+      "title": { "fr": "Noir, puis une autre couleur" },
+      "text": { "fr": "Chez certaines variétés, un fruit noir devient rouge ou orange en mûrissant. Un fruit brun chocolat peut aussi annoncer le rouge." },
+      "block": {
+        "kind": "callout",
+        "text": { "fr": "Pour suivre les couleurs dans le temps, voir « Changement de couleur » et « Fruits qui ne mûrissent pas »." }
+      },
+      "details": {
+        "text": { "fr": "Wang et coll. (2023, A) : parmi les parcours de couleur décrits, un fruit noir passe au rouge ou à l'orange à maturité, un violet au rouge ; le brun de certains fruits mûrs vient d'un mélange de vert et de rouge. UGA Extension (B, poivrons) : des fruits qui commencent à mûrir sont parfois appelés « chocolat » parce qu'ils sont brunâtres avant de virer au rouge ; à ne pas confondre avec un fruit bronzé par le soleil. La durée du passage dépend de la variété : voir « Maturation »." },
+        "sources": [
+          { "label": "Wang et al. 2023, Pigment Biosynthesis and Molecular Genetics of Fruit Color in Pepper, Plants", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10255413/", "grade": "A" },
+          { "label": "UGA Extension, circulaire C1306, What's wrong with my pepper? Common defects of bell peppers explained", "url": "https://fieldreport.caes.uga.edu/publications/C1306/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "froid-et-soleil",
+      "icon": "sun",
+      "title": { "fr": "Le froid, la chaleur, le soleil" },
+      "text": { "fr": "Du violet peut apparaître avec le froid ou la chaleur, souvent à la pointe. Sur une variété étudiée, seule la face au soleil devenait noire." },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          { "fr": "Du violet à la pointe d'un fruit sain : sans doute le pigment, pas une maladie." },
+          { "fr": "Un côté noir au soleil, et vert à l'ombre, existe chez une variété étudiée." },
+          { "fr": "Un côté clair, mou et ridé au soleil est un coup de soleil : voir « Coup de soleil sur les fruits »." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UGA Extension (B, poivrons, jardin de Géorgie) : le « blue nose » est du violet sur le fruit, le plus souvent à la pointe, parfois sur les côtés ; ce violet est de l'anthocyane, que la plante fabrique pendant des périodes de stress comme le froid ou la chaleur ; seules les variétés qui expriment l'anthocyane violettent. He et coll. (2025, Current Issues in Molecular Biology, A) : sur la variété de piment MSCJ1, cultivée dans un champ expérimental en Chine, la partie du fruit exposée à la lumière accumule beaucoup d'anthocyanes et paraît noire, et la face à l'ombre reste verte. Les auteurs n'ont étudié que l'effet de la lumière sur les métabolites et les gènes, sur des pelures prélevées 20 jours après la fleur ; ils ne disent rien du mûrissement ni de la température. Le texte de l'étude n'a été lu que dans les 100 000 premiers caractères, par résumé WebFetch. Aucune étude lue ne décrit ce noir sur un piment en pot. « Sans doute » est la prudence de la page. NMSU (guide H-249, B) : un coup de soleil n'apparaît que sur la face exposée, zone claire, enfoncée et ridée qui devient du papier beige : c'est une brûlure, pas un pigment. Le DOI de l'étude n'est pas signalé comme rétracté par Crossref." },
+        "sources": [
+          { "label": "UGA Extension, circulaire C1306, What's wrong with my pepper? Common defects of bell peppers explained", "url": "https://fieldreport.caes.uga.edu/publications/C1306/", "grade": "B" },
+          { "label": "He et al. 2025, Metabolome and Transcriptome Analyses of the Molecular Mechanism Underlying Light-Induced Anthocyanin Accumulation in Pepper Peel, Curr. Issues Mol. Biol. 47 : 774", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12468451/", "grade": "A" },
+          { "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress", "url": "https://pubs.nmsu.edu/_h/H249.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "signes-qui-inquietent",
+      "icon": "search",
+      "title": { "fr": "Les signes qui inquiètent" },
+      "text": { "fr": "Un creux noir, une zone molle ou un duvet ne sont pas une couleur de variété. Lis la page qui correspond à ce que tu vois." },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          { "fr": "Tache brune et creuse au bout, à l'opposé de la tige : « Fruit noir au bout »." },
+          { "fr": "Tache ronde et creuse, avec des cercles et un amas rose saumon : « Anthracnose des fruits »." },
+          { "fr": "Moisissure grise et duveteuse sur un fruit, une fleur ou une tige : « Botrytis »." },
+          { "fr": "Zone claire d'un seul côté, face au soleil : « Coup de soleil sur les fruits »." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Ces quatre lignes résument les écrans « Ce que tu vois » et « Regarde où est la tache » des pages citées, qui font référence et ne sont pas reprises ici : « Fruit noir au bout » (UF/IFAS et NMSU), « Anthracnose des fruits », « Botrytis » et « Coup de soleil sur les fruits » (NMSU et UGA Extension). Un fruit peut avoir deux problèmes à la fois, par exemple un coup de soleil qui pourrit ensuite (UGA Extension : les tissus brûlés sont plus exposés aux infections). Aucune source lue ne classe ces causes par fréquence sur un piment en pot." },
+        "sources": [
+          { "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress", "url": "https://pubs.nmsu.edu/_h/H249.pdf", "grade": "B" },
+          { "label": "UGA Extension, circulaire C1306, What's wrong with my pepper? Common defects of bell peppers explained", "url": "https://fieldreport.caes.uga.edu/publications/C1306/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "points-sous-la-peau",
+      "icon": "magnifier",
+      "title": { "fr": "Des points noirs sous la peau" },
+      "text": { "fr": "De petits points noirs sous la peau, sans trou ni moisissure, peuvent être du « stip ». Ce n'est ni une maladie ni une bête, d'après un guide de poivrons." },
+      "block": {
+        "kind": "callout",
+        "text": { "fr": "Le stip est décrit sur des poivrons doux. On ne sait pas s'il se voit sur un piment fort en pot." }
+      },
+      "details": {
+        "text": { "fr": "UGA Extension (circulaire C1306, B) : le stip est la présence de points noirs sous la surface du fruit ; ce n'est pas le symptôme d'une maladie ni de dégâts d'insectes ; on le croit lié à des carences en calcium mais la cause est souvent inconnue ; certaines variétés et certains types y sont plus sensibles, et il est plus courant sur les mini poivrons doux actuels. Pour la page sur le calcium et l'eau, voir « Fruit noir au bout » : le stip n'est pas la pourriture apicale. Aucune autre source lue ne décrit le stip sur piment." },
+        "sources": [
+          { "label": "UGA Extension, circulaire C1306, What's wrong with my pepper? Common defects of bell peppers explained", "url": "https://fieldreport.caes.uga.edu/publications/C1306/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "un-doute",
+      "icon": "shield",
+      "title": { "fr": "Un doute ? Fais confirmer" },
+      "text": { "fr": "Si tu hésites, un adulte demande l'avis d'un laboratoire d'analyse des plantes ou d'un service de conseil agricole. Ne jette pas le plant avant cette confirmation." },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          { "fr": "Fruit mou, moisi ou qui sent mauvais : ne le mange pas, par prudence." },
+          { "fr": "Retire un fruit malade et mets-le dans un sac fermé, pas au compost." },
+          { "fr": "Plant malade confirmé : sac fermé, puis poubelle, jamais au compost." },
+          { "fr": "Ne pulvérise rien toi-même : un adulte demande conseil et suit la loi du pays." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Laboratoire, service de conseil agricole : les voies du guide pour une maladie possible, aucune source lue ne les décrit pour une couleur de fruit. « Ne jette pas le plant avant confirmation » et « sac fermé, puis poubelle, jamais au compost » sont les règles communes du guide pour une plante malade. Le conseil de ne pas manger un fruit mou, moisi ou malodorant est une prudence de la page : aucune source lue ne l'écrit pour ce cas. Pour manger un piment sain, voir « Manger un piment frais ». Aucun produit n'est conseillé ici : voir les pages « Anthracnose des fruits » et « Botrytis »." },
+        "sources": []
+      }
+    }
+  ]
+}

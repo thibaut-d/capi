@@ -142,3 +142,18 @@ Copies de lecture dans `tmp/fruits/` (hors git) ; DOI vérifiés dans Crossref, 
 - **Correction** : la note ci-dessus sur [Pepper Geek, Jalapeño Peppers Turning Black](https://peppergeek.com/jalapeno-peppers-turning-black/) (corking « recherché au Mexique et au Texas ») est fausse : la page relue aujourd'hui ne parle pas du corking du tout (noircissement, coup de soleil, pourriture apicale). Elle n'est pas citée pour le liège.
 - Tentés sans succès : OUP (Marcelis 2004 et Marcelis & Baan Hofman-Eijer 1997, page et PDF) — pages Cloudflare ; Erickson & Markhart 2002 et Rylski & Spigelman 1982 : résumé introuvable, non cités. Aucune photo libre de piment à liège trouvée sur Commons.
 - Aucune étude lue sur la charge en fruits et la vitesse de maturation d'un piment fort ni en pot ; aucune sur l'effet d'un abri sur la couleur ; aucune sur la banane.
+
+
+## Lot part1 : fruits qui noircissent (2026-12-09)
+
+Page : « Fruits qui noircissent : normal ? ». Mode de lecture : copies de texte dans `tmp/part1/` (fetch Node, PDF par `pdftotext`), sauf He et coll. 2025 lu par WebFetch (résumé des 100 000 premiers caractères sur 128 065, mode noté dans la page). Pas de DOI retiré (Crossref, `updated-by` vide) pour Wang 2023 (10.3390/plants12112156) ni He 2025 (10.3390/cimb47090774).
+
+- [Wang et al. 2023, Pigment Biosynthesis and Molecular Genetics of Fruit Color in Pepper](https://pmc.ncbi.nlm.nih.gov/articles/PMC10255413/) — A, déjà lue par les pages Couleurs et Changement de couleur : anthocyanes et chlorophylle (violet, presque noir), noir vers rouge ou orange, brun.
+- [UGA Extension C1306, What's wrong with my pepper? Common defects of bell peppers](https://fieldreport.caes.uga.edu/publications/C1306/) — B (poivrons, Géorgie, 2024) : « blue nose », variétés à anthocyane et sans, froid ou chaleur, chocolat avant le rouge, stip, coup de soleil. Lue en entier (`tmp/part1/uga-c1306.txt`).
+- [He et al. 2025, Light-Induced Anthocyanin Accumulation in Pepper Peel, Curr. Issues Mol. Biol. 47 : 774](https://pmc.ncbi.nlm.nih.gov/articles/PMC12468451/) — A, une variété (MSCJ1), au champ en Chine : face au soleil noire, face à l'ombre verte. Lue par WebFetch seulement.
+- [NMSU H-249](https://pubs.nmsu.edu/_h/H249.pdf) — B, déjà citée : coup de soleil sur la face exposée (`tmp/part1/nmsu-h249.txt`).
+- Pepper Geek (deux articles de blog, fiche du dossier) : droits « inspiration seule », grade D, non cités.
+
+Tentés sans succès : UF/IFAS SS497 (fetch Node échoué dans ce lot ; la page « Fruit noir au bout » le cite déjà), PMC par fetch Node (page de contrôle de robots, 167 caractères). Aucune photo libre de fruit noir normal contre malade cherchée : entrée d'image proposée.
+
+Limites connues : le stip, le « blue nose » et le chocolat sont décrits sur des poivrons doux ; la face noire au soleil sur une seule variété au champ. Aucune source lue ne propose un test sûr entre fruit sain et fruit malade sur un piment en pot ; « ferme et lisse » est une prudence de la page.

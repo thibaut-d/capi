@@ -355,3 +355,17 @@ Pages écrites : `pourriture-racinaire`, `fusariose-et-verticilliose`, `aleurode
 Tentés sans succès : Ou et al. 2011 (Photosynthetica, inondation du piment : PDF compressé illisible au WebFetch) ; UF IFAS [fusarium wilt of pepper](https://plantpath.ifas.ufl.edu/u-scout/pepper/fusarium-wilt.html) (404) ; Kentucky ppfs-vg-15 (PDF illisible au WebFetch) ; OMAFRA Verticillium wilt (403 au WebFetch et par Chrome) ; Arizona az1765 (PDF illisible) ; UConn whiteflies factsheet (PDF illisible) ; UC IPM [matière active kurstaki, uaiKey=91] : la clé renvoie à l'azadirachtine, pas au Bt. Les pages Chenilles et Sphinx du guide citent des fiches (Minnesota, Arizona, Kentucky) qui n'ont pas été relues dans ce lot.
 
 Limites : aucune source lue ne porte sur un piment en pot ; Fusarium sur piment n'est décrit que par une fiche centrée sur la tomate ; le statut légal des produits au Bt selon le pays (e-phy) n'a pas été vérifié.
+
+
+## Lot part1 : auxiliaires, coccinelles et chrysopes (2026-12-09)
+
+Page : « Auxiliaires : coccinelles, chrysopes ». Mode de lecture : fetch Node, texte dans `tmp/part1/` (`ucipm-ladybeetles.txt`, `ucipm-convergent.txt`, `ucipm-lacewings.txt`, `csu-ladybeetles.txt`, `cornell-chrysoperla.txt`). Grade B partout. Aucune marque, aucune dose, aucun vendeur repris.
+
+- [UC IPM, Lady Beetles](https://ipm.ucanr.edu/home-and-landscape/lady-beetles/) et [Natural Enemies Gallery : Convergent Lady Beetle](https://ipm.ucanr.edu/natural-enemies/convergent-lady-beetle) : stades, larve « alligator », œufs en groupes de 10 à 30, nymphe, chrysomèle du concombre, lâchers (un à deux jours, 100 pucerons par jour, 1 500 coccinelles par rosier).
+- [Colorado State, Lady beetles](https://extension.colostate.edu/resource/lady-beetles/) : larves, œufs de chrysomèles ressemblants, coccinelle du haricot, achat (récolte en montagne, repos de ponte, parasite), fleurs, fourmis, produits compatibles.
+- [UC IPM, Natural Enemies Gallery : Green Lacewings](https://ipm.ucanr.edu/natural-enemies/green-lacewings) et [Cornell, Chrysoperla carnea et C. rufilabris](https://biocontrol.entomology.cornell.edu/predators/Chrysoperla.php) : œufs au bout d'un fil, larve, cocon, adultes qui ne chassent pas, ventes, essais hors États-Unis sur piment (résultats variables).
+- Désaccord noté : UC IPM compte quatre âges larvaires pour la coccinelle, Colorado State écrit trois puis quatre mues ; le nombre d'âges n'est pas repris.
+
+Tentés sans succès : aucun dans ce lot. Les pages UC IPM « Natural Enemy Releases for Biological Control of Crop Pests » et le PDF « Lady Beetle Releases for Aphid Control » ne sont pas lus : non cités.
+
+Limites connues : espèces et chiffres américains (coccinelle convergente) ; aucune source lue ne teste ces alliés ni un lâcher sur un piment en pot ; pas de photo libre de larve : entrées d'images proposées.
