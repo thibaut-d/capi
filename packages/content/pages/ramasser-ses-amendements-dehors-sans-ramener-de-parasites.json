@@ -24,7 +24,8 @@
     "hygiene-du-materiel",
     "utiliser-des-gants",
     "produits-de-culture-et-securite",
-    "que-faire-en-cas-de-contact-avec-les-yeux"
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "reutiliser-le-terreau"
   ],
   "tags": [
     "sol vivant",
@@ -84,9 +85,6 @@
           },
           {
             "fr": "Paille sans graines dont on connaît l’origine"
-          },
-          {
-            "fr": "Ortie avant les graines, avec des gants"
           }
         ],
         "dont": [
@@ -95,12 +93,15 @@
           },
           {
             "fr": "Une plante qu’on ne reconnaît pas"
+          },
+          {
+            "fr": "Feuilles de noyer, pour des piments"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Liste de la page, tirée des fiches de cette page. Maryland (B) : pour le compost, des feuilles, des tontes et des fleurs coupées, mais ni plante malade ou infestée, ni fumier, ni crottes d’animaux, ni restes de cuisine. UConn (B) : pas de crottes d’animaux dans un compost de jardin. « Un adulte reconnaît la plante » est une prudence de la page, appuyée par RHS (B) : ne pas manger de plante non comestible. Par prudence, on laisse aussi les tontes d’une pelouse traitée et toute plante qui semble malade. Feuilles ou terre prises au bord d’une route : voir plus bas."
+          "fr": "Liste de la page, tirée des fiches de cette page. Maryland (B) : pour le compost, des feuilles, des tontes et des fleurs coupées, mais ni plante malade ou infestée, ni fumier, ni crottes d’animaux, ni restes de cuisine. UConn (B) : pas de crottes d’animaux dans un compost de jardin. « Un adulte reconnaît la plante » est une prudence de la page, appuyée par RHS (B) : ne pas manger de plante non comestible. Par prudence, on laisse aussi les tontes d’une pelouse traitée et toute plante qui semble malade. Feuilles ou terre prises au bord d’une route : voir plus bas. Wisconsin Horticulture (B) : les piments, comme les tomates, sont très sensibles à la juglone, une substance du noyer noir présente dans toutes les parties de l’arbre ; pour des plantes sensibles, garder les plates-bandes sans feuilles ni coques de noyer. L’ortie se ramasse avec des gants, voir l’écran sur les plantes qui piquent."
         },
         "sources": [
           {
@@ -122,6 +123,11 @@
             "label": "Cornell Waste Management Institute, Small scale or backyard composting",
             "url": "https://cwmi.css.cornell.edu/smallscale.htm",
             "grade": "B"
+          },
+          {
+            "label": "Wisconsin Horticulture Extension, Black walnut toxicity",
+            "url": "https://hort.extension.wisc.edu/articles/black-walnut-toxicity/",
+            "grade": "B"
           }
         ]
       }
@@ -133,13 +139,13 @@
         "fr": "Foin et paille : le piège"
       },
       "text": {
-        "fr": "Du foin, de la paille ou du fumier ramassés peuvent garder un herbicide actif. Il tord les feuilles des plantes sensibles."
+        "fr": "Du foin, de la paille ou du fumier ramassés peuvent garder un produit qui tue les herbes. Il tord les feuilles des plantes sensibles."
       },
       "block": {
         "kind": "stepFlow",
         "items": [
           {
-            "fr": "Un adulte sème des haricots dans la matière"
+            "fr": "Un adulte sème des haricots dans un pot de la matière compostée"
           },
           {
             "fr": "Sème aussi dans une terre sûre"
@@ -154,7 +160,7 @@
       },
       "details": {
         "text": {
-          "fr": "N.C. Cooperative Extension (B, article de bénévole) : les aminopyralides sont persistants, restent actifs après être passés dans un animal et après compostage ; signes : feuilles tordues ou en cuillère, croissance freinée. Un test : semer des tomates ou des haricots dans la matière et dans une terre sûre, regarder 3 à 4 semaines. Ils notent environ 300 jours de compostage, retourné et humide, pour que le produit se dégrade."
+          "fr": "N.C. Cooperative Extension (B, article de bénévole) : les aminopyralides sont persistants, restent actifs après être passés dans un animal et après compostage ; signes : feuilles tordues ou en cuillère, croissance freinée. Un test : semer des tomates ou des haricots dans la matière et dans une terre sûre, regarder 3 à 4 semaines. Ils notent environ 300 jours de compostage, retourné et humide, pour que le produit se dégrade. Le test est décrit pour du compost. Pour du foin ou de la paille bruts, aucune source lue ne donne de test : par prudence, on ne les prend que d’une origine connue. Les 300 jours valent pour le compost de la source, un tas de compost ne se règle pas en quelques semaines, et un adulte n’utilise pas la matière avant d’avoir fini le test."
         },
         "sources": [
           {
@@ -255,28 +261,28 @@
       "id": "s-chauffer",
       "icon": "fire",
       "title": {
-        "fr": "Chauffer la terre au four ?"
+        "fr": "Chauffer du terreau au four ?"
       },
       "text": {
-        "fr": "Pour de la terre ramassée, une fiche propose le four, avec un adulte. Pour des feuilles ou de la paille, aucune méthode sourcée."
+        "fr": "Pour du terreau usagé, une fiche propose le four, avec un adulte en gants de four. Pour de la terre prise dehors, aucune méthode n’est lue."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Terre : une fiche, 30 minutes, couverte"
+            "fr": "Terreau usagé : une fiche, voir « Réutiliser le terreau »"
+          },
+          {
+            "fr": "Terre prise dehors : pas de méthode lue"
           },
           {
             "fr": "Feuilles, paille : pas de méthode lue"
-          },
-          {
-            "fr": "Congélateur : pas de source lue"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "LSU (B) : pour de la terre usagée, retirer les insectes, la mettre dans un plat allant au four, couvrir d’alu et cuire 30 minutes à 175–200 °F (environ 80 à 95 °C) ; la maison peut sentir la terre ; le micro-ondes est aussi cité. Rien de lu ne donne une durée pour des feuilles ou un congélateur, et la page ne les propose pas. Un adulte surveille le four : par prudence, pas de matière sèche qui peut s’enflammer."
+          "fr": "LSU (B) parle de terreau usagé (used potting soil) à assainir avant de le réemployer, pas de terre prise dehors : retirer les insectes, mettre le terreau dans un plat allant au four, couvrir d’alu et cuire 30 minutes à 175–200 °F (environ 80 à 93 °C) ; la maison peut sentir la terre. Source unique. La chaleur ne retire ni un herbicide ni le plomb : c’est une inférence de la page, dite par prudence. Rien de lu ne donne une durée pour des feuilles ou un congélateur, et la page ne les propose pas. Par prudence, un adulte met des gants de four, laisse refroidir, et ne chauffe pas de matière sèche qui peut s’enflammer. Voir « Réutiliser le terreau » pour les réglages comparés."
         },
         "sources": [
           {

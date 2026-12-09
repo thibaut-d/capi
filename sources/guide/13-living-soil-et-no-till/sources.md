@@ -1393,6 +1393,12 @@ Pages : sol-vivant-a-petit-budget-luzerne-ortie-vers-et-paillage, le-sol-vivant-
   · Ce qu'on y prend : quatre cultures de suite en conteneur, structure et enzymes maintenues, éléments dissous en baisse.
 - [Li et coll. 2025](https://doi.org/10.3390/agronomy15082010) et [Zhang et coll. 2024](https://doi.org/10.3390/plants13233387) — essais ★★★ (A), résumés via Crossref, CC BY 4.0 · page : cinq ans
   · Ce qu'on y prend : six ans de piment en pot, rendement moins 42 % ; engrais vert et biochar en plein champ, rendement en hausse.
+- [Cornell Waste Management Institute — Small scale or backyard composting](https://cwmi.css.cornell.edu/smallscale.htm) — portail ★★ (B), copie `tmp/conv-sol/cornell-small.txt` relue · page : ramassage
+  · Ce qu'on y prend : pas de crottes de chien ni de chat, lavage des mains.
+- [Wisconsin Horticulture Extension — Black walnut toxicity](https://hort.extension.wisc.edu/articles/black-walnut-toxicity/) — fiche ★★ (B), fetch direct, copie `tmp/sol3/bw.txt` · page : ramassage
+  · Ce qu'on y prend : le piment et la tomate sont très sensibles à la juglone du noyer noir ; garder les plates-bandes sans feuilles ni coques de noyer. Purdue HO-193 : PDF téléchargé, non relu, non cité.
+- Gürbüz 2024 : essai en région aride (Turquie), au champ, noté dans les détails de la page petit budget.
+- Relecture du lot (2026-12-09) : Mejia Guerra relu, seul le mélange 40/60 garde ses propriétés physiques, substrat sans terre ; Zhang 2024 : de 14,69 à 73 % selon la mesure ; LSU parle de terreau usagé, pas de terre prise dehors.
 - Autres sources de la page petit budget : NC State (Extension Gardener Handbook, ch. 2), Clemson (HGIC 1604), Minnesota (Mulching), Gürbüz 2024 (résumé via Crossref), UMD FS-1077 : déjà lues pour le lot conv-sol, voir la section précédente.
 - Pages de vendeurs et blogs (D), lus en texte : BuildASoil (5 things), KIS Organics (How to re-amend), Ecothrive (reusing living soil, top dressing), Le Potager Minimaliste, Pepper Geek (défi sans engrais, sans résultat final).
 
