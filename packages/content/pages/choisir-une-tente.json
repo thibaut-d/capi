@@ -1,0 +1,136 @@
+{
+  "id": "choisir-une-tente",
+  "domain": "25-materiel-et-equipement",
+  "title": {
+    "fr": "Choisir une tente de culture"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Mesure la place du pot, de la lampe et de l’extraction avant de choisir une tente."
+  },
+  "brief": {
+    "fr": "Aide à la décision par encombrement réel. Aucune densité universelle. Repères de vendeur comme exemples datés dans les détails seulement."
+  },
+  "body": [],
+  "related": [
+    "cultiver-en-tente",
+    "choisir-son-emplacement",
+    "extraction-d-air",
+    "securite-electrique-et-eau",
+    "quel-setup-pour-moi",
+    "retour-d-experience-de-la-tente-dans-le-dressing-au-bac-sol-vivant"
+  ],
+  "screens": [
+    {
+      "id": "emplacement",
+      "icon": "ruler",
+      "title": {
+        "fr": "Mesure l’espace de la pièce"
+      },
+      "text": {
+        "fr": "Mesure la place au sol et la hauteur disponible. Garde assez d’espace devant pour ouvrir la porte et sortir les pots."
+      },
+      "details": {
+        "text": {
+          "fr": "La place devant la tente est une vérification d’encombrement. Une tente montée occupe plus que l’empreinte au sol si les câbles, les gaines ou le débattement de porte sortent de cette empreinte."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "en-hauteur",
+      "icon": "sun",
+      "title": {
+        "fr": "Compte tout dans la hauteur"
+      },
+      "text": {
+        "fr": "Additionne la hauteur du pot, du plant et de la lampe. Ajoute la distance que la notice de la lampe demande au-dessus des feuilles."
+      },
+      "details": {
+        "text": {
+          "fr": "La distance varie selon le matériel et le niveau de lumière. L’Université du Minnesota explique le rôle de la distance, avec des exemples sur des semis et d’autres plantes. Ces exemples ne fixent pas la hauteur d’une lampe au-dessus d’un piment adulte."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, éclairer les plantes d’intérieur",
+            "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/lighting-for-indoor-plants",
+            "grade": "B"
+          }
+        ]
+      },
+      "image": "guide/choisir-une-tente/place-sous-la-lampe.webp"
+    },
+    {
+      "id": "au-sol",
+      "icon": "pot",
+      "title": {
+        "fr": "Dessine les pots au sol"
+      },
+      "text": {
+        "fr": "Pose les pots vides à leur future place. Vérifie que tu peux atteindre celui du fond et que les feuilles auront de la place."
+      },
+      "details": {
+        "text": {
+          "fr": "On peut faire l’essai sur le sol ou un plan à l’échelle. Le nombre de pots dépend de leur forme et de la largeur future des plants."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "aeration",
+      "icon": "drop",
+      "title": {
+        "fr": "Prévois le passage de l’air"
+      },
+      "text": {
+        "fr": "L’extracteur chasse l’air de la tente. Avec un adulte, vérifie où passeront la gaine et les câbles avant de choisir."
+      },
+      "details": {
+        "text": {
+          "fr": "L’extraction, le brassage et la condensation sont traités dans les pages liées. Le trajet dépend du modèle et de la pièce."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "achats",
+      "icon": "scales",
+      "title": {
+        "fr": "Compare ce qui est compris"
+      },
+      "text": {
+        "fr": "Vérifie si l’annonce vend la toile seule ou un ensemble. Regarde aussi les coutures, les fermetures et la place pour les appareils."
+      },
+      "details": {
+        "text": {
+          "fr": "Pour comparer le budget, sépare la tente nue de la lampe, de l’extracteur et des accessoires. Deux prix affichés par le même vendeur, relevés le 9 décembre 2026 : 68,90 € pour un modèle 60 × 60 cm et 84,90 € pour un modèle 80 × 80 cm. Les deux étaient signalés épuisés. Ce sont des repères de gamme, pas des offres disponibles. Un intérieur réfléchissant renvoie une partie de la lumière. La densité du tissu ne renseigne pas sur la solidité de l’armature."
+        },
+        "sources": [
+          {
+            "label": "TropiGrow, prix affichés des tentes nues",
+            "url": "https://www.tropigrow.be/collections/tentes-de-culture-et-accessoires",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "shield",
+      "title": {
+        "fr": "Eau et prises à distance"
+      },
+      "text": {
+        "fr": "Un adulte vérifie la charge des suspentes et fait les branchements. Garde les prises et les câbles loin de l’eau."
+      },
+      "details": {
+        "text": {
+          "fr": "Pour la mise en place, voir « Sécurité électrique et eau ». Les limites de charge exactes se lisent sur la notice de l’armature."
+        },
+        "sources": []
+      }
+    }
+  ]
+}

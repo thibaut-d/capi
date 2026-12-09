@@ -90,6 +90,12 @@ export const climateNormalsSchema = z.object({
 });
 export type ClimateNormals = z.infer<typeof climateNormalsSchema>;
 
+export const climateGuideZoneSchema = z.object({
+  name: z.string(),
+  country: z.string().nullish(),
+  zone: z.string(),
+});
+
 // packages/content/refs/climate/engine.json — le climat d'une ville tel que le moteur le lit (spec
 // moteur § 5.2), construit par tools/refs depuis les normales. Même forme que `ClimateCity` du domaine.
 const month12 = z.array(z.number()).length(12);

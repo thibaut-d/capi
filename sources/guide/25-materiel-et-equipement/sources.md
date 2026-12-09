@@ -179,3 +179,9 @@ Non lues, donc non citées : SOP de balance analytique de Missouri State Univers
 - Page de sécurité des ventilateurs du gouvernement de Hong Kong (eld.emsd.gov.hk) : connexion refusée ; non citée (le résultat de recherche mentionnait la garde et les doigts).
 - Archive CPSC « Portable Fans » (webarchive.library.unt.edu) : page vide ; non citée.
 - Aucune source lue ne compare des ventilateurs pour un piment en pot ou une tente.
+
+## Choisir une tente (2026-12-09)
+
+- [UMN Extension, Lighting for indoor plants and starting seeds](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/lighting-for-indoor-plants) — B, section distance lue sur le Web. L’écart lampe-feuillage compte, même pour les LED. Les valeurs d’exemple sont celles de semis ou d’autres cultures et ne sont pas reprises.
+- [TropiGrow, Tentes de culture et accessoires](https://www.tropigrow.be/collections/tentes-de-culture-et-accessoires) — D, catalogue lu sur le Web. Deux tailles de la même gamme, 60 × 60 cm à 68,90 € et 80 × 80 cm à 84,90 €, les deux épuisées sur la page. Prix affichés, aucune disponibilité ni fourchette de marché supposée.
+- Droits : inspiration seule. Mesurer le passage et poser les pots à blanc sont des vérifications d’encombrement. Les règles d’électricité sont celles du guide.

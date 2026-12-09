@@ -185,7 +185,7 @@ lecture et d'ergonomie ; faisons-le correctement avec Opus ».
 3. [x] *(2026-10-02 : 48 illustrations livrées et reliées aux écrans ; les 62 entrées de la liste
    d'images sont toutes terminées)* **Illustrations — pour Codex** : parcours « Commencer » complet,
    six images pour « Semer » et sept pour chacune des six autres pages.
-4. [~] Les pages approfondies du guide, au même format (`screens`). **En cours, en vagues parallèles**
+4. [~] Les pages approfondies du guide, au même format (`screens`). **Rédaction de la liste de reprise terminée**
    (demande du propriétaire du 2026-12-08 : « augmente le nombre d'agents », « dispatche autant que
    possible ») :
    - méthode : lots de 4 pages, un rédacteur par chapitre (consignes `tmp/guide-pages-brief.md`,
@@ -200,9 +200,14 @@ lecture et d'ergonomie ; faisons-le correctement avec Opus ».
      Arroser. Les deux derniers guides ont leur illustration. Les thèmes « cuire des superhots »
      et « vers Eisenia » sont couverts par « Manipuler un superhot », « Cuisson et piquant » et
      « Un lombricomposteur à la maison » ;
-   - le recalcul du plan du 2026-12-09 laisse six sujets à écrire et un sujet partiel selon les
-     verdicts hérités, à confirmer en consultant les guides voisins. Détail local dans
-     `tmp/reprise-guides-dec09/plan-reste.md`, avec les sujets couverts sous un autre titre ;
+   - les six derniers sujets de l’inventaire de reprise ont une page : deux retours d’expérience,
+     six portraits de cultivateurs, le calendrier climatique local, la fiche Cocos A+B et le choix
+     d’une tente. Le complément sur les odeurs figure dans « Sol vivant en bac intérieur ».
+     Le guide compte 698 pages publiées dans les données. Les six sujets « À propos » (§ 2.31)
+     restent suivis par le chantier distinct déjà en cours ;
+   - le calendrier réutilise les normales du référentiel et les zones déjà attribuées aux villes.
+     Une saisie de dates de gel reste disponible sans ville. La classification Köppen-Geiger
+     directe d’un point hors référentiel reste le travail décrit ci-dessous ;
    - les 45 pages à l'ancien format `body` sont toutes réécrites en écrans (dernier lot : conv-hydro,
      conv-culture, conv-especes) ;
    - `docs/content/climate-zones.md` dit encore « dix zones » (§ 4) et sa correspondance Köppen (§ 5, étape 3)

@@ -71,12 +71,10 @@ export function toNorthFrame(c: ClimateCity): ClimateCity {
 /** Ramène un jour du repère nord au repère local de la ville. */
 export const fromNorthFrame = (c: ClimateCity, d: number) => (c.south ? shift(d)! : d);
 
-export function nearestCity(cities: ClimateCity[], lat: number, lon: number): ClimateCity {
+export function nearestCity<T extends Pick<ClimateCity, 'lat' | 'lon'>>(cities: readonly T[], lat: number, lon: number): T {
   const rad = Math.PI / 180;
-  const dist = (c: ClimateCity) => {
-    const x = (c.lon - lon) * rad * Math.cos(((c.lat + lat) / 2) * rad);
-    const y = (c.lat - lat) * rad;
-    return x * x + y * y;
-  };
+  // Le terme de haversine suffit pour ordonner les distances, y compris au-delà de l’antiméridien.
+  const dist = (c: T) => Math.sin((c.lat - lat) * rad / 2) ** 2
+    + Math.cos(lat * rad) * Math.cos(c.lat * rad) * Math.sin((c.lon - lon) * rad / 2) ** 2;
   return cities.reduce((best, c) => (dist(c) < dist(best) ? c : best));
 }

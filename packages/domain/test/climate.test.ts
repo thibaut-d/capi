@@ -54,4 +54,8 @@ describe('climat', () => {
     const a = { lat: 45, lon: 5 } as ClimateCity, b = { lat: 48, lon: 2 } as ClimateCity;
     expect(nearestCity([a, b], 47.9, 2.1)).toBe(b);
   });
+  it('trouve aussi la ville voisine de l’autre côté de l’antiméridien', () => {
+    const near = { lat: -17, lon: 179 }, far = { lat: -17, lon: -170 };
+    expect(nearestCity([far, near], -17, -179)).toBe(near);
+  });
 });

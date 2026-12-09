@@ -1,0 +1,73 @@
+{
+  "id": "ma-region-mois-par-mois-le-calendrier-climatique",
+  "domain": "07-temperature-humidite-et-climat",
+  "title": {
+    "fr": "Ma région mois par mois",
+    "en": "My region month by month"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Compare la température et les gelées habituelles d’une ville de référence pour préparer ta saison.",
+    "en": "Compare typical temperatures and frost dates for a reference city when planning your growing season."
+  },
+  "brief": {
+    "fr": "Calendrier calculé à partir des normales déjà produites par tools/refs. Le module affiche les douze mois locaux, la station, la provenance, la zone lorsque disponible et la saisie manuelle des gelées."
+  },
+  "body": [],
+  "related": [
+    "les-zones-de-culture-du-piment-dans-le-monde-quatorze-climats",
+    "dernieres-gelees",
+    "premieres-gelees",
+    "planifier-sa-saison",
+    "quand-sortir-les-plants",
+    "altitude-et-saison"
+  ],
+  "screens": [
+    {
+      "id": "moyennes",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Lis la température de nuit",
+        "en": "Read the night temperature"
+      },
+      "text": {
+        "fr": "La colonne Nuit donne la moyenne des minimales du mois. Chez toi, une nuit peut être bien plus froide.",
+        "en": "Night is the average of the month’s daily lows. A night at your growing spot can still be much colder."
+      },
+      "details": {
+        "text": {
+          "fr": "Les normales résument des observations sur plusieurs années. Selon la station, les données peuvent être quotidiennes ou mensuelles. Une date de gel estimée utilise les minimales mensuelles et reste indicative.",
+          "en": "Climate normals summarize multiple years of observations. Estimated frost dates use monthly lows and are approximate."
+        },
+        "sources": [
+          {
+            "label": "Météo-France, données climatologiques quotidiennes ouvertes",
+            "url": "https://www.data.gouv.fr/datasets/donnees-climatologiques-de-base-quotidiennes",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "saison",
+      "icon": "snowflake",
+      "title": {
+        "fr": "Vérifie avant de sortir le pot",
+        "en": "Check before moving the pot outside"
+      },
+      "text": {
+        "fr": "Attends que le risque de gel soit passé et que les nuits restent à 10 °C au moins. À 12 °C tu as plus de marge.",
+        "en": "Wait until the frost risk has passed and nights stay at or above 10 °C. At 12 °C there is more margin."
+      },
+      "details": {
+        "text": {
+          "fr": "Les repères de gel indiquent la saison habituelle. Ils ne remplacent pas la prévision locale ni les précautions du guide « Quand sortir les plants ? ».",
+          "en": "Frost dates describe a typical season. Check your local forecast and the guide on moving plants outside."
+        },
+        "sources": []
+      }
+    }
+  ]
+}

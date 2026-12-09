@@ -4026,3 +4026,23 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Écran : arrosage-pilote-par-capteurs / le-principe
 - Taille : 960 × 1200, vertical 4:5
 - Prompt : Un piment en pot avec une sonde d’humidité enfoncée près des racines, reliée à un boîtier posé à distance de l’eau, avec un tuyau de goutte-à-goutte.
+
+## Derniers guides du plan — 2026-12-09
+
+### guide/retour-d-experience-de-la-tente-dans-le-dressing-au-bac-sol-vivant/bac-partage.webp
+- Statut : done — 2026-12-09, reconstitution générée, prompt au manifeste
+- Écran : retour-d-experience-de-la-tente-dans-le-dressing-au-bac-sol-vivant / le-changement
+- Taille : 1200 × 900
+- Prompt : Une tente de culture ouverte dans un dressing avec un bac de sol vivant partagé.
+
+### guide/retour-d-experience-quatre-piments-sur-l-etagere-du-salon/quatre-pots.webp
+- Statut : done — 2026-12-09, reconstitution générée, prompt au manifeste
+- Écran : retour-d-experience-quatre-piments-sur-l-etagere-du-salon / la-place
+- Taille : 1200 × 900
+- Prompt : Quatre piments en petits pots sous une même lampe dans une étagère basse de salon.
+
+### guide/choisir-une-tente/place-sous-la-lampe.webp
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
+- Écran : choisir-une-tente / en-hauteur
+- Taille : 1200 × 900
+- Prompt : Une tente ouverte avec une lampe suspendue, une gaine d’extraction et un piment en pot.

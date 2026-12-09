@@ -517,3 +517,9 @@ Pictos, aucune photo. Aucune dose. Les trois pages « amendement ciblé » du pl
 - Aucune source lue sur le chlorure, le nickel ou le silicium pour un piment en pot (un seul essai sur semis de piment, nano-silice, inondation). Les pages le disent.
 - Aucune source lue ne donne la teneur en chlorure d'un terreau ou de l'eau du robinet : non dit.
 - Cobalt, sodium, vanadium : seulement la liste de Texas A&M, non détaillés.
+
+## Fiche Cocos A+B (2026-12-09)
+
+- [Plagron, Cocos A & B](https://plagron.com/en/hobby/products/cocos-a-cocos-b) — D, notice lue sur le Web. Même quantité de chaque partie, plafond 4 mL/L pour chacune. Exemples pour 1, 5 et 10 L par conversion.
+- [Plagron, 100 % Coco](https://plagron.com/downloads/en/grow-schedule-100-coco) — D, PDF lu. La grille par phase concerne des plantes à fleurs et fruits en général, pas des essais sur le piment. Addition des deux solutions à l’eau, sans dosage de booster repris.
+- Droits : inspiration seule, aucune reproduction de la grille ni de visuels commerciaux.

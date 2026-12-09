@@ -1635,3 +1635,9 @@ Le sujet est déjà couvert : moucherons (Pourquoi des moucherons, Moucherons du
 - University of Minnesota Extension, Too much compost and manure : 403 le 2026-12-10, non cité.
 - Lecture du PDF Riga local : pdftoppm absent, résumé relu sur la page de la revue.
 - Aucun essai trouvé sur un piment en pot avec sol vivant gardé pendant l'hivernage, ni avec un sans-labour strict.
+
+## Odeur dans un bac intérieur (2026-12-09)
+
+- [UConn Extension, Composting at Home](https://extension.uconn.edu/publication/composting-at-home-guide/) — B, diagnostic des odeurs et compost mûr lus sur le Web. Excès d’eau, tassement ou excès de matières fraîches peuvent accompagner une odeur. Le conseil de retournement vise un tas de compost et n’est pas repris pour un bac planté.
+- [UC IPM, Fungus Gnats](https://ipm.ucanr.edu/home-and-landscape/fungus-gnats/) — B, relu. Confirme le rôle de l’humidité du substrat et du drainage.
+- Droits : inspiration seule. L’écran est ajouté au guide du bac existant.

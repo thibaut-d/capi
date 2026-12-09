@@ -280,3 +280,11 @@ Pages de renvoi : aucune autre URL n'a été ouverte pour ce lot. Chaque fait et
 - UMass New England Vegetable Management Guide, Pepper (B, `tmp/gp3/umass-pepper.txt`) : semer 8 semaines avant la mise en place ; 3 à 4 mois sans gel.
 - UVM Moving starter plants to the garden (B), RHS Chilli (B), UConn IPM (B) : relues (`tmp/gp3/`).
 - Gerbeaud et Terre Vivante (fiches françaises, inspiration seule) : donnent des mois, non reprises. Aucune source lue ne donne de calendrier pour un piment qui ne sort jamais.
+
+## Deux récits et six portraits (2026-12-09)
+
+- [Spécification « Quel setup pour moi ? »](../../../docs/superpowers/specs/2026-09-17-setup-advisor-design.md), § 1 et 5 — récit du propriétaire (témoignage, E). Détails en propre : tente et bac, dimensions de l’étagère et quatre piments. Aucun relevé de récolte ou autonomie observée pour l’étagère.
+- [Pepper Geek, About Us](https://peppergeek.com/about-us/), [ChilliChump, présentation](https://chillichump.com/home-page/) et [Fatalii, Growing chile peppers](https://fatalii.net/Growing_chile_peppers/) — présentations ou guides des auteurs (E, D pour Fatalii). Web : début en placard et cuisine, automatisation du goutte-à-goutte, guide de la culture et lien Bonchi. L’ancienne adresse Pepper Geek `/about/` est inaccessible et a été remplacée.
+- [BuildASoil, guide du pot de sol vivant](https://buildasoil.com/pages/classic-living-soil-container-guide) — vendeur D. Lu sur le Web : paille, gros pot, réutilisation du sol. Aucun chiffre transposé au piment.
+- [Charles Dowding, My Story](https://charlesdowding.co.uk/pages/about) et [Didier Helmstetter, Le Potager du Paresseux](https://www.econologie.com/potager-paresseux-jardiner-sans-efforts-avec-foin/) — récits des cultivateurs E, sections no dig et foin lues sur le Web. Ils parlent de leur pleine terre.
+- Droits : inspiration seule pour les pages externes, texte réécrit, aucune photo reprise. Les deux images des récits sont des reconstitutions signalées.

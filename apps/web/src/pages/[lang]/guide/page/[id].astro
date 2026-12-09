@@ -21,6 +21,7 @@ import PageHeader from '../../../../ui/astro/PageHeader.astro';
 import Text from '../../../../ui/astro/Text.astro';
 import TintedPanel from '../../../../ui/astro/TintedPanel.astro';
 import { PathProgress } from '../../../../app/islands/PathProgress';
+import { LocalClimateCalendar } from '../../../../app/islands/LocalClimateCalendar';
 import { t } from '../../../../i18n/ui';
 import { isPublished, pathNeighbours, relatedLinks } from '../../../../lib/guide';
 import { pageBlockViews } from '../../../../lib/page-body';
@@ -88,6 +89,8 @@ const asScreens = !unpublished && screens.length > 0;
   ) : null}
 
   <PageHeader kicker={neighbours ? p(neighbours.path.title) : T('guide')} title={frenchSpacing(p(page.title), lang)} subtitle={p(page.summary)} />
+
+  {!unpublished && page.id === 'ma-region-mois-par-mois-le-calendrier-climatique' && <LocalClimateCalendar client:idle lang={lang === 'en' ? 'en' : 'fr'} />}
 
   {unpublished ? (
     <span class="badge">{T('soon')}</span>
