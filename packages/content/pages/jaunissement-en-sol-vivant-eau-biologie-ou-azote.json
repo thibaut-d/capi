@@ -2,16 +2,16 @@
   "id": "jaunissement-en-sol-vivant-eau-biologie-ou-azote",
   "domain": "13-living-soil-et-no-till",
   "title": {
-    "fr": "Jaunissement en sol vivant : eau, biologie ou azote ?"
+    "fr": "Jaunissement en sol vivant"
   },
   "level": 2,
   "scope": "universel",
   "status": "published",
   "summary": {
-    "fr": "Tu sauras quoi vérifier, dans l’ordre, quand une plante en sol vivant jaunit : eau, sol, azote."
+    "fr": "Tu sauras quoi vérifier d’abord quand une plante en sol vivant jaunit : l’eau, le sol, puis l’azote."
   },
   "brief": {
-    "fr": "Page du chapitre Sol vivant et pleine terre, niveau 2, universelle avec bloc piment. Arbre de vérification en trois branches, du plus simple au plus compliqué (ordre de lecture, pas de fréquence). Ne refait pas « Feuilles jaunes », « Azote », « Carence ou excès d’eau », « Corriger une carence » ni « Arroser un sol vivant » : renvoie. Aucun engrais proposé sans test. Sources : Thangarajan 2013 (A, incubation), Garcia 2004 (A, microcosme), Geisseler 2021 (B pour ce point). Notes du plan corrigées à la relecture des résumés : Thangarajan ne montre pas de chute « sous 18 °C » mais une nitrification la plus lente à 18 °C parmi trois températures, et Garcia traite de la stabilisation du compost, pas de l’engorgement."
+    "fr": "Page du chapitre Sol vivant et pleine terre, niveau 2, universelle avec bloc piment. Vérification en plusieurs branches, du plus simple au plus compliqué (ordre de lecture, pas de fréquence), avec l’angle sol vivant : sol froid, terre tassée, racines, azote lent. Ne refait pas « Feuilles jaunes », « Azote », « Carence ou excès d’eau », « Corriger une carence » ni « Arroser un sol vivant » : renvoie. Aucun engrais proposé sans test. Sources : Thangarajan 2013 (A, incubation), Garcia 2004 (A, microcosme), Geisseler 2021 (B pour ce point)."
   },
   "body": [],
   "related": [
@@ -49,7 +49,7 @@
         "fr": "Vérifie dans cet ordre"
       },
       "text": {
-        "fr": "Un jaune ne dit pas sa cause. Vérifie d’abord l’eau, puis la vie du sol, puis l’azote, sans rien ajouter avant."
+        "fr": "Un jaune ne dit pas sa cause. Vérifie d’abord l’eau, puis la vie du sol, puis l’azote, comme dans « Corriger une carence »."
       },
       "block": {
         "kind": "stepFlow",
@@ -58,7 +58,10 @@
             "fr": "L’eau : le pot est-il lourd et mouillé, ou léger et sec ?"
           },
           {
-            "fr": "La vie du sol : froid, tassé, odeur de pourri ?"
+            "fr": "La vie du sol : froid, tassé, odeur de pourri, racines ?"
+          },
+          {
+            "fr": "Le pH et les petites bêtes : voir « Corriger une carence » et « Feuilles jaunes »"
           },
           {
             "fr": "L’azote : seules les vieilles feuilles du bas jaunissent ?"
@@ -70,7 +73,7 @@
       },
       "details": {
         "text": {
-          "fr": "C’est un ordre de lecture, du plus simple à contrôler au plus compliqué. Il ne dit pas quelle cause est la plus probable : aucune source lue ne classe les causes d’un jaunissement en sol vivant. Pour le diagnostic général selon la place du jaune, voir « Feuilles jaunes », « Jeunes feuilles jaunes » et « Vieilles feuilles jaunes ». Pour les étapes avant un engrais, voir « Corriger une carence : vérifier avant d’agir »."
+          "fr": "C’est un ordre de lecture, du plus simple à contrôler au plus compliqué. Il ne dit pas quelle cause est la plus probable : aucune source lue ne classe les causes d’un jaunissement en sol vivant. Cette page suit la même logique que « Corriger une carence : vérifier avant d’agir » et « Feuilles jaunes », avec l’angle du sol vivant : sol froid, terre tassée, racines, azote qui se libère lentement. Pour le diagnostic général selon la place du jaune, voir « Jeunes feuilles jaunes » et « Vieilles feuilles jaunes »."
         },
         "sources": []
       }
@@ -88,7 +91,10 @@
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Lourd et mouillé : attends avant d’arroser"
+            "fr": "Lourd et trempé : attends avant d’arroser"
+          },
+          {
+            "fr": "Un sol vivant se garde humide, jamais détrempé"
           },
           {
             "fr": "Léger et sec : arrose, doucement"
@@ -100,7 +106,7 @@
       },
       "details": {
         "text": {
-          "fr": "Trop d’eau remplit la terre et prive les racines d’air, ce qui fait jaunir les feuilles du bas, et le manque d’eau en fait autant : voir « Carence ou excès d’eau ? » et « Le test du doigt » (ces pages portent leurs sources). Des cultivateurs de sol vivant gardent la terre toujours humide, alors que les pages du terreau conseillent d’arroser quand le dessus est sec : voir « Arroser un sol vivant », qui dit qu’aucun essai ne les compare sur un piment. Un doute entre les deux se tranche avec le poids du pot."
+          "fr": "Trop d’eau remplit la terre et prive les racines d’air, ce qui fait jaunir les feuilles du bas, et le manque d’eau en fait autant : voir « Carence ou excès d’eau ? » et « Le test du doigt » (ces pages portent leurs sources). Des cultivateurs de sol vivant gardent la terre toujours humide, comme une éponge essorée, alors que les pages du terreau conseillent d’arroser quand le dessus est sec : voir « Arroser un sol vivant », qui dit qu’aucun essai ne les compare sur un piment. Un doute entre les deux se tranche avec le poids du pot."
         },
         "sources": []
       }
@@ -109,7 +115,7 @@
       "id": "s-froid",
       "icon": "thermometer",
       "title": {
-        "fr": "2. Un sol trop froid"
+        "fr": "2. Un sol plus frais"
       },
       "text": {
         "fr": "Des microbes rendent l’azote du compost utilisable par la plante. Dans un essai en laboratoire, ils étaient plus lents à 18 °C qu’à 24 °C ou 37 °C."
@@ -124,13 +130,13 @@
             "fr": "Pas mesuré : un pot de piment en sol vivant"
           },
           {
-            "fr": "Au jardin : voir « Température du sol »"
+            "fr": "Au jardin : mesure à 10-15 cm, voir « Température du sol »"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Thangarajan et coll. 2013 (A, essai d’incubation, résumé lu) : trois sols australiens de pH différents, à 18, 24 et 37 °C, avec un compost de déchets verts, des biosolides, une fiente de volaille ou de l’urée. L’ammonification augmente avec la température. La nitrification, qui produit le nitrate que la plante prend, suit l’ordre 24 puis 37 puis 18 °C : elle est la plus lente à 18 °C. Les sources organiques apportaient des bactéries nitrifiantes, même à 37 °C. Ce n’est ni un pot ni un piment. Pour le piment, « Température du sol » dit que des plants plantés dans un sol sous 18 °C « restent assis ». La note du plan parlait d’une chute sous 18 °C : le résumé ne le dit pas."
+          "fr": "Thangarajan et coll. 2013 (A, essai d’incubation, résumé lu) : trois sols australiens de pH différents, à 18, 24 et 37 °C, avec un compost de déchets verts, des biosolides, une fiente de volaille ou de l’urée. L’ammonification augmente avec la température. La nitrification, qui produit le nitrate que la plante prend, suit l’ordre 24 puis 37 puis 18 °C : elle est la plus lente à 18 °C. Les sources organiques apportaient des bactéries nitrifiantes, même à 37 °C. L’étude compare trois températures et ne fixe aucun seuil. Ce n’est ni un pot ni un piment. Pour le piment, « Température du sol » dit que des plants plantés dans un sol sous 18 °C « restent assis ». Le résumé ne parle pas d’une chute sous 18 °C : on ne le dit pas ici."
         },
         "sources": [
           {
@@ -148,7 +154,7 @@
         "fr": "3. Tassé, aigre, détrempé"
       },
       "text": {
-        "fr": "Une terre tassée n’a plus de passages pour l’air et l’eau. Une odeur aigre ou de pourri est un mauvais signe."
+        "fr": "Une terre tassée n’a plus de passages pour l’air et l’eau. Une odeur aigre ou de pourri est un mauvais signe, au jardin comme à la ferme."
       },
       "block": {
         "kind": "doDont",
@@ -183,7 +189,7 @@
         "fr": "4. Des racines malades ?"
       },
       "text": {
-        "fr": "Des champignons de racine abîment les plants. Dans un essai en laboratoire, un compost bien stabilisé a limité ces dégâts, sur pois ou sur piment."
+        "fr": "Des microbes proches des champignons, comme Pythium, abîment les racines. Dans un essai en laboratoire, un compost bien mûr a limité ces dégâts, sur pois ou sur piment."
       },
       "block": {
         "kind": "callout",
@@ -193,7 +199,7 @@
       },
       "details": {
         "text": {
-          "fr": "Garcia et coll. 2004 (A, essai de laboratoire en microcosme, résumé lu) : des pois ou des piments cultivés avec Pythium ultimum ou Phytophthora. Avec Pythium, le poids des tiges baissait de 63,8 % sans amendement, de 47,6 % avec une boue d’épuration et de 24,7 % avec un compost. Le degré de stabilisation du compost jouait sur l’effet. Le résumé ne dit pas quelle plante a donné quel chiffre. Les matières testées étaient une boue d’épuration et un compost, et ce n’est pas un sol vivant en pot. Jamais jeter une plante sans confirmation. Une plante malade se met dans un sac fermé puis à la poubelle, jamais au compost. Voir « Reconnaître un sol en bonne santé »."
+          "fr": "Garcia et coll. 2004 (A, essai de laboratoire en microcosme, résumé lu) : des pois ou des piments cultivés avec Pythium ultimum ou Phytophthora, deux oomycètes souvent appelés champignons de racine. Avec Pythium, le poids des tiges baissait de 63,8 % sans amendement, de 47,6 % avec une boue d’épuration et de 24,7 % avec un compost. Le degré de stabilisation du compost jouait sur l’effet. Le résumé relie l’effet à la stabilisation d’une boue d’épuration : le compost du résumé n’est pas forcément un compost de jardin. Il ne dit pas quelle plante a donné quel chiffre. Ce n’est pas un sol vivant en pot. Jamais jeter une plante sans confirmation. Une plante malade se met dans un sac fermé puis à la poubelle, jamais au compost. Voir « Reconnaître un sol en bonne santé »."
         },
         "sources": [
           {
@@ -205,22 +211,49 @@
       }
     },
     {
-      "id": "s-azote",
-      "icon": "plant",
+      "id": "s-ph",
+      "icon": "flask",
       "title": {
-        "fr": "5. L’azote, en dernier"
+        "fr": "5. Le pH, les petites bêtes"
       },
       "text": {
-        "fr": "Si seules les vieilles feuilles du bas jaunissent et que l’eau est bonne, l’azote devient une piste. Selon un modèle, un compost mûr libère moins d’un dixième de son azote en 100 jours."
+        "fr": "Le pH, l’acidité de la terre, ou de petites bêtes peuvent aussi jaunir les feuilles. Ces deux pistes sont dans « Feuilles jaunes »."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Selon un modèle : compost mûr, vermicompost, moins de 10 % en 100 jours"
+            "fr": "pH : « Carence ou problème de pH »"
           },
           {
-            "fr": "Selon un modèle : farine de plumes, guano, plus de 60 %"
+            "fr": "Petites bêtes : regarde le dessous des feuilles, voir « Feuilles jaunes »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "« Corriger une carence : vérifier avant d’agir » met le pH avant l’engrais : hors de la bonne plage, la plante peut mal prendre un élément pourtant présent. « Feuilles jaunes » et « Vieilles feuilles jaunes » donnent la mesure du pH et la recherche des petites bêtes. Ces pages portent leurs sources. Aucune source lue ne dit comment le pH d’un sol vivant en pot se comporte."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "s-azote",
+      "icon": "plant",
+      "title": {
+        "fr": "6. Puis l’azote"
+      },
+      "text": {
+        "fr": "Si l’eau est bonne et que seules les vieilles feuilles du bas jaunissent, l’azote devient une piste. Selon un modèle, un compost donne peu d’azote utilisable en trois mois."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Selon un modèle : compost, vermicompost, peu d’azote utilisable en trois mois"
+          },
+          {
+            "fr": "Selon un modèle : farine de plumes, guano, plus de 60 % en trois mois"
           },
           {
             "fr": "Un apport récent de compost : son azote peut ne pas être prêt"
@@ -229,7 +262,7 @@
       },
       "details": {
         "text": {
-          "fr": "Geisseler et coll. 2021 (B pour ce point, modèle fondé sur 113 jeux de données, résumé lu) : après 100 jours en conditions optimales, 61 % de l’azote total d’une farine de plumes et 72,5 % de celui d’un guano seraient sous forme minérale, contre moins de 10 % pour un compost de déchets verts ou un vermicompost moyens. Le modèle est jugé bon pour le guano et la farine de plumes, mais peu satisfaisant pour les autres groupes. La conclusion « un apport récent de compost n’a pas encore libéré son azote » est une déduction de la page. Un jaune du bas ne prouve pas un manque d’azote : voir « Azote ». Ne verse aucun engrais sans test, voir l’écran suivant."
+          "fr": "Geisseler et coll. 2021 (B pour ce point, modèle fondé sur 113 jeux de données, résumé lu) : après 100 jours en conditions optimales, 61 % de l’azote total d’une farine de plumes et 72,5 % de celui d’un guano seraient sous forme minérale, contre moins de 10 % pour un compost de déchets verts ou un vermicompost moyens. Le modèle est jugé bon pour le guano et la farine de plumes, mais peu satisfaisant pour les autres groupes, composts compris. La conclusion « un apport récent de compost n’a pas encore libéré son azote » est une déduction de la page. Un jaune du bas ne prouve pas un manque d’azote : voir « Azote ». N’ajoute aucun engrais sans test, voir l’écran suivant."
         },
         "sources": [
           {
@@ -247,13 +280,13 @@
         "fr": "Un test avant d’ajouter"
       },
       "text": {
-        "fr": "Un test de terre dit si un élément manque vraiment. N’ajoute aucun produit avant, et montre le plant à un adulte qui s’y connaît."
+        "fr": "Un test de terre dit si un élément manque vraiment. Avant d’ajouter, vérifie l’eau, le sol et le pH, puis demande un avis à un adulte, une pépinière ou un conseiller agricole."
       },
       "block": {
         "kind": "doDont",
         "do": [
           {
-            "fr": "Fais faire un test de terre"
+            "fr": "Un adulte fait faire un test de terre"
           },
           {
             "fr": "Montre des photos du plant à un adulte ou à une pépinière"
@@ -270,7 +303,7 @@
       },
       "details": {
         "text": {
-          "fr": "Le guide ne propose aucun engrais avant les vérifications de l’eau et de la vie du sol. Si l’eau et le sol vont bien et que le jaune reste, un adulte fait faire un test et lit « Corriger une carence : vérifier avant d’agir » et « Réamender un living soil ». Un jaune sur les jeunes feuilles ou entre les nervures pointe plutôt vers un autre élément ou vers le pH : voir « Jeunes feuilles jaunes » et « Carence ou problème de pH ». Un adulte manipule tout produit avec des gants et se lave les mains ensuite. Si de la poussière ou du liquide touche l’œil : rince tout de suite à l’eau, et appelle un adulte en même temps. Ne frotte pas ton œil (voir « Que faire en cas de contact avec les yeux ? »)."
+          "fr": "Le guide ne propose aucun engrais avant les vérifications de l’eau, de la vie du sol et du pH. « Feuilles jaunes » laisse un adulte donner un engrais à la dose de l’étiquette quand l’eau est bonne et que seul le bas jaunit : cette page est plus prudente en sol vivant, où le compost libère lentement, et demande par prudence un test d’abord. Si l’eau et le sol vont bien et que le jaune reste, un adulte fait faire un test et lit « Corriger une carence : vérifier avant d’agir » et « Réamender un living soil ». Un jaune sur les jeunes feuilles ou entre les nervures pointe plutôt vers un autre élément ou vers le pH : voir « Jeunes feuilles jaunes » et « Carence ou problème de pH ». « Ne mélange jamais deux produits » est un conseil de bon sens, dit par prudence. Un adulte manipule tout produit avec des gants et se lave les mains ensuite. Si de la poussière ou du liquide touche l’œil : rince tout de suite à l’eau, et appelle un adulte en même temps. Ne frotte pas ton œil (voir « Que faire en cas de contact avec les yeux ? »)."
         },
         "sources": [
           {
