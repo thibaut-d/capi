@@ -1,0 +1,260 @@
+{
+  "id": "cultiver-en-climat-tropical-de-plaine-bangkok-lagos-manaus-la-havane",
+  "domain": "07-temperature-humidite-et-climat",
+  "title": {
+    "fr": "Cultiver en climat tropical de plaine (Bangkok, Lagos, Manaus, La Havane)"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qu’un climat chaud toute l’année, sans froid, demande à un piment, et quoi faire."
+  },
+  "brief": {
+    "fr": "Zone tropicale de plaine (plan 2.7). Lu le 2026-12-09 : manuel jamaïcain du Scotch Bonnet (FAO), fiche portoricaine sur l’ají dulce (UPR), essai de l’Embrapa (pimenta de cheiro, Belém), résumé de l’essai d’irrigation de l’UNESP (Amazonie), manuel nicaraguayen du poivron doux, University of Maryland. Chiffres du climat : seulement les moyennes mensuelles du jeu de villes de référence du guide (docs/content/climate-reference-cities.csv). La zone est un cas de climat (aucun mois sous 18 °C la nuit), pas une région ; les villes et les pays cités par les guides sont des exemples. Aucun nom de mois, aucun rendement, aucune dose, aucun produit. Les ravageurs et virus viennent de guides de Jamaïque et de Porto Rico : le dire visiblement. Pas d’image : pictos. Le chapitre n’est pas modifié par ce lot."
+  },
+  "body": [],
+  "related": [
+    "temperature-ideale-du-piment",
+    "stress-du-a-la-chaleur",
+    "proteger-de-la-chaleur",
+    "fleurs-qui-tombent",
+    "quand-arroser",
+    "combien-arroser",
+    "mesurer-l-humidite-du-sol",
+    "drainage-et-eau-stagnante",
+    "anthracnose-des-fruits",
+    "taches-sur-les-feuilles",
+    "humidite-et-maladies",
+    "pucerons",
+    "virus-tmv-tswv",
+    "aleurodes-mouches-blanches",
+    "pourquoi-pailler",
+    "cultiver-en-pleine-terre",
+    "cultiver-en-pot-exterieur",
+    "manger-un-piment-frais",
+    "cultiver-en-climat-subtropical-chaud-a-hiver-doux-canton-hong-kong-delhi-monterrey-houston",
+    "cultiver-en-climat-aride-et-desertique-le-caire-riyad-phoenix-marrakech"
+  ],
+  "tags": [
+    "climat tropical",
+    "plaine",
+    "chaleur",
+    "pluie",
+    "nuit"
+  ],
+  "screens": [
+    {
+      "id": "jamais-de-froid",
+      "icon": "sun",
+      "title": {
+        "fr": "Jamais de saison froide"
+      },
+      "text": {
+        "fr": "Ici, chaque mois a des nuits d’au moins 18 °C. Il n’y a pas de saison froide."
+      },
+      "details": {
+        "text": {
+          "fr": "Zone du guide : aucun mois sous 18 °C la nuit (moyenne mensuelle), donc ni gel ni hiver. Jeu de villes de référence, nuit moyenne du mois le plus froid : Rio de Janeiro 18,7 °C, La Havane 19,3, Manaus 23,6, Bangkok 23,2, Lagos 23,8, Manille 23,9, Singapour 24,3, Jakarta 25,2. Les douze mois ont une nuit moyenne d’au moins 18 °C dans ces huit villes. C’est un cas de climat, pas une région : les villes ne sont que des exemples. La saison est celle des pluies (écran « La pluie fait la saison »)."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chaleur",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Nuits et jours très chauds"
+      },
+      "text": {
+        "fr": "Au mois le plus chaud, la nuit moyenne va de 24,4 à 27,2 °C. Des fleurs peuvent tomber au-dessus de 24 °C la nuit."
+      },
+      "details": {
+        "text": {
+          "fr": "Jeu de villes de référence, nuit moyenne du mois le plus chaud : Rio de Janeiro 24,4 °C, La Havane 24,5, Manaus 24,6, Singapour 25,7, Jakarta 25,8, Lagos 26,1, Manille 27,0, Bangkok 27,2. Maximum moyen du jour au même mois : de 32,2 °C (Lagos et Rio de Janeiro) à 35,7 °C (Bangkok). Université du Maryland : fleurs et petits fruits tombent quand la nuit dépasse 75 °F (24 °C) ou le jour 95 °F (35 °C), et une ombre de fin d’après-midi peut aider. Aloni et collègues (poivron doux, chambre, résumé lu) : huit jours à 32/26 °C avant l’ouverture des fleurs ont réduit la germination du pollen et le nombre de graines par fruit. Ces règles viennent du poivron et de climats plus frais : une fiche portoricaine dit que l’ají dulce, un piment doux de l’espèce chinense, répond bien aux températures élevées et se produit toute l’année à Porto Rico. Chaque variété réagit à sa façon. Voir « Stress dû à la chaleur » et « Protéger de la chaleur »."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Poor blossom and fruit set in vegetables",
+            "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables",
+            "grade": "B"
+          },
+          {
+            "label": "Aloni et al. 2001, Physiologia Plantarum 112 (résumé lu via Europe PMC)",
+            "url": "https://doi.org/10.1034/j.1399-3054.2001.1120407.x",
+            "grade": "A"
+          },
+          {
+            "label": "Universidad de Puerto Rico (Mayagüez), Hoja informativa HORT-02-17 : ají dulce (2017)",
+            "url": "https://www.uprm.edu/hortalizasygranosbasicos/wp-content/uploads/sites/330/2021/03/Hoja-Informativa_Aji-Dulce-Rev.Nov_.2017.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-pluie-fait-la-saison",
+      "icon": "droplet",
+      "title": {
+        "fr": "La pluie fait la saison"
+      },
+      "text": {
+        "fr": "Il tombe de 1 069 à 2 362 mm de pluie par an. On sème et on plante selon les pluies, pas selon le froid."
+      },
+      "details": {
+        "text": {
+          "fr": "Jeu de villes de référence, pluie annuelle : Rio de Janeiro 1 069 mm, La Havane 1 242, Bangkok 1 702, Lagos 1 703, Jakarta 1 933, Singapour 2 113, Manille 2 243, Manaus 2 362. Mois secs (moins de 30 mm) : de 0 à 4 par an selon la ville. Un manuel du Nicaragua sur le poivron doux (grade C, thèse d’étudiants, tropiques à saison sèche) décrit trois temps de semis réglés par les pluies : au début des pluies, à la fin des pluies, et en saison sèche sous irrigation. Cet exemple vaut pour ce pays et cette culture, pas pour toutes les villes de la zone."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          },
+          {
+            "label": "Universidad Nacional Agraria (Nicaragua), Manual técnico para el manejo agronómico del cultivo de chiltoma",
+            "url": "https://cenida.una.edu.ni/relectronicos/renf01j61.pdf",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arroser-meme-sous-la-pluie",
+      "icon": "drop",
+      "title": {
+        "fr": "Arrose même sous la pluie"
+      },
+      "text": {
+        "fr": "Quand le sol sèche, la récolte baisse. Arrose avant que la terre soit trop sèche."
+      },
+      "details": {
+        "text": {
+          "fr": "Essai d’irrigation de l’UNESP (résumé lu) sur deux piments locaux, un frutescens et un chinense, dans le sud-ouest de l’Amazonie brésilienne : cinq niveaux de tension de l’eau du sol de 15 à 75 kPa, la récolte baisse quand la tension monte, et l’irrigation doit commencer à 15 kPa. Le manuel jamaïcain du Scotch Bonnet décrit les signes de manque d’eau (feuilles qui pendent, fleurs qui tombent, fruits mous) et conseille le goutte-à-goutte, un jour sur deux après le premier mois selon la pluie. Ce sont des cultures de plein champ : en pot, voir « Quand arroser », « Combien arroser » et « Mesurer l’humidité du sol »."
+        },
+        "sources": [
+          {
+            "label": "Almeida et al., Irriga (UNESP) : irrigação de pimentas-de-cheiro em ambiente amazônico (résumé lu)",
+            "url": "https://revistas.fca.unesp.br/index.php/irriga/article/view/4769",
+            "grade": "A"
+          },
+          {
+            "label": "Ministry of Agriculture de la Jamaïque et FAO, Growing Scotch Bonnet pepper in Jamaica",
+            "url": "https://www.moa.gov.jm/sites/default/files/pdfs/Scotch-Bonnet-Production.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chaud-et-humide",
+      "icon": "flask",
+      "title": {
+        "fr": "Chaud, humide : gare aux maladies"
+      },
+      "text": {
+        "fr": "Le piment craint l’eau qui stagne, et la chaleur humide aide les maladies. Si le sol est lourd, plante sur une butte."
+      },
+      "details": {
+        "text": {
+          "fr": "Manuel jamaïcain du Scotch Bonnet : le piment est sensible à l’engorgement, et sur sol lourd ou mal drainé, il faut des buttes d’au moins 100 cm de large et 30 à 40 cm de haut. Le même manuel dit que l’anthracnose est répandue partout où l’on cultive le piment, que la tache bactérienne peut se répandre vite quand il fait chaud et que l’eau abonde, et que la brûlure sclérotique est plus probable après une chaleur suivie de grosse pluie. C’est un guide de plein champ, pas de pot. Voir « Drainage et eau stagnante », « Anthracnose des fruits » et « Taches sur les feuilles »."
+        },
+        "sources": [
+          {
+            "label": "Ministry of Agriculture de la Jamaïque et FAO, Growing Scotch Bonnet pepper in Jamaica",
+            "url": "https://www.moa.gov.jm/sites/default/files/pdfs/Scotch-Bonnet-Production.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "virus-et-picudo",
+      "icon": "pot",
+      "title": {
+        "fr": "Virus et picudo"
+      },
+      "text": {
+        "fr": "En Jamaïque, les virus portés par les pucerons limitent le plus le Scotch Bonnet. Le picudo, un charançon, est le ravageur le plus important d’un piment doux de Porto Rico."
+      },
+      "details": {
+        "text": {
+          "fr": "Manuel jamaïcain : les maladies à virus, portées par les pucerons, sont le facteur le plus limitant, et une culture-barrière de maïs semé dense autour du champ piège les pucerons. Fiche de Porto Rico : le picudo (Anthonomus eugenii) est le ravageur le plus important de l’ají dulce, il fait tomber fleurs et fruits, et une infestation mal gérée peut causer plus de 50 % de pertes économiques. Elle conseille de surveiller chaque semaine, de retirer les fruits tombés, de désherber et d’utiliser un filet. Ces deux guides parlent de deux îles : le guide suppose, par prudence, qu’ailleurs dans la zone les pucerons, les mouches blanches et ce charançon peuvent aussi gêner sans pause hivernale, sans source qui le mesure. Voir « Pucerons », « Virus » et « Aleurodes »."
+        },
+        "sources": [
+          {
+            "label": "Ministry of Agriculture de la Jamaïque et FAO, Growing Scotch Bonnet pepper in Jamaica",
+            "url": "https://www.moa.gov.jm/sites/default/files/pdfs/Scotch-Bonnet-Production.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Universidad de Puerto Rico (Mayagüez), Hoja informativa HORT-02-17 : ají dulce (2017)",
+            "url": "https://www.uprm.edu/hortalizasygranosbasicos/wp-content/uploads/sites/330/2021/03/Hoja-Informativa_Aji-Dulce-Rev.Nov_.2017.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-plant-qui-dure",
+      "icon": "plant",
+      "title": {
+        "fr": "Un plant qui dure"
+      },
+      "text": {
+        "fr": "Sans hiver, un même plant peut donner plusieurs récoltes de suite. Dans un petit essai, la taille, l’engrais et l’arrosage ensemble ont gardé la récolte."
+      },
+      "details": {
+        "text": {
+          "fr": "Essai de l’Embrapa à Belém, sur une pimenta de cheiro (Capsicum chinense), quatre plants par traitement, trois cycles de récolte : la taille des branches déjà productives, avec un engrais organique et de l’arrosage, a gardé environ 2 200 à 2 400 g de fruits par plant à chaque cycle. Avec l’irrigation seule, la récolte est tombée à 716 g dès le premier cycle, et la taille seule donne moins encore. Le petit nombre de plants et un seul lieu limitent la portée. Voir « Cultiver en pleine terre »."
+        },
+        "sources": [
+          {
+            "label": "Embrapa Amazônia Oriental, Comunicado Técnico 167 : tratos culturais em pimenta de cheiro",
+            "url": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/388759/1/ComTec167.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "search",
+      "title": {
+        "fr": "Ce qu’on ne sait pas"
+      },
+      "text": {
+        "fr": "On n’a pas de mesure sur un piment en pot dans ce climat. Les guides lus viennent de champs et de quelques pays."
+      },
+      "details": {
+        "text": {
+          "fr": "Les chiffres de climat viennent de villes. Les guides lus viennent de Jamaïque, de Porto Rico, du Brésil et du Nicaragua, sur du plein champ et du poivron doux. Aucun ne mesure un piment en pot, l’ombrage utile, ni le gain d’un filet. La présence de chaque ravageur dans les villes de la zone n’est pas mesurée non plus."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          },
+          {
+            "label": "Ministry of Agriculture de la Jamaïque et FAO, Growing Scotch Bonnet pepper in Jamaica",
+            "url": "https://www.moa.gov.jm/sites/default/files/pdfs/Scotch-Bonnet-Production.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Universidad de Puerto Rico (Mayagüez), Hoja informativa HORT-02-17 : ají dulce (2017)",
+            "url": "https://www.uprm.edu/hortalizasygranosbasicos/wp-content/uploads/sites/330/2021/03/Hoja-Informativa_Aji-Dulce-Rev.Nov_.2017.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

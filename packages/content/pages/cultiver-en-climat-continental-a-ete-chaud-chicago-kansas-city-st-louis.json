@@ -1,0 +1,251 @@
+{
+  "id": "cultiver-en-climat-continental-a-ete-chaud-chicago-kansas-city-st-louis",
+  "domain": "07-temperature-humidite-et-climat",
+  "title": {
+    "fr": "Cultiver en climat continental à été chaud (Chicago, Kansas City, St. Louis)"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qu’un été chaud et un hiver qui gèle fort demandent à un piment, et quoi faire."
+  },
+  "brief": {
+    "fr": "Zone continentale à été chaud (plan 2.7). Lu le 2026-12-09 : University of Illinois Extension (piment), UMass (guide de Nouvelle-Angleterre), University of Maryland (chute des fleurs), K-State (canicule au potager, légumes en général). Chiffres du climat : seulement les moyennes mensuelles du jeu de villes de référence du guide (docs/content/climate-reference-cities.csv) ; les jours de gel et les degrés-jours quotidiens ne sont que dans les détails. La zone est un cas de climat (été chaud, hiver rigoureux), pas une région ; les villes sont des exemples. Aucun nom de mois, aucun nom de variété, aucun rendement. Chicago et Kansas City n’ont pas de jours de gel dans le jeu de villes : ils ne figurent pas dans ces fourchettes. Pas d’image : pictos. Le chapitre n’est pas modifié par ce lot."
+  },
+  "body": [],
+  "related": [
+    "temperature-ideale-du-piment",
+    "temperature-minimale",
+    "quand-sortir-les-plants",
+    "dernieres-gelees",
+    "premieres-gelees",
+    "stress-du-a-la-chaleur",
+    "proteger-de-la-chaleur",
+    "fleurs-qui-tombent",
+    "quand-arroser",
+    "pourquoi-pailler",
+    "le-pot-qui-chauffe-au-soleil",
+    "hiverner-un-piment",
+    "que-faire-des-fruits-verts-en-fin-de-saison",
+    "resister-a-un-gel-leger-ce-que-rustique-veut-dire-pour-un-piment",
+    "capsicum-flexuosum-le-piment-qui-supporte-le-gel",
+    "cultiver-en-climat-tempere-de-plaine-paris-lyon-alsace-allemagne-suisse-autriche",
+    "cultiver-en-climat-continental-a-ete-chaud-et-court-montreal-ontario-grands-lacs-minnesota",
+    "cultiver-en-climat-subtropical-humide-et-mediterraneen-interieur-marseille-rome-madrid-plaine-du-po-new-york"
+  ],
+  "tags": [
+    "climat continental",
+    "été chaud",
+    "hiver rigoureux",
+    "gel",
+    "nuit"
+  ],
+  "screens": [
+    {
+      "id": "deux-axes",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Été chaud, hiver qui gèle fort"
+      },
+      "text": {
+        "fr": "Ici l’été est assez chaud pour presque tout piment, mais l’hiver gèle fort. Les villes citées ne sont que des exemples."
+      },
+      "details": {
+        "text": {
+          "fr": "Zone du guide : été chaud (une somme de chaleur d’au moins 2 000 degrés-jours de base 10 °C, ou d’au moins 1 800 avec des nuits d’au moins 19 °C au mois le plus chaud) et hiver rigoureux (nuit moyenne du mois le plus froid sous −5 °C). C’est un cas de climat, pas une région. Villes de ce jeu de villes de référence, moyennes mensuelles : Chicago, Kansas City, St. Louis, Omaha, Des Moines, Indianapolis, Salt Lake City. St. Louis (−4,6 °C) est à la limite de l’hiver rigoureux. Le même cas existe ailleurs, par exemple à Pékin (nuit du mois chaud 22,6 °C, 2 396 degrés-jours) et à Séoul (22,9 °C, 2 193 degrés-jours), mais avec une mousson en plus à Séoul. La page sur le climat chaud et court renvoie vers le cas voisin, avec un été plus bref."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuits",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Nuits de 19 à 22 °C"
+      },
+      "text": {
+        "fr": "Au cœur de l’été, la nuit moyenne va de 19,1 °C à Indianapolis à 22,2 °C à Kansas City. Au-dessus de 21 °C la nuit, des fleurs peuvent mal nouer."
+      },
+      "details": {
+        "text": {
+          "fr": "Jeu de villes de référence, nuit moyenne du mois le plus chaud : Indianapolis 19,1 °C, Salt Lake City 19,2, Des Moines 19,4, Omaha 19,6, Chicago 20,1, St. Louis 20,1, Kansas City 22,2. Maximum moyen du jour au même mois : de 29,6 °C (Chicago et Indianapolis) à 34,3 °C (Salt Lake City). Ce sont des moyennes : certains jours et certaines nuits sont plus chauds. Le repère de 21 °C (70 °F) vient d’un guide de l’Illinois : des nuits chaudes, des vents chauds et secs ou un sol sec peuvent empêcher la nouaison ou faire tomber de petits fruits. Voir « Température idéale du piment » pour la fourchette de nuit de 16 à 21 °C et pour les désaccords entre guides."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          },
+          {
+            "label": "University of Illinois Extension, Peppers",
+            "url": "https://extension.illinois.edu/gardening-site/peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chaleur-saison",
+      "icon": "sun",
+      "title": {
+        "fr": "Assez de chaleur, souvent plus"
+      },
+      "text": {
+        "fr": "Le degré-jour est la chaleur au-dessus de 10 °C, additionnée jour après jour. Ici la saison en compte 1 825 à 2 363."
+      },
+      "details": {
+        "text": {
+          "fr": "Jeu de villes de référence, degrés-jours de base 10 °C sur les douze moyennes mensuelles : Des Moines 1 825, Chicago 1 862, Omaha 1 886, Salt Lake City 1 897, Indianapolis 1 930, St. Louis 2 238, Kansas City 2 363. Des Moines et Chicago sont près de la limite basse de la case chaude. Calcul quotidien (stations d’aéroport) : Des Moines 1 923, Salt Lake City 1 985, Omaha 1 996, St. Louis 2 255. Le guide de l’Illinois rappelle que dans le nord de l’État, la saison est courte et que beaucoup de poivrons doux n’atteignent jamais la pleine maturité : un été chaud ne veut donc pas dire une saison longue. Voir l’écran suivant et « Saison courte »."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          },
+          {
+            "label": "University of Illinois Extension, Peppers",
+            "url": "https://extension.illinois.edu/gardening-site/peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "jours-sans-gel",
+      "icon": "snowflake",
+      "title": {
+        "fr": "178 à 196 jours sans gel"
+      },
+      "text": {
+        "fr": "Dans les villes où c’est mesuré, il y a de 178 à 196 jours sans gel par an. Un gel tardif reste possible : lis « Dernières gelées »."
+      },
+      "details": {
+        "text": {
+          "fr": "Jeu de villes de référence, jours sans gel mesurés (calcul quotidien, moyenne 1991-2020, stations d’aéroport) : Omaha 178, Des Moines 183, Salt Lake City 194, St. Louis 196. Jours de gel par an : Omaha 134, Des Moines 128, Salt Lake City 112, St. Louis 96. Chicago, Kansas City et Indianapolis n’ont pas de jours de gel dans ce jeu de villes : ils ne figurent pas dans cette fourchette. Une moyenne n’est pas une date sûre : cherche les relevés d’une station proche de chez toi."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sortir",
+      "icon": "calendar",
+      "title": {
+        "fr": "Sors le plant au bon moment"
+      },
+      "text": {
+        "fr": "Attends la dernière gelée, puis des nuits à 10 °C au moins, 12 °C pour être tranquille. Un abri léger peut aider, sans chiffre connu."
+      },
+      "details": {
+        "text": {
+          "fr": "Guide de Nouvelle-Angleterre : mettre le plant en place quand le risque de gel est passé et que le sol est à au moins 60 °F (15,5 °C). Guide de l’Illinois : le piment ne tolère pas le gel, et sous 50 à 55 °F la nuit (10 à 13 °C), la croissance est lente. Il ajoute que des buttes, un paillis de plastique noir et des voiles flottants réchauffent le sol au printemps frais, sans dire de combien. Le guide garde pour sortir un plant au moins 10 °C la nuit, 12 °C pour être tranquille. Voir « Quand sortir les plants »."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, New England Vegetable Management Guide : pepper",
+            "url": "https://nevegetable.org/crops/pepper",
+            "grade": "B"
+          },
+          {
+            "label": "University of Illinois Extension, Peppers",
+            "url": "https://extension.illinois.edu/gardening-site/peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chaud-et-sec",
+      "icon": "droplet",
+      "title": {
+        "fr": "Un plein été chaud et sec"
+      },
+      "text": {
+        "fr": "Un vent chaud et sec ou une terre sèche peut empêcher les fruits de se former. Garde l’humidité du sol régulière, avec un paillis."
+      },
+      "details": {
+        "text": {
+          "fr": "Guide de l’Illinois : un vent chaud et sec et un sol sec peuvent empêcher la nouaison ou faire avorter de petits fruits, une humidité régulière est essentielle surtout à la récolte, et l’arrosage avec un paillis aide à prévenir la pourriture apicale. Université du Maryland : fleurs et petits fruits tombent quand le jour dépasse 95 °F (35 °C), et le piment cesse souvent de fleurir en pleine chaleur avant de reprendre quand il fait moins chaud. Le maximum moyen du jour (29,6 à 34,3 °C) cache des jours plus chauds. Un article de K-State sur la canicule au potager, qui parle des légumes en général et pas du piment, conseille d’arroser tôt le matin, près du sol, et de pailler avec plusieurs centimètres de paille. En pot : voir « Le pot qui chauffe au soleil » et « Quand arroser ». Aucune source lue ne mesure l’effet d’un paillis sur un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "University of Illinois Extension, Peppers",
+            "url": "https://extension.illinois.edu/gardening-site/peppers",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Poor blossom and fruit set in vegetables",
+            "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables",
+            "grade": "B"
+          },
+          {
+            "label": "K-State Research and Extension, Garden heat stress (2025, légumes en général)",
+            "url": "https://extension.k-state.edu/news-and-publications/news/stories/2025/07/horticulture-garden-heat-stress.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gel",
+      "icon": "shield",
+      "title": {
+        "fr": "Un hiver qui gèle fort"
+      },
+      "text": {
+        "fr": "Au mois le plus froid, la nuit moyenne va de −9,8 à −4,6 °C. Un piment ordinaire ne supporte pas le gel : rentre le pot ou cueille tout avant."
+      },
+      "details": {
+        "text": {
+          "fr": "Jeu de villes de référence, nuit moyenne du mois le plus froid : Des Moines −9,8 °C, Omaha −9,7, Chicago −6,9, Indianapolis −6,2, Kansas City −5,4, Salt Lake City −5,2, St. Louis −4,6. Seul Capsicum flexuosum est documenté pour survivre au gel (grade A, voir « Capsicum flexuosum : le piment qui supporte le gel »). Le rocoto et le chiltepin survivent une nuit au mieux, jamais deux ou trois (grade B, voir « Rustique, ça veut dire quoi ? »). Le guide ne donne aucun seuil de pépinière. Pour la suite : « Premières gelées », « Hiverner un piment » et « Que faire des fruits verts en fin de saison »."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "search",
+      "title": {
+        "fr": "Ce qu’on ne sait pas"
+      },
+      "text": {
+        "fr": "On n’a pas de mesure sur un piment en pot dans ce climat. Les chiffres viennent de villes et de guides de jardin."
+      },
+      "details": {
+        "text": {
+          "fr": "Les chiffres de nuits, de chaleur et de gel viennent de stations de villes, sur trente ans, pas de ton jardin, et mélangent des moyennes mensuelles et quelques comptes quotidiens (indiqués). Les guides lus portent sur des piments et des poivrons de jardins américains, sans distinguer les espèces. Aucune source lue ne mesure l’avance d’un abri sur un piment en pot ni l’effet d’un orage ou de la grêle. Le texte de K-State ne parle pas du piment."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          },
+          {
+            "label": "University of Illinois Extension, Peppers",
+            "url": "https://extension.illinois.edu/gardening-site/peppers",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, New England Vegetable Management Guide : pepper",
+            "url": "https://nevegetable.org/crops/pepper",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

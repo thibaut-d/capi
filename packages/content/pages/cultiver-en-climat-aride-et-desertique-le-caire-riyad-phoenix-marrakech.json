@@ -1,0 +1,256 @@
+{
+  "id": "cultiver-en-climat-aride-et-desertique-le-caire-riyad-phoenix-marrakech",
+  "domain": "07-temperature-humidite-et-climat",
+  "title": {
+    "fr": "Cultiver en climat aride et désertique (Le Caire, Riyad, Phoenix, Marrakech)"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qu’un climat presque sans pluie et très chaud demande à un piment, et quoi faire."
+  },
+  "brief": {
+    "fr": "Zone aride et désertique (plan 2.7). Lu le 2026-12-09 : University of Arizona (planification en deux saisons, désert), essai de rocoto sur désert côtier irrigué (Frontiers 2025, essai de champ), essai de serre refroidie près du Caire (Hassanien 2022), NMSU (salinité), Nguyen et Lantzke, University of Maryland. Chiffres du climat : seulement les moyennes mensuelles du jeu de villes de référence du guide (docs/content/climate-reference-cities.csv) ; Phoenix et Las Vegas n’ont pas de pluie dans ce jeu : exclus de la fourchette de pluie. La zone est un cas de climat, pas une région. Un essai en serre refroidie n’est jamais présenté comme un essai au champ. Aucun nom de mois, aucun produit, aucune dose. Les côtes arides fraîches (Lima) sont un cas à part, non traité ici. Pas d’image : pictos. Le chapitre n’est pas modifié par ce lot."
+  },
+  "body": [],
+  "related": [
+    "temperature-ideale-du-piment",
+    "stress-du-a-la-chaleur",
+    "proteger-de-la-chaleur",
+    "coup-de-soleil-sur-les-fruits",
+    "fleurs-qui-tombent",
+    "le-pot-qui-chauffe-au-soleil",
+    "quand-arroser",
+    "combien-arroser",
+    "mesurer-l-humidite-du-sol",
+    "pourquoi-pailler",
+    "choisir-son-paillage",
+    "cultiver-en-pleine-terre",
+    "cultiver-en-pot-exterieur",
+    "premieres-gelees",
+    "hiverner-un-piment",
+    "resister-a-un-gel-leger-ce-que-rustique-veut-dire-pour-un-piment",
+    "capsicum-flexuosum-le-piment-qui-supporte-le-gel",
+    "cultiver-en-climat-subtropical-chaud-a-hiver-doux-canton-hong-kong-delhi-monterrey-houston",
+    "cultiver-en-climat-mediterraneen-littoral-nice-palerme-athenes-split"
+  ],
+  "tags": [
+    "climat aride",
+    "désert",
+    "chaleur",
+    "eau",
+    "sel"
+  ],
+  "screens": [
+    {
+      "id": "presque-pas-de-pluie",
+      "icon": "desert",
+      "title": {
+        "fr": "Presque pas de pluie"
+      },
+      "text": {
+        "fr": "Ici il tombe de 25 à 221 mm de pluie par an, et 11 à 12 mois sont secs. Tout dépend de l’eau que tu donnes."
+      },
+      "figure": {
+        "value": "25-221",
+        "unit": "mm",
+        "label": {
+          "fr": "de pluie par an, selon la ville"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Jeu de villes de référence, pluie annuelle : Le Caire 25 mm, Dubaï 95, Riyad 100, Marrakech 221. Mois secs (moins de 30 mm) : 12 au Caire, à Dubaï et à Riyad, 11 à Marrakech. Phoenix et Las Vegas, aussi dans ce cas, n’ont pas de chiffre de pluie dans ce jeu de villes : ils ne figurent pas dans cette fourchette. Zone du guide : moins de 300 mm de pluie par an, ou au moins neuf mois secs. C’est un cas de climat, pas une région : les villes ne sont que des exemples."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chaleur",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Des jours à 35-44 °C"
+      },
+      "text": {
+        "fr": "Au mois le plus chaud, le maximum moyen du jour va de 35,0 à 43,6 °C. Les nuits y sont chaudes aussi."
+      },
+      "details": {
+        "text": {
+          "fr": "Jeu de villes de référence, maximum moyen du jour au mois le plus chaud : Le Caire 35,0 °C, Marrakech 37,7, Las Vegas 40,4, Phoenix 41,4, Dubaï 42,1, Riyad 43,6. Nuit moyenne au même mois : de 21,1 °C à Marrakech à 30,4 °C à Dubaï (Le Caire 24,3, Las Vegas 26,8, Phoenix 29,0, Riyad 29,5). Université du Maryland : fleurs et petits fruits tombent quand le jour dépasse 95 °F (35 °C) ou la nuit 75 °F (24 °C). Nguyen et Lantzke citent des jours au-dessus de 34 °C pendant de longues périodes comme cause de chute de fleurs et de fruits (étude de poivron en climat semi-aride, citation de la littérature). Ce sont des moyennes : certains jours dépassent. Voir « Stress dû à la chaleur »."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Poor blossom and fruit set in vegetables",
+            "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables",
+            "grade": "B"
+          },
+          {
+            "label": "Nguyen & Lantzke 2022, Plants 11(20) : 2794 (PMC, CC BY)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9608960/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deux-saisons",
+      "icon": "calendar",
+      "title": {
+        "fr": "Évite le pire de l’été"
+      },
+      "text": {
+        "fr": "Près de Phoenix, on distingue deux bonnes saisons de plantation, une au sortir de l’hiver et une à l’automne. Choisis les dates pour éviter les plus fortes chaleurs."
+      },
+      "details": {
+        "text": {
+          "fr": "University of Arizona (planning de plantation pour le comté de Maricopa, où se trouve Phoenix) : deux saisons idéales de plantation, peu de plantes supportant à la fois les jours courts et froids de l’hiver et les longs jours chauds de l’été, et des dates choisies pour éviter les extrêmes. Le piment y est planté en plants, avec 90 à 120 jours jusqu’à la récolte, d’après le tableau. Ce guide décrit un désert américain : aucune source lue ne donne de calendrier pour Le Caire, Riyad ou Marrakech. Par prudence, le guide ne donne donc pas de dates : cherche celles de ton coin."
+        },
+        "sources": [
+          {
+            "label": "University of Arizona Cooperative Extension, Vegetable planting calendar for Maricopa County",
+            "url": "https://extension.arizona.edu/pubs/vegetable-planting-calendar-maricopa-county",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-paillis-economise-l-eau",
+      "icon": "drop",
+      "title": {
+        "fr": "Un paillis économise de l’eau"
+      },
+      "text": {
+        "fr": "Dans un essai de rocoto en plein désert, un plastique posé sur la terre a économisé environ un quart de l’eau. Un champ n’est pas un pot."
+      },
+      "details": {
+        "text": {
+          "fr": "Essai de champ à Santa Rita de Siguas (Pérou, 1 274 m, désert côtier irrigué, pluie annuelle moyenne de 0,11 mm), sur le rocoto (Capsicum pubescens), du début à la fin d’une saison : le paillage plastique a donné 6 690 m³/ha d’eau contre 9 195 en désherbage manuel (environ 27 % de moins), et supprimé tout à fait les mauvaises herbes. Les auteurs écrivent aussi que le temps d’irrigation a baissé d’environ 50 %, ce qui n’est pas le volume d’eau : le guide garde le volume. Un article de K-State sur la canicule au potager (légumes en général) conseille plusieurs centimètres de paille pour ralentir l’évaporation et garder les racines fraîches. Aucune source lue ne mesure un paillis sur un piment en pot : voir « Pourquoi pailler ? »."
+        },
+        "sources": [
+          {
+            "label": "Poma-Chamana et al. 2025, soil cover in rocoto under arid conditions, Frontiers in Agronomy 7",
+            "url": "https://www.frontiersin.org/journals/agronomy/articles/10.3389/fagro.2025.1663633/full",
+            "grade": "A"
+          },
+          {
+            "label": "K-State Research and Extension, Garden heat stress (2025, légumes en général)",
+            "url": "https://extension.k-state.edu/news-and-publications/news/stories/2025/07/horticulture-garden-heat-stress.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-sel",
+      "icon": "flask",
+      "title": {
+        "fr": "Attention au sel de l’eau"
+      },
+      "text": {
+        "fr": "Le piment est assez sensible au sel. Demande à un service agricole de mesurer la salinité de ton sol et de ton eau."
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU, circulaire sur la salinité : le piment (Capsicum annuum) est classé moyennement sensible, avec un seuil de 1,5 dS/m pour le sol (extrait de pâte saturée) et une baisse de récolte de 14 % par dS/m au-dessus. Ce seuil porte sur le sol, pas sur l’eau d’irrigation : la circulaire dit que le sol ne peut pas être plus doux qu’environ 1,5 fois la salinité de l’eau qui l’arrose. Le conseil de faire mesurer le sol et l’eau est de bon sens et dit « par prudence » : aucune source lue ne donne de méthode pour un pot. La salinité du Caire, de Riyad, de Phoenix ou de Marrakech n’est pas dans les sources lues."
+        },
+        "sources": [
+          {
+            "label": "NMSU, Circular 656 : salinité et plantes (tableau de sensibilité, piment)",
+            "url": "https://pubs.nmsu.edu/_circulars/CR656",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-ombre",
+      "icon": "sun",
+      "title": {
+        "fr": "Une ombre n’a pas tout changé"
+      },
+      "text": {
+        "fr": "Dans une serre d’essai près du Caire, une ombre a baissé la lumière sans changer la croissance. Elle n’a pas rafraîchi l’air de façon nette."
+      },
+      "details": {
+        "text": {
+          "fr": "Hassanien et collègues (serre de la faculté d’agriculture de Giza, avec un refroidissement par ventilateurs et panneaux humides, piment) : des panneaux solaires en ombre ont réduit la lumière de 25 à 40 % et l’air de 1 à 2 °C, mais la différence de température n’était pas significative, la croissance non plus, et la vitamine C des fruits a baissé. Ce n’est pas un essai au champ : les deux serres avaient un refroidissement actif. Nguyen et Lantzke (poivron, climat semi-aride) ont obtenu 97 t/ha sous un toit rétractable avec brumisation contre 39 t/ha en plein champ, mais l’ombre n’était qu’une partie d’un dispositif complet. Voir « Protéger de la chaleur » et « Un fruit brûlé par le soleil »."
+        },
+        "sources": [
+          {
+            "label": "Hassanien et al. 2022, Photovoltaics shading on chili pepper in greenhouses, Heliyon 8",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8844681/",
+            "grade": "A"
+          },
+          {
+            "label": "Nguyen & Lantzke 2022, Plants 11(20) : 2794 (PMC, CC BY)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9608960/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hiver",
+      "icon": "shield",
+      "title": {
+        "fr": "Un hiver doux, parfois froid"
+      },
+      "text": {
+        "fr": "Au mois le plus froid, la nuit moyenne va de 3,4 °C à Las Vegas à 14,3 °C à Dubaï. Un piment ordinaire ne supporte pas le gel."
+      },
+      "details": {
+        "text": {
+          "fr": "Jeu de villes de référence, nuit moyenne du mois le plus froid : Las Vegas 3,4 °C, Marrakech 5,9, Riyad 7,2, Phoenix 7,3, Le Caire 10,1, Dubaï 14,3. Une moyenne n’exclut pas un gel de nuit : Seul Capsicum flexuosum est documenté pour survivre au gel (grade A, voir « Capsicum flexuosum : le piment qui supporte le gel »). Le rocoto et le chiltepin survivent une nuit au mieux, jamais deux ou trois (grade B, voir « Rustique, ça veut dire quoi ? »). Le guide ne donne aucun seuil de pépinière. Pour la suite : « Premières gelées » et « Hiverner un piment »."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "search",
+      "title": {
+        "fr": "Ce qu’on ne sait pas"
+      },
+      "text": {
+        "fr": "On n’a pas de mesure sur un piment en pot dans ce climat. Les chiffres viennent de villes, d’une serre et d’un champ de rocoto."
+      },
+      "details": {
+        "text": {
+          "fr": "Les chiffres de climat viennent de villes. Les deux essais lus sont un champ de rocoto au Pérou et une serre refroidie en Égypte : aucun ne mesure un pot au soleil d’un balcon d’été. Aucune source lue ne mesure un goutte-à-goutte ni un ombrage en pot, et le seuil de sel vient du piment en général. Le cas des côtes arides fraîches, comme Lima, est à part et n’est pas traité ici."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          },
+          {
+            "label": "Poma-Chamana et al. 2025, soil cover in rocoto under arid conditions, Frontiers in Agronomy 7",
+            "url": "https://www.frontiersin.org/journals/agronomy/articles/10.3389/fagro.2025.1663633/full",
+            "grade": "A"
+          },
+          {
+            "label": "Hassanien et al. 2022, Photovoltaics shading on chili pepper in greenhouses, Heliyon 8",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8844681/",
+            "grade": "A"
+          }
+        ]
+      }
+    }
+  ]
+}

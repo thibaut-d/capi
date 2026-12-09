@@ -1,0 +1,263 @@
+{
+  "id": "cultiver-en-climat-subtropical-chaud-a-hiver-doux-canton-hong-kong-delhi-monterrey-houston",
+  "domain": "07-temperature-humidite-et-climat",
+  "title": {
+    "fr": "Cultiver en climat subtropical chaud à hiver doux (Canton, Hong Kong, Delhi, Monterrey, Houston)"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qu’un été brûlant et un hiver doux demandent à un piment, et quoi faire."
+  },
+  "brief": {
+    "fr": "Zone subtropicale chaude à hiver doux (plan 2.7). Lu le 2026-12-09 : University of Maryland (chute des fleurs), Nguyen et Lantzke (poivron en climat semi-aride), Aloni (pollen), University of Arizona (deux saisons de plantation, désert), Texas A&M (jardin d’automne, gel), manuel jamaïcain du Scotch Bonnet (butte, tache bactérienne). Chiffres du climat : seulement les moyennes mensuelles du jeu de villes de référence du guide (docs/content/climate-reference-cities.csv). La zone est un cas de climat, pas une région. Aucun nom de mois : « saison fraîche » et « avant et après la grande chaleur ». Aucune source lue ne décrit un calendrier pour Canton, Delhi ou Monterrey : les guides lus portent sur le désert de l’Arizona et sur le Texas, et le dire. Les bassins commerciaux (Sinaloa, Floride, Queensland) du plan n’ont pas été relus et ne sont pas cités. Pas d’image : pictos. Le chapitre n’est pas modifié par ce lot."
+  },
+  "body": [],
+  "related": [
+    "temperature-ideale-du-piment",
+    "temperature-minimale",
+    "stress-du-a-la-chaleur",
+    "proteger-de-la-chaleur",
+    "fleurs-qui-tombent",
+    "des-fleurs-mais-pas-de-fruits",
+    "quand-arroser",
+    "combien-arroser",
+    "pourquoi-pailler",
+    "le-pot-qui-chauffe-au-soleil",
+    "drainage-et-eau-stagnante",
+    "anthracnose-des-fruits",
+    "taches-sur-les-feuilles",
+    "humidite-et-maladies",
+    "premieres-gelees",
+    "hiverner-un-piment",
+    "resister-a-un-gel-leger-ce-que-rustique-veut-dire-pour-un-piment",
+    "capsicum-flexuosum-le-piment-qui-supporte-le-gel",
+    "cultiver-en-climat-tropical-de-plaine-bangkok-lagos-manaus-la-havane",
+    "cultiver-en-climat-aride-et-desertique-le-caire-riyad-phoenix-marrakech"
+  ],
+  "tags": [
+    "climat subtropical",
+    "été chaud",
+    "hiver doux",
+    "mousson",
+    "nuit"
+  ],
+  "screens": [
+    {
+      "id": "deux-axes",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Été brûlant, hiver doux"
+      },
+      "text": {
+        "fr": "Ici l’été est très chaud et l’hiver est doux. Il faut donc penser à la saison où il fait moins chaud."
+      },
+      "details": {
+        "text": {
+          "fr": "Zone du guide : été chaud avec des nuits souvent au-dessus de 24 °C et hiver doux (nuit moyenne du mois le plus froid au-dessus de 5 °C d’après la grille). Villes de ce jeu de villes de référence, moyennes mensuelles : Canton, Hong Kong, Delhi, Monterrey, Houston. Dans ces cinq villes, 5 à 8 mois ont une nuit moyenne d’au moins 18 °C : la chaleur dure, mais elle n’est pas continue toute l’année comme dans le climat tropical de plaine. C’est un cas de climat, pas une région. Une moyenne douce ne dit pas qu’il ne gèle jamais."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuits",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Nuits à 23,5-27,7 °C"
+      },
+      "text": {
+        "fr": "Au mois le plus chaud, la nuit moyenne va de 23,5 à 27,7 °C. À plus de 24 °C la nuit, des fleurs peuvent tomber."
+      },
+      "details": {
+        "text": {
+          "fr": "Jeu de villes de référence, nuit moyenne du mois le plus chaud : Monterrey 23,5 °C, Houston 24,7, Canton 25,8, Hong Kong 26,9, Delhi 27,7. Université du Maryland : fleurs et petits fruits tombent quand la nuit dépasse 75 °F (24 °C). Aloni et collègues (poivron doux, chambre, résumé lu) : huit jours à 32/26 °C avant l’ouverture des fleurs ont réduit la germination du pollen et le nombre de graines par fruit. Ces études portent sur le poivron. Chaque variété réagit à sa façon (voir « Température idéale du piment »)."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Poor blossom and fruit set in vegetables",
+            "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables",
+            "grade": "B"
+          },
+          {
+            "label": "Aloni et al. 2001, Physiologia Plantarum 112 (résumé lu via Europe PMC)",
+            "url": "https://doi.org/10.1034/j.1399-3054.2001.1120407.x",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "jours",
+      "icon": "sun",
+      "title": {
+        "fr": "Le jour peut frôler 40 °C"
+      },
+      "text": {
+        "fr": "Le maximum moyen du jour va de 31,6 °C à Hong Kong à 39,9 °C à Delhi. Au-dessus de 35 °C le jour, des fleurs peuvent tomber."
+      },
+      "details": {
+        "text": {
+          "fr": "Jeu de villes de référence, maximum moyen du jour au mois le plus chaud : Hong Kong 31,6 °C, Canton 33,3, Houston 34,2, Monterrey 36,1, Delhi 39,9. Université du Maryland : fleurs et petits fruits tombent quand le jour dépasse 95 °F (35 °C), et le piment cesse souvent de fleurir en pleine chaleur avant de reprendre. Nguyen et Lantzke (poivron, semi-aride d’Australie-Occidentale) citent des jours au-dessus de 34 °C pendant de longues périodes comme cause de chute de fleurs et de fruits, sans l’avoir mesuré eux-mêmes. Voir « Stress dû à la chaleur » et « Protéger de la chaleur »."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Poor blossom and fruit set in vegetables",
+            "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables",
+            "grade": "B"
+          },
+          {
+            "label": "Nguyen & Lantzke 2022, Plants 11(20) : 2794 (PMC, CC BY)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9608960/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "saison-fraiche",
+      "icon": "calendar",
+      "title": {
+        "fr": "Avant ou après la grande chaleur"
+      },
+      "text": {
+        "fr": "On peut viser deux saisons, celle d’avant la grande chaleur et celle d’après. Choisis les dates selon les températures, pas selon le calendrier."
+      },
+      "details": {
+        "text": {
+          "fr": "Cette idée vient de guides de climats chauds proches, pas de villes de cette zone. University of Arizona (désert) : deux bonnes saisons de plantation, une au sortir de l’hiver et une à l’automne, et des plantations calées pour éviter les extrêmes de chaleur de jour et de nuit. Texas A&M : la plupart des régions du Texas permettent un jardin d’automne, avec des plants repiqués pour le piment, et planter au bon moment est le facteur le plus important. Aucune source lue ne donne un calendrier pour Canton, Delhi ou Monterrey. Par prudence, le guide ne donne donc pas de dates : cherche les dates de ton coin."
+        },
+        "sources": [
+          {
+            "label": "University of Arizona Cooperative Extension, Vegetable planting calendar for Maricopa County",
+            "url": "https://extension.arizona.edu/pubs/vegetable-planting-calendar-maricopa-county",
+            "grade": "B"
+          },
+          {
+            "label": "Texas A&M AgriLife Extension, Fall vegetable gardening guide (EHT-056)",
+            "url": "https://aggie-horticulture.tamu.edu/vegetable/files/2013/09/EHT-056.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hiver",
+      "icon": "shield",
+      "title": {
+        "fr": "Un hiver doux, pas sans froid"
+      },
+      "text": {
+        "fr": "Au mois le plus froid, la nuit moyenne va de 7,5 °C à Delhi à 14,6 °C à Hong Kong. Un piment ordinaire ne supporte pas le gel."
+      },
+      "details": {
+        "text": {
+          "fr": "Jeu de villes de référence, nuit moyenne du mois le plus froid : Delhi 7,5 °C, Houston 7,7, Monterrey 10,0, Canton 10,6, Hong Kong 14,6. Texas A&M range le piment parmi les légumes tués ou blessés sous 32 °F (0 °C). Seul Capsicum flexuosum est documenté pour survivre au gel (grade A, voir « Capsicum flexuosum : le piment qui supporte le gel »). Le rocoto et le chiltepin survivent une nuit au mieux, jamais deux ou trois (grade B, voir « Rustique, ça veut dire quoi ? »). Le guide ne donne aucun seuil de pépinière. Pour la suite : « Premières gelées » et « Hiverner un piment »."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          },
+          {
+            "label": "Texas A&M AgriLife Extension, Fall vegetable gardening guide (EHT-056)",
+            "url": "https://aggie-horticulture.tamu.edu/vegetable/files/2013/09/EHT-056.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pluie",
+      "icon": "droplet",
+      "title": {
+        "fr": "Mousson ou sec, l’eau change"
+      },
+      "text": {
+        "fr": "La pluie va de 677 mm à Monterrey à 2 431 mm à Hong Kong. Quand le sol est lourd et la pluie forte, plante sur une butte."
+      },
+      "details": {
+        "text": {
+          "fr": "Jeu de villes de référence, pluie annuelle : Monterrey 677 mm, Delhi 774, Canton 1 950, Hong Kong 2 431. Houston n’a pas de chiffre de pluie dans ce jeu de villes. Manuel jamaïcain du Scotch Bonnet (plein champ) : le piment est sensible à l’engorgement, et sur sol lourd ou mal drainé, des buttes d’au moins 100 cm de large et 30 à 40 cm de haut. Pour le côté sec, voir « Quand arroser » et « Combien arroser », et pour un pot, « Drainage et eau stagnante »."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          },
+          {
+            "label": "Ministry of Agriculture de la Jamaïque et FAO, Growing Scotch Bonnet pepper in Jamaica",
+            "url": "https://www.moa.gov.jm/sites/default/files/pdfs/Scotch-Bonnet-Production.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "maladies",
+      "icon": "flask",
+      "title": {
+        "fr": "Chaud, humide : les taches gagnent"
+      },
+      "text": {
+        "fr": "Quand il fait chaud et humide, une maladie à taches peut se répandre vite sur feuilles et fruits. Mets les parties atteintes dans un sac fermé, pas au compost."
+      },
+      "details": {
+        "text": {
+          "fr": "Manuel jamaïcain du Scotch Bonnet : la tache bactérienne, des taches brunes en relief sous les feuilles et sur les fruits, peut se répandre vite quand il fait chaud et que l’humidité est abondante, et l’anthracnose est répandue partout où l’on cultive le piment. Le manuel conseille de brûler les plants atteints : le guide garde, par prudence, la règle du sac fermé puis de la poubelle, jamais au compost, et, en cas de doute, un laboratoire ou un service de conseil agricole. Voir « Taches sur les feuilles » et « Anthracnose des fruits »."
+        },
+        "sources": [
+          {
+            "label": "Ministry of Agriculture de la Jamaïque et FAO, Growing Scotch Bonnet pepper in Jamaica",
+            "url": "https://www.moa.gov.jm/sites/default/files/pdfs/Scotch-Bonnet-Production.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "search",
+      "title": {
+        "fr": "Ce qu’on ne sait pas"
+      },
+      "text": {
+        "fr": "On n’a pas de mesure sur un piment en pot dans ce climat. Les repères de saison viennent de guides d’autres pays chauds."
+      },
+      "details": {
+        "text": {
+          "fr": "Les chiffres de climat viennent de villes. Les repères de saison viennent d’un guide de désert américain et d’un guide du Texas, pas de Canton, de Delhi ni de Monterrey. Les études sur les fleurs portent sur le poivron. Aucune source lue ne mesure un piment en pot dans cette chaleur, ni le gain d’une ombre."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          },
+          {
+            "label": "University of Arizona Cooperative Extension, Vegetable planting calendar for Maricopa County",
+            "url": "https://extension.arizona.edu/pubs/vegetable-planting-calendar-maricopa-county",
+            "grade": "B"
+          },
+          {
+            "label": "Texas A&M AgriLife Extension, Fall vegetable gardening guide (EHT-056)",
+            "url": "https://aggie-horticulture.tamu.edu/vegetable/files/2013/09/EHT-056.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
