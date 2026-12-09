@@ -61,7 +61,7 @@
       },
       "details": {
         "text": {
-          "fr": "FAO (2014, chapitre 2) : l'aquaponie associe l'élevage de poissons et la culture de légumes sans terre dans un seul système recirculant. Les déchets des poissons sont surtout de l'ammoniac. Les bactéries nitrifiantes le transforment d'abord en nitrites, puis en nitrates. Les plantes utilisent l'ammoniac et les nitrates, mais les racines assimilent plus facilement les nitrates. L'ammoniac et les nitrites sont toxiques pour les poissons, et la nitrification les élimine."
+          "fr": "FAO (2014, chapitre 2) : l'aquaponie associe l'élevage de poissons et la culture de légumes sans terre dans un seul système recirculant. Les déchets des poissons sont surtout de l'ammoniac. Les bactéries nitrifiantes le transforment d'abord en nitrites, puis en nitrates. Les plantes utilisent l'ammoniac et les nitrates, mais les racines assimilent plus facilement les nitrates. L'ammoniac et les nitrites sont toxiques pour les poissons, et la nitrification les élimine. Trois montages existent : lit de gravier ou de billes, film d'eau et radeaux. Les lits de substrat sont la conception la plus populaire à petite échelle (FAO 4.2 à 4.5). Voir les pages NFT et DWC."
         },
         "sources": [
           {
@@ -92,12 +92,15 @@
           },
           {
             "fr": "Surface : plus elles ont de surface, plus elles travaillent"
+          },
+          {
+            "fr": "Chaleur : de 17 à 34 °C, la plage où elles travaillent"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "FAO (2014, 2.2 et 2.3) : le biofiltre est un support à grande surface où vivent les bactéries ; l'oxygène dissous optimal est de 4 à 8 mg par litre et la nitrification ralentit sous 2 mg par litre ; sans oxygène suffisant, d'autres bactéries transforment les nitrates en azote inutilisable. Les rayons UV du soleil sont une menace surtout pendant la formation des colonies, qui prend 3 à 5 jours sur une surface. Les pH optimaux des deux genres de bactéries, de 7,2 à 7,8 et de 7,2 à 8,2, sont plus hauts que les 6 à 7 retenus pour l'aquaponie : la page Aquaponie et piment explique ce compromis."
+          "fr": "FAO (2014, 2.2 et 2.3) : le biofiltre est un support à grande surface où vivent les bactéries ; l'oxygène dissous optimal est de 4 à 8 mg par litre et la nitrification ralentit sous 2 mg par litre ; sans oxygène suffisant, d'autres bactéries transforment les nitrates en azote inutilisable. Les rayons UV du soleil sont une menace surtout pendant la formation des colonies, qui prend 3 à 5 jours sur une surface. Les pH optimaux des deux genres de bactéries, de 7,2 à 7,8 et de 7,2 à 8,2, sont plus hauts que les 6 à 7 retenus pour l'aquaponie : la page Aquaponie et piment explique ce compromis. Le tableau des plages de tolérance de la FAO donne 17 à 34 °C, pH 6 à 8,5 et oxygène de 4 à 8 mg/L pour le système."
         },
         "sources": [
           {
@@ -109,31 +112,39 @@
       }
     },
     {
-      "id": "trois-montages",
-      "icon": "cube",
+      "id": "mains-propres",
+      "icon": "glove",
       "title": {
-        "fr": "Trois façons de cultiver"
+        "fr": "Mains propres, poissons ménagés"
       },
       "text": {
-        "fr": "Les plantes poussent dans un lit de gravier ou de billes, dans un canal à film d'eau, ou sur des radeaux flottants."
+        "fr": "Lave-toi les mains après chaque contact avec l'eau ou les poissons. Rince la récolte avant de la manger."
       },
       "block": {
-        "kind": "infoRow",
-        "items": [
+        "kind": "doDont",
+        "do": [
           {
-            "fr": "Lit de substrat : le plus courant pour de petits montages"
+            "fr": "Mets des gants, avec un adulte, pour prendre un poisson : certaines épines blessent."
           },
           {
-            "fr": "Film d'eau : voir « NFT »"
+            "fr": "Un adulte retire un poisson mort ou malade."
           },
           {
-            "fr": "Radeaux flottants : voir « DWC » et « DFT et radeau flottant »"
+            "fr": "Un adulte porte gants et lunettes pour tout acide ou toute base, et les range loin des enfants."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne mets pas les mains nues dans l'eau si tu as une plaie."
+          },
+          {
+            "fr": "Ne laisse pas chiens, chats ou oiseaux s'approcher du bassin."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "FAO (2014, 4.2 à 4.5) : trois méthodes principales, le lit de substrat, le film nutritif (NFT) et la culture en eau profonde (DWC). Les lits remplis de substrat sont « la conception la plus populaire pour l'aquaponie à petite échelle », et la fiche montre un lit planté de piments (Capsicum spp.) dans ses figures, sans donner de résultat. Un lit mal dimensionné se bouche de déchets solides, avec des zones sans oxygène : la fiche demande alors de laver le substrat. Chaque méthode a sa page dans ce chapitre."
+          "fr": "FAO (2014, 8.6.2 et 8.6.3) : se laver les mains, ne pas laisser l'eau ni des mains ou des gants mouillés toucher la récolte, la laver après la cueillette et avant de la manger, ne pas toucher poissons, plantes ou substrat à mains nues, mais avec des gants jetables, porter des gants pour les poissons à cause des épines, ne pas travailler avec une plaie ouverte, tenir chiens, chats, oiseaux et rats à l'écart, garder acides et bases rangés, avec l'équipement de protection, loin des enfants. Qu'un adulte retire un poisson mort ou malade est une prudence de la page. Les pages Choisir ses poissons pour une aquaponie et Aquaponie et piment détaillent les mêmes gestes."
         },
         "sources": [
           {
@@ -170,7 +181,7 @@
             "fr": "Un adulte suit la méthode d'un guide pour démarrer"
           },
           {
-            "fr": "Eau fraîche : jusqu'à deux mois"
+            "fr": "Eau froide : jusqu'à deux mois"
           }
         ]
       },
@@ -210,12 +221,15 @@
           },
           {
             "fr": "Poissons malades ou morts : un déséquilibre"
+          },
+          {
+            "fr": "Un adulte teste l'eau : ammoniac, nitrites, nitrates et pH"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "FAO (2014, 2.4 et résumé du chapitre 2) : les systèmes réussis sont équilibrés ; le rapport de ration (feed rate ratio) est le guide principal, de 40 à 50 g d'aliment par m² de plantes et par jour pour les légumes-feuilles et de 50 à 80 g pour les légumes-fruits ; ces chiffres sont une règle de conception, pas une dose pour un pot. Un ammoniac ou des nitrites élevés indiquent un biofiltre insuffisant, des nitrates bas trop de plantes ou trop peu de poissons, et il faut changer de l'eau quand les nitrates dépassent 150 mg par litre. La FAO écrit aussi que l'aquaponie demande une gestion quotidienne de trois groupes d'êtres vivants, que la défaillance d'une partie peut faire s'effondrer l'ensemble, et qu'elle exige un courant fiable."
+          "fr": "FAO (2014, 2.4 et résumé du chapitre 2) : les systèmes réussis sont équilibrés ; le rapport de ration (feed rate ratio) est le guide principal, de 40 à 50 g d'aliment par m² de plantes et par jour pour les légumes-feuilles et de 50 à 80 g pour les légumes-fruits ; ces chiffres sont une règle de conception, pas une dose pour un pot. Un ammoniac ou des nitrites élevés indiquent un biofiltre insuffisant, des nitrates bas trop de plantes ou trop peu de poissons, et il faut changer de l'eau quand les nitrates dépassent 150 mg par litre. La FAO écrit aussi que l'aquaponie demande une gestion quotidienne de trois groupes d'êtres vivants, que la défaillance d'une partie peut faire s'effondrer l'ensemble, et qu'elle exige un courant fiable. Le rapport de ration lie la nourriture des poissons à la surface des plantes (FAO 2.4.2). Que ce soit un adulte qui teste l'eau est la règle commune du guide."
         },
         "sources": [
           {
