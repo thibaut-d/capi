@@ -286,6 +286,7 @@ Copies de lecture dans `tmp/eau4/` (hors git). Droits de toutes les entrées : *
 - [Kentucky, HO-111, Irrigation Water Quality Criteria](https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/HO111.pdf) — **B** · PDF, texte complet : dureté et alcalinité liées sans être identiques, chlorures, 60 mg/L de calcium et 25 de magnésium, adoucisseur jamais.
 - [Purdue, HO-242-W, Alkalinity Management](https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf) — **B** · PDF, texte complet : alcalinité comme de la chaux, dureté approximation de l'alcalinité.
 - [RHS, Water: using softened and other types](https://rhs.org.uk/advice/profile?PID=691) — **B** · texte complet : eau adoucie à court terme seulement, sodium.
+- [CDC, How to Read Drinking Water Quality Reports](https://www.cdc.gov/drinking-water/about/how-to-read-drinking-water-quality-reports.html) — **B** · WebFetch (403 à la requête directe) : le distributeur envoie un rapport annuel (cas des États-Unis) ; la page ne parle pas de dureté.
 - Tentés sans succès : Iowa State, pm1699 (page de boutique, sans le texte) ; UF/IFAS EP616 (connexion refusée) ; UMass, Water Quality for Crop Production (403 à la requête directe, déjà lue par Chrome piloté dans le lot du 2026-12-08) : non citées ici. Aucune fiche lue ne donne une dureté idéale pour un piment ni n'en mesure l'effet sur un piment en pot.
 
 ### Sub-irrigation avec réservoir et vanne

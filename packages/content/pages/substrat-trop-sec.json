@@ -11,7 +11,7 @@
     "fr": "Tu sauras reconnaître un terreau trop sec, qui repousse l’eau, et le remouiller sans le noyer."
   },
   "brief": {
-    "fr": "Page débutante. Terreau sec et rétréci : l’eau file par le bord. Gestes sourcés : tremper le pot 20 à 30 minutes (Iowa State), arrosages répétés (Illinois), un peu d’eau d’abord puis soucoupe (Penn State). Cause : la tourbe devient hydrophobe en séchant (Durand 2021, Fields 2014, essais de pépinière). Produit mouillant et liquide vaisselle : seulement dans les détails, aucune dose sourcée. Complète « Combien arroser ? » et « Arrosage par le bas ». Coco : voir « Coco trop sèche ». Sources : sources/guide/08-eau-et-arrosage/sources.md, section du lot eau4 (2026-12-09)."
+    "fr": "Page débutante. Terreau sec et rétréci : l’eau file par le bord. Gestes sourcés : tremper le pot 20 à 30 minutes (Iowa State), arrosages répétés (Illinois), un peu d’eau d’abord puis soucoupe (Penn State). Cause : la tourbe devient hydrophobe en séchant (Durand 2021, Fields 2014, essais de pépinière). Produit mouillant et liquide vaisselle : seulement dans les détails (écran « Si l’eau file encore »), avec un adulte, aucune dose sourcée. Complète « Combien arroser ? » et « Arrosage par le bas ». Coco : voir « Coco trop sèche ». Sources : sources/guide/08-eau-et-arrosage/sources.md, section du lot eau4 (2026-12-09)."
   },
   "body": [],
   "screens": [
@@ -22,7 +22,7 @@
         "fr": "Un terreau qui s’est décollé"
       },
       "text": {
-        "fr": "Le terreau est dur et rétréci, et il se décolle du bord du pot. Quand tu arroses, l’eau file le long du bord et ressort par le fond."
+        "fr": "Le terreau est sec et rétréci, et il se décolle du bord du pot. Quand tu arroses, l’eau file le long du bord et ressort par le fond."
       },
       "details": {
         "text": {
@@ -49,11 +49,11 @@
         "fr": "De l’eau au fond, pourtant sec"
       },
       "text": {
-        "fr": "De l’eau qui sort au fond du pot ne prouve pas que le terreau est mouillé. Soupèse le pot : léger, il est encore sec."
+        "fr": "De l’eau qui sort au fond du pot ne prouve pas que le terreau est mouillé. Touche la terre, et soupèse le pot : voir « Le test du poids du pot »."
       },
       "details": {
         "text": {
-          "fr": "Iowa State : l’eau qui sort par le bas pendant que le terreau reste sec est justement le piège d’un terreau décollé. Le poids est un repère de plus parmi d’autres, comme dans « Le test du poids du pot » : il varie avec la plante et le pot, et aucune fiche lue ne donne un poids de pot de piment."
+          "fr": "Iowa State : l’eau qui sort par le bas pendant que le terreau reste sec est justement le piège d’un terreau décollé. Le poids est un repère de plus parmi d’autres, comme dans « Le test du poids du pot » : il varie avec la plante et le pot, et aucune fiche lue ne donne un poids de pot de piment. Le geste de soupeser est celui de la page « Le test du poids du pot » du guide, pas des fiches de cet écran."
         },
         "sources": [
           {
@@ -156,17 +156,17 @@
       }
     },
     {
-      "id": "produit-mouillant",
-      "icon": "glove",
+      "id": "si-l-eau-file-encore",
+      "icon": "droplet",
       "title": {
-        "fr": "Un produit pour mouiller ?"
+        "fr": "Si l’eau file encore"
       },
       "text": {
-        "fr": "Les produits mouillants aident l’eau à entrer, mais ils ne sont pas nécessaires. Si tu veux en essayer un, demande d’abord à un adulte."
+        "fr": "Recommence en plusieurs fois, plus lentement, en laissant l’eau entrer. Si rien ne change, demande un avis à un adulte, ou à ta jardinerie."
       },
       "details": {
         "text": {
-          "fr": "Fields 2014 : les agents mouillants améliorent la réhydratation de la tourbe et de la coir séchées, et beaucoup de terreaux du commerce en contiennent. Ask Extension (Oregon, source C, un expert répondant à un jardinier) cite quelques gouttes de liquide vaisselle dans un seau pour tremper un terreau de semis, toute une nuit. Aucune dose n’est donnée ici : aucune source lue ne la fixe pour un piment installé, et le liquide vaisselle n’y a pas été testé. Par prudence, un adulte choisit le produit, lit l’étiquette et rince bien le terreau."
+          "fr": "Fields 2014 : les agents mouillants améliorent la réhydratation de la tourbe et de la coir séchées, et beaucoup de terreaux du commerce en contiennent. Ask Extension (Oregon, source C, un expert répondant à un jardinier) cite quelques gouttes de liquide vaisselle dans un seau pour tremper un terreau de semis, toute une nuit. Aucune dose n’est donnée ici : aucune source lue ne la fixe pour un piment installé, et le liquide vaisselle n’y a pas été testé. Par prudence, un adulte choisit le produit, lit l’étiquette et rince bien le terreau. Le liquide vaisselle ne repose que sur cette source C : seul le principe d’un agent mouillant est appuyé par Fields. Fields montre aussi qu’un agent mouillant ne règle pas tout : l’humidité de départ pèse plus que le produit."
         },
         "sources": [
           {
