@@ -368,3 +368,35 @@ Pages : Comment on cultive le piment en serre industrielle, Sacs de coco et lain
 
 - WebFetch sur NMSU Circular 556 : presque rien sur le piment (quelques variétés de poivron, CO₂ de 1 000 à 1 500 ppm pour la tomate et d'autres légumes), non cité. Koppert, Greenhouse Pollination with Bumblebees : aucune mention du piment, non cité. UF/IFAS CV264 en HTML : trop de redirections, lu en PDF. `fetch-with-chrome` sur CV264 : « not captured ».
 - Aucune source lue ne donne un rendement au mètre carré, un drainage ou une EC pour un piment fort en serre industrielle ; aucune ne place des bourdons chez un amateur ; aucune ne compare la coco et la laine de roche sur un piment fort.
+
+
+## Deux pages « Rendements par système » et « Vermiponie » (2026-12-09, lot hydro7)
+
+Aucun DOI n'a de champ `updated-by` dans Crossref (contrôle fait le jour même, script `tmp/hydro7-crossref.mjs`). Butt 2021 (retiré) n'est cité nulle part. Droits : inspiration seule sauf mention.
+
+### Rendements par système
+
+- [Virginia Cooperative Extension, SPES-466](https://www.pubs.ext.vt.edu/SPES/spes-466/spes-466.html) — B · relu via WebFetch · poivron « Eros », essai attribué à Virginia State University, tableau « Greenhouse crop yield average » : sac 6,7 lb, seau hollandais 5,9, NFT 2,4, base non dite, durée et répétitions non dites, arrêté par le COVID, NFT « pour comparaison seulement ».
+- [Wageningen UR, GTB-1416](https://research.wur.nl/en/publications/vergelijking-tussen-emissieloze-teelt-op-steenwol-en-kokos-watere/) — B · résumé lu (lot serrepro) · poivron Maranello, laine de roche 28,1 contre coco 26,5 kg par m².
+- [Qaryouti et coll. 2023, Plants 13(1):44](https://doi.org/10.3390/plants13010044) — A · texte lu via WebFetch (mdpi.com) · poivron « Clavesol », serre de Riyad, deux saisons, trois répétitions, tableau 5 : fruits vendables 11,2 (roche) contre 10,8 (palmier) kg par m², non significatif ; invendables 2,2 contre 1,2 ; incohérences internes sur l'efficience de l'eau et deux pourcentages.
+- [Hernández Hernández et coll. 2026, Horticulturae 12(6):655](https://doi.org/10.3390/horticulturae12060655) — A · texte lu via WebFetch (100 000 premiers caractères, tableau 3 non rendu) · cinq génotypes de Capsicum annuum, Puebla, tunnel simple en sacs de tezontle (EC 2,5, pH 6,0) contre plein champ : 0,181 à 0,603 kg par plant sous tunnel, 34,1 à 64,0 % de moins ; maximum 48,78 °C, lumière −53 % ; système non répété, facteurs confondus ; piquant ou non, non dit.
+- [Yang et Kim 2020, Water 12(5):1259](https://doi.org/10.3390/w12051259) — A · texte lu via WebFetch (100 000 premiers caractères, tableaux 4 et 5 non rendus) · Purdue, eau osmosée, tomate cerise, basilic, laitue ; tomate semblable, basilic −56 % et laitue −67 % (résumé) contre −44 et −33 % de masse fraîche (texte) ; une variété par plante, 90 jours.
+- [Ayipio et coll. 2019, Sustainability 11(22):6511](https://doi.org/10.3390/su11226511) — A · texte lu via WebFetch · 22 études, 50 écarts, effet global −0,19 [−0,43 ; 0,067], non significatif, analyse non pondérée, pas de piment.
+- [Tong, Whitehead et Fawole 2021, Plants 10(7):1281](https://doi.org/10.3390/plants10071281) — A · texte lu via WebFetch · poivron « King Arthur », Université de Johannesburg, 5 répétitions de 5 plants : 8,4 contre 2,6 fruits par plant (p = 0,029), 1,02 contre 0,76 kg (p = 0,15) ; écarts-types imprimés incohérents, substrat à 90 %.
+- [Gartmann et coll. 2023, Agronomy 13(6):1436](https://doi.org/10.3390/agronomy13061436) — A · lu en entier (lot précédent), pourcentages relus via WebFetch · laitue, Wädenswil, trois essais de 26 jours : bioponie ~72 % de l'hydroponie, sol ~66 %.
+- [Ropokis et coll. 2019, Agronomy 9(2):110](https://doi.org/10.3390/agronomy9020110) — A · texte lu (`tmp/hy2/ropokis2019.txt`) · serre chauffée d'Athènes, 12/7 contre 21/16 °C, −50 % (Sammy) et −33 % (Orangery).
+
+### Vermiponie
+
+- [Churilova et Midmore 2019, Horticulturae 5(1):26](https://doi.org/10.3390/horticulturae5010026) — A · texte lu via WebFetch (100 000 premiers caractères sur 107 676) · pak choï « Shanghai », Rockhampton, NFT et pots de perlite ; vermiliquer de contenu de panse ou de restes de cuisine, 8 à 10 semaines ; acide nitrique à 10 % meilleur que l'orthophosphorique (environ 30 % de plus) ; pH non réglé 8,0 à 8,5 ; lots réglés 75 à 98 % du témoin (résumé : 70 à 98 %) ; liaison directe aux vers : un quart du témoin ; ne parle ni d'hygiène ni d'odeur.
+- [Arancon, Owens et Converse 2019, Journal of Plant Nutrition 42(19):2447](https://doi.org/10.1080/01904167.2019.1655049) — A · résumé seul (via une base de recherche ; page éditeur 403 en WebFetch et Chrome ; Crossref sans résumé) · thé de vermicompost en complément dans une hydroponie sans circulation, laitue et tomate, plus de récolte quand la solution minérale est réduite à 25-50 %. Lieu non lu.
+- [Mupambwa et coll. 2024, Journal of Sustainable Agriculture and Environment 3(4):e70011](https://doi.org/10.1002/sae2.70011) — A · résumé lu via Crossref (page Wiley en 403 en WebFetch et Chrome) · tomate et bette, vermicompost en mélange à la coco et lixiviat dilué, drip ; réduire l'engrais minéral réduit la récolte presque en proportion.
+- [Raveendran et coll. 2025, Int. J. Advanced Biochemistry Research 9(10S)](https://doi.org/10.33545/26174693.2025.v9.i10sw.6108) — B · résumé seul (via une base de recherche ; page de la revue en 404) · piment Capsicum annuum, vermiwash à 5 et 10 %, plein air, croissance seulement, témoin à l'eau ; revue peu connue d'où le grade B.
+- [NC State Extension, Extension Gardener Handbook, ch. 2 Composting](https://content.ces.ncsu.edu/extension-gardener-handbook/2-composting) — B · relu via WebFetch · le lixiviat d'un bac à vers « may contain pathogens, phytotoxins, and anaerobic microorganisms », « Never use leachate on food crops », à verser sur des mauvaises herbes ou aux toilettes.
+- Reprises sans relecture : Ohio State AEX-790.21 (B) et Electrical Safety First (C) (page Sécurité électrique et eau) ; fiche de sécurité Emerald Harvest pH Down (D) (lot hydro de 2026-12-04).
+
+### Tentés sans succès (lot hydro7)
+
+- Wiley (Mupambwa 2024) et Taylor & Francis (Arancon 2019) : 403 en WebFetch, « not captured » avec `fetch-with-chrome` ; leurs résumés seuls sont cités. Revue de Raveendran 2025 : 404 sur l'URL devinée.
+- Gartmann (tableau 6) et Yang et Kim (tableaux 4 et 5) : tableaux non rendus par WebFetch ; seuls les pourcentages du texte sont repris.
+- Aucune source lue ne compare des systèmes sans terre sur un piment fort jusqu'à la récolte, ni ne mène un piment fort en vermiponie jusqu'aux fruits.
