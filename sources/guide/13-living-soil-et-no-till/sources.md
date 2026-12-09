@@ -1586,3 +1586,52 @@ Page : plantes-amendantes. Mode de lecture : WebFetch. **Aucune source lue ne me
 ### Tentés sans succès
 
 - Garden Organic, fiche consoude (Bocking 14 stérile, sélection de Hills) : 403 le 2026-12-10 ; RHS consoude : 404. Rien ne reprend donc la stérilité de Bocking 14 en texte visible. Aucun essai trouvé sur le passage des alcaloïdes de la consoude dans un légume paillé avec elle.
+
+## Pages du chapitre Sol vivant et pleine terre, lot part2 (2026-12-10)
+
+Pages : no-till, le-calendrier-d-un-sol-vivant-top-dressing-chop-and-drop-reamendement-analyse, sol-vivant-et-hivernage-garder-le-meme-sol-et-la-meme-plante. Non écrite : sol-vivant-en-interieur-moucherons-humidite-odeurs (voir plus bas). Mode de lecture : WebFetch, relu le 2026-12-10.
+
+### Lues
+
+- [Oregon State University Extension, No-till gardening builds healthier soil at home](https://extension.oregonstate.edu/news/no-till-gardening-builds-healthier-soil-home) — fiche ★★ (B) · pages : no-till, calendrier
+  · Ce qu'on y prend : le travail du sol tasse, détruit les pores d'air et d'eau, remonte des graines d'herbes ; paillis, couverts, fourche ; repiquer en ouvrant des trous dans le paillis à la truelle ; recherches surtout sur grandes cultures ; le travail mécanique garde sa place pour une planche neuve très tassée.
+- [Oregon State, Mulch is key to no-till gardens](https://extension.oregonstate.edu/news/mulch-key-no-till-gardens) — fiche ★★ (B) · pages : no-till
+  · Ce qu'on y prend : matières de paillis, remettre un paillis mince après la levée, écarter le paillis tôt au printemps, sol couvert toute l'année. Rien sur les limaces.
+- [Utah State University Extension, The ten most common mistakes in using no-till](https://extension.usu.edu/crops/research/the-ten-most-common-mistakes-in-using-no-till.php) — fiche ★★ (B), grandes cultures · page : no-till
+  · Ce qu'on y prend : système d'ensemble, effets mesurables vers la troisième année sous irrigation et vers la sixième en culture sèche, commencer petit, engrais peu mobiles placés en profondeur. Champs, pas de pot.
+- [Cornell CALS, Optimizing tillage and cover crops for organic vegetable farms](https://cals.cornell.edu/agricultural-experiment-station/research-impacts/optimizing-tillage-and-cover-crops-organic-vegetable-farms) — page de recherche ★★ (B) · page : no-till
+  · Ce qu'on y prend : quatre fermes (New York, Maine, Michigan), sans-labour et travail léger à rendement semblable à un labour de 7 à 8 pouces, beaucoup plus de travail, bâche 95 à 100 % des herbes. Années des essais non données.
+- [Cornell, Reiners, Midsummer feeding](https://cals.cornell.edu/school-integrative-plant-science/school-sections/horticulture-section/outreach-and-extension/pandemic-vegetable-gardening/pandemic-vegetable-gardening-2020-archive/midsummer-feeding) — fiche ★★ (B) · page : calendrier
+  · Ce qu'on y prend : tomates, poivrons, aubergines, premier apport environ 4 semaines après la plantation puis toutes les 3 à 4 semaines ; engrais autour des plants, pas de dose pour le poivron.
+- [University of Maryland Extension, Organic matter and soil amendments](https://extension.umd.edu/resource/organic-matter-and-soil-amendments) et [Improve soil health for a climate-resilient garden](https://extension.umd.edu/resource/improve-soil-health-climate-resilient-garden) — fiches ★★ (B) · pages : no-till, calendrier
+  · Ce qu'on y prend : un pouce de compost par an, compost à n'importe quelle période, compost en top-dressing ou paillis, pas de sol nu, couverts plantés à l'automne. Aucune fréquence de test de sol ; aucune date de fin de couvert.
+- [South Dakota State University Extension, Clover cover crops as a living mulch for pepper production, 2022](https://extension.sdstate.edu/clover-cover-crops-living-mulch-pepper-production-eastern-south-dakota-2022-preliminary-results) — fiche ★★ (B), première année · pages : no-till, calendrier
+  · Ce qu'on y prend : 0,2 à 0,3 contre 1,5 fruit de la plus belle catégorie par plant sur sol nu, Red Knight, Brookings.
+- [Oregon State, Fertilizing your garden (EC 1503)](https://extension.oregonstate.edu/pub/ec-1503) — fiche ★★ (B) · pages : calendrier, hivernage
+  · Ce qu'on y prend : un azote apporté tard est mal utilisé, les sources organiques doivent être transformées par les bactéries et les champignons du sol, conseils fondés sur le test de sol. Rien sur le froid (cet effet vient de la page Top-dressing, Mikkelsen, C).
+- [LSU AgCenter, Can you reuse your potting soil?](https://www.lsuagcenter.com/articles/page1671725785873) — article ★★ (B) · pages : calendrier, hivernage
+  · Ce qu'on y prend : terreau de plantes saines réutilisable en retirant racines et larves, jamais celui d'une plante morte de maladie, mélange 1 neuf pour 3 vieux.
+- [Ecothrive, Reusing living soil](https://ecothrive.co.uk/blogs/living-soil-academy/reusing-living-soil-how-to-re-amend-for-the-next-cycle) — vendeur (D) · pages : no-till, calendrier, hivernage
+  · Ce qu'on y prend : petit pot, tout le contenu ; pot de plus de 25 cm, la couche du haut ; remuer légèrement le haut « ne semble pas nuire » ; laisser se stabiliser. Rien sur le plant gardé dans le sol.
+- [KIS Organics, How to re-amend and reuse your soil](https://www.kisorganics.com/blogs/news/how-to-re-amend-your-soil) — vendeur (D) · pages : no-till, calendrier
+  · Ce qu'on y prend : repartir 24 à 36 heures après la récolte, analyse après environ 5 cycles.
+- [University of Maryland Extension, HGIC, Ask Extension (id 890162)](https://ask.extension.org/kb/faq.php?id=890162) — réponse d'extension ★★ (B) · pages : hivernage, calendrier
+  · Ce qu'on y prend : rentrer le plant, tailler les tiges facultatif, ne pas tailler les racines, laisser sécher légèrement le haut, soucoupe vidée, pas de terre détrempée, surveiller acariens, thrips, cochenilles, pucerons.
+- [Colorado Master Gardener, Denver County, Ask Extension (id 812297), 2022](https://ask.extension.org/kb/faq.php?id=812297) — réponse de bénévole ★ (C) · page : hivernage
+  · Ce qu'on y prend : laver la terre du pain de racines, terreau neuf, arroser peu sans laisser sécher complètement, 50 à 60 °F.
+- [Pepper Geek, Overwintering pepper plants](https://peppergeek.com/overwintering-pepper-plants/) — site de passionné (D) · page : hivernage
+  · Ce qu'on y prend : terre fraîche indispensable, racines lavées, pot de 0,5 à 1 gallon, 13 à 15 °C, arroser tous les 3 à 4 semaines. Le point de friction avec le sol vivant est dit à l'écran.
+- [Riga 2008, Spanish Journal of Agricultural Research 6(3):430-433](https://sjar.revistas.csic.es/index.php/sjar/article/view/343) — essai ★★★ (A), résumé relu (page de la revue) · page : hivernage
+  · Ce qu'on y prend : poivron hors sol rabattu tous les six mois pendant deux ans, jusqu'à 27 % de production vendable en plus que des plants neufs (p < 0,03) ; limites : virus transmis par contact, santé des racines.
+- [Li et coll. 2025, Agronomy 15(8):2010](https://www.mdpi.com/2073-4395/15/8/2010) — essai ★★★ (A), résumé et figures lus · page : hivernage
+  · Ce qu'on y prend : poivron, 0, 1, 2 et 6 ans de culture continue, essais en pots de serre, terre venue de champs de Fujian ; baisse de 42,37 % du rendement à six ans, exsudat racinaire (3,4-diméthylbenzaldéhyde) ; rotation ou amendements suggérés, non testés. Crossref relu le 2026-12-10 : aucun updated-by ni update-to.
+
+### Page non écrite : sol-vivant-en-interieur-moucherons-humidite-odeurs
+
+Le sujet est déjà couvert : moucherons (Pourquoi des moucherons, Moucherons du terreau, Si les moucherons continuent), humidité de la pièce et paillis léger (Sol vivant en bac intérieur), odeur d'un sol sain et d'un compost non mûr (Reconnaître un sol en bonne santé, Démarrer un living soil, Les erreurs du débutant). Seule piste restante : un écran sur l'odeur de terre aigre ou d'œuf pourri dans une pièce fermée, qui renvoie à une terre détrempée sans air (Oregon State l'attribue, selon un résumé de recherche web non rouvert, à une terre gorgée d'eau). À ajouter, si le propriétaire le veut, comme écran de Sol vivant en bac intérieur plutôt qu'en page.
+
+### Tentés sans succès
+
+- University of Minnesota Extension, Too much compost and manure : 403 le 2026-12-10, non cité.
+- Lecture du PDF Riga local : pdftoppm absent, résumé relu sur la page de la revue.
+- Aucun essai trouvé sur un piment en pot avec sol vivant gardé pendant l'hivernage, ni avec un sans-labour strict.
