@@ -1,0 +1,242 @@
+{
+  "id": "serre-high-tech-climat-co2-lumiere-d-appoint-pollinisation-par-bourdons",
+  "domain": "14-hydroponie",
+  "title": {
+    "fr": "Serre high-tech : climat, CO₂, lumière d’appoint, pollinisation par bourdons"
+  },
+  "level": 3,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qu’une serre de pros règle seule, et pourquoi cela ne se copie pas à la maison."
+  },
+  "brief": {
+    "fr": "Serre high-tech (plan 2.14, niveau 3). Lu le 2026-12-09 : Wageningen GTB-1435 (serre très isolée, 25 kg de CO₂ par m² et par an, écrans, humidité tolérée), guide de l’Alberta (CO₂ de 800 à 1 000 ppm la première semaine, poivron), Guo 2016 (résumé : LED entre les rangs, poivron), Fieldlab Vertical Farming (11 variétés sans soleil, feuilles enroulées), Seeds of Diversity (une ruche pour 3 000 m²), Kwon et Saeed 2003 (résumé : bourdons sur piment fort, +27,2 % de masse, 25,7 °C), Wubs 2010 (essais sans gain). Cohérent avec co2-utile-ou-pas (chiffres de pros, pas un réglage de maison) et les pages de pollinisation publiées. Koppert (page sans détail sur le piment) : non citée. Pas d’image : pictos."
+  },
+  "body": [],
+  "related": [
+    "comment-on-cultive-le-piment-en-serre-industrielle",
+    "co2-utile-ou-pas",
+    "cultiver-sous-led",
+    "polliniser-a-la-main",
+    "polliniser-sous-led",
+    "vibrer-les-fleurs",
+    "autopollinisation",
+    "traiter-sans-nuire-aux-pollinisateurs",
+    "temperature-ideale-du-piment",
+    "vpd",
+    "dli",
+    "aerer-une-serre",
+    "securite-electrique-et-eau"
+  ],
+  "tags": [
+    "serre",
+    "climat",
+    "CO₂",
+    "lumière",
+    "bourdons",
+    "pollinisation"
+  ],
+  "screens": [
+    {
+      "id": "climat-pilote",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Le climat est piloté"
+      },
+      "text": {
+        "fr": "Un ordinateur règle chauffage, aérations, écrans et humidité. Une serre très isolée garde sa chaleur."
+      },
+      "details": {
+        "text": {
+          "fr": "Wageningen (GTB-1435, serre « VenLow Energy ») : double vitrage, écran d’économie d’énergie, déshumidification qui récupère 80 % de la chaleur de l’air évacué. La consommation de gaz du poivron y a été de 14,5 m³ par m² et par an, la plantation précoce expliquant l’écart avec la tomate. Cette serre est une serre d’essai, pas la moyenne des serres."
+        },
+        "sources": [
+          {
+            "label": "Wageningen UR, Paprikateelt in de hooggeïsoleerde VenLow Energy kas (rapport GTB-1435, 2017, résumé et rapport lus)",
+            "url": "https://edepot.wur.nl/413270",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lumiere-et-chaleur",
+      "icon": "sun",
+      "title": {
+        "fr": "La chaleur suit la lumière"
+      },
+      "text": {
+        "fr": "Quand il y a beaucoup de lumière, la serre laisse monter la température. Les jours sombres, elle la garde plus basse."
+      },
+      "details": {
+        "text": {
+          "fr": "Wageningen (GTB-1435) : une forte relation entre lumière et température est recherchée pour garder la plante en équilibre ; la température du poivron y était de 2 à 3 °C au-dessus de celle d’une tomate précédente ; l’ouverture des fenêtres est retardée pour laisser monter la chaleur. Voir « Température idéale du piment », « DLI » et « VPD » : réglages de professionnels."
+        },
+        "sources": [
+          {
+            "label": "Wageningen UR, Paprikateelt in de hooggeïsoleerde VenLow Energy kas (rapport GTB-1435, 2017, résumé et rapport lus)",
+            "url": "https://edepot.wur.nl/413270",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "humidite",
+      "icon": "droplet",
+      "title": {
+        "fr": "Une humidité tolérée, mais surveillée"
+      },
+      "text": {
+        "fr": "Dans cette serre, l’humidité est restée haute pendant de longues heures, sans plus de pourriture. Ne copie pas ce chiffre : c’est un seul essai."
+      },
+      "details": {
+        "text": {
+          "fr": "Wageningen (GTB-1435) : environ 1 000 heures au-dessus de 90 % d’humidité et 2 000 heures au-dessus de 85 % ; aucune corrélation avec la pourriture interne du fruit (Fusarium) n’a été trouvée, la culture ayant montré une bonne résistance. Fieldlab Vertical Farming : en culture sans soleil, un microclimat autour des plantes beaucoup plus humide que la serre a donné feuilles enroulées, mauvaise nouaison et œdème. Un seul essai ; par prudence, ne copie pas ce chiffre."
+        },
+        "sources": [
+          {
+            "label": "Wageningen UR, Paprikateelt in de hooggeïsoleerde VenLow Energy kas (rapport GTB-1435, 2017, résumé et rapport lus)",
+            "url": "https://edepot.wur.nl/413270",
+            "grade": "B"
+          },
+          {
+            "label": "Wageningen UR, Fieldlab Vertical Farming, Indoor growing of sweet pepper, what are the options? (2022)",
+            "url": "https://www.verticalfarmdaily.com/article/9412259/indoor-growing-of-sweet-pepper-what-are-the-options/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "co2",
+      "icon": "flask",
+      "title": {
+        "fr": "CO₂ : un réglage de pros"
+      },
+      "text": {
+        "fr": "Les pros ajoutent du CO₂ dans la serre. Ce n’est pas un réglage pour chez toi : un adulte seulement, et jamais en pièce fermée."
+      },
+      "details": {
+        "text": {
+          "fr": "Wageningen (GTB-1435) : 25 kg de CO₂ par mètre carré et par an dans la serre très isolée, indispensable selon les auteurs dans une serre qui s’aère très peu ; si la chaudière donne des fumées, 7 kg viennent d’elles et 18 kg sont achetés. Guide de l’Alberta (poivron) : 800 à 1 000 ppm la première semaine après la plantation. Voir « CO₂ : utile ou pas ? » : chiffres de professionnels, brûleurs et gaz dangereux, aucun mode d’emploi pour la maison."
+        },
+        "sources": [
+          {
+            "label": "Wageningen UR, Paprikateelt in de hooggeïsoleerde VenLow Energy kas (rapport GTB-1435, 2017, résumé et rapport lus)",
+            "url": "https://edepot.wur.nl/413270",
+            "grade": "B"
+          },
+          {
+            "label": "Alberta Agriculture, Production of sweet bell peppers (poivron de serre)",
+            "url": "https://www.alberta.ca/production-of-sweet-bell-peppers.aspx",
+            "grade": "B"
+          },
+          {
+            "label": "Virginia Cooperative Extension, Controlled environment agriculture facilities’ atmospheres (SPES-817)",
+            "url": "https://www.pubs.ext.vt.edu/content/dam/pubs_ext_vt_edu/spes/spes-817/SPES-817.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lumiere-appoint",
+      "icon": "sun",
+      "title": {
+        "fr": "Des lampes quand le soleil manque"
+      },
+      "text": {
+        "fr": "Des lampes complètent la lumière du soleil. Une étude sur poivron a posé des LED entre les rangs de plantes."
+      },
+      "details": {
+        "text": {
+          "fr": "Guo et coll. 2016 (résumé) : sur du poivron de serre commerciale toute l’année, un module de LED entre les rangs, avec ou sans lampes HPS en haut, a amélioré la croissance, le rendement et la qualité par rapport aux lampes HPS seules ; le résumé ne donne aucun pourcentage. Les LED chauffent peu, ce qui permet de les glisser dans la culture. Voir « Cultiver sous LED »."
+        },
+        "sources": [
+          {
+            "label": "Guo et coll. 2016, Acta Horticulturae 1134 : LED interlighting et lampes HPS sur poivron de serre commerciale (résumé)",
+            "url": "https://ishs.org/ishs-article/1134_10/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sans-soleil",
+      "icon": "window",
+      "title": {
+        "fr": "Sans soleil, c’est difficile"
+      },
+      "text": {
+        "fr": "Dans un essai sans soleil, des poivrons ont eu des feuilles enroulées et une mauvaise nouaison. L’humidité autour des feuilles y était peut-être en cause."
+      },
+      "details": {
+        "text": {
+          "fr": "Fieldlab Vertical Farming (Wageningen, 2022) : 11 variétés cultivées sans lumière du soleil ; le microclimat était bien plus humide que l’air de la serre, et baisser l’humidité de la serre a amélioré les feuilles puis la nouaison. La température y doit être plus haute qu’en serre, faute de chaleur du soleil. Aucun rendement n’est donné. Article d’actualité du programme : grade C."
+        },
+        "sources": [
+          {
+            "label": "Wageningen UR, Fieldlab Vertical Farming, Indoor growing of sweet pepper, what are the options? (2022)",
+            "url": "https://www.verticalfarmdaily.com/article/9412259/indoor-growing-of-sweet-pepper-what-are-the-options/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bourdons",
+      "icon": "flower",
+      "title": {
+        "fr": "Des bourdons pour les fleurs"
+      },
+      "text": {
+        "fr": "Des ruches de bourdons secouent les fleurs pour libérer le pollen. Une ruche couvre environ 3 000 m² de poivrons."
+      },
+      "details": {
+        "text": {
+          "fr": "Seeds of Diversity : une ruche de bourdons peut polliniser 3 000 mètres carrés de poivrons de serre ; les bourdons savent faire vibrer les fleurs pour libérer le pollen, ce que les abeilles domestiques ne font pas. Kwon et Saeed 2003 (résumé) : sur un piment fort de serre, des bourdons ont augmenté la masse des fruits de 27,2 % et le nombre de graines de 47,8 % ; leur activité est maximale à 25,7 °C et baisse de 69,7 % à 32,7 °C. Guide de l’Alberta : bourdons ou pollinisation artificielle peuvent améliorer la nouaison, selon la variété, et il faut éviter qu’ils marquent les fruits. Wubs 2010 : des essais avec des abeilles n’ont pas donné plus de fruits noués que l’autopollinisation. Voir « Polliniser à la main »."
+        },
+        "sources": [
+          {
+            "label": "Seeds of Diversity Canada, Pollinator best practices, Greenhouse sweet and hot peppers",
+            "url": "https://seeds.ca/pollinator/bestpractices/greenhouse_peppers.html",
+            "grade": "C"
+          },
+          {
+            "label": "Kwon et Saeed 2003, Applied Entomology and Zoology, bourdons sur piment fort en serre (résumé)",
+            "url": "https://www.jstage.jst.go.jp/article/aez/38/3/38_3_275/_article",
+            "grade": "A"
+          },
+          {
+            "label": "Alberta Agriculture, Production of sweet bell peppers (poivron de serre)",
+            "url": "https://www.alberta.ca/production-of-sweet-bell-peppers.aspx",
+            "grade": "B"
+          },
+          {
+            "label": "Wubs 2010, thèse, Université de Wageningen, Reproductive organ abortion in sweet pepper",
+            "url": "https://edepot.wur.nl/150654",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-de-ruche",
+      "icon": "check",
+      "title": {
+        "fr": "Chez toi : le pinceau"
+      },
+      "text": {
+        "fr": "Aucune source lue ne place des bourdons dans une pièce de maison. À la fenêtre ou sous lampe, tu peux aider les fleurs à la main."
+      },
+      "details": {
+        "text": {
+          "fr": "Voir « Polliniser à la main » et « Polliniser sous LED ». Les traitements de plantes peuvent nuire aux insectes : voir « Traiter sans nuire aux pollinisateurs »."
+        },
+        "sources": []
+      }
+    }
+  ]
+}

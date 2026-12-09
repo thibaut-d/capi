@@ -1,0 +1,280 @@
+{
+  "id": "ce-que-l-amateur-peut-copier-de-la-serre-industrielle",
+  "domain": "14-hydroponie",
+  "title": {
+    "fr": "Ce que l’amateur peut copier de la serre industrielle"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras quels gestes de la grande serre se reprennent chez toi, et lesquels il faut laisser aux pros."
+  },
+  "brief": {
+    "fr": "Transposition (plan 2.14, niveau 2). Les gestes viennent des pages publiées de ce lot et des sources déjà lues : UF/IFAS HS786 (eau régulière, drainage), Alberta (poivron : fils, EC), Wageningen GTB-1435 (fils, drainage), Seeds of Diversity (bourdons). Les transpositions à la maison sont des idées du guide, dites « par prudence » ou « idée du guide » : aucun essai lu ne compare une serre de pros à un pot. Pas de dose. Ce qu’on ne copie pas : CO₂, bourdons, laine de roche sans gants, brûleurs. Pas d’image : pictos."
+  },
+  "body": [],
+  "related": [
+    "comment-on-cultive-le-piment-en-serre-industrielle",
+    "sacs-de-coco-et-laine-de-roche-en-serre-la-fertigation-a-grande-echelle",
+    "serre-high-tech-climat-co2-lumiere-d-appoint-pollinisation-par-bourdons",
+    "arroser-en-coco",
+    "frequence-d-arrosage-en-coco",
+    "mesurer-l-ec",
+    "ec-en-coco",
+    "ph-en-coco",
+    "tuteurage",
+    "tuteurs-et-attaches",
+    "polliniser-a-la-main",
+    "temperature-ideale-du-piment",
+    "co2-utile-ou-pas",
+    "utiliser-des-gants"
+  ],
+  "tags": [
+    "serre",
+    "amateur",
+    "fertigation",
+    "tuteurage",
+    "pollinisation",
+    "mesure"
+  ],
+  "screens": [
+    {
+      "id": "arroser-regulier",
+      "icon": "droplet",
+      "title": {
+        "fr": "Arroser régulièrement"
+      },
+      "text": {
+        "fr": "En serre, l’eau arrive en petites quantités, sans longue pause. Chez toi, un arrosage régulier suit la même idée."
+      },
+      "details": {
+        "text": {
+          "fr": "UF/IFAS (HS786) : la croissance ralentit si la plante manque d’eau, même très peu de temps, et l’objectif est des niveaux d’eau et de calcium réguliers ; l’eau se donne par petits arrosages jusqu’au point où elle ressort. Idée du guide : un pot arrosé à intervalles réguliers s’en rapproche ; aucun essai lu ne le mesure sur un piment fort en pot. Voir « Arroser en coco » et « Fréquence d’arrosage en coco »."
+        },
+        "sources": [
+          {
+            "label": "UF/IFAS, Irrigation of Greenhouse Vegetables, Florida Greenhouse Vegetable Production Handbook (HS786)",
+            "url": "https://edis.ifas.ufl.edu/publication/CV264",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regarder-l-eau",
+      "icon": "scales",
+      "title": {
+        "fr": "Regarder l’eau qui ressort"
+      },
+      "text": {
+        "fr": "Après l’arrosage, regarde si de l’eau sort par le fond du pot. Les pros mesurent cette eau de drainage."
+      },
+      "details": {
+        "text": {
+          "fr": "UF/IFAS (HS786) : dans les sacs, l’apport se règle jusqu’au point où l’eau ressort du sac ; la serre compare l’EC de l’eau qui ressort à celle de l’eau apportée. Aucune source lue ne donne un pourcentage de drainage pour un pot de piment : ne reprends pas le 10 à 20 % des plaques de serre. Vide la soucoupe : par prudence, pour que les racines ne baignent pas."
+        },
+        "sources": [
+          {
+            "label": "UF/IFAS, Irrigation of Greenhouse Vegetables, Florida Greenhouse Vegetable Production Handbook (HS786)",
+            "url": "https://edis.ifas.ufl.edu/publication/CV264",
+            "grade": "B"
+          },
+          {
+            "label": "Wageningen UR, Paprikateelt in de hooggeïsoleerde VenLow Energy kas (rapport GTB-1435, 2017, résumé et rapport lus)",
+            "url": "https://edepot.wur.nl/413270",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mesurer-ec-ph",
+      "icon": "flask",
+      "title": {
+        "fr": "Mesurer l’EC et le pH"
+      },
+      "text": {
+        "fr": "Les serres mesurent l’EC, la force de l’engrais dans l’eau, et le pH. Un testeur le permet aussi chez toi."
+      },
+      "details": {
+        "text": {
+          "fr": "UF/IFAS (HS786) et Alberta (poivron) : l’EC de l’eau apportée et de l’eau qui ressort, et le pH de la solution, se suivent en serre ; l’Alberta cite pour le poivron un pH d’environ 5,8 pour la solution au stade des semis et une EC de 2,5 à 3,0 à l’arrivée. Ces valeurs sont celles du poivron de serre ; aucun chiffre pour un piment fort en pot n’est repris ici. Voir « Mesurer l’EC », « EC en coco » et « pH en coco ». Les produits de correction se manipulent avec des gants, par un adulte."
+        },
+        "sources": [
+          {
+            "label": "UF/IFAS, Irrigation of Greenhouse Vegetables, Florida Greenhouse Vegetable Production Handbook (HS786)",
+            "url": "https://edis.ifas.ufl.edu/publication/CV264",
+            "grade": "B"
+          },
+          {
+            "label": "Alberta Agriculture, Production of sweet bell peppers (poivron de serre)",
+            "url": "https://www.alberta.ca/production-of-sweet-bell-peppers.aspx",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tuteurer",
+      "icon": "plant",
+      "title": {
+        "fr": "Tuteurer proprement"
+      },
+      "text": {
+        "fr": "En serre, chaque tige monte le long d’un fil. Cela garde les feuilles bien exposées à la lumière."
+      },
+      "details": {
+        "text": {
+          "fr": "Wageningen (GTB-1435) : un système de quatre fils pour bien intercepter la lumière. Guide de l’Alberta : fils de support au-dessus de la culture et ficelle attachée à chaque tige, des tiges qui atteignent 4 mètres. Idée du guide : un tuteur et des attaches souples reprennent l’idée en pot. Voir « Tuteurage » et « Tuteurs et attaches ». La taille ne se copie pas telle quelle : voir « Taille et rendement »."
+        },
+        "sources": [
+          {
+            "label": "Wageningen UR, Paprikateelt in de hooggeïsoleerde VenLow Energy kas (rapport GTB-1435, 2017, résumé et rapport lus)",
+            "url": "https://edepot.wur.nl/413270",
+            "grade": "B"
+          },
+          {
+            "label": "Alberta Agriculture, Production of sweet bell peppers (poivron de serre)",
+            "url": "https://www.alberta.ca/production-of-sweet-bell-peppers.aspx",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pinceau",
+      "icon": "flower",
+      "title": {
+        "fr": "Polliniser au pinceau"
+      },
+      "text": {
+        "fr": "Sans bourdons, tu peux aider les fleurs avec un pinceau propre. Les gestes sont sur la page dédiée."
+      },
+      "details": {
+        "text": {
+          "fr": "Seeds of Diversity : dans une serre sans vent, l’activité des insectes est en général nécessaire à la pollinisation. Wubs 2010 : des essais avec des abeilles n’ont pas toujours donné plus de fruits noués que l’autopollinisation : l’aide à la main peut ne rien changer. Voir « Polliniser à la main » et « Vibrer les fleurs »."
+        },
+        "sources": [
+          {
+            "label": "Seeds of Diversity Canada, Pollinator best practices, Greenhouse sweet and hot peppers",
+            "url": "https://seeds.ca/pollinator/bestpractices/greenhouse_peppers.html",
+            "grade": "C"
+          },
+          {
+            "label": "Wubs 2010, thèse, Université de Wageningen, Reproductive organ abortion in sweet pepper",
+            "url": "https://edepot.wur.nl/150654",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "climat-stable",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Un climat sans coups de chaud"
+      },
+      "text": {
+        "fr": "Les serres gardent un climat régulier. Chez toi, un thermomètre près des fleurs montre les coups de chaud."
+      },
+      "details": {
+        "text": {
+          "fr": "Wageningen (GTB-1435) et Wubs 2010 : températures réglées et relevées en continu par ordinateur. Kwon et Saeed 2003 : l’activité des bourdons baisse de 69,7 % à 32,7 °C contre 25,7 °C. Idée du guide : un thermomètre à hauteur des fleurs, par prudence. Voir « Température idéale du piment » et « Aérer une serre »."
+        },
+        "sources": [
+          {
+            "label": "Wageningen UR, Paprikateelt in de hooggeïsoleerde VenLow Energy kas (rapport GTB-1435, 2017, résumé et rapport lus)",
+            "url": "https://edepot.wur.nl/413270",
+            "grade": "B"
+          },
+          {
+            "label": "Wubs 2010, thèse, Université de Wageningen, Reproductive organ abortion in sweet pepper",
+            "url": "https://edepot.wur.nl/150654",
+            "grade": "B"
+          },
+          {
+            "label": "Kwon et Saeed 2003, Applied Entomology and Zoology, bourdons sur piment fort en serre (résumé)",
+            "url": "https://www.jstage.jst.go.jp/article/aez/38/3/38_3_275/_article",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ne-pas-copier",
+      "icon": "shield",
+      "title": {
+        "fr": "Ce qu’on ne copie pas"
+      },
+      "text": {
+        "fr": "Ne copie ni le CO₂ ajouté, ni les ruches de bourdons. La laine de roche se coupe avec des gants, par un adulte."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Dans l’œil : rince tout de suite à l’eau, et appelle un adulte en même temps. Ne frotte pas ton œil."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "CO₂ : voir « CO₂ : utile ou pas ? » (chiffres de professionnels, gaz dangereux, aucun mode d’emploi pour la maison). Bourdons : une ruche couvre environ 3 000 m² de poivrons de serre (Seeds of Diversity) ; aucune source lue ne la place chez un amateur. Laine de roche : poussière irritante pour la peau et les yeux (Oklahoma State, fiche fabricant grade D)."
+        },
+        "sources": [
+          {
+            "label": "Virginia Cooperative Extension, Controlled environment agriculture facilities’ atmospheres (SPES-817)",
+            "url": "https://www.pubs.ext.vt.edu/content/dam/pubs_ext_vt_edu/spes/spes-817/SPES-817.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Seeds of Diversity Canada, Pollinator best practices, Greenhouse sweet and hot peppers",
+            "url": "https://seeds.ca/pollinator/bestpractices/greenhouse_peppers.html",
+            "grade": "C"
+          },
+          {
+            "label": "Oklahoma State University Extension, Soilless Growing Mediums (HLA-6728)",
+            "url": "https://extension.okstate.edu/fact-sheets/soilless-growing-mediums.html",
+            "grade": "B"
+          },
+          {
+            "label": "Fiche de sécurité d’un fabricant de laine de roche horticole (Stone Wool Growing Medium, 2019)",
+            "url": "https://cdn.shopify.com/s/files/1/0615/2290/3215/files/Grodan_SDS_GRODAN_Improved_080319_1.pdf",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rendement-pas-copiable",
+      "icon": "ruler",
+      "title": {
+        "fr": "Les rendements ne se copient pas"
+      },
+      "text": {
+        "fr": "Un rendement de serre ne dit rien de ton pot. Ce sont des chiffres de poivron, sur des mètres carrés équipés."
+      },
+      "details": {
+        "text": {
+          "fr": "Les rendements lus (32,5 ; 28,1 ; 26,5 ; 23 kg par mètre carré) sont ceux du poivron en serre équipée (Wageningen, Alberta). Aucune source lue ne mesure un piment fort en pot à la maison. Voir « Comment on cultive le piment en serre industrielle »."
+        },
+        "sources": [
+          {
+            "label": "Wageningen UR, Paprikateelt in de hooggeïsoleerde VenLow Energy kas (rapport GTB-1435, 2017, résumé et rapport lus)",
+            "url": "https://edepot.wur.nl/413270",
+            "grade": "B"
+          },
+          {
+            "label": "Wageningen UR, Vergelijking tussen emissieloze teelt op steenwol en kokos watere (rapport GTB-1416, 2017, résumé lu)",
+            "url": "https://research.wur.nl/en/publications/vergelijking-tussen-emissieloze-teelt-op-steenwol-en-kokos-watere/",
+            "grade": "B"
+          },
+          {
+            "label": "Alberta Agriculture, Production of sweet bell peppers (poivron de serre)",
+            "url": "https://www.alberta.ca/production-of-sweet-bell-peppers.aspx",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
