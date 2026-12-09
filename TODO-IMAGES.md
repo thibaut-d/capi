@@ -3983,6 +3983,8 @@ Aucune photo libre posée : les quatre pages sont publiées avec des pictos. Deu
 
 ## Point sur les images — 2026-12-09
 
+Ce relevé précède la livraison du 2026-12-09. Les statuts des entrées font foi, et les 26 vignettes du diagnostic sont illustrées.
+
 - Le manifeste compte **662 images présentes et suivies par Git** (478 générées et 184 libres). Le guide en compte 188, dont 103 générées et 85 libres. Depuis le lot des douze écrans du 6 décembre, 22 photos libres se sont ajoutées au guide.
 - Les **183 demandes ouvertes** concernent le guide. La fiche « Limaces et escargots » affiche déjà une photo de limace. Dix autres demandes ont un visuel de réemploi repéré ci-dessous. Les 172 autres demandes restent à instruire, en commençant par une recherche de photo libre pour les signes et avec un seul visuel mutualisé par sujet quand il convient aux deux pages.
 - Aucun portrait de variété courante ne figure dans les demandes ouvertes. Les publications et les fichiers du dépôt servent de périmètre à ce point.
@@ -4010,3 +4012,17 @@ Aucune photo libre posée : les quatre pages sont publiées avec des pictos. Deu
 4. **Notions et histoire.** Les sujets où une carte, une mesure ou un repère de position apporte une information passent avant les scènes d’ambiance.
 
 Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’en nomment pas. L’entrée « Blumat » vise la page « Cônes d’arrosage en céramique » (`le-principe`). L’identifiant `l-air-du-terreau` a disparu de la page « Oxygène et germination » : revoir l’emplacement au moment d’y ajouter la comparaison.
+
+## Reprise des guides — 2026-12-09
+
+### guide/priming-commercial/tambour.webp
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
+- Écran : priming-commercial / le-tambour
+- Taille : 960 × 1200, vertical 4:5
+- Prompt : Un tambour rotatif de laboratoire en acier avec des graines claires de piment à l’intérieur, photographié en lumière douce sur fond ivoire.
+
+### guide/arrosage-pilote-par-capteurs/sonde-en-pot.webp
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
+- Écran : arrosage-pilote-par-capteurs / le-principe
+- Taille : 960 × 1200, vertical 4:5
+- Prompt : Un piment en pot avec une sonde d’humidité enfoncée près des racines, reliée à un boîtier posé à distance de l’eau, avec un tuyau de goutte-à-goutte.

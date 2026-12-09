@@ -191,14 +191,18 @@ lecture et d'ergonomie ; faisons-le correctement avec Opus ».
    - méthode : lots de 4 pages, un rédacteur par chapitre (consignes `tmp/guide-pages-brief.md`,
      `tmp/writer-template.md`, `tmp/parallel-rules.md`), relecture indépendante par lot, corrections,
      puis gate complet sur une copie propre (`tmp/gate-worktree.sh`) et `bash scripts/deploy-local.sh` ;
-   - état au 2026-12-10 (matin) : 688 pages sur main ; le site en ligne est au commit 2748018f (gate vert,
-     release 20261209T040416Z) : les quatorze zones climatiques, serre industrielle, matériel, sol vivant (lots 3 à 6),
-     biochar, hydroponie ; relus mais pas encore en ligne : sol7 ; en écriture : sol8 et la vague « partiels »
-     (`tmp/partiel-wave.md`, pages qui comblent les manques des pages PARTIEL de `tmp/plan-reste.md`) ;
-     sur les 175 ids du plan
-     ([guide-plan.md](docs/content/guide-plan.md) § 2) encore absents, le tri du 2026-12-09 en trouve 88 déjà
-     couverts sous un autre id, 30 partiels et 51 vraiment à écrire, dont les quatorze zones climatiques (en cours)
-     et le sol vivant de niveau 2 (tableau et lots : `tmp/plan-reste.md`, régénéré par `tmp/map-classify.mjs`) ;
+   - dernier déploiement consigné : commit `2748018f`, release `20261209T040416Z`. Il comprenait
+     les quatorze zones climatiques, la serre industrielle, le matériel, le biochar, l’hydroponie et
+     les lots 3 à 6 sur le sol vivant. Les corrections suivantes, jusqu’à `4c5cb4af`, ont été
+     relues, poussées et contrôlées dans la copie propre ;
+   - reprise du 2026-12-09 : « Chlore » et « Nickel, silicium et autres éléments discrets » dans
+     Nourrir, « Graines amorcées du commerce » dans Semer, « Arrosage piloté par capteurs » dans
+     Arroser. Les deux derniers guides ont leur illustration. Les thèmes « cuire des superhots »
+     et « vers Eisenia » sont couverts par « Manipuler un superhot », « Cuisson et piquant » et
+     « Un lombricomposteur à la maison » ;
+   - le recalcul du plan du 2026-12-09 laisse six sujets à écrire et un sujet partiel selon les
+     verdicts hérités, à confirmer en consultant les guides voisins. Détail local dans
+     `tmp/reprise-guides-dec09/plan-reste.md`, avec les sujets couverts sous un autre titre ;
    - les 45 pages à l'ancien format `body` sont toutes réécrites en écrans (dernier lot : conv-hydro,
      conv-culture, conv-especes) ;
    - `docs/content/climate-zones.md` dit encore « dix zones » (§ 4) et sa correspondance Köppen (§ 5, étape 3)

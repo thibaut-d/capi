@@ -1,0 +1,246 @@
+{
+  "id": "arrosage-pilote-par-capteurs",
+  "domain": "08-eau-et-arrosage",
+  "title": {
+    "fr": "Arrosage piloté par capteurs"
+  },
+  "level": 3,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras comment un capteur peut piloter l'arrosage, ce qui peut le tromper, et ce que disent les essais."
+  },
+  "brief": {
+    "fr": "Page du plan § 2.13 (niveau 3), verdict PARTIEL : « Tensiomètre » (un écran sur l'arrosage automatique) et « Mesurer l'humidité du sol » donnent les capteurs ; manque le pilotage automatique : bloquer ou déclencher, placement, réglage du seuil, pannes, sécurité. Sources lues (B) : UF/IFAS AE437 (pelouse et paysage, lue par navigateur piloté), Hawaii L-10, Oregon State EM 9868 (WebFetch, extrait), Cahn et Farrara, Almeida 2024 (texte), Coolong 2012 (résumé seul), Qi 2024. Aucune étude lue sur un pilotage par capteur d'un piment en pot : la page le dit. Les fiches UF et Oregon ne parlent pas du piment : pelouse, paysage, grandes cultures. Aucune marque. « Regarde tes pots chaque semaine » est une prudence. Sécurité électrique selon « Sécurité électrique et eau ». Illustration générée signalée au manifeste."
+  },
+  "body": [],
+  "related": [
+    "tensiometre",
+    "mesurer-l-humidite-du-sol",
+    "securite-electrique-et-eau",
+    "goutte-a-goutte",
+    "minuterie-et-programmateur",
+    "cones-d-arrosage-en-ceramique",
+    "reserve-d-eau-meches-et-ollas",
+    "le-test-du-doigt",
+    "quand-arroser",
+    "combien-arroser",
+    "accumulation-de-sels",
+    "panne-de-pompe",
+    "partir-en-vacances"
+  ],
+  "tags": [
+    "arrosage",
+    "capteur",
+    "automatique",
+    "humidite",
+    "securite"
+  ],
+  "screens": [
+    {
+      "id": "le-principe",
+      "icon": "timer",
+      "title": {
+        "fr": "Un capteur qui décide"
+      },
+      "text": {
+        "fr": "Un capteur lit l'humidité de la terre. Un boîtier compare ce chiffre à un seuil, puis laisse ou non l'eau couler."
+      },
+      "details": {
+        "text": {
+          "fr": "UF/IFAS : un système à sonde d'humidité du sol comprend une sonde plantée dans la terre et un boîtier où l'on règle un seuil d'humidité ; il se branche sur le programmateur d'un arrosage automatique, relié à une électrovanne. La sonde estime la teneur en eau d'après la façon dont la terre transmet l'électricité. Hawaii : certains tensiomètres peuvent aussi allumer l'arrosage à un chiffre choisi, pour une durée choisie, et ne repartent que quand ce chiffre est de nouveau atteint. Ces fiches parlent de pelouse, de paysage et de cultures de plein champ, pas d'un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Cardenas et coll., University of Florida IFAS, AE437, Smart irrigation controllers: how do soil moisture sensor systems work?",
+            "url": "https://edis.ifas.ufl.edu/publication/AE437",
+            "grade": "B"
+          },
+          {
+            "label": "Hensley et Deputy, University of Hawaii CTAHR, Using tensiometers for measuring soil water and scheduling irrigation (L-10, 1999)",
+            "url": "https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/L-10.pdf",
+            "grade": "B"
+          }
+        ]
+      },
+      "image": "guide/arrosage-pilote-par-capteurs/sonde-en-pot.webp"
+    },
+    {
+      "id": "deux-facons",
+      "icon": "check",
+      "title": {
+        "fr": "Bloquer ou déclencher"
+      },
+      "text": {
+        "fr": "Le plus courant bloque un arrosage prévu quand la terre est déjà humide. L'autre démarre l'eau quand c'est sec et l'arrête quand c'est assez humide."
+      },
+      "details": {
+        "text": {
+          "fr": "UF/IFAS : le type « bypass », le plus courant, laisse passer ou annule les cycles du programmateur selon la teneur en eau ; le type « à la demande » a deux seuils, un bas qui lance l'arrosage et un haut qui l'arrête."
+        },
+        "sources": [
+          {
+            "label": "Cardenas et coll., University of Florida IFAS, AE437, Smart irrigation controllers: how do soil moisture sensor systems work?",
+            "url": "https://edis.ifas.ufl.edu/publication/AE437",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "petit-coin",
+      "icon": "pin",
+      "title": {
+        "fr": "Il lit un petit coin"
+      },
+      "text": {
+        "fr": "Un adulte enfonce la sonde près des racines, avec la terre bien en contact. Le capteur ne sait pas si un autre pot est sec."
+      },
+      "details": {
+        "text": {
+          "fr": "UF/IFAS : enterrer la sonde dans la zone des racines, dans une terre représentative de ce qui est arrosé, sans vides d'air autour ; avec un seul capteur pour plusieurs zones, on choisit la zone la plus sèche. Oregon State : au moins deux endroits et deux profondeurs, dans la profondeur utile des racines, loin des bords et des zones détrempées. Aucune fiche lue ne dit où poser un capteur dans un pot de piment : « un seul capteur ne dit pas ce qui se passe dans un autre pot » est une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "Cardenas et coll., University of Florida IFAS, AE437, Smart irrigation controllers: how do soil moisture sensor systems work?",
+            "url": "https://edis.ifas.ufl.edu/publication/AE437",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, EM 9868, Soil moisture monitoring to support irrigation scheduling",
+            "url": "https://extension.oregonstate.edu/catalog/em-9868-soil-moisture-monitoring-support-irrigation-scheduling",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-seuil",
+      "icon": "ruler",
+      "title": {
+        "fr": "Le seuil se règle chez toi"
+      },
+      "text": {
+        "fr": "Règle le seuil avec un adulte, dans le terreau de ton pot. Le bon réglage dépend du terreau et du capteur."
+      },
+      "details": {
+        "text": {
+          "fr": "UF/IFAS : le réglage du seuil s'appelle l'étalonnage ; il se fait à la main ou automatiquement, et l'université recommande l'automatique parce qu'il donne un seuil propre au lieu ; il commence par saturer d'eau la terre autour de la sonde. Oregon State : l'étalonnage d'un capteur peut dépendre du sol, surtout riche en argile ou en matière organique. Cahn et Farrara : pour le poivron doux arrosé au goutte-à-goutte, un conseiller donne 15 à 25 cbar puis 25 à 35 cbar, un repère de conseiller et non un essai. Pour un piment en pot, voir « Tensiomètre »."
+        },
+        "sources": [
+          {
+            "label": "Cardenas et coll., University of Florida IFAS, AE437, Smart irrigation controllers: how do soil moisture sensor systems work?",
+            "url": "https://edis.ifas.ufl.edu/publication/AE437",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, EM 9868, Soil moisture monitoring to support irrigation scheduling",
+            "url": "https://extension.oregonstate.edu/catalog/em-9868-soil-moisture-monitoring-support-irrigation-scheduling",
+            "grade": "B"
+          },
+          {
+            "label": "Cahn et Farrara, University of California Cooperative Extension, Using tensiometers for scheduling irrigations of coastal vegetables",
+            "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2013-08/171009.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "se-trompe",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Il peut se tromper"
+      },
+      "text": {
+        "fr": "Un capteur peut se tromper, surtout dans une terre chargée en sels. Compare-le au doigt dans le même pot, plusieurs jours de suite."
+      },
+      "details": {
+        "text": {
+          "fr": "Qi et coll. 2024 (huit capteurs professionnels, un limon salé, laboratoire) : plus la terre est salée, plus les capteurs surestiment l'humidité ; ils sont corrects à 1,0 dS/m ou moins. Oregon State : les capteurs à capacité réagissent au sel et à la température, les blocs de plâtre se dissolvent, les capteurs à matrice granulaire demandent un réétalonnage, et le tensiomètre lâche au-delà de 70 à 85 cbar environ. Oregon State recommande de comparer les lectures à la terre sentie et à l'état des plantes. Cahn et Farrara : remplir un tensiomètre d'eau au moins une fois par mois. Ce ne sont pas des humidimètres de pot : voir « Mesurer l'humidité du sol »."
+        },
+        "sources": [
+          {
+            "label": "Qi et coll., Performance of Soil Moisture Sensors at Different Salinity Levels, Sensors 24(19), 2024",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11478466/",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, EM 9868, Soil moisture monitoring to support irrigation scheduling",
+            "url": "https://extension.oregonstate.edu/catalog/em-9868-soil-moisture-monitoring-support-irrigation-scheduling",
+            "grade": "B"
+          },
+          {
+            "label": "Cahn et Farrara, University of California Cooperative Extension, Using tensiometers for scheduling irrigations of coastal vegetables",
+            "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2013-08/171009.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-essais",
+      "icon": "science",
+      "title": {
+        "fr": "Ce que disent les essais"
+      },
+      "text": {
+        "fr": "Sous serre au Brésil, arroser plus tôt a amélioré la récolte. Dans un essai du Kentucky sur le poblano, les seuils testés n’ont pas changé le rendement de façon nette."
+      },
+      "details": {
+        "text": {
+          "fr": "Almeida et coll. 2024 : Capsicum frutescens et C. chinense en terre, sous une serre non climatisée, cinq seuils de 15 à 75 kPa ; le rendement baisse quand le seuil monte. Coolong et coll. 2012 (résumé seul lu) : poblano arrosé selon des tensiomètres, seuils de −30/−25 à −60/−55 kPa, rendement et qualité inchangés. Ni l'un ni l'autre n'est un piment en pot, et aucun essai lu ne règle un pilotage automatique pour un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Almeida et coll., Irrigação de pimentas-de-cheiro, Irriga 29 (2024)",
+            "url": "https://doi.org/10.15809/irriga.2024v29p343-355",
+            "grade": "B"
+          },
+          {
+            "label": "Coolong et coll., Soil water potential, environmental factors, and plant moisture status for poblano pepper grown using tensiometer-scheduled irrigation, Int. J. Veg. Sci. 18(2), 2012 (résumé)",
+            "url": "https://doi.org/10.1080/19315260.2011.591483",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "panne",
+      "icon": "search",
+      "title": {
+        "fr": "Une panne ne se voit pas"
+      },
+      "text": {
+        "fr": "Un capteur ou une pompe peut tomber en panne sans rien afficher. Par prudence, regarde et touche la terre de tes pots chaque semaine."
+      },
+      "details": {
+        "text": {
+          "fr": "Prudence de la page, non tirée d'une source : un système fermé ne voit que son capteur. Un capteur mal posé ou sale, une pile vide ou un tuyau bouché peuvent laisser une plante sans eau, ou l'inonder. UF/IFAS note que les systèmes à programmateur ont tendance à être réglés une fois puis oubliés. Pour une pompe qui s'arrête, voir « Panne de pompe » ; pour l'absence de quelques jours, « Partir en vacances »."
+        },
+        "sources": [
+          {
+            "label": "Cardenas et coll., University of Florida IFAS, AE437, Smart irrigation controllers: how do soil moisture sensor systems work?",
+            "url": "https://edis.ifas.ufl.edu/publication/AE437",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "shield",
+      "title": {
+        "fr": "Adulte, prise protégée, eau loin"
+      },
+      "text": {
+        "fr": "Un adulte branche le boîtier et la pompe sur une prise protégée, loin de l'eau. Si ça mouille, n'y touche plus et préviens un adulte."
+      },
+      "details": {
+        "text": {
+          "fr": "Règle du guide pour l'eau et l'électricité : voir « Sécurité électrique et eau ». Un adulte installe, branche et règle ; les câbles et les prises restent hors de portée de l'eau et des enfants. Un appareil ou un câble qui chauffe ou qui est abîmé : n'y touche plus, un adulte le remplace."
+        }
+      }
+    }
+  ]
+}
