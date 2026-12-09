@@ -1360,3 +1360,49 @@ Pages : compost, vermicompost, rapport-carbone-azote, choisir-son-paillage. Text
 - Garcia 2004, Bioresource Technology (DOI 10.1016/j.biortech.2004.02.006) et Thangarajan et coll. 2013 (DOI 10.1007/s11356-013-2191-y) : Crossref sans résumé ; non cités.
 - PMC9433303 (Berhe 2022) : page vide au robot (contrôle anti-robot) ; texte complet non lu, résumé seul.
 - Aucun essai lu ne compare un paillis carboné en surface à un paillis mélangé à la terre sur piment.
+
+## Réécriture en écrans : petit budget, méthode paresseuse, sol de cinq ans, ramassage (lot sol3, 2026-12-09)
+
+Pages : sol-vivant-a-petit-budget-luzerne-ortie-vers-et-paillage, le-sol-vivant-methode-paresseuse-ce-qu-on-ne-fait-plus, un-sol-qui-produit-depuis-cinq-ans-que-faire-rien-ou-presque, ramasser-ses-amendements-dehors-sans-ramener-de-parasites. Textes gardés dans `tmp/sol3/` et `tmp/solvivant3/` (hors git). Mode de lecture : fetch direct (texte HTML nettoyé) ; Crossref (`api.crossref.org`) pour les résumés et le contrôle des rétractations (champ `updated-by` vide pour Mejia Guerra 2018, Li 2025, Zhang 2024). **Aucune source lue ne mesure un sol vivant, un amendement bon marché, un paillage gratuit ou un sol de cinq ans sur un piment en pot.**
+
+### Lues
+
+- [Terre Vivante — En vidéo : comment faire du purin d'ortie ?](https://www.terrevivante.org/contenu/en-video-comment-faire-purin-ortie/) — association de jardinage bio ★ (C), fetch direct · page : petit budget (détails)
+  · Ce qu'on y prend : 1 kg d'ortie pour 10 litres d'eau, brassage quotidien, prêt quand la mousse cesse, 1 litre pour 4 litres d'eau à l'usage, bidons fermés un an ; orties non montées en graines. Jardin, pas pot de piment ; aucune dose reprise en texte visible.
+- [UC IPM — Burning and stinging nettles](https://ipm.ucanr.edu/PMG/PESTNOTES/pn74146.html) — fiche ★★ (B) · pages : petit budget, ramassage
+  · Ce qu'on y prend : poils qui irritent et cloquent, sensation de plus de 12 heures, gants pour arracher.
+- [N.C. Cooperative Extension (Beaufort) — Aminopyralids in compost](https://beaufort.ces.ncsu.edu/news/trashed-15/) — article de bénévole d'extension ★★ (B) · page : ramassage
+  · Ce qu'on y prend : herbicide persistant dans foin, paille, fumier et compost ; signes ; test de plantes sensibles 3 à 4 semaines ; environ 300 jours de compostage.
+- [Wisconsin Horticulture Extension — Safely using manure in the garden](https://hort.extension.wisc.edu/articles/safely-using-manure-garden/) — fiche ★★ (B) · page : ramassage
+  · Ce qu'on y prend : bactéries du fumier frais, un tas qui attend n'est pas fiable, délais de 120 et 90 jours avant récolte (règle du programme bio américain).
+- [UConn Extension — Compost, compost tea, and manure](https://homegarden.cahnr.uconn.edu/wp-content/uploads/sites/3479/2022/07/foodsafetycompostfactsheet6-14.pdf) — fiche ★★ (B), copie `tmp/conv-sol/uconn-compost.txt` relue · page : ramassage
+  · Ce qu'on y prend : pas de fumier frais au potager, même vieilli il peut porter E. coli, pas de crottes de chien ou de chat.
+- [RHS — Potentially harmful garden plants](https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants) — fiche ★★ (B) · pages : ramassage
+  · Ce qu'on y prend : ne pas manger une plante non comestible, gants et peau couverte, avis médical en cas de doute après ingestion.
+- [EPA — Healthy gardening practices to reduce exposure to lead-contaminated soil](https://www.epa.gov/lead/healthy-gardening-practices-reduce-exposure-lead-contaminated-soil) et [Oregon State — EC 1616](https://extension.oregonstate.edu/catalog/ec-1616-reducing-lead-hazard-gardens-play-areas) — fiches ★★ (B) · page : ramassage
+  · Ce qu'on y prend : plomb près des routes à fort trafic et des vieux murs peints, gants et mains lavées, contenants avec terre propre.
+- [LSU AgCenter — Can you reuse your potting soil?](https://www.lsuagcenter.com/articles/page1671725785873) — article ★★ (B), copie `tmp/solvivant3/lsu.txt` · pages : méthode paresseuse, cinq ans, ramassage
+  · Ce qu'on y prend : ne pas réutiliser la terre après une maladie ; terre au four 30 minutes à 175-200 °F sous alu (terre seulement, rien pour les feuilles).
+- [Oregon State — Fertilizing vegetables midsummer](https://extension.oregonstate.edu/news/fertilizing-vegetables-midsummer-gives-plants-boost) — fiche ★★ (B), copie `tmp/solvivant3/osu-mid.txt` · page : petit budget
+  · Ce qu'on y prend : granulés de luzerne efficaces mais lents, suivre l'étiquette.
+- [University of Minnesota Extension — Living soil, healthy garden](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden) — fiche ★★ (B), copie `tmp/sol-vivant/umn-living-soil.txt` · pages : méthode paresseuse, cinq ans
+  · Ce qu'on y prend : un travail excessif du sol détruit les micro-habitats et réveille les graines d'herbes ; ce qu'un test de terre donne.
+- [Penn State — Less is more](https://extension.psu.edu/less-is-more-how-to-apply-compost-in-your-vegetable-garden) et [Maryland — Organic matter and soil amendments](https://extension.umd.edu/resource/organic-matter-and-soil-amendments) — fiches ★★ (B), copies `tmp/solvivant3/` · page : cinq ans
+  · Ce qu'on y prend : couche mince de compost, phosphore en trop ; compost en toute saison, en top-dressing ou paillis.
+- [Mejia Guerra et coll. 2018](https://doi.org/10.1002/fsn3.757) — essai ★★★ (A), résumé via Crossref, CC BY 4.0 · pages : méthode paresseuse, cinq ans
+  · Ce qu'on y prend : quatre cultures de suite en conteneur, structure et enzymes maintenues, éléments dissous en baisse.
+- [Li et coll. 2025](https://doi.org/10.3390/agronomy15082010) et [Zhang et coll. 2024](https://doi.org/10.3390/plants13233387) — essais ★★★ (A), résumés via Crossref, CC BY 4.0 · page : cinq ans
+  · Ce qu'on y prend : six ans de piment en pot, rendement moins 42 % ; engrais vert et biochar en plein champ, rendement en hausse.
+- Autres sources de la page petit budget : NC State (Extension Gardener Handbook, ch. 2), Clemson (HGIC 1604), Minnesota (Mulching), Gürbüz 2024 (résumé via Crossref), UMD FS-1077 : déjà lues pour le lot conv-sol, voir la section précédente.
+- Pages de vendeurs et blogs (D), lus en texte : BuildASoil (5 things), KIS Organics (How to re-amend), Ecothrive (reusing living soil, top dressing), Le Potager Minimaliste, Pepper Geek (défi sans engrais, sans résultat final).
+
+### Tentés sans succès
+
+- KIS Organics, Containers vs raised beds : 403 ; non citée (le chiffre « 4 à 5 ans » du plan n'est pas repris).
+- Charles Dowding, No Dig FAQs : 403 ; non citée.
+- Living Soil MDV, Top 5 mistakes : page vide (erreur du site) ; non citée.
+- UMD, Understanding herbicide-contaminated compost : 404 ; non citée (la page NC la cite).
+- RHS, stinging nettles : 404 ; non citée.
+- Okada et Araki 2024 (culture pérenne du piment) : Crossref sans résumé ; non citée.
+- Congélateur 48 h et four à 80 °C pour des feuilles ou de la paille (consigne du plan) : aucune source lue ; la page ne les propose pas pour les feuilles.
+- Quarantaine de deux semaines avec pièges jaunes pour du compost ou des feuilles : aucune source lue ; la page donne une prudence, sans durée.

@@ -1,0 +1,307 @@
+{
+  "id": "ramasser-ses-amendements-dehors-sans-ramener-de-parasites",
+  "domain": "13-living-soil-et-no-till",
+  "title": {
+    "fr": "Ramasser ses amendements dehors sans ramener de parasites"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras quoi ramasser dehors, quoi laisser, et pourquoi un adulte le fait avec des gants."
+  },
+  "brief": {
+    "fr": "Page du chapitre Sol vivant et pleine terre, niveau 1. Forme « à faire / à éviter ». Dangers sourcés (B) : herbicide aminopyralide dans foin, paille et fumier (NC), microbes du fumier frais (Wisconsin, UConn), déjections de chiens et de chats (Cornell), plantes qui irritent ou intoxiquent (RHS, UC IPM), plomb près des routes et vieux murs peints (EPA, Oregon State). Terre chauffée au four : LSU (B), pour la terre seulement. Pas de source pour le congélateur ni pour les feuilles au four, dit tel quel. Sécurité : adulte, gants, mains lavées."
+  },
+  "body": [],
+  "related": [
+    "compost",
+    "vermicompost",
+    "choisir-son-paillage",
+    "sol-vivant-a-petit-budget-luzerne-ortie-vers-et-paillage",
+    "mettre-un-nouveau-plant-en-quarantaine",
+    "pieges-jaunes-et-bleus",
+    "hygiene-du-materiel",
+    "utiliser-des-gants",
+    "produits-de-culture-et-securite",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
+  ],
+  "tags": [
+    "sol vivant",
+    "amendement",
+    "ramassage",
+    "sécurité",
+    "parasites",
+    "compost"
+  ],
+  "screens": [
+    {
+      "id": "s-adulte",
+      "icon": "glove",
+      "title": {
+        "fr": "Un adulte, des gants"
+      },
+      "text": {
+        "fr": "Ramasser des matières dehors, c’est un travail d’adulte. Il met des gants, et chacun se lave les mains après."
+      },
+      "details": {
+        "text": {
+          "fr": "UMD FS-1077 (B) : les gants protègent les mains et on se lave les mains avant de manger. RHS (B) : gants et peau couverte pour désherber, et ne jamais manger une plante qui n’est pas une plante comestible connue. L’enfant ne ramasse pas seul : c’est une règle du guide. Si de la poussière ou de la terre touche l’œil : rince tout de suite à l’eau, et appelle un adulte en même temps. Ne frotte pas ton œil (voir « Que faire en cas de contact avec les yeux ? »)."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, FS-1077, Food safety in your school gardens, classrooms and greenhouses",
+            "url": "https://extension.umd.edu/resource/food-safety-your-school-gardens-classrooms-and-greenhouses-fs-1077",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, Potentially harmful garden plants",
+            "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell Waste Management Institute, Small scale or backyard composting",
+            "url": "https://cwmi.css.cornell.edu/smallscale.htm",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-quoi",
+      "icon": "basket",
+      "title": {
+        "fr": "Quoi ramasser, quoi laisser"
+      },
+      "text": {
+        "fr": "Prends ce qu’un adulte reconnaît et sait d’où il vient. Laisse le reste sur place."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Feuilles mortes d’arbres qu’un adulte reconnaît"
+          },
+          {
+            "fr": "Paille sans graines dont on connaît l’origine"
+          },
+          {
+            "fr": "Ortie avant les graines, avec des gants"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Crottes d’animaux, fumier frais"
+          },
+          {
+            "fr": "Une plante qu’on ne reconnaît pas"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Liste de la page, tirée des fiches de cette page. Maryland (B) : pour le compost, des feuilles, des tontes et des fleurs coupées, mais ni plante malade ou infestée, ni fumier, ni crottes d’animaux, ni restes de cuisine. UConn (B) : pas de crottes d’animaux dans un compost de jardin. « Un adulte reconnaît la plante » est une prudence de la page, appuyée par RHS (B) : ne pas manger de plante non comestible. Par prudence, on laisse aussi les tontes d’une pelouse traitée et toute plante qui semble malade. Feuilles ou terre prises au bord d’une route : voir plus bas."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, FS-1077, Food safety in your school gardens, classrooms and greenhouses",
+            "url": "https://extension.umd.edu/resource/food-safety-your-school-gardens-classrooms-and-greenhouses-fs-1077",
+            "grade": "B"
+          },
+          {
+            "label": "UConn Extension, Compost, compost tea, and manure: food safety implications in the vegetable garden",
+            "url": "https://homegarden.cahnr.uconn.edu/wp-content/uploads/sites/3479/2022/07/foodsafetycompostfactsheet6-14.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, Potentially harmful garden plants",
+            "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell Waste Management Institute, Small scale or backyard composting",
+            "url": "https://cwmi.css.cornell.edu/smallscale.htm",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-herbicide",
+      "icon": "flask",
+      "title": {
+        "fr": "Foin et paille : le piège"
+      },
+      "text": {
+        "fr": "Du foin, de la paille ou du fumier ramassés peuvent garder un herbicide actif. Il tord les feuilles des plantes sensibles."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Un adulte sème des haricots dans la matière"
+          },
+          {
+            "fr": "Sème aussi dans une terre sûre"
+          },
+          {
+            "fr": "Regarde 3 à 4 semaines"
+          },
+          {
+            "fr": "Feuilles tordues : n’utilise pas la matière"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "N.C. Cooperative Extension (B, article de bénévole) : les aminopyralides sont persistants, restent actifs après être passés dans un animal et après compostage ; signes : feuilles tordues ou en cuillère, croissance freinée. Un test : semer des tomates ou des haricots dans la matière et dans une terre sûre, regarder 3 à 4 semaines. Ils notent environ 300 jours de compostage, retourné et humide, pour que le produit se dégrade."
+        },
+        "sources": [
+          {
+            "label": "N.C. Cooperative Extension (Beaufort), The hidden danger in your garden: aminopyralids in compost (2024)",
+            "url": "https://beaufort.ces.ncsu.edu/news/trashed-15/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-fumier",
+      "icon": "shield",
+      "title": {
+        "fr": "Pas de fumier frais"
+      },
+      "text": {
+        "fr": "Du fumier ramassé dehors peut porter des microbes dangereux. Le laisser en tas ne suffit pas à les détruire."
+      },
+      "details": {
+        "text": {
+          "fr": "Wisconsin (B) : le fumier frais peut contenir des bactéries comme E. coli, un tas qui attend n’est pas un moyen fiable de les détruire, et il faut un vrai compostage chaud ; un délai de 120 jours entre l’épandage et la récolte existe pour les légumes dont la partie mangée touche le sol, 90 jours sinon, pour un potager. UConn (B) : appliquer du fumier frais sur un potager de fruits ou légumes n’a pas de sens pour la sécurité des aliments, et même un fumier vieilli peut porter E. coli. Cornell (B) : éviter les crottes de chien et de chat. Pour un piment en pot, aucun délai n’est repris : on n’en ramasse pas."
+        },
+        "sources": [
+          {
+            "label": "Wisconsin Horticulture Extension, Safely using manure in the garden",
+            "url": "https://hort.extension.wisc.edu/articles/safely-using-manure-garden/",
+            "grade": "B"
+          },
+          {
+            "label": "UConn Extension, Compost, compost tea, and manure: food safety implications in the vegetable garden",
+            "url": "https://homegarden.cahnr.uconn.edu/wp-content/uploads/sites/3479/2022/07/foodsafetycompostfactsheet6-14.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell Waste Management Institute, Small scale or backyard composting",
+            "url": "https://cwmi.css.cornell.edu/smallscale.htm",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-plantes",
+      "icon": "leaf",
+      "title": {
+        "fr": "Plantes qui piquent ou intoxiquent"
+      },
+      "text": {
+        "fr": "L’ortie pique, et d’autres plantes irritent la peau ou rendent malade si on les mange. Un adulte reconnaît la plante avant de la couper."
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM (B) : les poils de l’ortie irritent et peuvent cloquer, gants pour l’arracher. RHS (B) : si ce n’est pas une plante comestible, ne la mange pas ; certaines plantes brûlent ou irritent la peau, gants et peau couverte ; en cas de doute après une ingestion, avis médical tout de suite. Si l’adulte hésite, il laisse la plante."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Burning and stinging nettles",
+            "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn74146.html",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, Potentially harmful garden plants",
+            "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-terre",
+      "icon": "pin",
+      "title": {
+        "fr": "Terre au bord d’une route"
+      },
+      "text": {
+        "fr": "Par prudence, ne ramasse pas de terre près d’une route passante ou d’un vieux mur peint. Elle peut contenir du plomb."
+      },
+      "details": {
+        "text": {
+          "fr": "EPA (B) et Oregon State (B) : les sols près des routes à fort trafic et des maisons anciennes peintes peuvent contenir plus de plomb, d’où la consigne de cultiver loin de ces sources, ou en contenants avec de la terre propre. Ces fiches parlent de la terre ; pour des feuilles ou de la paille ramassées là, rien n’est mesuré, et la prudence est celle de la page."
+        },
+        "sources": [
+          {
+            "label": "EPA, Healthy gardening practices to reduce exposure to lead-contaminated soil",
+            "url": "https://www.epa.gov/lead/healthy-gardening-practices-reduce-exposure-lead-contaminated-soil",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Reducing lead hazard in gardens and play areas (EC 1616)",
+            "url": "https://extension.oregonstate.edu/catalog/ec-1616-reducing-lead-hazard-gardens-play-areas",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-chauffer",
+      "icon": "fire",
+      "title": {
+        "fr": "Chauffer la terre au four ?"
+      },
+      "text": {
+        "fr": "Pour de la terre ramassée, une fiche propose le four, avec un adulte. Pour des feuilles ou de la paille, aucune méthode sourcée."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Terre : une fiche, 30 minutes, couverte"
+          },
+          {
+            "fr": "Feuilles, paille : pas de méthode lue"
+          },
+          {
+            "fr": "Congélateur : pas de source lue"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "LSU (B) : pour de la terre usagée, retirer les insectes, la mettre dans un plat allant au four, couvrir d’alu et cuire 30 minutes à 175–200 °F (environ 80 à 95 °C) ; la maison peut sentir la terre ; le micro-ondes est aussi cité. Rien de lu ne donne une durée pour des feuilles ou un congélateur, et la page ne les propose pas. Un adulte surveille le four : par prudence, pas de matière sèche qui peut s’enflammer."
+        },
+        "sources": [
+          {
+            "label": "LSU AgCenter, Can you reuse your potting soil? (2022)",
+            "url": "https://www.lsuagcenter.com/articles/page1671725785873",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-quarantaine",
+      "icon": "clock",
+      "title": {
+        "fr": "À l’écart, puis on regarde"
+      },
+      "text": {
+        "fr": "Par prudence, garde ce que tu as ramassé dehors à l’écart de tes plants. Regarde si des petites bêtes en sortent avant de l’utiliser."
+      },
+      "details": {
+        "text": {
+          "fr": "Prudence de la page : aucune source lue ne mesure un temps de mise à l’écart pour du compost ou des feuilles. Pour un plant neuf, le repère de jardiniers est d’au moins deux semaines (voir « Mettre un nouveau plant en quarantaine »). Les pièges jaunes servent à repérer des insectes volants, pas à les régler à eux seuls (voir « Pièges jaunes et bleus »). Un doute sur un ravageur : service de conseil agricole."
+        },
+        "sources": []
+      }
+    }
+  ]
+}
