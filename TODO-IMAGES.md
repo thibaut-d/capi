@@ -2338,7 +2338,7 @@ Les visuels créés portent leur prompt ImageGen intégré dans le manifeste. Le
 Aucune photo libre trouvée sur Wikimedia Commons pour ces trois symptômes (recherches : œdème de feuille de piment, fruit de piment déformé, plant mou après rempotage). Les cartes d'entrée de Plant Doctor pour les cloques et les fruits déformés n'ont pas encore d'image : l'ajouter dans `packages/content/doctor/entry.json` avec la même image. La page du choc n'a pas de carte d'entrée (elle s'ouvre depuis « Feuilles molles qui tombent »).
 
 ### guide/plant-doctor/fruits-deformes/fruit-aplati.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : fruits-deformes / écran ce-que-tu-vois
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2346,7 +2346,7 @@ Aucune photo libre trouvée sur Wikimedia Commons pour ces trois symptômes (rec
 - Brief initial : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies, couleurs riches et naturelles, un seul sujet net au centre, grande zone calme pour le texte. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque, aucune main. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Paysage 4:3, 1200 × 900. Sujet : Un poivron doux vert sur le plant, nettement aplati et bosselé, à côté d'un fruit de forme normale pour comparaison, sur fond de feuillage flou. Sévérité modérée, symptôme lisible au centre.
 
 ### guide/plant-doctor/cloques-sous-les-feuilles/oedeme-sous-la-feuille.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : cloques-sous-les-feuilles / écran ce-que-tu-vois
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2354,7 +2354,7 @@ Aucune photo libre trouvée sur Wikimedia Commons pour ces trois symptômes (rec
 - Brief initial : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies, couleurs riches et naturelles, un seul sujet net au centre, grande zone calme pour le texte. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque, aucune main. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Paysage 4:3, 1200 × 900. Sujet : Le dessous d'une feuille de piment vert, retournée, couvert de petites bosses brunes et liégeuses en relief, surtout près du bord, sans insecte, sans toile, sans trou. Le dessus de la feuille reste vert et sain.
 
 ### guide/plant-doctor/choc-apres-rempotage/plant-mou.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : choc-apres-rempotage / écran ce-que-tu-vois
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2366,7 +2366,7 @@ Aucune photo libre trouvée sur Wikimedia Commons pour ces trois symptômes (rec
 Aucune photo libre vérifiée pour ces deux écrans : picto en attendant.
 
 ### guide/plant-doctor/chute-des-jeunes-fruits/petit-fruit-tombe.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : chute-des-jeunes-fruits / écran ce-que-tu-vois
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2374,7 +2374,7 @@ Aucune photo libre vérifiée pour ces deux écrans : picto en attendant.
 - Brief initial : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies, couleurs riches et naturelles, un seul sujet net au centre, grande zone calme pour le texte. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque, aucune main. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Paysage 4:3, 1200 × 900. Sujet : Un tout petit fruit vert de piment, de la taille d'un pouce, tombé sur le terreau d'un pot, avec sa petite tige et le calice (la collerette verte), un plant de piment flou à l'arrière-plan. Éclairage doux de rebord de fenêtre, fond neutre.
 
 ### guide/plant-doctor/carence-ou-exces-d-eau/terreau-sec-et-mouille.webp
-- Statut : todo
+- Statut : done — 2026-12-09, réemploi de `guide/la-routine-que-regarder-chaque-jour-chaque-semaine/feuilles-molles.webp`
 - Écran : carence-ou-exces-d-eau / écran ce-qui-aide-a-trancher
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -3305,7 +3305,7 @@ Aucune photo libre posée. Trois images seraient utiles.
 La photo de chlorose entre les nervures reste sur « Jaunissement entre les nervures » et « Lire les feuilles d'un piment ». Une image serait utile pour « Feuilles pâles ».
 
 ### guide/plant-doctor/feuilles-pales/feuille-vert-clair.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : feuilles-pales / pale (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
