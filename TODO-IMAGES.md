@@ -2458,7 +2458,7 @@ Aucune photo libre vérifiée pour ces écrans : picto en attendant.
 Photo libre posée : « Oïdium » (vrai piment, Commons, CC BY 3.0). Aucune photo libre de piment trouvée pour la fonte des semis (Commons : haricot, basilic, roquette seulement) : picto en attendant.
 
 ### guide/fonte-des-semis/plantule-effondree.webp
-- Statut : todo
+- Statut : done — 2026-12-09, réemploi de `guide/plant-doctor/tige-noire-ou-molle/fonte-des-semis.webp`
 - Écran : fonte-des-semis / écran ce-que-tu-vois
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2470,7 +2470,7 @@ Photo libre posée : « Oïdium » (vrai piment, Commons, CC BY 3.0). Aucune pho
 Photos libres posées : « Botrytis » (poivron rouge, Commons, CC BY-SA 3.0), « Anthracnose des fruits » (piment fort décrit comme atteint, CC BY-SA 4.0), « Maladies bactériennes » (feuille de piment décrite comme atteinte, CC0). Aucune photo libre trouvée pour la pourriture du collet du piment (Commons : seulement des scans de livres anciens) : picto en attendant.
 
 ### guide/pourriture-du-collet-phytophthora/collet-pourri.webp
-- Statut : todo
+- Statut : done — 2026-12-09, réemploi de `guide/plant-doctor/tige-noire-ou-molle/lesion-au-pied.webp`
 - Écran : pourriture-du-collet-phytophthora / écran ce-que-tu-vois
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2534,7 +2534,7 @@ Photos libres posées (Commons, licence et auteur lus par l'API) : fleur de roco
 - Écran : les-especes-cultivees / la-fleur (comparatif)
 
 ### guide/les-especes-cultivees/une-fleur-d-annuum.webp
-- Statut : todo
+- Statut : done — 2026-12-09, réemploi de `guide/anatomie-d-une-fleur-de-piment/la-fleur-vue-de-pres.webp`
 - Écran : les-especes-cultivees / l-annuum
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2810,7 +2810,7 @@ Trois pages reprennent une photo libre déjà au manifeste (toile de tétranyque
 - Prompt : Photographie éditoriale réaliste, objectif macro, lumière naturelle douce. Une tige de piment en pot avec, près d'un nœud, de petites bosses brunes, plates et ovales, collées à la tige, et un amas blanc cotonneux de cochenilles farineuses un peu plus bas ; quelques gouttes brillantes de miellat sur une feuille. Fond neutre calme. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
 
 ### guide/limaces-et-escargots/limace-sur-piment.webp
-- Statut : todo
+- Statut : done — 2026-12-09, réemploi de `organisms/limace/hero.webp`
 - Écran : limaces-et-escargots / ce-que-tu-vois
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2846,7 +2846,7 @@ Trois pages reprennent une photo libre déjà au manifeste (toile de tétranyque
 - Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Un bac auto-irrigant en plastique, ouvert sur le côté pour montrer l'intérieur : un réservoir d'eau au fond, un panier de terreau qui y trempe comme une mèche, le terreau au-dessus avec un jeune plant de piment, un trou de trop-plein sur le côté. Fond neutre calme. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
 
 ### guide/le-premier-rempotage/motte-sur-la-cuillere.webp
-- Statut : todo
+- Statut : done — 2026-12-09, réemploi de `guide/rempoter-sans-stresser-la-plante/sortir.webp`
 - Écran : le-premier-rempotage / les-gestes (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -3035,7 +3035,7 @@ Aucune image posée : pictos. Entrées au format de TODO-IMAGES.md, à fusionner
 Aucune photo libre posée. Deux images seraient utiles.
 
 ### guide/quand-commencer-a-fertiliser/vraies-feuilles.webp
-- Statut : todo
+- Statut : done — 2026-12-09, réemploi de `guide/les-stades-de-developpement-en-images/vraies-feuilles.webp`
 - Écran : quand-commencer-a-fertiliser / le-repere (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -3043,7 +3043,7 @@ Aucune photo libre posée. Deux images seraient utiles.
 - Prompt : Photographie macro éditoriale réaliste, lumière naturelle douce. Un jeune plant de piment dans un petit pot de terreau : deux feuilles rondes et épaisses à la base, et au-dessus plusieurs paires de feuilles allongées en forme de feuille de piment, de plus en plus grandes vers le haut. Fond calme. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
 
 ### guide/quand-commencer-a-fertiliser/sac-de-terreau.webp
-- Statut : todo
+- Statut : done — 2026-12-09, réemploi de `guide/choisir-son-terreau/lire-le-sac.webp`
 - Écran : quand-commencer-a-fertiliser / trois-departs (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -3107,7 +3107,7 @@ Aucune photo libre posée. Trois images seraient utiles ; aucun texte dans l'ima
 - Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Gros plan sur un godet de terreau dont sort une jeune tige de piment courbée en arc, comme le manche d'une canne, la graine encore au bout. Fond calme. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
 
 ### guide/de-la-graine-aux-cotyledons/cotyledons.webp
-- Statut : todo
+- Statut : done — 2026-12-09, réemploi de `guide/les-stades-de-developpement-en-images/deux-feuilles.webp`
 - Écran : de-la-graine-aux-cotyledons / les-cotyledons (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -3205,7 +3205,7 @@ Aucune photo libre posée. Une image serait utile.
 Pages : recolter-sans-abimer-la-plante, faire-des-flocons, faire-un-moulin-a-piment, manipuler-de-la-poudre-de-piment. Toutes n'ont que des pictos ; aucune photo libre cherchée (l'agent ne voit pas l'écran, aucun besoin bloquant).
 
 ### guide/recolter-sans-abimer-la-plante/le-geste.webp
-- Statut : todo
+- Statut : done — 2026-12-09, réemploi de `guide/comment-recolter/couper-avec-un-petit-bout-de-queue.webp`
 - Taille : 1600 px de large, vertical 4:5
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (ambiance seulement)
@@ -3337,14 +3337,14 @@ Aucune photo libre pour ces quatre pages : pictos, deux images seraient utiles.
 Pages : nouaison, charge-en-fruits, accelerer-la-maturation-en-fin-de-saison, liege-et-stries-sur-les-fruits-corking. Toutes n'ont que des pictos ; aucune photo libre trouvée pour le liège (recherche Commons sans résultat).
 
 ### guide/liege-et-stries-sur-les-fruits-corking/fines-lignes.webp
-- Statut : todo
+- Statut : done — 2026-12-09, réemploi de `guide/plant-doctor/fruits-fendus/fruit-liege.webp`
 - Taille : 1600 px de large, vertical 4:5
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (ambiance seulement)
 - Prompt : Macro photoréaliste d'un jalapeño vert foncé mûrissant, sur la plante, avec de fines lignes brun clair sèches et bouchonnées, longues et fines comme des vergetures, surtout autour de l'épaule près de la queue. La peau reste intacte et lisse entre les lignes, aucune fente ouverte, aucune moisissure. Lumière naturelle douce, fond de feuillage flou. Aucun texte dans l'image.
 
 ### guide/nouaison/fleur-et-ovaire.webp
-- Statut : todo
+- Statut : done — 2026-12-09, réemploi de `guide/les-stades-de-developpement-en-images/le-petit-fruit.webp`
 - Taille : 1600 px de large, vertical 4:5
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (ambiance seulement)
@@ -3580,7 +3580,7 @@ Les quatre pages sont publiées avec un picto. Une image serait utile aux écran
 - Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Le bas d'une tige de plant de piment coupée en long, posée sur une planche claire : l'intérieur montre des vaisseaux bruns, l'écorce extérieure reste verte et saine. Aucun texte dans l'image.
 
 ### guide/aleurodes-mouches-blanches/dessous-de-feuille.webp
-- Statut : todo
+- Statut : done — 2026-12-09, réemploi de `guide/plant-doctor/petites-betes-sous-les-feuilles/aleurodes.webp`
 - Écran : aleurodes-mouches-blanches / dessous (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -3618,7 +3618,7 @@ Les quatre pages utilisent des photos déjà au manifeste (fiches Puceron, Thrip
 # Entrées TODO-IMAGES à reporter (lot conv-culture, 2026-12-09)
 
 ### guide/eviter-les-plantules-qui-filent/deux-plantules.webp
-- Statut : todo
+- Statut : done — 2026-12-09, réemploi de `guide/les-premieres-semaines/le-plant-file.webp`
 - Taille : 1600 px de large, horizontal 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Prompt : Deux godets côte à côte sur fond ivoire. À gauche une plantule de piment courte, trapue, tige droite et épaisse. À droite une plantule longue, fine et penchée, grands écarts entre ses feuilles. Même âge, même terreau, lumière douce, aucun texte.
@@ -3676,7 +3676,7 @@ Les quatre pages utilisent des photos déjà au manifeste (fiches Puceron, Thrip
 - Prompt : Photographie éditoriale réaliste, sur fond neutre clair, de cinq piments alignés du plus doux au plus fort : un poivron, un habanero orange, un Bhut Jolokia, un Trinidad Moruga Scorpion, un Carolina Reaper. Même éclairage doux, pas de texte, pas de main, proportions réalistes.
 
 ### guide/ou-se-trouve-la-capsaicine/coupe-du-fruit.webp
-- Statut : todo
+- Statut : done — 2026-12-09, réemploi de `guide/retirer-graines-et-placenta/piment-ouvert.webp`
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Prompt : Macro photographie réaliste d'un piment rouge coupé en deux dans la longueur sur une planche claire, le placenta blanc qui porte les graines nettement visible, quelques graines jaunes, la chair rouge autour. Lumière naturelle douce, pas de texte, pas de main.
@@ -3746,7 +3746,7 @@ Aucune photo libre posée : les quatre pages sont publiées avec des pictos. Deu
 Aucune photo libre posée. Trois images seraient utiles (pictos en attendant).
 
 ### guide/substrat-trop-sec/terreau-decolle-du-bord.webp
-- Statut : todo
+- Statut : done — 2026-12-09, réemploi de `guide/arroser-en-terreau/terreau-decolle-du-bord.webp`
 - Écran : substrat-trop-sec / ce-que-tu-vois (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -3871,7 +3871,7 @@ Aucune photo libre posée : les quatre pages sont publiées avec des pictos. Deu
 - Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Une boîte alimentaire transparente à couvercle clair contenant six petits godets percés de terreau de semis, chacun avec une minuscule pousse de piment, posée sur une table en bois près d'une fenêtre. Aucun texte, aucun chiffre, aucune lettre, aucune marque.
 
 ### guide/pulverisateur/pluie-fine-sur-semis.webp
-- Statut : todo
+- Statut : done — 2026-12-09, réemploi de `guide/arroser-une-plantule/brumiser.webp`
 - Écran : pulverisateur / semis (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -3883,13 +3883,13 @@ Aucune photo libre posée : les quatre pages sont publiées avec des pictos. Deu
 Aucune photo libre posée. Une image serait utile pour deux pages (pictos en attendant).
 
 ### guide/les-cotyledons/deux-feuilles.webp
-- Statut : todo
+- Statut : done — 2026-12-09, réemploi de `guide/les-stades-de-developpement-en-images/deux-feuilles.webp`
 - Taille : 1600 px de large, vertical 4:5
 - Style : photoréaliste (style commun de la charte § 2)
 - Prompt : Une jeune plantule de piment sortie de terre, tige fine, deux cotylédons verts bien ouverts et, au centre, une toute petite paire de vraies feuilles qui commence à pousser, godet de terreau, fond neutre ivoire, lumière douce, aucun texte.
 
 ### guide/les-premieres-vraies-feuilles/au-dessus.webp
-- Statut : todo
+- Statut : done — 2026-12-09, réemploi de `guide/les-stades-de-developpement-en-images/vraies-feuilles.webp`
 - Taille : 1600 px de large, vertical 4:5
 - Style : photoréaliste
 - Prompt : Plantule de piment vue de trois quarts, deux cotylédons en bas et deux premières vraies feuilles plus grandes au-dessus, godet de terreau, fond neutre ivoire, lumière douce, aucun texte.
@@ -3913,7 +3913,7 @@ Aucune photo libre posée. Une image serait utile pour deux pages (pictos en att
 Aucune photo libre posée : les quatre pages sont publiées avec des pictos. Deux images seraient utiles.
 
 ### guide/autopollinisation/fleur-parfaite-etamines-pistil.webp
-- Statut : todo
+- Statut : done — 2026-12-09, réemploi de `guide/anatomie-d-une-fleur-de-piment/la-fleur-vue-de-pres.webp`
 - Écran : autopollinisation / une-fleur-deux-sexes (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
