@@ -321,3 +321,26 @@ Lectures du 2026-12-09. Recherches PubMed et web : aucune étude sur plusieurs g
 ### Réserves (lot divers1)
 
 - La page ne conseille rien : elle dit l'inconnu. Un schéma du plant à greffes multiples serait utile (voir `tmp/todo-images-divers1.md`).
+
+
+## Lot part4 (2026-12-09) — greffe par épissure, suivre une lignée
+
+Pages : `greffe-par-epissure-le-protocole-et-la-chambre-de-cicatrisation`, `suivre-une-lignee`. Copies de travail dans `tmp/part4-*` (hors git). `etiqueter-ses-croisements` non écrite : déjà couverte par « Plante mère et plante père » (écran sur l'ordre des noms) et « Croiser deux variétés » (étiquette sur le pédicelle, deux parents, date).
+
+- [Ohio State University Extension, Bulletin 950, Grafting Guide, 3e édition (Hu, Bumgarner, Young, Short, Wolfe, Soltan, Kleinhenz)](https://horticulture.oregonstate.edu/sites/agscid7/files/horticulture/oregon-vegetables/pictorial-guide-tomato-grafting.pdf) — **B** · PDF lu en entier (`pdftotext`, `tmp/part4-osu.txt`) : épissure du piment (coupe à 45-75 degrés environ 5 mm sous les cotylédons, tiges de 1,5 à 2,5 mm, clips, colle), chambre (plus de 90 % d'humidité, 21-27 °C nuit et 29 °C jour, guérison du piment environ 15 jours), causes d'échec, jonction à 2,5 cm au-dessus du sol. Le fichier hébergé par Oregon State est bien le bulletin d'Ohio State (page de titre).
+- [Washington State University Extension, Vegetable Grafting: The Healing Chamber, FS051E (2011)](https://wpcdn.web.wsu.edu/wp-extension/uploads/sites/2056/2023/05/Vegetable-Graftin-Healing-Chamber.pdf) — **B** · PDF lu (`tmp/part4-wsu-chamber.txt`) ; aubergine, tomate, pastèque, pas le piment.
+- [Lincoln University Cooperative Extension, How to Build a Healing Chamber for Grafted Vegetables, GS04-A-2017](https://www.lincolnu.edu/_files/publications/how-to-build-a-healing-chamber-for-grafted-vegetables-gs04a2017.pdf) — **B** · PDF lu (`tmp/part4-lincoln.txt`) ; légumes greffés en général.
+- [Nagila, Crosby et Leskovar, HortScience 60(1), 2025](https://doi.org/10.21273/HORTSCI18132-24) — **A** · texte intégral déjà lu (`tmp/gf/hortsci-2025.txt`) ; Crossref : aucun retrait.
+- [Iowa State University, Plant Breeding Methods, chapitre Inbreeding](https://iastate.pressbooks.pub/plantbreedingmethods/chapter/inbreeding/) — **B** · texte lu (`tmp/repro-isu.txt`) ; famille F2:3, F3:4, méthode généalogique.
+- [Gomes et al., Selection Strategy for Breeding Pepper Lines with Ornamental Potential, Horticulturae 11(7), 789, 2025](https://doi.org/10.3390/horticulturae11070789) — **A** · texte lu (`tmp/repro-gomes.txt`) ; Crossref : aucun retrait.
+- [Bosland, Iglesias et Gonzalez, 'NuMex Joe E. Parker' chile, HortScience 28(4), 1993](https://cpi.nmsu.edu/_assets/documents/JoeEParker.full_.pdf) — **B** · déjà lu (`tmp/repro-parker2.txt`).
+
+### Tentés sans succès (part4)
+
+- Oklahoma State University Extension, Introduction to Vegetable Grafting : 403 aux robots, non citée.
+- Ohio State, page web du Grafting Guide (u.osu.edu) : lue, mais ne donne que l'aperçu en trois étapes ; le détail vient du bulletin PDF.
+
+### Réserves (part4)
+
+- Aucune source lue ne teste une greffe ni une chambre de cicatrisation à la maison pour un piment ; les guides sont ceux de pépinières. Les consignes de lumière divisent les sources (noir 3 jours, noir total, ou tamisé).
+- Aucune source lue ne décrit un carnet de lignée : numéros, colonnes et arbre sont des choix de la page, dits dans les détails.

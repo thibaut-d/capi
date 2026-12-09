@@ -1,0 +1,240 @@
+{
+  "id": "suivre-une-lignee",
+  "domain": "26-reproduction-bouturage-hybridation",
+  "title": {
+    "fr": "Suivre une lignée"
+  },
+  "level": 3,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras comment garder le lien entre chaque plant, ses graines et ses descendants, génération après génération."
+  },
+  "brief": {
+    "fr": "Carnet de lignée, après Génération F1, Génération F2 et Stabiliser une variété (qui donne déjà la méthode généalogique et « un pot par famille »). Ne pas répéter : cette page ajoute seulement la tenue du registre. Appuis : Iowa State, Plant Breeding Methods, chapitre Inbreeding (B, texte lu : chaque lignée remonte à un seul plant F2, notation F2:3 et F3:4, famille) ; Gomes et collègues 2025 (A, texte lu : plants F2 choisis sur des traits fixés d'avance, graines semées à part en rangées, 30 familles de huit plants, schéma où les plants choisis sont surlignés) ; Bosland et collègues 1993 (B, lu : un seul plant S3, ligne 271, multiplié). Aucune source lue ne décrit un carnet de lignée : numéros, colonnes et dessin en arbre sont des choix de la page, dits visiblement. Étiquettes et ordre mère père : renvoi vers Étiqueter ses plants et Plante mère et plante père, sans les répéter. Sources : sources/guide/26-reproduction-bouturage-hybridation/sources.md, section Lot part4 (2026-12-09)."
+  },
+  "body": [],
+  "related": [
+    "generation-f1",
+    "generation-f2",
+    "stabiliser-une-variete",
+    "etiqueter-ses-plants",
+    "plante-mere-et-plante-pere",
+    "isoler-une-fleur",
+    "croiser-deux-varietes",
+    "tenir-un-journal-de-culture",
+    "lignee-stable"
+  ],
+  "tags": [
+    "lignée",
+    "carnet",
+    "sélection",
+    "génération",
+    "généalogie"
+  ],
+  "screens": [
+    {
+      "id": "pourquoi",
+      "icon": "lineage",
+      "title": {
+        "fr": "Pourquoi garder la trace ?"
+      },
+      "text": {
+        "fr": "Dans une sélection, chaque famille descend d'un seul plant. Sans carnet, tu ne sais plus quelle graine vient de quel plant."
+      },
+      "details": {
+        "text": {
+          "fr": "Iowa State, Plant Breeding Methods, chapitre Inbreeding (B) : la méthode généalogique, avec la descendance d'un plant isolé, est l'une des méthodes qui garantissent que chaque lignée remonte à un plant F2 différent. Le chapitre dit aussi qu'elle demande plus de travail que le mélange des graines. Le texte parle de plantes cultivées en général (haricot, arachide, blé), pas du piment. « Sans carnet, tu ne sais plus » est une déduction de bon sens de la page : aucune source lue ne mesure ce qui se perd sans registre. Pour la méthode elle-même, voir « Stabiliser une variété »."
+        },
+        "sources": [
+          {
+            "label": "Iowa State University, Plant Breeding Methods (Fehr et Suza), chapitre Inbreeding",
+            "url": "https://iastate.pressbooks.pub/plantbreedingmethods/chapter/inbreeding/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-numero",
+      "icon": "label",
+      "title": {
+        "fr": "Un numéro par plant"
+      },
+      "text": {
+        "fr": "Donne un numéro à chaque plant que tu gardes. Les graines d'un plant se sèment à part, dans leur propre rangée ou leur propre pot."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Exemple : le plant F2 numéro 7 donne la rangée « 7 »"
+          },
+          {
+            "fr": "Ses plants se nomment 7-1, 7-2, 7-3, et ainsi de suite"
+          },
+          {
+            "fr": "Le numéro va sur l'étiquette, sur le sachet de graines et dans le carnet"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Gomes et collègues (2025, A, piments d'ornement de l'espèce annuum) : les graines des plants F2 choisis sont récoltées et semées séparément en rangées, ce qui forme des familles (progénitures F2:3) ; leur dernier cycle compte 30 familles de huit plants, évalués chacun. Les numéros « 7 » et « 7-1 » sont un exemple de la page : aucune source lue ne propose cette façon de numéroter, n'importe quel code qui reste clair convient. Pour l'étiquette elle-même et l'ordre mère père, voir « Étiqueter ses plants » et « Plante mère et plante père »."
+        },
+        "sources": [
+          {
+            "label": "Gomes et al., Selection Strategy for Breeding Pepper Lines with Ornamental Potential, Horticulturae 11(7), 789, 2025",
+            "url": "https://doi.org/10.3390/horticulturae11070789",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lire-f2-3",
+      "icon": "science",
+      "title": {
+        "fr": "Lire F2:3, F3:4"
+      },
+      "text": {
+        "fr": "F2:3 veut dire « la descendance d'un plant F2, cultivée en F3 ». Le premier nombre est le plant d'origine, le second la rangée qui suit."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Les lignes issues du même plant forment une famille"
+          },
+          {
+            "fr": "On choisit d'abord la meilleure famille, puis le meilleur plant dans cette famille"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Gomes et collègues (2025, A) : les graines des plants F2 choisis, semées en rangées, forment les « progénitures ou familles F2:3, qui composent les F3 issues des plants F2 », et la sélection se fait entre et à l'intérieur de ces familles. Iowa State (B) : les lignes F3:4 issues de plants uniques d'une même rangée F2:3 sont cultivées côte à côte et appelées une famille ; dans la méthode classique, on choisit d'abord les meilleures familles, puis la meilleure ligne dans chacune, puis les meilleurs plants dans ces lignes. L'explication « le premier nombre est le plant d'origine » est une simplification de la page pour les débutants."
+        },
+        "sources": [
+          {
+            "label": "Gomes et al., Horticulturae 11(7), 789, 2025",
+            "url": "https://doi.org/10.3390/horticulturae11070789",
+            "grade": "A"
+          },
+          {
+            "label": "Iowa State University, Plant Breeding Methods (Fehr et Suza), chapitre Inbreeding",
+            "url": "https://iastate.pressbooks.pub/plantbreedingmethods/chapter/inbreeding/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quoi-noter",
+      "icon": "record",
+      "title": {
+        "fr": "Que noter pour chaque plant ?"
+      },
+      "text": {
+        "fr": "Note d'où vient le plant, sa génération, ce que tu cherchais et ce que tu as vu. Note aussi pourquoi tu l'as gardé ou écarté."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Son numéro, et le numéro du plant dont il descend"
+          },
+          {
+            "fr": "La génération, et le jour du semis"
+          },
+          {
+            "fr": "Les traits que tu voulais, fixés avant de regarder les plants"
+          },
+          {
+            "fr": "Ce que tu as vu, gardé ou écarté, et où sont les graines"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Gomes et collègues (2025, A) : les plants F2 sont choisis d'après des traits fixés d'avance (hauteur de plant, précocité de floraison et de fructification dans leur programme), et chaque plant est évalué individuellement. Le choix de ces traits avant d'observer est donc dans la source. Les colonnes du carnet, noter les plants écartés et noter le lieu des graines sont des choix de la page : aucune source lue ne décrit un carnet de lignée de piment. Voir « Tenir un journal de culture » pour un carnet plus général. Par prudence, écris le carnet à la main ou en double : si l'étiquette tombe, le carnet reste le seul lien."
+        },
+        "sources": [
+          {
+            "label": "Gomes et al., Horticulturae 11(7), 789, 2025",
+            "url": "https://doi.org/10.3390/horticulturae11070789",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arbre",
+      "icon": "tree",
+      "title": {
+        "fr": "Dessiner l'arbre"
+      },
+      "text": {
+        "fr": "Dessine une ligne par génération, avec les plants en dessous de leur parent. Entoure ceux que tu gardes pour la suite."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le croisement tout en haut, avec les deux parents"
+          },
+          {
+            "fr": "Une ligne pour F1, une pour F2, une pour F3"
+          },
+          {
+            "fr": "Des traits entre un plant et ses descendants"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Gomes et collègues (2025, A) présentent leur programme par un schéma de déroulement où les plants sélectionnés sont surlignés, cycle après cycle, depuis le croisement entre deux accessions. C'est la forme reprise ici. Le dessin en arbre, la couleur et le fait de le refaire à chaque génération sont des choix de la page. Bosland et collègues (1993, B) : pour 'NuMex Joe E. Parker', un seul plant de la troisième génération autofécondée, la ligne de sélection 271, a été multiplié puis testé pendant quatre ans : retrouver ce plant dans un arbre est le but du dessin."
+        },
+        "sources": [
+          {
+            "label": "Gomes et al., Horticulturae 11(7), 789, 2025",
+            "url": "https://doi.org/10.3390/horticulturae11070789",
+            "grade": "A"
+          },
+          {
+            "label": "Bosland, Iglesias et Gonzalez, 'NuMex Joe E. Parker' chile, HortScience 28(4), 1993",
+            "url": "https://cpi.nmsu.edu/_assets/documents/JoeEParker.full_.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "limites",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Ce qu'on ne sait pas"
+      },
+      "text": {
+        "fr": "Personne n'a décrit un carnet de lignée pour un piment en pot à la maison. Ce modèle est une proposition à adapter."
+      },
+      "details": {
+        "text": {
+          "fr": "Les sources lues décrivent des programmes de sélection professionnels, avec serre, champ et parfois dix ans de suivi : voir « Stabiliser une variété ». Elles ne disent pas comment tenir le registre. Les numéros, les colonnes et l'arbre de cette page viennent de la méthode généalogique décrite par Iowa State (B) et Gomes et collègues (A), traduite en gestes simples par la page. Pour garder les fleurs croisées à l'abri, voir « Isoler une fleur » : un croisement venu seul peut brouiller la lignée sans qu'on le voie, ce que personne n'a mesuré pour un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Iowa State University, Plant Breeding Methods (Fehr et Suza), chapitre Inbreeding",
+            "url": "https://iastate.pressbooks.pub/plantbreedingmethods/chapter/inbreeding/",
+            "grade": "B"
+          },
+          {
+            "label": "Gomes et al., Horticulturae 11(7), 789, 2025",
+            "url": "https://doi.org/10.3390/horticulturae11070789",
+            "grade": "A"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -673,3 +673,18 @@ Pages écrites en écrans : `taille-et-precocite`, `conduire-un-piment-sous-led`
 - Les fiches brouillon de « Conduire un piment sous LED » (couper à 12-18 cm, pincer à 22-25 cm, 6-10 feuilles, 4-6 branches) : aucune source lue, aucun chiffre repris.
 - Aucune étude lue ne mesure la date des premiers fruits d'un piment coupé et non coupé, ni une taille sous LED, ni un pied mère de piment en pot.
 - Bonsai Empire (techniques de bonsaï générales) : non rouvert, non cité.
+
+
+## Lot part4 (2026-12-09) — entretenir un bonchi
+
+Page : `entretenir-un-bonchi`. Les pratiques de bonchi ne viennent que de cultivateurs (grade E) : présentées comme telles. Copies dans `tmp/part4-*` (hors git).
+
+- [Fatalii's Empire, Bonchi : Bonsai Chiles](https://fatalii.net/bonsai_chiles_bonchi/) — **E** · WebFetch le 2026-12-09 ; site qui vend graines, guide et engrais (dit visiblement dans les détails) ; taille, racines, lumière (« la lumière est la clé », tube de 30 W pour quatre bonchis), insectes (bain d'eau savonneuse), hiver, retour au grand pot ; aucun calendrier de rempotage ni d'arrosage.
+- [Pepper Geek, How to bonsai a pepper plant (bonchi)](https://peppergeek.com/how-to-bonsai-a-pepper-plant/) — **E** · WebFetch ; engrais à demi-force, quarantaine de deux semaines, 70-80 °F, réponses de l'auteur aux commentaires (arrosage plus fréquent qu'une plante au repos, retour au grand pot).
+- [University of Georgia Cooperative Extension, Circulaire 1240, Repotting Basics: Tips to Ensure Vitality in Woody Container Plants](https://fieldreport.caes.uga.edu/publications/C1240/) — **B** · PDF lu (`tmp/part4-uga.txt`) ; plantes ligneuses en pot, pas le piment : racines à l'étroit, couper les 1,3 cm extérieurs, printemps.
+- [Royal Horticultural Society, How to repot a plant](https://rhs.org.uk/container-gardening/how-to-repot-a-plant) — **B** · WebFetch ; taille de 15 % au plus, jusqu'à un quart des racines extérieures, éviter automne et hiver ; plantes en général.
+
+### Réserves (part4)
+
+- Aucune étude lue sur un bonchi : fréquence de rempotage, part de racines supportée, taille de pot et récolte restent inconnues, dites telles dans la page.
+- Non cités : Bonsai Empire (non rouvert), forums non relus.
