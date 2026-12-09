@@ -3558,3 +3558,423 @@ Aucune photo libre posée : les quatre pages sont publiées avec des pictos. Deu
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Prompt : Photographie éditoriale réaliste, lumière naturelle douce, vue de dessus. Trois petits bols identiques sur une table en bois : du compost mûr brun foncé, du lombricompost en grumeaux fins, de la farine de luzerne verte. Aucune main, aucun texte, aucun chiffre, aucune lettre, aucune marque.
+
+## Pages Maladies et ravageurs, lot betes3 (2026-12-08)
+
+Les quatre pages sont publiées avec un picto. Une image serait utile aux écrans suivants.
+
+### guide/pourriture-racinaire/racines-saines-et-pourries.webp
+- Statut : todo
+- Écran : pourriture-racinaire / regarde-les-racines (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce, fond neutre clair. Deux mottes de terreau sorties de pots de piment posées côte à côte : à gauche des racines claires, fermes, avec beaucoup de fines racines ; à droite des racines brunes, molles, dont la peau se détache en laissant un cœur blanc. Aucun texte dans l'image.
+
+### guide/fusariose-et-verticilliose/tige-coupee-en-long.webp
+- Statut : todo
+- Écran : fusariose-et-verticilliose / regarde-la-coupe (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Le bas d'une tige de plant de piment coupée en long, posée sur une planche claire : l'intérieur montre des vaisseaux bruns, l'écorce extérieure reste verte et saine. Aucun texte dans l'image.
+
+### guide/aleurodes-mouches-blanches/dessous-de-feuille.webp
+- Statut : todo
+- Écran : aleurodes-mouches-blanches / dessous (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Macrophotographie réaliste, lumière naturelle douce. Le dessous d'une feuille de piment Capsicum annuum avec quelques aleurodes adultes blancs, des œufs minuscules et de petites larves plates, ovales et pâles, immobiles. Aucun texte dans l'image.
+
+### guide/bacillus-thuringiensis/petite-chenille-sur-feuille.webp
+- Statut : todo
+- Écran : bacillus-thuringiensis / il-faut-le-manger (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Macrophotographie réaliste, lumière naturelle douce. Une petite chenille verte qui mange le bord d'une feuille de piment, avec quelques crottes foncées sur la feuille. Aucun texte dans l'image.
+
+## Pages Bêtes, lot conv-betes (2026-12-08)
+
+Les quatre pages utilisent des photos déjà au manifeste (fiches Puceron, Thrips, Sciaride adulte et larve, Steinernema). Deux écrans gagneraient une image dédiée.
+
+### guide/thrips/traces-sur-feuille.webp
+- Statut : todo
+- Écran : thrips / ce-que-tu-vois (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie macro réaliste, lumière naturelle douce. Une feuille verte de piment avec des plages argentées et de petits points noirs luisants, vue de près. Aucune main, aucun insecte visible, aucun texte, aucun chiffre, aucune lettre, aucune marque.
+
+### guide/pucerons/pucerons-et-fourmis.webp
+- Statut : todo
+- Écran : pucerons / miellat (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie macro réaliste, lumière naturelle douce. Une jeune pousse de piment avec un groupe de pucerons verts, une feuille brillante de miellat et une fourmi qui passe à côté. Aucune main, aucun texte, aucun chiffre, aucune lettre, aucune marque.
+
+# Entrées TODO-IMAGES à reporter (lot conv-culture, 2026-12-09)
+
+### guide/eviter-les-plantules-qui-filent/deux-plantules.webp
+- Statut : todo
+- Taille : 1600 px de large, horizontal 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Prompt : Deux godets côte à côte sur fond ivoire. À gauche une plantule de piment courte, trapue, tige droite et épaisse. À droite une plantule longue, fine et penchée, grands écarts entre ses feuilles. Même âge, même terreau, lumière douce, aucun texte.
+
+### guide/secher-des-piments/chapelet.webp
+- Statut : todo
+- Taille : 1600 px de large, vertical 4:5
+- Style : photoréaliste
+- Prompt : Un chapelet de petits piments rouges enfilés sur un gros fil, suspendu dans une pièce claire et aérée près d'une fenêtre, piments fendus d'un trait, fond ivoire, aucun texte.
+
+### guide/secher-des-piments/sec-ou-mou.webp
+- Statut : todo
+- Taille : 1600 px de large, horizontal 4:3
+- Style : photoréaliste
+- Prompt : Deux mains gantées cassent un piment rouge séché en deux avec un petit bruit sec, un autre piment souple et plié posé à côté, fond ivoire, lumière douce, aucun texte.
+
+### guide/que-faire-apres-avoir-mange-trop-fort/du-lait.webp
+- Statut : todo
+- Taille : 1600 px de large, vertical 4:5
+- Style : photoréaliste
+- Prompt : Un petit verre de lait posé sur une table de bois clair à côté d'une assiette, fond ivoire, lumière douce, aucun texte, aucune marque, pas d'enfant.
+
+# Entrées TODO-IMAGES à reporter (lot conv-hydro, 2026-12-09)
+
+### guide/kratky/la-poche-d-air.webp
+- Statut : todo
+- Taille : 1600 px de large, vertical 4:5
+- Style : photoréaliste (style commun de la charte § 2)
+- Prompt : Coupe d'une cuve sombre fermée par un couvercle : un petit pot-filet posé dans le couvercle, des racines blanches dont le haut pend dans un espace d'air humide et dont le bas trempe dans la solution, niveau d'eau bien en dessous du pot, fond neutre ivoire, lumière douce, aucun texte.
+
+### guide/dwc/le-principe.webp
+- Statut : todo
+- Taille : 1600 px de large, vertical 4:5
+- Style : photoréaliste
+- Prompt : Un seau opaque fermé avec un plant de piment dans un panier au couvercle, les racines blanches plongées dans l'eau, un tuyau d'air relié à une pierre poreuse qui fait des bulles, la pompe à air posée au sec bien plus haut que l'eau, fond neutre ivoire, aucun texte.
+
+### guide/nft/le-principe.webp
+- Statut : todo
+- Taille : 1600 px de large, vertical 4:5
+- Style : photoréaliste
+- Prompt : Un canal blanc légèrement incliné où coule une fine lame d'eau sur les racines blanches de jeunes plants de salade, un réservoir en bas avec un tuyau de retour, une pompe reliée à un tuyau, fond neutre ivoire, lumière douce, aucun texte.
+
+### guide/aquaponie-cultiver-avec-des-poissons/le-cycle.webp
+- Statut : todo
+- Taille : 1600 px de large, vertical 4:5
+- Style : photoréaliste
+- Prompt : Un bac à poissons clair relié par un tuyau à un lit de billes d'argile où poussent des plants de piment, un petit biofilter entre les deux, l'eau qui revient vers le bac, fond neutre ivoire, lumière douce, aucun texte.
+
+# Images conv-piquant (2026-12-08)
+
+### guide/echelle-de-scoville/des-reperes.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Prompt : Photographie éditoriale réaliste, sur fond neutre clair, de cinq piments alignés du plus doux au plus fort : un poivron, un habanero orange, un Bhut Jolokia, un Trinidad Moruga Scorpion, un Carolina Reaper. Même éclairage doux, pas de texte, pas de main, proportions réalistes.
+
+### guide/ou-se-trouve-la-capsaicine/coupe-du-fruit.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Prompt : Macro photographie réaliste d'un piment rouge coupé en deux dans la longueur sur une planche claire, le placenta blanc qui porte les graines nettement visible, quelques graines jaunes, la chair rouge autour. Lumière naturelle douce, pas de texte, pas de main.
+
+# Entrées TODO-IMAGES à reporter (lot conv-plante, 2026-12-08)
+
+### guide/la-seve/deux-circuits.webp
+- Statut : todo
+- Taille : 1600 px de large, vertical 4:5
+- Style : schéma pédagogique sobre, fond ivoire (charte § 2)
+- Prompt : Un plant de piment en coupe schématique : une flèche bleue monte des racines vers les feuilles (eau et minéraux), une flèche orange va des feuilles vers les racines et vers un fruit (sucre), aucun texte.
+
+### guide/stomates/petites-portes.webp
+- Statut : todo
+- Taille : 1600 px de large, carré
+- Style : photo libre au microscope ou schéma, fond neutre
+- Prompt : Surface d'une feuille vue au microscope avec un stomate ouvert entouré de deux cellules de garde, deuxième vue du même stomate fermé, aucun texte.
+
+### guide/xyleme-et-phloeme/coupe-de-tige.webp
+- Statut : todo
+- Taille : 1600 px de large, vertical 4:5
+- Style : schéma pédagogique sobre
+- Prompt : Coupe transversale d'une tige herbacée avec des faisceaux : gros vaisseaux de xylème vers l'intérieur, petites cellules de phloème vers l'extérieur, couleurs distinctes, aucun texte.
+
+# Entrées TODO-IMAGES à reporter (lot conv-sol, 2026-12-08)
+
+### guide/compost/eponge.webp
+- Statut : todo
+- Taille : 1600 px de large, vertical 4:5
+- Style : photoréaliste (style commun de la charte § 2)
+- Prompt : Une main gantée serre une poignée de compost sombre et humide au-dessus d'un seau, une seule goutte d'eau tombe, fond ivoire, lumière douce, aucun texte.
+
+### guide/choisir-son-paillage/matieres.webp
+- Statut : todo
+- Taille : 1600 px de large, vertical 4:5
+- Style : photoréaliste
+- Prompt : Quatre petits tas côte à côte sur fond ivoire : paille dorée, feuilles mortes déchiquetées, copeaux de bois, gravier gris, chacun vu de près, aucune étiquette, aucun texte.
+
+### guide/connaitre-son-sol-le-test-du-trou-d-eau/trou.webp
+- Statut : todo
+- Taille : 1600 px de large, vertical 4:5
+- Style : photoréaliste
+- Prompt : Un trou rond d'environ 30 cm de profondeur dans une terre brune, de l'eau claire au fond, une règle graduée plantée droite dans l'eau, paroi du trou visible avec quelques taches rouille, lumière du jour, aucun texte.
+
+## Pages Eau et arrosage, lot eau3 (2026-12-08)
+
+Aucune photo libre posée : les quatre pages sont publiées avec des pictos. Deux images seraient utiles.
+
+### guide/comment-la-plante-utilise-l-eau/voyage-de-l-eau.webp
+- Statut : todo
+- Écran : comment-la-plante-utilise-l-eau / de-la-racine-aux-feuilles (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Un jeune piment en pot devant une vitre ensoleillée, les racines visibles à travers un pot transparent, de fines gouttes d'eau qui perlent sur le dessous des feuilles. Aucun texte, aucun chiffre, aucune lettre, aucune marque.
+
+### guide/drybacks-laisser-secher-entre-deux-arrosages/pot-leger-pot-lourd.webp
+- Statut : todo
+- Écran : drybacks-laisser-secher-entre-deux-arrosages / chez-toi (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Deux pots de piment identiques côte à côte sur une table, l'un à la terre foncée et humide juste après l'arrosage, l'autre à la terre plus claire et sèche en surface, une main d'adulte soupèse le second. Aucun texte, aucun chiffre, aucune lettre, aucune marque.
+
+## Pages Substrat trop sec, Eau douce eau dure, Sub-irrigation avec réservoir et vanne, Arroser en pleine terre (2026-12-09)
+
+Aucune photo libre posée. Trois images seraient utiles (pictos en attendant).
+
+### guide/substrat-trop-sec/terreau-decolle-du-bord.webp
+- Statut : todo
+- Écran : substrat-trop-sec / ce-que-tu-vois (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Un pot en plastique noir vu de dessus et légèrement de côté, avec un terreau brun très sec, rétréci, qui s'est décollé du bord en laissant un petit vide net tout autour. Une plante de piment aux feuilles un peu molles dans le pot. Fond calme. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
+
+### guide/sub-irrigation-a-vanne/reservoir-vanne-plateau.webp
+- Statut : todo
+- Écran : sub-irrigation-a-vanne / le-principe (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Un grand pot de piment posé dans un plateau en plastique, un petit tuyau noir qui arrive au plateau depuis un réservoir blanc placé plus haut, sur une étagère, avec une petite vanne ronde fixée au bord du plateau. Un seul plan d'ensemble, fond calme. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main, aucune prise électrique.
+
+### guide/arroser-en-pleine-terre/tuyau-poreux-sous-paillis.webp
+- Statut : todo
+- Écran : arroser-en-pleine-terre / paillis (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Un plant de piment en pleine terre, au pied duquel une couche de paille claire forme un paillis, et un tuyau poreux noir qui passe sous la paille et dont un bout apparaît. Sol brun légèrement humide autour. Fond calme. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
+
+## Pages Germination : oxygène, hydropriming, KNO₃ et GA₃ (lot germ4, 2026-12-09)
+
+Aucune photo libre posée : les quatre pages sont publiées avec des pictos. Deux images seraient utiles.
+
+### guide/oxygene-et-germination/terreau-tasse-ou-aere.webp
+- Statut : todo
+- Écran : oxygene-et-germination / l-air-du-terreau (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Deux godets carrés de 7 cm côte à côte sur une table claire, coupés en deux pour montrer l'intérieur : à gauche un terreau de semis tassé, compact et lisse, à droite un terreau de semis aéré, grumeleux, avec de petits vides visibles. Aucun texte, aucun chiffre, aucune lettre, aucune marque.
+
+### guide/hydropriming/graines-qui-sechent.webp
+- Statut : todo
+- Écran : hydropriming / le-sechage (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie macro réaliste, lumière naturelle douce. Une dizaine de graines de piment couleur paille qui sèchent à plat sur une feuille de papier buvard blanc, quelques-unes encore légèrement humides et plus foncées. Aucune main, aucun texte, aucun chiffre, aucune lettre, aucune marque.
+
+# Entrées TODO-IMAGES à reporter (lot hydro5, 2026-12-08)
+
+### guide/preparer-une-solution-nutritive/le-bac.webp
+- Statut : todo
+- Taille : 1600 px de large, vertical 4:5
+- Style : photoréaliste (style commun de la charte § 2)
+- Prompt : Un bac d'eau claire avec un EC-mètre et un pH-mètre posés dessus, des flacons fermés rangés à côté sur un plateau, deux mains gantées d'adulte, fond neutre ivoire, lumière douce, aucun texte.
+
+### guide/nettoyer-un-systeme/rincage.webp
+- Statut : todo
+- Taille : 1600 px de large, vertical 4:5
+- Style : photoréaliste
+- Prompt : Un bac et des tuyaux d'hydroponie vides posés à sécher sur une table, des mains gantées qui frottent la paroi avec une brosse, eau claire, fond neutre ivoire, aucun texte.
+
+# Entrées TODO-IMAGES à reporter (lot hydro6, 2026-12-09)
+
+### guide/algues-en-hydroponie/reservoir-couvert.webp
+- Statut : todo
+- Taille : 1600 px de large, vertical 4:5
+- Style : photoréaliste (style commun de la charte § 2)
+- Prompt : Deux réservoirs d'hydroponie côte à côte près d'une fenêtre : à gauche un bac transparent dont l'eau est verte, à droite un bac opaque fermé par un couvercle avec un tuyau enveloppé de plastique noir, fond neutre ivoire, lumière douce, aucun texte.
+
+### guide/panne-de-pompe/main-adulte-debranche.webp
+- Statut : todo
+- Taille : 1600 px de large, vertical 4:5
+- Style : photoréaliste
+- Prompt : Une main d'adulte qui débranche une prise murale protégée, à distance d'un seau d'hydroponie posé au sol avec un tuyau, aucune goutte d'eau près de la prise, fond neutre ivoire, aucun texte.
+
+### guide/quel-systeme-pour-un-piment/seau-hollandais.webp
+- Statut : todo
+- Taille : 1600 px de large, vertical 4:5
+- Style : photoréaliste
+- Prompt : Un seau hollandais rempli de perlite avec un jeune plant de piment et un fin tube goutte-à-goutte, un tuyau de retour vers une cuve, fond neutre ivoire, lumière douce, aucun texte.
+
+### guide/hydroponie-ou-coco/deux-cultures.webp
+- Statut : todo
+- Taille : 1600 px de large, horizontal 3:2
+- Style : photoréaliste
+- Prompt : Deux jeunes plants de piment côte à côte : l'un dans un seau d'eau avec un panier, l'autre dans un pot de fibre de coco brune, même lumière, fond neutre ivoire, aucun texte.
+
+## Pages Lumière : photosynthèse, intensité lumineuse, PPFD, lumière en croissance (2026-12-08)
+
+Aucune photo libre posée : les quatre pages sont publiées avec des pictos. Trois images seraient utiles.
+
+### guide/photosynthese/spectre-de-la-chlorophylle.webp
+- Statut : todo
+- Écran : photosynthese / quelles-couleurs (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : schéma éditorial propre (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Schéma pédagogique propre : une feuille verte de piment au centre, et un arc-en-ciel étroit de la lumière du soleil qui y arrive, avec le bleu et le rouge qui entrent dans la feuille et le vert qui rebondit. Aucun texte, aucun chiffre, aucune lettre.
+- Note : une photo libre ou un graphique CC BY-SA de l'absorption de la chlorophylle (Wikimedia Commons, « Chlorophyll Absorption Spectrum », CC BY-SA 4.0) pourrait servir aussi, après lecture de la licence sur la page du fichier.
+
+### guide/intensite-lumineuse/faible-et-forte-lumiere.webp
+- Statut : todo
+- Écran : intensite-lumineuse / c-est-quoi (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, deux plants de piment identiques côte à côte près d'une fenêtre : à gauche un plant dans un coin sombre de la pièce, tige longue et fine, feuilles pâles ; à droite un plant près de la vitre ensoleillée, tige courte et feuilles vertes. Aucun texte, aucun chiffre, aucune lettre, aucune marque.
+
+### guide/ppfd/pluie-de-grains-de-lumiere.webp
+- Statut : todo
+- Écran : ppfd / c-est-quoi (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : schéma éditorial propre (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Schéma pédagogique propre : une lampe plate au-dessus d'un plant de piment en pot, des petits points lumineux qui tombent sur les feuilles du haut, et un carré d'un mètre de côté dessiné sous la lampe où on voit les points arriver. Aucun texte, aucun chiffre, aucune lettre, aucune marque.
+
+## Pages Matériel, lot materiel (2026-12-08)
+
+Aucune photo libre posée : les quatre pages sont publiées avec des pictos. Deux images seraient utiles.
+
+### guide/germoir-et-mini-serre-d-interieur/boite-maison.webp
+- Statut : todo
+- Écran : germoir-et-mini-serre-d-interieur / la-boite-maison (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Une boîte alimentaire transparente à couvercle clair contenant six petits godets percés de terreau de semis, chacun avec une minuscule pousse de piment, posée sur une table en bois près d'une fenêtre. Aucun texte, aucun chiffre, aucune lettre, aucune marque.
+
+### guide/pulverisateur/pluie-fine-sur-semis.webp
+- Statut : todo
+- Écran : pulverisateur / semis (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Un flacon pulvérisateur transparent sans étiquette envoie une pluie fine sur un plateau de godets de semis de piment, de petites gouttes visibles sur le terreau sombre, sans éclaboussure. Aucun texte, aucun chiffre, aucune lettre, aucune marque.
+
+## Pages Les cotylédons, Les premières vraies feuilles, Passer de l'intérieur à l'extérieur, Comment les racines absorbent les nutriments (2026-12-08)
+
+Aucune photo libre posée. Une image serait utile pour deux pages (pictos en attendant).
+
+### guide/les-cotyledons/deux-feuilles.webp
+- Statut : todo
+- Taille : 1600 px de large, vertical 4:5
+- Style : photoréaliste (style commun de la charte § 2)
+- Prompt : Une jeune plantule de piment sortie de terre, tige fine, deux cotylédons verts bien ouverts et, au centre, une toute petite paire de vraies feuilles qui commence à pousser, godet de terreau, fond neutre ivoire, lumière douce, aucun texte.
+
+### guide/les-premieres-vraies-feuilles/au-dessus.webp
+- Statut : todo
+- Taille : 1600 px de large, vertical 4:5
+- Style : photoréaliste
+- Prompt : Plantule de piment vue de trois quarts, deux cotylédons en bas et deux premières vraies feuilles plus grandes au-dessus, godet de terreau, fond neutre ivoire, lumière douce, aucun texte.
+
+# Entrées d'images du lot pleineterre (à fusionner dans TODO-IMAGES.md par le coordinateur)
+
+### guide/butte-et-hugelkultur/coupe-hugelkultur.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : schéma en coupe, propre et sobre, sur papier ivoire #F8F3E8 (référence de forme : Wikimedia Commons, Sketch of Hugelkulture bed in cross section, CC BY-SA 2.5 — pour l'idée seulement, jamais copiée)
+- Prompt : Coupe verticale d'une butte hügelkultur : un fossé peu profond, de gros rondins au fond, puis des branches, une couche de feuilles et de compost mûr, de la terre, et un paillis de paille sur le dessus. Cinq couches nettes et reconnaissables, hauteur totale environ 1 m, largeur environ 1,5 m. Aucun texte, aucune lettre, aucun chiffre, aucune main.
+
+### guide/culture-sur-botte-de-paille/botte-plantee.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Prompt : Une botte de paille rectangulaire (environ 90 × 45 × 40 cm) posée sur la terre d'un jardin au soleil, ficelles sur les côtés, avec deux jeunes plants de piment plantés dans des trous remplis de terreau sur le dessus. Un tuyau de goutte-à-goutte court sur le dessus. Aucune main, aucun texte.
+
+## Pages Fleurs et pollinisation, lot pollen (2026-12-08)
+
+Aucune photo libre posée : les quatre pages sont publiées avec des pictos. Deux images seraient utiles.
+
+### guide/autopollinisation/fleur-parfaite-etamines-pistil.webp
+- Statut : todo
+- Écran : autopollinisation / une-fleur-deux-sexes (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie macro éditoriale réaliste, lumière naturelle douce. Une fleur blanche de piment ouverte vue de face, cinq pétales, les anthères bleu pâle autour du pistil vert pâle qui les dépasse un peu, fond vert flou. Aucun texte, aucun chiffre, aucune lettre, aucune marque.
+
+### guide/polliniser-sous-led/fleur-sous-lampe-led.webp
+- Statut : todo
+- Écran : polliniser-sous-led / les-gestes (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste. Dans une petite tente de culture éclairée par une barre LED blanche, une main nue frappe très doucement du bout du doigt une fleur blanche de piment ouverte, plants en pots autour, un thermomètre posé à hauteur des fleurs. Aucun texte, aucun chiffre, aucune lettre, aucune marque.
+
+## Pages Contenants, lot pots2 (2026-12-08)
+
+### guide/calculer-le-volume-d-un-pot/mesurer-un-pot.webp
+- Statut : todo
+- Écran : calculer-le-volume-d-un-pot / mesurer (non branché : la page est publiée avec un picto)
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce, vue de dessus légèrement inclinée. Une règle en bois posée en travers de l'ouverture d'un pot rond en plastique noir vide, sur une table en bois clair, pour en mesurer la largeur intérieure. Une règle graduée, sans chiffre lisible. Aucune main, aucun texte, aucune lettre, aucune marque.
+
+## Lot repro, chapitre Graines (2026-12-08)
+
+### guide/comment-se-forme-une-graine/le-pollen-arrive.webp
+- Statut : todo
+- Taille : 1600 px de large, vertical 4:5
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Coupe très agrandie, vue de côté, du pistil d'une fleur de piment blanche : un stigmate au sommet, un grain de pollen jaune posé dessus, un tube très fin qui descend dans le style vers un ovule rond dans l'ovaire vert. Fond clair neutre, lumière douce de studio, aspect de planche botanique photographique. Aucun texte, aucune flèche, aucune étiquette.
+
+### guide/segregation-genetique/carre-f2.webp
+- Statut : todo
+- Taille : 1600 px de large, carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Quatre petites cases côte à côte, en carré 2 par 2, chacune montrant un piment posé sur un plan de bois clair : trois piments rouges et un piment jaune, tous de forme identique, éclairage doux de studio. Les trois rouges sont disposés en L autour du jaune. Aucun texte, aucune lettre, aucun chiffre.
+
+### guide/stabiliser-une-variete/rangees.webp
+- Statut : todo
+- Taille : 1600 px de large, bandeau 3:1
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Une serre propre vue de face, avec quatre rangées de pots de piments alignées du plus jeune au plus âgé, chaque rangée avec des plants de plus en plus semblables entre eux, des fruits rouges uniformes dans la dernière rangée. Étiquettes blanches vierges plantées dans chaque pot, lumière du jour douce. Aucun texte lisible, aucune lettre.
+
+## Taille et conduite, lot taille2 (2026-12-08)
+
+### guide/palissage/deux-systemes.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : palissage / écran deux-systemes
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune flèche. Sujet : dans une petite serre lumineuse, un rang de plants de poivron rouge non taillés, feuillus, chargés de fruits, tenus de chaque côté par des ficelles blanches tendues à l'horizontale entre deux piquets en bois, qui forment une paroi verticale ; au second plan, flou, un rang de plants à deux tiges chacune attachée à une ficelle verticale. Paysage 4:3, cible 1200 × 900.
+
+### guide/filet-de-support/filet-horizontal.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : filet-de-support / écran c-est-quoi
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune flèche. Sujet : un plant de piment en bac avec ses branches chargées de piments rouges qui passent à travers un filet horizontal à larges mailles blanches, tendu entre quatre piquets en bois ; la branche chargée s'appuie sur le filet ; feuillage sain. Paysage 4:3, cible 1200 × 900.
