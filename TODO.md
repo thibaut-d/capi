@@ -191,8 +191,10 @@ lecture et d'ergonomie ; faisons-le correctement avec Opus ».
    - méthode : lots de 4 pages, un rédacteur par chapitre (consignes `tmp/guide-pages-brief.md`,
      `tmp/writer-template.md`, `tmp/parallel-rules.md`), relecture indépendante par lot, corrections,
      puis gate complet sur une copie propre (`tmp/gate-worktree.sh`) et `bash scripts/deploy-local.sh` ;
-   - état au 2026-12-10 (nuit) : 649 pages sur main ; le site en ligne est au commit b5feee59 (gate vert,
-     release 20261209T015536Z) ; les lots relus après (lumière, diag3, zones 1 et 2, sol4) partent au prochain gate ;
+   - état au 2026-12-10 (matin) : 706 pages sur main ; le site en ligne est au commit 2748018f (gate vert,
+     release 20261209T040416Z) : les quatorze zones climatiques, serre industrielle, matériel, sol vivant (lots 3 à 6),
+     biochar, hydroponie ; relus mais pas encore en ligne : sol7 ; en écriture : sol8 et la vague « partiels »
+     (`tmp/partiel-wave.md`, pages qui comblent les manques des pages PARTIEL de `tmp/plan-reste.md`) ;
      sur les 175 ids du plan
      ([guide-plan.md](docs/content/guide-plan.md) § 2) encore absents, le tri du 2026-12-09 en trouve 88 déjà
      couverts sous un autre id, 30 partiels et 51 vraiment à écrire, dont les quatorze zones climatiques (en cours)
