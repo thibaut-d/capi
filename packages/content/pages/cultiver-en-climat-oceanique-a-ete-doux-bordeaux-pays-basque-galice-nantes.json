@@ -1,0 +1,319 @@
+{
+  "id": "cultiver-en-climat-oceanique-a-ete-doux-bordeaux-pays-basque-galice-nantes",
+  "domain": "07-temperature-humidite-et-climat",
+  "title": {
+    "fr": "Cultiver en climat océanique à été doux (Bordeaux, Pays basque, Galice, Nantes)"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que change un été doux et mouillé près de l’Atlantique, et quoi faire."
+  },
+  "brief": {
+    "fr": "Zone 3 (plan 2.7, zones1). Chiffres lus le 2026-12-09 dans les normales du dépôt : Bordeaux, Biarritz, Nantes (Météo-France), Saint-Jacques-de-Compostelle, Bilbao, Porto (NOAA), Brest en repère de comparaison. Sources lues : syndicat de l’AOP Piment d’Espelette (page anglaise), IGP Pemento de Herbón, RHS (piment et serre), de Swart 2007 (déjà citée par la page publiée « Les règles d’or du climat frais »). Non lus : INAO (document inaccessible le 2026-12-09), Elad 2007 (refus de l’outil de lecture, déjà cité par « Humidité et maladies »). Pas de nom de variété ni de rendement. Aucun nom de mois : la date de l’interdiction d’arroser d’Espelette est dite « en plein été ». Pas d’image : pictos."
+  },
+  "body": [],
+  "related": [
+    "les-zones-de-culture-du-piment-dans-le-monde-quatorze-climats",
+    "cultiver-en-climat-oceanique-frais-bretagne-angleterre-irlande-belgique-cotiere",
+    "reussir-le-piment-en-climat-frais-les-regles-d-or",
+    "temperature-minimale",
+    "humidite-et-maladies",
+    "botrytis",
+    "oidium",
+    "aerer-une-serre",
+    "serre-non-chauffee",
+    "tunnel-bas-et-voile",
+    "proteger-du-vent",
+    "microclimats",
+    "quand-sortir-les-plants",
+    "dernieres-gelees",
+    "premieres-gelees",
+    "que-faire-des-fruits-verts-en-fin-de-saison",
+    "maturation"
+  ],
+  "tags": [
+    "climat océanique",
+    "été doux",
+    "humidité",
+    "Espelette",
+    "gel"
+  ],
+  "screens": [
+    {
+      "id": "un-ete-doux",
+      "icon": "sun",
+      "title": {
+        "fr": "Un été doux, pas chaud"
+      },
+      "text": {
+        "fr": "Au cœur de l’été, la nuit moyenne va de 14 à 17 °C, et le jour de 25 à 28 °C."
+      },
+      "figure": {
+        "value": "14-17",
+        "unit": "°C",
+        "label": {
+          "fr": "la nuit au cœur de l’été"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Nuit puis jour du mois le plus chaud, 1991-2020 : Nantes 14,3 et 25,1 °C, Saint-Jacques-de-Compostelle 13,5 et 25,0 °C, Bordeaux 16,3 et 27,6 °C, Bilbao 16,1 et 26,3 °C, Biarritz 17,2 et 25,1 °C, Porto 15,7 et 24,9 °C. Sources : Météo-France (Bordeaux, Biarritz, Nantes), NOAA (les autres). Repère de nuit : NMSU H-240, 16 à 21 °C pour les fleurs et les fruits. Ces nuits sont donc à la limite basse du repère, ou en dessous."
+        },
+        "sources": [
+          {
+            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (reprises dans docs/content/climate-normals-fr.json)",
+            "url": "https://meteo.data.gouv.fr/",
+            "grade": "A"
+          },
+          {
+            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (reprises dans docs/content/climate-normals-ghcn.json)",
+            "url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
+            "grade": "A"
+          },
+          {
+            "label": "NMSU, Guide H-240, Growing chile peppers in gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/index.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-chaleur-de-la-saison",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Assez de chaleur, sans excès"
+      },
+      "text": {
+        "fr": "La saison donne de 1 300 à 1 700 degrés-jours. C’est moins qu’au sud, plus qu’en Bretagne."
+      },
+      "figure": {
+        "value": "1 316-1 703",
+        "unit": "degrés-jours",
+        "label": {
+          "fr": "de Nantes à Bilbao"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Somme de chaleur de la saison, 1991-2020 : Nantes 1 316, Saint-Jacques 1 321, Biarritz 1 610, Porto 1 639, Bordeaux 1 672, Bilbao 1 703. En comparaison, Brest 910 et Nice 2 150. C’est la case « été tempéré » du guide, de 1 250 à 2 000, seuils posés à la main. Nantes et Saint-Jacques sont à moins de 80 degrés-jours de la limite avec le climat frais : voir « Cultiver en climat océanique frais (Bretagne, Angleterre, Irlande, Belgique côtière) »."
+        },
+        "sources": [
+          {
+            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (reprises dans docs/content/climate-normals-fr.json)",
+            "url": "https://meteo.data.gouv.fr/",
+            "grade": "A"
+          },
+          {
+            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (reprises dans docs/content/climate-normals-ghcn.json)",
+            "url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuits-fraiches",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Les nuits fraîches ralentissent"
+      },
+      "text": {
+        "fr": "Quand les nuits fraîchissent de 3 à 4 °C, de jeunes plants de poivron poussent près de moitié moins vite."
+      },
+      "details": {
+        "text": {
+          "fr": "de Swart 2007 (thèse, serre d’essai) : de jeunes plants de six poivrons doux, à 21 °C le jour et 18 °C la nuit puis 18 °C et 14 °C, ont vu leur croissance relative baisser de 46 % en moyenne (43 à 52 % selon la variété). Ce sont de jeunes plants de poivron en serre régulée, pas un piment adulte en pot. Voir « Température minimale » et « Les règles d’or du climat frais »."
+        },
+        "sources": [
+          {
+            "label": "de Swart 2007, thèse, Université de Wageningen : Potential for breeding sweet pepper adapted to cooler growing conditions",
+            "url": "https://edepot.wur.nl/121891",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-gel",
+      "icon": "snowflake",
+      "title": {
+        "fr": "Du gel, jusqu’à 29 jours"
+      },
+      "text": {
+        "fr": "Selon la ville, il gèle de 2 à 29 jours par an. Un piment ordinaire ne supporte pas le gel."
+      },
+      "details": {
+        "text": {
+          "fr": "Jours de gel par an, 1991-2020 : Bilbao 7,7, Saint-Jacques 12,4, Biarritz 15,1, Bordeaux 23,3, Nantes 29,1. Porto : 2,1 (sur 20 années). Jours sans gel : de 233 (Nantes) à 316 (Porto). Le gel est donc plus rare qu’à l’intérieur du continent, mais il revient. Un piment ordinaire ne supporte pas le gel. Seul Capsicum flexuosum est documenté comme survivant à des gels (grade A, voir « Rustique, ça veut dire quoi ? »). Le rocoto et le chiltepin passent au mieux une nuit légère (grade B). Le guide ne donne aucun seuil de gel « de pépinière »."
+        },
+        "sources": [
+          {
+            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (reprises dans docs/content/climate-normals-fr.json)",
+            "url": "https://meteo.data.gouv.fr/",
+            "grade": "A"
+          },
+          {
+            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (reprises dans docs/content/climate-normals-ghcn.json)",
+            "url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-eau-du-ciel",
+      "icon": "droplet",
+      "title": {
+        "fr": "Il pleut beaucoup, même en été"
+      },
+      "text": {
+        "fr": "Il tombe de 800 à 1 700 mm de pluie par an, et 320 à 620 mm sur les six mois chauds."
+      },
+      "details": {
+        "text": {
+          "fr": "Normales du dépôt, pluie par an puis sur les six mois chauds : Nantes 819 et 322 mm, Bordeaux 925 et 404 mm, Bilbao 1 154 et 437 mm, Porto 1 147 et 342 mm, Biarritz 1 474 et 616 mm, Saint-Jacques 1 675 et 539 mm. Aucun mois n’est sous 30 mm, sauf un à Porto. Pour comparaison, Madrid : 417 mm par an. C’est l’humidité, plus que la sécheresse, qui fait les soucis de cette zone."
+        },
+        "sources": [
+          {
+            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (reprises dans docs/content/climate-normals-fr.json)",
+            "url": "https://meteo.data.gouv.fr/",
+            "grade": "A"
+          },
+          {
+            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (reprises dans docs/content/climate-normals-ghcn.json)",
+            "url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "maladies",
+      "icon": "leaf",
+      "title": {
+        "fr": "Espace, aère : l’humidité moisit"
+      },
+      "text": {
+        "fr": "Un abri trop serré garde l’humidité. Espace les plants et aère de jour : la pourriture grise s’installe sur les fruits."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS (serre) : donner de la place à chaque plant, car la surcharge crée de l’humidité, d’où des fruits qui pourrissent à cause du botrytis. Par temps chaud, aérer davantage. Aucun seuil d’humidité n’est donné. Voir « Botrytis », « Oïdium », « Humidité et maladies » et « Aérer une serre ». Un doute sur une maladie : demande un avis à un service de conseil agricole, avec une photo, et ne jette pas le plant avant confirmation."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, Greenhouse growing and planting out tender crops",
+            "url": "https://www.rhs.org.uk/advice/grow-your-own/features/greenhouse-growing-tender-crops",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "espelette",
+      "icon": "pepper",
+      "title": {
+        "fr": "Le piment d’Espelette pousse ici"
+      },
+      "text": {
+        "fr": "Le piment d’Espelette est planté en pleine terre, à 40 cm. Son cahier des charges interdit de l’arroser en plein été."
+      },
+      "details": {
+        "text": {
+          "fr": "Syndicat de l’AOP Piment d’Espelette : plantation en pleine terre sur une longue période, du début du printemps au cœur de l’été, un plant tous les 40 cm, récolte à la main par étapes, de la fin de l’été jusqu’à la première gelée ou, au plus tard, la fin de l’automne. Le cahier des charges interdit d’arroser un mois après la plantation, et à partir du cœur de l’été. Le syndicat décrit un bioclimat « aux accents subtropicaux ». C’est une règle d’appellation, pas un conseil de jardin : n’en tire pas de calendrier pour ton coin. Un pot sans pluie a besoin d’eau (« Combien arroser ? »)."
+        },
+        "sources": [
+          {
+            "label": "Syndicat du piment d’Espelette AOP, Espelette pepper",
+            "url": "https://www.pimentdespelette.com/espelette-pepper/?lang=en",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "galice",
+      "icon": "tree",
+      "title": {
+        "fr": "En Galice, un tunnel simple"
+      },
+      "text": {
+        "fr": "En Galice, le pemento de Herbón pousse aussi sous de simples tunnels de plastique, sans chauffage ni lampe."
+      },
+      "details": {
+        "text": {
+          "fr": "IGP Pemento de Herbón : zone de culture à environ 1 500 mm de pluie par an, 15 °C de moyenne annuelle et des hivers rarement sous 3 °C. Plantation sous serre en fin d’hiver, en plein air au printemps. La page décrit des tunnels de plastique simples, sans chauffage ni éclairage artificiel. C’est un piment cultivé à grande échelle, pas un balcon. Pour un abri chez toi : « Serre non chauffée » et « Tunnel bas et voile ». Le gain d’un abri n’est pas mesuré pour un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "IGP Pemento de Herbón, Cultivo",
+            "url": "https://pementodeherbon.com/cultivo-es/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sortir-et-recolter",
+      "icon": "basket",
+      "title": {
+        "fr": "Sors tard, cueille vert"
+      },
+      "text": {
+        "fr": "Sors le plant quand les nuits restent à 10 °C au moins, 12 °C pour être tranquille. À la fin, tu peux cueillir vert."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : en site doux, planter dehors une fois les nuits régulièrement à au moins 12 °C, avec moins de fruits les étés frais. Le guide garde au moins 10 °C la nuit, 12 °C pour être tranquille. RHS : pour la plus grosse récolte, cueillir les piments encore verts, à utiliser tels quels ou à laisser mûrir à la cuisine. Voir « Quand sortir les plants ? » et « Que faire des fruits verts en fin de saison ? ». Pour goûter un fruit : un adulte coupe un petit morceau, gants retirés et mains lavées, et jamais de piment très fort pour un enfant (« Manger un piment frais »)."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "search",
+      "title": {
+        "fr": "Ce qu’on ne sait pas"
+      },
+      "text": {
+        "fr": "On n’a pas de mesure sur un piment en pot dans cette zone. On ne sait pas quelle variété y réussit le mieux."
+      },
+      "details": {
+        "text": {
+          "fr": "Les chiffres de climat viennent de stations (Météo-France, NOAA), pas de ton jardin. Les essais de croissance au frais sont des serres de poivron. Les règles d’Espelette et de Herbón décrivent des filières, pas un balcon. Aucune source lue ne donne de variété, de rendement ni de date de plantation pour cette zone, ni l’effet d’un mur au sud ou d’un pot sombre. Le document de l’INAO sur le recul des rendements d’Espelette n’a pas pu être lu."
+        },
+        "sources": [
+          {
+            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (reprises dans docs/content/climate-normals-fr.json)",
+            "url": "https://meteo.data.gouv.fr/",
+            "grade": "A"
+          },
+          {
+            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (reprises dans docs/content/climate-normals-ghcn.json)",
+            "url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
+            "grade": "A"
+          },
+          {
+            "label": "Syndicat du piment d’Espelette AOP, Espelette pepper",
+            "url": "https://www.pimentdespelette.com/espelette-pepper/?lang=en",
+            "grade": "B"
+          },
+          {
+            "label": "IGP Pemento de Herbón, Cultivo",
+            "url": "https://pementodeherbon.com/cultivo-es/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
