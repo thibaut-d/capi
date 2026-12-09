@@ -8,7 +8,7 @@
   "scope": "piment",
   "status": "published",
   "summary": {
-    "fr": "Tu sauras ce qu’un été court et frais demande à un piment, et ce que les jours longs changent."
+    "fr": "Tu sauras ce qu’un été court et frais demande à un piment, et ce qu’on sait des jours longs."
   },
   "brief": {
     "fr": "Zone nordique et continentale fraîche (plan 2.7). Lu le 2026-12-09 : USask (piment, Prairies), Agri-Réseau/CRAAQ (planter 14 jours après la dernière gelée), Yamamoto et coll. 2008 (photopériode 6 à 24 h, A), Oregon State EM 9305. Chiffres du climat : seulement le jeu de villes de référence du dépôt (GHCN-Daily, ECCC, 1991-2020). La zone est un cas de climat (été court et frais, hiver froid à rigoureux selon l’endroit, jours longs au nord), pas une région ; les villes sont des exemples, du Baltique aux Prairies. Les pages de culture scandinaves du dossier (blogs, boutiques) ne sont pas citées : grade D ou E, non rouvertes. L’essai de photopériode est un essai de laboratoire sur des lignées japonaises : dit. Aucun nom de mois, aucune variété, aucun rendement. Pas d’image : pictos. Le chapitre n’est pas modifié par ce lot."
@@ -31,7 +31,8 @@
     "resister-a-un-gel-leger-ce-que-rustique-veut-dire-pour-un-piment",
     "capsicum-flexuosum-le-piment-qui-supporte-le-gel",
     "cultiver-en-climat-continental-a-ete-chaud-et-court-montreal-ontario-grands-lacs-minnesota",
-    "cultiver-en-climat-oceanique-frais-bretagne-angleterre-irlande-belgique-cotiere"
+    "cultiver-en-climat-oceanique-frais-bretagne-angleterre-irlande-belgique-cotiere",
+    "manger-un-piment-frais"
   ],
   "tags": [
     "climat nordique",
@@ -48,10 +49,10 @@
         "fr": "Un été court et frais"
       },
       "text": {
-        "fr": "Les nuits d’été y sont à 12-15 °C environ, et la saison sans gel dure de 116 à 184 jours."
+        "fr": "Les nuits d’été y sont à 12-15 °C environ, et la saison sans gel dure de 116 à 195 jours."
       },
       "figure": {
-        "value": "116-184",
+        "value": "116-195",
         "unit": "jours",
         "label": {
           "fr": "sans gel par an, selon la ville"
@@ -59,28 +60,7 @@
       },
       "details": {
         "text": {
-          "fr": "Jeu de villes de référence (GHCN-Daily et ECCC, 1991-2020), nuit moyenne du mois le plus chaud et jours sans gel : Regina 11,7 °C et 116 jours, Saguenay (Bagotville) 12,9 et 129, Sherbrooke 13,7 et 139, Québec 13,9 et 150, Helsinki 14,5 et 169, Oslo 13,4 et 173, Halifax 14,7 et 184. C’est un cas de climat, pas une région : l’été est court et frais, de la Scandinavie aux Prairies. Les villes ne sont que des exemples."
-        },
-        "sources": [
-          {
-            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
-            "grade": "B"
-          }
-        ]
-      }
-    },
-    {
-      "id": "hiver",
-      "icon": "snowflake",
-      "title": {
-        "fr": "Un hiver froid, parfois très froid"
-      },
-      "text": {
-        "fr": "Au mois le plus froid, la nuit moyenne va de −3 °C à Stockholm à −21 °C à Winnipeg. Un piment ne passe pas l’hiver dehors."
-      },
-      "details": {
-        "text": {
-          "fr": "Jeu de villes de référence, nuit moyenne du mois le plus froid : Stockholm −3,2 °C, Riga −4,6, Oslo −4,7, Helsinki −6,3, Halifax −8,3, Sherbrooke −14,9, Québec −16,3, Regina −19,2, Saguenay −20,4, Winnipeg −21,4. Le climat de la Baltique et de la Scandinavie est plus doux que celui des Prairies et du Québec, mais il gèle partout. Seul Capsicum flexuosum est documenté pour survivre au gel (voir « Capsicum flexuosum : le piment qui supporte le gel »). Le rocoto et le chiltepin survivent une nuit au mieux, jamais deux ou trois (voir « Rustique, ça veut dire quoi ? »). Le guide ne donne aucun seuil de pépinière."
+          "fr": "Jeu de villes de référence (GHCN-Daily et ECCC, 1991-2020), nuit moyenne du mois le plus chaud et jours sans gel : Regina 11,7 °C et 116 jours, Saguenay (Bagotville) 12,9 et 129, Sherbrooke 13,7 et 139, Québec 13,9 et 150, Helsinki 14,5 et 169, Oslo 13,4 et 173, Halifax 14,7 et 184, Stockholm 195 jours, Winnipeg 123 jours. C’est un cas de climat, pas une région : l’été est court et frais, de la Scandinavie aux Prairies. Les villes ne sont que des exemples."
         },
         "sources": [
           {
@@ -123,11 +103,11 @@
         "fr": "Les jours longs aident, jusqu’où ?"
       },
       "text": {
-        "fr": "En lumière continue de 24 heures, deux lignées de piment ont peu ou pas fleuri. Un autre piment a fleuri davantage quand le jour s’allongeait."
+        "fr": "Sous 24 heures de lumière, deux lignées de piment ont fleuri tard, ou pas du tout. Un autre piment a fleuri davantage quand le jour s’allongeait."
       },
       "details": {
         "text": {
-          "fr": "Yamamoto et coll. 2008 (essai au Japon, photopériodes de 6, 9, 12 et 24 heures) : la croissance augmente avec la longueur du jour chez les trois lignées ; le C. annuum testé fleurit et fructifie davantage ; à 24 heures, deux lignées de C. frutescens (Bonin et Ryukyu) ont leurs fleurs retardées ou absentes. Les jours d’été du Nord durent 17 à 19 heures, pas 24 : cet essai ne dit rien d’un jardin nordique. La réponse varie selon la lignée."
+          "fr": "Yamamoto et coll. 2008 (essai au Japon, photopériodes de 6, 9, 12 et 24 heures) : la croissance augmente avec la longueur du jour chez les trois lignées ; le C. annuum testé fleurit et fructifie davantage ; à 24 heures, deux lignées de C. frutescens (Bonin et Ryukyu) n’avaient pas de bourgeon de fleur au début, Bonin a fini par fleurir, Ryukyu non. Au nord de 55°, les jours d’été durent 17 à 19 heures ; dans les Prairies et au Québec, 15 à 16 heures (calculs astronomiques, pas une mesure). Cet essai ne dit rien d’un jardin nordique, et la réponse varie selon la lignée. Résumé seul lu, texte intégral non lu."
         },
         "sources": [
           {
@@ -145,11 +125,11 @@
         "fr": "Sors après la dernière gelée"
       },
       "text": {
-        "fr": "Dans les Prairies, on plante une à deux semaines après la dernière gelée moyenne. Au Québec, le repère est 14 jours après."
+        "fr": "Dans les Prairies, on plante une à deux semaines après la dernière gelée moyenne. Au Québec, le repère est 14 jours après une date de gel plus sûre que la moyenne."
       },
       "details": {
         "text": {
-          "fr": "USask : planter « une semaine ou deux » après la date moyenne de la dernière gelée de printemps, après endurcissement ; semer à l’intérieur au moins 8 semaines avant. Agri-Réseau : dernière gelée plus 14 jours pour le poivron et le piment, très sensibles. Pour les nuits : au moins 10 °C, 12 °C pour être tranquille (« Quand sortir les plants »). Une année sur deux, il gèle encore après la date moyenne (voir « Dernières gelées »)."
+          "fr": "USask : planter « une semaine ou deux » après la date moyenne de la dernière gelée de printemps, après endurcissement ; semer à l’intérieur au moins 8 semaines avant. Agri-Réseau : date du dernier gel à 2 années sur 10 (carte plus sûre que la moyenne), plus 14 jours, pour le poivron et le piment, très sensibles. Pour les nuits : au moins 10 °C, 12 °C pour être tranquille (« Quand sortir les plants »). Une année sur deux, il gèle encore après la date moyenne (voir « Dernières gelées »)."
         },
         "sources": [
           {
@@ -198,11 +178,11 @@
         "fr": "Un voile réchauffe l’air"
       },
       "text": {
-        "fr": "Un voile sur arceaux réchauffe l’air et avance la floraison. Il peut rester posé, car un piment se féconde seul."
+        "fr": "Un voile sur arceaux réchauffe l’air et avance la floraison. Tu n’as pas besoin de l’ôter pour la fécondation, mais aère s’il fait chaud."
       },
       "details": {
         "text": {
-          "fr": "USask : des couvertures supportées par des arceaux réchauffent l’air et favorisent une floraison et une fructification plus précoces ; ne les retirer que pour désherber, car le piment est autofertile. Les plastiques clairs perforés ne sont pas recommandés. Un plastique de paillage noir, clair ou vert réchauffe le sol. Aérer les jours de soleil : voir « Tunnel bas et voile » et « Serre non chauffée ». Aucune mesure pour un piment en pot."
+          "fr": "USask : des couvertures supportées par des arceaux réchauffent l’air et favorisent une floraison et une fructification plus précoces ; ne les retirer que pour désherber, car le piment est autofertile. Les plastiques clairs perforés ne sont pas recommandés. Un plastique de paillage noir, clair ou vert réchauffe le sol. Aérer les jours de soleil : voir « Tunnel bas et voile » et « Serre non chauffée ». Aucune mesure pour un piment en pot. USask ne dit pas de combien le voile avance la floraison. La même page parle aussi du vent et d’insectes pour la pollinisation, d’où « aère s’il fait chaud »."
         },
         "sources": [
           {
@@ -217,16 +197,21 @@
       "id": "gel",
       "icon": "shield",
       "title": {
-        "fr": "Cueille tout avant la gelée"
+        "fr": "Hiver froid, cueille avant le gel"
       },
       "text": {
-        "fr": "La saison sans gel finit tôt. Avant le gel, cueille tout, même vert, ou rentre le pot."
+        "fr": "Au mois le plus froid, la nuit moyenne va de −3 °C à Stockholm à −21 °C à Winnipeg. Avant le gel, cueille tout, même vert, ou rentre le pot."
       },
       "details": {
         "text": {
-          "fr": "Voir « Premières gelées » et « Que faire des fruits verts en fin de saison ». Pour goûter un fruit vert : un adulte coupe un petit morceau, gants retirés et mains lavées, et jamais de piment très fort pour un enfant (« Manger un piment frais »). Un piment ordinaire ne supporte pas le gel. Seul Capsicum flexuosum est documenté pour survivre au gel (voir « Capsicum flexuosum : le piment qui supporte le gel »). Le rocoto et le chiltepin survivent une nuit au mieux, jamais deux ou trois (voir « Rustique, ça veut dire quoi ? »). Le guide ne donne aucun seuil de pépinière."
+          "fr": "Jeu de villes de référence, nuit moyenne du mois le plus froid : Stockholm −3,2 °C, Riga −4,6, Oslo −4,7, Helsinki −6,3, Halifax −8,3, Sherbrooke −14,9, Québec −16,3, Regina −19,2, Saguenay −20,4, Winnipeg −21,4. Le climat de la Baltique et de la Scandinavie est plus doux que celui des Prairies et du Québec, mais il gèle partout. Voir « Premières gelées » et « Que faire des fruits verts en fin de saison ». Pour goûter un fruit vert : un adulte coupe un petit morceau, gants retirés et mains lavées, et jamais de piment très fort pour un enfant (« Manger un piment frais »). Un piment ordinaire ne supporte pas le gel. Seul Capsicum flexuosum est documenté pour survivre au gel (grade A ; voir « Capsicum flexuosum : le piment qui supporte le gel »). Le rocoto et le chiltepin survivent une nuit au mieux, jamais deux ou trois (grade B ; voir « Rustique, ça veut dire quoi ? »). Le guide ne donne aucun seuil de pépinière."
         },
-        "sources": []
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          }
+        ]
       }
     },
     {
