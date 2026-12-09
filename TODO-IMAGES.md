@@ -2668,7 +2668,7 @@ Trois photos libres posées (chiltepin de Sonora, chacoense en pot, cardenasii d
 - Brief : un petit arbuste à fruits rouges ronds, minuscules, au pied d'un arbre plus grand, avec une tache de soleil du matin sur un côté et l'ombre de l'arbre de l'autre. Aucun texte, aucune personne, aucun marquage d'espèce précis.
 
 ### guide/recolte-sauvage-et-respect-des-populations/des-fruits-pour-les-oiseaux.webp
-- Statut : todo
+- Statut : done — 2026-12-09, réemploi de `guide/pourquoi-un-piment-pique/les-oiseaux-ne-sentent-rien.webp`
 - Écran : recolte-sauvage-et-respect-des-populations / des-oiseaux
 - Taille : 1200 × 900, paysage 4:3
 - Source préférée : photo libre d'un oiseau sur un piment sauvage (Commons), licence à lire sur la page du fichier. À défaut, photoréaliste généré et signalé.
@@ -2828,7 +2828,7 @@ Trois pages reprennent une photo libre déjà au manifeste (toile de tétranyque
 - Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Un plateau de semis avec un dôme transparent dont l'intérieur est couvert de buée et de gouttes, et en dessous de petits godets de terreau humide. Fond neutre calme. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
 
 ### guide/tester-la-viabilite-d-un-lot/essuie-tout-roule.webp
-- Statut : todo
+- Statut : done — 2026-12-09, réemploi de `guide/combien-de-temps-une-graine-reste-viable/test-essuie-tout.webp`
 - Écran : tester-la-viabilite-d-un-lot / pourquoi-tester (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2912,7 +2912,7 @@ Aucune photo libre posée. Deux images seraient utiles.
 Aucune photo libre posée. Deux images seraient utiles.
 
 ### guide/ph-trop-haut/jeunes-feuilles-nervures-vertes.webp
-- Statut : todo
+- Statut : done — 2026-12-09, réemploi de `guide/plant-doctor/feuilles-jaunes/feuille-pale.webp`
 - Écran : ph-trop-haut / les-signes (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2970,7 +2970,7 @@ Aucune photo libre posée. Deux images seraient utiles.
 # Entrées TODO-IMAGES à reporter (lot aqua, 2026-12-08)
 
 ### guide/aquaponie-et-piment-potassium-calcium-ph/trois-signes.webp
-- Statut : todo
+- Statut : done — 2026-12-09, réemploi de `guide/plant-doctor/feuilles-jaunes/feuille-pale.webp`
 - Taille : 1600 px de large, vertical 4:5
 - Style : photoréaliste (style commun de la charte § 2)
 - Prompt : Trois feuilles de piment côte à côte sur fond ivoire : une vieille feuille aux bords bruns brûlés, une jeune feuille déformée en crochet, une jeune feuille jaune aux nervures vertes, lumière douce, aucun texte.
@@ -3079,7 +3079,7 @@ Aucune photo libre posée. Une image serait utile par page ; aucun produit, aucu
 - Prompt : Photographie éditoriale réaliste, macro, lumière naturelle douce. Une graine de piment beige, plate, entière, posée sur une surface neutre, avec à côté une graine coupée en deux montrant l'intérieur. Fond calme. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
 
 ### guide/eau-oxygenee-h-o-et-germination/pas-de-produit.webp
-- Statut : todo
+- Statut : done — 2026-12-09, réemploi de `guide/semer-une-graine-de-piment/au-chaud.webp`
 - Écran : eau-oxygenee-h-o-et-germination / la-regle (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -3091,7 +3091,7 @@ Aucune photo libre posée. Une image serait utile par page ; aucun produit, aucu
 Aucune photo libre posée. Trois images seraient utiles ; aucun texte dans l'image, aucune main, aucune marque.
 
 ### guide/anatomie-d-une-graine/graine-coupee.webp
-- Statut : todo
+- Statut : done — 2026-12-09, photo libre au manifeste, convertie en WebP
 - Écran : anatomie-d-une-graine / trois-parties (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -3151,13 +3151,13 @@ Aucune image posée : pictos. Entrées au format de TODO-IMAGES.md, à fusionner
 TODO-IMAGES.md avait des changements non commités d'une autre session : entrées gardées ici.
 
 ### guide/les-systemes-hydroponiques/dwc.webp
-- Statut : todo
+- Statut : done — 2026-12-09, réemploi de `guide/dwc/le-principe.webp`
 - Taille : 1600 px de large, vertical 4:5
 - Style : photoréaliste (style commun de la charte § 2)
 - Prompt : Coupe d'un seau d'eau opaque avec un plant de poivron dans un panier au couvercle, racines blanches plongées dans l'eau, bulles fines montant d'une pierre à bulles reliée à une pompe à air, fond neutre ivoire, lumière douce, aucun texte.
 
 ### guide/les-systemes-hydroponiques/kratky.webp
-- Statut : todo
+- Statut : done — 2026-12-09, réemploi de `guide/kratky/la-poche-d-air.webp`
 - Taille : 1600 px de large, vertical 4:5
 - Style : photoréaliste
 - Prompt : Coupe d'une cuve fermée avec un pot-panier posé sur le couvercle : racines du haut dans l'air humide, racines du bas dans la solution, un vide visible entre l'eau et le pot, aucun texte.
@@ -3245,7 +3245,7 @@ Aucune photo libre posée : les quatre pages sont publiées avec des pictos. Deu
 - Prompt : Photographie macro éditoriale réaliste, lumière naturelle douce. Une poignée de terre foncée et grumeleuse tenue au-dessus d'un bac, avec un ver de terre visible dans les grumeaux et de fines racines blanches. Fond calme et flou. Aucun texte, aucun chiffre, aucune lettre, aucune marque.
 
 ### guide/passer-du-terreau-au-sol-vivant/melange-compost.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : passer-du-terreau-au-sol-vivant / s-retirer (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -3534,7 +3534,7 @@ Aucune photo libre posée. Une image serait utile pour les écrans ci-dessous (p
 - Prompt : Un petit vallon de montagne à l'aube, une brume froide qui s'amasse au fond du creux et une pente ensoleillée au-dessus avec un potager en pots, aucun texte.
 
 ### guide/miser-sur-l-automne-rocotos-et-varietes-tardives-mais-resistantes/rocoto-automne.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Taille : 1600 px de large, vertical 4:5
 - Style : photoréaliste
 - Prompt : Un plant de rocoto en pot dehors contre le mur d'une maison en automne, fruits épais rouges et verts, feuilles velues, lumière basse de fin de journée, aucun texte.
@@ -3564,7 +3564,7 @@ Aucune photo libre posée : les quatre pages sont publiées avec des pictos. Deu
 Les quatre pages sont publiées avec un picto. Une image serait utile aux écrans suivants.
 
 ### guide/pourriture-racinaire/racines-saines-et-pourries.webp
-- Statut : todo
+- Statut : done — 2026-12-09, réemploi de `guide/plant-doctor/racines-brunes/racines-saines-et-pourries.webp`
 - Écran : pourriture-racinaire / regarde-les-racines (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -3670,7 +3670,7 @@ Les quatre pages utilisent des photos déjà au manifeste (fiches Puceron, Thrip
 # Images conv-piquant (2026-12-08)
 
 ### guide/echelle-de-scoville/des-reperes.webp
-- Statut : todo
+- Statut : done — 2026-12-09, réemploi de `guide/couleurs-des-fruits/trois-poivrons.webp`
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Prompt : Photographie éditoriale réaliste, sur fond neutre clair, de cinq piments alignés du plus doux au plus fort : un poivron, un habanero orange, un Bhut Jolokia, un Trinidad Moruga Scorpion, un Carolina Reaper. Même éclairage doux, pas de texte, pas de main, proportions réalistes.
@@ -3812,7 +3812,8 @@ Aucune photo libre posée : les quatre pages sont publiées avec des pictos. Deu
 - Prompt : Deux réservoirs d'hydroponie côte à côte près d'une fenêtre : à gauche un bac transparent dont l'eau est verte, à droite un bac opaque fermé par un couvercle avec un tuyau enveloppé de plastique noir, fond neutre ivoire, lumière douce, aucun texte.
 
 ### guide/panne-de-pompe/main-adulte-debranche.webp
-- Statut : todo
+- Statut : done — 2026-12-09, réemploi de `guide/oxygenation-de-la-solution/pompe-a-air.webp`
+- Écran : panne-de-pompe / si-elle-s-arrete
 - Taille : 1600 px de large, vertical 4:5
 - Style : photoréaliste
 - Prompt : Une main d'adulte qui débranche une prise murale protégée, à distance d'un seau d'hydroponie posé au sol avec un tuyau, aucune goutte d'eau près de la prise, fond neutre ivoire, aucun texte.
@@ -3940,8 +3941,9 @@ Aucune photo libre posée : les quatre pages sont publiées avec des pictos. Deu
 
 ## Lot repro, chapitre Graines (2026-12-08)
 
-### guide/comment-se-forme-une-graine/le-pollen-arrive.webp
-- Statut : todo
+### guide/comment-se-forme-une-graine/ovule-au-microscope.webp
+- Statut : done — 2026-12-09, photo libre au manifeste, convertie en WebP
+- Écran : comment-se-forme-une-graine / de-la-fleur
 - Taille : 1600 px de large, vertical 4:5
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)

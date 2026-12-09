@@ -30,6 +30,25 @@ describe('pageScreenViews', () => {
     const gen = pageScreenViews(page, 'fr', T, [{ ...images[0]!, license: 'generated', prompt: 'une graine' }]);
     expect(gen[1]!.image!.credit).toBe('licenseGenerated');
   });
+  it('un comparatif peut réutiliser une photo du catalogue et une photo du guide', () => {
+    const guide = images[0]!;
+    const variety = { ...guide, path: 'exemple/hero.webp' };
+    const comparisonPage = pageSchema.parse({
+      ...page,
+      screens: [{
+        id: 'fruits',
+        title: { fr: 'Deux fruits' },
+        text: { fr: 'Observe leur forme.' },
+        comparison: [guide, variety].map(({ path }) => ({ image: path, label: { fr: 'Piment' } })),
+      }],
+    });
+
+    const [screen] = pageScreenViews(comparisonPage, 'fr', T, [guide, variety]);
+    expect(screen?.comparison?.map(({ src }) => src)).toEqual([
+      '/images/guide/essai/image.webp',
+      '/images/varieties/exemple/hero.webp',
+    ]);
+  });
   it('une image retirée n’est jamais affichée', () => {
     const retired = pageScreenViews(page, 'fr', T, [{ ...images[0]!, retired: true }]);
     expect(retired[1]!.image).toBeUndefined();

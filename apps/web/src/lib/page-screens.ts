@@ -23,10 +23,12 @@ export type ScreenView = {
   details?: { text: string; sources: { title: string; url?: string; note: string }[] };
 };
 
-/** Les illustrations du guide vivent sous /images/guide/ ; le manifeste les nomme `guide/<page>/<écran>.webp`.
+/** Le guide peut réutiliser les photos du catalogue, servies sous /images/varieties/.
  * Une photo de tiers porte son attribution ; une image générée (`license: generated`) est signalée comme telle
  * (charte graphique § 2). Une image `retired` n'est pas affichée : l'écran garde son chiffre ou son pictogramme. */
-const imageSrc = (path: string) => `/images/${path}`;
+const imageSrc = (path: string) => /^(guide|organisms|things)\//.test(path)
+  ? `/images/${path}`
+  : `/images/varieties/${path}`;
 
 export function pageScreenViews(page: Page, lang: Lang, T: Translate, images: ImageEntry[], organisms: readonly Organism[] = []): ScreenView[] {
   const credit = (entry: ImageEntry) => {
