@@ -1412,3 +1412,43 @@ Pages : sol-vivant-a-petit-budget-luzerne-ortie-vers-et-paillage, le-sol-vivant-
 - Okada et Araki 2024 (culture pérenne du piment) : Crossref sans résumé ; non citée.
 - Congélateur 48 h et four à 80 °C pour des feuilles ou de la paille (consigne du plan) : aucune source lue ; la page ne les propose pas pour les feuilles.
 - Quarantaine de deux semaines avec pièges jaunes pour du compost ou des feuilles : aucune source lue ; la page donne une prudence, sans durée.
+
+## Pages du chapitre Sol vivant et pleine terre, lot sol4 (2026-12-09)
+
+Pages : pourquoi-le-sol-vivant-trois-motivations-le-bio-et-le-gout-la-tranquillite-le-cout, acheter-ses-amendements-terralba-jardinerie-grow-shop-tout-fait, les-pieges-des-composts-et-terreaux-du-commerce, un-lombricomposteur-a-la-maison. Textes gardés dans `tmp/sol4/` (hors git). Mode de lecture : fetch direct (curl, texte HTML nettoyé) sauf mention contraire ; Crossref et PubMed (efetch) pour les résumés et le contrôle des rétractations (aucun article cité n'a de rétractation, champ `updated-by` vide pour les DOI lus) ; EUR-Lex lu avec `scripts/fetch-with-chrome.mjs` (DOM rendu). **Aucune source lue ne compare le goût, le coût ou le temps de soin d'un sol vivant à une culture à l'engrais minéral sur un piment.**
+
+### Lues
+
+- [NC State Extension — Extension Gardener Handbook, ch. 2 Composting](https://content.ces.ncsu.edu/extension-gardener-handbook/2-composting) — manuel ★★ (B), copie `tmp/sol4/ncstate.txt` · page : lombricomposteur, pièges
+  · Ce qu'on y prend : espèce Eisenia fetida (pas de vers de pêche), bac sombre, trous en haut des côtés et au fond, 1 pied carré par livre de restes par semaine, litière essorée (2 à 3 gouttes), restes interdits (viande, os, poisson, gras, oignon, ail, déjections), conditions 15-25 °C, odeurs, jus du fond = lixiviat à ne pas utiliser.
+- [NMSU — Guide H-164, Vermicomposting](https://pubs.nmsu.edu/_h/H164/) — guide d'extension ★★ (B), copie `tmp/sol4/nmsu.txt` · pages : lombricomposteur, pièges
+  · Ce qu'on y prend : bac de 20 à 30 cm au plus, litière, éviter ail, oignon et aliments épicés, tableau compost / vermicompost (conductivité 3,6 contre 11,7 mmhos/cm, un échantillon chacun). Divergence : accepte le liquide du fond comme engrais, écarté par prudence.
+- [Utah State University Extension — Vermicomposting](https://extension.usu.edu/yardandgarden/research/vermicomposting) — fiche ★★ (B), copie `tmp/sol4/usu.txt` · page : lombricomposteur
+  · Ce qu'on y prend : restes de capsicum épicés acceptés en petite quantité, récolte (lumière, migration, appât), 2 à 3 mois, 32 °C possiblement mortel. Divergence avec NMSU sur les piments forts, dite dans la page.
+- [Règlement d'exécution (UE) 2021/1165, annexe II](https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32021R1165) — texte officiel ★★ (B), copie `tmp/sol4/eur-dom.txt` · pages : pourquoi, acheter, pièges
+  · Ce qu'on y prend : liste des engrais et amendements permis en bio ; fumier d'élevage industriel exclu ; compost de déchets ménagers triés à la source, limites en métaux (cadmium 0,7, cuivre 70, nickel 25, plomb 45, zinc 200, mercure 0,4, chrome 70 mg/kg MS).
+- [Circulaire du 27 février 2009, norme NF U 44-051 (AIDA, INERIS)](https://aida.ineris.fr/reglementation/circulaire-270209-concernant-lentree-application-norme-nfu-44-051-relative) — texte officiel ★★ (B), lu via WebFetch (résumé, texte intégral non relu) · pages : acheter, pièges
+  · Ce qu'on y prend : norme rendue obligatoire par l'arrêté du 21 août 2007 ; inertes et impuretés du compost vert. Valeurs limites non lues.
+- [AFNOR norminfo — NF U 44-051](https://norminfo.afnor.org/consultation/nf-u44-051/amendements-organiques-denominations-specifications-et-marquage/55418) — page de consultation, lue, non citée dans les pages (ne donne ni le statut ni le marquage).
+- [N.C. Cooperative Extension (Beaufort) — Aminopyralids in compost](https://beaufort.ces.ncsu.edu/news/trashed-15/) — article d'extension ★★ (B), copie `tmp/sol3/nc.txt` relue · page : pièges
+  · Ce qu'on y prend : herbicide persistant, absence d'obligation de test aux États-Unis, test de plantes sensibles 3 à 4 semaines.
+- [University of Maryland Extension — Organic matter and soil amendments](https://extension.umd.edu/resource/organic-matter-and-soil-amendments) et [Penn State — Less is more](https://extension.psu.edu/less-is-more-how-to-apply-compost-in-your-vegetable-garden) — fiches ★★ (B), copies `tmp/solvivant3/` relues · page : pièges
+  · Ce qu'on y prend : risque d'herbicide très faible mais deux herbicides persistants, rapports d'analyse à demander ; analyse du compost, phosphore qui s'accumule.
+- [RHS — Peat-free compost choices](https://www.rhs.org.uk/soil-composts-mulches/peat-free) — fiche ★★ (B), copie `tmp/sol4/rhs.txt` · page : pièges
+  · Ce qu'on y prend : « organique » et « respectueux de l'environnement » ne garantissent pas l'absence de tourbe.
+- [University of Minnesota Extension — Living soil, healthy garden](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden), [LSU AgCenter — Can you reuse your potting soil?](https://www.lsuagcenter.com/articles/page1671725785873), [UMD FS-1077](https://extension.umd.edu/resource/food-safety-your-school-gardens-classrooms-and-greenhouses-fs-1077) — fiches ★★ (B), copies `tmp/sol-vivant/` et `tmp/solvivant3/` relues · pages : pourquoi, lombricomposteur
+  · Ce qu'on y prend : travail du sol excessif, réutilisation d'une terre saine, gants et lavage des mains.
+- [Geisseler et coll. 2021](https://doi.org/10.1002/jeq2.20295), [Mejia Guerra et coll. 2018](https://doi.org/10.1002/fsn3.757), [Li et coll. 2025](https://doi.org/10.3390/agronomy15082010) — résumés via Crossref (copies `tmp/conv-sol/`, `tmp/solvivant3/`) · page : pourquoi
+- [Huang et coll. 2024](https://doi.org/10.1016/j.plaphy.2024.108834) — essai en pot ★★★ (A), résumé via PubMed (Crossref sans résumé), copie `tmp/sol4/huang.txt` · page : pourquoi
+  · Ce qu'on y prend : mycorhizes + sélénium sur piment, vitamine C +67 %, capsaïcine +15 %, rendement +18 % ; ce n'est pas un sol vivant et la capsaïcine n'est pas le goût.
+- [Asian Plant Research Journal 2020, fertilisation organique et capsaïcine du piment](https://doi.org/10.9734/aprj/2020/v6i430136) — essai de plein champ, résumé via Crossref (B)
+- Pages de vendeurs et de fabricants (D), lues en texte : [Terralba, Cultivez vivant](https://terralba.eu/en/cultivez-vivant), [Terralba, lombricompost, guanos](https://terralba.fr/lombricompost-guano-kelp), [Terralba, packs](https://terralba.eu/shop/category/packs-pour-sol-vivant-13), [Guanokalong Powder](https://guanokalong.nl/en/product/guanokalong-powder/), [BioTabs Startrex](https://biotabs.nl/en/product/startrex/), [Or Brun, sang séché](https://www.promessedefleurs.com/engrais-et-fertilisants/amendements/corne-sang-engrais-specifiques/sang-seche-or-brun-en-sac-de-1-5-kg.html). Prix et doses de vendeurs non repris.
+
+### Tentés sans succès
+
+- EUR-Lex en fetch direct (curl : 202 vide ; WebFetch : contenu vide) : lu ensuite avec fetch-with-chrome.
+- Paris, fiche compost 2024 (PDF) : WebFetch n'a rendu que du binaire ; non citée.
+- Chambres d'agriculture de Normandie (annexe engrais et amendements) : 404 ; non citée.
+- Lombricompost du commerce « gonflé à la tourbe » (plan) : aucune source lue ; la page ne l'affirme pas.
+- Infographie « Ça sent la forêt » du dossier lombricomposteur : image générée, non utilisée comme photo ; ses trois gestes (regarder, toucher, sentir) rejoignent NC State et USU.
+- Infographie « 4 règles pour un sol vivant » : consigne du dossier (éviter les absolus) respectée, règles non reprises faute de source.

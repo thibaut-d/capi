@@ -1,0 +1,351 @@
+{
+  "id": "les-pieges-des-composts-et-terreaux-du-commerce",
+  "domain": "13-living-soil-et-no-till",
+  "title": {
+    "fr": "Les pièges des composts et terreaux du commerce"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras repérer les pièges d’un terreau ou d’un compost acheté, et comment tester un compost douteux avant de l’utiliser."
+  },
+  "brief": {
+    "fr": "Page du chapitre Sol vivant et pleine terre, niveau 1. Pièges : terreau pris pour un sol vivant (RHS, Penn State), compost de provenance floue (règlement UE 2021/1165, circulaire NF U 44-051), impuretés, herbicide persistant (NC Cooperative Extension, test de plantes sensibles), lombricompost dont la composition n’est pas écrite (Terralba D, NMSU), compost en excès (Penn State, Maryland). Aucune source lue ne confirme les lombricomposts gonflés de tourbe : dit comme tel. Aucune dose. Sécurité : gants, mains lavées."
+  },
+  "body": [],
+  "related": [
+    "choisir-son-terreau",
+    "compost",
+    "vermicompost",
+    "acheter-ses-amendements-terralba-jardinerie-grow-shop-tout-fait",
+    "ramasser-ses-amendements-dehors-sans-ramener-de-parasites",
+    "passer-du-terreau-au-sol-vivant",
+    "reutiliser-le-terreau",
+    "top-dressing",
+    "rapport-carbone-azote",
+    "les-erreurs-du-debutant-en-sol-vivant",
+    "utiliser-des-gants",
+    "produits-de-culture-et-securite",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
+  ],
+  "tags": [
+    "compost",
+    "terreau",
+    "achat",
+    "herbicide",
+    "pièges"
+  ],
+  "screens": [
+    {
+      "id": "s-liste",
+      "icon": "search",
+      "title": {
+        "fr": "Quatre pièges à connaître"
+      },
+      "text": {
+        "fr": "Un sac du commerce n’est pas forcément un sol vivant. Voici les pièges à repérer avant de l’utiliser."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un terreau pris pour un sol vivant"
+          },
+          {
+            "fr": "Un compost dont on ignore l’origine"
+          },
+          {
+            "fr": "Un herbicide caché"
+          },
+          {
+            "fr": "Un compost versé en trop grande quantité"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les pièges viennent du plan du guide, vérifiés écran par écran. Le plan évoquait aussi un lombricompost « gonflé à la tourbe » : aucune source lue ne le confirme, la page ne l’affirme donc pas. Les écrans suivants disent, pour chaque piège, ce qui est lu et ce qui ne l’est pas."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "s-terreau",
+      "icon": "package",
+      "title": {
+        "fr": "Un terreau, pas un sol vivant"
+      },
+      "text": {
+        "fr": "Un terreau du commerce est fait pour un pot, pas pour nourrir une vie dans la terre. Beaucoup contiennent de la tourbe, et le sac le dit."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS (B) : si le sac ne dit pas « peat-free » (sans tourbe), il en contient très probablement ; « organique » ou « respectueux de l’environnement » ne garantissent pas l’absence de tourbe. Certains terreaux contiennent un engrais de départ qui s’épuise (voir « Choisir son terreau »). Que tout terreau « universel » soit « du minéral et de la tourbe » est une généralisation du plan que les sources lues ne soutiennent pas : lis la composition du sac. Pour transformer un terreau en sol vivant, voir « Passer du terreau au sol vivant »."
+        },
+        "sources": [
+          {
+            "label": "RHS, Peat-free compost choices",
+            "url": "https://www.rhs.org.uk/soil-composts-mulches/peat-free",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-bio-origine",
+      "icon": "pin",
+      "title": {
+        "fr": "Un compost : d’où vient-il ?"
+      },
+      "text": {
+        "fr": "Un compost accepté en bio vient de déchets ménagers triés, avec des limites pour les métaux lourds. Sans mention claire, tu ne sais pas d’où vient le tien."
+      },
+      "details": {
+        "text": {
+          "fr": "Règlement d’exécution (UE) 2021/1165, annexe II (B) : le compost de déchets ménagers autorisé en bio doit être produit à partir de déchets triés à la source, avec des maxima en mg par kg de matière sèche : cadmium 0,7 ; cuivre 70 ; nickel 25 ; plomb 45 ; zinc 200 ; mercure 0,4 ; chrome total 70. En France, la norme NF U 44-051 est rendue obligatoire par arrêté du 21 août 2007 (circulaire lue, B) : pour le compost de déchets verts, des limites sur les inertes et impuretés. Les valeurs de ces limites n’ont pas été lues. Un compost sans mention ne prouve pas qu’il soit mauvais : on ne peut seulement pas le vérifier."
+        },
+        "sources": [
+          {
+            "label": "Règlement d’exécution (UE) 2021/1165, annexe II (texte consolidé)",
+            "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32021R1165",
+            "grade": "B"
+          },
+          {
+            "label": "Circulaire du 27 février 2009 sur l’application de la norme NF U 44-051 (AIDA, INERIS)",
+            "url": "https://aida.ineris.fr/reglementation/circulaire-270209-concernant-lentree-application-norme-nfu-44-051-relative",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-impuretes",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Des impuretés dans le compost"
+      },
+      "text": {
+        "fr": "Un compost de déchets verts peut contenir des impuretés, comme des morceaux non végétaux. Une norme française en limite la quantité."
+      },
+      "details": {
+        "text": {
+          "fr": "La circulaire lue (B) parle d’« inertes et impuretés » du compost vert, à limiter, sans donner de chiffre dans le texte lu. Elle ne nomme pas le plastique. Des morceaux de plastique ou de verre sont des exemples de la page, non des constats d’une source. Par prudence, un adulte étale le compost sur une surface propre, avec des gants, et retire à la main ce qui n’est pas végétal."
+        },
+        "sources": [
+          {
+            "label": "Circulaire du 27 février 2009 sur l’application de la norme NF U 44-051 (AIDA, INERIS)",
+            "url": "https://aida.ineris.fr/reglementation/circulaire-270209-concernant-lentree-application-norme-nfu-44-051-relative",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-herbicide",
+      "icon": "flask",
+      "title": {
+        "fr": "Herbicide : un piège invisible"
+      },
+      "text": {
+        "fr": "Certains produits qui tuent les herbes survivent au compostage. Ils peuvent rester dans le compost, le foin ou le fumier, et abîmer tes plants."
+      },
+      "details": {
+        "text": {
+          "fr": "N.C. Cooperative Extension (B) : les aminopyralides, herbicides utilisés sur les pâturages et le foin, sont très persistants et restent actifs après le passage dans un animal. Aux États-Unis, d’après l’article, les producteurs de compost ne sont pas tenus de les tester ni de dire d’où viennent leurs matières. Maryland (B) juge le risque très faible dans un compost du commerce, dont les producteurs testent le produit et « devraient fournir les rapports », mais note que deux herbicides persistants (aminopyralide, clopyralide) ont contaminé fumier et compost du commerce ces dernières années. Demande le rapport d’analyse ; un doute se règle par le test de l’écran suivant."
+        },
+        "sources": [
+          {
+            "label": "N.C. Cooperative Extension (Beaufort), The hidden danger in your garden: aminopyralids in compost",
+            "url": "https://beaufort.ces.ncsu.edu/news/trashed-15/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Organic matter and soil amendments",
+            "url": "https://extension.umd.edu/resource/organic-matter-and-soil-amendments",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-test",
+      "icon": "plant",
+      "title": {
+        "fr": "Teste un compost douteux"
+      },
+      "text": {
+        "fr": "Fais lever des plantes sensibles dans ce compost et dans une terre connue. Si seules les premières souffrent, n’utilise pas ce compost."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Deux petits pots : un de compost douteux, un de terre connue"
+          },
+          {
+            "fr": "Un semis de haricot ou de tomate dans chacun"
+          },
+          {
+            "fr": "Trois à quatre semaines d’attente"
+          },
+          {
+            "fr": "Compare les feuilles des deux pots"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "N.C. Cooperative Extension (B) : remplir de petits pots avec le compost douteux et d’autres avec une terre connue comme saine ; semer des plantes sensibles comme la tomate ou le haricot ; observer trois à quatre semaines ; feuilles tordues ou croissance freinée seulement dans le compost = contamination possible. L’article ne teste pas le piment. En cas de doute, ne verse pas ce compost sur tes plants."
+        },
+        "sources": [
+          {
+            "label": "N.C. Cooperative Extension (Beaufort), The hidden danger in your garden: aminopyralids in compost",
+            "url": "https://beaufort.ces.ncsu.edu/news/trashed-15/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-lombri",
+      "icon": "recycle",
+      "title": {
+        "fr": "Lombricompost : lis la composition"
+      },
+      "text": {
+        "fr": "Une vraie étiquette dit de quoi est fait le lombricompost, avec une analyse. Un nom qui sonne bien ne suffit pas."
+      },
+      "details": {
+        "text": {
+          "fr": "La fiche du lombricompost de Terralba (D) écrit « 100 % déjections de vers de terre » et donne une analyse datée de 2017 (matière organique, pH 8,5, azote 2,35 %). NMSU H-164 (B) : un vermicompost contient des déjections de vers, mais aussi de la litière et des déchets à divers stades de décomposition. Une mention « 100 % » demande donc une explication. Le plan craignait des mélanges gonflés de tourbe ; aucune source lue ne le confirme. Pour fabriquer son propre vermicompost, voir « Un lombricomposteur à la maison »."
+        },
+        "sources": [
+          {
+            "label": "Terralba, lombricompost, guanos, algues, biochar (boutique)",
+            "url": "https://terralba.fr/lombricompost-guano-kelp",
+            "grade": "D"
+          },
+          {
+            "label": "New Mexico State University, Guide H-164, Vermicomposting",
+            "url": "https://pubs.nmsu.edu/_h/H164/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-trop",
+      "icon": "scales",
+      "title": {
+        "fr": "Trop de compost abîme aussi"
+      },
+      "text": {
+        "fr": "Trop de compost apporte trop de sels et de phosphore. Un peu suffit souvent, et les conseils varient."
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State (B) : sans analyse du compost, étaler au plus 0,6 cm de compost seulement tous les quelques ans, car le phosphore s’accumule ; la plupart des laboratoires de sol analysent aussi un compost. Maryland (B) écrit au contraire qu’un pouce (2,5 cm) par an aide : les avis diffèrent, et aucun ne parle d’un pot. Dans un tableau de NMSU (B), un vermicompost avait une conductivité (mesure des sels) de 11,7 mmhos/cm contre 3,6 pour un compost de jardin, un seul échantillon chacun. Voir « Compost » et « Top-dressing »."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Less is more: how to apply compost in your vegetable garden",
+            "url": "https://extension.psu.edu/less-is-more-how-to-apply-compost-in-your-vegetable-garden",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Organic matter and soil amendments",
+            "url": "https://extension.umd.edu/resource/organic-matter-and-soil-amendments",
+            "grade": "B"
+          },
+          {
+            "label": "New Mexico State University, Guide H-164, Vermicomposting",
+            "url": "https://pubs.nmsu.edu/_h/H164/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-securite",
+      "icon": "glove",
+      "title": {
+        "fr": "Gants, mains lavées"
+      },
+      "text": {
+        "fr": "Un adulte ouvre les sacs et manipule le compost avec des gants. Chacun se lave les mains après."
+      },
+      "details": {
+        "text": {
+          "fr": "UMD FS-1077 (B) : gants pour protéger les mains, mains lavées avant de manger, pas de fumier ni de déjections animales dans le compost. Les étiquettes de Terralba (D) : « ne pas ingérer ; se laver et se sécher les mains après usage ». Aucun produit pour l’enfant : c’est une règle du guide. Une plante malade ne va jamais au compost : sac fermé, puis poubelle. Si de la poussière ou du liquide touche l’œil : rince tout de suite à l’eau, et appelle un adulte en même temps. Ne frotte pas ton œil (voir « Que faire en cas de contact avec les yeux ? »)."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, FS-1077, Food safety in your school gardens, classrooms and greenhouses",
+            "url": "https://extension.umd.edu/resource/food-safety-your-school-gardens-classrooms-and-greenhouses-fs-1077",
+            "grade": "B"
+          },
+          {
+            "label": "Terralba, lombricompost, guanos, algues, biochar (boutique)",
+            "url": "https://terralba.fr/lombricompost-guano-kelp",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-avant",
+      "icon": "check",
+      "title": {
+        "fr": "Avant d’en mettre dans ton pot"
+      },
+      "text": {
+        "fr": "Lis la composition, sens le compost, teste-le si tu doutes, et commence par peu. Un compost mûr sent la terre."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Lire la composition et l’origine"
+          },
+          {
+            "fr": "Sentir : une odeur de terre"
+          },
+          {
+            "fr": "Tester un compost douteux"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Acheter un gros sac sans l’avoir lu"
+          },
+          {
+            "fr": "Utiliser un compost qui sent mauvais"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "La page « Compost » (qui s’appuie sur NC State et Minnesota) dit qu’un compost mûr est sombre et sent la terre, et qu’un compost pas fini peut abîmer les racines. « Commencer par peu » est une prudence de la page : Penn State et Maryland donnent des avis différents sur la quantité, et aucun sur un pot."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension, Extension Gardener Handbook, ch. 2 Composting",
+            "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/2-composting",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Less is more: how to apply compost in your vegetable garden",
+            "url": "https://extension.psu.edu/less-is-more-how-to-apply-compost-in-your-vegetable-garden",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Organic matter and soil amendments",
+            "url": "https://extension.umd.edu/resource/organic-matter-and-soil-amendments",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
