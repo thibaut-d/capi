@@ -664,6 +664,7 @@ Pages écrites en écrans : `taille-et-precocite`, `conduire-un-piment-sous-led`
 - Pepperworld, « Chilipflanzen überwintern » : copie `tmp/conduire/pepperworld.txt` ; hiverner les variétés rares ou croisées, ressemer les variétés rapides (Serrano, Jalapeño). Grade D.
 - Aryal et coll. 2023 : texte de l'article relu (`tmp/conduire/aryal.txt`) ; Crossref le 2026-12-09 : aucun `updated-by`, donc aucun retrait. Mesure le nombre de fruits et la récolte, pas la date des premiers fruits. Grade A.
 - Riga 2008 : déjà relu en entier (voir lots précédents) ; cité seulement pour ses limites (virus par les outils, racines).
+- Après relecture (2026-12-09) : ajout de la RHS (B, `tmp/conduire/rhs.txt`, « pinching out can delay fruiting »), de Jaimez et coll. 2010 (A, déjà lu pour « Premières fleurs : les garder ou les retirer ? ») et de la fiche Gerbeaud « Piment : semis, culture et récolte » (E, copie `tmp/conduire/gerbeaud-piment.txt`, aucune taille nécessaire). Homestead and Chill passe en grade E. Les affirmations de Fatalii sur les feuilles qui tombent et le racinage selon la variété, non retrouvées à la relecture, sont retirées.
 
 ### Tentées sans succès, ou lues et non citées
 
