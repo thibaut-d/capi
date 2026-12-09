@@ -11,11 +11,14 @@
     "fr": "Tu sauras ce qu’un été très court et frais demande à un piment, et ce qu’on sait de la lumière."
   },
   "brief": {
-    "fr": "Zone subarctique et subpolaire (plan 2.7). Lu le 2026-12-09 : page d’un jardinier du nord de Fairbanks (Frosty Garden), listes de variétés de l’extension de l’université d’Alaska (intérieur et centre-sud), résumé de Yamamoto 2008 (J-STAGE), RHS (piment). Chiffres du climat : seulement la colonne des moyennes mensuelles de docs/content/climate-reference-cities.csv ; jours sans gel, degrés-jours quotidiens et durée du jour seulement dans les détails, marqués « calcul quotidien » ou « calcul astronomique du guide ». La zone est un cas de climat (été insuffisant), pas une région. Aucun nom de mois, aucun seuil de pépinière. Un essai de lumière continue est présenté comme un essai de laboratoire. Pas d’image : pictos. Le chapitre n’est pas modifié par ce lot."
+    "fr": "Zone subarctique et subpolaire (plan 2.7). Lu le 2026-12-09 : page d’un jardinier de Fairbanks (Frosty Garden), listes de variétés de l’extension de l’université d’Alaska (intérieur et centre-sud), résumé de Yamamoto 2008 (J-STAGE), RHS (piment). Chiffres du climat : seulement la colonne des moyennes mensuelles de docs/content/climate-reference-cities.csv ; jours sans gel, degrés-jours quotidiens et durée du jour seulement dans les détails, marqués « calcul quotidien » ou « calcul astronomique du guide ». La zone est un cas de climat (été insuffisant), pas une région. Aucun nom de mois, aucun seuil de pépinière. Un essai de lumière continue est présenté comme un essai de laboratoire. Pas d’image : pictos. Le chapitre n’est pas modifié par ce lot."
   },
   "body": [],
   "related": [
     "saison-courte",
+    "temperature-minimale",
+    "que-faire-des-fruits-verts-en-fin-de-saison",
+    "cultiver-en-climat-oceanique-frais-bretagne-angleterre-irlande-belgique-cotiere",
     "serre-non-chauffee",
     "serre-chauffee",
     "cultiver-sous-serre",
@@ -49,7 +52,7 @@
         "fr": "Un été court et frais"
       },
       "text": {
-        "fr": "Au mois le plus chaud, la nuit moyenne va de 8,7 à 12,4 °C. La chaleur de la saison ne dépasse pas 512 degrés-jours."
+        "fr": "Au mois le plus chaud, la nuit moyenne va de 8,7 à 12,4 °C. La saison compte au plus 512 degrés-jours : on ajoute, chaque jour, de combien il fait plus de 10 °C."
       },
       "figure": {
         "value": "8,7-12,4",
@@ -60,11 +63,11 @@
       },
       "details": {
         "text": {
-          "fr": "Jeu de villes de référence, moyennes mensuelles, nuit moyenne du mois le plus chaud : Whitehorse 8,7 °C, Reykjavik 9,1, Tromsø 9,1, Fairbanks 9,9, Inverness 11,3, Anchorage 12,2, Rovaniemi 12,4. Un degré-jour compte, chaque jour, de combien la température moyenne dépasse 10 °C. Somme de la saison calculée sur les douze moyennes mensuelles : Reykjavik 108, Tromsø 133, Whitehorse 317, Fairbanks 414, Rovaniemi 461, Anchorage 467, Inverness 512. Pour comparer, la page « Cultiver en climat tempéré de plaine » donne 1 339 à 1 697 dans ses villes. Calcul quotidien (autre méthode, pas comparable ligne à ligne) : Reykjavik 159, Tromsø 213, Whitehorse 364, Fairbanks 465, Anchorage 536, Rovaniemi 538 ; Inverness n’a pas de calcul quotidien dans le jeu de villes et est donc exclue de cette ligne. C’est un cas de climat, pas une région : les villes ne sont que des exemples."
+          "fr": "Jeu de villes de référence, moyennes mensuelles, nuit moyenne du mois le plus chaud : Whitehorse 8,7 °C, Reykjavik 9,1, Tromsø 9,1, Fairbanks 9,9, Inverness 11,3, Anchorage 12,2, Rovaniemi 12,4. Un degré-jour compte, chaque jour, de combien la température moyenne dépasse 10 °C. Somme de la saison calculée sur les douze moyennes mensuelles : Reykjavik 108, Tromsø 133, Whitehorse 317, Fairbanks 414, Rovaniemi 461, Anchorage 467, Inverness 512. 512 est la valeur la plus haute des moyennes mensuelles (Inverness) ; le calcul quotidien monte à 538 (Rovaniemi), sans effet sur la case : le guide place ici les villes sous 700 degrés-jours dont la nuit du mois chaud reste sous 13 °C (seuils du guide, pas une règle du monde). Pour comparer, la page « Cultiver en climat tempéré de plaine » donne 1 336 à 1 697 dans ses villes. Calcul quotidien (autre méthode, pas comparable ligne à ligne) : Reykjavik 159, Tromsø 213, Whitehorse 364, Fairbanks 465, Anchorage 536, Rovaniemi 538 ; Inverness n’a pas de calcul quotidien dans le jeu de villes et est donc exclue de cette ligne. C’est un cas de climat, pas une région : les villes ne sont que des exemples."
         },
         "sources": [
           {
-            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux",
             "grade": "B"
           }
         ]
@@ -77,16 +80,21 @@
         "fr": "Des jours très longs"
       },
       "text": {
-        "fr": "Au plus long jour, le soleil reste levé de 18 heures à Inverness à près de 24 heures à Rovaniemi. Mais l’air reste frais."
+        "fr": "Au plus long jour, le soleil reste levé de 18 heures à Inverness à 24 heures ou presque à Rovaniemi. Mais l’air reste frais."
       },
       "details": {
         "text": {
-          "fr": "Calcul astronomique du guide, durée du jour au plus long jour, soleil à l’horizon (aucune source, aucune mesure) : Inverness 18,0 heures, Whitehorse 19,1, Anchorage 19,4, Reykjavik 21,1, Fairbanks 21,9 ; à Rovaniemi et à Tromsø le soleil ne se couche pas. La lumière ne remplace pas la chaleur : Rylski 1972 (piment annuum, résumé lu pour la page « Photopériode ») trouve qu’un air et un sol plus frais retardent le développement et la floraison, quelle que soit la durée du jour. Un jour long n’est donc pas un avantage sûr ici : les pages « Photopériode » et « Durée d’éclairage » détaillent ce qu’on sait."
+          "fr": "Calcul astronomique du guide, durée du jour au plus long jour, soleil à l’horizon (aucune source, aucune mesure) : Inverness 18,0 heures, Whitehorse 19,1, Anchorage 19,4, Reykjavik 21,1, Fairbanks 21,8 ; à Rovaniemi et à Tromsø le soleil ne se couche pas. Rovaniemi est juste sur la limite : le soleil y reste levé environ un mois sans se coucher, avec la réfraction. La durée du jour n’est pas la durée de lumière que voit un plant : à Inverness, au plus bas, le Soleil est à environ 9° sous l’horizon, et le ciel ne devient jamais tout à fait noir au solstice, donc la « nuit sans lampe » n’existe pas dehors à cette période. La lumière ne remplace pas la chaleur : Rylski 1972 (piment annuum, résumé lu pour la page « Photopériode ») trouve qu’un air et un sol plus frais retardent le développement et la floraison, quelle que soit la durée du jour. Un jour long n’est donc pas un avantage sûr ici : les pages « Photopériode » et « Durée d’éclairage » détaillent ce qu’on sait."
         },
         "sources": [
           {
-            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux",
             "grade": "B"
+          },
+          {
+            "label": "Rylski 1972, Effect of the early environment on flowering in pepper (J. Amer. Soc. Hort. Sci. 97:648-651, résumé lu)",
+            "url": "https://doi.org/10.21273/jashs.97.5.648",
+            "grade": "A"
           }
         ]
       }
@@ -106,7 +114,7 @@
         },
         "sources": [
           {
-            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux",
             "grade": "B"
           },
           {
@@ -126,18 +134,18 @@
       "id": "seulement-en-pot",
       "icon": "pot",
       "title": {
-        "fr": "Dehors, seulement en pot"
+        "fr": "Dehors, en pot"
       },
       "text": {
-        "fr": "Un jardinier de l’intérieur de l’Alaska cultive ses piments seulement en pot, qui réchauffent le sol. Sors un plant quand la nuit reste à 10 °C au moins, 12 °C pour être tranquille."
+        "fr": "Dehors, mets ton piment en pot, pour pouvoir le rentrer. Sors-le quand la nuit reste à 10 °C au moins, 12 °C pour être tranquille."
       },
       "details": {
         "text": {
-          "fr": "Frosty Garden (un jardinier au nord de Fairbanks, grade E : un seul retour d’expérience) : « I exclusively grow peppers in containers, both outdoors and in my greenhouse » ; les pots réchauffent le sol. Il sème 7 à 8 semaines avant la dernière gelée, 9 à 12 semaines s’il a une serre, et ne sort pas ses plants si les nuits menacent de passer sous environ 10 °C. Le repère du guide (au moins 10 °C la nuit, 12 °C pour être tranquille) est celui de « Quand sortir les plants » ; RHS : environ 12 °C la nuit comme minimum, mieux au-dessus de 15 °C. Ce jardinier ne cultive jamais en pleine terre, mais aucune source lue ne mesure le sol : le guide conseille le pot par prudence. Voir « Cultiver en pot dehors »."
+          "fr": "Frosty Garden (un jardinier de Fairbanks, 65° N, grade E : un seul retour d’expérience) : « I exclusively grow peppers in containers, both outdoors and in my greenhouse », et les pots donnent selon lui des sols en général plus chauds, ce qu’aucune source lue ne mesure. Le guide conseille le pot par prudence : on peut le rentrer. Il sème 7 à 8 semaines avant la dernière gelée, 9 à 12 semaines s’il a une serre, et ne sort pas ses plants si les nuits menacent de passer sous environ 10 °C. Le repère du guide (au moins 10 °C la nuit, 12 °C pour être tranquille) est celui de « Quand sortir les plants » ; RHS : environ 12 °C la nuit comme minimum, mieux au-dessus de 15 °C. Voir « Température minimale » et « Cultiver en pot dehors »."
         },
         "sources": [
           {
-            "label": "Frosty Garden, Growing peppers in cold climates and the subarctic (jardinier du nord de Fairbanks)",
+            "label": "Frosty Garden, Growing peppers in cold climates and the subarctic (un jardinier de Fairbanks, 65° N)",
             "url": "https://frostygarden.com/topics/growing-peppers-cold-climates-sub-arctic/",
             "grade": "E"
           },
@@ -153,18 +161,18 @@
       "id": "petits-fruits-verts",
       "icon": "pepper",
       "title": {
-        "fr": "Petits fruits, cueillis verts"
+        "fr": "Dehors, un gros poivron donne peu"
       },
       "text": {
-        "fr": "Dehors, un gros poivron doux donne peu : 1 à 3 fruits mûrs par plant, chez ce jardinier. Les piments précoces à petit fruit réussissent mieux."
+        "fr": "Dehors, un gros poivron doux peut donner peu de fruits mûrs. Choisis plutôt une variété précoce : voir « Saison courte »."
       },
       "details": {
         "text": {
-          "fr": "Frosty Garden : avec des variétés précoces, 1 à 3 fruits mûrs par plant pour un gros poivron doux dehors. Ce qui réussit chez lui, avec des variétés qui mûrissent en 50 à 75 jours : jalapeño précoce, serrano, Anaheim, poblano, cayenne, banana wax, piment thaï, shishito, Bulgarian Carrot. Les dates de maturité des sachets de graines concernent les fruits verts comestibles : la maturité complète peut demander des jours, des semaines, voire des mois de plus. Extension de l’université d’Alaska (intérieur) : variétés douces et fortes recommandées, rangées en précoces et mi-saison, sans nombre de jours. Un fruit cueilli vert est un choix de saison, pas un défaut : voir « Que faire des fruits verts en fin de saison ». Goûter : règle de « Manger un piment frais »."
+          "fr": "Frosty Garden : 1 à 3 fruits mûrs par plant chez un seul jardinier d’Alaska (grade E), avec des variétés précoces de gros poivron doux dehors ; sa liste contient aussi des fruits assez gros (Anaheim, poblano), qu’il ne classe pas entre eux, et il dit que la plupart sont comestibles encore verts. Ce qui réussit chez lui, avec des variétés qui mûrissent en 50 à 75 jours : jalapeño précoce, serrano, Anaheim, poblano, cayenne, banana wax, piment thaï, shishito, Bulgarian Carrot. Les dates de maturité des sachets de graines concernent les fruits verts comestibles : la maturité complète peut demander des jours, des semaines, voire des mois de plus. Extension de l’université d’Alaska (intérieur) : variétés douces et fortes recommandées, rangées en précoces (Red Rocket, Thai Hot) et mi-saison (dont Poblano et Anaheim College 64), sans nombre de jours. Un fruit cueilli vert est un choix de saison, pas un défaut : voir « Que faire des fruits verts en fin de saison ». Goûter : règle de « Manger un piment frais »."
         },
         "sources": [
           {
-            "label": "Frosty Garden, Growing peppers in cold climates and the subarctic (jardinier du nord de Fairbanks)",
+            "label": "Frosty Garden, Growing peppers in cold climates and the subarctic (un jardinier de Fairbanks, 65° N)",
             "url": "https://frostygarden.com/topics/growing-peppers-cold-climates-sub-arctic/",
             "grade": "E"
           },
@@ -183,15 +191,20 @@
         "fr": "Serre ou pièce sous LED"
       },
       "text": {
-        "fr": "Une serre ou une pièce sous LED aide les fruits à mûrir. Un adulte installe la lampe, loin de l’eau."
+        "fr": "Une serre aide un piment à bien fructifier quand l’été est frais. Un adulte installe toute lampe, loin de l’eau."
       },
       "details": {
         "text": {
-          "fr": "Frosty Garden : une serre aide les piments à mûrir tout à fait, sans régler tous les problèmes, et le jardinier finit de mûrir ses fruits, surtout les très forts, dans un espace intérieur sous LED, parce que les étés frais et pluvieux freinent la maturation. Ce sont des récits d’un seul jardinier. Voir « Serre non chauffée », « Serre chauffée » et « Cultiver sous serre » pour les limites de l’abri, « Cultiver sous LED » et « Conduire un piment sous LED » pour la lampe, et « Saison courte » pour la précocité. Sécurité : un adulte branche tout, l’eau reste loin des prises : « N’y touche plus et préviens un adulte » si de l’eau touche une prise ; voir « Sécurité électrique et eau »."
+          "fr": "RHS (grade B) : un piment fructifie en général mieux en serre, et dehors la fructification peut baisser, surtout les étés frais. Frosty Garden (grade E) : la serre ne règle pas tous les problèmes, et le jardinier finit de mûrir ses fruits, surtout les très forts, dans un espace intérieur sous LED, parce que les étés frais et pluvieux freinent la maturation : le récit d’un seul jardinier, rien n’est mesuré. Voir « Serre non chauffée », « Serre chauffée » et « Cultiver sous serre » pour les limites de l’abri, « Cultiver sous LED » et « Conduire un piment sous LED » pour la lampe, et « Saison courte » pour la précocité. Sécurité : un adulte branche tout, l’eau reste loin des prises : « N’y touche plus et préviens un adulte » si de l’eau touche une prise ; voir « Sécurité électrique et eau »."
         },
         "sources": [
           {
-            "label": "Frosty Garden, Growing peppers in cold climates and the subarctic (jardinier du nord de Fairbanks)",
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "Frosty Garden, Growing peppers in cold climates and the subarctic (un jardinier de Fairbanks, 65° N)",
             "url": "https://frostygarden.com/topics/growing-peppers-cold-climates-sub-arctic/",
             "grade": "E"
           }
@@ -205,11 +218,11 @@
         "fr": "La lumière continue : un essai"
       },
       "text": {
-        "fr": "Des essais de laboratoire sont partagés sur la lumière continue. Sous 24 heures, deux lignées ont fleuri tard ou pas, un autre piment a mieux fleuri."
+        "fr": "Des essais de laboratoire donnent des résultats mêlés sur la lumière continue. Deux lignées ont fleuri tard ou pas à 24 heures, un autre piment a mieux fleuri quand le jour s’allongeait."
       },
       "details": {
         "text": {
-          "fr": "Essais de laboratoire, pas un conseil pour un jardin. Yamamoto et collègues 2008 (résumé lu, texte intégral illisible) : photopériodes de 6, 9, 12 et 24 heures sur deux lignées de Capsicum frutescens (îles Bonin et Ryukyu) et sur un annuum ; à 24 heures, les boutons des deux lignées de frutescens ne se développaient pas au début, la lignée Bonin a fini par fleurir, la lignée Ryukyu non, alors que l’annuum fleurit mieux quand le jour s’allonge. Yamamoto et collègues 2007 : la lignée Ryukyu n’a fleuri sous aucune durée de jour de plus de 14 heures. Choi et collègues 2023 (chambre de culture, un annuum) : 20 heures de lumière ont avancé la première fleur de 6 jours, et à 24 heures sans nuit des feuilles se sont froissées et ont jauni. Par prudence, le guide garde une nuit sans lampe : voir « Durée d’éclairage ». Aucun de ces essais n’a été fait dehors dans un climat froid."
+          "fr": "Essais en conditions contrôlées, pas un conseil pour un jardin : le lieu n’est pas précisé dans les résumés lus de Yamamoto, et seul Choi est en chambre de culture, sur un seul cultivar nain (MicroPep Red). Yamamoto et collègues 2008 (résumé lu, texte intégral illisible) : photopériodes de 6, 9, 12 et 24 heures sur deux lignées de Capsicum frutescens (îles Bonin et Ryukyu) et sur un annuum ; à 24 heures, les boutons des deux lignées de frutescens ne se développaient pas au début, la lignée Bonin a fini par fleurir, la lignée Ryukyu non, alors que l’annuum croît et se reproduit mieux quand le jour s’allonge, sans résultat séparé à 24 heures dans le résumé. Yamamoto et collègues 2007 : la lignée Ryukyu n’a fleuri sous aucune durée de jour de plus de 14 heures. Choi et collègues 2023 (chambre de culture, un annuum) : 20 heures de lumière ont avancé la première fleur de 6 à 7 jours par rapport à 12 ou 16 heures de lumière, le gain est le même à 24 heures, avec des feuilles froissées et jaunies. Par prudence, le guide garde une nuit sans lampe : voir « Durée d’éclairage ». Aucun de ces essais n’a été fait dehors dans un climat froid."
         },
         "sources": [
           {
@@ -237,15 +250,15 @@
         "fr": "Ce qu’on ne sait pas"
       },
       "text": {
-        "fr": "Aucune mesure ne dit combien de fruits un piment donne ici. Les récits viennent surtout d’un seul jardinier de l’Alaska."
+        "fr": "Aucune mesure ne dit combien de fruits un piment donne ici. Les récits sont rares et viennent d’un seul coin."
       },
       "details": {
         "text": {
-          "fr": "Les chiffres de climat viennent de villes. Les listes de l’extension d’Alaska donnent des variétés pour l’intérieur du pays mais, pour le centre-sud, la liste des légumes ne contient aucun piment, ce qui laisse la culture marginale sans la mesurer. Aucune fiche d’un institut finlandais, norvégien ou suédois ni d’un service islandais n’a été trouvée dans les recherches précédentes du guide. Aucun essai n’a mesuré un piment en pot dehors dans ces villes, ni le gain d’une serre non chauffée."
+          "fr": "Les chiffres de climat viennent de villes. Les listes de l’extension d’Alaska donnent des variétés pour l’intérieur du pays mais, pour le centre-sud, la liste des légumes ne contient aucun piment, ce qui ne dit pas pourquoi (absence d’essai ou culture déconseillée). Aucune fiche d’un institut finlandais, norvégien ou suédois ni d’un service islandais n’a été trouvée dans les recherches précédentes du guide. Aucun essai n’a mesuré un piment en pot dehors dans ces villes, ni le gain d’une serre non chauffée."
         },
         "sources": [
           {
-            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux",
             "grade": "B"
           },
           {
@@ -259,7 +272,7 @@
             "grade": "B"
           },
           {
-            "label": "Frosty Garden, Growing peppers in cold climates and the subarctic (jardinier du nord de Fairbanks)",
+            "label": "Frosty Garden, Growing peppers in cold climates and the subarctic (un jardinier de Fairbanks, 65° N)",
             "url": "https://frostygarden.com/topics/growing-peppers-cold-climates-sub-arctic/",
             "grade": "E"
           }

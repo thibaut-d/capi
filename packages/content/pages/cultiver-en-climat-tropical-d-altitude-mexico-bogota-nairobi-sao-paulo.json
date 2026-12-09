@@ -8,7 +8,7 @@
   "scope": "piment",
   "status": "published",
   "summary": {
-    "fr": "Tu sauras ce que des nuits fraîches toute l’année demandent à un piment, et quoi faire."
+    "fr": "Tu sauras ce que des nuits fraîches toute l’année et le gel demandent à un piment."
   },
   "brief": {
     "fr": "Zone tropicale d’altitude (plan 2.7), dernière des zones du lot zones4. Lu le 2026-12-09 : manuel péruvien du rocoto (INIA, texte local), revue éthiopienne sur le piment, RHS (piment), jeu de villes de référence du guide. Sources de la page Altitude et saison reprises sans les rouvrir (Barboza, Hernández-Hernández, Serna-Lagunes). Chiffres du climat : seulement la colonne des moyennes mensuelles de docs/content/climate-reference-cities.csv. La zone est un cas de climat (pas de saison chaude, nuits fraîches, gel possible selon l’altitude), pas une région ; les villes sont des exemples. Aucun nom de mois, aucun seuil de pépinière. L’altitude d’origine du rocoto ne fait pas sa rusticité. Pas d’image : pictos. Le chapitre n’est pas modifié par ce lot."
@@ -16,6 +16,7 @@
   "body": [],
   "related": [
     "altitude-et-saison",
+    "les-zones-de-culture-du-piment-dans-le-monde-quatorze-climats",
     "le-rocoto-lent-frileux-de-la-chaleur-increvable-en-automne",
     "capsicum-pubescens",
     "resister-a-un-gel-leger-ce-que-rustique-veut-dire-pour-un-piment",
@@ -46,10 +47,10 @@
       "id": "jamais-de-vraie-chaleur",
       "icon": "mountain",
       "title": {
-        "fr": "Jamais de vraie saison chaude"
+        "fr": "Pas de saison très chaude"
       },
       "text": {
-        "fr": "Au mois le plus chaud, le maximum moyen du jour va de 20,2 à 29 °C. Il n’y a pas de vraie saison chaude."
+        "fr": "Au mois le plus chaud, le maximum moyen du jour va de 20,2 à 29 °C. C’est une chaleur douce, sans vrai été."
       },
       "figure": {
         "value": "20,2-29",
@@ -60,11 +61,11 @@
       },
       "details": {
         "text": {
-          "fr": "Jeu de villes de référence, maximum moyen du jour au mois le plus chaud : Bogotá 20,2 °C, Quito 21,6, Addis-Abeba 25,8, Mexico 27,5, Nairobi 28,0, São Paulo 29,0. Ce sont les villes de cet écran. Zone du guide : cas « sans saison thermique, sans chaleur », où l’écart entre les mois de l’année est faible. C’est un cas de climat, pas une région : ces villes ne sont que des exemples, et les villes d’altitude citées plus loin (Toluca, Cusco) en sont les bords froids. Voir « Altitude et saison » pour la baisse de température avec la hauteur."
+          "fr": "Jeu de villes de référence, maximum moyen du jour au mois le plus chaud : Bogotá 20,2 °C, Quito 21,6, Addis-Abeba 25,8, Mexico 27,5, Nairobi 28,0, São Paulo 29,0. Ce sont les villes de cet écran. Zone du guide : cas « sans saison thermique, sans chaleur », où l’écart annuel des moyennes est inférieur à 8 °C, la nuit du mois chaud entre 12 et 22 °C et celle du mois froid d’au moins 0 °C (seuils du guide, pas une règle du monde). São Paulo est la plus chaude des six villes (2 522 degrés-jours) : le jeu de villes la place en cases E1 × H0, hors de la case « sans saison thermique », et le guide la garde dans la zone. C’est un cas de climat, pas une région : ces villes ne sont que des exemples, et Toluca et Cusco, citées plus loin, sont les bords froids de la zone (Cusco E4 × H1, Toluca E3 × H1), plus froides que cette case. Voir « Altitude et saison » pour la baisse de température avec la hauteur."
         },
         "sources": [
           {
-            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux",
             "grade": "B"
           }
         ]
@@ -81,11 +82,11 @@
       },
       "details": {
         "text": {
-          "fr": "Jeu de villes de référence, nuit moyenne du mois le plus chaud : Quito 9,0 °C, Bogotá 9,6, Addis-Abeba 12,2, Mexico 13,8, Nairobi 15,4, São Paulo 19,6. Ce sont des moyennes : certaines nuits sont plus fraîches. RHS : un piment supporte en général environ 12 °C la nuit et pousse mieux au-dessus de 15 °C. Quito et Bogotá sont donc sous ce minimum, Addis-Abeba et Mexico entre 12 et 15 °C, Nairobi et São Paulo au-dessus de 15 °C. Pour le rocoto, aucun seuil de nuit propre n’est publié : le manuel péruvien donne 13 °C comme minimum, 21 à 24 °C comme optimum et 35 °C comme maximum, mais en reprenant un tableau de deuxième main (une thèse citée par un article). Une revue en préprint place sa meilleure croissance entre 16 et 24 °C vers 2 400 m. Une revue éthiopienne (grade C) écrit que la nouaison du poivron est bloquée sous 16 °C et au-dessus de 32 °C : valeur du poivron, pas du piment. Voir « Température minimale »."
+          "fr": "Jeu de villes de référence, nuit moyenne du mois le plus chaud : Quito 9,0 °C, Bogotá 9,6, Addis-Abeba 12,2, Mexico 13,8, Nairobi 15,4, São Paulo 19,6. Ce sont des moyennes : certaines nuits sont plus fraîches. RHS : un piment supporte en général environ 12 °C la nuit et pousse mieux au-dessus de 15 °C. Quito et Bogotá sont donc sous ce minimum, Addis-Abeba et Mexico entre 12 et 15 °C, Nairobi et São Paulo au-dessus de 15 °C. Pour le rocoto, aucun seuil de nuit propre n’est publié : le manuel péruvien donne 13 °C comme minimum, 21 à 24 °C comme optimum et 35 °C comme maximum, mais en reprenant un tableau de deuxième main (une thèse citée par un article). Une revue en préprint place sa meilleure croissance entre 16 et 24 °C vers 2 400 m. Une revue éthiopienne (grade C) écrit que la nouaison du poivron est bloquée sous 16 °C et au-dessus de 32 °C : valeur du poivron, pas du piment. Toluca (8,8 °C) et Cusco (8,0 °C), les villes froides de la zone, sont sous cette fourchette : elle ne porte que sur les six villes de cet écran. Altitudes approximatives : Quito 2 850 m, Bogotá 2 640, Addis-Abeba 2 355, Mexico 2 240, Nairobi 1 795, São Paulo 760 (ni le jeu de villes ni la page ne les chiffrent) ; le lien avec la hauteur est expliqué dans « Altitude et saison ». Voir « Température minimale »."
         },
         "sources": [
           {
-            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux",
             "grade": "B"
           },
           {
@@ -122,11 +123,11 @@
       },
       "details": {
         "text": {
-          "fr": "Jeu de villes de référence, nuit moyenne du mois le plus froid : São Paulo 12,8 °C, Nairobi 11,9, Mexico 8,5, Quito 8,1, Addis-Abeba 7,5, Bogotá 6,4, Cusco 1,2, Toluca −0,4. Une moyenne de 1,2 ou de −0,4 °C laisse des nuits sous zéro : à Toluca et Cusco, le gel est possible, par ciel clair surtout. Le jeu de villes les range en bord de zone, avec un froid plus net que les autres. Un piment ordinaire ne supporte pas le gel. Seul Capsicum flexuosum est documenté pour y survivre (grade A, survies répétées par des cultivateurs différents). Le rocoto et le chiltepin survivent au mieux une nuit (grade B). Le guide ne donne jamais de seuil de pépinière : voir « Rustique, ça veut dire quoi ? ». Une revue éthiopienne (grade C) note que le gel limite la culture des hautes terres de ce pays. Voir « Premières gelées » et « Protéger d’un gel léger »."
+          "fr": "Jeu de villes de référence, nuit moyenne du mois le plus froid : São Paulo 12,8 °C, Nairobi 11,9, Mexico 8,5, Quito 8,1, Addis-Abeba 7,5, Bogotá 6,4, Cusco 1,2, Toluca −0,4. Une moyenne de 1,2 ou de −0,4 °C laisse des nuits sous zéro : à Toluca et Cusco, le gel est possible, par ciel clair surtout. Le jeu de villes les range en bord de zone, plus froides que la case « sans saison thermique » (Cusco E4 × H1, Toluca E3 × H1). Un piment ordinaire ne supporte pas le gel. Seul Capsicum flexuosum est documenté pour y survivre (grade A, survies répétées par des cultivateurs différents). Le rocoto et le chiltepin survivent au mieux une nuit (grade B). Le guide ne donne jamais de seuil de pépinière : voir « Rustique, ça veut dire quoi ? ». Une revue éthiopienne (grade C) note que le gel limite la culture des hautes terres de ce pays. Voir « Premières gelées » et « Protéger d’un gel léger »."
         },
         "sources": [
           {
-            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux",
             "grade": "B"
           },
           {
@@ -158,7 +159,7 @@
       },
       "details": {
         "text": {
-          "fr": "Barboza et collègues 2022 : Capsicum pubescens est trouvé surtout de 1 200 à 3 500 m, sans population sauvage confirmée. Le manuel péruvien donne 2 400 m comme altitude optimale et 2 800 m comme maximum. Hernández-Hernández et collègues 2025 : le manzano est produit entre 1 700 et 2 200 m, mais « no es tolerante a heladas ». Serna-Lagunes et collègues 2020 : le gel en altitude peut limiter sa distribution, ce que le guide lit comme une limite et pas comme une tolérance. Des cultivateurs rapportent qu’un rocoto passe au mieux une nuit de gel, jamais deux ou trois (forum, grade B dans la grille de l’axe gel du guide, aucun seuil). À l’inverse, Capsicum flexuosum vit dès 30 m d’altitude et c’est lui dont on a vu la survie au gel (grade A). Un piment ordinaire ne supporte pas le gel. Seul Capsicum flexuosum est documenté pour y survivre (grade A, survies répétées par des cultivateurs différents). Le rocoto et le chiltepin survivent au mieux une nuit (grade B). Le guide ne donne jamais de seuil de pépinière : voir « Rustique, ça veut dire quoi ? ». Voir « Altitude et saison » et la page du rocoto."
+          "fr": "Barboza et collègues 2022 : Capsicum pubescens est trouvé surtout de 1 200 à 3 500 m, sans population sauvage confirmée. Le manuel péruvien donne 2 400 m comme altitude optimale et 2 800 m comme maximum. Hernández-Hernández et collègues 2025 : le manzano est produit entre 1 700 et 2 200 m, mais « no es tolerante a heladas ». Serna-Lagunes et collègues 2020 : le gel en altitude peut limiter sa distribution, ce que le guide lit comme une limite et pas comme une tolérance. Des cultivateurs rapportent qu’un rocoto passe parfois une nuit de gel, et que deux ou trois nuits le tuent (forum, grade B dans la grille de l’axe gel du guide, un cas contraire sous abri de plastique, aucun seuil). À l’inverse, Capsicum flexuosum vit dès 30 m d’altitude et c’est lui dont on a vu la survie au gel (grade A). Rocoto et chiltepin : voir l’écran précédent et « Rustique, ça veut dire quoi ? ». Voir « Altitude et saison » et la page du rocoto."
         },
         "sources": [
           {
@@ -193,14 +194,14 @@
       "id": "lent-mais-sans-hiver",
       "icon": "hourglass",
       "title": {
-        "fr": "Lent, mais sans hiver"
+        "fr": "Lent à mûrir"
       },
       "text": {
         "fr": "Au Pérou, un rocoto commence à mûrir environ 178 jours après la plantation. Ensuite, on récolte tous les 7 à 14 jours."
       },
       "details": {
         "text": {
-          "fr": "Manuel péruvien du rocoto (INIA) : la maturation commence à 178 jours après la transplantation, puis une nouvelle poussée de fleurs permet des récoltes tous les 7 à 14 jours. Le même manuel écrit que la récolte commence au quatrième ou cinquième mois après la plantation au champ, selon le climat et la conduite : les deux repères ne coïncident pas, le guide donne les deux. Salas-Zeta et collègues 2026 : 207 à 296 jours jusqu’à la maturité chez 78 rocotos péruviens, sur un site, point de départ du compte non précisé. Palombo et collègues 2026 (préprint, grade B) : plante vivace, productive dix ans ou plus dans des milieux sans gel. Ce sont des cultures de plein champ et du rocoto seulement : aucune mesure sur un piment en pot n’a été lue. Voir « Le rocoto : lent, frileux de la chaleur »."
+          "fr": "Manuel péruvien du rocoto (INIA) : la maturation commence à 178 jours après la transplantation, puis une nouvelle poussée de fleurs permet des récoltes tous les 7 à 14 jours. Le même manuel écrit que la récolte commence au quatrième ou cinquième mois après la plantation au champ, selon le climat et la conduite : les deux repères ne coïncident pas, le guide donne les deux. Salas-Zeta et collègues 2026 : 207 à 296 jours jusqu’à la maturité chez 78 rocotos péruviens, sur un seul site à 1 296 m, en climat aride, 19,2 °C en moyenne, goutte-à-goutte, point de départ du compte non précisé : ce n’est pas la culture d’un rocoto à 2 400 m, où le manuel place l’optimum. Palombo et collègues 2026 (préprint, repris de la page publiée sur le rocoto, non relu ici, grade B) : plante vivace, productive dix ans ou plus dans des milieux sans gel. Ce sont des cultures de plein champ et du rocoto seulement : aucune mesure sur un piment en pot n’a été lue. Voir « Le rocoto : lent, frileux de la chaleur »."
         },
         "sources": [
           {
@@ -225,18 +226,18 @@
       "id": "les-pluies",
       "icon": "droplet",
       "title": {
-        "fr": "Les pluies donnent le rythme"
+        "fr": "Les mois secs varient"
       },
       "text": {
-        "fr": "Il tombe de 728 à 1 594 mm de pluie par an, avec 0 à 6 mois secs. En Éthiopie, on plante au début de la grande saison des pluies."
+        "fr": "Il tombe de 728 à 1 594 mm de pluie par an, avec 0 à 6 mois secs. Les mois secs ne sont pas les mêmes d’une ville à l’autre."
       },
       "details": {
         "text": {
-          "fr": "Jeu de villes de référence, pluie annuelle : Cusco 728 mm, Nairobi 749, Mexico 847, Bogotá 877, Toluca 981, Addis-Abeba 1 056, Quito 1 100, São Paulo 1 594. Mois secs (moins de 30 mm) : Bogotá 0, Quito 1, São Paulo 1, Addis-Abeba 3, Nairobi 4, Cusco 5, Toluca 5, Mexico 6. Revue éthiopienne (grade C, citant un rapport de 2019) : la plantation se fait au début de la grande saison des pluies, et la récolte commence cinq à six mois après la transplantation. Cet exemple vaut pour un pays, pas pour toute la zone. Le manuel péruvien du rocoto indique 800 à 1 000 mm de pluie par an. Aucun calendrier de pluies par ville n’a été lu : les mois secs sont ceux du jeu de villes. Pour l’eau stagnante, voir « Drainage et eau stagnante »."
+          "fr": "Jeu de villes de référence, pluie annuelle : Cusco 728 mm, Nairobi 749, Mexico 847, Bogotá 877, Toluca 981, Addis-Abeba 1 056, Quito 1 100, São Paulo 1 594. Mois secs (moins de 30 mm) : Bogotá 0, Quito 1, São Paulo 1, Addis-Abeba 3, Nairobi 4, Cusco 5, Toluca 5, Mexico 6. Revue éthiopienne (grade C, citant un rapport de 2019) : la plantation se fait au début de la grande saison des pluies, et la récolte commence cinq à six mois après la transplantation. Cet exemple de grade C vaut pour un pays, pas pour toute la zone, et reste ici dans les détails. Le manuel péruvien du rocoto indique 800 à 1 000 mm de pluie par an. Aucun calendrier de pluies par ville n’a été lu : les mois secs sont ceux du jeu de villes. Pour l’eau stagnante, voir « Drainage et eau stagnante »."
         },
         "sources": [
           {
-            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux",
             "grade": "B"
           },
           {
@@ -263,7 +264,7 @@
       },
       "details": {
         "text": {
-          "fr": "Par prudence, le guide conseille de rentrer ou d’abriter un pot avant une nuit proche de 0 °C : c’est une prudence du guide, pas une règle mesurée en altitude. Pour sortir un plant, il faut au moins 10 °C la nuit, 12 °C pour être tranquille : à Quito, Bogotá et Addis-Abeba, la nuit moyenne du mois le plus chaud est déjà proche ou sous ce repère, donc un plant sorti n’y est jamais « tranquille » sans abri. La page « Serre non chauffée » dit pourquoi un abri non chauffé garde presque la température du dehors la nuit. Voir « Protéger d’un gel léger » pour les gestes, et « Premières gelées » pour la date."
+          "fr": "Par prudence, le guide conseille de rentrer ou d’abriter un pot avant une nuit proche de 0 °C : c’est une prudence du guide, pas une règle mesurée en altitude. Pour sortir un plant, il faut au moins 10 °C la nuit, 12 °C pour être tranquille : à Quito (9,0 °C) et Bogotá (9,6 °C) la nuit moyenne du mois le plus chaud est sous 10 °C, et à Addis-Abeba (12,2 °C) tout juste au-dessus de 12 °C : sortir un plant n’y est donc rarement « tranquille » sans abri. Le repère vient de « Quand sortir les plants » et n’a pas été mesuré en altitude. La page « Serre non chauffée » dit pourquoi un abri non chauffé garde presque la température du dehors la nuit. Voir « Protéger d’un gel léger » pour les gestes, et « Premières gelées » pour la date."
         },
         "sources": [
           {
@@ -289,7 +290,7 @@
         },
         "sources": [
           {
-            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux",
             "grade": "B"
           },
           {
