@@ -11,7 +11,7 @@
     "fr": "Tu sauras monter un lombricomposteur, ce qu’on y met et ce qu’on n’y met pas, et comment récolter le vermicompost."
   },
   "brief": {
-    "fr": "Page du chapitre Sol vivant et pleine terre, niveau 1. Montage d’un bac de vers de compost (Eisenia fetida) : bac, litière, restes, humidité, température, odeurs, récolte. Sources : NC State (B), NMSU H-164 (B), USU (B), UMD FS-1077 (B). Les fiches divergent sur les restes de piment fort et sur le liquide du fond : dit dans les détails. Pas de viande ni de gras. Aucun essai sur piment pour ce bac (voir la page Vermicompost). Sécurité : adulte, gants, mains lavées. Infographie du dossier source écartée (image générée, pas une photo)."
+    "fr": "Page du chapitre Sol vivant et pleine terre, niveau 1. Montage d’un bac de vers de compost (Eisenia fetida) : bac, litière, restes, apports, conditions, récolte. Sources : NC State (B), NMSU H-164 (B), USU (B), UMD FS-1077 (B). Les fiches divergent sur les restes de piment fort et sur le liquide du fond : dit dans les détails. Pas de viande ni de gras. On ne remue pas le bac. Ce que le vermicompost apporte est dans « Vermicompost ». Sécurité : adulte, gants, mains lavées."
   },
   "body": [],
   "related": [
@@ -42,38 +42,11 @@
         "fr": "Des vers qui mangent tes restes"
       },
       "text": {
-        "fr": "Un lombricomposteur est un bac où des vers mangent des restes de légumes et de fruits. Ils les changent en vermicompost, une matière qui ressemble à de la terre."
+        "fr": "Un lombricomposteur est un bac où des vers mangent des restes de légumes et de fruits. On y met des vers rouges, Eisenia fetida, pas ceux du jardin."
       },
       "details": {
         "text": {
-          "fr": "NC State (B) : le vermicompost se fait avec des vers de compost, pas dans un tas qui chauffe, trop chaud pour eux. NMSU (B) : on y trouve les déjections des vers, de la litière et des déchets à divers stades de décomposition. Pour ce qu’il apporte aux plantes et ce que des essais ont mesuré sur piment, voir « Vermicompost »."
-        },
-        "sources": [
-          {
-            "label": "NC State Extension, Extension Gardener Handbook, ch. 2 Composting",
-            "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/2-composting",
-            "grade": "B"
-          },
-          {
-            "label": "New Mexico State University, Guide H-164, Vermicomposting",
-            "url": "https://pubs.nmsu.edu/_h/H164/",
-            "grade": "B"
-          }
-        ]
-      }
-    },
-    {
-      "id": "s-ver",
-      "icon": "recycle",
-      "title": {
-        "fr": "Le bon ver"
-      },
-      "text": {
-        "fr": "On utilise des vers de compost, surtout Eisenia fetida, le ver rouge. Pas les vers de terre du jardin, ni ceux de la pêche."
-      },
-      "details": {
-        "text": {
-          "fr": "NC State (B) : seulement sept espèces conviennent, une seule est utilisée presque partout, Eisenia fetida ; ne pas les prendre dans un magasin de pêche ni au jardin, car on ne peut pas en connaître l’espèce ; les acheter chez un éleveur de vers. USU (B) : les vers de terre ordinaires ne s’adaptent pas à un bac ; les vers de compost manquent de force pour creuser un sol minéral. Une quantité de départ : une livre (environ 450 g, soit 1 000 vers) pour un pied carré de surface (environ 0,09 m²) selon NC State."
+          "fr": "NC State (B) : seules sept espèces conviennent, une seule est utilisée presque partout, Eisenia fetida. Ne pas les prendre dans un magasin de pêche ni au jardin, car on ne peut pas en connaître l’espèce. Les acheter chez un éleveur de vers. USU (B) : les vers de terre ordinaires ne s’adaptent pas à un bac. NMSU (B) : le vermicompost contient les déjections des vers, de la litière et des déchets à divers stades de décomposition. Départ : une livre de vers (environ 450 g, 1 000 vers) par pied carré de surface (environ 0,09 m²), selon NC State. Pour ce que le vermicompost apporte aux plantes, voir « Vermicompost »."
         },
         "sources": [
           {
@@ -84,6 +57,11 @@
           {
             "label": "Utah State University Extension, Vermicomposting",
             "url": "https://extension.usu.edu/yardandgarden/research/vermicomposting",
+            "grade": "B"
+          },
+          {
+            "label": "New Mexico State University, Guide H-164, Vermicomposting",
+            "url": "https://pubs.nmsu.edu/_h/H164/",
             "grade": "B"
           }
         ]
@@ -117,7 +95,7 @@
       },
       "details": {
         "text": {
-          "fr": "NC State (B) : un bac sombre avec couvercle bien ajusté, les vers craignant la lumière ; ne pas percer le couvercle (lumière, dessèchement) mais le haut des côtés ; six trous de 6 mm au fond avec un plateau dessous ; pas de contenant qui a servi à des produits toxiques, bien rincer le plastique. NMSU (B) : un bac peu profond, de 20 à 30 cm au plus, car la litière tasse les couches du fond. USU (B) : au moins 15 cm de profondeur. Un adulte manie la perceuse : prudence de la page."
+          "fr": "NC State (B) : un bac sombre avec couvercle bien ajusté, car les vers craignent la lumière. Ne pas percer le couvercle (lumière, dessèchement) mais le haut des côtés. Six trous de 6 mm au fond, avec un plateau dessous. Pas de contenant qui a servi à des produits toxiques, et bien rincer le plastique. Taille : un pied carré de surface par livre de restes par semaine (NC State et NMSU), soit environ 0,2 m² par kilo. NMSU (B) : un bac peu profond, de 20 à 30 cm au plus, car la litière tasse les couches du fond. USU (B) : au moins 15 cm. Un adulte manie la perceuse : prudence de la page."
         },
         "sources": [
           {
@@ -139,33 +117,6 @@
       }
     },
     {
-      "id": "s-taille",
-      "icon": "scales",
-      "title": {
-        "fr": "Quelle taille de bac ?"
-      },
-      "text": {
-        "fr": "Plus tu as de restes, plus le bac doit être large, pas profond. Environ 0,2 m² de surface pour 1 kg de restes par semaine."
-      },
-      "details": {
-        "text": {
-          "fr": "NC State et NMSU (B) : un pied carré de surface par livre de déchets produits par semaine, soit environ 0,2 m² par kilo (valeur arrondie). L’exemple de NC State : deux livres de restes par semaine demandent un bac de deux pieds sur un. Ces règles viennent d’extensions américaines, pour des restes de cuisine, pas pour des tailles de piment."
-        },
-        "sources": [
-          {
-            "label": "NC State Extension, Extension Gardener Handbook, ch. 2 Composting",
-            "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/2-composting",
-            "grade": "B"
-          },
-          {
-            "label": "New Mexico State University, Guide H-164, Vermicomposting",
-            "url": "https://pubs.nmsu.edu/_h/H164/",
-            "grade": "B"
-          }
-        ]
-      }
-    },
-    {
       "id": "s-litiere",
       "icon": "leaf",
       "title": {
@@ -176,7 +127,7 @@
       },
       "details": {
         "text": {
-          "fr": "NC State (B) : papier journal noir et blanc, sacs en papier, carton, feuilles en décomposition ou fibre de coco ; pas de papier brillant ni de magazines ; tremper 5 à 10 minutes puis essorer, de sorte que deux à trois gouttes sortent quand on presse ; remplir au plus à moitié ; une poignée de terre de jardin saine aide. USU (B) : une à trois gouttes ; 10 à 15 cm de litière. NMSU (B) : laisser la litière quelques jours pour vérifier qu’elle ne chauffe pas, avant d’ajouter les vers ; pour le bac lui-même, éviter le séquoia et les bois très odorants. Ne verse jamais d’eau directement dans le bac : vaporise."
+          "fr": "NC State (B) : papier journal noir et blanc, sacs en papier, carton, feuilles en décomposition ou fibre de coco, pas de papier brillant ni de magazines. Tremper 5 à 10 minutes puis essorer, de sorte que deux à trois gouttes sortent quand on presse. Remplir au plus à moitié. Une poignée de terre de jardin saine aide. USU (B) : une à trois gouttes, et 10 à 15 cm de litière. NMSU (B) : laisser la litière quelques jours pour vérifier qu’elle ne chauffe pas, avant d’ajouter les vers. Ne verse jamais d’eau directement dans le bac : vaporise."
         },
         "sources": [
           {
@@ -216,7 +167,7 @@
             "fr": "Marc de café et filtres"
           },
           {
-            "fr": "Coquilles d’œuf écrasées"
+            "fr": "Piments forts : au compost de jardin"
           }
         ],
         "dont": [
@@ -230,7 +181,7 @@
       },
       "details": {
         "text": {
-          "fr": "NC State (B) : légumes, fruits, coquilles d’œuf écrasées, sachets de thé, marc de café, filtres, papier déchiqueté. « Ne jamais ajouter de restes de viande ni d’os, de poisson, d’aliments gras ou huileux, d’oignon, d’ail, de graisse, de tabac, d’aliments sucrés, d’agrumes, d’aliments salés, ni de déjections d’animaux ou d’humains. » NMSU (B) ajoute produits laitiers, savons, plastiques, verre, produits chimiques et plantes traitées. USU (B) exclut aussi viande, laitages et huiles. Un adulte prépare les restes, avec des gants."
+          "fr": "NC State (B) : légumes, fruits, coquilles d’œuf écrasées, sachets de thé, marc de café, filtres, papier déchiqueté. Il écrit de ne jamais ajouter de viande, d’os, de poisson, d’aliments gras ou huileux, d’oignon, d’ail, de graisse, de tabac, d’aliments sucrés, d’agrumes, d’aliments salés, ni de déjections d’animaux ou d’humains. NMSU (B) ajoute produits laitiers, savons, plastiques, verre, produits chimiques et plantes traitées. Piments forts : NMSU conseille d’éviter les aliments épicés, USU les accepte en petite quantité avec de l’expérience, NC State ne les cite pas. Par prudence, la page les envoie au compost de jardin au début. Un adulte coupe les piments forts avec des gants. UMD FS-1077 (B) déconseille les restes de cuisine dans le compost d’un jardin scolaire : les fiches ne s’accordent pas."
         },
         "sources": [
           {
@@ -247,37 +198,10 @@
             "label": "Utah State University Extension, Vermicomposting",
             "url": "https://extension.usu.edu/yardandgarden/research/vermicomposting",
             "grade": "B"
-          }
-        ]
-      }
-    },
-    {
-      "id": "s-piment",
-      "icon": "pepper",
-      "title": {
-        "fr": "Et les restes de piment ?"
-      },
-      "text": {
-        "fr": "Les fiches ne sont pas d’accord sur les piments forts : l’une les déconseille, l’autre les accepte en petite quantité. Au début, mets-les au compost de jardin."
-      },
-      "details": {
-        "text": {
-          "fr": "NMSU (B) conseille d’éviter l’ail, l’oignon et les aliments épicés. USU (B) range les déchets de capsicum épicés parmi les restes acceptés « en petites quantités quand on a de l’expérience ». NC State (B) ne les cite pas, mais exclut l’oignon et l’ail et recommande un compost de jardin à côté du bac pour les excès. Mettre les restes de piment au compost est une prudence de la page. Un adulte coupe les piments forts avec des gants et se lave les mains ensuite (voir « Utiliser des gants »)."
-        },
-        "sources": [
-          {
-            "label": "New Mexico State University, Guide H-164, Vermicomposting",
-            "url": "https://pubs.nmsu.edu/_h/H164/",
-            "grade": "B"
           },
           {
-            "label": "Utah State University Extension, Vermicomposting",
-            "url": "https://extension.usu.edu/yardandgarden/research/vermicomposting",
-            "grade": "B"
-          },
-          {
-            "label": "NC State Extension, Extension Gardener Handbook, ch. 2 Composting",
-            "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/2-composting",
+            "label": "University of Maryland Extension, FS-1077, Food safety in your school gardens, classrooms and greenhouses",
+            "url": "https://extension.umd.edu/resource/food-safety-your-school-gardens-classrooms-and-greenhouses-fs-1077",
             "grade": "B"
           }
         ]
@@ -290,11 +214,11 @@
         "fr": "Peu à la fois, enterré"
       },
       "text": {
-        "fr": "Enterre les restes sous la litière, en petite quantité. Attends que les vers aient fini avant d’en remettre."
+        "fr": "Enterre les restes sous la litière, en petite quantité, et attends que les vers aient fini. Une mauvaise odeur veut dire : trop de restes ou trop d’eau."
       },
       "details": {
         "text": {
-          "fr": "NC State (B) : attendre quelques jours après l’arrivée des vers, puis mettre les restes à environ 5 cm sous la surface, en couche de 2,5 cm au plus, puis recouvrir de 5 cm de litière ; une livre de vers mange jusqu’à deux livres de restes par semaine ; trop de restes pourrit et sent. USU (B) : changer d’endroit à chaque apport ; une à deux tasses de restes par livre de vers au début ; on peut congeler les restes avant pour limiter les moucherons. NC State (B) : on peut laisser le bac jusqu’à trois semaines sans apport. Voir « Moucherons du terreau (sciarides) »."
+          "fr": "NC State (B) : attendre quelques jours après l’arrivée des vers, puis mettre les restes à environ 5 cm sous la surface, en couche de 2,5 cm au plus, puis recouvrir de 5 cm de litière. Une livre de vers mange jusqu’à deux livres de restes par semaine. Bac qui sent mauvais : arrêter d’en donner pendant deux semaines, recouvrir de litière, ajouter de la litière sèche, percer des trous. On peut laisser le bac jusqu’à trois semaines sans apport. Ne pas remuer le contenu du bac : les vers se blessent. USU (B) : changer d’endroit à chaque apport, un bac sain sent la terre, on peut congeler les restes avant pour limiter les moucherons. D’autres petites bêtes (collemboles, cloportes, acariens) apparaissent sans nuire aux vers. Voir « Moucherons du terreau (sciarides) »."
         },
         "sources": [
           {
@@ -317,11 +241,11 @@
         "fr": "Doux, à l’ombre, humide"
       },
       "text": {
-        "fr": "Les vers vivent bien entre 15 et 25 °C, à l’ombre. Garde le bac loin du soleil, de la pluie et du gel."
+        "fr": "Garde le bac à l’ombre, loin de la pluie et du gel. Les vers sont à l’aise entre 15 et 25 °C."
       },
       "details": {
         "text": {
-          "fr": "NC State (B) : température idéale de 15 à 25 °C (limites de 0 à 35 °C), humidité d’environ 80 %, jamais au soleil direct, dehors à l’ombre ; pour réchauffer en hiver, on isole le bac ou on le chauffe doucement. USU (B) : des températures proches de 32 °C (90 °F) peuvent être mortelles. NMSU (B) : les vers ne doivent jamais geler (un bac peut passer l’hiver dans un garage) ; ne pas laisser l’eau de pluie d’un toit couler dans le bac."
+          "fr": "NC State (B) : température idéale de 15 à 25 °C (limites de 0 à 35 °C), humidité d’environ 80 %, jamais au soleil direct. En hiver, on isole le bac ou on le chauffe doucement. USU (B) : des températures proches de 32 °C (90 °F) peuvent être mortelles. NMSU (B) : les vers ne doivent jamais geler, et l’eau de pluie d’un toit ne doit pas couler dans le bac. Voir aussi « Vermicompost »."
         },
         "sources": [
           {
@@ -337,33 +261,6 @@
           {
             "label": "New Mexico State University, Guide H-164, Vermicomposting",
             "url": "https://pubs.nmsu.edu/_h/H164/",
-            "grade": "B"
-          }
-        ]
-      }
-    },
-    {
-      "id": "s-odeur",
-      "icon": "nose",
-      "title": {
-        "fr": "Un bac sain sent la terre"
-      },
-      "text": {
-        "fr": "Une mauvaise odeur dit qu’il y a trop de restes ou trop d’eau. Arrête d’en donner et ajoute de la litière sèche."
-      },
-      "details": {
-        "text": {
-          "fr": "NC State (B) : bac qui sent mauvais = trop de restes, restes à l’air, trop d’eau ou pas assez d’air ; remèdes : arrêter d’en donner pendant deux semaines, recouvrir de 5 cm de litière, ajouter de la litière sèche, percer des trous. USU (B) : un bac sain sent « la terre ». NC State (B) : d’autres petites bêtes (collemboles, cloportes, acariens) apparaissent sans nuire aux vers. Ne remue pas le bac comme un tas de compost : les vers se blessent."
-        },
-        "sources": [
-          {
-            "label": "NC State Extension, Extension Gardener Handbook, ch. 2 Composting",
-            "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/2-composting",
-            "grade": "B"
-          },
-          {
-            "label": "Utah State University Extension, Vermicomposting",
-            "url": "https://extension.usu.edu/yardandgarden/research/vermicomposting",
             "grade": "B"
           }
         ]
@@ -376,11 +273,11 @@
         "fr": "Récolter après deux ou trois mois"
       },
       "text": {
-        "fr": "Après deux à trois mois, on sépare le vermicompost des vers. Ils fuient la lumière, on retire donc la matière couche par couche."
+        "fr": "Après deux à trois mois, on sépare le vermicompost des vers, qui fuient la lumière. Le liquide du fond ne se verse pas sur les plantes."
       },
       "details": {
         "text": {
-          "fr": "USU (B) : deux à trois mois pour avoir une bonne quantité de vermicompost ; méthodes : lumière vive (les vers descendent, on retire le dessus puis on recommence), migration (mettre de la litière fraîche et les restes d’un seul côté, les vers suivent) ou appât. NMSU (B) ajoute un tamis à grosses mailles. Un adulte récolte avec des gants. Pour l’utiliser, voir « Vermicompost » : le vermicompost se mélange à la terre ou s’étale en surface."
+          "fr": "USU (B) : deux à trois mois pour avoir une bonne quantité de vermicompost. Méthodes : lumière vive (les vers descendent, on retire le dessus puis on recommence), migration (litière fraîche et restes d’un seul côté, les vers suivent) ou appât. NMSU (B) ajoute un tamis à grosses mailles. Un adulte récolte avec des gants. Liquide du fond : NC State (B) le décrit comme un lixiviat, passé à travers de la matière non transformée, qui peut contenir des microbes dangereux et des substances toxiques pour les plantes. À verser sur des mauvaises herbes ou dans les toilettes. NMSU (B) écrit au contraire qu’il peut servir d’engrais liquide : l’avis de NC State est suivi par prudence, comme dans « Vermicompost »."
         },
         "sources": [
           {
@@ -392,32 +289,10 @@
             "label": "New Mexico State University, Guide H-164, Vermicomposting",
             "url": "https://pubs.nmsu.edu/_h/H164/",
             "grade": "B"
-          }
-        ]
-      }
-    },
-    {
-      "id": "s-jus",
-      "icon": "shield",
-      "title": {
-        "fr": "Le jus du fond"
-      },
-      "text": {
-        "fr": "Le liquide qui coule au fond du bac n’est pas du thé de vers. Ne le verse pas sur tes plantes."
-      },
-      "details": {
-        "text": {
-          "fr": "NC State (B) : ce liquide est un lixiviat, passé à travers de la matière non transformée ; il peut contenir des microbes dangereux, des substances toxiques pour les plantes et des microbes sans air, et ne doit jamais servir sur des plantes (légumes, plantes d’appartement) : le verser sur des mauvaises herbes ou dans les toilettes. NMSU (B) écrit au contraire que ce liquide peut servir d’engrais liquide : l’avis de NC State est suivi ici par prudence, comme dans la page « Vermicompost »."
-        },
-        "sources": [
+          },
           {
             "label": "NC State Extension, Extension Gardener Handbook, ch. 2 Composting",
             "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/2-composting",
-            "grade": "B"
-          },
-          {
-            "label": "New Mexico State University, Guide H-164, Vermicomposting",
-            "url": "https://pubs.nmsu.edu/_h/H164/",
             "grade": "B"
           }
         ]
@@ -436,13 +311,10 @@
         "kind": "doDont",
         "do": [
           {
-            "fr": "Un adulte qui perce, remue et récolte"
+            "fr": "Un adulte qui perce, nourrit et récolte"
           },
           {
             "fr": "Des gants, puis les mains lavées"
-          },
-          {
-            "fr": "Le bac loin de la nourriture"
           }
         ],
         "dont": [
