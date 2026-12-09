@@ -28,12 +28,12 @@
       "id": "deux-chasseurs",
       "icon": "ornamental",
       "title": { "fr": "Deux chasseurs de pucerons" },
-      "text": { "fr": "Coccinelles et chrysopes mangent des pucerons et d'autres petites bêtes molles. Leurs larves, les petits sans ailes, chassent aussi." },
+      "text": { "fr": "Coccinelles et chrysopes mangent des pucerons et d'autres petites bêtes molles. Leurs larves, les jeunes sans ailes, chassent aussi." },
       "block": {
         "kind": "infoRow",
         "items": [
           { "fr": "Coccinelle : l'adulte et la larve sont des chasseurs." },
-          { "fr": "Chrysope : la larve chasse, et chez certaines espèces l'adulte boit surtout du nectar et du miellat." },
+          { "fr": "Chrysope : la larve chasse, et chez certaines espèces l'adulte se nourrit surtout de nectar et de jus sucré de plantes." },
           { "fr": "Pour les pucerons eux-mêmes : voir « Pucerons »." }
         ]
       },
@@ -50,7 +50,6 @@
     {
       "id": "l-adulte-coccinelle",
       "icon": "magnifier",
-      "image": "organisms/coccinelle/hero.webp",
       "title": { "fr": "La coccinelle adulte" },
       "text": { "fr": "Elle est bombée comme un dôme, avec des ailes dures. Les points et la couleur changent beaucoup d'une espèce à l'autre." },
       "block": {
@@ -62,7 +61,7 @@
         ]
       },
       "details": {
-        "text": { "fr": "UC IPM (Convergent lady beetle, B) : l'adulte de la coccinelle convergente, Hippodamia convergens, est bombé sur le dessus, plat dessous, oblong vu de dessus, avec un corps dur et brillant de 4 à 7 mm ; ses ailes sont orange avec souvent 13 points noirs, mais certains individus ont moins de points ou aucun ; le thorax est noir bordé de blanc, avec deux marques blanches qui convergent. UC IPM (Lady beetles) : le nombre de points peut aller de 0 à 13 selon l'espèce et la couleur varie, rouge, jaune, noir à points rouges. Colorado State : les petites coccinelles qui mangent des acariens (Stethorus) ou des cochenilles sont en général noires ou brun foncé, et quelques espèces sont rayées. La photo vient de la fiche « Coccinelle (et sa larve) » du guide. Ces descriptions sont américaines : les espèces de ton pays peuvent différer." },
+        "text": { "fr": "UC IPM (Convergent lady beetle, B) : l'adulte de la coccinelle convergente, Hippodamia convergens, est bombé sur le dessus, plat dessous, oblong vu de dessus, avec un corps dur et brillant de 4 à 7 mm ; ses ailes sont orange avec souvent 13 points noirs, mais certains individus ont moins de points ou aucun ; le thorax est noir bordé de blanc, avec deux marques blanches qui convergent. UC IPM (Lady beetles) : le nombre de points peut aller de 0 à 13 selon l'espèce et la couleur varie, rouge, jaune, noir à points rouges. Colorado State : les petites coccinelles qui mangent des acariens (Stethorus) ou des cochenilles sont en général noires ou brun foncé, et quelques espèces sont rayées. Ces descriptions sont américaines : les espèces de ton pays peuvent différer." },
         "sources": [
           { "label": "UC IPM, Natural Enemies Gallery : Convergent Lady Beetle", "url": "https://ipm.ucanr.edu/natural-enemies/convergent-lady-beetle", "grade": "B" },
           { "label": "UC IPM, Lady Beetles", "url": "https://ipm.ucanr.edu/home-and-landscape/lady-beetles/", "grade": "B" },
@@ -73,14 +72,15 @@
     {
       "id": "la-larve-coccinelle",
       "icon": "eye",
+      "image": "organisms/coccinelle/hero.webp",
       "title": { "fr": "Cette bête-là est une alliée" },
       "text": { "fr": "La larve de coccinelle ressemble à un petit alligator : allongée, avec six longues pattes. On la prend souvent pour un ravageur, mais elle chasse les pucerons." },
       "block": {
         "kind": "callout",
-        "text": { "fr": "Une bête noire ou grise à taches orange, qui marche vite près des pucerons, est sans doute une larve de coccinelle. Ne l'écrase pas." }
+        "text": { "fr": "Une bête noire ou grise à taches orange, qui bouge près des pucerons, est sans doute une larve de coccinelle. Ne l'écrase pas, et si tu hésites, un adulte fait identifier la bête." }
       },
       "details": {
-        "text": { "fr": "UC IPM (Lady beetles) : les larves sont actives, ont six longues pattes et ressemblent à de minuscules alligators ; certaines espèces portent des piquants. UC IPM (Convergent lady beetle) : la larve de la coccinelle convergente atteint environ 6 mm, noirâtre avec des taches orange de plus en plus marquées à chaque âge. Colorado State : la plupart des larves sont allongées, un peu pointues à l'arrière, grises ou noires avec des taches jaunes, orange ou bleues, certaines avec des excroissances charnues ; celles qui chassent des pucerons dans des feuilles enroulées, ou des cochenilles farineuses, sont souvent couvertes de filaments de cire et ressemblent à des cochenilles. « Sans doute » est la prudence de la page : l'identification d'une larve à la photo n'est pas sûre, et UC IPM écrit que les formes varient avec l'espèce. « Ne l'écrase pas » reprend la consigne de la fiche Coccinelle. Les chiffres viennent de la coccinelle convergente américaine." },
+        "text": { "fr": "UC IPM (Lady beetles) : les larves sont actives, ont six longues pattes et ressemblent à de minuscules alligators ; certaines espèces portent des piquants. UC IPM (Convergent lady beetle) : la larve de la coccinelle convergente atteint environ 6 mm, noirâtre avec des taches orange de plus en plus marquées à chaque âge. Colorado State : la plupart des larves sont allongées, un peu pointues à l'arrière, grises ou noires avec des taches jaunes, orange ou bleues, certaines avec des excroissances charnues ; celles qui chassent des pucerons dans des feuilles enroulées, ou des cochenilles farineuses, sont souvent couvertes de filaments de cire et ressemblent à des cochenilles. « Sans doute » est la prudence de la page : l'identification d'une larve à la photo n'est pas sûre, et UC IPM écrit que les formes varient avec l'espèce. « Ne l'écrase pas » reprend la consigne de la fiche Coccinelle. Les chiffres viennent de la coccinelle convergente américaine. La photo vient de la fiche « Coccinelle (et sa larve) » du guide : une larve de coccinelle sur une plante qui n'est pas un piment." },
         "sources": [
           { "label": "UC IPM, Lady Beetles", "url": "https://ipm.ucanr.edu/home-and-landscape/lady-beetles/", "grade": "B" },
           { "label": "UC IPM, Natural Enemies Gallery : Convergent Lady Beetle", "url": "https://ipm.ucanr.edu/natural-enemies/convergent-lady-beetle", "grade": "B" },
@@ -97,7 +97,7 @@
         "kind": "infoRow",
         "items": [
           { "fr": "Œufs de coccinelle : jaunes, allongés, debout en groupe sur une feuille ou une tige" },
-          { "fr": "Coque de coccinelle : orange puis tachée de noir, collée à la plante" },
+          { "fr": "Nymphe de coccinelle, la coque où la larve se transforme : orange puis tachée de noir, collée à la plante" },
           { "fr": "Œuf de chrysope : un grain vert pâle au bout d'un long fil, puis gris" },
           { "fr": "Cocon de chrysope : rond, en soie blanche, de 3 à 6 mm" }
         ]
@@ -117,11 +117,11 @@
       "icon": "leaf",
       "image": "organisms/chrysope/hero.webp",
       "title": { "fr": "La chrysope, un insecte fragile" },
-      "text": { "fr": "L'adulte est vert pâle, avec quatre grandes ailes transparentes et des yeux dorés. Sa larve, plate et pincée, ressemble aussi à un petit alligator." },
+      "text": { "fr": "Sa larve, plate et armée de deux pinces, ressemble à un petit alligator. L'adulte est vert pâle, avec quatre grandes ailes transparentes et des yeux dorés." },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Adulte : environ 12 à 20 mm, vol hésitant, surtout le soir" },
+          { "fr": "Adulte : environ 12 à 20 mm, vol hésitant, surtout le soir et la nuit" },
           { "fr": "Larve : grise, brune ou crème, de moins de 1 mm à environ 1 cm, avec deux pinces" },
           { "fr": "Certaines chrysopes virent au brun quand le temps fraîchit" }
         ]
@@ -138,12 +138,12 @@
       "id": "ne-pas-confondre",
       "icon": "scales",
       "title": { "fr": "Ne les confonds pas" },
-      "text": { "fr": "Quelques bêtes ressemblent à des coccinelles ou à leurs œufs, mais mangent les plantes. En cas de doute, un adulte fait identifier la bête." },
+      "text": { "fr": "En Amérique du Nord, quelques bêtes ressemblent à des coccinelles ou à leurs œufs, mais mangent les plantes. En cas de doute, un adulte fait identifier la bête." },
       "block": {
         "kind": "keyPoints",
         "items": [
-          { "fr": "Une chrysomèle du concombre a de longues antennes, la coccinelle des antennes courtes." },
-          { "fr": "La coccinelle du haricot mange les plantes : elle vit sur le haricot." },
+          { "fr": "Aux États-Unis, la chrysomèle du concombre a de longues antennes, la coccinelle des antennes courtes." },
+          { "fr": "Quelques coccinelles mangent les plantes, comme celle du haricot en Amérique du Nord." },
           { "fr": "Des œufs jaunes de chrysomèle ressemblent aux œufs de coccinelle, mais restent sur leurs plantes hôtes." },
           { "fr": "Une larve couverte de filaments blancs peut ressembler à une cochenille." }
         ]
@@ -164,9 +164,8 @@
       "block": {
         "kind": "doDont",
         "do": [
-          { "fr": "Laisse un peu de pucerons : ce sont les proies qui attirent les coccinelles." },
-          { "fr": "Éloigne les fourmis qui gardent les pucerons, et essuie la poussière sur les feuilles." },
-          { "fr": "Ajoute des fleurs ouvertes et simples : voir « Biodiversité et auxiliaires au jardin »." }
+          { "fr": "Sur un plant grand et solide, laisse quelques pucerons : ce sont les proies des coccinelles. Un jeune plant, lui, risque un virus." },
+          { "fr": "Éloigne les fourmis qui gardent les pucerons, et essuie la poussière sur les feuilles. Pour les fleurs : voir « Biodiversité et auxiliaires au jardin »." }
         ],
         "dont": [
           { "fr": "N'écrase pas les larves et ne les asperge pas." },
@@ -187,12 +186,12 @@
       "id": "les-acheter",
       "icon": "person",
       "title": { "fr": "Et si on les achète ?" },
-      "text": { "fr": "Un adulte décide d'un lâcher d'insectes achetés. Beaucoup de coccinelles lâchées s'envolent en un ou deux jours." },
+      "text": { "fr": "Un adulte décide d'un lâcher d'insectes achetés, suit la notice et la loi du pays. La plupart des coccinelles lâchées s'envolent en un ou deux jours." },
       "block": {
         "kind": "keyPoints",
         "items": [
           { "fr": "Les coccinelles vendues sont ramassées dans la nature : elles ont tendance à partir." },
-          { "fr": "Les chrysopes se vendent en œufs, en larves ou en adultes, surtout pour les serres." },
+          { "fr": "Les chrysopes se vendent en œufs, en larves ou en adultes, parfois pour des serres." },
           { "fr": "On ne sait pas si cela marche sur un piment en pot à la maison." },
           { "fr": "Pour d'autres alliés, voir « Auxiliaires : acariens prédateurs et parasitoïdes »." }
         ]
