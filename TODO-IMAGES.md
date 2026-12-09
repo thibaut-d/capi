@@ -3978,3 +3978,33 @@ Aucune photo libre posée : les quatre pages sont publiées avec des pictos. Deu
 - Écran : filet-de-support / écran c-est-quoi
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune flèche. Sujet : un plant de piment en bac avec ses branches chargées de piments rouges qui passent à travers un filet horizontal à larges mailles blanches, tendu entre quatre piquets en bois ; la branche chargée s'appuie sur le filet ; feuillage sain. Paysage 4:3, cible 1200 × 900.
+
+## Point sur les images — 2026-12-09
+
+- Le manifeste compte **662 images présentes et suivies par Git** (478 générées et 184 libres). Le guide en compte 188, dont 103 générées et 85 libres. Depuis le lot des douze écrans du 6 décembre, 22 photos libres se sont ajoutées au guide.
+- Les **183 demandes ouvertes** concernent le guide. La fiche « Limaces et escargots » affiche déjà une photo de limace. Dix autres demandes ont un visuel de réemploi repéré ci-dessous. Les 172 autres demandes restent à instruire, en commençant par une recherche de photo libre pour les signes et avec un seul visuel mutualisé par sujet quand il convient aux deux pages.
+- Aucun portrait de variété courante ne figure dans les demandes ouvertes. Les publications et les fichiers du dépôt servent de périmètre à ce point.
+
+### Réemplois repérés
+
+| Demande | Visuel disponible |
+| --- | --- |
+| Carence ou excès d’eau | `guide/la-routine-que-regarder-chaque-jour-chaque-semaine/feuilles-molles.webp` |
+| Fonte des semis | `guide/plant-doctor/tige-noire-ou-molle/fonte-des-semis.webp` |
+| Pourriture du collet | `guide/plant-doctor/tige-noire-ou-molle/lesion-au-pied.webp` |
+| Éviter les plantules qui filent | `guide/les-premieres-semaines/le-plant-file.webp` |
+| Les cotylédons | `guide/les-stades-de-developpement-en-images/deux-feuilles.webp` |
+| Les premières vraies feuilles | `guide/les-stades-de-developpement-en-images/vraies-feuilles.webp` |
+| Pulvérisateur | `guide/arroser-une-plantule/brumiser.webp` |
+| Le premier rempotage | `guide/rempoter-sans-stresser-la-plante/sortir.webp` |
+| Substrat trop sec | `guide/arroser-en-terreau/terreau-decolle-du-bord.webp` |
+| Liège et stries sur les fruits | `guide/plant-doctor/fruits-fendus/fruit-liege.webp` |
+
+### Ordre proposé
+
+1. **Mon plant a un problème.** 24 vignettes sur 26 sont illustrées. Compléter « Cloques sous les feuilles » et « Fruits déformés ». Puis illustrer la chute des jeunes fruits, le choc après rempotage et les feuilles pâles, et brancher le comparatif sec et détrempé existant.
+2. **Gestes du quotidien.** Brancher les réemplois ci-dessus, puis produire le casque de graine, les repères de taille et de tuteurage, les gestes d’arrosage et les gros plans où le lecteur doit distinguer deux états.
+3. **Installations.** L’hydroponie concentre 24 demandes. Mutualiser les vues de Kratky et de DWC entre le panorama et les fiches détaillées. Traiter ensuite les coupes, les vues de circulation d’eau et les autres installations.
+4. **Notions et histoire.** Les sujets où une carte, une mesure ou un repère de position apporte une information passent avant les scènes d’ambiance.
+
+Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’en nomment pas. L’entrée « Blumat » vise la page « Cônes d’arrosage en céramique » (`le-principe`). L’identifiant `l-air-du-terreau` a disparu de la page « Oxygène et germination » : revoir l’emplacement au moment d’y ajouter la comparaison.
