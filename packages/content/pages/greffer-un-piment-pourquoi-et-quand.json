@@ -1,155 +1,322 @@
 {
   "id": "greffer-un-piment-pourquoi-et-quand",
   "domain": "26-reproduction-bouturage-hybridation",
-  "title": { "fr": "Greffer un piment : pourquoi et quand" },
+  "title": {
+    "fr": "Greffer un piment : pourquoi et quand"
+  },
   "level": 2,
   "scope": "piment",
   "status": "published",
-  "summary": { "fr": "Tu comprendras ce qu'apporte une greffe de piment dans des essais, et pourquoi c'est incertain pour un pot." },
-  "brief": { "fr": "Sept écrans. Sécurité (lame, adulte) avant le geste. Preuves : Pérez-Reyes 2025 (A, texte lu : manzano, c'est-à-dire C. pubescens, greffé sur CM-334 en serre, sacs de 50 cm, sol infesté, 70 % de plants atteints sans greffe, 0 greffé, rendement -2 %, racines plus petites), Nagila 2025 (A, texte lu : poivron doux, quatre porte-greffes dont CM-334, pots de 810 cm3, cinq semaines, aucun microbe ajouté), Penella 2016 (A, résumé lu : sel, poivron doux, champ puis serre), guide de greffe de l'Ohio State (B, page lue : trois étapes, soins en semaines). Le plan et les notes parlent de CM-334 : on cite les études, pas les notes. Aucun essai sur un piment fort en pot sur une saison : dit comme inconnu. Le protocole pas à pas n'est pas ici : page de niveau 3 prévue." },
+  "summary": {
+    "fr": "Tu comprendras ce qu'apporte une greffe de piment dans des essais, et pourquoi c'est incertain pour un pot."
+  },
+  "brief": {
+    "fr": "Sept écrans. Sécurité (lame, adulte) avant le geste. Preuves : Pérez-Reyes 2025 (A, texte lu : manzano, c'est-à-dire C. pubescens, greffé sur CM-334 en serre, sacs de 50 cm, sol infesté, 70 % de plants atteints sans greffe, 0 greffé, rendement -2 %, racines plus petites), Nagila 2025 (A, texte lu : poivron doux, quatre porte-greffes dont CM-334, pots de 810 cm3, cinq semaines, aucun microbe ajouté), Penella 2016 (A, résumé lu : sel, poivron doux, champ puis serre), guide de greffe de l'Ohio State (B, page lue : trois étapes, soins en semaines). Le plan et les notes parlent de CM-334 : on cite les études, pas les notes. Aucun essai sur un piment fort en pot sur une saison : dit comme inconnu. Le protocole pas à pas n'est pas ici : page de niveau 3 prévue."
+  },
   "body": [],
-  "related": ["porte-greffe", "greffon", "bouturer-un-piment", "preserver-une-variete", "les-champignons-du-sol", "comprendre-les-racines", "racines-a-l-etroit", "capsicum-pubescens", "capsicum-annuum", "variete-de-pays", "croiser-deux-varietes", "pourriture-du-collet-phytophthora"],
-  "tags": ["greffe", "porte-greffe", "phytophthora", "racines", "cm-334"],
+  "related": [
+    "porte-greffe",
+    "greffon",
+    "bouturer-un-piment",
+    "preserver-une-variete",
+    "les-champignons-du-sol",
+    "comprendre-les-racines",
+    "racines-a-l-etroit",
+    "capsicum-pubescens",
+    "capsicum-annuum",
+    "variete-de-pays",
+    "croiser-deux-varietes",
+    "pourriture-du-collet-phytophthora",
+    "greffe-par-epissure-le-protocole-et-la-chambre-de-cicatrisation"
+  ],
+  "tags": [
+    "greffe",
+    "porte-greffe",
+    "phytophthora",
+    "racines",
+    "cm-334"
+  ],
   "screens": [
     {
       "id": "c-est-quoi",
       "icon": "plant",
-      "title": { "fr": "Greffer, c'est unir deux plants" },
-      "text": { "fr": "Greffer, c'est réunir le haut d'un plant et les racines d'un autre. Les racines viennent du porte-greffe, le haut du plant s'appelle le greffon." },
+      "title": {
+        "fr": "Greffer, c'est unir deux plants"
+      },
+      "text": {
+        "fr": "Greffer, c'est réunir le haut d'un plant et les racines d'un autre. Les racines viennent du porte-greffe, le haut du plant s'appelle le greffon."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Le porte-greffe : les racines, choisies pour leur force" },
-          { "fr": "Le greffon : la variété qu'on veut récolter" }
+          {
+            "fr": "Le porte-greffe : les racines, choisies pour leur force"
+          },
+          {
+            "fr": "Le greffon : la variété qu'on veut récolter"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Le guide de greffe de l'Ohio State (Vegetable Production Systems Laboratory) découpe la greffe des légumes en trois étapes : la préparation, la greffe elle-même (par épissure ou en fente) et la guérison avec acclimatation. Un greffeur expérimenté fait la deuxième étape en environ une minute, alors que la préparation et la guérison peuvent demander des semaines. Le guide parle de tomate et de piment. Le geste pas à pas n'est pas décrit ici." },
+        "text": {
+          "fr": "Le guide de greffe de l'Ohio State (Vegetable Production Systems Laboratory) découpe la greffe des légumes en trois étapes : la préparation, la greffe elle-même (par épissure ou en fente) et la guérison avec acclimatation. Un greffeur expérimenté fait la deuxième étape en environ une minute, alors que la préparation et la guérison peuvent demander des semaines. Le guide parle de tomate et de piment. Le geste pas à pas n'est pas décrit ici."
+        },
         "sources": [
-          { "label": "Ohio State University, Vegetable Production Systems Laboratory, Grafting Guide", "url": "https://u.osu.edu/vegprolab/grafting-guide/", "grade": "B" }
+          {
+            "label": "Ohio State University, Vegetable Production Systems Laboratory, Grafting Guide",
+            "url": "https://u.osu.edu/vegprolab/grafting-guide/",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "securite",
       "icon": "shield",
-      "title": { "fr": "Une lame fine, donc un adulte" },
-      "text": { "fr": "Greffer demande de couper deux tiges très fines avec une lame. Par prudence, c'est un adulte qui coupe." },
+      "title": {
+        "fr": "Une lame fine, donc un adulte"
+      },
+      "text": {
+        "fr": "Greffer demande de couper deux tiges très fines avec une lame. Par prudence, c'est un adulte qui coupe."
+      },
       "block": {
         "kind": "doDont",
         "do": [
-          { "fr": "Laisse un adulte manier la lame." },
-          { "fr": "Range la lame hors de portée dès que c'est fini." },
-          { "fr": "Si tu te coupes, dis-le tout de suite à un adulte." }
+          {
+            "fr": "Laisse un adulte manier la lame."
+          },
+          {
+            "fr": "Range la lame hors de portée dès que c'est fini."
+          },
+          {
+            "fr": "Si tu te coupes, dis-le tout de suite à un adulte."
+          }
         ],
         "dont": [
-          { "fr": "Ne coupe pas seul, même pour essayer." }
+          {
+            "fr": "Ne coupe pas seul, même pour essayer."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Dans l'essai de Nagila et collègues (2025), les semis sont coupés sous les premières feuilles et réunis par une coupe en biais à 45 degrés, tenue par un petit clip en silicone. Le guide de l'Ohio State parle de greffe par épissure ou en fente. Dans les deux cas, on coupe une tige fine avec une lame. La règle « un adulte coupe » et celle de prévenir un adulte en cas de coupure sont des prudences de cette page, aucune source lue ne les formule." },
+        "text": {
+          "fr": "Dans l'essai de Nagila et collègues (2025), les semis sont coupés sous les premières feuilles et réunis par une coupe en biais à 45 degrés, tenue par un petit clip en silicone. Le guide de l'Ohio State parle de greffe par épissure ou en fente. Dans les deux cas, on coupe une tige fine avec une lame. La règle « un adulte coupe » et celle de prévenir un adulte en cas de coupure sont des prudences de cette page, aucune source lue ne les formule."
+        },
         "sources": [
-          { "label": "Nagila, Crosby et Leskovar, HortScience 60(1), 2025", "url": "https://doi.org/10.21273/HORTSCI18132-24", "grade": "A" },
-          { "label": "Ohio State University, Vegetable Production Systems Laboratory, Grafting Guide", "url": "https://u.osu.edu/vegprolab/grafting-guide/", "grade": "B" }
+          {
+            "label": "Nagila, Crosby et Leskovar, HortScience 60(1), 2025",
+            "url": "https://doi.org/10.21273/HORTSCI18132-24",
+            "grade": "A"
+          },
+          {
+            "label": "Ohio State University, Vegetable Production Systems Laboratory, Grafting Guide",
+            "url": "https://u.osu.edu/vegprolab/grafting-guide/",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "maladie-du-sol",
       "icon": "science",
-      "figure": { "value": "0", "unit": "%", "label": { "fr": "de plants greffés atteints, contre 70 % sans greffe (un hybride de manzano)" } },
-      "title": { "fr": "Contre une maladie du sol" },
-      "text": { "fr": "Un microbe du sol, Phytophthora capsici, peut faire flétrir et mourir un piment. Certaines racines lui résistent bien, comme celles de CM-334, une variété ancienne du Mexique." },
+      "figure": {
+        "value": "0",
+        "unit": "%",
+        "label": {
+          "fr": "de plants greffés atteints, contre 70 % sans greffe (un hybride de manzano)"
+        }
+      },
+      "title": {
+        "fr": "Contre une maladie du sol"
+      },
+      "text": {
+        "fr": "Un microbe du sol, Phytophthora capsici, peut faire flétrir et mourir un piment. Certaines racines lui résistent bien, comme celles de CM-334, une variété ancienne du Mexique."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Essai mexicain en serre, sol contaminé : aucun plant greffé malade, contre 70 % sans greffe, sur un hybride de manzano" },
-          { "fr": "Un seul type de piment testé : le manzano, un rocoto" },
-          { "fr": "Rendement du premier cycle : 2 % de moins pour les plants greffés" }
+          {
+            "fr": "Essai mexicain en serre, sol contaminé : aucun plant greffé malade, contre 70 % sans greffe, sur un hybride de manzano"
+          },
+          {
+            "fr": "Un seul type de piment testé : le manzano, un rocoto"
+          },
+          {
+            "fr": "Rendement du premier cycle : 2 % de moins pour les plants greffés"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Pérez-Reyes et collègues (2025, Revista Mexicana de Fitopatología, texte intégral lu) : trois hybrides de chile manzano (Capsicum pubescens), « Maruca », « Jhos » et « Dali », greffés sur CM-334 (Serrano Criollo de Morelos 334, Capsicum annuum), en serre à Chapingo (Mexique). Le plant « Dali » est cultivé dans des sacs de 50 par 50 cm remplis de terre contaminée par P. capsici. Sans greffe, 70 % d'incidence de la maladie, qui commence environ 100 jours après le repiquage. Avec CM-334, aucune incidence. Le rendement du premier cycle baisse de 2 % avec le porte-greffe seul. Les auteurs écrivent que les plants greffés produisent plus de cycles et que les non greffés meurent au premier cycle. La durée « au moins 4 ans » est celle d'un plant pérenne rappelée d'après une autre publication, pas une durée suivie dans l'essai. L'incidence de 70 % et le 0 % concernent le seul hybride « Dali », les deux autres ne servent qu'à mesurer les racines. Les auteurs notent aussi que le microbe cause jusqu'à 100 % de pertes sur C. pubescens et qu'il n'existe pas de variété commerciale résistante de ce type. Limite : le porte-greffe est un annuum, le greffon un pubescens, et aucun jalapeño, habanero ou autre piment n'est testé dans cet article. Nagila et collègues (2025) écrivent que la plupart des variétés commerciales de piment sont sensibles à P. capsici. CM-334 est nommé « landrace mexicaine résistante » dans leur essai." },
+        "text": {
+          "fr": "Pérez-Reyes et collègues (2025, Revista Mexicana de Fitopatología, texte intégral lu) : trois hybrides de chile manzano (Capsicum pubescens), « Maruca », « Jhos » et « Dali », greffés sur CM-334 (Serrano Criollo de Morelos 334, Capsicum annuum), en serre à Chapingo (Mexique). Le plant « Dali » est cultivé dans des sacs de 50 par 50 cm remplis de terre contaminée par P. capsici. Sans greffe, 70 % d'incidence de la maladie, qui commence environ 100 jours après le repiquage. Avec CM-334, aucune incidence. Le rendement du premier cycle baisse de 2 % avec le porte-greffe seul. Les auteurs écrivent que les plants greffés produisent plus de cycles et que les non greffés meurent au premier cycle. La durée « au moins 4 ans » est celle d'un plant pérenne rappelée d'après une autre publication, pas une durée suivie dans l'essai. L'incidence de 70 % et le 0 % concernent le seul hybride « Dali », les deux autres ne servent qu'à mesurer les racines. Les auteurs notent aussi que le microbe cause jusqu'à 100 % de pertes sur C. pubescens et qu'il n'existe pas de variété commerciale résistante de ce type. Limite : le porte-greffe est un annuum, le greffon un pubescens, et aucun jalapeño, habanero ou autre piment n'est testé dans cet article. Nagila et collègues (2025) écrivent que la plupart des variétés commerciales de piment sont sensibles à P. capsici. CM-334 est nommé « landrace mexicaine résistante » dans leur essai."
+        },
         "sources": [
-          { "label": "Pérez-Reyes et al., Revista Mexicana de Fitopatología 43(2), 2025", "url": "https://doi.org/10.18781/R.MEX.FIT.2408-5", "grade": "A" },
-          { "label": "Nagila, Crosby et Leskovar, HortScience 60(1), 2025", "url": "https://doi.org/10.21273/HORTSCI18132-24", "grade": "A" }
+          {
+            "label": "Pérez-Reyes et al., Revista Mexicana de Fitopatología 43(2), 2025",
+            "url": "https://doi.org/10.18781/R.MEX.FIT.2408-5",
+            "grade": "A"
+          },
+          {
+            "label": "Nagila, Crosby et Leskovar, HortScience 60(1), 2025",
+            "url": "https://doi.org/10.21273/HORTSCI18132-24",
+            "grade": "A"
+          }
         ]
       }
     },
     {
       "id": "vigueur",
       "icon": "leaf",
-      "title": { "fr": "Les plants poussent-ils bien ?" },
-      "text": { "fr": "Dans un essai en petits pots, des plants greffés sur quatre porte-greffes ont poussé aussi bien ou mieux que sans greffe. Aucun microbe n'y avait été ajouté." },
+      "title": {
+        "fr": "Les plants poussent-ils bien ?"
+      },
+      "text": {
+        "fr": "Dans un essai en petits pots, des plants greffés sur quatre porte-greffes ont poussé aussi bien ou mieux que sans greffe. Aucun microbe n'y avait été ajouté."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Un poivron doux, pas un piment fort" },
-          { "fr": "Des pots de moins d'un litre, pendant cinq semaines seulement" },
-          { "fr": "Dans un essai sur le rocoto manzano, les racines des plants greffés étaient nettement plus petites" }
+          {
+            "fr": "Un poivron doux, pas un piment fort"
+          },
+          {
+            "fr": "Des pots de moins d'un litre, pendant cinq semaines seulement"
+          },
+          {
+            "fr": "Dans un essai sur le rocoto manzano, les racines des plants greffés étaient nettement plus petites"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Nagila et collègues (2025, HortScience, texte intégral lu) : le poivron doux italien « Mama Mia Giallo » est greffé sur CM-334, sur une lignée « YC-207 », sur le poivron « Keystone Resistant Giant » et sur le porte-greffe « Scarface ». Greffe par épissure sur des semis de 30 jours, pots de 810 cm3, serre en chaleur naturelle, engrais organique chaque semaine ou toutes les deux semaines, mesures après cinq semaines. Les plants greffés ont une croissance semblable ou meilleure que les plants non greffés ou autogreffés (greffés sur eux-mêmes). Aucun microbe n'a été ajouté, donc l'essai ne dit rien de la maladie, et le texte ne dit pas si la terre en était exempte. Le taux de survie de la greffe dépasse 85 %. Dans l'essai de Pérez-Reyes, mesuré en hydroponie et non en sol, le résumé donne 50 % de volume, 53 % de poids frais et 75 % de poids sec en moins pour les hybrides greffés sur CM-334. Le corps de l'article donne d'autres valeurs (les non greffés ont 52, 70 et 50 % de plus) : l'écart exact n'est pas fiable. Les auteurs suggèrent des apports d'auxine et de Trichoderma pour compenser. Ce n'est pas un conseil de la page." },
+        "text": {
+          "fr": "Nagila et collègues (2025, HortScience, texte intégral lu) : le poivron doux italien « Mama Mia Giallo » est greffé sur CM-334, sur une lignée « YC-207 », sur le poivron « Keystone Resistant Giant » et sur le porte-greffe « Scarface ». Greffe par épissure sur des semis de 30 jours, pots de 810 cm3, serre en chaleur naturelle, engrais organique chaque semaine ou toutes les deux semaines, mesures après cinq semaines. Les plants greffés ont une croissance semblable ou meilleure que les plants non greffés ou autogreffés (greffés sur eux-mêmes). Aucun microbe n'a été ajouté, donc l'essai ne dit rien de la maladie, et le texte ne dit pas si la terre en était exempte. Le taux de survie de la greffe dépasse 85 %. Dans l'essai de Pérez-Reyes, mesuré en hydroponie et non en sol, le résumé donne 50 % de volume, 53 % de poids frais et 75 % de poids sec en moins pour les hybrides greffés sur CM-334. Le corps de l'article donne d'autres valeurs (les non greffés ont 52, 70 et 50 % de plus) : l'écart exact n'est pas fiable. Les auteurs suggèrent des apports d'auxine et de Trichoderma pour compenser. Ce n'est pas un conseil de la page."
+        },
         "sources": [
-          { "label": "Nagila, Crosby et Leskovar, HortScience 60(1), 2025", "url": "https://doi.org/10.21273/HORTSCI18132-24", "grade": "A" },
-          { "label": "Pérez-Reyes et al., Revista Mexicana de Fitopatología 43(2), 2025", "url": "https://doi.org/10.18781/R.MEX.FIT.2408-5", "grade": "A" }
+          {
+            "label": "Nagila, Crosby et Leskovar, HortScience 60(1), 2025",
+            "url": "https://doi.org/10.21273/HORTSCI18132-24",
+            "grade": "A"
+          },
+          {
+            "label": "Pérez-Reyes et al., Revista Mexicana de Fitopatología 43(2), 2025",
+            "url": "https://doi.org/10.18781/R.MEX.FIT.2408-5",
+            "grade": "A"
+          }
         ]
       }
     },
     {
       "id": "le-sel",
       "icon": "droplet",
-      "title": { "fr": "Parfois, c'est pour le sel" },
-      "text": { "fr": "Dans un champ salé, un piment du commerce greffé sur une racine tolérante au sel a donné 75 % de fruits vendables en plus. En serre, avec du sel, le plant non greffé a perdu 40 % de masse sèche de feuilles, pas le greffé." },
+      "title": {
+        "fr": "Parfois, c'est pour le sel"
+      },
+      "text": {
+        "fr": "Dans un champ salé, un piment du commerce greffé sur une racine tolérante au sel a donné 75 % de fruits vendables en plus. En serre, avec du sel, le plant non greffé a perdu 40 % de masse sèche de feuilles, pas le greffé."
+      },
       "details": {
-        "text": { "fr": "Penella et collègues (2016, Journal of Plant Physiology, résumé lu) : le cultivar de piment annuum « Adige », du commerce, greffé sur l'accession « A25 », tolérante au sel. Premier essai en champ, sel naturel du sol : 75 % de fruits vendables en plus et 31 % de pourriture apicale en moins. Second essai en serre, 80 mM de sel pendant 14 jours : la masse sèche de feuilles baisse de 40,6 % chez le plant non greffé, sans changement chez le greffé. Le résumé ne dit pas si le cultivar est doux ou fort, et il n'y a pas de pot en longue durée. La baisse de 40,6 % est mesurée par rapport au même plant sans sel. Intérêt pour un jardinier de pot : rare, sauf eau très salée. Cette dernière phrase est une déduction de la page." },
+        "text": {
+          "fr": "Penella et collègues (2016, Journal of Plant Physiology, résumé lu) : le cultivar de piment annuum « Adige », du commerce, greffé sur l'accession « A25 », tolérante au sel. Premier essai en champ, sel naturel du sol : 75 % de fruits vendables en plus et 31 % de pourriture apicale en moins. Second essai en serre, 80 mM de sel pendant 14 jours : la masse sèche de feuilles baisse de 40,6 % chez le plant non greffé, sans changement chez le greffé. Le résumé ne dit pas si le cultivar est doux ou fort, et il n'y a pas de pot en longue durée. La baisse de 40,6 % est mesurée par rapport au même plant sans sel. Intérêt pour un jardinier de pot : rare, sauf eau très salée. Cette dernière phrase est une déduction de la page."
+        },
         "sources": [
-          { "label": "Penella et al., Journal of Plant Physiology 193, 2016", "url": "https://doi.org/10.1016/j.jplph.2016.02.007", "grade": "A" }
+          {
+            "label": "Penella et al., Journal of Plant Physiology 193, 2016",
+            "url": "https://doi.org/10.1016/j.jplph.2016.02.007",
+            "grade": "A"
+          }
         ]
       }
     },
     {
       "id": "quand",
       "icon": "calendar",
-      "title": { "fr": "Quand greffer, dans un essai ?" },
-      "text": { "fr": "Dans un seul essai, on a greffé des semis de 30 jours, puis on les a soignés dix jours en air très humide. Cela demande du matériel et des semaines de soin." },
+      "title": {
+        "fr": "Quand greffer, dans un essai ?"
+      },
+      "text": {
+        "fr": "Dans un seul essai, on a greffé des semis de 30 jours, puis on les a soignés dix jours en air très humide. Cela demande du matériel et des semaines de soin."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Aucun essai ne compare plusieurs dates de greffe" },
-          { "fr": "Sans lumière les trois premiers jours, vers 22 à 24 °C et plus de 95 % d'humidité" },
-          { "fr": "Ensuite, sept jours de plus en serre pour durcir les plants" },
-          { "fr": "Greffer prend une minute à un expert, le reste prend des semaines" }
+          {
+            "fr": "Aucun essai ne compare plusieurs dates de greffe"
+          },
+          {
+            "fr": "Sans lumière les trois premiers jours, vers 22 à 24 °C et plus de 95 % d'humidité"
+          },
+          {
+            "fr": "Ensuite, sept jours de plus en serre pour durcir les plants"
+          },
+          {
+            "fr": "Greffer prend une minute à un expert, le reste prend des semaines"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Nagila et collègues (2025) : greffe 30 jours après le semis, coupe sous les cotylédons, clip en silicone, chambre de guérison à 22-24 °C et plus de 95 % d'humidité sans lumière, lumière faible à partir du quatrième jour, humidité réduite jusqu'à 80 % pendant 10 jours d'acclimatation, puis 7 jours de plus en serre. C'est le protocole d'un essai, pas une consigne pour la maison, et aucune comparaison de dates de greffe n'y figure. Ohio State : la préparation et la guérison demandent des semaines, et le guide comprend un tableau de diamètres de tige, ce qui laisse penser que l'écart de diamètre entre les deux tiges compte. Cette dernière phrase est une déduction de la page. Le protocole complet fait l'objet d'une page de niveau 3 prévue." },
+        "text": {
+          "fr": "Nagila et collègues (2025) : greffe 30 jours après le semis, coupe sous les cotylédons, clip en silicone, chambre de guérison à 22-24 °C et plus de 95 % d'humidité sans lumière, lumière faible à partir du quatrième jour, humidité réduite jusqu'à 80 % pendant 10 jours d'acclimatation, puis 7 jours de plus en serre. C'est le protocole d'un essai, pas une consigne pour la maison, et aucune comparaison de dates de greffe n'y figure. Ohio State : la préparation et la guérison demandent des semaines, et le guide comprend un tableau de diamètres de tige, ce qui laisse penser que l'écart de diamètre entre les deux tiges compte. Cette dernière phrase est une déduction de la page. Le protocole complet fait l'objet d'une page de niveau 3 prévue."
+        },
         "sources": [
-          { "label": "Nagila, Crosby et Leskovar, HortScience 60(1), 2025", "url": "https://doi.org/10.21273/HORTSCI18132-24", "grade": "A" },
-          { "label": "Ohio State University, Vegetable Production Systems Laboratory, Grafting Guide", "url": "https://u.osu.edu/vegprolab/grafting-guide/", "grade": "B" }
+          {
+            "label": "Nagila, Crosby et Leskovar, HortScience 60(1), 2025",
+            "url": "https://doi.org/10.21273/HORTSCI18132-24",
+            "grade": "A"
+          },
+          {
+            "label": "Ohio State University, Vegetable Production Systems Laboratory, Grafting Guide",
+            "url": "https://u.osu.edu/vegprolab/grafting-guide/",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "pour-un-pot",
       "icon": "pot",
-      "title": { "fr": "Et pour un pot ?" },
-      "text": { "fr": "Aucun de ces essais ne suit un piment fort greffé sur un balcon. Pour un pot, on ne sait pas si cela vaut l'effort." },
+      "title": {
+        "fr": "Et pour un pot ?"
+      },
+      "text": {
+        "fr": "Aucun de ces essais ne suit un piment fort greffé sur un balcon. Pour un pot, on ne sait pas si cela vaut l'effort."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Les essais sont en serre ou en champ, sur des piments annuum ou sur un rocoto" },
-          { "fr": "Si ta terre n'a jamais eu cette maladie, l'avantage contre elle compte sans doute moins" },
-          { "fr": "Un plant greffé demande une lame, de l'humidité et des semaines de soin" }
+          {
+            "fr": "Les essais sont en serre ou en champ, sur des piments annuum ou sur un rocoto"
+          },
+          {
+            "fr": "Si ta terre n'a jamais eu cette maladie, l'avantage contre elle compte sans doute moins"
+          },
+          {
+            "fr": "Un plant greffé demande une lame, de l'humidité et des semaines de soin"
+          },
+          {
+            "fr": "Le geste et la chambre : voir « Greffe par épissure : le protocole et la chambre »"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Les trois essais lus ont eu lieu en serre ou en champ, sur du poivron doux (Nagila), sur un cultivar annuum du commerce (Penella) ou sur du chile manzano (Pérez-Reyes). Nagila et collègues rappellent que la greffe est peu pratiquée sur piment aux États-Unis, en partie faute de porte-greffes disponibles. Aucune étude lue ne compare un piment fort greffé et non greffé en pot sur une saison complète. La phrase sur une terre sans la maladie est une déduction de la page : un terreau neuf n'a pas forcément ce microbe, mais aucune source lue ne mesure la maladie en pot. Pour garder une variété autrement, voir « Bouturer un piment »." },
+        "text": {
+          "fr": "Les trois essais lus ont eu lieu en serre ou en champ, sur du poivron doux (Nagila), sur un cultivar annuum du commerce (Penella) ou sur du chile manzano (Pérez-Reyes). Nagila et collègues rappellent que la greffe est peu pratiquée sur piment aux États-Unis, en partie faute de porte-greffes disponibles. Aucune étude lue ne compare un piment fort greffé et non greffé en pot sur une saison complète. La phrase sur une terre sans la maladie est une déduction de la page : un terreau neuf n'a pas forcément ce microbe, mais aucune source lue ne mesure la maladie en pot. Pour garder une variété autrement, voir « Bouturer un piment »."
+        },
         "sources": [
-          { "label": "Nagila, Crosby et Leskovar, HortScience 60(1), 2025", "url": "https://doi.org/10.21273/HORTSCI18132-24", "grade": "A" },
-          { "label": "Penella et al., Journal of Plant Physiology 193, 2016", "url": "https://doi.org/10.1016/j.jplph.2016.02.007", "grade": "A" },
-          { "label": "Pérez-Reyes et al., Revista Mexicana de Fitopatología 43(2), 2025", "url": "https://doi.org/10.18781/R.MEX.FIT.2408-5", "grade": "A" }
+          {
+            "label": "Nagila, Crosby et Leskovar, HortScience 60(1), 2025",
+            "url": "https://doi.org/10.21273/HORTSCI18132-24",
+            "grade": "A"
+          },
+          {
+            "label": "Penella et al., Journal of Plant Physiology 193, 2016",
+            "url": "https://doi.org/10.1016/j.jplph.2016.02.007",
+            "grade": "A"
+          },
+          {
+            "label": "Pérez-Reyes et al., Revista Mexicana de Fitopatología 43(2), 2025",
+            "url": "https://doi.org/10.18781/R.MEX.FIT.2408-5",
+            "grade": "A"
+          }
         ]
       }
     }
