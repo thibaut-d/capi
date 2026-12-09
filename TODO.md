@@ -191,13 +191,18 @@ lecture et d'ergonomie ; faisons-le correctement avec Opus ».
    - méthode : lots de 4 pages, un rédacteur par chapitre (consignes `tmp/guide-pages-brief.md`,
      `tmp/writer-template.md`, `tmp/parallel-rules.md`), relecture indépendante par lot, corrections,
      puis gate complet sur une copie propre (`tmp/gate-worktree.sh`) et `bash scripts/deploy-local.sh` ;
-   - état au 2026-12-09 (soir) : 622 pages sur main (le site en ligne est encore au commit dabab13e, gate et
-     déploiement après les relectures eau4, temp2, sol3) ; sur les 175 ids du plan
+   - état au 2026-12-10 (nuit) : 649 pages sur main ; le site en ligne est au commit b5feee59 (gate vert,
+     release 20261209T015536Z) ; les lots relus après (lumière, diag3, zones 1 et 2, sol4) partent au prochain gate ;
+     sur les 175 ids du plan
      ([guide-plan.md](docs/content/guide-plan.md) § 2) encore absents, le tri du 2026-12-09 en trouve 88 déjà
      couverts sous un autre id, 30 partiels et 51 vraiment à écrire, dont les quatorze zones climatiques (en cours)
      et le sol vivant de niveau 2 (tableau et lots : `tmp/plan-reste.md`, régénéré par `tmp/map-classify.mjs`) ;
    - les 45 pages à l'ancien format `body` sont toutes réécrites en écrans (dernier lot : conv-hydro,
      conv-culture, conv-especes) ;
+   - `docs/content/climate-zones.md` dit encore « dix zones » (§ 4) et sa correspondance Köppen (§ 5, étape 3)
+     s'arrête à la zone 9 : à compléter pour les zones 10 à 14 avant que le moteur estime une zone tropicale ou aride ;
+     les pages de zones placent les villes avec la colonne de degrés-jours du CSV de référence (douze moyennes
+     mensuelles), le calcul quotidien seulement en détail ;
    - question ouverte pour une page « température de croissance » : jugée couverte par temperature-ideale-du-piment,
      croissance-vegetative et plant-qui-ne-grandit-plus (lot temp2) ;
    - articles retirés : vérifier chaque DOI sur Crossref (`updated-by` de type `retraction`) ; Butt 2021
