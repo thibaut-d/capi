@@ -11,7 +11,7 @@
     "fr": "Tu sauras ce qu’est le chop and drop, quoi couper, et pourquoi il vaut mieux y aller doucement."
   },
   "brief": {
-    "fr": "Page du chapitre Sol vivant et pleine terre, niveau 2, universelle. Le geste : couper une plante et la laisser sur la terre. Sources lues : RHS et SARE (B) pour le moment de la coupe et l’attente, Hopcroft 2026 (D, praticien) pour les excès en bac, Hefner 2026 (A, chou et céleri) pour le paillis mort. Rien n’est mesuré sur un piment ni en pot : dit. Aucune marque, aucune dose. Plante malade : sac fermé puis poubelle, jamais au compost ou sur la terre. Renvoie vers « Couverts végétaux »."
+    "fr": "Page du chapitre Sol vivant et pleine terre, niveau 2, universelle. Le geste : couper une plante saine et la laisser sur la terre. Sources lues : RHS et SARE (B) pour le moment de la coupe et l’attente, UC IPM (B) pour les moucherons, Hopcroft 2026 (D, auteur dirigeant d’un vendeur d’intrants, dit) pour les excès en bac, Hefner 2026 (A, chou et céleri, paillis de seigle) pour le paillis. Rien n’est mesuré sur un piment ni en pot : dit. Aucune marque, aucune dose. Plante malade : sac fermé puis poubelle. Campiglia 2012 et Leslie 2024 non lus : non cités, non caractérisés. Renvoie vers « Couverts végétaux »."
   },
   "body": [],
   "related": [
@@ -43,11 +43,11 @@
       },
       "details": {
         "text": {
-          "fr": "Hopcroft, Garden Culture Magazine, 2026 (D) décrit le geste ainsi : on fait pousser de la biomasse, on la coupe, et on la rend au sol, ce qui nourrit la biologie et construit de la matière organique avec le temps. Le nom est celui de la pratique des cultivateurs de sol vivant. La fiche RHS sur les engrais verts (B) décrit la même idée pour un trèfle incarnat : une fois le feuillage coupé au ras du sol, on peut laisser les parties coupées à la surface pour qu’elles pourrissent, ou les mettre au compost. Cette page ne parle pas de la paille ni des tontes ramassées ailleurs : voir « Choisir son paillage »."
+          "fr": "Hopcroft, Garden Culture Magazine, 2026 (D) décrit le geste ainsi : on fait pousser de la biomasse, on la coupe, et on la rend au sol, ce qui nourrit la biologie et construit de la matière organique avec le temps. L’auteur dirige un vendeur d’intrants pour sol vivant et écrit pour des cultures intérieures de plantes à fleurs : avis de praticien (D), sans mesure. Le nom est celui de la pratique des cultivateurs de sol vivant. La fiche RHS sur les engrais verts (B) décrit la même idée pour un trèfle incarnat : une fois le feuillage coupé au ras du sol, on peut laisser les parties coupées à la surface pour qu’elles pourrissent, ou les mettre au compost. Cette page ne parle pas de la paille ni des tontes ramassées ailleurs : voir « Choisir son paillage »."
         },
         "sources": [
           {
-            "label": "Hopcroft 2026, Living soil indoors, Garden Culture Magazine (praticien)",
+            "label": "Hopcroft 2026, Living soil indoors: practical guidance for stable, high-performance systems, Garden Culture Magazine (avis d’un dirigeant de vendeur d’intrants)",
             "url": "https://gardenculturemagazine.com/living-soil-indoors-guidance/",
             "grade": "D"
           },
@@ -66,16 +66,13 @@
         "fr": "Couper quoi ?"
       },
       "text": {
-        "fr": "On coupe surtout un couvert végétal, ou des feuilles saines d’une taille. Une plante malade ne reste jamais sur la terre."
+        "fr": "On coupe surtout un couvert végétal sain. Une plante malade ne reste jamais sur la terre."
       },
       "block": {
         "kind": "doDont",
         "do": [
           {
-            "fr": "Un couvert, avant qu’il fasse des graines"
-          },
-          {
-            "fr": "Des feuilles saines"
+            "fr": "Un couvert sain, avant qu’il fasse des graines"
           }
         ],
         "dont": [
@@ -89,7 +86,7 @@
       },
       "details": {
         "text": {
-          "fr": "SARE, sarrasin (B) : il peut devenir une mauvaise herbe, à couper dans les 7 à 10 jours après le début de la floraison, avant que les graines durcissent. Rien n’a été lu sur les feuilles d’un piment taillé laissées sur la terre. Par prudence, la page ne garde que des feuilles saines : une plante malade va dans un sac fermé puis à la poubelle, jamais au compost ni sur la terre, et en cas de doute sur une maladie, un adulte s’adresse à un laboratoire ou à un service de conseil agricole avant de jeter la plante. Voir « Couverts végétaux » pour le choix des plantes."
+          "fr": "SARE, sarrasin (B) : il peut devenir une mauvaise herbe, à couper dans les 7 à 10 jours après le début de la floraison, avant que les graines durcissent. Rien n’a été lu sur les feuilles d’un piment taillé laissées sur la terre : la page n’en conseille pas. Une plante malade va dans un sac fermé puis à la poubelle, jamais au compost ni sur la terre, et en cas de doute sur une maladie, un adulte s’adresse à un laboratoire ou à un service de conseil agricole avant de jeter la plante. Voir « Couverts végétaux » pour le choix des plantes."
         },
         "sources": [
           {
@@ -104,10 +101,10 @@
       "id": "s-quand",
       "icon": "calendar",
       "title": {
-        "fr": "Couper à la fleur"
+        "fr": "Quand couper, quand attendre"
       },
       "text": {
-        "fr": "Un trèfle donne le plus d’azote à la fin de sa floraison. Un sarrasin se coupe dans les dix jours après les premières fleurs."
+        "fr": "Un trèfle donne le plus d’azote à la fin de sa floraison. Après la coupe, attends de deux à quatre semaines avant de semer ou de planter là."
       },
       "block": {
         "kind": "infoRow",
@@ -119,13 +116,13 @@
             "fr": "Sarrasin : de 7 à 10 jours après les premières fleurs"
           },
           {
-            "fr": "Un autre couvert : le bon moment dépend de la plante"
+            "fr": "Pendant l’attente, des maladies du sol peuvent attaquer les jeunes plants"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "SARE (B), au champ : le trèfle incarnat donne son maximum d’azote à la fin de la floraison ou au début des graines, et jusqu’à 50 livres d’azote par acre de moins s’il est tué à la fin du stade végétatif, environ 30 jours plus tôt. Le sarrasin se coupe dans les 7 à 10 jours qui suivent le début de la floraison, avant que les graines durcissent. Le sarrasin repousse après une fauche faite avant 25 % de floraison. Ce sont des chiffres de champ pour des cultures entières, pas pour des pots."
+          "fr": "SARE (B), au champ : le trèfle incarnat donne son maximum d’azote à la fin de la floraison ou au début des graines, et moins s’il est tué plus tôt, au stade végétatif. Le sarrasin se coupe dans les 7 à 10 jours qui suivent le début de la floraison, et repousse après une fauche faite avant 25 % de floraison. SARE conseille d’attendre 2 à 3 semaines après la coupe avant de semer, pour que la biomasse commence à se décomposer, car un flux de Pythium et de Rhizoctonia attaque les plantes qui pourrissent vite et peut atteindre les semis. RHS (B) : un mois après avoir enfoui des engrais verts, avant de semer ou de planter, car la matière verte en décomposition peut gêner la croissance. Les deux fiches parlent de semis et de planches : aucune ne parle d’un plant de piment repiqué. La fourchette de la page est une lecture prudente des deux fiches. Voir « Rapport carbone / azote » pour la raison du manque d’azote."
         },
         "sources": [
           {
@@ -136,28 +133,6 @@
           {
             "label": "SARE, Managing cover crops profitably, buckwheat",
             "url": "https://www.sare.org/publications/managing-cover-crops-profitably/nonlegume-cover-crops/buckwheat/",
-            "grade": "B"
-          }
-        ]
-      }
-    },
-    {
-      "id": "s-attendre",
-      "icon": "hourglass",
-      "title": {
-        "fr": "Attendre avant de semer"
-      },
-      "text": {
-        "fr": "Des maladies du sol peuvent attaquer les jeunes plants pendant que la matière se décompose. Attends de deux à quatre semaines avant de semer ou de planter là."
-      },
-      "details": {
-        "text": {
-          "fr": "SARE, trèfle incarnat (B) : attendre 2 à 3 semaines après la coupe avant de semer, pour que la biomasse commence à se décomposer, car un flux de Pythium et de Rhizoctonia attaque les plantes qui pourrissent vite et peut atteindre les semis. RHS (B) : un mois après avoir enfoui des engrais verts, avant de semer ou de planter, car la matière verte en décomposition peut gêner la croissance. Les deux fiches parlent de semis et de planches : aucune ne parle d’un plant de piment repiqué. La fourchette de la page est une lecture prudente des deux fiches. Voir « Rapport carbone / azote » pour la raison du manque d’azote."
-        },
-        "sources": [
-          {
-            "label": "SARE, Managing cover crops profitably, crimson clover",
-            "url": "https://www.sare.org/publications/managing-cover-crops-profitably/legume-cover-crops/crimson-clover/",
             "grade": "B"
           },
           {
@@ -175,7 +150,7 @@
         "fr": "Peu à la fois, en bac"
       },
       "text": {
-        "fr": "Beaucoup de matière fraîche d’un coup fait pulluler cloportes et collemboles, et peut priver le plant d’azote un temps. Un cultivateur conseille de petits apports, souvent."
+        "fr": "Selon un cultivateur, beaucoup de matière fraîche d’un coup fait pulluler cloportes et collemboles. Elle peut aussi priver le plant d’azote un temps."
       },
       "block": {
         "kind": "doDont",
@@ -190,18 +165,31 @@
         "dont": [
           {
             "fr": "Tout couper et tout poser d’un coup"
+          },
+          {
+            "fr": "Des feuilles qui pourrissent sur un terreau mouillé, dans une pièce fermée"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Hopcroft, Garden Culture Magazine, 2026 (D, avis de praticien sans mesure) : de grandes quantités de matière fraîche déposées d’un coup, souvent après un couvert resté longtemps, provoquent un pic d’activité biologique et une montée rapide de détritivores comme les collemboles et les cloportes. Sous forte population, des collemboles ont été vus manger des tissus tendres, dont les poils racinaires de jeunes plants repiqués : mauvaise reprise et croissance arrêtée. L’azote est aussi retenu pendant la décomposition, surtout avec de grands volumes. Son conseil : ne pas traiter le chop and drop comme un apport en masse, mais en petites quantités fréquentes. S’il y a beaucoup de matière, la composter à part ou la sécher et la remettre peu à peu. Voir « Moucherons du terreau » et « Sol vivant en bac intérieur »."
+          "fr": "Hopcroft, Garden Culture Magazine, 2026 (D, avis sans mesure) : de grandes quantités de matière fraîche déposées d’un coup, souvent après un couvert resté longtemps, provoquent un pic d’activité biologique et une montée rapide de détritivores comme les collemboles et les cloportes. Sous forte population, des collemboles ont été vus manger des tissus tendres, dont les poils racinaires de jeunes plants repiqués. Son conseil : de petites quantités fréquentes, et composter à part ou sécher le surplus. L’auteur dirige un vendeur d’intrants pour sol vivant et écrit pour des cultures intérieures de plantes à fleurs : avis de praticien (D), sans mesure. L’azote retenu pendant la décomposition est confirmé par « Rapport carbone / azote » et par la RHS (B : la matière verte qui se décompose peut gêner la croissance). UC IPM (B) : les larves de moucherons des terreaux mangent compost, paillis, tontes et matière qui se décompose, et on conseille de retirer les débris en décomposition. Voir « Moucherons du terreau (sciarides) » et « Sol vivant en bac intérieur »."
         },
         "sources": [
           {
-            "label": "Hopcroft 2026, Living soil indoors, Garden Culture Magazine (praticien)",
+            "label": "Hopcroft 2026, Living soil indoors: practical guidance for stable, high-performance systems, Garden Culture Magazine (avis d’un dirigeant de vendeur d’intrants)",
             "url": "https://gardenculturemagazine.com/living-soil-indoors-guidance/",
             "grade": "D"
+          },
+          {
+            "label": "UC IPM, Fungus gnats",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/fungus-gnats/",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, Green manures",
+            "url": "https://www.rhs.org.uk/soil-composts-mulches/green-manures",
+            "grade": "B"
           }
         ]
       }
@@ -219,7 +207,7 @@
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Chou et céleri, au champ : un paillis de seigle coupé a gardé la récolte, avec un apport d’engrais"
+            "fr": "Chou et céleri, au champ : paillis de seigle, récolte gardée avec engrais"
           },
           {
             "fr": "Piment : rien mesuré"
@@ -231,11 +219,11 @@
       },
       "details": {
         "text": {
-          "fr": "Hefner et coll. 2026, Plant and Soil (A, résumé lu) : essai de deux ans, chou et céleri-rave cultivés avec un paillis de seigle coupé sur bandes travaillées, un trèfle vivant ou un sol nu. Le trèfle vivant a réduit les rendements de 17 à 25 %. Le paillis de seigle a réduit de 40 % l’azote disponible en plein été de la seconde année mais donné des rendements proches du sol nu avec une fertilisation élevée, et les auteurs conseillent un paillis de seigle avec un apport d’engrais plutôt qu’un trèfle vivant. Ce n’est ni un piment ni un pot. Les deux articles sur le piment avec couverts d’hiver coupés (Campiglia 2012, Leslie 2024) n’ont pas pu être lus : ils ne sont pas cités."
+          "fr": "Hefner et coll. 2026, Plant and Soil (A, résumé lu) : essai de deux ans, chou et céleri-rave cultivés avec un paillis de seigle sur bandes travaillées, un trèfle vivant ou un sol nu. Le résumé ne dit pas comment le seigle a été coupé. Le trèfle vivant a réduit les rendements de 17 à 25 %. Le paillis de seigle a réduit de 40 % l’azote disponible en plein été de la seconde année mais donné des rendements proches du sol nu avec une fertilisation élevée, et les auteurs conseillent un paillis de seigle avec un apport d’engrais plutôt qu’un trèfle vivant. Ce n’est ni un piment, ni un pot, et ce résultat ne soutient pas le chop and drop d’un couvert dans un pot. Des essais sur le piment avec des couverts coupés existent dans une revue de protection des cultures : ils n’ont pas pu être lus et ne sont pas cités."
         },
         "sources": [
           {
-            "label": "Hefner et coll. 2026, Strip-tillage with rye mulch or clover living mulch, cabbage and celeriac, Plant and Soil (résumé)",
+            "label": "Hefner et coll. 2026, Cabbage and celeriac yields were preserved by strip-tillage with rye mulch but reduced by clover living mulch due to effects on soil nitrogen, moisture and temperature, Plant and Soil (résumé)",
             "url": "https://doi.org/10.1007/s11104-026-08491-x",
             "grade": "A"
           }
@@ -251,9 +239,15 @@
       "text": {
         "fr": "Un adulte coupe avec un outil propre et met des gants. Les plantes malades vont dans un sac fermé, puis à la poubelle."
       },
+      "block": {
+        "kind": "text",
+        "text": {
+          "fr": "Si un éclat ou de la poussière de plante touche l’œil : rince tout de suite à l’eau, et appelle un adulte en même temps. Ne frotte pas ton œil (voir « Que faire en cas de contact avec les yeux ? »)."
+        }
+      },
       "details": {
         "text": {
-          "fr": "University of Maryland Extension, FS-1077 (B) : les gants protègent les mains, et on se lave les mains avant de manger. « Outil propre » est une prudence de la page, non sourcée : il évite de passer une maladie d’une plante à l’autre. Le sac fermé et la poubelle pour une plante malade sont la règle du guide, sans source propre : voir les pages sur les maladies. Aucun outil n’est confié à l’enfant. Si un éclat ou de la poussière de plante touche l’œil : rince tout de suite à l’eau, et appelle un adulte en même temps. Ne frotte pas ton œil (voir « Que faire en cas de contact avec les yeux ? »)."
+          "fr": "University of Maryland Extension, FS-1077 (B) : les gants protègent les mains, et on se lave les mains avant de manger. « Outil propre » est une prudence de la page, non sourcée : il évite de passer une maladie d’une plante à l’autre. Le sac fermé et la poubelle pour une plante malade sont la règle du guide, sans source propre : voir les pages sur les maladies. Aucun outil n’est confié à l’enfant."
         },
         "sources": [
           {

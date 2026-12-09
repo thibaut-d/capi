@@ -11,7 +11,7 @@
     "fr": "Tu sauras ce qu’est un couvert végétal, quand il aide, et quand il coûte de la récolte au piment."
   },
   "brief": {
-    "fr": "Page du chapitre Sol vivant et pleine terre, niveau 2, universelle avec un écran « Dans un bac ». Distingue le couvert vivant sous le piment (essais au champ : récolte en baisse, SDSU, Pfeiffer, Hefner sur d’autres légumes) du couvert d’une rotation (Zhang 2024, Chine, champ). Aucune marque, aucune dose. Rien n’est mesuré dans un pot ou un bac de piment : dit. Renvoie vers « Chop and drop » pour le geste de couper. Campiglia 2012 et Leslie 2024 (ScienceDirect) non lus : non cités."
+    "fr": "Page du chapitre Sol vivant et pleine terre, niveau 2, universelle avec un écran « En bac ». Distingue le couvert vivant sous la culture (essais au champ sur poivron doux : récolte en baisse, SDSU, Pfeiffer, Tarrant ; chou et céleri : Hefner) du couvert d’une rotation (Zhang 2024, piment, Chine, champ). Dit « poivron » pour SDSU, Pfeiffer et Tarrant. Aucune marque, aucune dose. Rien n’est mesuré dans un pot ou un bac de piment : dit. L’attente avant de semer est dans « Chop and drop ». Campiglia 2012 et Leslie 2024 non lus : non cités, non caractérisés. L’auteur de Hopcroft 2026 (D) dirige un vendeur d’intrants : dit dans les détails."
   },
   "body": [],
   "related": [
@@ -20,6 +20,8 @@
     "choisir-son-paillage",
     "rapport-carbone-azote",
     "plantes-compagnes",
+    "qu-est-ce-que-le-living-soil",
+    "biochar-ce-que-disent-les-essais",
     "un-sol-qui-produit-depuis-cinq-ans-que-faire-rien-ou-presque",
     "reamender-un-living-soil",
     "construire-un-living-soil",
@@ -27,7 +29,8 @@
     "moucherons-du-terreau-sciarides",
     "living-soil-en-bac-interieur",
     "azote",
-    "utiliser-des-gants"
+    "utiliser-des-gants",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
   ],
   "tags": [
     "couvert végétal",
@@ -53,7 +56,7 @@
             "fr": "Il couvre la terre et freine les mauvaises herbes"
           },
           {
-            "fr": "Ses racines retiennent la terre contre l’érosion"
+            "fr": "Ses racines retiennent la terre, que la pluie emporterait"
           },
           {
             "fr": "Coupé, il rend de la matière à la terre"
@@ -83,16 +86,16 @@
         "fr": "Trèfle ou sarrasin ?"
       },
       "text": {
-        "fr": "Le trèfle est une légumineuse : il fixe de l’azote de l’air. Le sarrasin couvre vite la terre, mais il ne supporte pas le gel."
+        "fr": "Le trèfle prend de l’azote dans l’air et le donne à la terre. Le sarrasin couvre vite la terre, mais il ne supporte pas le gel."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Trèfle incarnat : facile à couper, fixe de l’azote"
+            "fr": "Trèfle incarnat : facile à couper, donne de l’azote"
           },
           {
-            "fr": "Sarrasin : fleurit en trois semaines, se décompose vite"
+            "fr": "Sarrasin : peut fleurir dès trois semaines, se décompose vite"
           },
           {
             "fr": "Sarrasin : peut devenir une mauvaise herbe s’il fait des graines"
@@ -101,7 +104,7 @@
       },
       "details": {
         "text": {
-          "fr": "SARE, Managing Cover Crops Profitably (B) : le trèfle incarnat a une racine pivotante simple, facile à tuer par fauche après le stade bouton, et fixe, selon la fiche, 70 à 150 livres d’azote par acre au champ. Le sarrasin s’installe, fleurit et mûrit en 70 à 90 jours, peut commencer à fleurir en trois semaines, ne résiste pas au gel ni à la sécheresse, et son résidu se décompose vite. La fiche conseille de le tuer dans les 7 à 10 jours après le début de la floraison, avant que les graines durcissent, car il peut devenir une mauvaise herbe. Elle dit aussi qu’il tire du phosphore du sol, ce qui est mesuré au champ, pas en pot."
+          "fr": "SARE, Managing Cover Crops Profitably (B) : le trèfle incarnat a une racine pivotante simple, facile à tuer par fauche après le stade bouton, et il fixe de l’azote de l’air (c’est ce que veut dire « légumineuse »). Pour la RHS, cela vaut seulement en été. Le sarrasin s’installe, fleurit et mûrit en 70 à 90 jours, peut commencer à fleurir en trois semaines, ne résiste pas au gel ni à la sécheresse, et son résidu se décompose vite. La fiche conseille de le tuer dans les 7 à 10 jours après le début de la floraison, avant que les graines durcissent, car il peut devenir une mauvaise herbe. Elle dit aussi qu’il tire du phosphore du sol, ce qui est mesuré au champ, pas en pot. Aucun chiffre d’azote par acre n’est repris : ils valent pour des cultures entières."
         },
         "sources": [
           {
@@ -113,6 +116,11 @@
             "label": "SARE, Managing cover crops profitably, buckwheat",
             "url": "https://www.sare.org/publications/managing-cover-crops-profitably/nonlegume-cover-crops/buckwheat/",
             "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, Green manures",
+            "url": "https://www.rhs.org.uk/soil-composts-mulches/green-manures",
+            "grade": "B"
           }
         ]
       }
@@ -121,16 +129,16 @@
       "id": "s-vivant",
       "icon": "scales",
       "title": {
-        "fr": "Vivant sous le piment : risqué"
+        "fr": "Un couvert vivant : risqué"
       },
       "text": {
-        "fr": "Dans un essai en plein champ, des piments plantés dans du trèfle vivant ont donné bien moins de fruits de première catégorie. D’autres essais sur des légumes vont dans le même sens."
+        "fr": "Dans un essai en plein champ, des poivrons plantés dans du trèfle vivant ont donné bien moins de fruits de première catégorie. Un autre essai sur poivron et d’autres sur des légumes vont dans le même sens."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Un essai sur piment : un site, une année"
+            "fr": "Un essai sur poivron : un site, une année"
           },
           {
             "fr": "Cause avancée : l’eau et l’azote se partagent"
@@ -142,7 +150,7 @@
       },
       "details": {
         "text": {
-          "fr": "Lang et Barnes, SDSU Extension (B, résultats préliminaires de la première année, un site) : piment Red Knight planté dans du trèfle rouge, blanc ou blanc et kura. Les fruits de première catégorie par plant étaient 1,5 en sol nu contre 0,2 à 0,3 sous trèfle. Les auteurs concluent que le rendement du piment a baissé avec un couvert vivant, quelle que soit l’espèce, durant l’année d’installation du trèfle, et que les résultats peuvent changer dans un trèfle de deuxième année. Pfeiffer et coll. 2015 (A, résumé) : poivron, haricot et brocoli plantés dans quatre couverts vivants, rendements plus bas dans les couverts, attribués à la concurrence pour les ressources, avec mauvaises herbes et sécheresse. Hefner et coll. 2026 (A, résumé, chou et céleri, pas du piment) : un trèfle vivant a baissé les rendements de 17 à 25 % par concurrence pour l’azote minéral et l’eau, alors qu’un paillis de seigle coupé gardait des rendements proches du sol nu avec une fertilisation élevée. Tarrant et coll. 2024 (A, résumé, poivron) : l’installation d’un couvert vivant entre planches est un défi, et le poivron a perdu 41 à 54 % de récolte dans tous les traitements comparés au désherbage mécanique, l’une des deux années. Le résumé ne les sépare pas entre couverts vivants et paille morte."
+          "fr": "Lang et Barnes, SDSU Extension (B, résultats préliminaires de la première année, un site) : Capsicum annuum, variété Red Knight, que la relecture du lot a identifiée comme un poivron doux (D, fiches de semenciers non rouvertes par cette page), planté dans du trèfle rouge, blanc ou blanc et kura. Les fruits de première catégorie par plant étaient 1,5 en sol nu contre 0,2 à 0,3 sous trèfle. Les auteurs concluent que le rendement a baissé avec un couvert vivant, quelle que soit l’espèce, durant l’année d’installation du trèfle, et que les résultats peuvent changer dans un trèfle de deuxième année. Pfeiffer et coll. 2015 (A, résumé) : poivron (bell peppers), haricot et brocoli plantés dans quatre couverts vivants, rendements plus bas dans les couverts, attribués à la concurrence pour les ressources, avec mauvaises herbes et sécheresse. Hefner et coll. 2026 (A, résumé, chou et céleri, pas un poivron) : un trèfle vivant a baissé les rendements de 17 à 25 % par concurrence pour l’azote minéral et l’eau, alors qu’un paillis de seigle sur bandes travaillées gardait des rendements proches du sol nu avec une fertilisation élevée. Tarrant et coll. 2024 (A, résumé, bell pepper) : l’installation d’un couvert vivant entre planches est un défi, et le poivron a perdu 41 à 54 % de récolte dans tous les traitements comparés au désherbage mécanique, l’une des deux années. Le résumé ne les sépare pas entre couverts vivants et paille morte. Le même essai SDSU est aussi résumé dans « Qu’est-ce que le living soil ? »."
         },
         "sources": [
           {
@@ -156,12 +164,12 @@
             "grade": "A"
           },
           {
-            "label": "Hefner et coll. 2026, Strip-tillage with rye mulch or clover living mulch, cabbage and celeriac, Plant and Soil (résumé)",
+            "label": "Hefner et coll. 2026, Cabbage and celeriac yields were preserved by strip-tillage with rye mulch but reduced by clover living mulch due to effects on soil nitrogen, moisture and temperature, Plant and Soil (résumé)",
             "url": "https://doi.org/10.1007/s11104-026-08491-x",
             "grade": "A"
           },
           {
-            "label": "Tarrant et coll. 2024, Between-bed management in organic plasticulture vegetables, Frontiers in Sustainable Food Systems (résumé)",
+            "label": "Tarrant et coll. 2024, Weed control, soil health, and yield tradeoffs of between-bed management strategies in organic plasticulture vegetable production, Frontiers in Sustainable Food Systems 8 (résumé)",
             "url": "https://doi.org/10.3389/fsufs.2024.1276415",
             "grade": "A"
           }
@@ -175,29 +183,26 @@
         "fr": "Entre deux cultures : un essai"
       },
       "text": {
-        "fr": "Dans un essai au champ en Chine, alterner le piment avec un engrais vert a fait monter la récolte. Le biochar seul l’a aussi fait monter."
+        "fr": "Dans un essai au champ en Chine, alterner le piment avec un engrais vert a fait monter la récolte. Le biochar a aussi aidé, selon la page sur le biochar."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Un engrais vert, puis le piment : récolte plus haute"
+            "fr": "Même terre, piment chaque année avec engrais chimique : moins de fruits"
           },
           {
-            "fr": "Du biochar seul : récolte plus haute aussi"
-          },
-          {
-            "fr": "Terre cultivée en piment sans pause : moins de fruits"
+            "fr": "Un engrais vert en rotation : récolte plus haute"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Zhang et coll. 2024, Plants (A, résumé lu) : essai au champ de 2020 à 2023 dans des montagnes calcaires du sud-ouest de la Chine, sur un piment cultivé sans interruption. Une rotation avec un engrais vert (environ 15 tonnes de matière fraîche par hectare rendues à la terre), le biochar seul ou les deux ensemble ont augmenté les rendements de piment frais de 27 à 73 %, de piment sec de 21 à 66 % et de piment sec en cosses de 15 à 73 % selon la mesure et l’année, par rapport à la culture continue avec engrais chimique et sans engrais vert. Le résumé ne dit pas laquelle des trois mesures a le plus aidé. C’est un essai au champ, avec un autre climat et un autre sol : rien dans un pot. Voir « Un sol qui produit depuis cinq ans » et « Réamender un living soil »."
+          "fr": "Zhang et coll. 2024, Plants (A, résumé lu) : essai au champ de 2020 à 2023 dans des montagnes calcaires du sud-ouest de la Chine, sur un piment cultivé sans interruption. Le témoin laissait la terre en jachère l’hiver et cultivait le piment avec un engrais chimique. Une rotation avec un engrais vert (environ 15 tonnes de matière fraîche par hectare rendues à la terre : chiffre de champ, non transposable), le biochar seul ou les deux ensemble ont augmenté les rendements de piment frais de 27 à 73 %, de piment sec de 21 à 66 % et de piment sec en cosses de 15 à 73 % selon la mesure et l’année, par rapport à ce témoin. Le résumé ne dit pas laquelle des trois mesures a le plus aidé. C’est un essai au champ, avec un autre climat et un autre sol : rien dans un pot. Voir « Biochar : que disent les essais ? », « Un sol qui produit depuis cinq ans » et « Réamender un sol vivant »."
         },
         "sources": [
           {
-            "label": "Zhang et coll. 2024, Green manure rotation combined with biochar in continuous cropping of peppers, Plants (résumé)",
+            "label": "Zhang et coll. 2024, Green Manure Rotation Combined with Biochar Application Improves Yield and Economic Stability of Continuous Cropping of Peppers in Southwest China, Plants 13(23) (résumé)",
             "url": "https://doi.org/10.3390/plants13233387",
             "grade": "A"
           }
@@ -208,41 +213,43 @@
       "id": "s-couper",
       "icon": "hourglass",
       "title": {
-        "fr": "Le couper, puis attendre"
+        "fr": "Le couper, avant les graines"
       },
       "text": {
-        "fr": "Un adulte coupe le couvert avant qu’il fasse des graines. On attend ensuite de deux à quatre semaines avant de semer ou de planter."
+        "fr": "Un adulte coupe le couvert sain avant qu’il fasse des graines. L’attente avant de semer est dans « Chop and drop »."
       },
       "block": {
         "kind": "stepFlow",
         "items": [
           {
-            "fr": "Un adulte coupe le couvert, avant les graines"
+            "fr": "Un adulte coupe le couvert sain, avant les graines"
           },
           {
-            "fr": "Il le laisse sur la terre, ou le met au compost"
+            "fr": "Il le laisse sur la terre, ou le met au compost s’il est sain"
           },
           {
-            "fr": "Attends de deux à quatre semaines"
-          },
-          {
-            "fr": "Sème ou plante"
+            "fr": "Attends avant de semer : voir « Chop and drop »"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "SARE, trèfle incarnat (B) : attendre 2 à 3 semaines après la mise à mort avant de semer, pour laisser la biomasse commencer à se décomposer, car des maladies comme Pythium et Rhizoctonia attaquent les plantes en décomposition rapide et peuvent attaquer les semis. Le trèfle donne le plus d’azote à la fin de la floraison ou au début des graines, et en donne moins s’il est coupé plus tôt. RHS (B) : après avoir enfoui les engrais verts, attendre un mois avant de semer ou de planter, car la matière verte qui se décompose peut gêner la croissance. Pour le trèfle incarnat, la fiche dit de laisser les parties coupées à la surface ou de les mettre au compost. Les deux fiches parlent de semis et de planches de jardin : aucune ne parle d’un plant de piment repiqué, et la fourchette de la page est une lecture prudente des deux. Voir « Chop and drop » pour le geste."
+          "fr": "SARE (B) : le sarrasin se coupe dans les 7 à 10 jours après le début de la floraison, avant que les graines durcissent, car il peut devenir une mauvaise herbe. RHS (B) : pour le trèfle incarnat, laisser les parties coupées à la surface pour qu’elles pourrissent, ou les mettre au compost. Un couvert malade ou infesté ne va ni sur la terre ni au compost : sac fermé, puis poubelle, règle du guide. Un adulte coupe, avec des gants (University of Maryland Extension, FS-1077, B). Si un éclat ou de la poussière de plante touche l’œil : rince tout de suite à l’eau, et appelle un adulte en même temps. Ne frotte pas ton œil (voir « Que faire en cas de contact avec les yeux ? »). Voir « Chop and drop » pour le geste et l’attente."
         },
         "sources": [
           {
-            "label": "SARE, Managing cover crops profitably, crimson clover",
-            "url": "https://www.sare.org/publications/managing-cover-crops-profitably/legume-cover-crops/crimson-clover/",
+            "label": "SARE, Managing cover crops profitably, buckwheat",
+            "url": "https://www.sare.org/publications/managing-cover-crops-profitably/nonlegume-cover-crops/buckwheat/",
             "grade": "B"
           },
           {
             "label": "Royal Horticultural Society, Green manures",
             "url": "https://www.rhs.org.uk/soil-composts-mulches/green-manures",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, FS-1077, Food safety in your school gardens, classrooms and greenhouses",
+            "url": "https://extension.umd.edu/resource/food-safety-your-school-gardens-classrooms-and-greenhouses-fs-1077",
             "grade": "B"
           }
         ]
@@ -255,7 +262,7 @@
         "fr": "En bac : une autre plante"
       },
       "text": {
-        "fr": "Dans un bac, un couvert est une autre plante : il boit, il mange, et il peut cacher des thrips et des acariens. Des cultivateurs en sèment, mais aucun essai ne l’a mesuré sur un piment en bac."
+        "fr": "Dans un bac, un couvert est une autre plante : il boit, il mange, et il peut cacher des ravageurs. Des cultivateurs en sèment, mais aucun essai ne l’a mesuré sur un piment en bac."
       },
       "block": {
         "kind": "infoRow",
@@ -267,40 +274,7 @@
             "fr": "Il mange : l’azote se partage"
           },
           {
-            "fr": "Il héberge : thrips et acariens, cachés en bas"
-          }
-        ]
-      },
-      "details": {
-        "text": {
-          "fr": "Hopcroft, Garden Culture Magazine, 2026 (D, article de praticien) : un couvert est « une autre culture ». Il se nourrit, boit et héberge des ravageurs. Les trèfles sont souvent notés comme hôtes de thrips et d’acariens, et la strate basse, dense, est moins inspectée que la plante principale. Dans un pot ou un lit, tout se partage le même volume : les graminées à croissance rapide prennent l’azote, et un couvert change la façon dont la terre sèche, avec une surface qui paraît sèche alors que le fond reste humide. L’auteur ne dit pas de s’en passer, mais de le traiter, le nourrir et l’inspecter comme la culture principale. C’est un avis de praticien, sans mesure. Voir « Moucherons du terreau » et « Sol vivant en bac intérieur »."
-        },
-        "sources": [
-          {
-            "label": "Hopcroft 2026, Living soil indoors, Garden Culture Magazine (praticien)",
-            "url": "https://gardenculturemagazine.com/living-soil-indoors-guidance/",
-            "grade": "D"
-          }
-        ]
-      }
-    },
-    {
-      "id": "s-inconnu",
-      "icon": "search",
-      "title": {
-        "fr": "Ce qu’on ne sait pas"
-      },
-      "text": {
-        "fr": "Aucun essai n’a mesuré un couvert dans un pot ou un bac de piment. Les résultats viennent de champs, parfois d’autres légumes."
-      },
-      "block": {
-        "kind": "infoRow",
-        "items": [
-          {
-            "fr": "Au champ : couvert vivant sous piment, récolte en baisse"
-          },
-          {
-            "fr": "Au champ : engrais vert en rotation, récolte en hausse"
+            "fr": "Il héberge : limaces, et selon un cultivateur thrips et acariens"
           },
           {
             "fr": "Dans un pot ou un bac : rien mesuré"
@@ -309,23 +283,18 @@
       },
       "details": {
         "text": {
-          "fr": "Les essais lus sont tous au champ : SDSU (piment, un site, une année), Tarrant (poivron), Pfeiffer (poivron, haricot, brocoli), Hefner (chou, céleri), Zhang (piment, Chine). Aucun ne porte sur un pot, un bac ou une culture sous lampe. Deux articles sur le piment et un couvert coupé (Campiglia et coll. 2012, avec vesce velue et avoine, et Leslie et coll. 2024, bande travaillée et couverts d’hiver, dans Crop Protection) n’ont pas pu être lus : ScienceDirect refuse l’accès et aucun résumé n’a été obtenu. Ils ne sont pas cités. Voir « Plantes compagnes » pour les associations de plantes à côté du piment."
+          "fr": "RHS (B) : un feuillage dense de couvert peut augmenter les limaces et les escargots. Hopcroft, Garden Culture Magazine, 2026 (D) : un couvert est « une autre culture » qui se nourrit, boit et héberge des ravageurs. Les trèfles sont souvent notés comme hôtes de thrips et d’acariens, et la strate basse, dense, est moins inspectée que la plante principale. Dans un pot ou un lit, tout se partage le même volume : les graminées à croissance rapide prennent l’azote, et un couvert change la façon dont la terre sèche. L’auteur dirige un vendeur d’intrants pour sol vivant et écrit pour des cultures intérieures de plantes à fleurs : avis de praticien (D), sans mesure. Les essais lus sont tous au champ : SDSU, Tarrant, Pfeiffer (poivron), Hefner (chou, céleri), Zhang (piment, Chine). Aucun ne porte sur un pot, un bac ou une culture sous lampe. Deux articles sur le piment avec des couverts coupés, parus dans Crop Protection en 2012 et 2024, n’ont pas pu être lus : ils ne sont pas cités. Voir « Moucherons du terreau » et « Sol vivant en bac intérieur »."
         },
         "sources": [
           {
-            "label": "South Dakota State University Extension, Lang et Barnes, clover cover crops as a living mulch for pepper production, résultats préliminaires 2022",
-            "url": "https://extension.sdstate.edu/clover-cover-crops-living-mulch-pepper-production-eastern-south-dakota-2022-preliminary-results",
+            "label": "Royal Horticultural Society, Green manures",
+            "url": "https://www.rhs.org.uk/soil-composts-mulches/green-manures",
             "grade": "B"
           },
           {
-            "label": "Tarrant et coll. 2024, Between-bed management in organic plasticulture vegetables, Frontiers in Sustainable Food Systems (résumé)",
-            "url": "https://doi.org/10.3389/fsufs.2024.1276415",
-            "grade": "A"
-          },
-          {
-            "label": "Zhang et coll. 2024, Green manure rotation combined with biochar in continuous cropping of peppers, Plants (résumé)",
-            "url": "https://doi.org/10.3390/plants13233387",
-            "grade": "A"
+            "label": "Hopcroft 2026, Living soil indoors: practical guidance for stable, high-performance systems, Garden Culture Magazine (avis d’un dirigeant de vendeur d’intrants)",
+            "url": "https://gardenculturemagazine.com/living-soil-indoors-guidance/",
+            "grade": "D"
           }
         ]
       }

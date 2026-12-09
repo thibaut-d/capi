@@ -2,7 +2,7 @@
   "id": "catalogue-des-amendements-ce-que-chaque-matiere-apporte",
   "domain": "13-living-soil-et-no-till",
   "title": {
-    "fr": "Catalogue des amendements : ce que chaque matière apporte"
+    "fr": "Catalogue des amendements"
   },
   "level": 2,
   "scope": "universel",
@@ -11,7 +11,7 @@
     "fr": "Tu sauras ce qu’apporte chaque grande famille d’amendements, et pourquoi on en choisit un pour un besoin précis."
   },
   "brief": {
-    "fr": "Page du chapitre Sol vivant et pleine terre, niveau 2, universelle. Range les matières par ce qu’elles apportent : azote, phosphore, potassium, calcium et magnésium, matière et structure. Teneurs et précautions tirées de fiches d’extension universitaire (B) lues le 2026-12-09, sur des jardins au sol, jamais sur un piment en pot. Aucune marque, aucune dose reprise : les doses des fiches sont données pour des planches de jardin. Renvoie vers compost, biochar, paillage, kits, achats, pièges plutôt que de les redire. Farines animales : mention du règlement européen sur la liste des intrants bio."
+    "fr": "Page du chapitre Sol vivant et pleine terre, niveau 2, universelle. Range les matières par ce qu’elles apportent : azote, phosphore, potassium, calcium et magnésium, matière et structure. Teneurs et précautions tirées de fiches d’extension universitaire (B) lues le 2026-12-09, sur des jardins au sol, jamais sur un piment en pot. Aucune marque, aucune dose reprise : les doses des fiches sont données pour des planches de jardin. Renvoie vers compost, biochar, paillage, kits, achats, pièges plutôt que de les redire. Engrais d’origine animale : délais de 90 à 120 jours avant la récolte (Nebraska, B, via « Engrais minéral ou organique ? »). Le règlement européen 2021/1165 n’est pas cité pour les farines : sa mention « parties comestibles » ne vise que les protéines hydrolysées et les digestats animaux."
   },
   "body": [],
   "related": [
@@ -32,6 +32,7 @@
     "potassium",
     "calcium",
     "magnesium",
+    "fruit-noir-au-bout",
     "utiliser-des-gants",
     "que-faire-en-cas-de-contact-avec-les-yeux"
   ],
@@ -75,7 +76,7 @@
       },
       "details": {
         "text": {
-          "fr": "Oregon State EC 1503 (B) : les trois nutriments clés sont l’azote, le phosphore et le potassium. L’azote est important pour une croissance saine et doit souvent être réappliqué chaque année. Le phosphore est essentiel à la vigueur des semis, surtout au printemps froid et humide. Le potassium compte pour la résistance aux maladies et la formation de l’amidon. Il faut parfois ajouter de la chaux, du soufre, du magnésium ou du bore. Les teneurs et les rôles de cette page viennent de guides de jardin au sol : aucune ne vient d’un essai sur un piment en pot. Voir « Azote », « Phosphore », « Potassium », « Calcium » et « Magnésium »."
+          "fr": "Oregon State EC 1503 (B) : les trois nutriments clés sont l’azote, le phosphore et le potassium. L’azote est important pour une croissance saine et doit souvent être réappliqué chaque année. Le phosphore est essentiel à la vigueur des semis, surtout au printemps froid et humide. Le potassium compte pour la résistance aux maladies et la formation de l’amidon. La page « Potassium » détaille son rôle autrement : la résistance aux maladies est le rôle noté par cette fiche, non mesuré sur piment. Il faut parfois ajouter de la chaux, du soufre, du magnésium ou du bore. Les teneurs et les rôles de cette page viennent de guides de jardin au sol : aucune ne vient d’un essai sur un piment en pot. Voir « Azote », « Phosphore », « Potassium », « Calcium » et « Magnésium »."
         },
         "sources": [
           {
@@ -90,16 +91,16 @@
       "id": "s-azote",
       "icon": "leaf",
       "title": {
-        "fr": "Azote : sang séché, fumier composté"
+        "fr": "Azote : farine de sang, fumier"
       },
       "text": {
-        "fr": "Le sang séché est une bonne source d’azote. Un fumier en donne moins, et sa teneur varie beaucoup."
+        "fr": "La farine de sang est une bonne source d’azote. Un fumier en contient peu, et sa teneur varie beaucoup."
       },
       "block": {
         "kind": "doDont",
         "do": [
           {
-            "fr": "Un fumier bien composté"
+            "fr": "Un fumier déjà décomposé, bien composté"
           }
         ],
         "dont": [
@@ -107,13 +108,13 @@
             "fr": "Un fumier frais, qui peut brûler les racines"
           },
           {
-            "fr": "Une farine animale juste avant de récolter"
+            "fr": "Une farine animale peu avant la récolte"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Oregon State EC 1503 (B) : le sang séché est une bonne source d’azote organique. Un fumier non composté contient environ 1,3 % d’azote pour la volaille, 0,65 pour le bœuf, 0,5 pour la vache laitière, 1 pour le mouton et 0,7 pour le cheval, et plus de la moitié de cet azote peut se perdre au stockage ou en surface. Un fumier frais peut abîmer les plantes et porter trop de sels, des graines d’herbes ou des germes dangereux. La fiche dit que 75 % de l’azote de la volaille et 25 à 50 % de celui des autres fumiers sont utilisables la première année, et que les bactéries et les champignons du sol doivent transformer la plupart des sources organiques avant qu’elles servent. Règlement (UE) 2021/1165, annexe II (B) : pour les farines de sang, de plumes, de poisson, de corne et d’os, la liste des intrants bio précise « Ne pas appliquer sur les parties comestibles de la plante ». Ce règlement vise la production professionnelle. Pour un piment dont on mange le fruit, la page en tire par prudence de ne pas poser de farine animale peu avant la récolte. Les doses des fiches sont données pour des planches de jardin, pas pour un pot : aucune n’est reprise."
+          "fr": "Oregon State EC 1503 (B) : la farine de sang (blood meal) est une bonne source d’azote organique, sans teneur donnée. Un fumier non composté contient environ 1,3 % d’azote pour la volaille, 0,65 pour le bœuf, 0,5 pour la vache laitière, 1 pour le mouton et 0,7 pour le cheval, et plus de la moitié de cet azote peut se perdre au stockage ou en surface. La fiche dit que 75 % de l’azote de la volaille et 25 à 50 % de celui des autres fumiers sont utilisables la première année, et que les bactéries et les champignons du sol doivent transformer la plupart des sources organiques avant qu’elles servent. Un fumier frais peut abîmer les plantes et porter trop de sels, des graines d’herbes ou des germes dangereux : s’il est utilisé, il s’enfouit au moins 90 jours avant la récolte, 120 pour une culture qui touche le sol. Pour « brûler les racines » (ammoniac), voir « Engrais minéral ou organique ? » (Colorado State, B). Nebraska Extension (B) : pour un engrais d’origine animale, laisser au moins 120 jours entre l’apport et la récolte si la partie mangée touche le sol, et au moins 90 jours sinon. Ces délais viennent du jardin. Un piment fructifie pendant des semaines : une couche renouvelée peut tomber en pleine récolte, ce qui est une déduction de la page. Par prudence, pas de farine animale peu avant la récolte. Les doses des fiches sont données pour des planches de jardin, pas pour un pot : aucune n’est reprise."
         },
         "sources": [
           {
@@ -122,8 +123,8 @@
             "grade": "B"
           },
           {
-            "label": "Règlement d’exécution (UE) 2021/1165, annexe II",
-            "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32021R1165",
+            "label": "Nebraska Extension, Natural vs. synthetic fertilizers",
+            "url": "https://lancaster.unl.edu/natural-vs-synthetic-fertilizers",
             "grade": "B"
           }
         ]
@@ -151,7 +152,7 @@
       },
       "details": {
         "text": {
-          "fr": "Colorado State Extension (B) : le phosphate naturel (8 à 20 % de P₂O₅ dans leur tableau) et la farine d’os (11 à 22 % de P₂O₅, avec environ 2 % d’azote) sont indiqués « non disponibles en sols alcalins ». Pour que le phosphate naturel devienne utilisable, l’acidité de la solution du sol doit le dissoudre : la fiche conseille de mesurer le pH avant, et d’appliquer le phosphate naturel comme la farine d’os sur un sol dont le pH est inférieur à 7. Dans un de leurs essais, un champ de concombres à pH 7,8 a servi à comparer des sources de phosphore. Oregon State EC 1503 (B) : le phosphate bouge lentement dans le sol et se donne selon le résultat d’un test de terre. Rien n’a été lu sur ces matières dans un pot de piment."
+          "fr": "Colorado State Extension (B) : le phosphate naturel (8 à 20 % de P₂O₅ dans leur tableau) et la farine d’os (11 à 22 % de P₂O₅, avec environ 2 % d’azote) sont indiqués « non disponibles en sols alcalins ». Pour que le phosphate naturel devienne utilisable, l’acidité de la solution du sol doit le dissoudre : la fiche conseille de mesurer le pH avant, et d’appliquer le phosphate naturel comme la farine d’os sur un sol dont le pH est inférieur à 7. L’essai de terrain de la fiche (concombres, pH 7,8) ne testait que le phosphate naturel : pas de rendement meilleur que le témoin après deux ans. Oregon State EC 1503 (B) : le phosphate bouge lentement dans le sol et se donne selon le résultat d’un test de terre. Rien n’a été lu sur ces matières dans un pot de piment."
         },
         "sources": [
           {
@@ -180,10 +181,7 @@
         "kind": "doDont",
         "do": [
           {
-            "fr": "Une cendre de bois propre"
-          },
-          {
-            "fr": "Un adulte en gants, lunettes et masque"
+            "fr": "Une cendre de bois propre, avec un adulte en gants, lunettes et masque"
           }
         ],
         "dont": [
@@ -191,16 +189,19 @@
             "fr": "Une cendre de bois traité ou peint"
           },
           {
-            "fr": "La mêler à un engrais azoté"
+            "fr": "La mêler à de l’urée ou à un engrais à l’ammonium"
           },
           {
             "fr": "La laisser en tas sur la terre"
+          },
+          {
+            "fr": "De la cendre dans un pot, sans test de terre"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "University of New Hampshire (B) : cendre de poêle résidentielle, environ 5 % de potassium, 25 % de calcium, 2 % de phosphore et 1 % de magnésium. Elle remplace la chaux pour monter le pH, mais elle est moins concentrée : 25 à 59 % d’équivalent carbonate de calcium contre 90 à 95 % pour la chaux, donc 2 à 4 fois plus de cendre. Elle est caustique : lunettes, gants, manches longues et masque pour une poudre fine. Ne pas la mêler à du sulfate d’ammonium, de l’urée ou du nitrate d’ammonium : cela dégage de l’ammoniac. Jamais de cendre de bois de déchets, traité ou peint (métaux lourds). Oregon State EC 1503 (B) : tester le pH d’abord, pas de cendre si le pH est déjà de 7 ou plus ni si le test de potassium dépasse 600 ppm, ne jamais laisser de cendre en tas dans le jardin (excès de sel), pas sur des graines qui viennent de germer. Les deux fiches donnent des quantités pour des planches de jardin : aucune n’est reprise ici, et aucune dose pour un pot n’est connue."
+          "fr": "University of New Hampshire (B) : cendre de poêle résidentielle, environ 5 % de potassium, 25 % de calcium, 2 % de phosphore et 1 % de magnésium. Elle remplace la chaux pour monter le pH, mais elle est moins concentrée : 25 à 59 % d’équivalent carbonate de calcium contre 90 à 95 % pour la chaux, donc 2 à 4 fois plus de cendre. Elle est caustique : lunettes, gants, manches longues et masque pour une poudre fine. Ne pas la mêler à du sulfate d’ammonium, de l’urée ou du nitrate d’ammonium : cela dégage de l’ammoniac. Jamais de cendre de bois de déchets, traité ou peint (métaux lourds). Oregon State EC 1503 (B) : tester le pH d’abord, pas de cendre si le pH est déjà de 7 ou plus ni si le test de potassium dépasse 600 ppm, ne jamais laisser de cendre en tas dans le jardin (excès de sel), pas sur des graines qui viennent de germer, pas d’engrais à l’ammonium juste après. La page « Potassium » dit déjà : pas de cendre dans un pot sans test. Les deux fiches donnent des quantités pour des planches de jardin, et aucune dose pour un pot n’est connue."
         },
         "sources": [
           {
@@ -236,12 +237,15 @@
           },
           {
             "fr": "Trop de chaux dans une terre neutre pose problème"
+          },
+          {
+            "fr": "Un fruit noir au bout : voir « Fruit noir au bout », pas le calcium d’abord"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Ohio State Extension (B) : la chaux agricole neutralise l’acidité du sol et fournit du calcium et du magnésium. Le gypse est un sulfate de calcium, source de calcium et de soufre, et son application ne change pas le pH. Iowa State Extension (B) : les chaux sont le calcaire broyé (carbonate de calcium) et le calcaire dolomitique (qui contient aussi du carbonate de magnésium). La chaux ne s’applique que sur recommandation d’un test de terre, car sur un sol neutre ou alcalin elle peut faire monter le pH trop haut et réduire la disponibilité des nutriments. Le gypse sert surtout à traiter des sols sodiques, et apporte peu dans la plupart des sols de l’Iowa. Oregon State EC 1503 (B) : il n’améliore guère les argiles de l’ouest de l’Oregon. Le RHS (B) cite aussi l’algue calcifiée comme remplaçante de la chaux de jardin, plus chère. Rien n’a été lu sur ces matières dans un pot de piment."
+          "fr": "Ohio State Extension (B) : la chaux agricole neutralise l’acidité du sol et fournit du calcium et du magnésium. Le gypse est un sulfate de calcium, source de calcium et de soufre, et son application ne change pas le pH. Iowa State Extension (B) : les chaux sont le calcaire broyé (carbonate de calcium) et le calcaire dolomitique (qui contient aussi du carbonate de magnésium). La chaux ne s’applique que sur recommandation d’un test de terre, car sur un sol neutre ou alcalin elle peut faire monter le pH trop haut et réduire la disponibilité des nutriments. Le gypse sert surtout à traiter des sols sodiques, et apporte peu dans la plupart des sols de l’Iowa. Oregon State EC 1503 (B) : il n’améliore guère les argiles de l’ouest de l’Oregon. Le RHS (B) cite aussi l’algue calcifiée comme remplaçante de la chaux de jardin, plus chère. La page « Calcium » dit que le fruit qui noircit au bout vient le plus souvent de l’eau, et qu’ajouter du calcium ne sert pas si l’eau ne l’amène pas. Rien n’a été lu sur ces matières dans un pot de piment."
         },
         "sources": [
           {
@@ -271,10 +275,10 @@
       "id": "s-matiere",
       "icon": "recycle",
       "title": {
-        "fr": "Matière et structure : compost, algues"
+        "fr": "Matière : compost, fumier composté"
       },
       "text": {
-        "fr": "Le compost et le fumier composté apportent surtout de la matière qui améliore la terre. Les algues séchées apportent un peu de potassium et de magnésium."
+        "fr": "Le compost et le fumier composté apportent surtout de la matière qui améliore la terre. Les algues séchées apportent du potassium et de tout petits éléments utiles, mais leur teneur varie."
       },
       "block": {
         "kind": "infoRow",
@@ -283,16 +287,19 @@
             "fr": "Compost mûr : voir « Compost »"
           },
           {
-            "fr": "Biochar : voir « Biochar : ce que disent les essais »"
+            "fr": "Biochar : voir « Biochar : que disent les essais ? »"
           },
           {
             "fr": "Paille, feuilles : voir « Choisir son paillage »"
+          },
+          {
+            "fr": "Algues : potassium, magnésium, tout petits éléments utiles"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Oregon State EC 1503 (B) : un fumier ou un compost change la structure de la terre et sa réserve d’eau, et ces bénéfices dépassent souvent celui des nutriments. La matière organique s’use avec le temps : il faut en remettre régulièrement. RHS (B) : l’algue, fraîche ou séchée, apporte du potassium, du magnésium et des oligoéléments, mais n’est pas un vrai engrais, car sa teneur n’est ni garantie ni normalisée. Les algues fraîches se ramassent avec l’accord du propriétaire de la plage et de la commune. Les extraits d’algue enrichis en azote, phosphore et potassium affichent un rapport sur l’étiquette : voir « Lire une étiquette d’engrais »."
+          "fr": "Oregon State EC 1503 (B) : un fumier ou un compost change la structure de la terre et sa réserve d’eau, et ces bénéfices dépassent souvent celui des nutriments. La matière organique s’use avec le temps : il faut en remettre régulièrement. RHS (B) : l’algue, fraîche ou séchée, apporte potassium, magnésium et oligoéléments (azote et phosphate aussi, selon la fiche), mais n’est pas un vrai engrais, car sa teneur n’est ni garantie ni normalisée. Les algues fraîches se ramassent avec l’accord du propriétaire de la plage et de la commune. Les extraits d’algue enrichis en azote, phosphore et potassium affichent un rapport sur l’étiquette : voir « Lire une étiquette d’engrais »."
         },
         "sources": [
           {
@@ -367,12 +374,12 @@
       "block": {
         "kind": "callout",
         "text": {
-          "fr": "Si de la poussière ou du liquide touche l’œil : rince tout de suite à l’eau, et appelle un adulte en même temps. Ne frotte pas ton œil (voir « Que faire en cas de contact avec les yeux ? »)."
+          "fr": "Si de la poussière ou du liquide touche l’œil : rince tout de suite à l’eau, et appelle un adulte en même temps. Ne frotte pas ton œil (voir « Que faire en cas de contact avec les yeux ? »). Si quelqu’un avale une poudre, un adulte appelle un centre antipoison. Range les poudres hors de portée des enfants."
         }
       },
       "details": {
         "text": {
-          "fr": "University of Maryland Extension, FS-1077 (B) : les gants protègent les mains et limitent la contamination croisée, et on se lave les mains avant de manger. University of New Hampshire (B) et Oregon State (B) : la cendre est caustique, lunettes, gants et masque. Lunettes et masque pour les autres poudres : prudence de la page, non sourcée. Aucun produit n’est destiné à l’enfant : un adulte les manie. Si quelqu’un avale une poudre, un adulte appelle un centre antipoison. Voir « Utiliser des gants »."
+          "fr": "University of Maryland Extension, FS-1077 (B) : les gants protègent les mains et limitent la contamination croisée, et on se lave les mains avant de manger. University of New Hampshire (B) et Oregon State (B) : la cendre est caustique, lunettes, gants et masque. Lunettes et masque pour les autres poudres : prudence de la page, non sourcée. Aucun produit n’est destiné à l’enfant : un adulte les manie. Le centre antipoison et le rangement hors de portée reprennent la règle de « Acheter ses amendements ». Voir « Utiliser des gants »."
         },
         "sources": [
           {
