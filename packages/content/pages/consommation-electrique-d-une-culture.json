@@ -1,0 +1,156 @@
+{
+  "id": "consommation-electrique-d-une-culture",
+  "domain": "16-environnements",
+  "title": { "fr": "Consommation électrique d'une culture" },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras compter les kWh de la lampe, du ventilateur, du chauffage et des pompes, puis leur total." },
+  "brief": { "fr": "Étend « Combien ça coûte de cultiver un piment ? », qui calcule la lampe seule : ici le chauffage, la ventilation, les pompes et le total d'une culture. Aucun prix, aucun tarif, aucune puissance conseillée ; les watts de l'exemple sont des chiffres d'exemple, dits comme tels. Source lue le 2026-12-10 : Virginia Tech Extension (formule watts × heures par jour ÷ 1000 ; ampères × volts quand les watts manquent ; le frigo, qui tourne par intermittence, se compte en divisant le temps branché par trois ; la page ne parle pas des chauffages à thermostat). Aucune source lue ne chiffre le temps de marche d'un chauffage de serre : la page compte le pire cas, par prudence. Renvoie vers combien-ca-coute-de-cultiver-un-piment, serre-chauffee, tapis-chauffant, ventilateur-oscillant, securite-electrique-et-eau. Pas d'image : picto." },
+  "body": [],
+  "related": [
+    "combien-ca-coute-de-cultiver-un-piment",
+    "serre-chauffee",
+    "tapis-chauffant",
+    "ventilateur-oscillant",
+    "ventilation-et-brassage",
+    "extraction-d-air",
+    "duree-d-eclairage",
+    "minuterie-et-programmateur",
+    "securite-electrique-et-eau",
+    "choisir-une-led-horticole"
+  ],
+  "tags": ["electricite", "cout", "kwh", "chauffage", "ventilation", "pompe"],
+  "screens": [
+    {
+      "id": "la-formule",
+      "icon": "timer",
+      "title": { "fr": "La formule, appareil par appareil" },
+      "text": { "fr": "Pour chaque appareil : watts fois heures par jour, divisé par 1000. Le résultat est en kWh par jour." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Les watts sont écrits sur l'étiquette de l'appareil." },
+          { "fr": "Les heures sont celles où il est vraiment allumé." },
+          { "fr": "Le kWh, ou kilowattheure, est l'unité de ta facture." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Virginia Tech Extension : énergie par jour en kWh = puissance en watts × heures d'utilisation par jour ÷ 1000, puis on multiplie par le nombre de jours d'utilisation. Si la puissance n'est pas indiquée, la fiche propose de mesurer le courant en ampères et de le multiplier par la tension : à faire par un adulte. Le détail du kilowattheure et l'exemple de la lampe sont dans « Combien ça coûte de cultiver un piment ? »." },
+        "sources": [
+          { "label": "Virginia Tech Extension, calcul de la consommation d'un appareil (publication 2901-9014)", "url": "https://pubs.ext.vt.edu/2901/2901-9014/2901-9014.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "la-lampe",
+      "icon": "sun",
+      "title": { "fr": "La lampe" },
+      "text": { "fr": "La lampe est la première ligne du calcul. Ses watts sont sur l'étiquette, ses heures sont celles de ta minuterie." },
+      "details": {
+        "text": { "fr": "Même formule que ci-dessus. Les heures d'allumage utiles dépendent de l'âge du plant : voir « Durée d'éclairage ». La lecture des watts d'une lampe et ce qu'ils ne disent pas sont dans « Choisir une LED horticole » : peu de watts coûte peu d'électricité, mais ne dit pas combien de lumière arrive au plant. Aucune puissance ni durée n'est conseillée ici." },
+        "sources": [
+          { "label": "Virginia Tech Extension, calcul de la consommation d'un appareil (publication 2901-9014)", "url": "https://pubs.ext.vt.edu/2901/2901-9014/2901-9014.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "ventilation",
+      "icon": "width",
+      "title": { "fr": "Ventilateur et extraction" },
+      "text": { "fr": "Un ventilateur ou une extraction se compte comme la lampe. Prends ses watts, puis les heures où il tourne." },
+      "details": {
+        "text": { "fr": "Même formule. Un appareil qui tourne en continu compte 24 heures ; un appareil sur minuterie compte les heures réglées. Quel appareil choisir : voir « Ventilateur oscillant » et « Extraction d'air ». La fiche de Virginia Tech ne donne pas de puissance type de ventilateur de culture et ce guide n'en invente pas : lis l'étiquette du tien." },
+        "sources": [
+          { "label": "Virginia Tech Extension, calcul de la consommation d'un appareil (publication 2901-9014)", "url": "https://pubs.ext.vt.edu/2901/2901-9014/2901-9014.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "chauffage",
+      "icon": "heat",
+      "title": { "fr": "Le chauffage, plus difficile" },
+      "text": { "fr": "Un chauffage ne marche pas tout le temps : un thermostat l'arrête quand il fait assez chaud. Compte-le allumé en continu, tu surestimes un peu." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Compter en continu donne un chiffre trop haut, mais sûr." },
+          { "fr": "Les heures de chauffe changent avec la saison et l'abri." },
+          { "fr": "Chauffer une serre : voir « Serre chauffée »." },
+          { "fr": "Chauffer des semis : voir « Tapis chauffant »." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Virginia Tech ne parle que du réfrigérateur, qui tourne par intermittence : pour lui, la fiche divise le temps branché par trois. Elle ne donne aucune règle pour un chauffage à thermostat, et aucune source lue ne chiffre le temps de marche d'un chauffage de serre ou de tapis. Compter le chauffage en continu est donc un choix de prudence du guide, qui surestime au lieu de sous-estimer. « Serre chauffée » dit que le chauffage tourne surtout la nuit froide." },
+        "sources": [
+          { "label": "Virginia Tech Extension, calcul de la consommation d'un appareil (publication 2901-9014)", "url": "https://pubs.ext.vt.edu/2901/2901-9014/2901-9014.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "pompes",
+      "icon": "droplet",
+      "title": { "fr": "Pompes et réservoirs" },
+      "text": { "fr": "Une pompe se compte aussi. Prends ses watts, puis les heures de marche réglées sur sa minuterie." },
+      "details": {
+        "text": { "fr": "Même formule : une pompe d'un système hydroponique ou d'un goutte-à-goutte porte ses watts sur l'étiquette, et ses heures de marche viennent de la minuterie qui la commande. La minuterie accepte un nombre limité de watts : voir « Minuterie et programmateur ». Les règles de sécurité d'une pompe sont dans « Sécurité électrique et eau »." },
+        "sources": [
+          { "label": "Virginia Tech Extension, calcul de la consommation d'un appareil (publication 2901-9014)", "url": "https://pubs.ext.vt.edu/2901/2901-9014/2901-9014.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-total",
+      "icon": "scales",
+      "title": { "fr": "Le total d'une culture" },
+      "text": { "fr": "Additionne les kWh par jour de chaque appareil. Ce sont des chiffres d'exemple, pas des conseils." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Lampe : 40 W × 14 h ÷ 1000 = 0,56 kWh." },
+          { "fr": "Ventilateur : 10 W × 14 h ÷ 1000 = 0,14 kWh." },
+          { "fr": "Chauffage : 100 W × 6 h ÷ 1000 = 0,6 kWh." },
+          { "fr": "Pompe : 5 W × 24 h ÷ 1000 = 0,12 kWh." },
+          { "fr": "Total par jour : 0,56 + 0,14 + 0,6 + 0,12 = 1,42 kWh." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Les watts et les heures de l'exemple sont inventés pour montrer le calcul : ni une lampe, ni un chauffage, ni une pompe conseillés, et pas de mesure d'une vraie culture. Même formule que ci-dessus, additionnée appareil par appareil. Sur trente jours, le même exemple donne 1,42 × 30 = 42,6 kWh. Remplace chaque ligne par les watts de tes étiquettes et par tes heures." },
+        "sources": [
+          { "label": "Virginia Tech Extension, calcul de la consommation d'un appareil (publication 2901-9014)", "url": "https://pubs.ext.vt.edu/2901/2901-9014/2901-9014.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-cout",
+      "icon": "calendar",
+      "title": { "fr": "Du total au coût" },
+      "text": { "fr": "Multiplie tes kWh par le prix du kWh sur ta facture. Demande à un adulte de te la montrer." },
+      "details": {
+        "text": { "fr": "Virginia Tech : le coût est l'énergie en kWh multipliée par le tarif de l'électricité. Aucun tarif, même d'exemple, n'est donné ici : il change selon le pays, le contrat et la période. Le calcul pas à pas du coût d'une lampe est dans « Combien ça coûte de cultiver un piment ? »." },
+        "sources": [
+          { "label": "Virginia Tech Extension, calcul de la consommation d'un appareil (publication 2901-9014)", "url": "https://pubs.ext.vt.edu/2901/2901-9014/2901-9014.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "shield",
+      "title": { "fr": "Tout branché : un adulte" },
+      "text": { "fr": "Un adulte branche chaque appareil, loin de l'eau, sur une prise protégée. Un câble qui chauffe ou qui est abîmé : n'y touche plus et préviens un adulte." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Un adulte compare les watts de tous les appareils avec ce que la prise et la rallonge acceptent." }
+        ],
+        "dont": [
+          { "fr": "Ne branche pas tout sur une seule multiprise." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Plus il y a d'appareils, plus la somme des watts compte pour la prise et la minuterie : le calcul des kWh ne remplace pas la lecture des étiquettes. Règles complètes de « Sécurité électrique et eau » : adulte, eau loin des prises, différentiel, rallonge provisoire. Le chauffage électrique demande des précautions propres : voir « Serre chauffée »." },
+        "sources": []
+      }
+    }
+  ]
+}

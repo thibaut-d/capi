@@ -246,3 +246,12 @@ Pages : `autopollinisation`, `pollinisation-croisee`, `autofertilite-allogamie-a
 - Aucun texte lu ne mesure l'effet d'un ventilateur sur la libération du pollen du piment, ni la chaleur d'une LED près des fleurs, ni l'humidité sur le pollen du piment (« Humidité et pollen » non écrite : l'énoncé du plan, « au-delà d'environ 80 % le pollen s'agglutine », n'a aucune source lue pour le piment ; voir « Humidité et floraison »).
 - Aucun texte lu ne chiffre une « allogamie plus marquée chez C. pubescens » (énoncé du plan) : seule l'auto-incompatibilité de certaines plantes est documentée (Barboza).
 - Le texte intégral de Marcelis et al. 2004 n'a pas été rouvert (403 en curl) : le chiffre « 33 % de lumière pendant 7 jours », repris d'autres pages du guide, n'est pas repris sur les pages de ce lot.
+
+## Page « Température et pollen » (lot part3, 2026-12-10)
+
+- [Wubs 2010, thèse de Wageningen](https://edepot.wur.nl/150654) — Niveau A · Lecture : texte intégral `tmp/temp2-wubs.txt`, chapitre 2 (revue des essais, lignes 567-585 et 776-836). Chiffres lus : Rylski et Spigelman 1982 (nuit 24 → 15 °C : chute 88 → 70 %, fruits sans graines 34 → 1 %), Bakker 1989 (16 → 24 °C : 59 → 83 %), Erickson et Markhart 2002 (6 h à 33 °C : sans effet net ; plus de 48 h : 61-92 %), Marcelis 2004 (4 jours à 33 °C : 100 %), Aloni 2001 (9 contre 6 %), Mercado 1997, Pressman 1998, Polowick et Sawhney 1985. Ces études sont rapportées par la thèse et non relues une à une.
+- [Gyalai et al., Planta 2026](https://link.springer.com/article/10.1007/s00425-026-05012-z) — Niveau A (revue, CC BY 4.0) · Lecture : PDF local (`tmp/debutants/planta-2026.txt`) : pollen maillon sensible, au-dessus de 32 °C continu, auxine et éthylène.
+- [Aloni et al. 2001, Physiologia Plantarum 112](https://pubmed.ncbi.nlm.nih.gov/11473710/) — Niveau A · Lecture : résumé complet via Europe PMC (déjà noté plus haut) ; non retiré (Crossref, 2026-12-08).
+
+### Tentés sans succès
+- Fiche visuelle « Trop chaud pour les fleurs de piment » : chiffres non vérifiés, non reprise.

@@ -1,0 +1,158 @@
+{
+  "id": "temperature-et-pollen",
+  "domain": "18-fleurs-et-pollinisation",
+  "title": { "fr": "Température et pollen" },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras ce que chaleur et froid font au pollen, et pourquoi une nuit fraîche a deux effets." },
+  "brief": { "fr": "Page du chapitre fleurs, qui ajoute ce que « Nouaison », « Des fleurs mais pas de fruits », « Température idéale du piment » et « Autopollinisation » ne disent pas : le pollen lui-même, et l'effet contraire des nuits chaudes (plus de chutes) et des nuits fraîches (moins de chutes, mais pollen abîmé et fruits sans graines). Repère de chaleur : autour de 30 °C le jour, comme « Température idéale du piment ». Source principale : thèse de Wageningen de Wubs (2010), grade A, texte intégral relu le 2026-12-10 (tmp/temp2-wubs.txt), qui rapporte des essais cités (Rylski et Spigelman 1982, Bakker 1989, Aloni 2001, Erickson et Markhart 2002, Marcelis 2004, Mercado 1997, Pressman 1998, Polowick et Sawhney 1985) : ces études sont citées par la thèse, non relues une à une, et portent sur des poivrons doux en serre ou en conditions contrôlées. Gyalai 2026 (Planta, revue, grade A, CC BY) : pollen maillon sensible, auxine et éthylène. Aucun essai lu ne porte sur un piment fort en pot. Ne contredit pas « Réussir le piment en climat frais » : au moins 10 °C la nuit pour sortir, 12 °C pour être tranquille. Pas d'image : picto." },
+  "body": [],
+  "related": [
+    "nouaison",
+    "des-fleurs-mais-pas-de-fruits",
+    "fleurs-qui-tombent",
+    "fleur-fecondee-ou-fleur-perdue",
+    "autopollinisation",
+    "temperature-ideale-du-piment",
+    "stress-du-a-la-chaleur",
+    "stress-du-au-froid",
+    "reussir-le-piment-en-climat-frais-les-regles-d-or",
+    "polliniser-a-la-main",
+    "humidite-et-floraison",
+    "proteger-de-la-chaleur"
+  ],
+  "tags": ["pollen", "temperature", "chaleur", "froid", "floraison", "nouaison"],
+  "screens": [
+    {
+      "id": "le-maillon-fragile",
+      "icon": "flower",
+      "title": { "fr": "Le pollen craint les extrêmes" },
+      "text": { "fr": "Le pollen est la poudre jaune de la fleur. C'est la partie la plus sensible à un temps trop chaud ou trop frais." },
+      "details": {
+        "text": { "fr": "Gyalai et collègues (Planta 2026, revue) : le pollen est le maillon le plus sensible au stress, et des températures élevées de façon continue, au-dessus de 32 °C, abîment sa formation, sa viabilité et la croissance du tube pollinique. Wubs (thèse de Wageningen, 2010, poivron doux) : quand des fleurs poussées au chaud ou au froid ont reçu du pollen venu de fleurs à température moyenne, les fruits ressemblaient à ceux d'une culture à température moyenne, donc les organes mâles sont plus touchés que les organes femelles. Ce sont des essais sur poivron doux, pas sur un piment en pot." },
+        "sources": [
+          { "label": "Gyalai et al., Challenges and solutions in hand pollination for hybrid pepper seed production, Planta 2026", "url": "https://link.springer.com/article/10.1007/s00425-026-05012-z", "grade": "A" },
+          { "label": "Wubs 2010, Towards stochastic simulation of crop yield: a case study of fruit set in sweet pepper, thèse Wageningen", "url": "https://edepot.wur.nl/150654", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "chaleur-qui-dure",
+      "icon": "heat",
+      "title": { "fr": "La chaleur qui dure" },
+      "text": { "fr": "Quelques heures de chaleur gênent peu. Plusieurs jours de forte chaleur abîment le pollen et font tomber les fleurs." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Repère du guide : environ 30 °C le jour, voir « Température idéale du piment »." },
+          { "fr": "Dans un essai, 6 heures à 33 °C n'ont pas changé nettement les chutes." },
+          { "fr": "Plus de 48 heures à 33 °C les ont fait monter à 61 à 92 %." },
+          { "fr": "Après 8 jours à 32 °C le jour, le pollen germait très mal." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Wubs 2010 (thèse, qui résume des essais sur poivron doux, sans les refaire) : une exposition courte, 6 h à 33 °C, n'a pas changé nettement la chute chez deux variétés, entre 30 et 55 % ; plus de 48 h à 33 °C l'a fait monter à 61 à 92 % (Erickson et Markhart 2002). Dans un autre essai cité (Marcelis et collègues 2004), 4 jours à 33 °C constants ont fait tomber tous les boutons et fleurs d'une variété, la même où 8 jours à 32/26 °C jour/nuit ont donné une chute faible, 9 % contre 6 % (Aloni 2001). Le même essai d'Aloni montre que le nombre de grains de pollen change peu mais que leur germination s'effondre, et que le nombre de graines baisse. Ces essais sont en conditions contrôlées, sur poivron doux : pas de seuil mesuré pour un piment fort en pot. « Nouaison » donne les seuils de jour entre 29 et 35 °C selon les avis. Gyalai (2026) : la chaleur continue au-dessus de 32 °C abîme le pollen ; la chute vient aussi d'un déséquilibre entre deux hormones, l'auxine et l'éthylène." },
+        "sources": [
+          { "label": "Wubs 2010, thèse Wageningen (chapitre 2, revue des essais)", "url": "https://edepot.wur.nl/150654", "grade": "A" },
+          { "label": "Aloni et al. 2001, Physiologia Plantarum 112, résumé", "url": "https://pubmed.ncbi.nlm.nih.gov/11473710/", "grade": "A" },
+          { "label": "Gyalai et al., Planta 2026", "url": "https://link.springer.com/article/10.1007/s00425-026-05012-z", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "nuits-chaudes",
+      "icon": "thermometer",
+      "title": { "fr": "Les nuits chaudes comptent plus" },
+      "text": { "fr": "Chez un poivron doux, des nuits plus chaudes ont fait tomber plus de fleurs. Le jour, de 22 à 28 °C, la chute n'a pas changé." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Nuit à 24 °C : 88 % des fleurs tombées." },
+          { "fr": "Nuit à 15 °C : 70 % des fleurs tombées." },
+          { "fr": "Jour entre 22 et 28 °C, nuit à 18 °C : chute inchangée." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Wubs 2010, qui rapporte Rylski et Spigelman 1982 sur le poivron doux Ma'or : jour à 26 °C, la chute passait de 88 % avec une nuit à 24 °C à 70 % avec une nuit à 15 °C ; jours à 22, 25 ou 28 °C avec une nuit à 18 °C : 61 %, sans effet. Bakker 1989, poivron doux Delphin, 19 semaines : la chute passait de 59 à 83 % quand la température moyenne sur 24 h montait de 16 à 24 °C, l'effet de la nuit étant plus net que celui du jour. Ces chiffres montrent le sens de l'effet, pas un seuil pour ton plant : ils viennent de serres, sur du poivron doux, et la part des fleurs qui tombent est en général élevée même sans stress (20 à 30 % seulement donnent un fruit chez le poivron doux, d'après la thèse)." },
+        "sources": [
+          { "label": "Wubs 2010, thèse Wageningen (chapitre 2, revue des essais)", "url": "https://edepot.wur.nl/150654", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "nuits-fraiches",
+      "icon": "thermometer",
+      "title": { "fr": "Nuit fraîche : moins de graines" },
+      "text": { "fr": "Une nuit fraîche fait moins tomber de fleurs, mais abîme le pollen. Les fruits ont alors peu de graines, ou aucune." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Nuit à 15 °C : 34 % des fruits sans graines." },
+          { "fr": "Nuit à 24 °C : 1 % des fruits sans graines." },
+          { "fr": "Pour sortir un plant : au moins 10 °C la nuit, 12 °C pour être tranquille." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Wubs 2010, d'après Rylski et Spigelman 1982 (poivron doux, jour à 26 °C) : la part de fruits sans graines passait de 34 % à 1 % et le nombre de graines de 52 à 106 quand la nuit passait de 15 à 24 °C. Nuits à 10 °C au lieu de 21 °C : pollen moins vivant et mal formé, mais seulement si les boutons avaient moins de 5 mm au moment du froid (Mercado et collègues 1997) ; nuits à 10 contre 20 °C : moins de grains, germination plus faible, stigmate moins réceptif (Pressman et collègues 1998). Il n'y a pas de contradiction avec « Réussir le piment en climat frais » : ne sors le plant qu'avec au moins 10 °C la nuit, 12 °C pour être tranquille, car le froid abîme aussi la plante et les fruits. Ces essais portent sur du poivron doux, en conditions contrôlées ou en serre." },
+        "sources": [
+          { "label": "Wubs 2010, thèse Wageningen (chapitre 2, revue des essais)", "url": "https://edepot.wur.nl/150654", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "des-jours-avant",
+      "icon": "calendar",
+      "title": { "fr": "Ça se joue avant l'ouverture" },
+      "text": { "fr": "Le pollen se fabrique dans le petit bouton, bien avant que la fleur s'ouvre. Une mauvaise nuit compte donc des jours avant elle." },
+      "details": {
+        "text": { "fr": "Wubs 2010 : les effets du chaud et du froid sur le pollen ont été vus sur des boutons très petits, moins de 2,5 mm pour la chaleur à 33 °C (Erickson et Markhart 2002) et moins de 5 mm pour le froid à 10 °C (Mercado 1997), aux stades de formation des cellules du pollen. La thèse place aussi une période de fragilité de la fleur, de quelques jours avant l'ouverture à environ deux semaines après, et dit que, sur poivron doux, seulement 20 à 30 % des fleurs donnent un fruit. La thèse donne environ dix jours pour des piments forts, contre deux semaines pour des poivrons doux : un ordre de grandeur, pas un délai pour ton plant. Voir « Fleur fécondée ou fleur perdue ? »." },
+        "sources": [
+          { "label": "Wubs 2010, thèse Wageningen", "url": "https://edepot.wur.nl/150654", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "pollen-sain",
+      "icon": "pepper",
+      "title": { "fr": "Un pollen sain peut sauver" },
+      "text": { "fr": "Une fleur abîmée par le chaud ou le froid a donné un fruit normal avec du pollen sain. Aider la fleur à la main n'est pas prouvé sur ton plant." },
+      "details": {
+        "text": { "fr": "Wubs 2010 : pollinisées avec du pollen de fleurs à température moyenne, des fleurs poussées au chaud ou au froid ont donné des fruits de forme et de nombre de graines proches de ceux d'une culture à température moyenne (essais de Polowick et Sawhney 1985, Pressman 1998, Erickson et Markhart 2002, sur poivron). Ce sont des essais de laboratoire. Pour le geste, ses limites et ses essais, voir « Polliniser à la main » : les essais lus ne trouvent pas toujours un gain." },
+        "sources": [
+          { "label": "Wubs 2010, thèse Wageningen (chapitre 2, revue des essais)", "url": "https://edepot.wur.nl/150654", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "que-faire",
+      "icon": "leaf",
+      "title": { "fr": "Que faire de tout ça ?" },
+      "text": { "fr": "Note la température de jour et de nuit près du plant pendant la floraison. Les gestes sont dans les pages liées." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Chaleur qui dure : voir « Stress dû à la chaleur » et « Protéger de la chaleur »." },
+          { "fr": "Fleurs sans fruits : voir « Des fleurs mais pas de fruits »." },
+          { "fr": "Été frais : voir « Réussir le piment en climat frais »." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "La température n'est qu'une cause parmi d'autres de fleurs sans fruits : « Des fleurs mais pas de fruits » les donne dans l'ordre à vérifier, sans classement de fréquence. Noter les températures est le geste de ces pages. Aucun geste de cette page n'est tiré d'un essai sur piment en pot." },
+        "sources": []
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "search",
+      "title": { "fr": "Ce qu'on ne sait pas" },
+      "text": { "fr": "Presque tout vient du poivron doux, en serre ou en conditions contrôlées. Personne n'a mesuré un seuil pour un piment fort en pot." },
+      "details": {
+        "text": { "fr": "Les chiffres de cette page viennent d'une thèse sur le poivron doux et d'essais qu'elle rapporte, en serre ou en conditions contrôlées, et non relus un à un. Les variétés diffèrent aussi : la thèse note que la sensibilité à la chaleur et au froid varie d'une variété à l'autre. La fiche visuelle du dossier de la page, « Trop chaud pour les fleurs de piment », n'a pas été reprise : ses chiffres ne sont pas vérifiés." },
+        "sources": [
+          { "label": "Wubs 2010, thèse Wageningen", "url": "https://edepot.wur.nl/150654", "grade": "A" }
+        ]
+      }
+    }
+  ]
+}

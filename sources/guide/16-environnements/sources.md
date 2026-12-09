@@ -309,3 +309,11 @@ Copies de lecture dans tmp/materiel2/ (curl, balises retirées).
 - Relue : Electrical Safety First (garden safety), entrée déjà décrite dans les sections précédentes.
 
 Tentés sans succès : GroWell, « Producing awesome chillies with an AutoPot system » (403 en curl, page vide en Chrome piloté, non citée) ; RHS « greenhouse heating » (404) ; Energy.gov, estimation de la consommation d'un appareil (404). Aucune source lue ne chiffre le chauffage d'une serre de jardin pour piment, son coût ni la puissance à prévoir : la page le dit.
+
+## Page « Consommation électrique d'une culture » (lot part3, 2026-12-10)
+
+- [Virginia Tech Extension, publication 2901-9014 (consommation d'un appareil)](http://pubs.ext.vt.edu/2901/2901-9014/2901-9014.html) — Niveau B · Lecture : WebFetch. Formule (watts × heures par jour ÷ 1000), ampères × tension si les watts manquent, réfrigérateur (temps branché ÷ 3). Ne parle pas des chauffages à thermostat. Le titre exact de la fiche n'a pas été lu (libellé du guide).
+
+### Tentés sans succès
+- energy.gov, « Estimating Appliance and Home Electronic Energy Use » (trois URL) : 404 ; non cité.
+- Aucune source lue ne chiffre le temps de marche d'un chauffage de serre ou de tapis : la page compte le pire cas, par prudence.

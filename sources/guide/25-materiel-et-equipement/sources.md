@@ -169,3 +169,13 @@ Copies de lecture dans tmp/materiel2/ et tmp/materiel/. « Choisir une tente » 
 - [Analytical balance](https://en.wikipedia.org/wiki/Analytical_balance) (ancien titre « Laboratory balance ») — Wikipédia (en) · Niveau C · Lecture : texte entier (tmp/materiel/wiki-balance.txt). Résolution de 0,1 mg ou mieux, enceinte contre poussière et courants d'air, réglage après un changement de lieu ou d'altitude ; plusieurs passages portent « citation needed ». Ne décrit pas la tare d'un récipient (seulement le zéro d'une balance à fléaux).
 
 Non lues, donc non citées : SOP de balance analytique de Missouri State University, manuel de Johns Hopkins, SOP de NIH Frederick (réglage après déplacement) ; Cerritos College (PDF illisible).
+
+## Page « Ventilateur oscillant » (lot part3, 2026-12-10)
+
+- [Electrical Safety First, Electric fans](https://electricalsafetyfirst.org.uk/guidance/product-safety/electric-fans) — association britannique de sécurité électrique, anglais · Niveau C · Lecture : WebFetch, texte lu en entier. Acheter neuf chez un détaillant connu, éviter l'occasion, inscrire l'appareil pour les rappels, ne pas laisser tourner la nuit ni maison vide, débrancher, nettoyer les pales, odeur de brûlé ou bruit : débrancher. Ne parle ni de grille ni de vitesses. Conseils de ventilateurs de maison, non de culture.
+- [UMass Extension, Horizontal air flow is best for greenhouse air circulation](https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/horizontal-air-flow-is-best-for-greenhouse-air-circulation) — Niveau B · Lecture : copie locale `tmp/espaces/umass-haf.txt` (la page renvoie 403 au WebFetch du 2026-12-10).
+
+### Tentés sans succès
+- Page de sécurité des ventilateurs du gouvernement de Hong Kong (eld.emsd.gov.hk) : connexion refusée ; non citée (le résultat de recherche mentionnait la garde et les doigts).
+- Archive CPSC « Portable Fans » (webarchive.library.unt.edu) : page vide ; non citée.
+- Aucune source lue ne compare des ventilateurs pour un piment en pot ou une tente.
