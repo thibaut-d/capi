@@ -207,7 +207,7 @@ Pages : « Cultiver avec un enfant » (`cultiver-avec-un-enfant`), « Planifier 
   · Ce qu'on y prend : surveillance suffisante en permanence ; apprendre le maniement des outils ; ranger outils, engrais et produits hors de portée ; lavage des mains avant et après ; pas de plaies ouvertes ; ne pas manger de produits non lavés.
 - [Garden by Age](https://kidsgardening.org/garden-activities-garden-age/) — KidsGardening · Niveau C
   · Ce qu'on y prend : repères par âge (3-4 ans jamais sans surveillance, 5 ans à portée de vue, 6-7 étiquettes et sachets, 8-9 plan, 10-11 semis) ; laisser choisir.
-- [Inspiring children in the garden](https://pueblo.extension.colostate.edu/?p=3676) — Colorado State University Extension, Pueblo · Niveau B
+- [Inspiring children in the garden](https://pueblo.extension.colostate.edu/?p=3676) — Colorado State University Extension, Pueblo · Niveau C
   · Ce qu'on y prend : jeunes enfants toujours surveillés dehors ; lavage des mains ; tâches simples confiées peu à peu.
 - [Capsaicin: when the chili is too hot](https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot) — Poison Control · Niveau B · lu pour le lot précédent (`manipuler-un-piment-tres-fort`) et relu : gants, fenêtres, pas de contact avec le visage ni les yeux. Aucun enfant n'y est traité.
 
