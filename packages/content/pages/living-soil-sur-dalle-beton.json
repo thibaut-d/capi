@@ -11,7 +11,7 @@
     "fr": "Tu sauras quoi vérifier avant de poser un bac de sol vivant sur du béton : poids, eau, chaleur."
   },
   "brief": {
-    "fr": "Page du chapitre Sol vivant et pleine terre, niveau 2, universelle. Poids du bac plein (calcul de la page, aucune source de chiffre : Arkansas en 403, résultats de recherche non autoritatifs non repris), avis d’un professionnel pour un balcon ou un toit (renvoi vers Cultiver sur un toit et Cultiver en bac potager), eau qui s’écoule (Purdue, B), chaleur d’un contenant sombre (Witcher 2020, A, arbuste). Aucune mesure sur un sol vivant ni sur du béton. Aucune marque, aucune dose."
+    "fr": "Page du chapitre Sol vivant et pleine terre, niveau 2, universelle. Poids du bac plein (calcul de la page, aucune source de chiffre : Arkansas en 403, résultats de recherche non autoritatifs non repris), avis d’un professionnel pour un balcon ou un toit (renvoi vers Cultiver sur un toit et Cultiver en bac potager), eau qui s’écoule (Purdue, B), chaleur renvoyée à Sol vivant en bac extérieur. Aucune mesure sur un sol vivant ni sur du béton. Aucune marque, aucune dose."
   },
   "body": [],
   "related": [
@@ -44,7 +44,7 @@
         "fr": "Le poids passe en premier"
       },
       "text": {
-        "fr": "Un litre d’eau pèse un kilo, et la terre en garde beaucoup. Un bac plein de sol vivant mouillé est donc très lourd."
+        "fr": "Un litre d’eau pèse un kilo. Un bac de terre mouillée est très lourd."
       },
       "block": {
         "kind": "doDont",
@@ -105,11 +105,11 @@
         "fr": "Où va l’eau qui sort ?"
       },
       "text": {
-        "fr": "Sur du béton, l’eau d’un bac plein coule sur la dalle, parfois chez le voisin du dessous. Prévois où elle ira avant de poser le bac."
+        "fr": "Sur du béton, l’eau d’un bac plein coule sur la dalle. À l’étage, elle peut gêner le voisin du dessous."
       },
       "details": {
         "text": {
-          "fr": "Voir « Cultiver en bac potager » (sur une dalle, l’eau doit trouver une sortie par des trous percés par un adulte, et ne pas couler chez le voisin du dessous) et « Cultiver en pot à l’extérieur » (soucoupe vidée après quelques heures). Purdue (B) : même troué, un contenant garde un fond mouillé qui ne se vide pas : un bac sans sortie pour l’eau reste donc plus mouillé encore. Voir « Drainage et eau stagnante »."
+          "fr": "Voir « Cultiver en bac potager » (sur une dalle, l’eau doit trouver une sortie par des trous percés par un adulte, et ne pas couler chez le voisin du dessous) et « Cultiver en pot à l’extérieur » (soucoupe vidée après quelques heures). Purdue (B, substrats sans terre) : même troué, un contenant garde un fond mouillé qui ne se vide pas : un bac sans sortie pour l’eau reste donc plus mouillé encore. Voir « Drainage et eau stagnante » et « Arroser un living soil »."
         },
         "sources": [
           {
@@ -127,11 +127,11 @@
         "fr": "Des cales sous le bac"
       },
       "text": {
-        "fr": "Par prudence, pose le bac sur des cales basses et larges. L’eau peut sortir par-dessous et l’air passe sous le fond."
+        "fr": "Par prudence, pose le bac sur des cales basses et larges. L’air passe sous le fond."
       },
       "details": {
         "text": {
-          "fr": "Prudence de la page, reprise de « Cultiver en pot à l’extérieur » (cales basses et larges pour que l’air passe dessous). Aucune étude lue ne compare un bac sur cales et un bac posé à plat sur du béton, ni pour l’eau ni pour la vie du sol. Un bac sur cales plus haut offre plus de prise au vent : voir « Protéger du vent »."
+          "fr": "Prudence de la page, reprise de « Cultiver en pot à l’extérieur » (cales basses et larges pour que l’air passe dessous). Que l’eau puisse aussi sortir par-dessous n’est pas sourcé : sur une dalle, « Cultiver en bac potager » demande des trous au bas des côtés. Aucune étude lue ne compare un bac sur cales et un bac posé à plat sur du béton, ni pour l’eau ni pour la vie du sol. Un bac sur cales offre plus de prise au vent : voir « Protéger du vent »."
         },
         "sources": []
       }
@@ -143,29 +143,23 @@
         "fr": "Le soleil chauffe le bac"
       },
       "text": {
-        "fr": "Un sol dur renvoie la lumière et peut surchauffer un pot. Dans un essai sur des arbustes, les pots noirs sont restés plus longtemps très chauds que les blancs."
+        "fr": "Un sol dur renvoie la lumière et peut surchauffer un pot. Voir « Le pot qui chauffe au soleil » et « Sol vivant en bac extérieur »."
       },
       "details": {
         "text": {
-          "fr": "Witcher et coll. 2020 (A, résumé lu) : zone des racines la plus chaude dans les pots noirs, au-dessus de 38 °C et de 46 °C plus longtemps (15 % et 17 % de plus que les pots blancs et perforants), chez des thuyas en pépinière. Le renvoi de la lumière par un sol dur vient de « Cultiver en pot à l’extérieur » : cette page n’a pas lu de mesure sur du béton. On ne sait pas si cette chaleur gêne la vie d’un sol vivant. Voir « Le pot qui chauffe au soleil »."
+          "fr": "Le renvoi de la lumière par un sol dur vient de « Cultiver en pot à l’extérieur » : cette page n’a pas lu de mesure sur du béton. Les mesures de chaleur d’un pot noir au soleil (thuyas en pépinière, Witcher et coll. 2020) sont données dans « Sol vivant en bac extérieur ». On ne sait pas si cette chaleur gêne la vie d’un sol vivant."
         },
-        "sources": [
-          {
-            "label": "Witcher, Pickens et Blythe 2020, Container type, substrate and root zone temperature, Horticulturae (résumé)",
-            "url": "https://doi.org/10.3390/horticulturae6020022",
-            "grade": "A"
-          }
-        ]
+        "sources": []
       }
     },
     {
       "id": "s-securite",
       "icon": "shield",
       "title": {
-        "fr": "Gants et mains propres"
+        "fr": "Gants, barrière et mains propres"
       },
       "text": {
-        "fr": "Un adulte met des gants pour toucher compost et poudres, et se lave les mains après. Il perce et porte tout ce qui est lourd."
+        "fr": "Un adulte met des gants pour toucher compost et poudres, et se lave les mains après. Pas de bac près de la barrière du balcon."
       },
       "block": {
         "kind": "callout",
@@ -175,7 +169,7 @@
       },
       "details": {
         "text": {
-          "fr": "University of Maryland Extension, FS-1077 (B) : gants pour le compost, mains lavées après. Percer un bac, soulever un bac plein : toujours un adulte. Un bac de terre sur un balcon près d’une barrière peut tomber : voir « Cultiver en pot à l’extérieur ». Aucun produit n’est destiné à l’enfant."
+          "fr": "University of Maryland Extension, FS-1077 (B), fiche sur les jardins d’école : gants pour le compost, mains lavées après. Percer un bac, soulever un bac plein : toujours un adulte. Un pot près d’une barrière peut tomber et blesser : voir « Cultiver en pot à l’extérieur » (pas de pot sur la barrière du balcon, abri avant une tempête). Aucun produit n’est destiné à l’enfant."
         },
         "sources": [
           {
