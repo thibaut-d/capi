@@ -11,7 +11,7 @@
     "fr": "Tu sauras ce que gagne une serre chauffée, ce qu'elle consomme, et la sécurité que le chauffage demande."
   },
   "brief": {
-    "fr": "Serre chauffée : garder la nuit au-dessus d'un minimum pour commencer plus tôt ou finir plus tard. RHS (B) : piment, nuit minimale de 12 °C, mieux au-dessus de 15 °C, plus de 30 °C réduit les fruits, mise en place plus tôt en serre chauffée qu'en serre non chauffée ; aucun chiffre de chauffage ni de coût. Coût : formule watts × heures ÷ 1 000 de « Combien ça coûte de cultiver un piment » (Wikipédia, kilowattheure, C) ; aucune source lue ne chiffre le chauffage d'une serre ; aucun prix. Sécurité : Illinois State Fire Marshal (B : près d'un mètre de tout ce qui brûle, prise murale directe, arrêt si bascule, jamais sans surveillance, combustible du fabricant) ; CDC (B : monoxyde de carbone, gaz sans odeur ni couleur, détecteur) ; Electrical Safety First (C : électricité et eau) ; règle de « Sécurité électrique et eau » ; CO₂ : voir « CO₂ utile ou pas ». GroWell (retour d'expérience) : 403, non citée. Sources : sources/guide/16-environnements/sources.md, section Pages du lot materiel2 (2026-12-09). Pas d'image : picto."
+    "fr": "Serre chauffée : limiter le froid de la nuit pour mettre les plants en place plus tôt. RHS (B, poivrons doux, Royaume-Uni) : nuit minimale de 12 °C, mieux au-dessus de 15 °C, plus de 30 °C réduit les fruits, mise en place environ trois semaines plus tôt en serre chauffée ; aucun chiffre de chauffage ni de coût. Le guide garde pour le piment 10 °C minimum et 12 °C pour être tranquille (« Température minimale »). Coût : watts × heures ÷ 1 000 (Wikipédia kilowattheure, C), renvoi à « Combien ça coûte de cultiver un piment » ; aucun prix. Sécurité : Illinois State Fire Marshal (B, chauffages d'appoint de maison : près d'un mètre libre, prise murale directe, arrêt si bascule, éteint pour dormir ou sortir) ; chauffage de nuit : un électricien ; CDC (B : monoxyde de carbone, un dormeur n'a pas de symptôme) ; le guide ne conseille pas de flamme dans une serre fermée ; Electrical Safety First (C) ; règle de « Sécurité électrique et eau » ; « Stress dû au froid » ; « CO₂ utile ou pas ». Sources : sources/guide/16-environnements/sources.md, section Pages du lot materiel2 (2026-12-09). Pas d'image : picto."
   },
   "body": [],
   "related": [
@@ -24,7 +24,9 @@
     "securite-electrique-et-eau",
     "co2-utile-ou-pas",
     "thermo-hygrometre",
-    "hiverner-un-piment"
+    "hiverner-un-piment",
+    "preparer-l-hivernage",
+    "stress-du-au-froid"
   ],
   "tags": [
     "serre",
@@ -41,11 +43,11 @@
         "fr": "À quoi sert le chauffage ?"
       },
       "text": {
-        "fr": "Une serre chauffée garde la nuit au-dessus d'une température choisie. Tu peux ainsi commencer plus tôt, ou finir plus tard."
+        "fr": "Une serre chauffée limite le froid de la nuit. Tu peux ainsi mettre tes plants en place plus tôt qu'en serre non chauffée."
       },
       "details": {
         "text": {
-          "fr": "RHS (B) : on met les piments en place plus tôt dans une serre chauffée que dans une serre non chauffée, environ trois semaines plus tôt que dans une serre non chauffée (écart tiré des deux dates du guide, la page ne reprend pas les dates), et plus tard encore dehors. La serre non chauffée est dans « Serre non chauffée ». Aucune source lue ne mesure le gain en semaines pour un piment en pot."
+          "fr": "RHS (B, poivrons doux, guide britannique) : mise en pot définitive à la fin d'un mois de printemps en serre chauffée, environ trois semaines plus tard en serre non chauffée (écart tiré des deux dates du guide, que la page ne reprend pas), plus tard encore dehors. Aucune source lue ne dit combien de semaines on gagne pour un piment en pot, ni qu'on peut finir plus tard. La serre non chauffée est dans « Serre non chauffée »."
         },
         "sources": [
           {
@@ -63,18 +65,18 @@
         "fr": "Quel minimum viser ?"
       },
       "text": {
-        "fr": "Un piment supporte une nuit à 12 °C, et pousse mieux au-dessus de 15 °C. Rester juste au-dessus de zéro ne suffit pas."
+        "fr": "Vise 12 °C la nuit, le seuil du guide pour être tranquille. Un poivron pousse mieux au-dessus de 15 °C."
       },
       "figure": {
         "value": "12",
         "unit": "°C",
         "label": {
-          "fr": "nuit la plus fraîche supportée, selon un guide de jardinage"
+          "fr": "la nuit, pour être tranquille"
         }
       },
       "details": {
         "text": {
-          "fr": "RHS (B) : un poivron supporte une nuit à 12 °C minimum et pousse mieux s'il reste au-dessus de 15 °C, et plus de 30 °C peut réduire les fruits. Le texte du plan parlait d'un minimum hors gel de 5 à 10 °C : c'est un repère pour garder une plante qui dort, pas pour une plante qui pousse. Voir « Température minimale », « Température idéale du piment » et « Hiverner un piment »."
+          "fr": "RHS (B) parle de poivrons doux, pas de piments forts : le chiffre vient d'une espèce voisine. Il dit qu'un poivron supporte une nuit minimale de 12 °C, pousse mieux au-dessus de 15 °C, et qu'au-dessus de 30 °C les fruits peuvent diminuer. Le guide garde pour le piment 10 °C comme minimum et 12 °C pour être tranquille (« Température minimale ») : le 12 °C de la RHS est cohérent avec le second. « Rester juste au-dessus de zéro ne suffit pas » vient de cette page : sous 12 °C le plant ralentit. Voir aussi « Température idéale du piment » et « Hiverner un piment »."
         },
         "sources": [
           {
@@ -86,35 +88,19 @@
       }
     },
     {
-      "id": "la-chaleur-s-en-va",
-      "icon": "snowflake",
-      "title": {
-        "fr": "La chaleur repart la nuit"
-      },
-      "text": {
-        "fr": "Une serre garde mal la chaleur la nuit. Plus il fait froid dehors, plus le chauffage doit tourner longtemps pour garder la serre chaude."
-      },
-      "details": {
-        "text": {
-          "fr": "Raisonnement de la page, appuyé sur « Serre non chauffée » : un tunnel en plastique retombe à la température de dehors par nuit claire et froide. Aucune source lue ne chiffre la quantité de chaleur nécessaire ni le coût de chauffage d'une serre de jardin pour piment : la page n'en donne aucun."
-        },
-        "sources": []
-      }
-    },
-    {
       "id": "consommation",
       "icon": "timer",
       "title": {
         "fr": "Ce que ça consomme"
       },
       "text": {
-        "fr": "Lis la puissance du chauffage en watts sur son étiquette. Multiplie par les heures où il tourne, puis divise par 1000 : tu obtiens des kWh."
+        "fr": "Une serre garde mal la chaleur la nuit, donc un chauffage consomme vite. Watts de l'étiquette, fois heures de marche, divisé par 1000 : tu obtiens des kWh."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Les watts (W) sont écrits sur l'étiquette de l'appareil"
+            "fr": "Les watts sont écrits sur l'étiquette de l'appareil"
           },
           {
             "fr": "Les heures de chauffe changent avec la saison : il tourne surtout la nuit froide"
@@ -129,7 +115,7 @@
       },
       "details": {
         "text": {
-          "fr": "Wikipédia (kilowatt-hour, grade C) : un kilowattheure est un kilowatt tenu pendant une heure, l'unité de facturation de l'électricité aux particuliers. Le calcul (watts fois heures, divisé par 1000) est de l'arithmétique, déjà dans « Combien ça coûte de cultiver un piment ». Aucun exemple chiffré ici : le nombre d'heures de chauffe dépend du climat et de la nuit, et aucune source lue ne le donne. Un chauffage est en général bien plus puissant qu'une lampe : la page ne chiffre pas la différence, lis ton étiquette."
+          "fr": "Raisonnement de la page, appuyé sur « Serre non chauffée » : un tunnel en plastique retombe à la température de dehors par nuit claire et froide. Aucune source lue ne chiffre la chaleur nécessaire ni le coût de chauffage d'une serre de jardin pour piment. Wikipédia (kilowatt-hour, grade C) : un kilowattheure est un kilowatt tenu pendant une heure, une unité courante de facturation de l'électricité. Le calcul est de l'arithmétique, déjà dans « Combien ça coûte de cultiver un piment ». Aucun exemple chiffré ici : le nombre d'heures dépend du climat et de la nuit."
         },
         "sources": [
           {
@@ -156,24 +142,24 @@
             "fr": "Un adulte branche le chauffage directement sur une prise protégée par un différentiel."
           },
           {
-            "fr": "Garde près d'un mètre libre autour du chauffage : rien qui brûle, pas de sac ni de tissu."
+            "fr": "Garde près d'un mètre libre autour du chauffage : rien qui brûle, ni enfant ni animal."
           },
           {
-            "fr": "Choisis un appareil qui s'arrête de lui-même s'il bascule."
+            "fr": "Un adulte choisit un appareil qui s'arrête tout seul s'il bascule."
           }
         ],
         "dont": [
           {
-            "fr": "Pas de rallonge ni de multiprise, ni d'eau ou de flaque près de lui."
+            "fr": "Pas de rallonge, de multiprise ni d'eau près de lui. Jamais allumé quand tu sors ou quand tu dors."
           },
           {
-            "fr": "Ne le laisse pas allumé sans que personne ne passe le voir."
+            "fr": "Pour chauffer la nuit, demande à un électricien ce qui convient à une serre."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Illinois State Fire Marshal (B) : placer un chauffage à au moins trois pieds (environ un mètre) de tout ce qui peut brûler ; ne jamais le laisser sans surveillance ; le brancher directement sur une prise, sans rallonge ni parasurtenseur ; acheter un appareil avec arrêt automatique en cas de basculement et testé par un laboratoire indépendant. Ce texte ne parle pas de l'eau ni des serres : l'eau et le courant suivent la règle de « Sécurité électrique et eau » (adulte, prise avec différentiel, « n'y touche plus et préviens un adulte »), et Electrical Safety First (C) rappelle que l'électricité et l'eau ne font pas bon ménage au jardin. Une serre est humide, avec arrosage et condensation : raison de plus pour un différentiel. « Pas de sac ni de tissu » est une prudence de la page."
+          "fr": "Illinois State Fire Marshal (B) : placer un chauffage d'appoint à au moins trois pieds (environ un mètre, arrondi par prudence) de tout ce qui peut brûler, avec une zone sans enfant ni animal ; ne jamais le laisser sans surveillance et l'éteindre pour dormir ou en quittant la maison ; le brancher directement sur une prise, sans rallonge ni parasurtenseur (pour un chauffage, le guide est plus strict que pour une lampe : prise murale seule) ; choisir un appareil à arrêt automatique en cas de basculement, testé par un laboratoire indépendant. La source ne parle que de chauffages d'appoint de maison, ni de l'eau ni des serres. Aucune source lue ne décrit un chauffage de serre qui peut tourner sans personne : la page ne dit pas qu'il en existe, et renvoie l'électricien. L'eau et le courant suivent « Sécurité électrique et eau » ; Electrical Safety First (C) rappelle que l'électricité et l'eau ne font pas bon ménage au jardin. Une serre est humide, avec arrosage et condensation : raison de plus pour un différentiel. « Rien qui brûle » inclut sacs et tissus, prudence de la page. Voir aussi « Stress dû au froid »."
         },
         "sources": [
           {
@@ -196,17 +182,17 @@
         "fr": "Chauffage qui brûle : monoxyde"
       },
       "text": {
-        "fr": "Un chauffage au gaz, au pétrole ou au bois fait du monoxyde de carbone, un gaz sans odeur ni couleur, dangereux pour les personnes. Seul un adulte s'en occupe, avec de l'air frais et un détecteur."
+        "fr": "Un chauffage au gaz, au pétrole ou au bois fait du monoxyde de carbone, un gaz sans odeur ni couleur qui tue sans prévenir. Ce guide ne conseille pas de flamme dans une serre fermée."
       },
       "block": {
         "kind": "callout",
         "text": {
-          "fr": "Un adulte installe, allume et surveille tout chauffage qui brûle. Maux de tête, vertiges ou nausées : sors à l'air frais et préviens tout de suite un adulte."
+          "fr": "Si un adulte en a déjà un : détecteur de monoxyde, appareil entretenu, air frais, et jamais allumé pendant le sommeil. Maux de tête ou vertiges : sors à l'air frais et préviens tout de suite un adulte."
         }
       },
       "details": {
         "text": {
-          "fr": "CDC (B) : le monoxyde de carbone est un gaz inodore et incolore qui peut provoquer des maladies soudaines et la mort ; il vient de tout combustible brûlé (gaz, pétrole, charbon, bois, moteurs, poêles, lanternes, barbecues) ; symptômes : maux de tête, vertiges, faiblesse, nausées, confusion ; il peut s'accumuler à l'intérieur ; installer des détecteurs de CO, faire entretenir les appareils à combustion, bien évacuer les gaz. Aucune source lue ne décrit un chauffage à combustion dans une serre de jardin : la page s'en tient à la règle d'un adulte, de la notice et de l'air frais. Illinois State Fire Marshal : n'utiliser que le combustible indiqué par le fabricant, vérifier détecteurs de fumée et de CO. Le CO₂ des brûleurs de serre de professionnels est dans « CO₂ utile ou pas » : même règle, seul un adulte s'en occupe."
+          "fr": "CDC (B) : le monoxyde de carbone est un gaz inodore et incolore qui tue sans prévenir ; il vient de tout combustible brûlé (moteurs, poêles, lanternes, barbecues, cheminées, cuisinières à gaz, chaudières) et peut s'accumuler à l'intérieur ; symptômes : maux de tête, vertiges, faiblesse, nausées, confusion ; une personne qui dort peut mourir avant tout symptôme ; détecteurs près des lieux de sommeil, appareils entretenus et bien évacués. Le guide ne conseille pas de chauffage à flamme dans une serre fermée, par prudence : aucune source lue ne le décrit (voir « Stress dû au froid » et « Cultiver sous serre »). Illinois State Fire Marshal (B) : combustible indiqué par le fabricant seulement, vérifier les détecteurs de fumée et de CO. Les brûleurs de serre de professionnels sont dans « CO₂ utile ou pas » : seul un adulte s'en occupe, ce qui ne veut pas dire que l'on peut en poser dans la serre de cette page."
         },
         "sources": [
           {
@@ -233,7 +219,7 @@
       },
       "details": {
         "text": {
-          "fr": "Raisonnement de la page, à partir des pages « Aérer une serre », « Humidité et maladies » et « Thermo-hygromètre » : aucune source lue ne mesure l'humidité d'une serre chauffée de jardin. Pour un chauffage qui brûle, l'air frais compte doublement (voir l'écran précédent)."
+          "fr": "Raisonnement de la page, à partir des pages « Aérer une serre », « Humidité et maladies » et « Thermo-hygromètre » : aucune source lue ne mesure l'humidité d'une serre chauffée de jardin. Pose le thermo-hygromètre loin du chauffage, sinon il lit trop chaud (voir « Thermo-hygromètre »)."
         },
         "sources": []
       }
@@ -251,7 +237,7 @@
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Nuit annoncée sous 10 °C : rentre le plant, voir « Température minimale »"
+            "fr": "Nuit annoncée sous 10 °C : rentre le plant, ou sous 12 °C pour être tranquille"
           },
           {
             "fr": "Serre sans chauffage : un voile aide plus que la serre seule, voir « Serre non chauffée »"
@@ -263,7 +249,7 @@
       },
       "details": {
         "text": {
-          "fr": "Les repères viennent des pages « Température minimale » et « Serre non chauffée ». La page ne dit pas qu'une serre chauffée est inutile : elle dit que, pour un plant ou deux, rentrer le pot coûte souvent moins. Aucune source lue ne compare ces coûts."
+          "fr": "Les repères viennent de « Température minimale », « Préparer l'hivernage » (même seuil) et « Serre non chauffée » (un voile, dans un essai, environ 5 °C de plus que dehors). La page ne dit pas qu'une serre chauffée est inutile : pour un plant ou deux, rentrer le pot coûte souvent moins. Aucune source lue ne compare ces coûts."
         },
         "sources": []
       }
@@ -279,7 +265,7 @@
       },
       "details": {
         "text": {
-          "fr": "Aucune source lue ne donne la puissance d'un chauffage pour une serre de jardin, ni son coût, ni les heures de chauffe d'un piment. Tentée sans succès : GroWell, « Producing awesome chillies with an AutoPot system » (403 en curl et en Chrome piloté), non citée. « Demande conseil » vise une jardinerie, et un électricien pour une prise ou un câble."
+          "fr": "Aucune source lue ne donne la puissance d'un chauffage pour une serre de jardin, son coût, ni les heures de chauffe d'un piment. « Demande conseil » vise une jardinerie, et un électricien pour une prise, un câble ou un chauffage de nuit."
         },
         "sources": []
       }

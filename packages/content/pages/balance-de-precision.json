@@ -8,10 +8,10 @@
   "scope": "universel",
   "status": "published",
   "summary": {
-    "fr": "Tu sauras à quoi sert une balance de précision, ce qu'un adulte regarde avant d'en choisir une."
+    "fr": "Tu sauras à quoi sert une balance de précision et ce qu'un adulte regarde avant d'en choisir une."
   },
   "brief": {
-    "fr": "Balance de précision pour un adulte qui pèse un engrais ou un produit en petite quantité. Seule source lue : Wikipédia (en), Analytical balance, grade C (balance analytique : résolution de 0,1 mg ou mieux, enceinte contre les courants d'air, échantillon à température de la pièce, réglage après un changement de lieu). Le reste (balance de cuisine au gramme, tare, plateau propre, gants) est du bon sens de la page, dit « par prudence » dans les détails. Aucune dose, aucun prix, aucune marque : la quantité vient de l'étiquette du produit, lue par l'adulte. Aucune source lue ne dit quelle lecture (0,1 g, 0,01 g) convient à un piment en pot. Sources : sources/guide/25-materiel-et-equipement/sources.md, section Pages du lot materiel2 (2026-12-09). Pas d'image : picto."
+    "fr": "Balance de précision pour un adulte qui pèse un engrais ou un produit en petite quantité. Sources lues : NIST GMP 10 (B : erreurs de pesée dues aux courants d'air, au manque d'équilibre thermique, à la balance et à la précision demandée), guide de balances de Northeastern University (B : pare-vent, tare, récipient propre et sec, nettoyer les déversements, EPI), guide de laboratoire de Middlebury College (B : équilibre à la température de la pièce, pare-vent fermé, tare, trace de doigt sur le plateau), Bethune-Cookman via LibreTexts (B : température ambiante, tare, jamais le produit directement sur le plateau), Wikipédia Analytical balance (C : définition, réglage après un changement de lieu). Toutes décrivent des balances de laboratoire : aucune source lue ne décrit une pesée d'engrais à la maison, ni la lecture qui convient à un piment, ni une balance de cuisine, ni la fréquence de réglage : dit. Aucune dose, aucun prix, aucune marque : la quantité vient de l'étiquette du produit, lue par l'adulte. Sources : sources/guide/25-materiel-et-equipement/sources.md, section Pages du lot materiel2 (2026-12-09). Pas d'image : picto."
   },
   "body": [],
   "related": [
@@ -48,51 +48,54 @@
             "fr": "Utile : un adulte qui pèse un engrais ou un additif en petite quantité"
           },
           {
-            "fr": "Peut attendre : un premier piment en pot, où l'étiquette du produit suffit souvent"
+            "fr": "Peut attendre : un premier piment en pot, où un adulte suit l'étiquette du produit"
           },
           {
-            "fr": "Le kit de départ : voir « Le kit de départ »"
+            "fr": "Voir « Le kit de départ » pour ce qui sert vraiment au début"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Le rôle de l'appareil vient du plan de la page : un instrument qui mesure de petites masses avec exactitude (Wikipédia, Analytical balance, grade C : une balance analytique mesure des masses jusqu'au sous-milligramme). « Peut attendre pour un premier piment » est un choix de la page, cohérent avec « Le kit de départ » : aucune source lue ne dit qu'un piment en pot exige une pesée précise."
+          "fr": "Wikipédia (Analytical balance, grade C) : une balance analytique est conçue pour mesurer de très petites masses, au sous-milligramme. NIST (GMP 10, B) décrit la pesée d'une masse comme une mesure dont les erreurs dépendent de l'environnement, de la balance et de la précision demandée. « Peut attendre pour un premier piment » est un choix de la page, cohérent avec « Le kit de départ » et « Combien ça coûte de cultiver un piment » : aucune source lue ne dit qu'un piment en pot exige une pesée précise. Toutes ces sources décrivent des laboratoires."
         },
         "sources": [
           {
             "label": "Wikipédia (en), Analytical balance",
             "url": "https://en.wikipedia.org/wiki/Analytical_balance",
             "grade": "C"
+          },
+          {
+            "label": "NIST, GMP 10, Understanding factors affecting weighing operations (2019)",
+            "url": "https://www.nist.gov/document/gmp-10-weighing-operation-factors-20190506pdf",
+            "grade": "B"
           }
         ]
       }
     },
     {
-      "id": "pas-la-cuisine",
+      "id": "le-plus-petit-pas",
       "icon": "magnifier",
       "title": {
-        "fr": "Pas une balance de cuisine"
+        "fr": "Le plus petit pas compte"
       },
       "text": {
-        "fr": "Une balance de cuisine lit souvent au gramme entier, trop gros pour une petite pesée. Une balance de précision lit des fractions de gramme."
-      },
-      "figure": {
-        "value": "0,1",
-        "unit": "mg",
-        "label": {
-          "fr": "résolution d'une balance dite analytique, ou mieux"
-        }
+        "fr": "Une balance qui lit au gramme ne voit pas un demi-gramme. Pour une petite pesée, regarde le plus petit pas de lecture de l'appareil."
       },
       "details": {
         "text": {
-          "fr": "Wikipédia (Analytical balance, grade C) : le plateau d'une balance analytique a une résolution de 0,1 mg ou mieux. Ce chiffre décrit les balances de laboratoire, pas ce qu'il faut à la maison : aucune source lue ne dit quelle lecture convient à un engrais de piment. Que la balance de cuisine lise souvent au gramme est une remarque de la page, sans source lue : à vérifier sur la notice de la tienne."
+          "fr": "Raisonnement arithmétique de la page : un appareil ne peut pas montrer un écart plus petit que son pas de lecture. Wikipédia (Analytical balance, grade C) cite comme repère de laboratoire une résolution de 0,1 mg ou mieux, mais ce chiffre ne dit pas ce qu'il faut à la maison, et la page ne le met pas en avant. NIST (GMP 10, B) : l'importance des erreurs dépend de la balance et de la précision demandée. Aucune source lue ne dit quelle lecture convient à un engrais de piment, ni ne décrit les balances de cuisine : la page n'avance aucun chiffre."
         },
         "sources": [
           {
             "label": "Wikipédia (en), Analytical balance",
             "url": "https://en.wikipedia.org/wiki/Analytical_balance",
             "grade": "C"
+          },
+          {
+            "label": "NIST, GMP 10, Understanding factors affecting weighing operations (2019)",
+            "url": "https://www.nist.gov/document/gmp-10-weighing-operation-factors-20190506pdf",
+            "grade": "B"
           }
         ]
       }
@@ -104,34 +107,44 @@
         "fr": "Lire ce que dit la fiche"
       },
       "text": {
-        "fr": "Avant d'acheter, un adulte regarde deux chiffres : le plus petit pas de lecture, et le poids maximum que le plateau accepte."
+        "fr": "Avant d'acheter, un adulte regarde le plus petit pas de lecture et le poids maximum du plateau."
       },
       "block": {
         "kind": "keyPoints",
         "items": [
           {
-            "fr": "Le plus petit pas de lecture : 1 g, 0,1 g, 0,01 g…"
+            "fr": "Le plus petit pas de lecture : le plus petit écart que l'écran sait montrer"
           },
           {
-            "fr": "Le poids maximum : au-delà, le chiffre n'est plus juste"
+            "fr": "Le poids maximum : à ne pas dépasser, la notice le dit"
           },
           {
-            "fr": "Alimentation : pile ou prise (si prise, voir « Sécurité électrique et eau »)"
+            "fr": "Alimentation : à pile, ou sur une prise, voir « Sécurité électrique et eau »"
           },
           {
-            "fr": "Un plateau qui s'essuie, et une fonction de remise à zéro, la tare"
+            "fr": "Un plateau qui s'essuie, et une touche de remise à zéro, la tare"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Choix de la page, par prudence : aucune source lue ne liste les critères d'achat d'une balance de jardin. Wikipédia (Analytical balance) ne donne que la définition d'une balance analytique (0,1 mg ou mieux). Un appareil branché suit « Sécurité électrique et eau » : un adulte le branche, loin de l'eau, sur une prise protégée par un différentiel."
+          "fr": "Aucune source lue ne liste les critères d'achat d'une balance de jardin : le choix de ces quatre lignes est celui de la page. NIST (GMP 10, B) rappelle que l'erreur dépend de la balance et de la précision demandée, et que l'air et la température comptent. Un guide de laboratoire de Middlebury (B) donne pour son appareil une capacité maximale à ne pas dépasser, et Northeastern (B) demande des récipients propres et secs, donc un plateau facile à nettoyer. Un appareil branché suit « Sécurité électrique et eau » : un adulte le branche, loin de l'eau, sur une prise protégée par un différentiel."
         },
         "sources": [
           {
-            "label": "Wikipédia (en), Analytical balance",
-            "url": "https://en.wikipedia.org/wiki/Analytical_balance",
-            "grade": "C"
+            "label": "NIST, GMP 10, Understanding factors affecting weighing operations (2019)",
+            "url": "https://www.nist.gov/document/gmp-10-weighing-operation-factors-20190506pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Middlebury College, Chemistry 103 lab, Using the analytical balance",
+            "url": "https://sites.middlebury.edu/chem103lab/?p=871",
+            "grade": "B"
+          },
+          {
+            "label": "Northeastern University, Balances user guide",
+            "url": "https://makerspaces.northeastern.edu/create/library/balances-user-guide/",
+            "grade": "B"
           }
         ]
       }
@@ -157,15 +170,35 @@
         ],
         "dont": [
           {
-            "fr": "Ne pèse pas près d'une fenêtre ouverte, d'un ventilateur ou d'une porte qui claque."
+            "fr": "Ne pèse pas près d'une fenêtre ouverte, d'un ventilateur, d'un chauffage ou d'une porte qui claque."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Wikipédia (Analytical balance, grade C) : le plateau d'une balance analytique est dans une enceinte transparente à portes, le pare-vent (draft shield), pour que ni la poussière ni les courants d'air de la pièce ne gênent ; l'échantillon doit être à température ambiante, sinon l'air chaud ou froid qui se forme dans l'enceinte fausse la lecture. Les balances de maison n'ont pas toujours d'enceinte : l'idée de la page est d'en tenir lieu par le choix de l'endroit. Table stable et à plat : bon sens de la page."
+          "fr": "NIST (GMP 10, B) : les erreurs viennent entre autres des courants d'air et du manque d'équilibre thermique ; la balance doit être installée à l'abri des courants d'air et loin des bouches de chauffage ou de ventilation ; sans équilibre thermique, des courants de convection se créent quand un objet est sur le plateau et faussent la lecture. Middlebury (B) : laisser l'échantillon prendre la température de la pièce avant de peser, et garder le pare-vent fermé pour éviter turbulences et changements de température. Bethune-Cookman (B) : tout objet doit être à la température de la pièce, car un objet chaud crée de la convection. Northeastern (B) : le pare-vent réduit l'influence de la poussière et des courants d'air. Wikipédia (grade C) : même idée. Ce sont des sources de laboratoire : table stable et à plat est une prudence de la page, aucune source lue n'en parle."
         },
         "sources": [
+          {
+            "label": "NIST, GMP 10, Understanding factors affecting weighing operations (2019)",
+            "url": "https://www.nist.gov/document/gmp-10-weighing-operation-factors-20190506pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Middlebury College, Chemistry 103 lab, Using the analytical balance",
+            "url": "https://sites.middlebury.edu/chem103lab/?p=871",
+            "grade": "B"
+          },
+          {
+            "label": "Bethune-Cookman University via LibreTexts, Proper use of balances",
+            "url": "https://chem.libretexts.org/Courses/BethuneCookman_University/B-CU:_CH-345_Quantitative_Analysis/CH345_Labs/Demonstrations_and_Techniques/General_Lab_Techniques/Proper_Use_of_Balances",
+            "grade": "B"
+          },
+          {
+            "label": "Northeastern University, Balances user guide",
+            "url": "https://makerspaces.northeastern.edu/create/library/balances-user-guide/",
+            "grade": "B"
+          },
           {
             "label": "Wikipédia (en), Analytical balance",
             "url": "https://en.wikipedia.org/wiki/Analytical_balance",
@@ -181,11 +214,11 @@
         "fr": "La garder juste"
       },
       "text": {
-        "fr": "Une balance électronique se règle de temps en temps, et surtout quand on la change de lieu. Suis la notice de ton appareil."
+        "fr": "Une balance électronique peut se dérégler quand on la déplace. Suis la notice de ton appareil pour la régler."
       },
       "details": {
         "text": {
-          "fr": "Wikipédia (Analytical balance, grade C) : les balances analytiques électroniques mesurent la force qui équilibre la masse, donc il faut les régler (étalonner) pour tenir compte des différences de gravité quand on change de lieu ou d'altitude. La page n'en tire aucun geste : elle renvoie à la notice. Aucune source lue ne dit à quelle fréquence régler une balance de maison."
+          "fr": "Wikipédia (Analytical balance, grade C) : les balances analytiques électroniques mesurent la force qui équilibre la masse, donc il faut les régler pour tenir compte des différences de gravité quand on change de lieu ou d'altitude. Aucune source de grade B lue ne confirme ce geste ni sa fréquence : la page n'en tire aucun geste et renvoie à la notice."
         },
         "sources": [
           {
@@ -212,25 +245,40 @@
             "fr": "Un adulte met des gants et lit l'étiquette du produit."
           },
           {
-            "fr": "Il pose un petit récipient propre sur le plateau et remet l'appareil à zéro : c'est la tare."
+            "fr": "Il pose un petit récipient propre et sec sur le plateau et remet l'appareil à zéro : c'est la tare."
           },
           {
             "fr": "Il verse le produit petit à petit, jusqu'à la quantité écrite sur l'étiquette."
           },
           {
-            "fr": "Il referme le produit, essuie le plateau, range la balance au sec."
+            "fr": "Il referme le produit, essuie tout de suite ce qui est tombé, range la balance au sec."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Gestes de la page, par prudence : aucune source lue ne décrit une pesée d'engrais ou d'additif à la maison. Le principe de la tare vient du fonctionnement d'une balance (Wikipédia, Analytical balance, parle de la remise à zéro d'une balance à fléaux avant la pesée). La quantité n'est pas donnée ici : elle est sur l'étiquette du produit (voir « Lire une étiquette d'engrais »). Gants et hygiène : voir « Utiliser des gants » et « Hygiène du matériel »."
+          "fr": "La pesée d'un engrais à la maison n'est décrite par aucune source lue : les gestes de tare et de récipient viennent de guides de laboratoire d'université. Northeastern (B) : la tare retire la masse de l'objet posé de la suite des mesures ; n'utiliser que des récipients propres et secs ; nettoyer tout de suite et à fond les déversements ; porter les protections adaptées au produit. Middlebury (B) : faire la tare après avoir posé le récipient ; une trace de doigt sur le récipient ou le plateau fausse nettement le poids ; nettoyer tout déversement aussitôt. Bethune-Cookman (B) : ne jamais peser un produit directement sur le plateau, utiliser un récipient propre et sec. NIST (GMP 10, B) : des gants servent là à protéger la pesée des traces de doigts, pas la personne. Les gants de l'adulte, « verse petit à petit » et « range au sec » sont des prudences de la page. Gants : voir « Utiliser des gants » ; hygiène : « Hygiène du matériel ». La quantité n'est pas donnée ici : elle est sur l'étiquette (« Lire une étiquette d'engrais »)."
         },
         "sources": [
           {
-            "label": "Wikipédia (en), Analytical balance",
-            "url": "https://en.wikipedia.org/wiki/Analytical_balance",
-            "grade": "C"
+            "label": "Northeastern University, Balances user guide",
+            "url": "https://makerspaces.northeastern.edu/create/library/balances-user-guide/",
+            "grade": "B"
+          },
+          {
+            "label": "Middlebury College, Chemistry 103 lab, Using the analytical balance",
+            "url": "https://sites.middlebury.edu/chem103lab/?p=871",
+            "grade": "B"
+          },
+          {
+            "label": "Bethune-Cookman University via LibreTexts, Proper use of balances",
+            "url": "https://chem.libretexts.org/Courses/BethuneCookman_University/B-CU:_CH-345_Quantitative_Analysis/CH345_Labs/Demonstrations_and_Techniques/General_Lab_Techniques/Proper_Use_of_Balances",
+            "grade": "B"
+          },
+          {
+            "label": "NIST, GMP 10, Understanding factors affecting weighing operations (2019)",
+            "url": "https://www.nist.gov/document/gmp-10-weighing-operation-factors-20190506pdf",
+            "grade": "B"
           }
         ]
       }
@@ -268,9 +316,15 @@
       },
       "details": {
         "text": {
-          "fr": "Gestes de prudence de la page, aucune source de pesée lue. Œil : voir « Que faire en cas de contact avec les yeux ». Le produit à lire est celui de l'étiquette : sa fiche de sécurité dit ce qu'il faut faire d'autre. Pour un enfant, aucun produit : c'est l'adulte qui pèse, qui range et qui nettoie."
+          "fr": "Gestes de prudence de la page. Northeastern (B) demande de porter les protections adaptées au produit manipulé. Œil : voir « Que faire en cas de contact avec les yeux ». La fiche de sécurité du produit dit ce qu'il faut faire d'autre. Pour un enfant, aucun produit : c'est l'adulte qui pèse, range et nettoie."
         },
-        "sources": []
+        "sources": [
+          {
+            "label": "Northeastern University, Balances user guide",
+            "url": "https://makerspaces.northeastern.edu/create/library/balances-user-guide/",
+            "grade": "B"
+          }
+        ]
       }
     },
     {
@@ -284,9 +338,14 @@
       },
       "details": {
         "text": {
-          "fr": "Aucune source lue ne relie une précision de balance à un résultat sur un piment, ni ne donne un prix : la page n'en cite pas. Les balances de laboratoire décrites par Wikipédia (grade C) vont bien au-delà de ce que demande un jardin. « Demande conseil » vise une jardinerie."
+          "fr": "NIST (GMP 10, B) : les erreurs de pesée dépendent de la balance, de l'environnement et de la précision demandée, donc aucun chiffre unique ne vaut pour tous les cas. Aucune source lue ne relie une précision de balance à un résultat sur un piment ni ne donne un prix : la page n'en cite pas. Les balances de laboratoire décrites par ces sources vont bien au-delà de ce que demande un jardin. « Demande conseil » vise une jardinerie."
         },
         "sources": [
+          {
+            "label": "NIST, GMP 10, Understanding factors affecting weighing operations (2019)",
+            "url": "https://www.nist.gov/document/gmp-10-weighing-operation-factors-20190506pdf",
+            "grade": "B"
+          },
           {
             "label": "Wikipédia (en), Analytical balance",
             "url": "https://en.wikipedia.org/wiki/Analytical_balance",
