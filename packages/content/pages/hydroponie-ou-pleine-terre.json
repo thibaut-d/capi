@@ -59,31 +59,34 @@
       }
     },
     {
-      "id": "ce-que-donne-la-terre",
-      "icon": "tree",
+      "id": "ce-que-chacune-demande",
+      "icon": "scales",
       "title": {
-        "fr": "Ce que la terre apporte"
+        "fr": "Ce que chacune demande"
       },
       "text": {
-        "fr": "Au jardin, pas de pompe ni de courant, et la terre amortit des erreurs. Il faut du soleil, une terre qui draine et un coin libre."
+        "fr": "La terre demande du soleil, un sol qui draine et un coin libre. L’hydroponie demande de régler l’engrais, le pH et le matériel."
       },
       "block": {
-        "kind": "keyPoints",
+        "kind": "infoRow",
         "items": [
           {
-            "fr": "Au moins 6 heures de soleil direct"
+            "fr": "Terre : au moins 6 heures de soleil direct, un sol qui draine"
           },
           {
-            "fr": "Une terre où l’eau ne stagne pas"
+            "fr": "Terre : un coin sans tomates ni piments depuis 3 ou 4 ans"
           },
           {
-            "fr": "Pas de tomates, piments ni aubergines ici depuis 3 ou 4 ans"
+            "fr": "Hydroponie : engrais et pH réglés par toi"
+          },
+          {
+            "fr": "Hydroponie : gros rendements annoncés, non garantis"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Maryland (B) : au moins 6 heures de soleil direct, de préférence 8 à 10, et un sol bien drainé. Minnesota (B) : un endroit sans tomates, pommes de terre, piments ni aubergines depuis trois ou quatre ans. Penn State (B) : les systèmes hydroponiques tolèrent moins les erreurs que la terre. Oklahoma State (B) : ne pas négliger la culture en sol, il faut une bonne raison de choisir l’hydroponie. Ces fiches parlent de jardins, pas d’un piment sur un balcon."
+          "fr": "Maryland (B) : au moins 6 heures de soleil direct, de préférence 8 à 10, et un sol bien drainé ou des contenants d’au moins 5 gallons. Minnesota (B) : un endroit sans tomates, pommes de terre, piments, aubergines ni tomatilles depuis trois ou quatre ans. Penn State (B) : les systèmes hydroponiques tolèrent moins les erreurs que la terre. Oklahoma State (B) liste de « bien plus hauts rendements » parmi les avantages de l’hydroponie, plus de maîtrise des nutriments et du pH, pas de désherbage, un usage possible sans bonne terre ; sa section de planification commerciale ajoute de ne pas négliger la culture en sol. UMass Extension (B) écrit que des rendements supérieurs sont souvent rapportés alors que des rendements équivalents devraient être possibles. Oklahoma State : aucune preuve concluante qu’un légume hydroponique soit plus nutritif. Ces fiches visent des jardins et des serres, pas un balcon. Le détail est dans « Choisir son mode de culture » et « Pourquoi choisir l’hydroponie ? »."
         },
         "sources": [
           {
@@ -105,37 +108,10 @@
             "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)",
             "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html",
             "grade": "B"
-          }
-        ]
-      }
-    },
-    {
-      "id": "ce-que-donne-l-eau",
-      "icon": "drop",
-      "title": {
-        "fr": "Ce que l’hydroponie apporte"
-      },
-      "text": {
-        "fr": "Tu règles toi-même l’engrais et le pH, sans désherbage. Elle marche sans bonne terre, mais les gros rendements annoncés ne sont pas garantis."
-      },
-      "details": {
-        "text": {
-          "fr": "Oklahoma State (B) liste plus de maîtrise des nutriments et du pH, moins de maladies et d’insectes venus du sol, pas de désherbage, et un usage possible là où le sol ne convient pas. UMass Extension (B) écrit que des rendements supérieurs sont souvent rapportés alors que des rendements équivalents devraient être possibles en culture conventionnelle. Oklahoma State : aucune preuve concluante qu’un légume hydroponique soit plus nutritif. Ces sources visent surtout la serre et la production. Voir « Pourquoi choisir l’hydroponie ? »."
-        },
-        "sources": [
-          {
-            "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)",
-            "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html",
-            "grade": "B"
           },
           {
             "label": "UMass Extension, Hydroponic Systems (Bartok, 2009)",
             "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/hydroponic-systems",
-            "grade": "B"
-          },
-          {
-            "label": "Penn State Extension, Hydroponics systems and principles of plant nutrition",
-            "url": "https://extension.psu.edu/hydroponics-systems-and-principles-of-plant-nutrition-essential-nutrients-function-deficiency-and-excess",
             "grade": "B"
           }
         ]
@@ -145,14 +121,14 @@
       "id": "le-climat",
       "icon": "thermometer",
       "title": {
-        "fr": "Le climat compte autant"
+        "fr": "Le climat change la récolte"
       },
       "text": {
         "fr": "Au Mexique, des piments en sacs sous un tunnel ont moins donné que des piments en pleine terre. Chaleur, lumière et sacs changeaient en même temps."
       },
       "details": {
         "text": {
-          "fr": "Hernández Hernández et coll. 2026 (A) : cinq génotypes de Capsicum annuum (dont un serrano, dont les auteurs ne mesurent pas la force), une saison, tunnel simple à ventilation limitée (maximum de 48,8 °C) avec sacs de roche volcanique, contre pleine terre. Récolte par plant de 34 à 64 % plus basse sous le tunnel. Les auteurs ne l’attribuent pas à l’hydroponie : le système n’était pas répété et le climat, la densité et la conduite différaient. Ropokis et coll. 2019 (A, poivron doux, Grèce) : une serre peu chauffée a perdu un tiers à la moitié de sa récolte avec le même système. Voir « Rendements par système »."
+          "fr": "Hernández Hernández et coll. 2026 (A) : cinq génotypes de Capsicum annuum (dont un serrano, dont les auteurs ne mesurent pas la force), une saison, tunnel simple à ventilation limitée (maximum de 48,8 °C) avec sacs de roche volcanique, contre pleine terre. Récolte par plant de 34 à 64 % plus basse sous le tunnel. Les auteurs ne l’attribuent pas à l’hydroponie : le système n’était pas répété et le climat, la densité et la conduite différaient. Ropokis et coll. 2019 (A, poivron doux, Grèce) : une serre peu chauffée a perdu un tiers à la moitié de sa récolte avec le même système (la température de l’air, pas celle de la solution). Voir « Rendements par système »."
         },
         "sources": [
           {
@@ -175,28 +151,28 @@
         "fr": "Un essai en sens inverse"
       },
       "text": {
-        "fr": "En Inde, sur un balcon, des piments en terre ont donné 50 à 60 % de moins que des piments en eau. La terre et son engrais sont mal décrits."
+        "fr": "En Inde, sur un balcon, des piments en terre de pépinière ont donné 50 à 60 % de moins que des piments en eau. La terre et son arrosage sont mal décrits."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Capsicum annuum, 20 plants par montage"
+            "fr": "Capsicum annuum, 20 plants par montage, essai répété trois fois"
           },
           {
-            "fr": "Un seul site, un seul essai"
+            "fr": "Un seul site, un balcon d’université"
+          },
+          {
+            "fr": "Terre de pépinière en contenant, non décrit"
           },
           {
             "fr": "Piment fort ou doux : non précisé"
-          },
-          {
-            "fr": "Sens contraire de l’essai du Mexique"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Chakravarti et coll. 2025 (A) : Capsicum annuum, 140 jours, 20 plants par montage (bouteilles recyclées sans pompe, bac avec pompe à air, terre de pépinière), balcon à Kolkata, essai répété trois fois selon l’article. Les plants en terre ont eu 50 à 60 % de rendement en moins et ont mis plus longtemps à fleurir et mûrir ; la capsaïcine, mesurée par l’absorbance d’un extrait, était plus haute en eau : mesure simple, à lire avec prudence. L’article ne dit pas si ces piments sont forts, ni la taille du pot, ni l’engrais donné à la terre, et ses auteurs expliquent l’écart par le manque d’eau du sol. Un seul site, un seul essai."
+          "fr": "Chakravarti et coll. 2025 (A) : Capsicum annuum, 140 jours, 20 plants par montage (bouteilles recyclées sans pompe, bac avec pompe à air, terre de pépinière), balcon d’une université de Barasat, près de Kolkata, essai répété trois fois selon l’article. Les plants en terre ont eu 50 à 60 % de rendement en moins et ont mis plus longtemps à fleurir et mûrir. Les plants en eau ont germé dans de la coco, ceux en terre dans la terre. Les auteurs attribuent l’écart à l’humidité plus basse de la terre et à un stress oxydant plus fort. La capsaïcine, mesurée par l’absorbance d’un extrait, était plus haute en eau : mesure simple, à ne pas lire comme un piquant. L’article ne dit pas si ces piments sont forts, ni la taille du contenant, ni l’engrais donné à la terre. Ce n’est pas de la pleine terre de jardin : l’essai du Mexique ne se compare pas directement à celui-ci."
         },
         "sources": [
           {
@@ -214,11 +190,11 @@
         "fr": "Eau et énergie : un calcul"
       },
       "text": {
-        "fr": "Pour la laitue en serre, un calcul donne bien moins d’eau en hydroponie, mais bien plus d’énergie. La pompe pèse peu : c’est le chauffage et le froid."
+        "fr": "Pour la laitue, un calcul pour une serre d’Arizona donne bien moins d’eau en hydroponie, mais bien plus d’énergie. La pompe pèse peu : c’est le chauffage et le froid."
       },
       "details": {
         "text": {
-          "fr": "Barbosa et coll. 2015 (A, modélisation, pas une mesure) : laitue, Yuma (Arizona), serre hypothétique de 815 m² en film d’eau contre champ. Hydroponie : 41 kg par m² et par an, 20 L d’eau par kg, 90 000 kJ par kg, dont 74 000 pour chauffer et refroidir, 15 000 pour l’éclairage et 640 pour les pompes. Champ : 3,9 kg par m² et par an, 250 L par kg, 1 100 kJ par kg. Les auteurs concluent que la laitue hydroponique n’y est pas plus durable, sauf énergie bien moins chère. Seules les énergies directes sont comptées. Pour un balcon ou une étagère, personne n’a calculé."
+          "fr": "Barbosa et coll. 2015 (A, modélisation, pas une mesure) : laitue, Yuma (Arizona), serre hypothétique de 815 m² en film d’eau contre champ. Hydroponie : 41 kg par m² et par an, 20 L d’eau par kg, 90 000 kJ par kg, dont 74 000 pour chauffer et refroidir, 15 000 pour l’éclairage et 640 pour les pompes. Champ : 3,9 kg par m² et par an, 250 L par kg, 1 100 kJ par kg. Les auteurs concluent que la laitue hydroponique n’y est pas plus durable, sauf énergie bien moins chère. Seules les énergies directes sont comptées. Pour un balcon ou une étagère, personne n’a calculé. Désert d’Arizona : le froid de la serre y pèse beaucoup, ce qui ne vaut pas pour tous les climats."
         },
         "sources": [
           {
@@ -257,7 +233,7 @@
       },
       "details": {
         "text": {
-          "fr": "Aucune source lue ne compare ces deux voies sur un piment fort jusqu’à la récolte : les deux essais de piment lus (Mexique, Inde) vont en sens contraire et sont confondus avec le lieu ou mal décrits. Les lignes viennent de « Choisir son mode de culture » et des fiches citées plus haut : place et soleil pour la terre, savoir-faire et matériel pour l’eau. Aucun prix n’est chiffré. Pour un système précis, voir « Quel système pour un piment ? »."
+          "fr": "Aucune source lue ne compare ces deux voies sur un piment fort jusqu’à la récolte : les deux essais de piment lus (Mexique, Inde) donnent des résultats opposés, l’un confondu avec le climat, l’autre avec une terre mal décrite. Les lignes viennent de « Choisir son mode de culture » et des fiches citées plus haut : place et soleil pour la terre, savoir-faire et matériel pour l’eau. Aucun prix n’est chiffré. Pour un système précis, voir « Quel système pour un piment ? »."
         },
         "sources": [
           {

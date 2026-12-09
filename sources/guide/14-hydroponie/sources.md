@@ -413,8 +413,10 @@ Aucun DOI n'a de champ `updated-by` dans Crossref (contrôle du jour, script `tm
 
 ### Hydroponie ou living soil ?
 
-- [Gartmann et coll. 2023, Agronomy 13(6):1436](https://doi.org/10.3390/agronomy13061436) — A · relu via WebFetch (100 000 premiers caractères sur 169 233) · bioponie à environ 72 % de l'hydroponie minérale (laitue, trois essais de 26 jours). **À corriger ailleurs** : le traitement « SO » de cet article est un substrat organique en film d'eau arrosé d'une solution minérale conventionnelle, pas un sol ; les pages Rendements par système et Bioponie le présentent comme « sol » (66 %). Ce chiffre n'est pas repris par la page Hydroponie ou living soil.
-- Reprises sans relecture : Tong 2021, Mejia Guerra 2018 (A), Nebraska (B), Minnesota Living soil (B), UC IPM Fungus gnats (B), Oklahoma State HLA-6722 et HLA-6727 (B), UF IFAS (C), Maryland FS-1077 (B) : pages Bioponie, Qu'est-ce que le living soil ?, Sol vivant en bac intérieur, Algues en hydroponie, Panne de pompe.
+- [Gartmann et coll. 2023, Agronomy 13(6):1436](https://doi.org/10.3390/agronomy13061436) — A · relu via WebFetch (100 000 premiers caractères sur 169 233) · bioponie à environ 72 % de l'hydroponie minérale (laitue, trois essais de 26 jours). **À corriger ailleurs** : le traitement « SO » de cet article est un substrat de pot organique dans des canaux, arrosé goutte à goutte d'une solution minérale (résumé et discussion : « soil »), pas un film d'eau ni un sol. Corrigé le 2026-12-10 dans les pages Rendements par système et Bioponie (72 % et 66 % de l'hydroponie minérale, biomasse fraîche par système, les kg par m² du tableau 6 ne sont plus donnés faute de relecture). Ce chiffre n'est pas repris par la page Hydroponie ou living soil.
+- Mejia Guerra 2018 : quatre cultures seulement ; la suite au-delà est une extrapolation du résumé (corrigé le 2026-12-10).
+- Chakravarti 2025 est aussi ajouté à la page Rendements par système (écran « Piment : deux essais, deux sens »).
+- Reprises sans relecture : Tong 2021 (A), Nebraska (B), Minnesota Living soil (B), UC IPM Fungus gnats (B), Oklahoma State HLA-6722 et HLA-6727 (B), UF IFAS (C), Maryland FS-1077 (B) : pages Bioponie, Qu'est-ce que le living soil ?, Sol vivant en bac intérieur, Algues en hydroponie, Panne de pompe.
 
 ### Tentés sans succès (lot part5)
 
