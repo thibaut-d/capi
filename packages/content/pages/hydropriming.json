@@ -23,7 +23,8 @@
     "conserver-ses-graines",
     "kno-et-germination",
     "oxygene-et-germination",
-    "germination"
+    "germination",
+    "protocole-kno-bain-et-cubes"
   ],
   "tags": [
     "germination",
@@ -68,11 +69,11 @@
         "fr": "Le séchage fait partie du geste"
       },
       "text": {
-        "fr": "Dans les essais, les graines sont rincées puis séchées avant de germer. Le bain n'est donc pas tout le traitement."
+        "fr": "Dans la plupart des essais, on sèche les graines après le bain, avant de les faire germer. Le bain n'est donc pas tout le traitement."
       },
       "details": {
         "text": {
-          "fr": "Conditions d'essai, jamais des consignes. Maphalaphathwa et Nciizah 2025 (texte intégral lu) : bain de 6, 12 ou 24 heures, trois rinçages à l'eau déminéralisée, séchage d'une heure à température ambiante, puis papier à germer à 25 °C. Granata et coll. 2024 : graines d'un mois gardées à 4 °C, bain de 24, 48 ou 96 heures, séchage à 30 °C, papier humide à 20 °C dans le noir. Sallaku et coll. 2020 : lavage de 2 minutes, séchage de surface sur papier buvard, puis 48 heures de plus à 24 °C avant le semis en tourbe. Aucun de ces essais ne sème directement au sortir du bain."
+          "fr": "Conditions d'essai, jamais des consignes. Maphalaphathwa et Nciizah 2025 (texte intégral lu) : bain de 6, 12 ou 24 heures, trois rinçages à l'eau déminéralisée, séchage d'une heure à température ambiante, puis papier à germer à 25 °C. Granata et coll. 2024 : graines d'un mois gardées à 4 °C, bain de 24, 48 ou 96 heures, aucun rinçage mentionné, séchage à l'étuve à 30 °C, papier humide à 20 °C dans le noir. Sallaku et coll. 2020 : lavage de 2 minutes, séchage de surface sur papier buvard, puis 48 heures de plus à 24 °C avant le semis en tourbe. Aucun de ces trois essais ne sème directement au sortir du bain ; seul l'essai sur un habanero, avec du KNO₃, l'a fait (voir « Protocole KNO₃ : du bain au semis »). IntechOpen décrit l'« amorçage à la ferme » (on-farm priming) : trempage dans l'eau, séchage de surface, puis semis, sans dépasser une durée limite sans risque. C'est une description de revue, pas un essai sur le piment."
         },
         "sources": [
           {
@@ -89,6 +90,11 @@
             "label": "Sallaku, Vuksani et Balliu 2020, Journal of Agricultural Studies 8(4)",
             "url": "https://doi.org/10.5296/jas.v8i4.17831",
             "grade": "A"
+          },
+          {
+            "label": "Seed Priming: New Comprehensive Approaches for an Old Empirical Technique, IntechOpen 2016 (chapitre de synthèse)",
+            "url": "https://www.intechopen.com/chapters/51934",
+            "grade": "B"
           }
         ]
       }
@@ -100,11 +106,11 @@
         "fr": "Ce que ça donne au piment"
       },
       "text": {
-        "fr": "Chez des piments doux anciens, l'eau seule pendant 24 heures a raccourci le temps de germination. Chez un poivron du commerce, un autre essai n'a rien vu de net."
+        "fr": "Chez quatre variétés italiennes anciennes, l'eau seule pendant un jour a raccourci le temps de germination. Chez un poivron du commerce, un autre essai n'a rien vu de net."
       },
       "details": {
         "text": {
-          "fr": "Granata et coll. 2024 (texte intégral lu) : quatre variétés anciennes italiennes d'annuum (papaccella et sassaniello) ; l'eau seule pendant 24 heures figure parmi les meilleurs traitements pour le temps moyen de germination, le KNO₃ faisant mieux encore pour certaines variétés. Sallaku et coll. 2020 : un poivron F1 doux, 48 ou 72 heures dans l'eau, aucun effet significatif sur la germination ni sur la croissance. Maphalaphathwa et Nciizah 2025 (hybride annuum de piment, l'eau seule servant de témoin) : le trempage de 6 heures à l'eau a donné le temps moyen de germination le plus long. Aucun de ces essais ne porte sur un piment très fort ; les résultats sont de laboratoire, sur papier ou en tourbe."
+          "fr": "Granata et coll. 2024 (texte intégral lu) : quatre variétés anciennes italiennes d'annuum (papaccella et sassaniello), dont l'article ne précise pas la force. Tous les amorçages ont réduit le temps moyen de germination par rapport au témoin ; l'eau seule pendant 24 heures en fait partie et figure parmi les traitements retenus pour la suite (indices de vigueur), mais le KNO₃ fait mieux sur le temps de germination. Sallaku et coll. 2020 : un poivron F1 du commerce (Belorozec F1), 48 ou 72 heures dans l'eau, aucun effet significatif sur la germination ni sur la croissance. Maphalaphathwa et Nciizah 2025 (hybride annuum de piment, l'eau seule servant de témoin) : le trempage de 6 heures à l'eau a donné le temps moyen de germination le plus long. Aucun de ces essais ne porte sur un piment très fort ; les résultats sont de laboratoire, sur papier ou en tourbe."
         },
         "sources": [
           {
@@ -164,11 +170,11 @@
         "fr": "Une graine amorcée se garde mal"
       },
       "text": {
-        "fr": "Une graine trempée puis séchée se garde moins bien qu'une graine jamais trempée. Par prudence, sème-la sans attendre."
+        "fr": "Une graine trempée puis séchée peut se garder moins bien qu'une graine jamais trempée. Par prudence, sème-la sans attendre."
       },
       "details": {
         "text": {
-          "fr": "IntechOpen : le principal inconvénient de l'amorçage est de réduire la longévité des graines, de façon variable selon l'espèce, la variété et le lot ; la plupart des mesures viennent de vieillissement accéléré, moins fiable que le vrai stockage. Delaware : une graine amorcée se sème dans la saison, pas la suivante. Sur le piment, Tu et coll. 2022 (résumé lu) ont mesuré le stockage de graines amorcées avec du KNO₃ à 3 %, du PEG à 20 % ou les deux, sur trois lignées : les effets favorables ont disparu après 6 mois, et après 8 mois la viabilité a chuté ; à −4 °C, l'effet a été le mieux gardé. Ils n'ont pas testé l'eau seule : on ne sait pas si elle se comporte de même. « Sème-la sans attendre » est une prudence de la page."
+          "fr": "IntechOpen : le principal inconvénient de l'amorçage est de réduire la longévité des graines, de façon variable selon l'espèce, la variété et le lot ; certaines études ne trouvent aucune perte, et la plupart des mesures viennent d'un vieillissement accéléré, moins fiable que le vrai stockage. Une conservation à 4 °C préserve la longévité chez le riz. Delaware : une graine amorcée se sème dans la saison, pas la suivante. Sur le piment, Tu et coll. 2022 (résumé lu, lignées chinoises de piment fort) ont mesuré le stockage de graines amorcées avec du KNO₃ à 3 %, du PEG à 20 % ou les deux, sur trois lignées : les effets favorables ont disparu après 6 mois et, au-delà, les graines amorcées faisaient moins bien que les non amorcées ; après 8 mois, la viabilité a chuté ; à −4 °C, l'effet a été le mieux gardé. Ils n'ont pas testé l'eau seule : on ne sait pas si elle se comporte de même. « Sème-la sans attendre » est une prudence de la page."
         },
         "sources": [
           {

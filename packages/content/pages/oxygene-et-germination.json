@@ -11,7 +11,7 @@
     "fr": "Tu sauras pourquoi une graine a besoin d'air, et ce qui l'étouffe dans un godet ou dans un bain."
   },
   "brief": {
-    "fr": "Angle nouveau, sans doublon avec « Humidité et germination » (qui ne porte que sur l'eau et cite l'air en un écran) ni avec « Les racines ont besoin d'oxygène » (racines de plants) : la respiration de la graine, le terreau tassé ou détrempé, le bain aéré des essais et son manque d'oxygène chez d'autres plantes, et l'essai de Watkins et Cantliffe sur l'oxygène et la température. Aucun produit, aucune dose. Les essais sur l'oxygène du bain ne concernent pas le piment : dit tel quel."
+    "fr": "Angle nouveau, sans doublon avec « Humidité et germination » (qui porte l'eau, l'air du terreau et les gestes de remplissage : renvoi) ni avec « Les racines ont besoin d'oxygène » (racines de plants) : la respiration de la graine en un écran, le bain aéré des essais et l'hypothèse d'un manque d'oxygène chez d'autres plantes, et l'essai de Watkins et Cantliffe sur l'oxygène et la température. Aucun produit, aucune dose. Les essais sur l'oxygène du bain ne concernent pas le piment : dit tel quel."
   },
   "body": [],
   "related": [
@@ -23,7 +23,8 @@
     "terreau-qui-reste-mouille",
     "eau-oxygenee-h-o-et-germination",
     "temperature-de-germination",
-    "germination"
+    "germination",
+    "produits-de-culture-et-securite"
   ],
   "tags": [
     "germination",
@@ -40,33 +41,11 @@
         "fr": "Une graine respire"
       },
       "text": {
-        "fr": "Une graine qui germe respire, comme toi. Elle prend de l'oxygène dans l'air du terreau et rejette du gaz carbonique."
+        "fr": "Une graine qui germe respire, comme toi. Dans un terreau tassé ou détrempé, le gaz carbonique ne part pas et elle peut étouffer."
       },
       "details": {
         "text": {
-          "fr": "Penn State Extension : les graines respirent comme tout être vivant, elles ont besoin d'oxygène et produisent du gaz carbonique (CO₂) ; ce gaz doit pouvoir s'éloigner de la graine. Fiche générale sur les graines, sans mesure propre au piment."
-        },
-        "sources": [
-          {
-            "label": "Penn State Extension, Seed and seedling biology",
-            "url": "https://extension.psu.edu/seed-and-seedling-biology",
-            "grade": "B"
-          }
-        ]
-      }
-    },
-    {
-      "id": "l-air-du-terreau",
-      "icon": "drop",
-      "title": {
-        "fr": "Un terreau tassé ou détrempé"
-      },
-      "text": {
-        "fr": "Un terreau tassé ou détrempé garde peu d'air. Le gaz carbonique ne part pas, et la graine peut étouffer."
-      },
-      "details": {
-        "text": {
-          "fr": "Penn State Extension : si le milieu est mal aéré par un arrosage excessif ou un tassement, le CO₂ ne se disperse pas et les graines peuvent s'asphyxier. Alabama Cooperative Extension : dans un substrat, les petits pores retiennent l'eau et les grands laissent passer l'air, et un substrat plus tassé a moins de pores. Ces deux fiches parlent des graines et des substrats en général : aucune ne mesure l'oxygène dans un godet de piment. Pour l'eau elle-même, voir « Humidité et germination »."
+          "fr": "Penn State Extension : les graines respirent comme tout être vivant, elles ont besoin d'oxygène et produisent du gaz carbonique (CO₂) ; ce gaz doit pouvoir s'éloigner de la graine, et si le milieu est mal aéré par un arrosage excessif ou un tassement, il ne se disperse pas et les graines peuvent s'asphyxier. Alabama Cooperative Extension : dans un substrat, les petits pores retiennent l'eau et les grands laissent passer l'air, et un substrat plus tassé a moins de pores. Ces deux fiches parlent des graines et des substrats en général : aucune ne mesure l'oxygène dans un godet de piment. L'eau, l'arrosage et les gestes de remplissage du godet sont dans « Humidité et germination »."
         },
         "sources": [
           {
@@ -89,11 +68,11 @@
         "fr": "Une graine dans un bain"
       },
       "text": {
-        "fr": "Dans les essais de laboratoire, l'eau du bain est aérée, donc remplie d'air. Chez d'autres plantes, un bain trop long a manqué d'oxygène aux graines."
+        "fr": "Dans deux essais de laboratoire, l'eau du bain était aérée, c'est-à-dire brassée d'air. Chez d'autres plantes, un bain très long a fait baisser la germination, peut-être faute d'oxygène."
       },
       "details": {
         "text": {
-          "fr": "Conditions d'essai, jamais des consignes. Sallaku et coll. 2020 (texte intégral lu) : graines de poivron plongées 48 ou 72 heures dans une solution aérée, à 24 °C, à raison d'un poids de graines pour cinq de liquide. Les auteurs rappellent que, chez le soja et le pois chiche, un trempage trop long a fait baisser la germination, et ils évoquent un manque d'oxygène et l'accumulation de substances qui freinent la graine. Sur leur poivron, 48 et 72 heures n'ont pas donné de différence. Sundstrom et Edwards 1989 : l'amorçage du jalapeño et du tabasco s'est fait en solution aérée, à 25 °C, dans le noir. Aucun de ces essais ne compare un bain aéré à un bain non aéré : on ne sait donc pas si l'air change quelque chose pour le piment. La limite de 24 heures de « Trempage des graines » est une prudence."
+          "fr": "Conditions d'essai, jamais des consignes. Sallaku et coll. 2020 (texte intégral lu) : graines de poivron plongées 48 ou 72 heures dans une solution aérée, à 24 °C, à raison d'un poids de graines pour cinq de liquide. Les auteurs rappellent que, chez le soja et le pois chiche, d'autres équipes ont vu un trempage trop long faire baisser la germination, et ils avancent un manque d'oxygène et l'accumulation de substances qui freinent la graine comme causes possibles. Sur leur poivron, 48 et 72 heures n'ont pas donné de différence. Sundstrom et Edwards 1989 : l'amorçage du jalapeño et du tabasco s'est fait en solution aérée, à 25 °C, dans le noir. Les autres essais cités dans ces pages (Maphalaphathwa, Granata, habanero) ne mentionnent aucune aération. Aucun essai ne compare un bain aéré à un bain non aéré : on ne sait donc pas si l'air change quelque chose pour le piment. La limite de 24 heures de « Trempage des graines » est une prudence."
         },
         "sources": [
           {
@@ -116,63 +95,17 @@
         "fr": "Plus d'oxygène, pas toujours mieux"
       },
       "text": {
-        "fr": "Dans un essai, un air très riche en oxygène a hâté la levée du poivron à 25 °C. À 15 °C, il l'a ralentie."
+        "fr": "Dans un essai de laboratoire, beaucoup d'oxygène a hâté la germination d'un poivron à 25 °C, et l'a ralentie à 15 °C. Ce n'est pas un réglage pour ton godet."
       },
       "details": {
         "text": {
-          "fr": "Watkins et Cantliffe 1983, Plant Physiology (résumé lu, texte intégral en PDF seulement) : des graines de poivron Early Calwonder, avec de fortes concentrations d'oxygène. L'effet sur la précocité de germination et sur la baisse de la résistance de l'endosperme (le tissu qui retient la racine) ressemblait à celui d'une gibbérelline, mais seulement à 25 °C ; à 15 °C, ces fortes concentrations ont ralenti les deux. Le résumé ne donne pas la teneur en oxygène. C'est une expérience de laboratoire sur un poivron doux, pas un réglage de germoir : rien ici n'invite à ajouter de l'oxygène."
+          "fr": "Watkins et Cantliffe 1983, Plant Physiology (résumé lu, texte intégral en PDF seulement) : des graines de poivron Early Calwonder, avec de fortes concentrations d'oxygène. L'effet sur la précocité de germination et sur la baisse de la résistance de l'endosperme (le tissu qui retient la racine) ressemblait à celui d'une gibbérelline, mais seulement à 25 °C ; à 15 °C, ces fortes concentrations ont ralenti les deux. Le résumé ne dit pas dans quel milieu (air ou eau) ni à quelle teneur. « Ce n'est pas un réglage pour ton godet » est une prudence de la page : rien ici n'invite à ajouter de l'oxygène."
         },
         "sources": [
           {
             "label": "Watkins et Cantliffe 1983, Plant Physiology 72(1) (résumé)",
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1066184/",
             "grade": "A"
-          }
-        ]
-      }
-    },
-    {
-      "id": "le-bon-geste",
-      "icon": "pot",
-      "title": {
-        "fr": "Garder de l'air autour"
-      },
-      "text": {
-        "fr": "Remplis le godet sans tasser, avec des trous au fond. Vide l'eau en trop du plateau."
-      },
-      "block": {
-        "kind": "keyPoints",
-        "items": [
-          {
-            "fr": "Un terreau humide comme une éponge essorée, jamais détrempé."
-          },
-          {
-            "fr": "Des trous au fond du godet."
-          },
-          {
-            "fr": "Pas d'eau qui reste dans le plateau."
-          }
-        ]
-      },
-      "details": {
-        "text": {
-          "fr": "Ces gestes viennent des fiches lues pour « Humidité et germination » : Utah State (ne pas compresser le mélange avec les mains, mélange comparable à une éponge essorée), Minnesota (trous de drainage au fond, eau en trop vidée du plateau), Alabama (plus un substrat est tassé, moins il garde d'air). La page « Semer » dit pourtant de tasser doucement du bout du doigt la graine posée : le geste de remplissage et le geste du bout du doigt ne sont pas les mêmes. Si le terreau reste mouillé trop longtemps, voir « Terreau qui reste mouillé »."
-        },
-        "sources": [
-          {
-            "label": "Utah State University Extension, Starting vegetable seeds indoors III, germination",
-            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-germination.php",
-            "grade": "B"
-          },
-          {
-            "label": "University of Minnesota Extension, Starting seeds indoors",
-            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
-            "grade": "B"
-          },
-          {
-            "label": "Alabama Cooperative Extension, Transplant production for hydroponic and greenhouse systems (ANR-2954)",
-            "url": "https://www.aces.edu/wp-content/uploads/2023/02/ANR-2954_TransplantProductionforHydroponicandGreenhouseSystems_022223-GL.pdf",
-            "grade": "B"
           }
         ]
       }
