@@ -1,0 +1,244 @@
+{
+  "id": "plantes-amendantes",
+  "domain": "13-living-soil-et-no-till",
+  "title": {
+    "fr": "Plantes amendantes"
+  },
+  "level": 3,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras quelles plantes nourrissent la terre, lesquelles sont toxiques, et ce qui manque pour le piment."
+  },
+  "brief": {
+    "fr": "Page niveau 3, universelle, cohérente avec « Couverts végétaux », « Chop and drop » et « Sol vivant à petit budget ». Sources B lues : SARE (légumineuses, sarrasin), USU et Wisconsin/Minnesota (consoude, toxicité), UC IPM (ortie, gants). Consoude : alcaloïdes toxiques pour le foie, jamais mangée ni en tisane, adulte seul ; le passage dans un légume cultivé avec ce paillis n'est pas lu. Aucune dose de purin. Aucun essai sur piment ni en pot. Garden Organic (403) non cité."
+  },
+  "body": [],
+  "related": [
+    "couverts-vegetaux",
+    "chop-and-drop",
+    "sol-vivant-a-petit-budget-luzerne-ortie-vers-et-paillage",
+    "rapport-carbone-azote",
+    "azote",
+    "potassium",
+    "plantes-compagnes",
+    "compost",
+    "ramasser-ses-amendements-dehors-sans-ramener-de-parasites",
+    "utiliser-des-gants",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
+  ],
+  "tags": [
+    "plantes amendantes",
+    "consoude",
+    "trèfle",
+    "sarrasin",
+    "ortie",
+    "engrais vert"
+  ],
+  "screens": [
+    {
+      "id": "s-quoi",
+      "icon": "leaf",
+      "title": {
+        "fr": "Cultiver pour nourrir la terre"
+      },
+      "text": {
+        "fr": "Une plante amendante est cultivée pour être coupée, puis rendue à la terre. Voir « Couverts végétaux » et « Chop and drop » pour les gestes."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Légumineuses : trèfle, vesce, fève"
+          },
+          {
+            "fr": "Sarrasin : pousse vite, prend du phosphore"
+          },
+          {
+            "fr": "Consoude : vivace, riche en potassium"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Notion de la page : plante cultivée pour être coupée et laissée en paillis ou mêlée au sol. « Couverts végétaux » traite des plantes qui couvrent la terre nue et de leurs essais ; « Chop and drop » traite du geste de couper et de l'attente avant de semer ; cette page ne les répète pas."
+        }
+      }
+    },
+    {
+      "id": "s-legumineuses",
+      "icon": "plant",
+      "title": {
+        "fr": "Les légumineuses prennent l'azote de l'air"
+      },
+      "text": {
+        "fr": "Les légumineuses, comme le trèfle, prennent l'azote de l'air. Leurs restes se décomposent assez vite et le rendent à la terre."
+      },
+      "details": {
+        "text": {
+          "fr": "SARE (B, champ, États-Unis) : les légumineuses fixent l'azote atmosphérique pour les cultures suivantes ; leur rapport carbone/azote est plus bas que celui des graminées, donc leurs résidus se décomposent plus vite et libèrent plus tôt azote et autres nutriments, mais ils protègent moins longtemps contre les herbes et ajoutent moins de matière organique que les graminées. La fiche ne donne pas ici de crédit d'azote chiffré. Moment de coupe : voir « Chop and drop »."
+        },
+        "sources": [
+          {
+            "label": "SARE, Managing Cover Crops Profitably, Legume cover crops",
+            "url": "https://www.sare.org/publications/managing-cover-crops-profitably/legume-cover-crops/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-sarrasin",
+      "icon": "flower",
+      "title": {
+        "fr": "Le sarrasin : vite, sans gel"
+      },
+      "text": {
+        "fr": "Le sarrasin mûrit en 70 à 90 jours et ne résiste pas au gel. Coupe-le avant que ses graines durcissent, sinon il devient une mauvaise herbe."
+      },
+      "details": {
+        "text": {
+          "fr": "SARE (B) : 70 à 90 jours ; à semer quand tout risque de gel est passé ; à détruire 7 à 10 jours après le début de la floraison, avant que les graines brunissent, car les premières peuvent tomber avant la fin de floraison ; ses résidus se décomposent vite ; il absorbe le phosphore et ses acides racinaires aident à activer des sources lentes comme le phosphate naturel ; ses fleurs attirent des auxiliaires (syrphes, guêpes prédatrices, coccinelles). Essais de la fiche : au champ, pas en pot."
+        },
+        "sources": [
+          {
+            "label": "SARE, Managing Cover Crops Profitably, Buckwheat",
+            "url": "https://www.sare.org/publications/managing-cover-crops-profitably/nonlegume-cover-crops/buckwheat/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-consoude",
+      "icon": "herb",
+      "title": {
+        "fr": "Consoude : potassium, mais envahissante"
+      },
+      "text": {
+        "fr": "La consoude est une vivace riche en potassium. Elle ne prend pas l'azote de l'air comme le trèfle, et elle peut envahir le jardin."
+      },
+      "details": {
+        "text": {
+          "fr": "USU (B) : forte teneur en potassium et en azote, utilisée en antifongique, engrais ou paillis ; la consoude de Russie (Bocking 14) est celle des jardineries ; elle produit rarement des graines, se multiplie par fragments de racine et « peut devenir envahissante si on ne la contient pas » ; coupe possible toutes les 2 semaines à partir de la deuxième année. Université du Wisconsin et du Minnesota (B, 1992) : contrairement aux légumineuses, elle tire tout son azote du sol ; rendement comparé à des fourrages, jamais supérieur. Aucun essai lu de consoude sur piment ou en pot."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Comfrey in the garden (2023)",
+            "url": "https://extension.usu.edu/yardandgarden/research/comfrey-in-the-garden",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota et University of Wisconsin Extension, Comfrey (1992)",
+            "url": "https://corn.agronomy.wisc.edu/Crops/Comfrey.aspx",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-toxique",
+      "icon": "shield",
+      "title": {
+        "fr": "La consoude ne se mange pas"
+      },
+      "text": {
+        "fr": "La consoude contient des substances toxiques pour le foie. On ne la mange pas et on n'en fait pas de tisane."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte coupe, avec des gants"
+          },
+          {
+            "fr": "Ranger la plante hors de portée"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "La manger ou en faire une tisane"
+          },
+          {
+            "fr": "La donner à un enfant ou à un animal"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Wisconsin/Minnesota (B, 1992) : alcaloïdes pyrrolizidiniques, dommages au foie chez l'humain et agent potentiellement cancérogène ; la consoude « ne devrait plus être considérée comme une culture consommable sans risque par les humains ou les animaux » ; des capsules associées à une maladie veino-occlusive du foie. USU (B) : alcaloïdes toxiques possiblement mortels pour le foie en cas d'ingestion répétée ou à forte dose. Aucune de ces fiches, telle que lue ici, ne traite du passage éventuel de ces substances dans un légume cultivé avec ce paillis : la page ne l'affirme pas et ne l'exclut pas. Un adulte coupe la plante, avec des gants (prudence de la page), la tient loin des enfants et des animaux, et se lave les mains. Voir « Utiliser des gants »."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota et University of Wisconsin Extension, Comfrey (1992)",
+            "url": "https://corn.agronomy.wisc.edu/Crops/Comfrey.aspx",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Comfrey in the garden (2023)",
+            "url": "https://extension.usu.edu/yardandgarden/research/comfrey-in-the-garden",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-ortie",
+      "icon": "glove",
+      "title": {
+        "fr": "L'ortie pique : gants, adulte"
+      },
+      "text": {
+        "fr": "L'ortie pique la peau : un adulte la coupe avec des gants, et seulement s'il la reconnaît. Pour le purin, voir « Sol vivant à petit budget »."
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM (B) : les poils de l'ortie provoquent des plaques rouges, des démangeaisons et des brûlures ; un picotement peut durer plus de 12 heures après la fin des signes visibles ; des gants sont nécessaires pour l'arracher à la main ; pour l'ortie dioïque, retirer aussi les rhizomes, sinon elle repousse. Manches longues : prudence de la page, non sourcée. Le purin (ortie ou consoude) n'est pas décrit ici : aucune dose, et la recette de « Sol vivant à petit budget » vient d'une source de grade C, pour le jardin et non pour un pot de piment. Ne ramasser que ce qu'un adulte reconnaît : voir « Ramasser ses amendements dehors sans ramener de parasites »."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Burning and stinging nettles (Pest Notes 74146)",
+            "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn74146.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-piment",
+      "icon": "pepper",
+      "title": {
+        "fr": "Et pour le piment ?"
+      },
+      "text": {
+        "fr": "Aucun essai n'a mesuré une plante amendante sous un piment. Un couvert vivant a même baissé la récolte de poivrons au champ."
+      },
+      "details": {
+        "text": {
+          "fr": "« Couverts végétaux » : essais au champ sur poivron doux où un trèfle vivant a fait baisser la récolte de fruits de première catégorie ; alterner le piment avec un engrais vert a monté la récolte dans un essai chinois au champ. Rien n'est mesuré dans un pot ou un bac de piment. En bac, une plante amendante est une autre plante qui boit et mange. Voir « Plantes compagnes »."
+        }
+      }
+    },
+    {
+      "id": "s-securite",
+      "icon": "eye",
+      "title": {
+        "fr": "Un adulte coupe, trie, lave"
+      },
+      "text": {
+        "fr": "Un adulte coupe, avec des gants, seulement des plantes saines qu'il reconnaît. Une plante malade va dans un sac fermé, puis à la poubelle."
+      },
+      "block": {
+        "kind": "text",
+        "text": {
+          "fr": "Si un éclat, de la poussière ou un jus de plante touche l'œil : rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil (voir « Que faire en cas de contact avec les yeux ? »)."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Règle du guide : gants, mains lavées après et avant de manger, aucun produit pour l'enfant, une plante malade en sac fermé puis à la poubelle, jamais au compost ni en paillis. Avant de jeter une plante soupçonnée malade, un laboratoire ou le conseil agricole confirme. Voir « Chop and drop »."
+        }
+      }
+    }
+  ]
+}

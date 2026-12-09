@@ -1,0 +1,260 @@
+{
+  "id": "lasagne-de-jardin",
+  "domain": "15-pleine-terre-et-sol",
+  "title": {
+    "fr": "Lasagne de jardin"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras monter une lasagne de jardin, le temps qu'elle met, et ce qui manque pour le piment."
+  },
+  "brief": {
+    "fr": "Page niveau 2, universelle. Seule source de rang B lue en entier : Oregon State EM 9559 (carton, couches, six mois, limites). Aucun essai de lasagne sur piment ni sur rendement : dit. Le livre de Lanza n'est pas ouvert, donc non cité. Un adulte coupe le carton et porte les matières ; gants et plantes malades par prudence. Aucune marque, aucune dose. Ne répète pas la butte (« Butte et hügelkultur ») ni le paillage (« Pourquoi pailler ? »)."
+  },
+  "body": [],
+  "related": [
+    "cultiver-en-pleine-terre",
+    "compost",
+    "rapport-carbone-azote",
+    "pourquoi-pailler",
+    "choisir-son-paillage",
+    "butte-et-hugelkultur",
+    "temperature-du-sol",
+    "cultiver-en-bac-potager",
+    "utiliser-des-gants",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
+  ],
+  "tags": [
+    "lasagne",
+    "sheet mulching",
+    "carton",
+    "pleine terre",
+    "sans bêcher"
+  ],
+  "screens": [
+    {
+      "id": "s-quoi",
+      "icon": "container",
+      "title": {
+        "fr": "Des couches sur la terre"
+      },
+      "text": {
+        "fr": "Une lasagne de jardin empile des couches sur le sol, sans creuser. Du carton couvre d'abord l'herbe, puis viennent des matières vertes et brunes."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Vert : marc de café, tontes fraîches, restes de légumes"
+          },
+          {
+            "fr": "Brun : feuilles, paille, copeaux, carton"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "OSU EM 9559 : le carton est une barrière qui prive de lumière les mauvaises herbes et leurs graines ; la méthode porte les noms anglais « sheet mulching » et « lasagna composting ». Les matières « vertes » sont les sources d'azote, les « brunes » les sources de carbone. Le nom « lasagne » est celui d'un livre de 1998, non ouvert ici et non cité."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, EM 9559, Sheet mulching and lasagna composting with cardboard (révisée en 2025)",
+            "url": "https://extension.oregonstate.edu/catalog/em-9559-sheet-mulching-lasagna-composting-cardboard",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-carton",
+      "icon": "scissors",
+      "title": {
+        "fr": "Le carton : brun, mouillé, chevauché"
+      },
+      "text": {
+        "fr": "Prends du carton brun uni, sans ruban ni agrafes, et mouille-le bien. Les bords se chevauchent d'au moins 20 cm."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Un adulte retire ruban et agrafes."
+          },
+          {
+            "fr": "Mouille bien le carton."
+          },
+          {
+            "fr": "Pose-le en chevauchant les bords de 20 cm."
+          },
+          {
+            "fr": "Couvre-le vite, ou cale-le."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "OSU : carton ondulé brun uni, éviter les morceaux brillants ou imprimés, plus difficiles à composter ; retirer tout ruban adhésif et toute agrafe ; ne pas poser trop épais, car une couche épaisse ralentit la décomposition ; bien tremper avant la pose ; chevauchement d'au moins 8 pouces (environ 20 cm) pour 4 à 6 épaisseurs de carton, de papier journal ou de papier épais ; « les mauvaises herbes trouvent la moindre ouverture ». Si le carton reste découvert, le caler avec des pierres ou des piquets. Par prudence (non sourcé) : un adulte découpe le carton et retire les agrafes, l'enfant le mouille."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, EM 9559, Sheet mulching and lasagna composting with cardboard (révisée en 2025)",
+            "url": "https://extension.oregonstate.edu/catalog/em-9559-sheet-mulching-lasagna-composting-cardboard",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-couches",
+      "icon": "recycle",
+      "title": {
+        "fr": "Alterne vert et brun"
+      },
+      "text": {
+        "fr": "Fais des couches de 2,5 à 15 cm, en alternant vert et brun, sur 45 cm de haut au moins. Termine par une couche brune."
+      },
+      "details": {
+        "text": {
+          "fr": "OSU : chaque couche fait environ 1 à 6 pouces (2,5 à 15 cm), plus mince elle se décompose plus vite, plus épaisse elle se monte plus vite ; commencer par une couche azotée sur le carton, qui est riche en carbone ; couches vertes et brunes de volume égal ; quelques poignées de terre entre les couches ; arroser légèrement chaque couche ; hauteur d'au moins 18 pouces (45 cm), jusqu'à 3 pieds (environ 90 cm) selon la section de la méthode ; finir par une couverture brune pour empêcher les mouches de pondre sur les restes de cuisine. Une bâche noire lestée sur les côtés peut couvrir un tas trop mouillé : elle le réchauffe et limite le lessivage par la pluie."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, EM 9559, Sheet mulching and lasagna composting with cardboard (révisée en 2025)",
+            "url": "https://extension.oregonstate.edu/catalog/em-9559-sheet-mulching-lasagna-composting-cardboard",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-avant",
+      "icon": "shield",
+      "title": {
+        "fr": "Avant : ôte les vivaces"
+      },
+      "text": {
+        "fr": "Enlève d'abord ronces, liseron et chiendent : la lasagne ne les étouffe pas toujours. Pas de mauvaises herbes montées en graines dans les couches."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Retirer les vivaces tenaces"
+          },
+          {
+            "fr": "Un adulte porte et coupe, gants aux mains"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Herbes montées en graines"
+          },
+          {
+            "fr": "Plante malade dans les couches"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "OSU : les vivaces tenaces (ronce, liseron, volubilis, chiendent) risquent de survivre sous la lasagne et sont à retirer avant ; les mauvaises herbes fraîches servent de couche azotée, mais sans têtes à graines. La page ne liste pas de matières interdites. Par prudence (non sourcé) : une plante malade ne va jamais dans les couches, mais dans un sac fermé, puis à la poubelle, et un adulte porte les matières lourdes avec des gants."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, EM 9559, Sheet mulching and lasagna composting with cardboard (révisée en 2025)",
+            "url": "https://extension.oregonstate.edu/catalog/em-9559-sheet-mulching-lasagna-composting-cardboard",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-temps",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Six mois, ou plus tôt"
+      },
+      "text": {
+        "fr": "Compte environ six mois, ou plus : elle est prête quand on ne reconnaît plus les matières. Pour planter plus tôt, couvre-la de 5 à 8 cm de compost."
+      },
+      "details": {
+        "text": {
+          "fr": "OSU : commencer plusieurs mois avant de planter ; l'automne est idéal car les matières se décomposent lentement pendant l'hiver ; environ six mois, parfois plus, car la réaction de chaleur est faible ou nulle ; prête quand les matières d'origine ne sont plus reconnaissables et que la lasagne « ressemble à de la terre fraîche et en a l'odeur ». Pour planter tout de suite : une couche de 2 à 3 pouces (5 à 8 cm) de compost ou de terre de jardin tamisée, ou des trous découpés dans le carton ; planter directement dans le carton demande un goutte-à-goutte posé avant, car on ne voit pas si la terre dessous est humide."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, EM 9559, Sheet mulching and lasagna composting with cardboard (révisée en 2025)",
+            "url": "https://extension.oregonstate.edu/catalog/em-9559-sheet-mulching-lasagna-composting-cardboard",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-limites",
+      "icon": "scales",
+      "title": {
+        "fr": "Ses limites"
+      },
+      "text": {
+        "fr": "Un carton épais peut bloquer l'eau et l'air vers le sol. Ça marche inégalement : demande conseil à ton service agricole local."
+      },
+      "details": {
+        "text": {
+          "fr": "OSU : le carton limite la circulation de l'eau et de l'air vers le sol, ce qui peut gêner les racines de plantes déjà en place, surtout si la couche est épaisse ; le type de sol, la pluie et d'autres facteurs changent la vitesse de décomposition ; l'extension locale peut conseiller. Aucun essai chiffré de rendement ou de désherbage n'est lu pour cette méthode."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, EM 9559, Sheet mulching and lasagna composting with cardboard (révisée en 2025)",
+            "url": "https://extension.oregonstate.edu/catalog/em-9559-sheet-mulching-lasagna-composting-cardboard",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-piment",
+      "icon": "pepper",
+      "title": {
+        "fr": "Et pour le piment ?"
+      },
+      "text": {
+        "fr": "Aucun essai n'a mesuré de lasagne sous des piments. Plante dans la couche de compost du dessus, quand la terre est chaude."
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune source lue ne traite le piment sur lasagne. Le sol froid freine un piment : voir « Température du sol » et « Cultiver en pleine terre ». OSU note que la décomposition produit peu de chaleur, ce qui ne dit rien de la chaleur du sol en surface. Le manque d'azote pendant la décomposition de matières brunes est expliqué dans « Rapport carbone / azote » : par prudence, planter dans la couche de compost du dessus plutôt que dans les couches qui se décomposent encore (déduction de la page, non testée)."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, EM 9559, Sheet mulching and lasagna composting with cardboard (révisée en 2025)",
+            "url": "https://extension.oregonstate.edu/catalog/em-9559-sheet-mulching-lasagna-composting-cardboard",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-securite",
+      "icon": "glove",
+      "title": {
+        "fr": "Un adulte monte la lasagne"
+      },
+      "text": {
+        "fr": "Un adulte coupe le carton et porte les matières, avec des gants. Tout le monde se lave les mains après."
+      },
+      "block": {
+        "kind": "text",
+        "text": {
+          "fr": "Si une poussière ou un éclat touche l'œil : rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil (voir « Que faire en cas de contact avec les yeux ? »)."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Prudence de la page, non sourcée : gants pour manipuler les matières, mains lavées après et avant de manger, aucun produit ni outil pour l'enfant. Voir « Utiliser des gants »."
+        }
+      }
+    }
+  ]
+}

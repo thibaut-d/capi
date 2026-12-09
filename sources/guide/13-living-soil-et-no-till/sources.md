@@ -1566,3 +1566,23 @@ Crossref, relus : Witcher, Kopittke, Koziol, `updated-by` et `update-to` vides.
 - UC ANR (zone d'eau perchée) : 403. PMC (Koziol) : page de vérification du navigateur.
 - Schindler 2019 (arthropodes de toits verts, ancienne piste de la fiche bac extérieur) : non rouvert, non cité.
 - Aucun essai trouvé sur un sol vivant en bac extérieur, sur dalle béton ou suivi plusieurs saisons en pleine terre avec un piment.
+
+
+## Lot sol8 : plantes amendantes (2026-12-10)
+
+Page : plantes-amendantes. Mode de lecture : WebFetch. **Aucune source lue ne mesure une plante amendante sous un piment, en pot ou au jardin.**
+
+- [SARE, Managing Cover Crops Profitably, Legume cover crops](https://www.sare.org/publications/managing-cover-crops-profitably/legume-cover-crops/) — ★★ (B) · page : plantes amendantes
+  · Ce qu'on y prend : fixation de l'azote atmosphérique ; rapport C/N plus bas que les graminées, décomposition plus rapide, désherbage moins durable, moins de matière organique ; aucun crédit d'azote chiffré dans cette page.
+- [SARE, Managing Cover Crops Profitably, Buckwheat](https://www.sare.org/publications/managing-cover-crops-profitably/nonlegume-cover-crops/buckwheat/) — ★★ (B) · même page
+  · Ce qu'on y prend : 70 à 90 jours, ne résiste pas au gel, à détruire 7 à 10 jours après le début de la floraison avant les graines, phosphore, fleurs pour les auxiliaires.
+- [Utah State University Extension, Comfrey in the garden](https://extension.usu.edu/yardandgarden/research/comfrey-in-the-garden) — fiche ★★ (B), 2023 · même page
+  · Ce qu'on y prend : potassium et azote, usages au jardin ; consoude de Russie (Bocking 14) ; rarement des graines, se propage par fragments de racine, peut envahir ; alcaloïdes toxiques pour le foie. Garde-fou : la fiche ne parle pas de gants ni du passage dans un légume.
+- [University of Minnesota et University of Wisconsin Extension, Comfrey (1992)](https://corn.agronomy.wisc.edu/Crops/Comfrey.aspx) — fiche ancienne ★★ (B) · même page
+  · Ce qu'on y prend : tire tout son azote du sol, contrairement aux légumineuses ; alcaloïdes pyrrolizidiniques, dommages au foie, « ne devrait plus être considérée comme une culture consommable sans risque » ; rendements non supérieurs aux autres fourrages. Source de 1992 : à croiser avec une révision plus récente si elle existe.
+- [UC IPM, Burning and stinging nettles, Pest Notes 74146](https://ipm.ucanr.edu/PMG/PESTNOTES/pn74146.html) — fiche ★★ (B) · même page
+  · Ce qu'on y prend : plaques rouges, démangeaisons, brûlure, picotement de plus de 12 heures ; gants pour l'arracher ; rhizomes à retirer. Manches longues : prudence de la page, non sourcée.
+
+### Tentés sans succès
+
+- Garden Organic, fiche consoude (Bocking 14 stérile, sélection de Hills) : 403 le 2026-12-10 ; RHS consoude : 404. Rien ne reprend donc la stérilité de Bocking 14 en texte visible. Aucun essai trouvé sur le passage des alcaloïdes de la consoude dans un légume paillé avec elle.

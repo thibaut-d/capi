@@ -752,3 +752,37 @@ Page : connaitre-son-sol-le-test-du-trou-d-eau. Textes gardés dans `tmp/conv-so
 ### Tentés sans succès
 
 - Aucun seuil de vitesse d'infiltration n'a été trouvé relié à un piment ; les seuils d'Iowa State valent pour des plantes en général. Le nombre de trous à faire n'est donné par aucune source lue.
+
+
+## Lot sol8 : lasagne de jardin, planche permanente, keyhole garden (2026-12-10)
+
+Pages : lasagne-de-jardin, planche-permanente-et-permaculture, keyhole-garden. Mode de lecture : WebFetch (texte HTML), sauf mention contraire. **Aucune source lue ne mesure une lasagne, une planche permanente ou un keyhole garden sur un piment.**
+
+- [Oregon State University Extension, EM 9559, Sheet mulching and lasagna composting with cardboard](https://extension.oregonstate.edu/catalog/em-9559-sheet-mulching-lasagna-composting-cardboard) — fiche ★★ (B), rouverte en entier (révisée en 2025) · page : lasagne
+  · Ce qu'on y prend : carton brun uni sans ruban ni agrafes, trempé, chevauchement d'au moins 8 pouces ; couches de 1 à 6 pouces en alternant azote et carbone ; 18 pouces à 3 pieds ; environ six mois ; 2 à 3 pouces de compost pour planter tout de suite ; vivaces tenaces non étouffées ; carton barrière à l'eau et à l'air ; limites selon le sol et la pluie. Aucune dose, aucune sécurité dédiée.
+- [Colorado State University Extension, Soil compaction](https://extension.colostate.edu/resource/soil-compaction/) — fiche ★★ (B) · page : planche permanente
+  · Ce qu'on y prend : le passage, cause majeure de tassement ; sol humide à 75 % du tassement maximal au premier pas et 90 % au quatrième ; sols mouillés plus sensibles ; ne pas travailler une argile mouillée ; planches surélevées avec allées ; 3 à 4 pouces de copeaux réduisent l'effet du passage. Jardins et pelouses, pas le piment.
+- [Charles Dowding, Beginner's guide to no dig](https://charlesdowding.co.uk/blogs/no-dig-resources/beginners-guide) — jardinier-formateur ★ (C) · page : planche permanente
+  · Ce qu'on y prend : allées sans herbe, carton ou compost ; planche de départ de 1,2 m sur 2,4 m ; compost en surface ; annonces de +12 % (essai de deux planches) et -8 % (bande ameublie) sans taille de parcelle ni répétitions : présentées comme son annonce, non vérifiables. La page ne parle pas de piétinement ni de planche « permanente » par ce nom.
+- [Duke Gardens, Preventing soil compaction](https://gardens.duke.edu/garden-talk/preventing-soil-compaction/) — jardin d'université ★ (C) · page : planche permanente
+  · Ce qu'on y prend : rester sur les allées marquées, ne pas se tenir dans les planches.
+- [National Botanic Garden of Wales, Keyhole gardens in the Growing the Future garden](https://botanicgarden.wales/2022/06/keyhole-gardens-in-the-growing-the-future-garden/) — blog de jardin botanique ★ (C), 2022 · pages : keyhole, planche permanente (mention)
+  · Ce qu'on y prend : origine annoncée au Lesotho, sol pauvre et sec ; panier central de compost, vers ; parois de palettes ou de saule ; bois et saule deux à trois ans ; aucun chiffre de taille ni mesure.
+- [FAO, Homestead gardening brings hope as Lesotho seeks to adapt to climate change](https://www.fao.org/newsroom/detail/Homestead-gardening-brings-hope-as-Lesotho-seeks-to-adapt-to-climate-change/en) — article d'organisation internationale ★★ (B pour l'existence du programme, témoignages seuls pour les résultats), 2015 · page : keyhole
+  · Ce qu'on y prend : parcelles d'environ 2 m, mur de pierre, cylindre central poreux, couches de terre et de matière organique ; deux témoignages ; aucune mesure de récolte.
+
+### Tentés sans succès
+
+- Guide GIZ du keyhole garden (PDF, trop lourd pour la lecture : maxContentLength dépassé) et fiche FAO Lesotho de 2013 (PDF compressé illisible) : non cités. Fiche Texas A&M du keyhole : 404 après redirection. UMN « Reducing tillage in your garden » : 403. Penn State, page sur le sheet mulching : simple liste de liens, rien d'exploitable. Livre de Lanza (1998) : non ouvert, non cité.
+
+## Page « Cultiver dans un emplacement très sec » (lot part3, 2026-12-10)
+
+- [Royal Horticultural Society, Roof gardens and balconies](https://www.rhs.org.uk/advice/profile?PID=674) — Niveau B · Lecture : WebFetch, texte lu. Vent et soleil, contenants qui sèchent vite, matières non poreuses, arrosage deux fois par jour en été, écrans ajourés, poids et ingénieur. Plantes de toit en général, pas le piment.
+- [Brooklyn Botanic Garden, Start a rooftop container garden](https://www.bbg.org/gardening/article/start_a_rooftop_container_garden) — Niveau C · Lecture : WebFetch, texte lu. Toit noir jusqu'à 170 °F à New York, arrosage quotidien, réservoirs, accord de l'immeuble, vent.
+- [Harvest to Table, Balcony and rooftop vegetable garden basics](https://harvesttotable.com/balcony-and-rooftop-vegetable-garden-basics/) — Niveau C (horticulteur, site de jardinage) · Lecture : WebFetch. Vent, écrans d'ombre, ingénieur pour la charge. Ne parle pas de chaleur des murs.
+
+### Tentés sans succès
+- Publication W1288A de l'Université du Tennessee (utia.tennessee.edu) : 404 ; non citée.
+- garden.org (article 4676) : 403 ; non cité.
+- Aucune source lue ne mesure la chaleur renvoyée par un mur sur un piment en pot.
+- Les sources du dossier (ollas, Arizona AZ1911 ; épaisseur du paillis, Scientific Reports) n'ont pas été relues pour ce lot : non citées.
