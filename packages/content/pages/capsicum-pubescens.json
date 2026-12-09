@@ -59,48 +59,22 @@
       }
     },
     {
-      "id": "il-aime-le-frais",
+      "id": "frais-chaleur-gel",
       "icon": "thermometer",
-      "figure": { "value": "16 à 24", "unit": "°C", "label": { "fr": "pour bien pousser, et moins bien au-dessus de 30 °C" } },
-      "title": { "fr": "Frais oui, chaleur non" },
-      "text": { "fr": "Dans les Andes, les jours sont doux et les nuits fraîches. Le rocoto pousse le mieux entre 16 et 24 °C, et recule nettement au-dessus de 30 °C." },
-      "block": { "kind": "infoRow", "items": [
-        { "fr": "Par prudence, mets-le au frais quand il fait très chaud." },
-        { "fr": "Voir « Stress dû à la chaleur »." }
+      "figure": { "value": "16 à 24", "unit": "°C", "label": { "fr": "là où il pousse le mieux, vers 2 400 m d'altitude" } },
+      "title": { "fr": "Frais oui, chaleur et gel non" },
+      "text": { "fr": "Le rocoto pousse mieux au frais qu'à la grande chaleur. Selon des cultivateurs, il passe au mieux une nuit de gel, en perdant parfois ses pousses vertes." },
+      "block": { "kind": "keyPoints", "items": [
+        { "fr": "Arbuste de 1 à 3 m, il vit plusieurs années à l'abri du gel." },
+        { "fr": "Il mûrit lentement : prévois une longue saison." },
+        { "fr": "Protège-le avant la première gelée : voir « Premières gelées »." },
+        { "fr": "Tout le détail : voir « Le rocoto : lent, frileux de la chaleur, increvable en automne »." }
       ] },
       "details": {
-        "text": { "fr": "Palombo, Scaldaferro et Carrizo García (2026, revue en préprint, pas encore relue par des pairs, grade B) : l'espèce occupe des milieux montagnards frais, sans gel, aux grands écarts de température. La croissance est la meilleure entre 16 et 24 °C vers 2 400 m, avec un net recul des performances au-dessus de 30 °C. La revue cite d'autres travaux pour ces valeurs, que nous n'avons pas relus. Aucune mesure sur un rocoto en pot n'a été lue. Le conseil de le mettre au frais par forte chaleur est une prudence du guide.", "sources": [
-          { "label": "Palombo, Scaldaferro et Carrizo García (2026), revue sur Capsicum pubescens, préprint EcoEvoRxiv", "url": "https://ecoevorxiv.org/repository/object/13656/download/23979/", "grade": "B" }
-        ] }
-      }
-    },
-    {
-      "id": "le-frais-oui-le-gel-non",
-      "icon": "snowflake",
-      "title": { "fr": "Le frais oui, le gel non" },
-      "text": { "fr": "Le rocoto n'est pas une plante du gel. Selon des cultivateurs, il passe au mieux une nuit de gel, mais pas deux ou trois." },
-      "block": { "kind": "infoRow", "items": [
-        { "fr": "À 4 °C pendant 12 heures, de jeunes rocotos n'ont pas flétri." },
-        { "fr": "4 °C n'est pas du gel : cet essai ne dit rien d'une nuit sous 0 °C." },
-        { "fr": "Protège-le avant la première gelée : voir « Premières gelées »." }
-      ] },
-      "details": {
-        "text": { "fr": "Gao et al. (2022) : un cultivar de C. pubescens et un de C. chinense, jeunes plants de 6 à 8 feuilles, 12 heures à 4 °C. Les feuilles du chinense ont flétri après 6 heures, celles du rocoto n'ont montré aucun flétrissement. L'étude cherchait des gènes, pas la survie d'un plant, et aucun gel n'est testé : dans la grille de l'axe gel du guide, cette mesure est classée E (froid sans gel). Fil Hot-Pain (2017, grade B) : un cultivateur écrit que ses rocotos supportent sans doute une nuit de gel, mais qu'une deuxième ou troisième nuit les tue ; un autre voit les pousses vertes d'un rocoto ligneux mortes après une nuit puis une repousse depuis le tronc. Ce sont des récits, avec des températures approximatives : aucun seuil n'est donné. Aucune étude sur le gel du rocoto n'a été lue, et la revue de Palombo et al. décrit l'espèce comme une plante de milieux sans gel. Le conseil de protéger le plant est une prudence du guide. La page « Le rocoto : lent, frileux de la chaleur, increvable en automne » détaille ces observations.", "sources": [
+        "text": { "fr": "Palombo, Scaldaferro et Carrizo García (2026, revue en préprint, pas encore relue par des pairs, grade B) : milieux montagnards frais, sans gel, aux grands écarts de température ; croissance la meilleure entre 16 et 24 °C vers 2 400 m, net recul au-dessus de 30 °C ; plante vivace productive dix ans ou plus dans des milieux sans gel. Aucune mesure sur un rocoto en pot n'a été lue. Gao et al. (2022) : de jeunes rocotos n'ont pas flétri après 12 heures à 4 °C, mais aucun gel n'est testé, et dans la grille de l'axe gel du guide cette mesure est classée E (froid sans gel). Fil Hot-Pain (2017, grade B) : un cultivateur écrit que ses rocotos supportent sans doute une nuit de gel, mais pas une deuxième ou une troisième ; un autre voit les pousses vertes d'un rocoto ligneux mortes après une nuit, puis une repousse depuis le tronc. Ce sont des récits aux températures approximatives : aucun seuil. Aucune étude sur le gel du rocoto n'a été lue. Salas-Zeta et al. (2026) : 207 à 296 jours jusqu'à la maturité chez 78 rocotos péruviens, point de départ du compte non précisé, un seul site. Le conseil de protéger le plant et celui de prévoir une longue saison sont des prudences du guide. Les chiffres et les récits sont détaillés dans la page du rocoto.", "sources": [
+          { "label": "Palombo, Scaldaferro et Carrizo García (2026), revue sur Capsicum pubescens, préprint EcoEvoRxiv", "url": "https://ecoevorxiv.org/repository/object/13656/download/23979/", "grade": "B" },
           { "label": "Gao et al. (2022), cold-tolerant and cold-sensitive pepper species, Int. J. Mol. Sci. 23(12):6683", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9224482/", "grade": "A" },
           { "label": "Forum Hot-Pain.de (2017), Rocotos / Locotos : wieviel Kälte vertragen sie ?", "url": "https://chiliforum.hot-pain.de/threads/rocotos-locotos-wieviel-kaelte-vertragen-sie.32599/", "grade": "B" },
-          { "label": "Palombo, Scaldaferro et Carrizo García (2026), revue sur Capsicum pubescens, préprint EcoEvoRxiv", "url": "https://ecoevorxiv.org/repository/object/13656/download/23979/", "grade": "B" }
-        ] }
-      }
-    },
-    {
-      "id": "une-plante-qui-prend-son-temps",
-      "icon": "hourglass",
-      "figure": { "value": "207 à 296", "unit": "jours", "label": { "fr": "pour mûrir, chez 78 rocotos du Pérou" } },
-      "title": { "fr": "Une plante qui prend son temps" },
-      "text": { "fr": "Le rocoto est un arbuste de 1 à 3 m qui vit plusieurs années. Il mûrit lentement : prévois une longue saison avant les fruits mûrs." },
-      "details": {
-        "text": { "fr": "Barboza et al. (2022) : arbuste ou plante vivace de 1 à 3 m (parfois 4 m). Salas-Zeta et al. (2026) : 78 rocotos des Andes péruviennes, essai de terrain à 1 296 m dans un climat aride, moyenne de 19,2 °C, jours jusqu'à la maturité de 207 à 296 (moyenne 247,6). Le texte ne dit pas à partir de quel jour le compte commence, et il s'agit d'un seul site et d'une seule saison. Le conseil de prévoir une longue saison est une prudence du guide. Voir « Le cycle complet du piment » et « Quand planter ».", "sources": [
-          { "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/", "grade": "A" },
           { "label": "Salas-Zeta et al. (2026), Morpho-functional profiling of Peruvian Andean Capsicum pubescens germplasm, Plants 15(2):288", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12845375/", "grade": "A" }
         ] }
       }
@@ -124,6 +98,9 @@
   ],
   "related": [
     "le-rocoto-lent-frileux-de-la-chaleur-increvable-en-automne",
+    "autofertilite-allogamie-auto-incompatibilite",
+    "pollinisation-croisee",
+    "domestication-des-capsicum",
     "les-especes-cultivees",
     "le-monde-des-capsicum",
     "especes-sauvages-de-capsicum",
