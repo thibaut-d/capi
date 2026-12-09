@@ -1,0 +1,331 @@
+{
+  "id": "concevoir-une-alimentation-par-meches-sous-une-etagere-basse",
+  "domain": "12-coco",
+  "title": {
+    "fr": "Concevoir une alimentation par mèches sous une étagère basse"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras compter les hauteurs sous une étagère basse, et ce qu’on ignore de la mèche en coco."
+  },
+  "brief": {
+    "fr": "Montage sous étagère basse, sans répéter Culture en coco par mèches, Réserve d’eau, mèches et ollas, Conduire un piment sous étagère. Le calcul de hauteur est de la page (arithmétique), les repères d’eau viennent de Kentucky, WSU, Mashhor (25 contre 15 cm), Thoday (résumé). Aucune marque de coco ni de pot, aucune dose, aucune autonomie promise. Forum E en renfort seulement. Sécurité : règle commune."
+  },
+  "body": [],
+  "related": [
+    "culture-en-coco-par-meches",
+    "reserve-d-eau-meches-et-ollas",
+    "conduire-un-piment-sous-etagere",
+    "cultiver-sur-une-etagere",
+    "bac-auto-irrigant-sip-earthbox",
+    "coco-et-perlite",
+    "fertiliser-en-coco",
+    "accumulation-de-sels",
+    "quel-volume-de-pot",
+    "le-test-du-poids-du-pot",
+    "partir-en-vacances",
+    "securite-electrique-et-eau"
+  ],
+  "tags": [
+    "coco",
+    "meches",
+    "etagere",
+    "faible-entretien"
+  ],
+  "screens": [
+    {
+      "id": "compte",
+      "icon": "ruler",
+      "title": {
+        "fr": "Fais le compte des hauteurs"
+      },
+      "text": {
+        "fr": "Entre deux niveaux, il faut loger le plateau, le réservoir, le pot, le plant et la lampe. Mesure chaque hauteur avant de monter quoi que ce soit."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Mesure la hauteur libre entre deux niveaux"
+          },
+          {
+            "fr": "Retire le plateau et le réservoir"
+          },
+          {
+            "fr": "Retire le pot et son support"
+          },
+          {
+            "fr": "Retire la distance de la lampe : il reste la place du plant"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le calcul est une arithmétique de la page, sans source : hauteur libre moins plateau et réservoir, moins pot, moins distance de la lampe. Aucune source lue ne donne la distance d’une lampe à un piment adulte (voir « Cultiver sur une étagère »). All-America Selections (B) décrit une variété restée à 15 cm ou moins sans tuteur ; l’essai RHS 2023 (B) a mesuré 65 cm pour une variété dite compacte en pots de 7,5 litres. Une variété compacte n’est donc pas forcément basse : voir « Conduire un piment sous étagère »."
+        },
+        "sources": [
+          {
+            "label": "All-America Selections, Pepper QuickFire",
+            "url": "https://all-americaselections.org/product/pepper-quickfire/",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, Chilli pepper trial results 2023",
+            "url": "https://www.rhs.org.uk/plants/trials-awards/plant-trial-results/chilli-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-eau-monte-peu",
+      "icon": "droplet",
+      "title": {
+        "fr": "L’eau ne monte pas haut"
+      },
+      "text": {
+        "fr": "Dans un bac de terre, l’eau monte d’une dizaine de centimètres. Dans la coco, personne ne l’a mesuré : garde la mèche courte."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Bac de terre : environ 10 cm de montée"
+          },
+          {
+            "fr": "Coco : jamais mesuré"
+          },
+          {
+            "fr": "Mèche courte : prudence de la page"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Kentucky AEN-157 (B) : environ 4 pouces, soit une dizaine de centimètres, au-dessus du trou d’écoulement, pour de la terre dans un bac ; ce n’est pas une mesure sur la coco. WSU (B) : une mèche de coton enfoncée d’environ 7 à 8 cm dans la terre. Thoday 1978 (A, résumé seul lu) : la composition, la hauteur et la section d’une mèche décident de l’eau qui arrive à la base d’un substrat peu épais. Un forum allemand (E, un seul avis) juge un écart de 3 à 4 cm facile pour une mèche de verre et 10 cm le maximum. « Garde la mèche courte » est une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "University of Kentucky Extension, AEN-157, Self-Watering Wicking Container (Higgins)",
+            "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/AEN-157-Self-Watering-Wicking-Container--Remediated.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Washington State University Extension, Vacation time and watering containers (2019)",
+            "url": "https://wpcdn.web.wsu.edu/extension/uploads/sites/57/2019/09/Vacation-Time-Watering-Containers.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Thoday 1978, Capillary Irrigation in Shallow Organic Substrates, Acta Horticulturae 82:171-178 (résumé)",
+            "url": "https://doi.org/10.17660/ActaHortic.1978.82.24",
+            "grade": "A"
+          },
+          {
+            "label": "Hot-Pain.de, Bewässerung mit Glasfaserdochten (forum)",
+            "url": "https://chiliforum.hot-pain.de/threads/bewaesserung-mit-glasfaserdochten.497/",
+            "grade": "E"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pot-bas",
+      "icon": "pot",
+      "title": {
+        "fr": "Un pot bas sèche plus vite"
+      },
+      "text": {
+        "fr": "Plus le pot est petit, plus il faut remplir souvent. Dans un essai de serre sur piment, un substrat de 25 cm a été préféré à un de 15 cm."
+      },
+      "details": {
+        "text": {
+          "fr": "WSU (B) : plus le pot est petit, plus il doit être rempli souvent. Mashhor et coll. 2020 (A, Capsicum annuum, serre, pots de 30 cm à réserve de gravier, mélange de trois parts de coco pour une de perlite) : le substrat de 25 cm a été recommandé plutôt que celui de 15 cm. Ce n’est pas un montage à mèche, et rien n’est dit des pots de moins de 15 cm. Un forum (E, un seul cultivateur) dit avoir tenu un piment à 25 cm dans un pot de 7 cm, avec 17 fruits : un avis, sans mesure. Mieux vaut une variété basse qu’un pot trop petit : voir « Quel volume de pot ? »."
+        },
+        "sources": [
+          {
+            "label": "Washington State University Extension, Vacation time and watering containers (2019)",
+            "url": "https://wpcdn.web.wsu.edu/extension/uploads/sites/57/2019/09/Vacation-Time-Watering-Containers.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Mashhor et al. 2020, Pepper in Sub-Irrigated Planter Systems in a Greenhouse (Capsicum annuum L.), Sustainability 12(3):1100",
+            "url": "https://doi.org/10.3390/su12031100",
+            "grade": "A"
+          },
+          {
+            "label": "Hot-Pain.de, Chillipflanzen klein halten ? (forum)",
+            "url": "https://chiliforum.hot-pain.de/threads/chillipflanzen-klein-halten.18597/",
+            "grade": "E"
+          }
+        ]
+      }
+    },
+    {
+      "id": "reservoir-plat",
+      "icon": "container",
+      "title": {
+        "fr": "Un réservoir plat et couvert"
+      },
+      "text": {
+        "fr": "Un réservoir plat, sous le pot, garde la mèche courte. Un trou de trop-plein fixe le niveau de l’eau."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Couvre le réservoir"
+          },
+          {
+            "fr": "Le trop-plein ne goutte ni sur la lampe ni sur une prise"
+          },
+          {
+            "fr": "Un adulte perce le pot et coupe la mèche"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Kentucky AEN-157 (B) : le trou d’écoulement fixe le niveau de l’eau et limite l’excès. Oklahoma State (B, hydroponie en serre) : fermer le réservoir pour que la lumière n’atteigne pas l’eau évite les algues ; couvrir est donc une prudence reprise ici pour un réservoir sous lampe. Que le trop-plein ne doive pas goutter sur la lampe du niveau du dessous est une prudence de la page, tirée de « Cultiver sur une étagère ». Percer et couper la mèche : un adulte."
+        },
+        "sources": [
+          {
+            "label": "University of Kentucky Extension, AEN-157, Self-Watering Wicking Container (Higgins)",
+            "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/AEN-157-Self-Watering-Wicking-Container--Remediated.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Algae Control for Greenhouse Production (HLA-6727, Dunn & Hendrickson, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/algae-control-for-greenhouse-production.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eau-claire",
+      "icon": "drop",
+      "title": {
+        "fr": "Eau claire en bas"
+      },
+      "text": {
+        "fr": "Mets de l’eau claire dans le réservoir. Par prudence, nourris par le dessus : voir « Fertiliser en coco »."
+      },
+      "details": {
+        "text": {
+          "fr": "Mississippi State (B, bac en terreau) : pas d’engrais soluble dans la réserve, il peut faire monter les sels et brûler les racines. Mashhor et coll. 2020 (A, piment) et Montesano et coll. 2015 (A, tomate) : les sels montent vers le dessus avec une réserve en bas. Les sources divergent : Kinoshita et coll. 2012 (A, résumé, tomate, mèche) ont donné un engrais liquide par l’eau d’irrigation et obtenu un meilleur poids de fruits qu’avec un engrais à libération lente, sans comparer la place de l’engrais. Aucune étude ne teste une mèche en coco sur un piment. Un adulte prépare l’engrais."
+        },
+        "sources": [
+          {
+            "label": "Mississippi State University Extension, Subirrigated Containers for the Mississippi Gardener",
+            "url": "https://extension.msstate.edu/publications/subirrigated-containers-for-the-mississippi-gardener",
+            "grade": "B"
+          },
+          {
+            "label": "Mashhor et al. 2020, Pepper in Sub-Irrigated Planter Systems in a Greenhouse (Capsicum annuum L.), Sustainability 12(3):1100",
+            "url": "https://doi.org/10.3390/su12031100",
+            "grade": "A"
+          },
+          {
+            "label": "Montesano et al. 2015, Tensiometer-Based Irrigation Management of Subirrigated Soilless Tomato, Frontiers in Plant Science 6:1150",
+            "url": "https://doi.org/10.3389/fpls.2015.01150",
+            "grade": "A"
+          },
+          {
+            "label": "Kinoshita et al. 2012, controlled release versus liquid fertilizers, tomato, capillary wick irrigation, Acta Horticulturae 927 (résumé)",
+            "url": "https://doi.org/10.17660/actahortic.2012.927.123",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d-abord-le-dessus",
+      "icon": "clock",
+      "title": {
+        "fr": "Les premières semaines, par le dessus"
+      },
+      "text": {
+        "fr": "Arrose d’abord par le dessus, le temps que les racines descendent. Combien de semaines : personne ne l’a mesuré pour une mèche."
+      },
+      "details": {
+        "text": {
+          "fr": "Un fabricant de pots à réserve (D) demande d’arroser régulièrement par le dessus pendant douze semaines, le temps que les racines descendent : c’est son système, des racines qui plongent dans le réservoir, pas une mèche. Aucune source lue ne donne une durée pour une coco à mèches : « plusieurs semaines » est la prudence de la page. Voir « Culture en coco par mèches » pour le détail du montage."
+        },
+        "sources": [
+          {
+            "label": "Fabricant de pots à réserve, brochure du système d’arrosage",
+            "url": "https://media.lechuza.com/lechuza-info-selfwateringsystem_en.pdf",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "combien-de-jours",
+      "icon": "calendar",
+      "title": {
+        "fr": "Combien de jours tient-il ?"
+      },
+      "text": {
+        "fr": "Personne n’a mesuré la durée d’un réservoir sous un piment en coco. Regarde le niveau, et soupèse le pot."
+      },
+      "details": {
+        "text": {
+          "fr": "UF IFAS (B) : une mèche depuis un réservoir plus haut ajoute environ deux semaines pour des plantes d’intérieur, ce qui ne s’applique ni à un réservoir plat ni à un piment. Mississippi State (B) conseille de remplir chaque jour la réserve de ses bacs à légumes. WSU (B) : plus le pot est petit, plus on remplit souvent. Ces chiffres ne sont pas une autonomie à promettre : voir « Partir en vacances » et « Réserve d’eau, mèches et ollas »."
+        },
+        "sources": [
+          {
+            "label": "University of Florida IFAS, Vacation plant care",
+            "url": "https://gardeningsolutions.ifas.ufl.edu/design/outdoor-living/vacation-plant-care/",
+            "grade": "B"
+          },
+          {
+            "label": "Mississippi State University Extension, Subirrigated Containers for the Mississippi Gardener",
+            "url": "https://extension.msstate.edu/publications/subirrigated-containers-for-the-mississippi-gardener",
+            "grade": "B"
+          },
+          {
+            "label": "Washington State University Extension, Vacation time and watering containers (2019)",
+            "url": "https://wpcdn.web.wsu.edu/extension/uploads/sites/57/2019/09/Vacation-Time-Watering-Containers.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eau-et-prises",
+      "icon": "shield",
+      "title": {
+        "fr": "Eau, prises et lampes"
+      },
+      "text": {
+        "fr": "Un adulte perce, coupe et branche. Le réservoir et son trop-plein restent loin des prises et de la lampe du dessous."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Si de l’eau touche une prise ou un câble, n’y touche plus et préviens un adulte."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Voir « Sécurité électrique et eau » : un adulte branche, l’eau reste loin des prises. Une lampe chaude et mouillée, un pot plein sur une étagère : prudences de « Cultiver sur une étagère », sans source lue pour les étagères. Fixer l’étagère au mur et mettre les pots lourds en bas sont des prudences de cette page voisine."
+        },
+        "sources": [
+          {
+            "label": "Ohio State University Extension, Grounding and GFCI protection (AEX-790.21, 2015)",
+            "url": "https://ohioline.osu.edu/factsheet/aex-79021",
+            "grade": "B"
+          },
+          {
+            "label": "Electrical Safety First, Staying safe in the garden",
+            "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety",
+            "grade": "C"
+          }
+        ]
+      }
+    }
+  ]
+}

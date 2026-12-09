@@ -555,3 +555,25 @@ grade A à C lue ne décrit les signes d'une coco trop sèche, et aucune étude 
   · Droits : **inspiration seule** · Lu (HTML, `curl`, `tmp/terreau2-src/ms.txt`) · Pages : « Culture en coco par mèches »
   · Ce qu'on y prend : pas d'engrais soluble dans le réservoir d'un bac sub-irrigué, il peut faire monter les sels solubles et brûler les racines ; engrais granulé en bande sur le dessus. Bac en terreau, pas une coco à mèches.
 - Pujara et Sonkusare 2025 : grade ramené de A à E dans les pages (préimpression incohérente). Mashhor et al. 2020 : le substrat de 25 cm est recommandé plutôt que celui de 15 cm, la page « Culture en coco par mèches » ne conseille donc plus de pot bas.
+
+## Pages « Table à marée : coco ou terre ? » et « Concevoir une alimentation par mèches sous une étagère basse » (2026-12-10, lot part5)
+
+Aucun DOI n'a de champ `updated-by` dans Crossref (contrôle du jour, script `tmp/part5-crossref.mjs`). Droits : inspiration seule.
+
+### Table à marée : coco ou terre ?
+
+- [Schulker et coll. 2021, Agronomy 11(7):1355](https://doi.org/10.3390/agronomy11071355) — A · texte lu via WebFetch (mdpi.com) · tourbe, coco, écorce de pin, tubes de 5 cm, inondation par le bas sur 2, 20 et 35 mm, humidités de départ 33, 50, 67 % : coco la plus hydratée à 50 % ou moins, tourbe très sèche sans captation à 2 mm, écart entre 5 et 60 minutes négligeable ; laboratoire, aucune plante, quelques écarts texte/tableaux.
+- [UMass Extension, Subirrigation for Greenhouse Crops (Cox)](https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/subirrigation-for-greenhouse-crops) — B · 403 en WebFetch, lu avec `scripts/fetch-with-chrome.mjs` (`tmp/part5-umass-sub.html`) · banc à marée, poinsettias en mélange tourbe, EC la plus haute près du dessus, sels qui s'accumulent, propreté, pots de tailles différentes dans des zones séparées.
+- Reprises sans relecture : UC IPM Aeration deficit (B) et Maryland Overwatered indoor plants (B), pages Racines asphyxiées ; Gohardoust 2020 (A), page Coco et perlite ; Oklahoma State HLA-6728 (B), page Flux et reflux ; Mashhor 2020 et Montesano 2015 (A), page Culture en coco par mèches ; Purdue et RHS (B), page Choisir son mode de culture ; Ohio State AEX-790.21 (B) et Electrical Safety First (C), page Sécurité électrique et eau.
+- Forum ILGM (déjà cité plus haut dans ce dossier, E) : repris en détails seulement, jamais seul pour un fait visible.
+
+### Concevoir une alimentation par mèches sous une étagère basse
+
+- [Thoday 1978, Acta Horticulturae 82:171-178](https://doi.org/10.17660/ActaHortic.1978.82.24) — A · résumé seul lu (WebFetch, ishs.org/ishs-article/82_24) · bac de 5 cm de compost, mèches, effet de la composition, de la hauteur et de la section de la mèche sur l'eau livrée à la base ; texte intégral non lu.
+- Reprises de la section « Culture en coco par mèches » et de la page Réserve d'eau, mèches et ollas, sans relecture : Kentucky AEN-157 (B), WSU Vacation time (B), UF IFAS Vacation plant care (B), Mississippi State (B), Mashhor 2020 (A, 25 cm contre 15 cm), Kinoshita 2012 (A, résumé), brochure du fabricant de pots à réserve (D), forum Hot-Pain.de (E, deux fils), AGS QuickFire et RHS essai 2023 (B), Oklahoma State HLA-6727 algues (B).
+
+### Tentés sans succès (lot part5)
+
+- NC State, fiches « subirrig » et « ebb flo » (hortscans.ces.ncsu.edu) : PDF scannés, sans texte lisible en WebFetch : non citées.
+- University of Arkansas, greenhouse.hosted.uark.edu/Unit09/Section06.html : 403 en WebFetch et avec Chrome : non citée.
+- Aucune source lue ne met de la terre de jardin sur une table à marée, ni ne mesure une mèche en coco sous un piment.

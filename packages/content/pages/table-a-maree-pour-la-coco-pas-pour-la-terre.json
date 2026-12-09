@@ -1,0 +1,327 @@
+{
+  "id": "table-a-maree-pour-la-coco-pas-pour-la-terre",
+  "domain": "12-coco",
+  "title": {
+    "fr": "Table à marée : coco ou terre ?"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras pourquoi une table à marée dépend du substrat, et ce que personne n’a mesuré pour un piment."
+  },
+  "brief": {
+    "fr": "Angle coco contre terre, sans refaire Flux et reflux (ebb-and-flow, hydro). Sources lues : Schulker 2021 (laboratoire, pas de plante), UMass Cox (poinsettias en mélange tourbe, sels en haut, propreté), UC IPM et Maryland (asphyxie), Gohardoust (déjà dans Coco et perlite). La terre de jardin : aucune source lue, dit comme tel. Forum ILGM (E) en détails seulement. Aucun chiffre de piment. Sécurité : règle commune de Sécurité électrique et eau."
+  },
+  "body": [],
+  "related": [
+    "ebb-and-flow",
+    "cultiver-en-coco",
+    "coco-et-perlite",
+    "coco-trop-humide",
+    "racines-asphyxiees",
+    "ec-en-coco",
+    "rincer-la-coco",
+    "accumulation-de-sels",
+    "choisir-son-terreau",
+    "le-test-du-poids-du-pot",
+    "securite-electrique-et-eau",
+    "hydroponie-ou-coco"
+  ],
+  "tags": [
+    "coco",
+    "table-a-maree",
+    "substrat",
+    "irrigation"
+  ],
+  "screens": [
+    {
+      "id": "meme-bac",
+      "icon": "droplet",
+      "title": {
+        "fr": "Le même bac, deux substrats"
+      },
+      "text": {
+        "fr": "Une table à marée inonde les pots, puis se vide. Ce que le substrat garde d’eau et d’air entre deux inondations change tout."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Inondation : le substrat boit par le bas"
+          },
+          {
+            "fr": "Vidange : l’eau repart et l’air revient"
+          },
+          {
+            "fr": "Entre les deux : le substrat garde plus ou moins d’eau"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le principe du bac inondé puis vidé est dans « Flux et reflux (ebb and flow) ». UMass Extension (B) : dans un banc à marée, la solution inonde le banc puis revient à la cuve par pompage. Les pots de tailles différentes ne s’y gorgent pas à la même vitesse. Le choix du substrat est donc un choix de système, pas seulement de confort d’arrosage. Cette page ne traite que de la coco et de la terre."
+        },
+        "sources": [
+          {
+            "label": "UMass Extension, Subirrigation for Greenhouse Crops (Cox)",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/subirrigation-for-greenhouse-crops",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)",
+            "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "coco-boit",
+      "icon": "drop",
+      "title": {
+        "fr": "La coco boit par le bas"
+      },
+      "text": {
+        "fr": "Au laboratoire, de la coco assez sèche a repris l’eau par le bas, là où de la tourbe très sèche la refusait. Cinq minutes d’inondation ont presque autant donné qu’une heure."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Coco : reprend l’eau même assez sèche"
+          },
+          {
+            "fr": "Tourbe très sèche : refuse l’eau"
+          },
+          {
+            "fr": "Durée d’inondation : peu d’effet dans ce test"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Schulker et coll. 2021 (A, Université d’État de Caroline du Nord) : tourbe, coco et écorce de pin dans des tubes de 5 cm (environ 200 mL), inondés par le bas sur 2, 20 ou 35 mm d’eau, avec des humidités de départ de 33, 50 et 67 %. La coco a eu la plus forte teneur en eau quand elle partait à 50 % ou moins ; la tourbe très sèche n’a rien pris à 2 mm. Entre 5 et 60 minutes d’inondation, la différence de captation est « négligeable » selon les auteurs. Limites : laboratoire, aucune plante, une seule provenance par substrat, quelques écarts entre le texte et ses tableaux. Rien sur un pot de balcon ni sur un piment."
+        },
+        "sources": [
+          {
+            "label": "Schulker et coll. 2021, Substrate Water Capture in Common Greenhouse Substrates, Agronomy 11(7):1355",
+            "url": "https://doi.org/10.3390/agronomy11071355",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trop-mouillee",
+      "icon": "drop",
+      "title": {
+        "fr": "Trop d’inondations, trop d’eau"
+      },
+      "text": {
+        "fr": "Plus tu inondes, moins la coco a le temps de se vider. Un pot toujours mouillé prive les racines d’air."
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM (B) : un manque d’oxygène dans la zone des racines les asphyxie, et l’excès d’eau y contribue. Maryland (B) : l’excès d’eau réduit l’oxygène et abîme les racines fines. Que la coco reste mouillée si on inonde trop souvent est une déduction de la page : aucun essai lu ne mesure la fréquence d’inondation d’un pot de coco. Des cultivateurs de forum (E) disent que la coco pure retient trop d’eau pour le rythme prévu pour des billes d’argile et conseillent d’espacer les inondations. Voir « Coco trop humide » et « Racines asphyxiées » pour les signes."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Aeration deficit",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/ENVIRON/aeration.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Overwatered indoor plants (2023)",
+            "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "perlite-pot",
+      "icon": "pot",
+      "title": {
+        "fr": "Un pot qui draine mieux"
+      },
+      "text": {
+        "fr": "Mêler de la perlite à la coco laisse l’eau partir plus vite, dans les mesures de laboratoire. Aucune proportion n’est prouvée pour un piment."
+      },
+      "details": {
+        "text": {
+          "fr": "Gohardoust et coll. 2020 (A, colonnes de laboratoire, sans plante, un seul lot de coco) : l’eau traverse la coco seule à environ 56 cm par heure, un mélange moitié coco moitié perlite à 165, la perlite seule à 305. Cela ne dit pas à quelle vitesse un pot sèche. Oklahoma State (B) : la perlite, légère, est emportée ou flotte dans un bac inondé en vrac : par prudence, le niveau de l’eau reste sous le bord des pots, ce que la page ne tire d’aucune source. Des cultivateurs (E) citent 50 à 65 % de perlite : aucune source de grade A à C ne le confirme pour un piment. Voir « Coco et perlite »."
+        },
+        "sources": [
+          {
+            "label": "Gohardoust, Bar-Tal, Effati et Tuller 2020, Properties of Organic and Mineral Soilless Culture Substrates and Mixtures, Agronomy 10(9):1403",
+            "url": "https://doi.org/10.3390/agronomy10091403",
+            "grade": "A"
+          },
+          {
+            "label": "Oklahoma State University Extension, Soilless Growing Mediums (HLA-6728, Thakulla, Dunn & Hu, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/soilless-growing-mediums.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "et-la-terre",
+      "icon": "tree",
+      "title": {
+        "fr": "Et la terre ?"
+      },
+      "text": {
+        "fr": "Des producteurs de poinsettias inondent des pots de mélange à base de tourbe. La terre du jardin n’est pas faite pour les pots, et personne ne l’a testée ainsi."
+      },
+      "details": {
+        "text": {
+          "fr": "UMass Extension (Cox, B) : les poinsettias y sont irrigués par le bas dans un mélange « peat-lite », sans terre ; l’auteur décrit ses propres essais et ce qu’il voit chez des producteurs. Purdue et RHS (B) : un bon mélange de pot garde des vides d’air, ce que la terre de jardin n’est pas faite pour offrir (voir « Choisir son terreau »). Aucune source lue ne met de la terre de jardin sur une table à marée, ni un terreau du commerce avec un piment. La phrase « pas pour la terre » vaut donc pour la terre de jardin en pot, par prudence, pas comme un résultat mesuré."
+        },
+        "sources": [
+          {
+            "label": "UMass Extension, Subirrigation for Greenhouse Crops (Cox)",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/subirrigation-for-greenhouse-crops",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, Peat-free compost choices",
+            "url": "https://www.rhs.org.uk/soil-composts-mulches/peat-free",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-sel-monte",
+      "icon": "flask",
+      "title": {
+        "fr": "Le sel monte, l’eau voyage"
+      },
+      "text": {
+        "fr": "En arrosant par le bas, les sels de l’engrais montent vers le dessus du pot. L’eau qui repasse d’un pot à l’autre peut aussi porter une maladie."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Un adulte mesure l’EC de temps en temps"
+          },
+          {
+            "fr": "Rince le dessus du pot : voir « Rincer la coco »"
+          },
+          {
+            "fr": "Lave la cuve et le bac entre deux cultures"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass Extension (B) : le substrat accumule des sels en irrigation par le bas, la conductivité est la plus haute près du dessus à cause de l’évaporation, et il faut mesurer l’EC régulièrement ; la propreté du système compte pour éviter maladies et insectes. Mashhor et coll. 2020 (A, piment, serre, pots à réserve) et Montesano et coll. 2015 (A, tomate) : les sels s’accumulent vers le haut. Oklahoma State (B) : dans un système qui partage l’eau, des maladies des racines comme fusarium et verticillium peuvent se propager vite. Un adulte gère les produits. Voir « EC en coco » et « Rincer la coco »."
+        },
+        "sources": [
+          {
+            "label": "UMass Extension, Subirrigation for Greenhouse Crops (Cox)",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/subirrigation-for-greenhouse-crops",
+            "grade": "B"
+          },
+          {
+            "label": "Mashhor et al. 2020, Pepper in Sub-Irrigated Planter Systems in a Greenhouse (Capsicum annuum L.), Sustainability 12(3):1100",
+            "url": "https://doi.org/10.3390/su12031100",
+            "grade": "A"
+          },
+          {
+            "label": "Montesano et al. 2015, Tensiometer-Based Irrigation Management of Subirrigated Soilless Tomato, Frontiers in Plant Science 6:1150",
+            "url": "https://doi.org/10.3389/fpls.2015.01150",
+            "grade": "A"
+          },
+          {
+            "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)",
+            "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pompe-et-eau",
+      "icon": "shield",
+      "title": {
+        "fr": "Pompe et eau : un adulte"
+      },
+      "text": {
+        "fr": "La pompe et la minuterie sont tout près de l’eau. Un adulte les branche sur une prise protégée par un différentiel."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Si de l’eau touche une prise ou un câble, n’y touche plus et préviens un adulte."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Cet écran reprend « Sécurité électrique et eau » : Ohio State Extension (B), un différentiel (GFCI) coupe le courant en cas de fuite et se teste ; Electrical Safety First (C), l’eau et l’électricité ne vont pas ensemble. Débrancher avant de toucher au bac, parce qu’une minuterie peut relancer la pompe seule, est une prudence de la page. L’enfant regarde sans toucher aux prises."
+        },
+        "sources": [
+          {
+            "label": "Ohio State University Extension, Grounding and GFCI protection (AEX-790.21, 2015)",
+            "url": "https://ohioline.osu.edu/factsheet/aex-79021",
+            "grade": "B"
+          },
+          {
+            "label": "Electrical Safety First, Staying safe in the garden",
+            "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-ignore",
+      "icon": "search",
+      "title": {
+        "fr": "Ce que personne n’a mesuré"
+      },
+      "text": {
+        "fr": "Aucun essai ne place un piment sur une table à marée avec de la coco. Le bon rythme se cherche avec ton pot."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Rythme d’inondation pour un piment : inconnu"
+          },
+          {
+            "fr": "Proportion de perlite : aucune prouvée"
+          },
+          {
+            "fr": "Pour juger : soupèse le pot et touche la coco"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune source lue ne donne un rythme d’inondation, une durée ni une proportion de perlite pour un piment sur table à marée. La page « Flux et reflux » le dit déjà : la marée est présentée comme adaptée aux grandes plantes à fruits, sans essai sur piment. Pour juger l’humidité d’un pot, voir « Le test du poids du pot » : c’est un geste du guide, non une méthode validée pour la marée."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)",
+            "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Florida IFAS Extension, Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "C"
+          }
+        ]
+      }
+    }
+  ]
+}

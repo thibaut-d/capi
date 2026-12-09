@@ -1,0 +1,294 @@
+{
+  "id": "hydroponie-ou-living-soil",
+  "domain": "14-hydroponie",
+  "title": {
+    "fr": "Hydroponie ou living soil ?"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu verras ce qui sépare nourrir la plante et nourrir le sol, et ce que personne n’a comparé."
+  },
+  "brief": {
+    "fr": "Comparaison directe sans classement, après Choisir son mode de culture et Rendements par système. Axe : biologie, vitesse, suivi, bêtes ; pas le climat (voir Hydroponie ou pleine terre). Évidence : Gartmann (bioponie, laitue, 72 %), Tong (poivron doux), Mejia Guerra (mélange réutilisé, pas de piment), Nebraska (champs, lenteur). Le « sol » de Gartmann est un substrat organique en film d’eau avec solution minérale : pas un sol vivant, donc non repris. Aucun essai piment fort. Sécurité : règle commune plus gants et œil."
+  },
+  "body": [],
+  "related": [
+    "choisir-son-mode-de-culture",
+    "rendements-par-systeme-ce-que-disent-les-etudes",
+    "qu-est-ce-que-le-living-soil",
+    "bioponie-hydroponie-organique",
+    "arroser-un-living-soil",
+    "living-soil-en-bac-interieur",
+    "pourquoi-choisir-l-hydroponie",
+    "algues-en-hydroponie",
+    "panne-de-pompe",
+    "hydroponie-ou-pleine-terre",
+    "utiliser-des-gants",
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "securite-electrique-et-eau"
+  ],
+  "tags": [
+    "hydroponie",
+    "living-soil",
+    "comparaison"
+  ],
+  "screens": [
+    {
+      "id": "deux-facons",
+      "icon": "scales",
+      "title": {
+        "fr": "Nourrir la plante ou le sol"
+      },
+      "text": {
+        "fr": "En hydroponie, on nourrit la plante avec un engrais dans l’eau. En sol vivant, on nourrit la terre et ceux qui y vivent."
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (B) : l’hydroponie est la culture dans une solution nutritive, avec ou sans support. Minnesota (B) : un sol vivant est un écosystème où bactéries et champignons décomposent les restes de plantes et d’animaux, qui deviennent des nutriments. « Living soil » est l’expression des cultivateurs : voir « Qu’est-ce que le living soil ? ». Cette page ne classe rien."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)",
+            "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Living soil, healthy garden",
+            "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vitesse",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Des jours contre des saisons"
+      },
+      "text": {
+        "fr": "L’hydroponie se règle en quelques jours, et une erreur se voit vite. Un sol vivant se construit en saisons."
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State (B) : les systèmes hydroponiques tolèrent moins les erreurs que la terre, et un problème de nutriments donne vite des symptômes. Nebraska (B, champs et fumier de ferme) : viser 1 % de matière organique de plus est réaliste sur dix ans, pas sur un an. Pour un sol vivant en pot ou au jardin, aucune vitesse n’est mesurée : le sens pour un piment est une déduction de la page."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Hydroponics systems and principles of plant nutrition",
+            "url": "https://extension.psu.edu/hydroponics-systems-and-principles-of-plant-nutrition-essential-nutrients-function-deficiency-and-excess",
+            "grade": "B"
+          },
+          {
+            "label": "University of Nebraska-Lincoln, Building soil organic matter takes time",
+            "url": "https://water.unl.edu/article/animal-manure-management/building-soil-organic-matter-takes-time",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mesurer",
+      "icon": "flask",
+      "title": {
+        "fr": "Mesurer ou toucher"
+      },
+      "text": {
+        "fr": "En hydroponie, on lit l’EC et le pH avec un appareil. En sol vivant, on touche la terre, on soupèse le pot et on regarde la plante."
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (B) : l’EC et le pH se mesurent dans la solution : voir « EC en hydroponie » et « pH en hydroponie ». Pour le sol vivant, « Arroser un sol vivant » reprend des gestes du terreau (toucher, soupeser), conseillés par des vendeurs (D) : un fabricant les juge moins fiables dans un grand pot. Minnesota (B) : un test de sol rend le pH, les nutriments et la matière organique. Aucune de ces méthodes n’est comparée à l’autre sur un piment."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Living soil, healthy garden",
+            "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bioponie",
+      "icon": "recycle",
+      "title": {
+        "fr": "Entre les deux : la bioponie"
+      },
+      "text": {
+        "fr": "La bioponie nourrit une culture sans terre avec de la matière organique. Pour la laitue, elle a donné environ 72 % de la récolte minérale."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Laitue : environ 72 % de la récolte minérale"
+          },
+          {
+            "fr": "Poivron doux : moins de fruits, poids proche"
+          },
+          {
+            "fr": "Piment fort : aucun essai"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Gartmann et coll. 2023 (A, laitue, Suisse, trois essais de 26 jours) : bioponie à environ 72 % du rendement de l’hydroponie minérale. Tong et coll. 2021 (A, poivron doux, Johannesburg, une saison) : compost fermenté dans le substrat, 2,6 fruits par plant contre 8,4 en minéral, poids non clairement différent. Aucun de ces chiffres ne vaut pour un piment fort. Voir « Bioponie : hydroponie organique », qui la range comme voie d’expert."
+        },
+        "sources": [
+          {
+            "label": "Gartmann et coll. 2023, Bioponics, Agronomy 13(6):1436",
+            "url": "https://doi.org/10.3390/agronomy13061436",
+            "grade": "A"
+          },
+          {
+            "label": "Tong, Whitehead et Fawole 2021, hydroponie bokashi et conventionnelle (poivron), Plants 10(7):1281",
+            "url": "https://doi.org/10.3390/plants10071281",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "reutiliser",
+      "icon": "recycle",
+      "title": {
+        "fr": "Un mélange réutilisé, en serre"
+      },
+      "text": {
+        "fr": "En serre, un mélange de vers de compost et de coco a servi quatre cultures de suite. Il fallait y ajouter des apports organiques."
+      },
+      "details": {
+        "text": {
+          "fr": "Mejia Guerra et coll. 2018 (A, université d’Almería, serre) : melon, tomate, melon puis laitue, racines laissées en place, thé de lombricompost ; le mélange 40/60 a gardé de bonnes propriétés pour plus de quatre cultures avec des suppléments organiques, alors que les ions du substrat passaient sous les valeurs idéales. Ce ne sont ni des piments ni un pot de balcon."
+        },
+        "sources": [
+          {
+            "label": "Mejia Guerra, Salas Sanjuán et López 2018, Food Science & Nutrition 6(8):2066-2078",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261231/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "betes-et-algues",
+      "icon": "eye",
+      "title": {
+        "fr": "Moucherons ou algues"
+      },
+      "text": {
+        "fr": "Un sol vivant en pièce fermée attire des moucherons si le compost est jeune. Une cuve d’hydroponie peut verdir et tomber en panne de pompe."
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM (B) : les larves de moucherons du terreau mangent le compost, le paillis et les poils racinaires, et les composts non finis sont des lieux de ponte favoris. Oklahoma State (B) : l’eau qui reçoit de la lumière et de l’engrais verdit d’algues ; UF IFAS (C) : sans pompe, les racines de certains systèmes manquent d’eau ou d’air. Voir « Sol vivant en bac intérieur », « Algues en hydroponie » et « Panne de pompe »."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Fungus gnats",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/fungus-gnats/",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Algae Control for Greenhouse Production (HLA-6727, Dunn & Hendrickson, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/algae-control-for-greenhouse-production.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Florida IFAS Extension, Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pour-ton-piment",
+      "icon": "chili",
+      "title": {
+        "fr": "Et pour ton piment ?"
+      },
+      "text": {
+        "fr": "Personne n’a comparé un sol vivant et l’hydroponie sur un piment. Choisis ce que tu préfères surveiller : un réservoir ou un sol."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Hydroponie : EC, pH, pompe, algues"
+          },
+          {
+            "fr": "Sol vivant : compost, paillis, humidité, moucherons"
+          },
+          {
+            "fr": "Aucune des deux n’est prouvée meilleure pour un piment"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune source lue ne compare ces deux voies sur un piment, doux ou fort. Les lignes viennent des pages « Pourquoi choisir l’hydroponie ? », « Sol vivant en bac intérieur » et « Bioponie ». Elles décrivent ce que chacune demande, pas laquelle donne plus de fruits. Pour un système précis, voir « Quel système pour un piment ? »."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)",
+            "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Living soil, healthy garden",
+            "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Hydroponics systems and principles of plant nutrition",
+            "url": "https://extension.psu.edu/hydroponics-systems-and-principles-of-plant-nutrition-essential-nutrients-function-deficiency-and-excess",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "glove",
+      "title": {
+        "fr": "Pompe d’un côté, compost de l’autre"
+      },
+      "text": {
+        "fr": "Un adulte branche la pompe loin de l’eau, et met des gants pour toucher le compost. Ensuite, il se lave les mains."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Si de la poussière ou du liquide touche l’œil : rince tout de suite à l’eau, et appelle un adulte en même temps. Ne frotte pas ton œil."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Voir « Sécurité électrique et eau » (Ohio State, B) pour la pompe sur prise protégée, « Utiliser des gants » et FS-1077 de l’Université du Maryland (B) pour les gants et les mains lavées après le compost et avant de manger. Aucun produit n’est destiné à l’enfant. Une pompe ou un câble mouillé : n’y touche plus et préviens un adulte."
+        },
+        "sources": [
+          {
+            "label": "Ohio State University Extension, Grounding and GFCI protection (AEX-790.21, 2015)",
+            "url": "https://ohioline.osu.edu/factsheet/aex-79021",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, FS-1077, Food safety in your school gardens, classrooms and greenhouses",
+            "url": "https://extension.umd.edu/resource/food-safety-your-school-gardens-classrooms-and-greenhouses-fs-1077",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

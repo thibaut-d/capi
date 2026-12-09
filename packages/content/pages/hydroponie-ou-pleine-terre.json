@@ -1,0 +1,320 @@
+{
+  "id": "hydroponie-ou-pleine-terre",
+  "domain": "14-hydroponie",
+  "title": {
+    "fr": "Hydroponie ou pleine terre ?"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu verras ce que chacune demande, et ce que les rares essais sur piment disent vraiment."
+  },
+  "brief": {
+    "fr": "Comparaison directe sans classement, après Choisir son mode de culture et Rendements par système. Essais lus : Hernández 2026 (tunnel contre champ, confondu), Chakravarti 2025 (bouteilles contre terre, sens contraire, terre mal décrite), Barbosa 2015 (laitue, modélisation, énergie), Ropokis (poivron doux, froid). Aucun chiffre de poivron valable pour un piment fort. Gardée séparée de Hydroponie ou living soil : l’axe est le climat, la place, l’énergie, pas la biologie du sol."
+  },
+  "body": [],
+  "related": [
+    "choisir-son-mode-de-culture",
+    "rendements-par-systeme-ce-que-disent-les-etudes",
+    "pourquoi-choisir-l-hydroponie",
+    "cultiver-en-pleine-terre",
+    "quel-systeme-pour-un-piment",
+    "hydroponie-ou-coco",
+    "hydroponie-ou-living-soil",
+    "panne-de-pompe",
+    "securite-electrique-et-eau"
+  ],
+  "tags": [
+    "hydroponie",
+    "pleine-terre",
+    "comparaison"
+  ],
+  "screens": [
+    {
+      "id": "deux-voies",
+      "icon": "scales",
+      "title": {
+        "fr": "Deux façons de nourrir les racines"
+      },
+      "text": {
+        "fr": "En pleine terre, les racines vivent dans le sol du jardin. En hydroponie, elles reçoivent l’eau et l’engrais sans terre."
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (B) définit l’hydroponie comme la culture dans une solution nutritive, avec ou sans support. La pleine terre est celle du jardin : voir « Cultiver en pleine terre ». Cette page ne classe rien : elle compare ce que chaque voie demande et ce que les essais lus ont mesuré. La page « Choisir son mode de culture » compare les cinq modes par critères."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)",
+            "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-que-donne-la-terre",
+      "icon": "tree",
+      "title": {
+        "fr": "Ce que la terre apporte"
+      },
+      "text": {
+        "fr": "Au jardin, pas de pompe ni de courant, et la terre amortit des erreurs. Il faut du soleil, une terre qui draine et un coin libre."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Au moins 6 heures de soleil direct"
+          },
+          {
+            "fr": "Une terre où l’eau ne stagne pas"
+          },
+          {
+            "fr": "Pas de tomates, piments ni aubergines ici depuis 3 ou 4 ans"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Maryland (B) : au moins 6 heures de soleil direct, de préférence 8 à 10, et un sol bien drainé. Minnesota (B) : un endroit sans tomates, pommes de terre, piments ni aubergines depuis trois ou quatre ans. Penn State (B) : les systèmes hydroponiques tolèrent moins les erreurs que la terre. Oklahoma State (B) : ne pas négliger la culture en sol, il faut une bonne raison de choisir l’hydroponie. Ces fiches parlent de jardins, pas d’un piment sur un balcon."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Growing peppers in a home garden (2024)",
+            "url": "https://extension.umd.edu/resource/growing-peppers-home-garden",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Hydroponics systems and principles of plant nutrition",
+            "url": "https://extension.psu.edu/hydroponics-systems-and-principles-of-plant-nutrition-essential-nutrients-function-deficiency-and-excess",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)",
+            "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-que-donne-l-eau",
+      "icon": "drop",
+      "title": {
+        "fr": "Ce que l’hydroponie apporte"
+      },
+      "text": {
+        "fr": "Tu règles toi-même l’engrais et le pH, sans désherbage. Elle marche sans bonne terre, mais les gros rendements annoncés ne sont pas garantis."
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (B) liste plus de maîtrise des nutriments et du pH, moins de maladies et d’insectes venus du sol, pas de désherbage, et un usage possible là où le sol ne convient pas. UMass Extension (B) écrit que des rendements supérieurs sont souvent rapportés alors que des rendements équivalents devraient être possibles en culture conventionnelle. Oklahoma State : aucune preuve concluante qu’un légume hydroponique soit plus nutritif. Ces sources visent surtout la serre et la production. Voir « Pourquoi choisir l’hydroponie ? »."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)",
+            "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Extension, Hydroponic Systems (Bartok, 2009)",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/hydroponic-systems",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Hydroponics systems and principles of plant nutrition",
+            "url": "https://extension.psu.edu/hydroponics-systems-and-principles-of-plant-nutrition-essential-nutrients-function-deficiency-and-excess",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-climat",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Le climat compte autant"
+      },
+      "text": {
+        "fr": "Au Mexique, des piments en sacs sous un tunnel ont moins donné que des piments en pleine terre. Chaleur, lumière et sacs changeaient en même temps."
+      },
+      "details": {
+        "text": {
+          "fr": "Hernández Hernández et coll. 2026 (A) : cinq génotypes de Capsicum annuum (dont un serrano, dont les auteurs ne mesurent pas la force), une saison, tunnel simple à ventilation limitée (maximum de 48,8 °C) avec sacs de roche volcanique, contre pleine terre. Récolte par plant de 34 à 64 % plus basse sous le tunnel. Les auteurs ne l’attribuent pas à l’hydroponie : le système n’était pas répété et le climat, la densité et la conduite différaient. Ropokis et coll. 2019 (A, poivron doux, Grèce) : une serre peu chauffée a perdu un tiers à la moitié de sa récolte avec le même système. Voir « Rendements par système »."
+        },
+        "sources": [
+          {
+            "label": "Hernández Hernández et coll. 2026, Capsicum annuum en plein champ et en tunnel hydroponique, Horticulturae 12(6):655",
+            "url": "https://doi.org/10.3390/horticulturae12060655",
+            "grade": "A"
+          },
+          {
+            "label": "Ropokis et coll. 2019, température et greffage, poivron doux hydroponique, Agronomy 9(2):110",
+            "url": "https://doi.org/10.3390/agronomy9020110",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "essai-inde",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Un essai en sens inverse"
+      },
+      "text": {
+        "fr": "En Inde, sur un balcon, des piments en terre ont donné 50 à 60 % de moins que des piments en eau. La terre et son engrais sont mal décrits."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Capsicum annuum, 20 plants par montage"
+          },
+          {
+            "fr": "Un seul site, un seul essai"
+          },
+          {
+            "fr": "Piment fort ou doux : non précisé"
+          },
+          {
+            "fr": "Sens contraire de l’essai du Mexique"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Chakravarti et coll. 2025 (A) : Capsicum annuum, 140 jours, 20 plants par montage (bouteilles recyclées sans pompe, bac avec pompe à air, terre de pépinière), balcon à Kolkata, essai répété trois fois selon l’article. Les plants en terre ont eu 50 à 60 % de rendement en moins et ont mis plus longtemps à fleurir et mûrir ; la capsaïcine, mesurée par l’absorbance d’un extrait, était plus haute en eau : mesure simple, à lire avec prudence. L’article ne dit pas si ces piments sont forts, ni la taille du pot, ni l’engrais donné à la terre, et ses auteurs expliquent l’écart par le manque d’eau du sol. Un seul site, un seul essai."
+        },
+        "sources": [
+          {
+            "label": "Chakravarti et coll. 2025, Capsicum annuum en bouteilles recyclées contre terre, Explora: Environment and Resource 2(3)",
+            "url": "https://doi.org/10.36922/EER025250050",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eau-et-energie",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Eau et énergie : un calcul"
+      },
+      "text": {
+        "fr": "Pour la laitue en serre, un calcul donne bien moins d’eau en hydroponie, mais bien plus d’énergie. La pompe pèse peu : c’est le chauffage et le froid."
+      },
+      "details": {
+        "text": {
+          "fr": "Barbosa et coll. 2015 (A, modélisation, pas une mesure) : laitue, Yuma (Arizona), serre hypothétique de 815 m² en film d’eau contre champ. Hydroponie : 41 kg par m² et par an, 20 L d’eau par kg, 90 000 kJ par kg, dont 74 000 pour chauffer et refroidir, 15 000 pour l’éclairage et 640 pour les pompes. Champ : 3,9 kg par m² et par an, 250 L par kg, 1 100 kJ par kg. Les auteurs concluent que la laitue hydroponique n’y est pas plus durable, sauf énergie bien moins chère. Seules les énergies directes sont comptées. Pour un balcon ou une étagère, personne n’a calculé."
+        },
+        "sources": [
+          {
+            "label": "Barbosa et coll. 2015, Lettuce grown hydroponically and conventionally: land, water and energy (modélisation), Int. J. Environ. Res. Public Health 12(6):6879",
+            "url": "https://doi.org/10.3390/ijerph120606879",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pour-ton-piment",
+      "icon": "chili",
+      "title": {
+        "fr": "Et pour ton piment ?"
+      },
+      "text": {
+        "fr": "Personne n’a comparé la terre et l’eau sur un piment fort. Choisis selon ta place, ton soleil et le temps que tu veux y passer."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Coin de jardin ensoleillé : la pleine terre"
+          },
+          {
+            "fr": "Ni jardin ni bonne terre : l’hydroponie peut aider"
+          },
+          {
+            "fr": "Peu de temps à mesurer : la terre pardonne plus"
+          },
+          {
+            "fr": "Aucune des deux n’est prouvée meilleure pour un piment fort"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune source lue ne compare ces deux voies sur un piment fort jusqu’à la récolte : les deux essais de piment lus (Mexique, Inde) vont en sens contraire et sont confondus avec le lieu ou mal décrits. Les lignes viennent de « Choisir son mode de culture » et des fiches citées plus haut : place et soleil pour la terre, savoir-faire et matériel pour l’eau. Aucun prix n’est chiffré. Pour un système précis, voir « Quel système pour un piment ? »."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)",
+            "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Growing peppers in a home garden (2024)",
+            "url": "https://extension.umd.edu/resource/growing-peppers-home-garden",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Hydroponics systems and principles of plant nutrition",
+            "url": "https://extension.psu.edu/hydroponics-systems-and-principles-of-plant-nutrition-essential-nutrients-function-deficiency-and-excess",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "courant-et-eau",
+      "icon": "shield",
+      "title": {
+        "fr": "Si tu choisis une pompe"
+      },
+      "text": {
+        "fr": "Un adulte branche la pompe sur une prise protégée, loin de l’eau. Au jardin comme au balcon, l’eau reste loin des rallonges."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Si de l’eau touche une prise ou un câble, n’y touche plus et préviens un adulte."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Voir « Sécurité électrique et eau » : Ohio State Extension (B) pour le différentiel, Electrical Safety First (C) pour l’eau et les prises au jardin. Une pompe qui s’arrête peut assécher les racines selon le système : voir « Panne de pompe ». Aucune source lue ne traite d’un montage de balcon."
+        },
+        "sources": [
+          {
+            "label": "Ohio State University Extension, Grounding and GFCI protection (AEX-790.21, 2015)",
+            "url": "https://ohioline.osu.edu/factsheet/aex-79021",
+            "grade": "B"
+          },
+          {
+            "label": "Electrical Safety First, Staying safe in the garden",
+            "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety",
+            "grade": "C"
+          },
+          {
+            "label": "University of Florida IFAS Extension, Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "C"
+          }
+        ]
+      }
+    }
+  ]
+}

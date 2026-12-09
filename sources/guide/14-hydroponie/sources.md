@@ -400,3 +400,23 @@ Aucun DOI n'a de champ `updated-by` dans Crossref (contrôle fait le jour même,
 - Wiley (Mupambwa 2024) et Taylor & Francis (Arancon 2019) : 403 en WebFetch, « not captured » avec `fetch-with-chrome` ; leurs résumés seuls sont cités. Revue de Raveendran 2025 : 404 sur l'URL devinée, puis page ouverte via le DOI.
 - Gartmann (tableau 6) et Yang et Kim (tableaux 4 et 5) : tableaux non rendus par WebFetch ; seuls les pourcentages du texte sont repris.
 - Aucune source lue ne compare des systèmes sans terre sur un piment fort jusqu'à la récolte, ni ne mène un piment fort en vermiponie jusqu'aux fruits.
+
+## Pages « Hydroponie ou pleine terre ? » et « Hydroponie ou living soil ? » (2026-12-10, lot part5)
+
+Aucun DOI n'a de champ `updated-by` dans Crossref (contrôle du jour, script `tmp/part5-crossref.mjs`). Droits : inspiration seule. Les deux pages sont gardées séparées : l'une compare le climat, la place et l'énergie, l'autre la biologie, la vitesse et le suivi.
+
+### Hydroponie ou pleine terre ?
+
+- [Chakravarti et coll. 2025, Explora: Environment and Resource 2(3)](https://doi.org/10.36922/EER025250050) — A · texte intégral lu (PDF servi par la revue, `pdftotext`, `tmp/part5-chakravarti.txt`) · Capsicum annuum, Kolkata, balcon, 140 jours, 20 plants par montage (bouteilles recyclées sans pompe, bac avec pompe à air, terre de pépinière), essai répété trois fois : terre à 50-60 % de rendement en moins, plus tardive, capsaïcine (absorbance d'un extrait) plus basse. Ni le type de piment (fort ou doux), ni le pot, ni l'engrais de la terre ne sont décrits.
+- [Barbosa et coll. 2015, Int. J. Environ. Res. Public Health 12(6):6879](https://doi.org/10.3390/ijerph120606879) — A · texte lu via WebFetch (mdpi.com) · modélisation, laitue, Yuma (Arizona), serre de 815 m² en film d'eau contre champ : 41 contre 3,9 kg par m² et par an, 20 contre 250 L par kg, 90 000 contre 1 100 kJ par kg ; chauffage et froid 74 000, éclairage 15 000, pompes 640.
+- Reprises sans relecture : Hernández 2026 et Ropokis 2019 (A, page Rendements par système, relues au lot hydro7) ; Oklahoma State HLA-6442, UMass Hydroponic Systems, Penn State, Maryland, Minnesota (B, pages Choisir son mode de culture et Pourquoi choisir l'hydroponie) ; Ohio State et Electrical Safety First (page Sécurité électrique et eau).
+
+### Hydroponie ou living soil ?
+
+- [Gartmann et coll. 2023, Agronomy 13(6):1436](https://doi.org/10.3390/agronomy13061436) — A · relu via WebFetch (100 000 premiers caractères sur 169 233) · bioponie à environ 72 % de l'hydroponie minérale (laitue, trois essais de 26 jours). **À corriger ailleurs** : le traitement « SO » de cet article est un substrat organique en film d'eau arrosé d'une solution minérale conventionnelle, pas un sol ; les pages Rendements par système et Bioponie le présentent comme « sol » (66 %). Ce chiffre n'est pas repris par la page Hydroponie ou living soil.
+- Reprises sans relecture : Tong 2021, Mejia Guerra 2018 (A), Nebraska (B), Minnesota Living soil (B), UC IPM Fungus gnats (B), Oklahoma State HLA-6722 et HLA-6727 (B), UF IFAS (C), Maryland FS-1077 (B) : pages Bioponie, Qu'est-ce que le living soil ?, Sol vivant en bac intérieur, Algues en hydroponie, Panne de pompe.
+
+### Tentés sans succès (lot part5)
+
+- Chakravarti : la page de l'article (accscience.com) ne donne que le résumé ; le PDF est lu via la redirection de journal.hep.com.cn.
+- Aucune source lue ne compare un sol vivant et l'hydroponie sur un piment, doux ou fort.
