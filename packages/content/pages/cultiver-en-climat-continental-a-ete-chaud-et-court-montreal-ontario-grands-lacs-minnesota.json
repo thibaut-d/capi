@@ -1,0 +1,275 @@
+{
+  "id": "cultiver-en-climat-continental-a-ete-chaud-et-court-montreal-ontario-grands-lacs-minnesota",
+  "domain": "07-temperature-humidite-et-climat",
+  "title": {
+    "fr": "Cultiver en climat continental à été chaud et court (Montréal, Ontario, Grands Lacs, Minnesota)"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que demande un été chaud mais court, et pourquoi on démarre le piment tôt, à l’intérieur."
+  },
+  "brief": {
+    "fr": "Zone continentale à été chaud et court (plan 2.7). Lu le 2026-12-09 : Agri-Réseau/CRAAQ (atlas agroclimatique : piment très sensible, planter 14 jours après la dernière gelée), USask (piment), UMass (guide de Nouvelle-Angleterre), Vishnumolakala et coll. 2025 (Frontiers, A, non retiré : CrossRef sans updated-by), RHS. Chiffres du climat : seulement le jeu de villes de référence du dépôt (ECCC, GHCN-Daily, 1991-2020). La zone est un cas de climat (été chaud mais temps court, hiver rigoureux), pas une région ; les villes sont des exemples. L’essai du Dakota du Nord compare un tunnel planté plus tôt à un plein champ planté plus tard : dit. Pas de nom de variété ni de rendement garanti. Pas de nom de mois. Pas d’image : pictos. Le chapitre n’est pas modifié par ce lot."
+  },
+  "body": [],
+  "related": [
+    "saison-courte",
+    "dernieres-gelees",
+    "premieres-gelees",
+    "quand-sortir-les-plants",
+    "temperature-minimale",
+    "prolonger-la-saison",
+    "tunnel-bas-et-voile",
+    "serre-non-chauffee",
+    "cultiver-sous-serre",
+    "que-faire-des-fruits-verts-en-fin-de-saison",
+    "accelerer-la-maturation-en-fin-de-saison",
+    "hiverner-un-piment",
+    "resister-a-un-gel-leger-ce-que-rustique-veut-dire-pour-un-piment",
+    "capsicum-flexuosum-le-piment-qui-supporte-le-gel",
+    "cultiver-en-climat-nordique-et-continental-frais-scandinavie-baltique-prairies-quebec-maritimes",
+    "cultiver-en-climat-tempere-de-plaine-paris-lyon-alsace-allemagne-suisse-autriche"
+  ],
+  "tags": [
+    "climat continental",
+    "été chaud et court",
+    "hiver rigoureux",
+    "tunnel",
+    "saison courte"
+  ],
+  "screens": [
+    {
+      "id": "chaud-mais-court",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Un été chaud, mais court"
+      },
+      "text": {
+        "fr": "Les nuits d’été y sont chaudes, de 16 à 17 °C. C’est le temps sans gel qui manque : 155 à 173 jours."
+      },
+      "figure": {
+        "value": "155-173",
+        "unit": "jours",
+        "label": {
+          "fr": "sans gel par an, selon la ville"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Jeu de villes de référence (ECCC et GHCN-Daily, 1991-2020), nuit moyenne du mois le plus chaud et jours sans gel : Montréal-Trudeau 16,7 °C et 173 jours, Toronto 16,1 et 161, Ottawa 16,0 et 160, Minneapolis 17,4 et 155. Au centre de Montréal (McTavish, ville plus douce), 190 jours sans gel et 17,7 °C. Sommes de chaleur (degrés-jours de base 10 °C, douze moyennes mensuelles) : 1 265 à 1 427. C’est un cas de climat, pas une région : l’été est chaud, mais la saison sans gel est courte. Les villes ne sont que des exemples."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuits",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Nuits chaudes, mais peu de marge"
+      },
+      "text": {
+        "fr": "Un guide américain du Nord-Est attend une mauvaise nouaison sous 15,5 °C la nuit. Ici la nuit moyenne d’été est de 16 à 17 °C."
+      },
+      "details": {
+        "text": {
+          "fr": "Guide de Nouvelle-Angleterre (UMass) : « poor fruit set and blossom drop can be expected » quand la nuit passe sous 60 °F (15,5 °C), pour le poivron ; la nouaison souffre aussi au-dessus de 85 °F (29 °C) le jour. Les nuits moyennes des villes de ce cas (16,0 à 17,4 °C) sont juste au-dessus. Une moyenne cache des nuits plus fraîches. Le guide garde pour sortir un plant au moins 10 °C la nuit, 12 °C pour être tranquille (« Température minimale »)."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, New England Vegetable Management Guide : pepper",
+            "url": "https://nevegetable.org/crops/pepper",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hiver",
+      "icon": "snowflake",
+      "title": {
+        "fr": "Un hiver très froid"
+      },
+      "text": {
+        "fr": "Au mois le plus froid, la nuit moyenne va de −9 à −14 °C. Un piment ne passe pas l’hiver dehors."
+      },
+      "details": {
+        "text": {
+          "fr": "Jeu de villes de référence, nuit moyenne du mois le plus froid : Toronto −8,6 °C, Minneapolis −13,2, Montréal −13,4, Ottawa −13,6 (aéroport). Seul Capsicum flexuosum est documenté pour survivre au gel (voir « Capsicum flexuosum : le piment qui supporte le gel »). Le rocoto et le chiltepin survivent une nuit au mieux, jamais deux ou trois (voir « Rustique, ça veut dire quoi ? »). Le guide ne donne aucun seuil de pépinière. Ici le gel dure : lis « Hiverner un piment » pour rentrer le pot."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "planter",
+      "icon": "calendar",
+      "title": {
+        "fr": "Plante 14 jours après le gel"
+      },
+      "text": {
+        "fr": "Au Québec, on plante un piment 14 jours après la date moyenne du dernier gel. Un voile peut avancer la date de quelques jours."
+      },
+      "details": {
+        "text": {
+          "fr": "Agri-Réseau (CRAAQ, Agrométéo Québec) : le poivron et le piment sont classés « très sensibles » au froid ; la date de plantation est celle du dernier gel de printemps plus 14 jours, pour un sol nu, sans paillis ni protection. Les bâches ou mini-tunnels peuvent permettre de devancer la plantation de quelques jours. USask (Prairies) : planter une à deux semaines après la dernière gelée moyenne. Pour les nuits : au moins 10 °C, 12 °C pour être tranquille. Voir « Dernières gelées »."
+        },
+        "sources": [
+          {
+            "label": "Agri-Réseau (CRAAQ), L’Atlas agroclimatique et la planification des dates de semis ou de plantation des légumes",
+            "url": "https://www.agrireseau.net/agroclimatologie/blogue/99704/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Saskatchewan, Gardening at USask : peppers",
+            "url": "https://gardening.usask.ca/gardening-advice/gardenline-nested-pages/food-plant-pages/vegetables/peppers.php",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "semer-tot",
+      "icon": "rocket",
+      "title": {
+        "fr": "Démarre à l’intérieur, huit semaines avant"
+      },
+      "text": {
+        "fr": "Sème au moins 8 semaines avant de sortir le plant. Ici la saison dehors est courte, alors le départ se fait à l’intérieur."
+      },
+      "details": {
+        "text": {
+          "fr": "USask : démarrer les plants à l’intérieur au moins 8 semaines avant la plantation ; les piments se plantent en plant, jamais en graine dehors. Guide de Nouvelle-Angleterre : semer environ 8 semaines avant la mise en place. Le poivron vert demande 55 à 60 jours après plantation pour commencer à produire, et environ 20 jours de plus pour la couleur (UMass). Voir « Saison courte »."
+        },
+        "sources": [
+          {
+            "label": "University of Saskatchewan, Gardening at USask : peppers",
+            "url": "https://gardening.usask.ca/gardening-advice/gardenline-nested-pages/food-plant-pages/vegetables/peppers.php",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, New England Vegetable Management Guide : pepper",
+            "url": "https://nevegetable.org/crops/pepper",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "precoce",
+      "icon": "timer",
+      "title": {
+        "fr": "Choisis une variété précoce"
+      },
+      "text": {
+        "fr": "Dans les Prairies, une variété de plus de 75 jours ne mûrit probablement pas. Ici l’été est plus long, mais choisis précoce."
+      },
+      "details": {
+        "text": {
+          "fr": "USask : un piment qui demande plus de 75 jours jusqu’à la maturité ne mûrira probablement pas pendant une saison moyenne en Saskatchewan (fenêtre utile de 75 à 85 jours après plantation). La Saskatchewan est plus froide que ce cas (116 jours sans gel à Regina), donc ce chiffre est une prudence, pas une règle d’ici. Compare des sachets qui comptent depuis le même jour (voir « Saison courte »)."
+        },
+        "sources": [
+          {
+            "label": "University of Saskatchewan, Gardening at USask : peppers",
+            "url": "https://gardening.usask.ca/gardening-advice/gardenline-nested-pages/food-plant-pages/vegetables/peppers.php",
+            "grade": "B"
+          },
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tunnel",
+      "icon": "window",
+      "title": {
+        "fr": "Un tunnel non chauffé aide"
+      },
+      "text": {
+        "fr": "Dans un essai au Dakota du Nord, un tunnel non chauffé a donné plus de poivrons que le plein champ. Le tunnel était planté plus tôt."
+      },
+      "figure": {
+        "value": "12-22",
+        "unit": "t/ha",
+        "label": {
+          "fr": "sous tunnel, contre 4 à 11 dehors"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Vishnumolakala et coll. 2025 : huit variétés de poivron ou de piment (l’article ne dit pas lesquelles sont fortes), deux années, tunnel non chauffé en polycarbonate. Rendement sous tunnel 16,6 à 22,2 t/ha la première année et 12,1 à 16,0 la seconde, contre 3,6 à 6,0 et 7,2 à 10,9 en plein champ. Le tunnel était planté environ un mois à six semaines plus tôt que le champ : une partie du gain vient de la date. La saison sans gel du site va de 110 à 160 jours ; une gelée précoce a raccourci la première saison. Un essai, un site : pas une règle pour un pot. Voir « Serre non chauffée »."
+        },
+        "sources": [
+          {
+            "label": "Vishnumolakala et coll. 2025, Frontiers in Agronomy (tunnel et plein champ, Dakota du Nord)",
+            "url": "https://doi.org/10.3389/fagro.2025.1540521",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gel",
+      "icon": "shield",
+      "title": {
+        "fr": "La première gelée vient tôt"
+      },
+      "text": {
+        "fr": "Avant la première gelée, cueille tous les fruits, même verts, ou rentre le pot. Un piment ordinaire ne supporte pas le gel."
+      },
+      "details": {
+        "text": {
+          "fr": "Voir « Premières gelées » et « Que faire des fruits verts en fin de saison ». Pour goûter un fruit vert : un adulte coupe un petit morceau, gants retirés et mains lavées, et jamais de piment très fort pour un enfant (« Manger un piment frais »). Seul Capsicum flexuosum est documenté pour survivre au gel (voir « Capsicum flexuosum : le piment qui supporte le gel »). Le rocoto et le chiltepin survivent une nuit au mieux, jamais deux ou trois (voir « Rustique, ça veut dire quoi ? »). Le guide ne donne aucun seuil de pépinière."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "search",
+      "title": {
+        "fr": "Ce qu’on ne sait pas"
+      },
+      "text": {
+        "fr": "On ne sait pas de combien un abri avance un piment en pot. L’essai du tunnel vient d’un seul site."
+      },
+      "details": {
+        "text": {
+          "fr": "Les chiffres du climat viennent de stations de villes, sur trente ans. Les seuils de nuit viennent de poivrons. L’essai de tunnel porte sur un site du Dakota du Nord. Aucune source lue ne mesure l’avance d’un voile, d’un pot sombre ou d’un mur pour un piment en pot dans ce climat."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, New England Vegetable Management Guide : pepper",
+            "url": "https://nevegetable.org/crops/pepper",
+            "grade": "B"
+          },
+          {
+            "label": "Vishnumolakala et coll. 2025, Frontiers in Agronomy (tunnel et plein champ, Dakota du Nord)",
+            "url": "https://doi.org/10.3389/fagro.2025.1540521",
+            "grade": "A"
+          }
+        ]
+      }
+    }
+  ]
+}

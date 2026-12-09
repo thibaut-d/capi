@@ -1,0 +1,231 @@
+{
+  "id": "cultiver-en-moyenne-montagne-massif-central-vosges-jura-prealpes",
+  "domain": "07-temperature-humidite-et-climat",
+  "title": {
+    "fr": "Cultiver en moyenne montagne (Massif central, Vosges, Jura, Préalpes)"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras pourquoi l’altitude raccourcit la saison du piment, et quoi faire quand les nuits restent fraîches."
+  },
+  "brief": {
+    "fr": "Zone moyenne montagne (plan 2.7). Lu le 2026-12-09 : Colorado State University Extension (jardinage de montagne : jours sans gel, tunnels bas, vallées), RHS (piment), Oregon State EM 9305. Chiffres du climat : seulement le jeu de villes de référence du dépôt (docs/content/climate-reference-cities.csv, Météo-France 1991-2020). La zone est un cas de climat (été frais, gel tôt et tard, altitude), pas une région ; les villes ne sont que des exemples. Aucun chiffre de gain par abri pour un piment : aucune source lue. Rusticité et altitude : renvoi à « Altitude et saison » et aux pages de gel, sans seuil. Aucun nom de mois ni de variété. Pas d’image : pictos. Le chapitre n’est pas modifié par ce lot."
+  },
+  "body": [],
+  "related": [
+    "altitude-et-saison",
+    "saison-courte",
+    "prolonger-la-saison",
+    "tunnel-bas-et-voile",
+    "creer-un-microclimat",
+    "microclimats",
+    "dernieres-gelees",
+    "premieres-gelees",
+    "quand-sortir-les-plants",
+    "temperature-minimale",
+    "resister-a-un-gel-leger-ce-que-rustique-veut-dire-pour-un-piment",
+    "capsicum-flexuosum-le-piment-qui-supporte-le-gel",
+    "que-faire-des-fruits-verts-en-fin-de-saison",
+    "reussir-le-piment-en-climat-frais-les-regles-d-or",
+    "cultiver-en-climat-tempere-de-plaine-paris-lyon-alsace-allemagne-suisse-autriche"
+  ],
+  "tags": [
+    "moyenne montagne",
+    "altitude",
+    "gel",
+    "nuit",
+    "saison courte"
+  ],
+  "screens": [
+    {
+      "id": "deux-saisons",
+      "icon": "mountain",
+      "title": {
+        "fr": "Deux stations, deux saisons"
+      },
+      "text": {
+        "fr": "À Clermont-Ferrand (331 m), il y a 196 jours sans gel. Au Puy, plus haut, 150, et à Briançon 109."
+      },
+      "figure": {
+        "value": "109-196",
+        "unit": "jours",
+        "label": {
+          "fr": "sans gel par an, de Briançon à Clermont-Ferrand"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Jeu de villes de référence, jours sans gel mesurés (Météo-France, 1991-2020) : Clermont-Ferrand 196 (station à 331 m), Aurillac 176 (632 m), Gap 170 (593 m), Le Puy-en-Velay 150 (833 m), Briançon 109 (1 459 m). Jours de gel par an : 56 à Clermont-Ferrand, 71 à Aurillac, 104 au Puy, 116 à Gap, 180 à Briançon. La zone est un cas de climat, pas une région : été frais, gel tôt et tard, altitude. Les villes ne sont que des exemples, et deux stations d’une même région peuvent différer du simple au double."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuits",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Les nuits d’été restent fraîches"
+      },
+      "text": {
+        "fr": "Au cœur de l’été, la nuit moyenne est de 14,5 °C à Clermont-Ferrand, 12,4 °C au Puy et 10,5 °C à Briançon."
+      },
+      "details": {
+        "text": {
+          "fr": "Jeu de villes de référence, nuit moyenne du mois le plus chaud : Clermont-Ferrand 14,5 °C, Aurillac 13,5, Le Puy 12,4, Gap 11,4, Briançon 10,5. Ce sont des moyennes. Repères du guide : sous 12 °C le piment ralentit ; pour sortir un plant, au moins 10 °C la nuit, 12 °C pour être tranquille (voir « Température minimale »). La RHS dit qu’un piment supporte en général une nuit minimale d’environ 12 °C."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chaleur",
+      "icon": "sun",
+      "title": {
+        "fr": "La chaleur de la saison fond"
+      },
+      "text": {
+        "fr": "Entre Clermont-Ferrand et Briançon, la chaleur de la saison est presque divisée par deux. Un piment tardif y manque de temps."
+      },
+      "details": {
+        "text": {
+          "fr": "Jeu de villes de référence, degrés-jours de base 10 °C sur sept mois, calculés sur les moyennes mensuelles : Clermont-Ferrand 1 379, Aurillac 1 177, Le Puy 1 061, Briançon 751. Sur les données quotidiennes, le Puy tombe à 841 et Briançon à 617 : l’écart entre deux calculs est lui-même un signe de l’écart entre stations. Oregon State (poivron doux) : première récolte mûre vers 930-1 110 °C-jours de base 11 °C après plantation. Ordre de grandeur seulement, car les bases et les périodes diffèrent ; aucune mesure pour un piment fort. « Manque de temps » est une lecture de ces chiffres, pas une mesure sur le piment."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, EM 9305 : modèles de degrés-jours des légumes",
+            "url": "https://extension.oregonstate.edu/catalog/em-9305-vegetable-degree-day-models-introduction-farmers-gardeners",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-rustique",
+      "icon": "mountain",
+      "title": {
+        "fr": "Altitude d’origine n’est pas rusticité"
+      },
+      "text": {
+        "fr": "Le rocoto vient des montagnes andines, mais il ne supporte pas le gel. Venir de l’altitude ne rend pas un piment résistant."
+      },
+      "details": {
+        "text": {
+          "fr": "Seul Capsicum flexuosum est documenté pour survivre au gel (voir « Capsicum flexuosum : le piment qui supporte le gel »). Le rocoto et le chiltepin survivent une nuit au mieux, jamais deux ou trois (voir « Rustique, ça veut dire quoi ? »). Le guide ne donne aucun seuil de pépinière. Le guide lit les sources ainsi : le rocoto est cultivé en altitude, mais en altitude le gel peut même limiter où il pousse ; c’est le régime de gel de l’habitat qui compte, pas la hauteur (voir « Altitude et saison »). Un piment ordinaire ne supporte pas le gel."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "le-creux",
+      "icon": "pin",
+      "title": {
+        "fr": "Évite le creux froid"
+      },
+      "text": {
+        "fr": "La nuit, l’air froid coule vers le bas et s’amasse dans les creux. Pose ton pot sur une pente, à l’abri du vent."
+      },
+      "details": {
+        "text": {
+          "fr": "Colorado State University Extension : les vallées sont souvent plus froides que les versants voisins, à cause de l’air froid qui descend la nuit. Il écrit aussi que la température baisse en moyenne de 3,5 °F par 1 000 pieds, soit environ 6,4 °C par kilomètre. La page décrit les États-Unis, mais le mécanisme physique vaut partout. Voir « Créer un microclimat » et « Microclimats » : aucun geste n’a de gain mesuré pour un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, Vegetable gardening in the mountains",
+            "url": "https://extension.colostate.edu/resource/vegetable-gardening-in-the-mountains",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-abri",
+      "icon": "window",
+      "title": {
+        "fr": "Un abri gagne du temps"
+      },
+      "text": {
+        "fr": "Aux États-Unis, des tunnels bas en plastique ont allongé la saison d’environ un mois à chaque bout, pour des légumes. Pour un piment, rien n’est mesuré."
+      },
+      "details": {
+        "text": {
+          "fr": "Colorado State University Extension : des tunnels bas couverts de plastique peuvent allonger la saison d’un mois à chaque bout ; le vent et la neige peuvent les abîmer s’ils sont posés trop tôt ou trop tard. La même page range le piment parmi les cultures de saison chaude difficiles en montagne, car les sites élevés n’accumulent pas assez de chaleur. Il parle de légumes et de montagnes américaines, pas du piment en pot. Voir « Tunnel bas et voile » et « Prolonger la saison »."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, Vegetable gardening in the mountains",
+            "url": "https://extension.colostate.edu/resource/vegetable-gardening-in-the-mountains",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cueille-vert",
+      "icon": "basket",
+      "title": {
+        "fr": "Cueille vert si l’automne arrive vite"
+      },
+      "text": {
+        "fr": "La RHS conseille de cueillir les piments encore verts pour avoir plus de fruits. Rentre le pot si la nuit annoncée passe sous 10 °C."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : pour avoir le plus de fruits, cueillir les piments quand ils sont encore verts. Le repère de rentrer le pot sous 10 °C vient de « Prolonger la saison ». Pour goûter : un adulte coupe un petit morceau, gants retirés et mains lavées, et jamais de piment très fort pour un enfant (« Manger un piment frais »). Avant un gel annoncé : « Que faire des fruits verts en fin de saison »."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "search",
+      "title": {
+        "fr": "Ce qu’on ne sait pas"
+      },
+      "text": {
+        "fr": "On ne sait pas jusqu’à quelle altitude un piment mûrit dehors. Aucune mesure ne donne une limite."
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune source lue ne chiffre la récolte d’un piment par tranche d’altitude, ni la date de gel par centaine de mètres (voir « Altitude et saison »). Les chiffres de gel et de nuits viennent de stations de villes, sur trente ans. Les gains des abris viennent de légumes américains. Pour ton coin : les relevés d’une station proche."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, Vegetable gardening in the mountains",
+            "url": "https://extension.colostate.edu/resource/vegetable-gardening-in-the-mountains",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

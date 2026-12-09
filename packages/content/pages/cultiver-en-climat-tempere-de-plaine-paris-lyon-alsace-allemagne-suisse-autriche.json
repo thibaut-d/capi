@@ -1,0 +1,237 @@
+{
+  "id": "cultiver-en-climat-tempere-de-plaine-paris-lyon-alsace-allemagne-suisse-autriche",
+  "domain": "07-temperature-humidite-et-climat",
+  "title": {
+    "fr": "Cultiver en climat tempéré de plaine (Paris, Lyon, Alsace, Allemagne, Suisse, Autriche)"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qu’un été tempéré et un hiver qui gèle demandent à un piment, et quoi faire."
+  },
+  "brief": {
+    "fr": "Zone tempérée de plaine (plan 2.7). Lu le 2026-12-09 : RHS (piment), Oregon State EM 9305 (degrés-jours du poivron), UMass (guide de Nouvelle-Angleterre). Chiffres du climat : seulement le jeu de villes de référence du dépôt (docs/content/climate-reference-cities.csv, normales 1991-2020 Météo-France et DWD, GHCN-Daily). La zone est un cas de climat (été tempéré, hiver qui gèle), pas une région ; les villes sont des exemples. Aucun nom de mois, aucun nom de variété, aucun rendement : aucune source lue en garantit. Saison courte, tunnel, gelées et hivernage renvoient aux pages publiées. Variante sèche de Vienne et du Danube : une phrase, sans conseil, aucune source lue. Pas d’image : pictos. Le chapitre n’est pas modifié par ce lot."
+  },
+  "body": [],
+  "related": [
+    "saison-courte",
+    "dernieres-gelees",
+    "premieres-gelees",
+    "quand-sortir-les-plants",
+    "temperature-minimale",
+    "prolonger-la-saison",
+    "tunnel-bas-et-voile",
+    "altitude-et-saison",
+    "hiverner-un-piment",
+    "resister-a-un-gel-leger-ce-que-rustique-veut-dire-pour-un-piment",
+    "capsicum-flexuosum-le-piment-qui-supporte-le-gel",
+    "cultiver-en-moyenne-montagne-massif-central-vosges-jura-prealpes",
+    "cultiver-en-climat-oceanique-frais-bretagne-angleterre-irlande-belgique-cotiere"
+  ],
+  "tags": [
+    "climat tempéré",
+    "plaine",
+    "saison courte",
+    "gel tardif",
+    "nuit"
+  ],
+  "screens": [
+    {
+      "id": "deux-axes",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Été tempéré, hiver qui gèle"
+      },
+      "text": {
+        "fr": "Ici l’été est assez chaud pour un piment précoce, et l’hiver gèle un peu. Les villes citées ne sont que des exemples."
+      },
+      "details": {
+        "text": {
+          "fr": "Zone du guide : été tempéré (une somme de chaleur de 1 250 à 2 000 degrés-jours de base 10 °C, d’après la grille du guide) et gel modéré à franc l’hiver. C’est un cas de climat, pas une région : ce qui compte, c’est la longueur et la chaleur de l’été, la rigueur de l’hiver, puis les modificateurs (nuits, humidité, altitude). Provenance des chiffres : jeu de villes de référence du dépôt, normales 1991-2020 (Météo-France, DWD), somme calculée sur les douze moyennes mensuelles : Paris-Montsouris 1 583, Lyon-Bron 1 697, Strasbourg-Entzheim 1 354, Francfort 1 339. Vienne (Hohe Warte) mesure 1 495 : même cas, avec des étés plus secs. Voir aussi « Saison courte »."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuits",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Nuits d’été, 14-17 °C"
+      },
+      "text": {
+        "fr": "Au cœur de l’été, la nuit moyenne va de 14,4 °C à Colmar à 17 °C à Lyon. Sous 12 °C, le piment ralentit."
+      },
+      "details": {
+        "text": {
+          "fr": "Jeu de villes de référence, nuit moyenne du mois le plus chaud : Colmar 14,4 °C, Francfort 14,8, Strasbourg 14,9, Paris 16,2, Lyon 17,0. Ce sont des moyennes : certaines nuits sont plus fraîches. Les guides ne s’accordent pas : la RHS dit qu’un piment supporte en général une nuit minimale d’environ 12 °C et pousse mieux au-dessus de 15 °C ; le guide de Nouvelle-Angleterre attend une mauvaise nouaison et des fleurs qui tombent sous environ 15,5 °C la nuit (60 °F), pour le poivron. Les moyennes de la plaine tombent donc dans la zone où les guides divergent. Voir « Température minimale »."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, New England Vegetable Management Guide : pepper",
+            "url": "https://nevegetable.org/crops/pepper",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "jours-sans-gel",
+      "icon": "snowflake",
+      "title": {
+        "fr": "196 à 281 jours sans gel"
+      },
+      "text": {
+        "fr": "Selon la ville, il y a de 196 à 281 jours sans gel par an. Un gel tardif reste possible : lis « Dernières gelées »."
+      },
+      "figure": {
+        "value": "196-281",
+        "unit": "jours",
+        "label": {
+          "fr": "sans gel par an, selon la ville"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Jeu de villes de référence, jours sans gel mesurés (moyenne 1991-2020) : Colmar 196, Francfort 199, Strasbourg 206, Lyon 239, Paris 281. Paris-Montsouris est une station de ville, plus douce que la campagne autour. Il y a aussi des jours de gel chaque année : 21 à Paris, 42 à Lyon, 60 à Strasbourg, 66 à Francfort. Nuit moyenne du mois le plus froid : 3,2 °C à Paris, 1,1 à Lyon, 0,5 à Francfort, −0,2 à Strasbourg. Une moyenne n’est pas une date sûre : cherche les relevés d’une station proche de chez toi."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sortir",
+      "icon": "calendar",
+      "title": {
+        "fr": "Sors le plant au bon moment"
+      },
+      "text": {
+        "fr": "Attends la dernière gelée, puis des nuits à 10 °C au moins, 12 °C pour être tranquille. Un voile aide au départ."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : planter dehors quand les nuits sont régulièrement à au moins 12 °C, après 2 à 3 semaines d’endurcissement. Guide de Nouvelle-Angleterre : mettre le plant en place quand le risque de gel est passé et que le sol est à au moins 60 °F (15,5 °C). Le guide garde pour sortir un plant au moins 10 °C la nuit, 12 °C pour être tranquille. Voir « Quand sortir les plants », « Tunnel bas et voile » et « Prolonger la saison » : aucune mesure ne dit de combien un abri avance un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, New England Vegetable Management Guide : pepper",
+            "url": "https://nevegetable.org/crops/pepper",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chaleur-saison",
+      "icon": "sun",
+      "title": {
+        "fr": "Assez de chaleur, en gros"
+      },
+      "text": {
+        "fr": "Le degré-jour est la chaleur au-dessus de 10 °C, additionnée jour après jour. Ici la saison en compte 1 339 à 1 697."
+      },
+      "details": {
+        "text": {
+          "fr": "Oregon State (modèle du poivron doux, converti des °F) : première récolte mûre à 1 682-1 998 °F-jours de base 52 °F, soit environ 930-1 110 °C-jours de base 11 °C, après plantation. Nos sommes sont de base 10 °C, sur sept mois, et comptent aussi les semaines avant la plantation : la comparaison donne un ordre de grandeur, pas un test. Aucune mesure pour un piment fort, ni pour une variété tardive comme un chinense. Les plateaux plus hauts sont moins bien placés (écran suivant)."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, EM 9305 : modèles de degrés-jours des légumes",
+            "url": "https://extension.oregonstate.edu/catalog/em-9305-vegetable-degree-day-models-introduction-farmers-gardeners",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plateaux",
+      "icon": "mountain",
+      "title": {
+        "fr": "Plus haut, l’été raccourcit"
+      },
+      "text": {
+        "fr": "À 520 m, Munich compte 1 106 degrés-jours, et Zurich 1 079 à 555 m. C’est nettement moins que Strasbourg, à 150 m."
+      },
+      "details": {
+        "text": {
+          "fr": "Jeu de villes de référence : Munich 1 106 (station à 515 m), Zurich-Fluntern 1 079 (555 m), Strasbourg 1 354 (150 m), Francfort 1 339 (100 m). Les plateaux de Bavière et de Suisse, en plaine haute, penchent vers le cas « moyenne montagne » : lis « Altitude et saison » et la page de la moyenne montagne. L’écart vient en partie de l’altitude, en partie de la station."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gel",
+      "icon": "shield",
+      "title": {
+        "fr": "Un hiver qui gèle"
+      },
+      "text": {
+        "fr": "Un piment ordinaire ne supporte pas le gel. Avant la première gelée, rentre le pot ou cueille tout, même vert."
+      },
+      "details": {
+        "text": {
+          "fr": "Seul Capsicum flexuosum est documenté pour survivre au gel (voir « Capsicum flexuosum : le piment qui supporte le gel »). Le rocoto et le chiltepin survivent une nuit au mieux, jamais deux ou trois (voir « Rustique, ça veut dire quoi ? »). Le guide ne donne aucun seuil de pépinière. Pour la suite : « Premières gelées », « Hiverner un piment » et « Que faire des fruits verts en fin de saison »."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "search",
+      "title": {
+        "fr": "Ce qu’on ne sait pas"
+      },
+      "text": {
+        "fr": "On n’a pas de mesure sur un piment en pot dans ce climat. Les chiffres de chaleur et de gel viennent de villes."
+      },
+      "details": {
+        "text": {
+          "fr": "Les chiffres de gel et de nuits viennent de stations de villes, sur trente ans, pas de ton jardin. Les degrés-jours de maturité viennent de poivrons doux d’Oregon. Aucune source lue ne mesure l’avance d’un voile, d’un tunnel ou d’un mur pour un piment en pot, ni le gain d’une variété précoce en plaine."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, EM 9305 : modèles de degrés-jours des légumes",
+            "url": "https://extension.oregonstate.edu/catalog/em-9305-vegetable-degree-day-models-introduction-farmers-gardeners",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

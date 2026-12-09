@@ -1,0 +1,264 @@
+{
+  "id": "cultiver-en-climat-nordique-et-continental-frais-scandinavie-baltique-prairies-quebec-maritimes",
+  "domain": "07-temperature-humidite-et-climat",
+  "title": {
+    "fr": "Cultiver en climat nordique et continental frais (Scandinavie, Baltique, Prairies, Québec, Maritimes)"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qu’un été court et frais demande à un piment, et ce que les jours longs changent."
+  },
+  "brief": {
+    "fr": "Zone nordique et continentale fraîche (plan 2.7). Lu le 2026-12-09 : USask (piment, Prairies), Agri-Réseau/CRAAQ (planter 14 jours après la dernière gelée), Yamamoto et coll. 2008 (photopériode 6 à 24 h, A), Oregon State EM 9305. Chiffres du climat : seulement le jeu de villes de référence du dépôt (GHCN-Daily, ECCC, 1991-2020). La zone est un cas de climat (été court et frais, hiver froid à rigoureux selon l’endroit, jours longs au nord), pas une région ; les villes sont des exemples, du Baltique aux Prairies. Les pages de culture scandinaves du dossier (blogs, boutiques) ne sont pas citées : grade D ou E, non rouvertes. L’essai de photopériode est un essai de laboratoire sur des lignées japonaises : dit. Aucun nom de mois, aucune variété, aucun rendement. Pas d’image : pictos. Le chapitre n’est pas modifié par ce lot."
+  },
+  "body": [],
+  "related": [
+    "saison-courte",
+    "reussir-le-piment-en-climat-frais-les-regles-d-or",
+    "quand-sortir-les-plants",
+    "dernieres-gelees",
+    "premieres-gelees",
+    "temperature-minimale",
+    "prolonger-la-saison",
+    "tunnel-bas-et-voile",
+    "serre-non-chauffee",
+    "cultiver-sous-serre",
+    "photoperiode",
+    "que-faire-des-fruits-verts-en-fin-de-saison",
+    "hiverner-un-piment",
+    "resister-a-un-gel-leger-ce-que-rustique-veut-dire-pour-un-piment",
+    "capsicum-flexuosum-le-piment-qui-supporte-le-gel",
+    "cultiver-en-climat-continental-a-ete-chaud-et-court-montreal-ontario-grands-lacs-minnesota",
+    "cultiver-en-climat-oceanique-frais-bretagne-angleterre-irlande-belgique-cotiere"
+  ],
+  "tags": [
+    "climat nordique",
+    "été frais",
+    "jours longs",
+    "hiver froid",
+    "saison courte"
+  ],
+  "screens": [
+    {
+      "id": "ete-court-et-frais",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Un été court et frais"
+      },
+      "text": {
+        "fr": "Les nuits d’été y sont à 12-15 °C environ, et la saison sans gel dure de 116 à 184 jours."
+      },
+      "figure": {
+        "value": "116-184",
+        "unit": "jours",
+        "label": {
+          "fr": "sans gel par an, selon la ville"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Jeu de villes de référence (GHCN-Daily et ECCC, 1991-2020), nuit moyenne du mois le plus chaud et jours sans gel : Regina 11,7 °C et 116 jours, Saguenay (Bagotville) 12,9 et 129, Sherbrooke 13,7 et 139, Québec 13,9 et 150, Helsinki 14,5 et 169, Oslo 13,4 et 173, Halifax 14,7 et 184. C’est un cas de climat, pas une région : l’été est court et frais, de la Scandinavie aux Prairies. Les villes ne sont que des exemples."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hiver",
+      "icon": "snowflake",
+      "title": {
+        "fr": "Un hiver froid, parfois très froid"
+      },
+      "text": {
+        "fr": "Au mois le plus froid, la nuit moyenne va de −3 °C à Stockholm à −21 °C à Winnipeg. Un piment ne passe pas l’hiver dehors."
+      },
+      "details": {
+        "text": {
+          "fr": "Jeu de villes de référence, nuit moyenne du mois le plus froid : Stockholm −3,2 °C, Riga −4,6, Oslo −4,7, Helsinki −6,3, Halifax −8,3, Sherbrooke −14,9, Québec −16,3, Regina −19,2, Saguenay −20,4, Winnipeg −21,4. Le climat de la Baltique et de la Scandinavie est plus doux que celui des Prairies et du Québec, mais il gèle partout. Seul Capsicum flexuosum est documenté pour survivre au gel (voir « Capsicum flexuosum : le piment qui supporte le gel »). Le rocoto et le chiltepin survivent une nuit au mieux, jamais deux ou trois (voir « Rustique, ça veut dire quoi ? »). Le guide ne donne aucun seuil de pépinière."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "peu-de-chaleur",
+      "icon": "sun",
+      "title": {
+        "fr": "Peu de chaleur sur la saison"
+      },
+      "text": {
+        "fr": "Le degré-jour est la chaleur au-dessus de 10 °C, additionnée jour après jour. Ici la saison en compte 700 à 1 000."
+      },
+      "details": {
+        "text": {
+          "fr": "Jeu de villes de référence, degrés-jours de base 10 °C sur sept mois, calculés sur les moyennes mensuelles : Helsinki 709, Edmonton 743, Oslo 758, Saguenay 770, Regina 792, Halifax 855, Stockholm 883, Winnipeg 898, Québec 917, Riga 942, Sherbrooke 987 ; les données quotidiennes donnent 50 à 100 de plus. Oregon State (poivron doux) : première récolte mûre vers 930-1 110 °C-jours de base 11 °C après plantation. Les bases et les périodes diffèrent : ordre de grandeur, et aucune mesure pour un piment fort."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, EM 9305 : modèles de degrés-jours des légumes",
+            "url": "https://extension.oregonstate.edu/catalog/em-9305-vegetable-degree-day-models-introduction-farmers-gardeners",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "jours-longs",
+      "icon": "sun",
+      "title": {
+        "fr": "Les jours longs aident, jusqu’où ?"
+      },
+      "text": {
+        "fr": "En lumière continue de 24 heures, deux lignées de piment ont peu ou pas fleuri. Un autre piment a fleuri davantage quand le jour s’allongeait."
+      },
+      "details": {
+        "text": {
+          "fr": "Yamamoto et coll. 2008 (essai au Japon, photopériodes de 6, 9, 12 et 24 heures) : la croissance augmente avec la longueur du jour chez les trois lignées ; le C. annuum testé fleurit et fructifie davantage ; à 24 heures, deux lignées de C. frutescens (Bonin et Ryukyu) ont leurs fleurs retardées ou absentes. Les jours d’été du Nord durent 17 à 19 heures, pas 24 : cet essai ne dit rien d’un jardin nordique. La réponse varie selon la lignée."
+        },
+        "sources": [
+          {
+            "label": "Yamamoto, Misumi et Nawata 2008, Environmental Control in Biology 46(1) : photopériode",
+            "url": "https://www.jstage.jst.go.jp/article/ecb/46/1/46_1_39/_article",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "planter",
+      "icon": "calendar",
+      "title": {
+        "fr": "Sors après la dernière gelée"
+      },
+      "text": {
+        "fr": "Dans les Prairies, on plante une à deux semaines après la dernière gelée moyenne. Au Québec, le repère est 14 jours après."
+      },
+      "details": {
+        "text": {
+          "fr": "USask : planter « une semaine ou deux » après la date moyenne de la dernière gelée de printemps, après endurcissement ; semer à l’intérieur au moins 8 semaines avant. Agri-Réseau : dernière gelée plus 14 jours pour le poivron et le piment, très sensibles. Pour les nuits : au moins 10 °C, 12 °C pour être tranquille (« Quand sortir les plants »). Une année sur deux, il gèle encore après la date moyenne (voir « Dernières gelées »)."
+        },
+        "sources": [
+          {
+            "label": "University of Saskatchewan, Gardening at USask : peppers",
+            "url": "https://gardening.usask.ca/gardening-advice/gardenline-nested-pages/food-plant-pages/vegetables/peppers.php",
+            "grade": "B"
+          },
+          {
+            "label": "Agri-Réseau (CRAAQ), L’Atlas agroclimatique et la planification des dates de semis ou de plantation des légumes",
+            "url": "https://www.agrireseau.net/agroclimatologie/blogue/99704/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "precoce",
+      "icon": "timer",
+      "title": {
+        "fr": "Choisis une variété précoce"
+      },
+      "text": {
+        "fr": "Plus de 75 jours jusqu’à la maturité, et le piment ne mûrit probablement pas pendant une saison moyenne en Saskatchewan."
+      },
+      "details": {
+        "text": {
+          "fr": "USask : plus de 75 jours jusqu’à la maturité, un piment ne mûrira probablement pas en saison moyenne en Saskatchewan ; les plants demandent 75 à 85 jours après plantation. Regina (116 jours sans gel, 792 degrés-jours) est dans ce cas. Compare des sachets qui comptent depuis le même jour (voir « Saison courte »). Pour les étés très frais, lis aussi « Réussir le piment en climat frais »."
+        },
+        "sources": [
+          {
+            "label": "University of Saskatchewan, Gardening at USask : peppers",
+            "url": "https://gardening.usask.ca/gardening-advice/gardenline-nested-pages/food-plant-pages/vegetables/peppers.php",
+            "grade": "B"
+          },
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "voile",
+      "icon": "window",
+      "title": {
+        "fr": "Un voile réchauffe l’air"
+      },
+      "text": {
+        "fr": "Un voile sur arceaux réchauffe l’air et avance la floraison. Il peut rester posé, car un piment se féconde seul."
+      },
+      "details": {
+        "text": {
+          "fr": "USask : des couvertures supportées par des arceaux réchauffent l’air et favorisent une floraison et une fructification plus précoces ; ne les retirer que pour désherber, car le piment est autofertile. Les plastiques clairs perforés ne sont pas recommandés. Un plastique de paillage noir, clair ou vert réchauffe le sol. Aérer les jours de soleil : voir « Tunnel bas et voile » et « Serre non chauffée ». Aucune mesure pour un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "University of Saskatchewan, Gardening at USask : peppers",
+            "url": "https://gardening.usask.ca/gardening-advice/gardenline-nested-pages/food-plant-pages/vegetables/peppers.php",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gel",
+      "icon": "shield",
+      "title": {
+        "fr": "Cueille tout avant la gelée"
+      },
+      "text": {
+        "fr": "La saison sans gel finit tôt. Avant le gel, cueille tout, même vert, ou rentre le pot."
+      },
+      "details": {
+        "text": {
+          "fr": "Voir « Premières gelées » et « Que faire des fruits verts en fin de saison ». Pour goûter un fruit vert : un adulte coupe un petit morceau, gants retirés et mains lavées, et jamais de piment très fort pour un enfant (« Manger un piment frais »). Un piment ordinaire ne supporte pas le gel. Seul Capsicum flexuosum est documenté pour survivre au gel (voir « Capsicum flexuosum : le piment qui supporte le gel »). Le rocoto et le chiltepin survivent une nuit au mieux, jamais deux ou trois (voir « Rustique, ça veut dire quoi ? »). Le guide ne donne aucun seuil de pépinière."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "search",
+      "title": {
+        "fr": "Ce qu’on ne sait pas"
+      },
+      "text": {
+        "fr": "On n’a pas de mesure sur un piment en pot dans ce climat. Les chiffres viennent de villes et de poivrons."
+      },
+      "details": {
+        "text": {
+          "fr": "Les chiffres du climat viennent de stations de villes, sur trente ans. Les seuils de maturité viennent de poivrons doux d’Oregon, les dates de plantation de guides de légumes. Aucune source de grade A ou B lue ne mesure un piment en pot ni une serre en Scandinavie ou en Baltique : les pages de jardiniers du dossier ne sont pas citées."
+        },
+        "sources": [
+          {
+            "label": "Jeu de villes de référence du guide : normales 1991-2020 des services nationaux (docs/content/climate-reference-cities.csv)",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, EM 9305 : modèles de degrés-jours des légumes",
+            "url": "https://extension.oregonstate.edu/catalog/em-9305-vegetable-degree-day-models-introduction-farmers-gardeners",
+            "grade": "B"
+          },
+          {
+            "label": "University of Saskatchewan, Gardening at USask : peppers",
+            "url": "https://gardening.usask.ca/gardening-advice/gardenline-nested-pages/food-plant-pages/vegetables/peppers.php",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
