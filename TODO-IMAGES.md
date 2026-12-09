@@ -2308,7 +2308,7 @@ Les visuels créés portent leur prompt ImageGen intégré dans le manifeste. Le
 ## Taille et conduite, lot 2.17 — 2026-12-06
 
 ### guide/topping/coupe-au-dessus-d-un-noeud.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : topping / le-geste
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2316,7 +2316,7 @@ Les visuels créés portent leur prompt ImageGen intégré dans le manifeste. Le
 - Brief initial : Photographie éditoriale réaliste en gros plan, lumière naturelle douce. La tige principale d'un jeune plant de piment en pot, coupée net juste au-dessus d'un nœud, avec deux ou trois étages de feuilles restés dessous et de petits départs de pousses visibles aux nœuds. Des ciseaux propres posés à côté, sans main. Aucun texte, aucune marque
 
 ### guide/rajeunir-un-vieux-pied/vieux-pied-rabattu-et-repousse.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : rajeunir-un-vieux-pied / taille-forte
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2326,7 +2326,7 @@ Les visuels créés portent leur prompt ImageGen intégré dans le manifeste. Le
 ## Graines et germination, lot 2.2 bis — 2026-12-06
 
 ### guide/plantule-bloquee-dans-la-graine/casque-sur-cotyledons.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : plantule-bloquee-dans-la-graine / le-casque
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2386,7 +2386,7 @@ Aucune photo libre vérifiée pour ces deux écrans : picto en attendant.
 Aucune photo libre annotable vérifiée : picto en attendant.
 
 ### guide/anatomie-d-un-plant-de-piment/plant-annote.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : anatomie-d-un-plant-de-piment / écran un-plant (puis écrans le-noeud, le-bourgeon, la-fourche)
 - Taille : 1200 × 1500, vertical 4:5
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2398,7 +2398,7 @@ Aucune photo libre annotable vérifiée : picto en attendant.
 Aucune photo libre vérifiée pour ces écrans : picto en attendant.
 
 ### guide/bouturer-un-piment/la-coupe.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : bouturer-un-piment / écran la-coupe
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2406,7 +2406,7 @@ Aucune photo libre vérifiée pour ces écrans : picto en attendant.
 - Brief initial : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies, couleurs riches et naturelles, un seul sujet net au centre, grande zone calme pour le texte. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque, aucune main. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Paysage 4:3, 1200 × 900. Sujet : Une bouture de piment d'environ 12 cm posée sur un plan de travail clair : tige verte coupée en biais juste sous un nœud, feuilles du bas retirées, deux ou trois feuilles gardées au sommet, sans fleur ni fruit. Fond neutre.
 
 ### guide/secher-ses-graines/graines-sur-assiette.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : secher-ses-graines / écran ou
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2418,7 +2418,7 @@ Aucune photo libre vérifiée pour ces écrans : picto en attendant.
 Aucune photo libre vérifiée pour cet écran : picto en attendant.
 
 ### guide/tuteurs-et-attaches/en-huit.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : tuteurs-et-attaches / écran en-huit
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2430,7 +2430,7 @@ Aucune photo libre vérifiée pour cet écran : picto en attendant.
 Aucune photo libre vérifiée pour ces écrans : picto en attendant.
 
 ### guide/pots-textiles-ou-plastique/tissu-et-plastique.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : pots-textiles-ou-plastique / écran c-est-quoi
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2438,7 +2438,7 @@ Aucune photo libre vérifiée pour ces écrans : picto en attendant.
 - Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Sur une terrasse en béton clair, un pot en tissu gris épais et un pot en plastique noir de même taille, côte à côte, chacun avec un jeune plant de piment sain. On voit la trame du tissu. Grande zone calme pour le texte. Aucun texte, aucune marque, aucune main.
 
 ### guide/terre-cuite-plastique-bois-quel-contenant/trois-matieres.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : terre-cuite-plastique-bois-quel-contenant / écran trois-matieres
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2446,7 +2446,7 @@ Aucune photo libre vérifiée pour ces écrans : picto en attendant.
 - Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Trois pots vides de même taille alignés sur une table en pierre : un pot en terre cuite non vernie, un pot en plastique noir et un pot en bois de cèdre clair. Grande zone calme pour le texte. Aucun texte, aucune marque, aucune main.
 
 ### guide/pots-a-racines-aeriennes/paroi-trouee.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : pots-a-racines-aeriennes / écran le-principe
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2483,7 +2483,7 @@ Photos libres posées : « Botrytis » (poivron rouge, Commons, CC BY-SA 3.0), �
 Photo libre réutilisée : « Chenilles » (sphinx sur piment, Commons, domaine public, déjà dans le dépôt). Aucune photo libre utile trouvée pour un piège collant couvert d'insectes ni pour une abeille sur une fleur de piment : picto en attendant.
 
 ### guide/pieges-jaunes-et-bleus/carton-colle.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : pieges-jaunes-et-bleus / écran a-quoi-ca-sert
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2491,7 +2491,7 @@ Photo libre réutilisée : « Chenilles » (sphinx sur piment, Commons, domaine 
 - Prompt : Photographie éditoriale réaliste, objectif macro, lumière naturelle douce. Un petit carton collant jaune fixé par une pince à linge sur un tuteur en bambou, à côté de feuilles de piment, avec quelques minuscules insectes noirs et blancs collés. Grande zone calme pour le texte. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
 
 ### guide/traiter-sans-nuire-aux-pollinisateurs/abeille-sur-fleur.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : traiter-sans-nuire-aux-pollinisateurs / écran pourquoi
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
