@@ -11,7 +11,7 @@
     "fr": "Tu sauras d'où vient le chiffre en µmol/J d'une lampe, ce qui le fait baisser et jusqu'où il peut monter."
   },
   "brief": {
-    "fr": "Page de chapitre Lumière, niveau 3, universelle avec une touche piment. Les pages « Quelle puissance de LED ? », « Lire la fiche technique d'une lampe » et « Choisir une LED horticole » donnent déjà la définition du PPF (µmol par seconde), de l'efficacité (µmol/J) et un premier repère chiffré : celle-ci va plus loin, sans les répéter, sur la chaîne de pertes entre la puce et la lampe (Kusuma, Pattison et Bugbee 2020, texte intégral lu : rendement de la puce nue à 25 °C, tableau 1 ; quatre pertes ; limites 3,4 et 4,1 ; mesures indépendantes, tableau 2). Chiffres de pertes du produit de quatre facteurs : valeurs « plus typiques » de la revue (90 % courant, 90 % température, driver 90 %, verre 92 %), donnés comme exemple, produit calculé ici (67 %). Exemple de calcul de watts (PPF voulu ÷ efficacité) : calcul de la page, nombres inventés, dit à l'écran. Aucun PPF sûr pour un piment fort : dit. Les chiffres de boîte restent de grade D (vendeur). Image utile : schéma en chaîne puce, courant, chaleur, alimentation, verre (TODO images). Sécurité : adulte, lampe chaude, eau loin, n'y touche plus et préviens un adulte."
+    "fr": "Page de chapitre Lumière, niveau 3, universelle. Les définitions du PPF, de l'efficacité (µmol/J), des lumens, le calcul watts = PPF ÷ efficacité, les mesures indépendantes (2,13 à 3,0 ; sodium 1,72), les chiffres de la boîte et le DLC sont déjà dans « Quelle puissance de LED ? », « Lire la fiche technique d'une lampe » et « Choisir une LED horticole » : cette page ne les redit pas et renvoie. Nouveau ici (Kusuma, Pattison et Bugbee 2020, texte intégral lu) : les chiffres de puce par couleur (tableau 1, chiffres de fabricants relayés), la chaîne des quatre pertes avec le produit 67 % (valeurs d'exemple de la revue, produit calculé ici), les limites 3,4 et 4,1 et leurs conditions. Exemple de watts : nombres inventés, dit à l'écran. Vocabulaire : cette page réserve « rendement » aux pourcentages et « efficacité » aux µmol/J (comme Kusuma), alors que d'autres pages publiées écrivent « rendement » pour les µmol/J : dit à l'écran. Aucun PPF sûr pour un piment fort. Image utile : schéma en chaîne puce, courant, chaleur, alimentation, verre (TODO images). Relecture indépendante du 2026-12-09 appliquée."
   },
   "body": [],
   "related": [
@@ -38,31 +38,37 @@
   ],
   "screens": [
     {
-      "id": "rendement-et-efficacite",
-      "icon": "flask",
+      "id": "la-puce",
+      "icon": "label",
       "title": {
-        "fr": "Rendement ou efficacité ?"
+        "fr": "Puce seule, lampe entière"
       },
       "text": {
-        "fr": "Le rendement d'une LED est la part du courant qui devient de la lumière, en pourcentage. L'efficacité compte les grains de lumière par joule d'électricité."
+        "fr": "Le rendement d'une LED est la part de l'électricité qui devient de la lumière, en pourcentage. Les fabricants de puces donnent celui de la puce seule, dans ses meilleures conditions."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Efficacité en µmol/J : des micromoles de grains de lumière par joule"
+            "fr": "L'efficacité se compte en µmol/J : voir « Quelle puissance de LED ? »"
           },
           {
-            "fr": "Un joule, c'est un watt pendant une seconde"
+            "fr": "Beaucoup de fiches disent « rendement » pour les µmol/J"
           },
           {
-            "fr": "Les lumens par watt ne conviennent pas aux plantes : ils comptent ce que voit l'œil"
+            "fr": "Puce bleue : 3,5 µmol/J. Blanc froid : 2,9. Blanc chaud : 2,6"
+          },
+          {
+            "fr": "Puce rouge : 4,5. Rouge lointain : 4,7"
+          },
+          {
+            "fr": "Chiffres de fabricants de puces, à 25 °C, avec un courant presque idéal"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Kusuma et collègues 2020 (revue en libre accès, texte lu) : le rendement (efficiency) est un rapport de watts, donc un pourcentage ; l'efficacité (efficacy) horticole est le nombre de µmol de photons par seconde et par watt reçu, un watt valant un joule par seconde ; les fabricants de puces donnent souvent des lumens par watt, une unité qui ne convient pas aux plantes parce que le lumen pèse les couleurs d'après l'œil humain. Pour le PPF et le PPFD : « Quelle puissance de LED ? » et « PPFD »."
+          "fr": "Kusuma et collègues 2020 (revue en libre accès, texte lu) : le rendement (efficiency) est un rapport de watts, optique émise sur électrique reçue, donc un pourcentage ; l'efficacité (efficacy) horticole est le nombre de µmol de photons par seconde et par watt reçu. Tableau 1 : efficacité de LED courantes à 100 mA par mm² (presque idéal) et 25 °C de température de puce, d'après les sites des fabricants, donc des chiffres de vendeur (grade D) relayés par une revue de grade A : bleu 450 nm 3,5 ; vert 530 nm 1,9 ; rouge 660 nm 4,5 ; rouge lointain 730 nm 4,7 ; blanc froid 6 500 K 2,9 ; blanc chaud 2 700 K 2,6. Les LED blanches sont des LED bleues recouvertes d'un luminophore qui transforme une partie du bleu en lumière de plus grande longueur d'onde, ce qui coûte de l'efficacité. Les pages « Lire la fiche technique d'une lampe » et « Choisir une LED horticole » écrivent « rendement » pour les µmol/J, « Quelle puissance de LED ? » écrit « efficacité » : même grandeur, deux mots."
         },
         "sources": [
           {
@@ -74,45 +80,6 @@
             "label": "Oklahoma State University Extension, LED grow lights for plant production (HLA-6450)",
             "url": "https://extension.okstate.edu/fact-sheets/led-grow-lights-for-plant-production",
             "grade": "B"
-          }
-        ]
-      }
-    },
-    {
-      "id": "la-puce",
-      "icon": "label",
-      "title": {
-        "fr": "Puce seule, lampe entière"
-      },
-      "text": {
-        "fr": "Les fabricants de puces donnent le rendement de la puce seule, dans ses meilleures conditions. Une lampe entière rend moins."
-      },
-      "block": {
-        "kind": "infoRow",
-        "items": [
-          {
-            "fr": "Puce bleue : 3,5 µmol/J"
-          },
-          {
-            "fr": "Puce blanc froid : 2,9. Blanc chaud : 2,6"
-          },
-          {
-            "fr": "Puce rouge : 4,5. Rouge lointain : 4,7"
-          },
-          {
-            "fr": "Mesures de la puce à 25 °C, avec un courant presque idéal"
-          }
-        ]
-      },
-      "details": {
-        "text": {
-          "fr": "Kusuma et collègues 2020, tableau 1 : efficacité de LED courantes à 100 mA par mm² (presque idéal) et 25 °C de température de puce, d'après les sites des fabricants (donc des chiffres de vendeur, relayés par une revue) : bleu 450 nm 3,5 ; vert 530 nm 1,9 ; rouge 660 nm 4,5 ; rouge lointain 730 nm 4,7 ; blanc froid 6 500 K 2,9 ; blanc chaud 2 700 K 2,6. Les LED blanches sont des LED bleues recouvertes d'un luminophore (phosphore) qui transforme une partie du bleu en lumière de plus grande longueur d'onde, ce qui coûte de l'efficacité."
-        },
-        "sources": [
-          {
-            "label": "Kusuma, Pattison et Bugbee 2020, From physics to fixtures to food: current and potential LED efficacy (Horticulture Research 7:56)",
-            "url": "https://doi.org/10.1038/s41438-020-0283-7",
-            "grade": "A"
           }
         ]
       }
@@ -145,7 +112,7 @@
       },
       "details": {
         "text": {
-          "fr": "Kusuma et collègues 2020 : la limite d'une lampe est le rendement de la puce multiplié par quatre facteurs, la baisse de la puce à fort courant (current droop), la baisse avec la température (thermal droop : environ 10 % de moins entre 25 et 85 °C de température de puce), le rendement de l'alimentation (85 à 95 %, plus bas quand la lampe sert aussi à varier la lumière) et les pertes optiques (un couvercle de verre laisse passer jusqu'à 92 % des photons mais allonge la vie de la lampe, surtout en milieu humide ; sans protection 99 %). Avec leurs valeurs « plus typiques » (90 % pour le courant, 90 % pour la température, 90 % pour l'alimentation, 92 % pour l'optique), il reste environ 67 % de l'efficacité de la puce (calcul de la page : 0,9 × 0,9 × 0,9 × 0,92). Ce sont des valeurs d'exemple, pas celles de ta lampe. Une lampe qui chauffe moins garde mieux son efficacité : voir « Distance entre lampe et plante »."
+          "fr": "Kusuma et collègues 2020 : la limite d'une lampe est le rendement de la puce multiplié par quatre facteurs, la baisse de la puce à fort courant (current droop), la baisse avec la température (thermal droop : environ 10 % de moins entre 25 et 85 °C de température de puce), le rendement de l'alimentation (85 à 95 %, plus bas quand la lampe sert aussi à varier la lumière) et les pertes optiques (un couvercle de verre laisse passer jusqu'à 92 % des photons mais allonge la vie de la lampe, surtout en milieu humide ; sans protection 99 %). Avec leurs valeurs « plus typiques » (90 % pour le courant, 90 % pour la température, 90 % pour l'alimentation, 92 % pour l'optique), il reste environ 67 % de l'efficacité de la puce (calcul de la page : 0,9 × 0,9 × 0,9 × 0,92). Ce sont des valeurs d'exemple, pas celles de ta lampe."
         },
         "sources": [
           {
@@ -163,28 +130,25 @@
         "fr": "Jusqu'où peut-on monter ?"
       },
       "text": {
-        "fr": "Avec la technique actuelle, la limite calculée est de 3,4 µmol/J (blanc plus rouge) et 4,1 (bleu plus rouge). Les meilleures lampes testées vont de 2,1 à 3."
+        "fr": "Avec les meilleures puces, la limite calculée est de 3,4 µmol/J pour blanc plus rouge, et de 4,1 pour bleu plus rouge. Les lampes testées par des laboratoires vont de 2,1 à 3."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Meilleures LED de 2014 : 1,7"
-          },
-          {
-            "fr": "Lampes testées par d'autres : de 2,13 à 3,0"
-          },
-          {
-            "fr": "Lampe au sodium de 1 000 W, mesurée : 1,72"
-          },
-          {
             "fr": "Une protection contre l'eau et l'humidité retire environ 10 % à la limite"
+          },
+          {
+            "fr": "Mesures de lampes : voir « Lire la fiche technique d'une lampe »"
+          },
+          {
+            "fr": "Exemple inventé : pour 250 µmol de lumière par seconde, 100 W au mur à 2,5 µmol/J, environ 147 W à 1,7"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Kusuma et collègues 2020 : limites de 3,4 µmol/J pour des lampes blanc plus rouge et de 4,1 pour des lampes bleu plus rouge avec la technique actuelle, réduites d'environ 10 % quand les LED sont protégées de l'eau et de l'humidité ; en 2014, les meilleures lampes LED avaient 1,7 ; depuis, 2,5 à 2,8 pour du blanc plus rouge et 3 pour du bleu plus rouge ; tableau 2, mesures indépendantes : de 2,13 à 3,0 pour des LED (dont deux mesures d'un laboratoire accrédité, 2,13 et 2,43) et 1,72 pour un sodium double culot de 1 000 W. Westmoreland et collègues 2021 (étude sur le cannabis, mais mesures de lampes) : de 2,13 à 2,51 pour des LED. Ce sont les meilleurs exemples cités : une lampe du commerce peut rendre moins."
+          "fr": "Kusuma et collègues 2020 : limites de 3,4 µmol/J pour des lampes blanc plus rouge et de 4,1 pour des lampes bleu plus rouge avec la technique actuelle, réduites d'environ 10 % quand les LED sont protégées de l'eau et de l'humidité ; 4,1 : 90 % de photons rouges et 10 % de bleus ; 3,4 : parts à peu près égales de rouge et de blanc ; avec les meilleures puces, en conditions optimales : ce sont des limites théoriques de la conception actuelle, pas des lampes qui existent. Mesures indépendantes du tableau 2 : de 2,13 à 3,0 pour des LED, 1,72 pour un sodium double culot de 1 000 W ; le détail est dans « Lire la fiche technique d'une lampe ». Le calcul des watts est celui de la page : watts = PPF ÷ efficacité, avec des nombres inventés (250 ÷ 2,5 = 100 ; 250 ÷ 1,7 = 147), en watts pris au mur et avec un PPF vrai, pas celui de la boîte. Le PPF dit combien de lumière sort de la lampe : pour celle qui arrive sur la plante, voir « PPFD » et « Distance entre lampe et plante ». Aucun PPF sûr n'existe pour un piment fort."
         },
         "sources": [
           {
@@ -195,78 +159,6 @@
           {
             "label": "Westmoreland, Kusuma et Bugbee 2021, Cannabis lighting: decreasing blue photon fraction increases yield but efficacy is more important for cost effective production of cannabinoids (PLoS ONE 16(3):e0248988)",
             "url": "https://doi.org/10.1371/journal.pone.0248988",
-            "grade": "A"
-          }
-        ]
-      }
-    },
-    {
-      "id": "comparer",
-      "icon": "scales",
-      "title": {
-        "fr": "Comparer deux lampes"
-      },
-      "text": {
-        "fr": "À watts égaux, une lampe à 2,5 donne environ 1,5 fois plus de lumière qu'une à 1,7. Pour un PPF voulu, divise par l'efficacité pour trouver les watts."
-      },
-      "block": {
-        "kind": "stepFlow",
-        "items": [
-          {
-            "fr": "Exemple inventé : tu veux 250 µmol de lumière par seconde en tout."
-          },
-          {
-            "fr": "Lampe à 2,5 µmol/J : 250 ÷ 2,5 = 100 watts."
-          },
-          {
-            "fr": "Lampe à 1,7 µmol/J : 250 ÷ 1,7 = environ 147 watts."
-          }
-        ]
-      },
-      "details": {
-        "text": {
-          "fr": "Ces calculs sont ceux de la page : PPF = efficacité × watts, donc watts = PPF ÷ efficacité, avec des nombres inventés pour l'exemple (le rapport 2,5 ÷ 1,7 donne 1,47). Ils supposent les watts mesurés au mur et un PPF vrai, pas celui de la boîte. Le PPF dit seulement combien de lumière sort de la lampe : pour la lumière qui arrive sur la plante, voir « PPFD » et « Distance entre lampe et plante »."
-        },
-        "sources": [
-          {
-            "label": "Kusuma, Pattison et Bugbee 2020, From physics to fixtures to food: current and potential LED efficacy (Horticulture Research 7:56)",
-            "url": "https://doi.org/10.1038/s41438-020-0283-7",
-            "grade": "A"
-          }
-        ]
-      }
-    },
-    {
-      "id": "ce-que-le-chiffre-ne-dit-pas",
-      "icon": "eye",
-      "title": {
-        "fr": "Ce que le chiffre oublie"
-      },
-      "text": {
-        "fr": "Une bonne efficacité ne dit ni où tombe la lumière ni si elle convient à un piment. Les chiffres de la boîte sont ceux du vendeur."
-      },
-      "block": {
-        "kind": "infoRow",
-        "items": [
-          {
-            "fr": "Où tombe la lumière : voir « Lire la carte PPFD d'une lampe »"
-          },
-          {
-            "fr": "Un test d'un laboratoire indépendant vaut mieux que la boîte"
-          },
-          {
-            "fr": "Aucune source lue ne donne le PPF qu'il faut à un piment fort"
-          }
-        ]
-      },
-      "details": {
-        "text": {
-          "fr": "Les chiffres d'une étiquette ou d'une fiche de fabricant sont de grade D et ne servent jamais seuls à une règle. Kusuma et collègues 2020 : un laboratoire de test accrédité caractérise la lampe entière (c'est la mesure qui réunit toutes les pertes), les fabricants devraient pouvoir en fournir le résultat, et le DLC (DesignLights Consortium) tient une liste de lampes horticoles qui passent ses exigences. Les autres critères d'achat sont dans « Choisir une LED horticole ». Pour la lumière qu'il faut à ton piment : « Pas assez de lumière » et « Quelle puissance de LED ? »."
-        },
-        "sources": [
-          {
-            "label": "Kusuma, Pattison et Bugbee 2020, From physics to fixtures to food: current and potential LED efficacy (Horticulture Research 7:56)",
-            "url": "https://doi.org/10.1038/s41438-020-0283-7",
             "grade": "A"
           }
         ]
@@ -285,10 +177,7 @@
         "kind": "doDont",
         "do": [
           {
-            "fr": "Fais installer et brancher la lampe par un adulte, loin de l'eau."
-          },
-          {
-            "fr": "Fais débrancher la lampe par un adulte avant de la déplacer, puis attends qu'elle ait refroidi."
+            "fr": "Fais installer, brancher et débrancher la lampe par un adulte, loin de l'eau, puis attends qu'elle refroidisse."
           },
           {
             "fr": "Si la lampe, un câble ou la prise chauffe ou semble abîmé : n'y touche plus et préviens un adulte."
@@ -296,15 +185,27 @@
         ],
         "dont": [
           {
+            "fr": "N'arrose pas près d'une lampe branchée."
+          },
+          {
             "fr": "Par prudence, ne regarde pas la LED de près, et ne touche pas une lampe allumée."
+          },
+          {
+            "fr": "Ne choisis pas une lampe sans protection pour gagner quelques pour cent : près de l'arrosage, la protection compte."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Ces consignes sont des prudences de la page, sans source. Voir « Sécurité électrique et eau » pour la prise protégée, la distance à l'eau et le câble qui chauffe, et « Distance entre lampe et plante » pour la chaleur d'une lampe. Aucune source lue ne traite des yeux devant une LED : ne pas la regarder de près est une prudence de la page."
+          "fr": "Ces consignes sont des prudences de la page, sans source. Voir « Sécurité électrique et eau » pour la prise protégée, la distance à l'eau et le câble qui chauffe, et « Distance entre lampe et plante » pour la chaleur d'une lampe. Ne pas regarder la LED de près est aussi une prudence de la page : aucune source lue ne traite des yeux devant une LED. La protection optique d'une lampe aide dans une pièce humide (Kusuma 2020) ; un adulte lit l'indice IP, voir « Lire la fiche technique d'une lampe ». Le choix de ne pas conseiller de lampe sans protection est une prudence de la page."
         },
-        "sources": []
+        "sources": [
+          {
+            "label": "Kusuma, Pattison et Bugbee 2020, From physics to fixtures to food: current and potential LED efficacy (Horticulture Research 7:56)",
+            "url": "https://doi.org/10.1038/s41438-020-0283-7",
+            "grade": "A"
+          }
+        ]
       }
     }
   ]
