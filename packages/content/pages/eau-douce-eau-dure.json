@@ -1,0 +1,257 @@
+{
+  "id": "eau-douce-eau-dure",
+  "domain": "08-eau-et-arrosage",
+  "title": {
+    "fr": "Eau douce, eau dure"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que veulent dire eau dure et eau douce, et ce que ça change pour ton pot."
+  },
+  "brief": {
+    "fr": "Page confirmée, comparaison. Dureté = calcium et magnésium ; alcalinité = ce qui fait monter le pH du pot ; les deux vont souvent ensemble sans être la même chose (Purdue, Kentucky, Penn State). Eau douce : peu de calcium et de magnésium à compenser (Kentucky). Adoucisseur : jamais (Kentucky), court terme seulement (RHS). Chiffres de serre et de pépinière : aucune fiche lue ne donne une dureté pour un piment. Complète « Eau du robinet » et « Eau osmosée et filtrée ». Sources : sources/guide/08-eau-et-arrosage/sources.md, section du lot eau4 (2026-12-09)."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "deux-mots",
+      "icon": "drop",
+      "title": {
+        "fr": "Dure ou douce ?"
+      },
+      "text": {
+        "fr": "Une eau dure contient beaucoup de calcium et de magnésium, deux minéraux dissous. Une eau douce en contient peu."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Eau dure : beaucoup de calcium et de magnésium"
+          },
+          {
+            "fr": "Eau douce : peu de calcium et de magnésium"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State : la dureté mesure le calcium et le magnésium dissous, exprimés comme s’ils étaient tous du carbonate de calcium (CaCO₃) ; l’eau douce en contient peu. Kentucky la décrit de la même façon (« le calcium et le magnésium »). Elle s’écrit en mg/L (identique à ppm) ou en grains par gallon, un grain par gallon valant environ 17 mg/L. Les seuils de ces fiches visent la serre et la pépinière, pas un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, A water quality toolkit for greenhouse and nursery production",
+            "url": "https://extension.psu.edu/a-water-quality-toolkit-for-greenhouse-and-nursery-production",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky, HO-111, Irrigation Water Quality Criteria",
+            "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/HO111.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-calcaire",
+      "icon": "texture",
+      "title": {
+        "fr": "L’eau dure laisse du calcaire"
+      },
+      "text": {
+        "fr": "Une eau très dure laisse des dépôts blancs sur les feuilles. Elle peut aussi boucher les goutteurs et les arroseurs."
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State : le calcium et le magnésium sont rarement assez hauts pour être toxiques, mais une eau très dure laisse des résidus sur les feuilles, bouche le matériel d’irrigation et entartre les chaudières de serre. Kentucky : une eau très dure peut former des sédiments qui bouchent les systèmes d’arrosage. Penn State recommande de ne pas dépasser 150 mg/L de dureté en serre et en pépinière ; aucune fiche ne donne de seuil pour un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, A water quality toolkit for greenhouse and nursery production",
+            "url": "https://extension.psu.edu/a-water-quality-toolkit-for-greenhouse-and-nursery-production",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky, HO-111, Irrigation Water Quality Criteria",
+            "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/HO111.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-la-meme-chose",
+      "icon": "flask",
+      "title": {
+        "fr": "Dure n’est pas alcaline"
+      },
+      "text": {
+        "fr": "La dureté et l’alcalinité ne sont pas la même chose, mais elles vont souvent ensemble. C’est l’alcalinité qui fait monter le pH du pot."
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue : l’alcalinité, surtout des carbonates et bicarbonates, agit comme de la chaux sur le terreau et fait monter son pH, alors que le pH de l’eau d’arrosage compte peu ; la dureté est souvent une bonne approximation de l’alcalinité, sans lui être strictement liée. Kentucky : le calcium et le magnésium peuvent aussi être présents sous forme de chlorures, qui donnent de la dureté sans alcalinité. Penn State : une eau dure a souvent une alcalinité élevée, pas toujours. Pour le pH, voir « pH trop haut » et « Eau du robinet »."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, HO-242-W, Alkalinity Management in Soilless Substrates",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky, HO-111, Irrigation Water Quality Criteria",
+            "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/HO111.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, A water quality toolkit for greenhouse and nursery production",
+            "url": "https://extension.psu.edu/a-water-quality-toolkit-for-greenhouse-and-nursery-production",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "petit-pot",
+      "icon": "pot",
+      "title": {
+        "fr": "Un petit pot réagit vite"
+      },
+      "text": {
+        "fr": "Dans un petit pot, l’eau calcaire fait monter le pH plus vite. Si les jeunes feuilles jaunissent entre les nervures, mesure le pH avant de changer d’eau."
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State : plus le contenant est petit et plus la pousse est grande, plus le pH change vite. Purdue : une eau très alcaline pèse surtout sur les cultures gardées des mois ou des années, et la carence en fer, jaune entre les nervures des jeunes feuilles, est la plus fréquente à pH élevé. Ces fiches visent les plantes de serre ; aucune ne mesure l’effet sur un piment en pot. Le même jaune a d’autres causes : seule la mesure tranche."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, A water quality toolkit for greenhouse and nursery production",
+            "url": "https://extension.psu.edu/a-water-quality-toolkit-for-greenhouse-and-nursery-production",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, HO-242-W, Alkalinity Management in Soilless Substrates",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eau-douce",
+      "icon": "leaf",
+      "title": {
+        "fr": "Douce, mais pas parfaite"
+      },
+      "text": {
+        "fr": "Une eau très douce apporte très peu de calcium et de magnésium. Ton engrais doit alors les fournir à la plante."
+      },
+      "details": {
+        "text": {
+          "fr": "Kentucky : sous 60 mg/L de calcium et 25 mg/L de magnésium dans l’eau, il faut en apporter pour la plupart des cultures, et beaucoup d’engrais « complets » de serre n’en contiennent pas assez. Voir aussi « Eau de pluie » et « Eau osmosée et filtrée », qui sont des eaux très douces. Ces seuils viennent de cultures de pépinière, pas du piment."
+        },
+        "sources": [
+          {
+            "label": "University of Kentucky, HO-111, Irrigation Water Quality Criteria",
+            "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/HO111.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "adoucisseur",
+      "icon": "shield",
+      "title": {
+        "fr": "Pas d’eau d’adoucisseur"
+      },
+      "text": {
+        "fr": "Un adoucisseur retire le calcaire, mais il le remplace par du sodium, un sel. N’arrose pas avec cette eau."
+      },
+      "details": {
+        "text": {
+          "fr": "Kentucky : un adoucisseur domestique remplace le calcium et le magnésium par du sodium, et l’eau qui en sort ne devrait jamais servir à l’irrigation. RHS : l’eau adoucie convient à court terme, mais pas à long terme, car le sodium peut s’accumuler dans le sol et réduire la disponibilité de nutriments ; les deux fiches ne sont donc pas tout à fait d’accord sur le court terme, et la page garde la règle la plus prudente."
+        },
+        "sources": [
+          {
+            "label": "University of Kentucky, HO-111, Irrigation Water Quality Criteria",
+            "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/HO111.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, Water: using softened and other types",
+            "url": "https://rhs.org.uk/advice/profile?PID=691",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ton-eau",
+      "icon": "search",
+      "title": {
+        "fr": "Connaître ton eau"
+      },
+      "text": {
+        "fr": "La dureté de ton eau est souvent publiée par ton distributeur. Un adulte peut aussi la tester avec des bandelettes."
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State : des bandelettes mesurent la dureté en mg/L par un changement de couleur (environ 15 dollars les 50), un kit à titrage la donne en grains par gallon ; elle recommande aussi de tester pH, alcalinité, dureté et EC. Le rapport annuel du distributeur d’eau existe aux États-Unis ; ailleurs, renseigne-toi auprès du tien. Aucune fiche lue ne donne une dureté idéale pour un piment."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, A water quality toolkit for greenhouse and nursery production",
+            "url": "https://extension.psu.edu/a-water-quality-toolkit-for-greenhouse-and-nursery-production",
+            "grade": "B"
+          },
+          {
+            "label": "CDC, How to Read Drinking Water Quality Reports",
+            "url": "https://www.cdc.gov/drinking-water/about/how-to-read-drinking-water-quality-reports.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "que-faire",
+      "icon": "check",
+      "title": {
+        "fr": "Faut-il changer d’eau ?"
+      },
+      "text": {
+        "fr": "Si ton piment va bien, garde ton eau. Si le pH du pot monte sans cesse, regarde l’alcalinité de ton eau."
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue : un test d’eau doit inclure le pH et l’alcalinité, car le pH seul ne dit pas l’alcalinité. Pour une eau très alcaline ou très dure, l’osmose inverse est une option (voir « Eau osmosée et filtrée ») ; elle coûte et retire aussi les minéraux utiles. Aucune source lue ne compare une eau dure et une eau douce sur un piment."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, HO-242-W, Alkalinity Management in Soilless Substrates",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ],
+  "related": [
+    "eau-du-robinet",
+    "eau-osmosee-et-filtree",
+    "eau-de-pluie",
+    "ph-trop-haut",
+    "comprendre-le-ph",
+    "sol-calcaire",
+    "croute-dure-ou-blanche-sur-le-terreau",
+    "goutte-a-goutte"
+  ],
+  "tags": [
+    "eau",
+    "calcaire",
+    "dureté",
+    "alcalinité"
+  ]
+}

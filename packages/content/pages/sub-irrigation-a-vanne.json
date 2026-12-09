@@ -1,0 +1,241 @@
+{
+  "id": "sub-irrigation-a-vanne",
+  "domain": "08-eau-et-arrosage",
+  "title": {
+    "fr": "Sub-irrigation avec réservoir et vanne"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu comprendras comment un réservoir et une vanne arrosent un pot par le bas, sans prise."
+  },
+  "brief": {
+    "fr": "Page confirmée. Id sans marque (leçon de la relecture arrosage2) ; le fabricant AutoPot est décrit dans les détails comme exemple, grade D (guide du fabricant). Principe : réservoir en hauteur, vanne à flotteur, plateau sous le pot (AutoPot Grow Guide 2024) ; capillarité et mélange léger (Mississippi State, Kentucky AEN-157). Divergences notées : rinçage par le haut (le fabricant le déconseille ; Wikipedia et Illinois le conseillent, sources de la page « Bac auto-irrigant »), engrais dans le réservoir (le fabricant le prévoit ; Mississippi State non). Aucun chiffre sur piment. Complète « Bac auto-irrigant » et « Réserve d’eau, mèches et ollas ». Sources : sources/guide/08-eau-et-arrosage/sources.md, section du lot eau4 (2026-12-09)."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "le-principe",
+      "icon": "container",
+      "title": {
+        "fr": "L’eau arrive par le bas"
+      },
+      "text": {
+        "fr": "Un réservoir envoie l’eau dans un plateau sous le pot, par un tuyau et une vanne. Le terreau la boit par le fond, sans pompe ni prise."
+      },
+      "details": {
+        "text": {
+          "fr": "Le guide du fabricant AutoPot (grade D) décrit un système alimenté par gravité : réservoir, tuyau, vanne AQUAvalve fixée au plateau, pot posé dans le plateau, sans électricité, pompe ni minuterie. Mississippi State décrit le principe général des contenants sub-irrigués : un puits d’eau au fond, dont l’eau monte dans le terreau pour garder l’humidité constante. AutoPot n’est qu’un exemple, il en existe d’autres."
+        },
+        "sources": [
+          {
+            "label": "AutoPot USA (fabricant), Grow Guide 2024",
+            "url": "https://autopot-usa.com/wp-content/uploads/2024_02_AutoPot-Grow-Guide-2024_WEB.pdf",
+            "grade": "D"
+          },
+          {
+            "label": "Mississippi State University Extension, Subirrigated containers for the Mississippi gardener",
+            "url": "https://extension.msstate.edu/publications/subirrigated-containers-for-the-mississippi-gardener",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-vanne",
+      "icon": "timer",
+      "title": {
+        "fr": "La vanne coupe l’eau"
+      },
+      "text": {
+        "fr": "Quand l’eau du plateau atteint un niveau, la vanne ferme l’arrivée. La plante boit, le plateau se vide, et la vanne rouvre."
+      },
+      "details": {
+        "text": {
+          "fr": "Guide AutoPot : l’eau entre jusqu’à environ 1 pouce (2,5 cm), puis un flotteur coupe l’arrivée ; l’air emprisonné dans le corps de la vanne la garde fermée tant que l’eau reste autour ; quand la plante a bu et que l’eau passe sous le corps de la vanne, la tension de surface cède, ce qui peut prendre jusqu’à une heure, et l’arrivée rouvre. Description du fabricant, non vérifiée par un essai indépendant."
+        },
+        "sources": [
+          {
+            "label": "AutoPot USA (fabricant), Grow Guide 2024",
+            "url": "https://autopot-usa.com/wp-content/uploads/2024_02_AutoPot-Grow-Guide-2024_WEB.pdf",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "different",
+      "icon": "cube",
+      "title": {
+        "fr": "Pas un bac à réserve"
+      },
+      "text": {
+        "fr": "Dans un bac à réserve, l’eau attend dans le bac même. Ici, le réservoir est à côté, plus haut, et peut nourrir plusieurs pots."
+      },
+      "details": {
+        "text": {
+          "fr": "Guide AutoPot : un seul réservoir alimente plusieurs vannes et plusieurs pots, et doit être placé plus haut que la vanne la plus haute, à au moins 6 pouces (15 cm) selon le guide, car la gravité fait marcher le système. Pour le bac qui garde l’eau sous la terre, voir « Bac auto-irrigant ». Pour la mèche et l’olla, voir « Réserve d’eau, mèches et ollas »."
+        },
+        "sources": [
+          {
+            "label": "AutoPot USA (fabricant), Grow Guide 2024",
+            "url": "https://autopot-usa.com/wp-content/uploads/2024_02_AutoPot-Grow-Guide-2024_WEB.pdf",
+            "grade": "D"
+          },
+          {
+            "label": "Mississippi State University Extension, Subirrigated containers for the Mississippi gardener",
+            "url": "https://extension.msstate.edu/publications/subirrigated-containers-for-the-mississippi-gardener",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "demarrage",
+      "icon": "plant",
+      "title": {
+        "fr": "Démarre sans ouvrir l’eau"
+      },
+      "text": {
+        "fr": "Arrose d’abord le pot à la main et laisse-le s’égoutter, puis pose-le dans le plateau. N’ouvre l’eau qu’après quelques jours : les racines doivent descendre."
+      },
+      "details": {
+        "text": {
+          "fr": "Guide AutoPot : ne mettre dans le système que des plants déjà établis (de 15 à 30 cm de haut selon le pot) ; arroser le pot à la main hors du plateau jusqu’à ce que l’eau sorte, le laisser s’égoutter 15 minutes, puis le poser ; n’ouvrir l’eau qu’après 5 à 14 jours selon la taille du pot, le temps que les racines cherchent l’eau ; le poids du pot aide à juger (lourd : l’eau reste, léger : ouvre). Ce sont les consignes du fabricant, pas des essais sur piment."
+        },
+        "sources": [
+          {
+            "label": "AutoPot USA (fabricant), Grow Guide 2024",
+            "url": "https://autopot-usa.com/wp-content/uploads/2024_02_AutoPot-Grow-Guide-2024_WEB.pdf",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "reservoir",
+      "icon": "droplet",
+      "title": {
+        "fr": "Ne laisse jamais le réservoir vide"
+      },
+      "text": {
+        "fr": "Quand le réservoir est vide, l’eau ne monte plus. Remplis-le avant la fin, et vérifie-le souvent en été."
+      },
+      "details": {
+        "text": {
+          "fr": "Mississippi State : la capillarité s’arrête quand le réservoir est vide, d’où un remplissage régulier. Guide AutoPot : remplir quand il reste environ un tiers de la solution, ne jamais laisser le réservoir se vider, fermer le robinet pendant le remplissage et attendre 30 à 60 minutes avant de le rouvrir pour ne pas tirer de sédiments. Le tiers et les durées sont des chiffres de fabricant. Aucune source ne dit à quelle fréquence remplir pour un piment."
+        },
+        "sources": [
+          {
+            "label": "Mississippi State University Extension, Subirrigated containers for the Mississippi gardener",
+            "url": "https://extension.msstate.edu/publications/subirrigated-containers-for-the-mississippi-gardener",
+            "grade": "B"
+          },
+          {
+            "label": "AutoPot USA (fabricant), Grow Guide 2024",
+            "url": "https://autopot-usa.com/wp-content/uploads/2024_02_AutoPot-Grow-Guide-2024_WEB.pdf",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "melange",
+      "icon": "cube",
+      "title": {
+        "fr": "Un mélange léger et aéré"
+      },
+      "text": {
+        "fr": "Le mélange doit être léger et aéré, pour que l’eau monte et que l’air passe. La tourbe seule se tasse et manque d’air."
+      },
+      "details": {
+        "text": {
+          "fr": "Guide AutoPot : la tourbe seule se compresse et réduit l’oxygène, il faut l’alléger avec de la perlite, des billes d’argile ou du gravier ; il cite des mélanges comme coco et perlite, terreau et perlite, coco et billes d’argile. Mississippi State : un mélange sans terre, de tourbe, d’écorce, de fibre de coco, de vermiculite et de perlite ; jamais de terre de jardin ni de terreau pour amender un sol. Kentucky AEN-157 : la remontée de l’eau est meilleure avec des particules fines. Aucune source ne teste un mélange pour piment."
+        },
+        "sources": [
+          {
+            "label": "AutoPot USA (fabricant), Grow Guide 2024",
+            "url": "https://autopot-usa.com/wp-content/uploads/2024_02_AutoPot-Grow-Guide-2024_WEB.pdf",
+            "grade": "D"
+          },
+          {
+            "label": "Mississippi State University Extension, Subirrigated containers for the Mississippi gardener",
+            "url": "https://extension.msstate.edu/publications/subirrigated-containers-for-the-mississippi-gardener",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky, AEN-157, Self-watering wicking container",
+            "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/AEN-157-Self-Watering-Wicking-Container--Remediated.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sels",
+      "icon": "flask",
+      "title": {
+        "fr": "Les sels restent dans le pot"
+      },
+      "text": {
+        "fr": "L’eau et l’engrais laissent des sels dans le pot. Surveille la croûte blanche, et demande à un adulte comment nourrir et rincer."
+      },
+      "details": {
+        "text": {
+          "fr": "Les avis divergent. Guide AutoPot : rincer par le réservoir avec de l’eau claire pendant les 10 à 14 derniers jours, sans verser d’eau par le haut, car les sels s’accumulent dans le premier pouce (2,5 cm) du terreau, où ils ne gêneraient pas les racines ; l’engrais passe par le réservoir. Mississippi State : pas d’engrais soluble dans la réserve des bacs sub-irrigués. Les pages « Arrosage par le bas » et « Accumulation de sels » conseillent de laver par le haut. Aucune source lue ne tranche pour un piment : prendre la règle la plus prudente et la tester sur un pot."
+        },
+        "sources": [
+          {
+            "label": "AutoPot USA (fabricant), Grow Guide 2024",
+            "url": "https://autopot-usa.com/wp-content/uploads/2024_02_AutoPot-Grow-Guide-2024_WEB.pdf",
+            "grade": "D"
+          },
+          {
+            "label": "Mississippi State University Extension, Subirrigated containers for the Mississippi gardener",
+            "url": "https://extension.msstate.edu/publications/subirrigated-containers-for-the-mississippi-gardener",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "entretien",
+      "icon": "shield",
+      "title": {
+        "fr": "Garde la vanne propre"
+      },
+      "text": {
+        "fr": "Un filtre et une vanne propres évitent les pannes. Si tu ajoutes une pompe, un adulte la branche, loin de l’eau."
+      },
+      "details": {
+        "text": {
+          "fr": "Guide AutoPot : un filtre sur le réservoir, à contrôler chaque semaine ; une vanne propre est essentielle ; en eau dure, il peut falloir rincer les tuyaux plus d’une fois par semaine, car l’eau dure réagit avec les engrais et forme des dépôts ; nettoyer le fond du pot avant de le poser dans le plateau ; la pompe est facultative. Pour l’eau et l’électricité, voir « Sécurité électrique et eau » : adulte, eau loin des prises, et si une prise est mouillée, n’y touche plus et préviens un adulte."
+        },
+        "sources": [
+          {
+            "label": "AutoPot USA (fabricant), Grow Guide 2024",
+            "url": "https://autopot-usa.com/wp-content/uploads/2024_02_AutoPot-Grow-Guide-2024_WEB.pdf",
+            "grade": "D"
+          }
+        ]
+      }
+    }
+  ],
+  "related": [
+    "bac-auto-irrigant-sip-earthbox",
+    "reserve-d-eau-meches-et-ollas",
+    "culture-en-coco-par-meches",
+    "arrosage-par-le-bas",
+    "accumulation-de-sels",
+    "securite-electrique-et-eau",
+    "eau-douce-eau-dure",
+    "goutte-a-goutte",
+    "partir-en-vacances"
+  ],
+  "tags": [
+    "arrosage",
+    "sub-irrigation",
+    "réservoir"
+  ]
+}

@@ -265,3 +265,41 @@ Copies de lecture dans `tmp/eau3/` (hors git). Droits de toutes les entrées : *
 
 - UC ANR, « Nursery and Flower Grower » (node 101496) : 403, non lue ni citée. PubMed 29287443 (Jeeatid 2018) : page vide au robot, non relue, non citée ici. Texas A&M et les sources grand public sur « l'eau froide qui choque les racines » (Bob Vila, Living Etc, Hunker) : vues seulement dans les résultats d'une recherche, non ouvertes, non citées.
 - Aucune source lue ne mesure l'eau d'arrosage froide, tiède ou chaude sur un piment en pot ; aucune ne chiffre un dryback ou un coefficient de culture de piment en pot. Le Kc du piment (FAO-56) n'a pas été rouvert.
+
+## Pages « Substrat trop sec », « Eau douce, eau dure », « Sub-irrigation avec réservoir et vanne », « Arroser en pleine terre » (lot eau4, 2026-12-09)
+
+Copies de lecture dans `tmp/eau4/` (hors git). Droits de toutes les entrées : **inspiration seule** (texte réécrit). Lecture : requête HTTP directe (200) ; PDF par `pdftotext` ; WebFetch pour les pages qui bloquent le robot HTTP. Retraits vérifiés via Crossref (pas de `updated-by`) : Durand 2021 (10.3390/agronomy11050907) et Fields 2014 (10.21273/HORTSCI.49.3.336). Pages écartées comme doublons : « Arroser un piment adulte », « Trop d'eau », « Pas assez d'eau », « Reconnaître un stress hydrique » (couvertes par `quand-arroser`, `combien-arroser`, `carence-ou-exces-d-eau`, `carence-ou-manque-d-eau`, `feuilles-molles-qui-tombent`, `terreau-qui-reste-mouille`, `racines-asphyxiees`) et « Substrat trop humide » (couvert par `terreau-qui-reste-mouille`, `coco-trop-humide`). L'id de « AutoPot et sub-irrigation » est devenu `sub-irrigation-a-vanne` (id sans marque).
+
+### Substrat trop sec
+
+- [Illinois Extension, Container gardens: Watering](https://extension.illinois.edu/container-gardens/watering) — **B** · texte complet : terreaux sans terre qui rétrécissent, eau qui file entre le pot et le terreau, tremper le pot dans un seau ou un évier, arrosages répétés.
+- [Iowa State Extension, Care of Plants Growing in Containers](https://hortnews.extension.iastate.edu/2016/07-01/container.html) — **B** · texte complet : terreau sec décollé, bac d'eau 20 à 30 minutes.
+- [Penn State Extension, Watering to beat the summer heat](https://extension.psu.edu/watering-to-beat-the-summer-heat) — **B** · texte complet : un peu d'eau d'abord comme sur une éponge dure, soucoupe pour un petit pot.
+- [Durand et al. 2021, Agronomy 11(5):907](https://doi.org/10.3390/agronomy11050907) — **B** (essai de laboratoire, substrats de pépinière) · HTML MDPI, texte complet : la tourbe devient hydrophobe en séchant, fibre de bois.
+- [Fields, Fonteno et Jackson 2014, HortScience 49(3):336-342](https://woodsubstrates.cals.ncsu.edu/wp-content/uploads/sites/39/2020/02/hydration-efficiency.pdf) — **B** · PDF, texte complet : tourbe et coir à 25 % d'humidité de départ, perlite non touchée, agents mouillants.
+- [Ask Extension (Oregon), Reclaiming hydrophobic potting soil](https://ask.extension.org/kb/faq.php?id=844682) — **C** (réponse d'un expert à un jardinier) · texte complet : quelques gouttes de liquide vaisselle, trempage d'une nuit, pour un terreau de semis. Aucune dose chiffrée.
+- Tentés sans succès : UC Master Gardeners, « Watering hydrophobic soil » (403 à la requête, à WebFetch et à Chrome piloté) ; UC « Get Cultured: Managing media to optimize water use » (connexion refusée) : non citées. Aucune source lue ne dit à quel degré de séchage un pot de maison devient hydrophobe, ni n'essaie un remouillage sur un piment.
+
+### Eau douce, eau dure
+
+- [Penn State Extension, A water quality toolkit for greenhouse and nursery production](https://extension.psu.edu/a-water-quality-toolkit-for-greenhouse-and-nursery-production) — **B** · texte complet : dureté, bandelettes, 150 mg/L en serre, résidus et obstruction du matériel.
+- [Kentucky, HO-111, Irrigation Water Quality Criteria](https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/HO111.pdf) — **B** · PDF, texte complet : dureté et alcalinité liées sans être identiques, chlorures, 60 mg/L de calcium et 25 de magnésium, adoucisseur jamais.
+- [Purdue, HO-242-W, Alkalinity Management](https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf) — **B** · PDF, texte complet : alcalinité comme de la chaux, dureté approximation de l'alcalinité.
+- [RHS, Water: using softened and other types](https://rhs.org.uk/advice/profile?PID=691) — **B** · texte complet : eau adoucie à court terme seulement, sodium.
+- Tentés sans succès : Iowa State, pm1699 (page de boutique, sans le texte) ; UF/IFAS EP616 (connexion refusée) ; UMass, Water Quality for Crop Production (403 à la requête directe, déjà lue par Chrome piloté dans le lot du 2026-12-08) : non citées ici. Aucune fiche lue ne donne une dureté idéale pour un piment ni n'en mesure l'effet sur un piment en pot.
+
+### Sub-irrigation avec réservoir et vanne
+
+- [AutoPot USA, Grow Guide 2024](https://autopot-usa.com/wp-content/uploads/2024_02_AutoPot-Grow-Guide-2024_WEB.pdf) — **D** (guide d'un fabricant) · PDF, texte complet (`pdftotext`) : vanne AQUAvalve, démarrage, réservoir à 6 pouces au-dessus de la vanne, remplissage, mélanges, rinçage par le réservoir, filtre. Aucun chiffre sur piment.
+- [Mississippi State Extension, Subirrigated containers](https://extension.msstate.edu/publications/subirrigated-containers-for-the-mississippi-gardener) — **B** · texte complet (copie du lot du 2026-12-08) : mélange sans terre, réservoir vide, pas d'engrais soluble dans le réservoir.
+- [Kentucky, AEN-157, Self-watering wicking container](https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/AEN-157-Self-Watering-Wicking-Container--Remediated.pdf) — **B** · PDF, texte complet (copie du lot du 2026-12-08) : particules fines et remontée de l'eau.
+- Divergence notée dans la page : le fabricant déconseille de rincer par le haut et passe l'engrais par le réservoir ; Mississippi State déconseille l'engrais soluble dans la réserve, et les pages « Arrosage par le bas » et « Accumulation de sels » conseillent de laver par le haut. Wikipedia (Sub-irrigated planter) : 429 à la requête, non relue ici.
+
+### Arroser en pleine terre
+
+- [Oregon State, EM 9544, Soil-plant-water relationships](https://extension.oregonstate.edu/catalog/em-9544-soil-plant-water-relationships) — **B** · texte complet : sols sableux et argileux, fréquence et quantité, ruissellement.
+- [WVU Extension, Growing peppers in West Virginia](https://extension.wvu.edu/lawn-gardening-pests/gardening/wv-garden-guide/growing-peppers-in-west-virginia) — **B** · texte complet (copie du lot du 2026-12-04) : 1 à 2 pouces par semaine, profondeur, sol sableux, paillage, cul noir.
+- [Utah State, Vegetable guide, tomate, piment, aubergine : irrigation](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/irrigation) — **B** · texte complet : arrosage régulier et uniforme, profondeur, peu souvent, chute de fleurs, cul noir, sondes selon la texture.
+- [Colorado State, Irrigating the vegetable garden](https://extension.colostate.edu/resource/irrigating-the-vegetable-garden/) — **B** · texte complet : test à 5-10 cm, un quart de pouce par jour, boîtes de mesure, aspersion déconseillée, paillis, humidimètres.
+- [Illinois Extension, Container gardens: Watering](https://extension.illinois.edu/container-gardens/watering) — **B** · volume de terre limité d'un pot.
+- Tentés sans succès : Rutgers, BMP Irrigating Vegetables (404 sur les deux adresses essayées) ; UMass, Irrigating vegetable crops (403) ; Clemson, soil type and irrigation frequency (Cloudflare) : non citées. Les deux fiches du jardin divergent sur la fréquence (WVU « souvent », USU « peu souvent ») : la page ne retient que la profondeur. Aucune fiche lue ne donne une dose pour un piment selon la texture du sol.

@@ -1,0 +1,229 @@
+{
+  "id": "substrat-trop-sec",
+  "domain": "08-eau-et-arrosage",
+  "title": {
+    "fr": "Substrat trop sec"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras reconnaître un terreau trop sec, qui repousse l’eau, et le remouiller sans le noyer."
+  },
+  "brief": {
+    "fr": "Page débutante. Terreau sec et rétréci : l’eau file par le bord. Gestes sourcés : tremper le pot 20 à 30 minutes (Iowa State), arrosages répétés (Illinois), un peu d’eau d’abord puis soucoupe (Penn State). Cause : la tourbe devient hydrophobe en séchant (Durand 2021, Fields 2014, essais de pépinière). Produit mouillant et liquide vaisselle : seulement dans les détails, aucune dose sourcée. Complète « Combien arroser ? » et « Arrosage par le bas ». Coco : voir « Coco trop sèche ». Sources : sources/guide/08-eau-et-arrosage/sources.md, section du lot eau4 (2026-12-09)."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Un terreau qui s’est décollé"
+      },
+      "text": {
+        "fr": "Le terreau est dur et rétréci, et il se décolle du bord du pot. Quand tu arroses, l’eau file le long du bord et ressort par le fond."
+      },
+      "details": {
+        "text": {
+          "fr": "Illinois : les terreaux sans terre ont tendance à rétrécir et à se décoller du bord quand ils sèchent trop ; l’eau coule alors dans l’espace entre le pot et le terreau, et le terreau reste sec. Iowa State dit la même chose : le terreau complètement sec se rétracte, l’eau passe entre lui et le pot puis sort par le bas. Ces fiches parlent des plantes en pot en général, pas du piment."
+        },
+        "sources": [
+          {
+            "label": "University of Illinois Extension, Container gardens: Watering",
+            "url": "https://extension.illinois.edu/container-gardens/watering",
+            "grade": "B"
+          },
+          {
+            "label": "Iowa State University Extension, Care of Plants Growing in Containers",
+            "url": "https://hortnews.extension.iastate.edu/2016/07-01/container.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eau-au-fond",
+      "icon": "scales",
+      "title": {
+        "fr": "De l’eau au fond, pourtant sec"
+      },
+      "text": {
+        "fr": "De l’eau qui sort au fond du pot ne prouve pas que le terreau est mouillé. Soupèse le pot : léger, il est encore sec."
+      },
+      "details": {
+        "text": {
+          "fr": "Iowa State : l’eau qui sort par le bas pendant que le terreau reste sec est justement le piège d’un terreau décollé. Le poids est un repère de plus parmi d’autres, comme dans « Le test du poids du pot » : il varie avec la plante et le pot, et aucune fiche lue ne donne un poids de pot de piment."
+        },
+        "sources": [
+          {
+            "label": "Iowa State University Extension, Care of Plants Growing in Containers",
+            "url": "https://hortnews.extension.iastate.edu/2016/07-01/container.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Illinois Extension, Container gardens: Watering",
+            "url": "https://extension.illinois.edu/container-gardens/watering",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pourquoi",
+      "icon": "flask",
+      "title": {
+        "fr": "Pourquoi il repousse l’eau"
+      },
+      "text": {
+        "fr": "La tourbe, des mousses séchées, devient hydrophobe quand elle sèche trop : elle repousse l’eau. Plus elle a séché, plus elle est dure à remouiller."
+      },
+      "details": {
+        "text": {
+          "fr": "Durand et coll. 2021 : les substrats de tourbe deviennent hydrophobes pendant la dessiccation, et leur capacité à se réhumidifier baisse avec l’intensité du séchage ; la fibre de bois reste hydrophile. Fields et coll. 2014 : la tourbe à 25 % d’humidité de départ (en poids) captait bien moins d’eau qu’à 50 %, à tous les niveaux d’agent mouillant, à cause de forces hydrophobes ; la fibre de coco à 25 % n’arrivait pas à sa pleine capacité même après dix arrosages sans agent ou avec peu ; la perlite n’était pas touchée. Ce sont des essais de laboratoire sur des substrats de pépinière, pas sur un pot de piment, et aucune source ne dit à quel degré de séchage un pot de maison bascule. Ask Extension (Oregon) note que les terreaux de semis sortent souvent secs et hydrophobes du sac."
+        },
+        "sources": [
+          {
+            "label": "Durand, Jackson, Fonteno et Michel 2021, Agronomy 11(5):907, The Use of Wood Fiber for Reducing Risks of Hydrophobicity in Peat-Based Substrates",
+            "url": "https://doi.org/10.3390/agronomy11050907",
+            "grade": "B"
+          },
+          {
+            "label": "Fields, Fonteno et Jackson 2014, HortScience 49(3):336-342, Hydration Efficiency of Traditional and Alternative Greenhouse Substrate Components",
+            "url": "https://woodsubstrates.cals.ncsu.edu/wp-content/uploads/sites/39/2020/02/hydration-efficiency.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Ask Extension (Oregon), Reclaiming hydrophobic potting soil, réponse d’expert 2023",
+            "url": "https://ask.extension.org/kb/faq.php?id=844682",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tremper",
+      "icon": "pot",
+      "title": {
+        "fr": "Trempe le pot"
+      },
+      "text": {
+        "fr": "Pose le pot dans un seau ou un évier rempli d’eau : le terreau boit par les trous du fond. Sors-le quand le dessus devient humide."
+      },
+      "details": {
+        "text": {
+          "fr": "Illinois : plonger le pot dans un seau ou un évier d’eau et le laisser absorber par les trous du fond ; la surface humide dit que le terreau est mouillé. Iowa State : un pot complètement sec trempe dans un bac d’eau 20 à 30 minutes. Ces deux gestes viennent de fiches sur les pots en général : aucune ne les teste sur un piment. Pour le geste par la soucoupe et la suite, voir « Arrosage par le bas »."
+        },
+        "sources": [
+          {
+            "label": "University of Illinois Extension, Container gardens: Watering",
+            "url": "https://extension.illinois.edu/container-gardens/watering",
+            "grade": "B"
+          },
+          {
+            "label": "Iowa State University Extension, Care of Plants Growing in Containers",
+            "url": "https://hortnews.extension.iastate.edu/2016/07-01/container.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "petit-a-petit",
+      "icon": "droplet",
+      "title": {
+        "fr": "Mouille en plusieurs fois"
+      },
+      "text": {
+        "fr": "Verse d’abord un peu d’eau pour mouiller le dessus, comme sur une éponge dure. Laisse-la entrer, puis recommence jusqu’à ce que tout soit humide."
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State : sur une plante déshydratée, donner d’abord un peu d’eau, car un terreau sec n’absorbe pas avant que sa surface soit mouillée, comme une éponge dure ; pour un petit pot, laisser la plante boire depuis une soucoupe, et sortir la plante du soleil d’abord. Illinois : si le pot est très sec, des arrosages répétés sont nécessaires pour le réhydrater. Aucune fiche ne dit combien d’arrosages ni quel intervalle."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Watering to beat the summer heat",
+            "url": "https://extension.psu.edu/watering-to-beat-the-summer-heat",
+            "grade": "B"
+          },
+          {
+            "label": "University of Illinois Extension, Container gardens: Watering",
+            "url": "https://extension.illinois.edu/container-gardens/watering",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "produit-mouillant",
+      "icon": "glove",
+      "title": {
+        "fr": "Un produit pour mouiller ?"
+      },
+      "text": {
+        "fr": "Les produits mouillants aident l’eau à entrer, mais ils ne sont pas nécessaires. Si tu veux en essayer un, demande d’abord à un adulte."
+      },
+      "details": {
+        "text": {
+          "fr": "Fields 2014 : les agents mouillants améliorent la réhydratation de la tourbe et de la coir séchées, et beaucoup de terreaux du commerce en contiennent. Ask Extension (Oregon, source C, un expert répondant à un jardinier) cite quelques gouttes de liquide vaisselle dans un seau pour tremper un terreau de semis, toute une nuit. Aucune dose n’est donnée ici : aucune source lue ne la fixe pour un piment installé, et le liquide vaisselle n’y a pas été testé. Par prudence, un adulte choisit le produit, lit l’étiquette et rince bien le terreau."
+        },
+        "sources": [
+          {
+            "label": "Fields, Fonteno et Jackson 2014, HortScience 49(3):336-342, Hydration Efficiency of Traditional and Alternative Greenhouse Substrate Components",
+            "url": "https://woodsubstrates.cals.ncsu.edu/wp-content/uploads/sites/39/2020/02/hydration-efficiency.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Ask Extension (Oregon), Reclaiming hydrophobic potting soil, réponse d’expert 2023",
+            "url": "https://ask.extension.org/kb/faq.php?id=844682",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eviter",
+      "icon": "check",
+      "title": {
+        "fr": "Évite d’en arriver là"
+      },
+      "text": {
+        "fr": "Ne laisse pas le terreau sécher tout à fait. Touche-le souvent quand il fait chaud, avant qu’il se décolle."
+      },
+      "details": {
+        "text": {
+          "fr": "Illinois : ne pas laisser le pot sécher complètement entre deux arrosages, sinon fleurs et fruits tombent. Fields 2014 : l’humidité de départ du substrat pèse plus que le produit mouillant sur la facilité à le remouiller. Pour savoir quand arroser, voir « Quand arroser ? » et « Le test du doigt ». Pour la fibre de coco très sèche, voir « Coco trop sèche »."
+        },
+        "sources": [
+          {
+            "label": "University of Illinois Extension, Container gardens: Watering",
+            "url": "https://extension.illinois.edu/container-gardens/watering",
+            "grade": "B"
+          },
+          {
+            "label": "Fields, Fonteno et Jackson 2014, HortScience 49(3):336-342, Hydration Efficiency of Traditional and Alternative Greenhouse Substrate Components",
+            "url": "https://woodsubstrates.cals.ncsu.edu/wp-content/uploads/sites/39/2020/02/hydration-efficiency.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ],
+  "related": [
+    "combien-arroser",
+    "arrosage-par-le-bas",
+    "quand-arroser",
+    "le-test-du-doigt",
+    "le-test-du-poids-du-pot",
+    "coco-trop-seche",
+    "terreau-qui-reste-mouille",
+    "carence-ou-manque-d-eau",
+    "feuilles-molles-qui-tombent"
+  ],
+  "tags": [
+    "arrosage",
+    "terreau sec",
+    "hydrophobe"
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "id": "arroser-en-pleine-terre",
+  "domain": "08-eau-et-arrosage",
+  "title": {
+    "fr": "Arroser en pleine terre"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras arroser un piment planté dans le jardin, et en quoi c’est différent d’un pot."
+  },
+  "brief": {
+    "fr": "Page débutante, piment en pleine terre. Repère : 25 à 50 mm par semaine, en profondeur (WVU, déjà dans « Combien arroser ? ») ; texture du sol (Oregon State EM 9544) ; test à 5-10 cm (Colorado State) ; au pied, jamais en pluie (Colorado State, WVU) ; régularité contre chute de fleurs et cul noir (USU, WVU). Divergence : WVU « profondément et souvent », USU « profondément et peu souvent » : la page dit seulement « en profondeur ». Doublon écarté : « Substrat trop humide » (couvert par « Terreau qui reste mouillé »). Sources : sources/guide/08-eau-et-arrosage/sources.md, section du lot eau4 (2026-12-09)."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "pas-comme-un-pot",
+      "icon": "pot",
+      "title": {
+        "fr": "Un sol n’est pas un pot"
+      },
+      "text": {
+        "fr": "Un pot contient peu de terre et sèche vite. Un sol de jardin en contient beaucoup, donc tu y arroses autrement."
+      },
+      "details": {
+        "text": {
+          "fr": "Illinois : les plantes en pot ont un volume de terre très limité, d’où l’importance d’un arrosage attentif. Au jardin, la texture du sol et la météo décident, voir les écrans suivants. Aucune fiche lue ne compare directement la vitesse de séchage d’un pot et d’un sol de jardin pour un piment : la différence est une déduction du volume de terre."
+        },
+        "sources": [
+          {
+            "label": "University of Illinois Extension, Container gardens: Watering",
+            "url": "https://extension.illinois.edu/container-gardens/watering",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, EM 9544, Soil-plant-water relationships",
+            "url": "https://extension.oregonstate.edu/catalog/em-9544-soil-plant-water-relationships",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "en-profondeur",
+      "icon": "ruler",
+      "title": {
+        "fr": "Arrose en profondeur"
+      },
+      "text": {
+        "fr": "Mouille la terre profondément, pas seulement en surface. Un petit arrosage léger donne des racines courtes, plus fragiles à la chaleur."
+      },
+      "details": {
+        "text": {
+          "fr": "WVU (piment) : arroser en profondeur ; un arrosage léger qui ne mouille que la surface favorise un enracinement superficiel, augmente la vulnérabilité à la chaleur et à la sécheresse et réduit la qualité des fruits. USU (piment, tomate, aubergine) : arroser en profondeur et peu souvent pour encourager un enracinement profond. Les deux fiches divergent sur la fréquence (WVU « souvent », USU « peu souvent ») et s’accordent sur la profondeur : la page ne retient que celle-ci."
+        },
+        "sources": [
+          {
+            "label": "West Virginia University Extension, Growing peppers in West Virginia",
+            "url": "https://extension.wvu.edu/lawn-gardening-pests/gardening/wv-garden-guide/growing-peppers-in-west-virginia",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Utah Vegetable Production Guide, Tomato, pepper, eggplant: irrigation",
+            "url": "https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/irrigation",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "combien",
+      "icon": "droplet",
+      "title": {
+        "fr": "25 à 50 mm par semaine"
+      },
+      "text": {
+        "fr": "Sans pluie, vise 25 à 50 mm d’eau par semaine, donnés à fond. Une boîte droite posée dans le jardin mesure ce que tu verses."
+      },
+      "details": {
+        "text": {
+          "fr": "WVU (piment) : 1 à 2 pouces par semaine, soit 25 à 50 mm, avec le goutte-à-goutte si possible ; si la pluie n’apporte pas un pouce par semaine, tremper le sol au moins une fois par semaine ; plus souvent en sol sableux. Colorado State (légumes en général) : environ un quart de pouce (6 mm) par jour par temps d’été ordinaire, plus par temps chaud et venteux ; des boîtes à fond plat mesurent ce qu’apporte un arroseur. Ce sont des repères de jardin, pas une dose calculée pour ton sol."
+        },
+        "sources": [
+          {
+            "label": "West Virginia University Extension, Growing peppers in West Virginia",
+            "url": "https://extension.wvu.edu/lawn-gardening-pests/gardening/wv-garden-guide/growing-peppers-in-west-virginia",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, Irrigating the vegetable garden",
+            "url": "https://extension.colostate.edu/resource/irrigating-the-vegetable-garden/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "texture",
+      "icon": "texture",
+      "title": {
+        "fr": "Sable, limon ou argile"
+      },
+      "text": {
+        "fr": "Un sol sableux boit vite mais garde peu : arrose plus souvent, avec moins d’eau. Un sol argileux boit lentement mais garde plus : arrose plus rarement, et lentement."
+      },
+      "details": {
+        "text": {
+          "fr": "Oregon State EM 9544 : les sols sableux ont de gros pores, l’eau y entre et s’y vide vite, il faut des arrosages plus fréquents et plus petits ; les sols argileux ont de petits pores, l’eau y entre lentement mais y reste, et on arrose moins souvent, en grande quantité, mais lentement, pour éviter le ruissellement. Les sols limoneux sont entre les deux. WVU : en sol sableux, arroser plus d’une fois par semaine. Pour connaître ton sol, voir « Le test du trou d’eau »."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, EM 9544, Soil-plant-water relationships",
+            "url": "https://extension.oregonstate.edu/catalog/em-9544-soil-plant-water-relationships",
+            "grade": "B"
+          },
+          {
+            "label": "West Virginia University Extension, Growing peppers in West Virginia",
+            "url": "https://extension.wvu.edu/lawn-gardening-pests/gardening/wv-garden-guide/growing-peppers-in-west-virginia",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "avant",
+      "icon": "search",
+      "title": {
+        "fr": "Touche avant d’arroser"
+      },
+      "text": {
+        "fr": "Enfonce ton doigt dans le sol. Si les 5 à 10 cm du haut sont secs, il est temps d’arroser."
+      },
+      "details": {
+        "text": {
+          "fr": "Colorado State : arroser quand les deux à quatre pouces du haut (environ 5 à 10 cm) sont secs au toucher ; la méthode du bâton ou du tournevis est subjective et dépend du sol ; un humidimètre bon marché reste légèrement inexact et se calibre par essais. USU : des sondes de résistance donnent une tension du sol, avec des seuils selon la texture, pour les producteurs. Pour un piment au jardin, aucune fiche ne donne un seuil précis."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, Irrigating the vegetable garden",
+            "url": "https://extension.colostate.edu/resource/irrigating-the-vegetable-garden/",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Utah Vegetable Production Guide, Tomato, pepper, eggplant: irrigation",
+            "url": "https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/irrigation",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "paillis",
+      "icon": "leaf",
+      "title": {
+        "fr": "Un paillis garde l’eau"
+      },
+      "text": {
+        "fr": "Une couche de paillis freine l’évaporation. Soulève-la pour toucher la terre dessous avant d’arroser."
+      },
+      "details": {
+        "text": {
+          "fr": "WVU : le paillage autour du plant conserve l’humidité du sol et limite les mauvaises herbes. Colorado State : sous un paillis, l’évaporation de surface diminue, ce qui rend le contrôle de l’humidité d’autant plus important ; un tuyau poreux se place idéalement sous le paillis. Voir « Pourquoi pailler ? » et « Choisir son paillage »."
+        },
+        "sources": [
+          {
+            "label": "West Virginia University Extension, Growing peppers in West Virginia",
+            "url": "https://extension.wvu.edu/lawn-gardening-pests/gardening/wv-garden-guide/growing-peppers-in-west-virginia",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, Irrigating the vegetable garden",
+            "url": "https://extension.colostate.edu/resource/irrigating-the-vegetable-garden/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "au-pied",
+      "icon": "pin",
+      "title": {
+        "fr": "Arrose au pied"
+      },
+      "text": {
+        "fr": "Verse l’eau sur le sol, près du pied, pas en pluie sur les feuilles. Des feuilles mouillées attrapent plus facilement les maladies."
+      },
+      "details": {
+        "text": {
+          "fr": "Colorado State : l’arrosage par aspersion est déconseillé pour les légumes sensibles aux maladies du feuillage comme la tomate, le piment et la pomme de terre, car les éclaboussures propagent les germes et les feuilles mouillées favorisent la maladie ; goutte-à-goutte et tuyau poreux conviennent aux gros plants. WVU : éviter l’arrosage sur les feuilles, la terre éclaboussée peut porter des spores. Voir « Goutte-à-goutte »."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, Irrigating the vegetable garden",
+            "url": "https://extension.colostate.edu/resource/irrigating-the-vegetable-garden/",
+            "grade": "B"
+          },
+          {
+            "label": "West Virginia University Extension, Growing peppers in West Virginia",
+            "url": "https://extension.wvu.edu/lawn-gardening-pests/gardening/wv-garden-guide/growing-peppers-in-west-virginia",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regulier",
+      "icon": "calendar",
+      "title": {
+        "fr": "Reste régulier"
+      },
+      "text": {
+        "fr": "Un arrosage irrégulier fait tomber des fleurs. Il peut aussi laisser une tache noire au bout du fruit."
+      },
+      "details": {
+        "text": {
+          "fr": "USU : un apport d’eau irrégulier peut causer un mauvais départ de la plante, un feuillage pauvre, la chute des fleurs, des coups de soleil, le cul noir (blossom end rot) et l’éclatement des fruits ; une petite baisse d’eau quand les fruits ont atteint leur taille aide à les faire mûrir. WVU : un arrosage irrégulier, par excès ou par manque, peut faire tomber les fleurs ou donner le cul noir. Voir « Fleurs qui tombent » et « Fruits fendus »."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Utah Vegetable Production Guide, Tomato, pepper, eggplant: irrigation",
+            "url": "https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/irrigation",
+            "grade": "B"
+          },
+          {
+            "label": "West Virginia University Extension, Growing peppers in West Virginia",
+            "url": "https://extension.wvu.edu/lawn-gardening-pests/gardening/wv-garden-guide/growing-peppers-in-west-virginia",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ],
+  "related": [
+    "cultiver-en-pleine-terre",
+    "combien-arroser",
+    "quand-arroser",
+    "le-test-du-doigt",
+    "sol-sableux",
+    "sol-argileux",
+    "connaitre-son-sol-le-test-du-trou-d-eau",
+    "pourquoi-pailler",
+    "choisir-son-paillage",
+    "goutte-a-goutte",
+    "fleurs-qui-tombent",
+    "fruits-fendus"
+  ],
+  "tags": [
+    "arrosage",
+    "pleine terre",
+    "jardin"
+  ]
+}
