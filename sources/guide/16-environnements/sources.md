@@ -297,3 +297,15 @@ Copies de lecture dans tmp/espaces2-*.txt (curl, balises retirées) et dans tmp/
 - Relues, entrées déjà décrites plus haut : RHS (guide du piment), Maryland (nouaison, ombre de fin d'après-midi), Penn State et Maryland (pots), Kentucky (PPFS-GH-01 et HO-119), UGA (milieu fermé), Maryland Grows, Minnesota (semis), Iowa State (lumière, pollinisation), Oklahoma State (LED), Electrical Safety First, Ohio State, USFA, Arizona CEAC, Colorado State, Gyalai 2026 (revue, niveau B, texte lu dans tmp/humid/planta.txt), UNH (filet à distance).
 
 Tentés sans succès : CDC/NIOSH 2014-108 (garde-corps et parapets, page vide pour WebFetch et curl, non citée) ; Clemson HGIC « Hanging baskets » (403, non citée) ; RHS « Roof gardens and balconies » à l'adresse /garden-features/ (404, remplacée par les deux adresses ci-dessus) ; aucune source lue sur un piment en panier suspendu, en mur végétal, sur un toit ou en cave.
+
+## Pages du lot materiel2 (2026-12-09) : serre-chauffee
+
+Copies de lecture dans tmp/materiel2/ (curl, balises retirées).
+
+- [How to grow sweet peppers](https://www.rhs.org.uk/vegetables/peppers/grow-your-own) — RHS · Niveau B · Lecture : texte entier (tmp/materiel2/rhspep.txt). Nuit minimale de 12 °C, mieux au-dessus de 15 °C, plus de 30 °C peut réduire les fruits, mise en place plus tôt en serre chauffée (fin avril) qu'en serre non chauffée (mi-mai). Aucun chiffre de chauffage ni de coût.
+- [Space heater safety](https://sfm.illinois.gov/currentfocus/space-heater-safety.html) — Office of the Illinois State Fire Marshal · Niveau B · Lecture : texte entier (tmp/materiel2/sfm.txt). Trois pieds de tout ce qui brûle, jamais sans surveillance, prise murale sans rallonge ni parasurtenseur, arrêt en cas de basculement, laboratoire indépendant, combustible du fabricant, détecteurs de fumée et de CO. Ne parle ni de l'eau ni des serres.
+- [Carbon monoxide (CO) poisoning basics](https://www.cdc.gov/carbon-monoxide/about/index.html) — CDC · Niveau B · Lecture : texte entier (copie tmp/cv2/cdc-co.txt, relue ; curl direct : 403). Gaz inodore et incolore, issu de tout combustible brûlé, symptômes, détecteurs, appareils entretenus et bien évacués.
+- [Kilowatt-hour](https://en.wikipedia.org/wiki/Kilowatt-hour) — Wikipédia (en) · Niveau C · Lecture : déjà lue pour « Combien ça coûte de cultiver un piment ». Unité de facturation de l'électricité.
+- Relue : Electrical Safety First (garden safety), entrée déjà décrite dans les sections précédentes.
+
+Tentés sans succès : GroWell, « Producing awesome chillies with an AutoPot system » (403 en curl, page vide en Chrome piloté, non citée) ; RHS « greenhouse heating » (404) ; Energy.gov, estimation de la consommation d'un appareil (404). Aucune source lue ne chiffre le chauffage d'une serre de jardin pour piment, son coût ni la puissance à prévoir : la page le dit.

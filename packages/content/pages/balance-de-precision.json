@@ -1,0 +1,299 @@
+{
+  "id": "balance-de-precision",
+  "domain": "25-materiel-et-equipement",
+  "title": {
+    "fr": "Balance de précision"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras à quoi sert une balance de précision, ce qu'un adulte regarde avant d'en choisir une."
+  },
+  "brief": {
+    "fr": "Balance de précision pour un adulte qui pèse un engrais ou un produit en petite quantité. Seule source lue : Wikipédia (en), Analytical balance, grade C (balance analytique : résolution de 0,1 mg ou mieux, enceinte contre les courants d'air, échantillon à température de la pièce, réglage après un changement de lieu). Le reste (balance de cuisine au gramme, tare, plateau propre, gants) est du bon sens de la page, dit « par prudence » dans les détails. Aucune dose, aucun prix, aucune marque : la quantité vient de l'étiquette du produit, lue par l'adulte. Aucune source lue ne dit quelle lecture (0,1 g, 0,01 g) convient à un piment en pot. Sources : sources/guide/25-materiel-et-equipement/sources.md, section Pages du lot materiel2 (2026-12-09). Pas d'image : picto."
+  },
+  "body": [],
+  "related": [
+    "lire-une-etiquette-d-engrais",
+    "comprendre-les-engrais",
+    "ph-metre-choisir",
+    "ec-metre-choisir",
+    "hygiene-du-materiel",
+    "utiliser-des-gants",
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "le-kit-de-depart"
+  ],
+  "tags": [
+    "balance",
+    "pesée",
+    "engrais",
+    "matériel",
+    "sécurité"
+  ],
+  "screens": [
+    {
+      "id": "a-quoi-ca-sert",
+      "icon": "scales",
+      "title": {
+        "fr": "À quoi sert-elle ?"
+      },
+      "text": {
+        "fr": "Une balance de précision permet à un adulte de peser avec exactitude une petite quantité d'engrais ou de produit. Pour un premier piment en pot, elle peut attendre."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Utile : un adulte qui pèse un engrais ou un additif en petite quantité"
+          },
+          {
+            "fr": "Peut attendre : un premier piment en pot, où l'étiquette du produit suffit souvent"
+          },
+          {
+            "fr": "Le kit de départ : voir « Le kit de départ »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le rôle de l'appareil vient du plan de la page : un instrument qui mesure de petites masses avec exactitude (Wikipédia, Analytical balance, grade C : une balance analytique mesure des masses jusqu'au sous-milligramme). « Peut attendre pour un premier piment » est un choix de la page, cohérent avec « Le kit de départ » : aucune source lue ne dit qu'un piment en pot exige une pesée précise."
+        },
+        "sources": [
+          {
+            "label": "Wikipédia (en), Analytical balance",
+            "url": "https://en.wikipedia.org/wiki/Analytical_balance",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-la-cuisine",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Pas une balance de cuisine"
+      },
+      "text": {
+        "fr": "Une balance de cuisine lit souvent au gramme entier, trop gros pour une petite pesée. Une balance de précision lit des fractions de gramme."
+      },
+      "figure": {
+        "value": "0,1",
+        "unit": "mg",
+        "label": {
+          "fr": "résolution d'une balance dite analytique, ou mieux"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Wikipédia (Analytical balance, grade C) : le plateau d'une balance analytique a une résolution de 0,1 mg ou mieux. Ce chiffre décrit les balances de laboratoire, pas ce qu'il faut à la maison : aucune source lue ne dit quelle lecture convient à un engrais de piment. Que la balance de cuisine lise souvent au gramme est une remarque de la page, sans source lue : à vérifier sur la notice de la tienne."
+        },
+        "sources": [
+          {
+            "label": "Wikipédia (en), Analytical balance",
+            "url": "https://en.wikipedia.org/wiki/Analytical_balance",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lire-la-fiche",
+      "icon": "ruler",
+      "title": {
+        "fr": "Lire ce que dit la fiche"
+      },
+      "text": {
+        "fr": "Avant d'acheter, un adulte regarde deux chiffres : le plus petit pas de lecture, et le poids maximum que le plateau accepte."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Le plus petit pas de lecture : 1 g, 0,1 g, 0,01 g…"
+          },
+          {
+            "fr": "Le poids maximum : au-delà, le chiffre n'est plus juste"
+          },
+          {
+            "fr": "Alimentation : pile ou prise (si prise, voir « Sécurité électrique et eau »)"
+          },
+          {
+            "fr": "Un plateau qui s'essuie, et une fonction de remise à zéro, la tare"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Choix de la page, par prudence : aucune source lue ne liste les critères d'achat d'une balance de jardin. Wikipédia (Analytical balance) ne donne que la définition d'une balance analytique (0,1 mg ou mieux). Un appareil branché suit « Sécurité électrique et eau » : un adulte le branche, loin de l'eau, sur une prise protégée par un différentiel."
+        },
+        "sources": [
+          {
+            "label": "Wikipédia (en), Analytical balance",
+            "url": "https://en.wikipedia.org/wiki/Analytical_balance",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "courants-d-air",
+      "icon": "snowflake",
+      "title": {
+        "fr": "Loin des courants d'air"
+      },
+      "text": {
+        "fr": "Un petit souffle fausse une pesée fine. Pose la balance sur une table stable, à l'abri des courants d'air."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Pose la balance sur une table stable, bien à plat."
+          },
+          {
+            "fr": "Laisse le produit à la température de la pièce avant de peser."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne pèse pas près d'une fenêtre ouverte, d'un ventilateur ou d'une porte qui claque."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Wikipédia (Analytical balance, grade C) : le plateau d'une balance analytique est dans une enceinte transparente à portes, le pare-vent (draft shield), pour que ni la poussière ni les courants d'air de la pièce ne gênent ; l'échantillon doit être à température ambiante, sinon l'air chaud ou froid qui se forme dans l'enceinte fausse la lecture. Les balances de maison n'ont pas toujours d'enceinte : l'idée de la page est d'en tenir lieu par le choix de l'endroit. Table stable et à plat : bon sens de la page."
+        },
+        "sources": [
+          {
+            "label": "Wikipédia (en), Analytical balance",
+            "url": "https://en.wikipedia.org/wiki/Analytical_balance",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-regler",
+      "icon": "check",
+      "title": {
+        "fr": "La garder juste"
+      },
+      "text": {
+        "fr": "Une balance électronique se règle de temps en temps, et surtout quand on la change de lieu. Suis la notice de ton appareil."
+      },
+      "details": {
+        "text": {
+          "fr": "Wikipédia (Analytical balance, grade C) : les balances analytiques électroniques mesurent la force qui équilibre la masse, donc il faut les régler (étalonner) pour tenir compte des différences de gravité quand on change de lieu ou d'altitude. La page n'en tire aucun geste : elle renvoie à la notice. Aucune source lue ne dit à quelle fréquence régler une balance de maison."
+        },
+        "sources": [
+          {
+            "label": "Wikipédia (en), Analytical balance",
+            "url": "https://en.wikipedia.org/wiki/Analytical_balance",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "peser-proprement",
+      "icon": "glove",
+      "title": {
+        "fr": "Peser, étape par étape"
+      },
+      "text": {
+        "fr": "C'est un adulte qui pèse : gants d'abord, plateau propre, loin de la nourriture."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Un adulte met des gants et lit l'étiquette du produit."
+          },
+          {
+            "fr": "Il pose un petit récipient propre sur le plateau et remet l'appareil à zéro : c'est la tare."
+          },
+          {
+            "fr": "Il verse le produit petit à petit, jusqu'à la quantité écrite sur l'étiquette."
+          },
+          {
+            "fr": "Il referme le produit, essuie le plateau, range la balance au sec."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Gestes de la page, par prudence : aucune source lue ne décrit une pesée d'engrais ou d'additif à la maison. Le principe de la tare vient du fonctionnement d'une balance (Wikipédia, Analytical balance, parle de la remise à zéro d'une balance à fléaux avant la pesée). La quantité n'est pas donnée ici : elle est sur l'étiquette du produit (voir « Lire une étiquette d'engrais »). Gants et hygiène : voir « Utiliser des gants » et « Hygiène du matériel »."
+        },
+        "sources": [
+          {
+            "label": "Wikipédia (en), Analytical balance",
+            "url": "https://en.wikipedia.org/wiki/Analytical_balance",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "shield",
+      "title": {
+        "fr": "Poudre, liquide : la sécurité"
+      },
+      "text": {
+        "fr": "Produit dans l'œil : rince tout de suite à l'eau, et appelle un adulte en même temps. Ne frotte pas ton œil."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Range le produit fermé, hors de portée des petits et des animaux."
+          },
+          {
+            "fr": "Lave-toi les mains après la pesée."
+          },
+          {
+            "fr": "Si le produit touche la peau, rince à l'eau et préviens un adulte."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne goûte pas le produit."
+          },
+          {
+            "fr": "Ne remets pas dans la cuisine une cuillère ou un récipient qui a servi."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Gestes de prudence de la page, aucune source de pesée lue. Œil : voir « Que faire en cas de contact avec les yeux ». Le produit à lire est celui de l'étiquette : sa fiche de sécurité dit ce qu'il faut faire d'autre. Pour un enfant, aucun produit : c'est l'adulte qui pèse, qui range et qui nettoie."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "search",
+      "title": {
+        "fr": "Ce qu'on ne sait pas"
+      },
+      "text": {
+        "fr": "On ne sait pas quelle précision il faut pour un piment en pot. Demande conseil à une jardinerie, en disant ce que tu veux peser."
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune source lue ne relie une précision de balance à un résultat sur un piment, ni ne donne un prix : la page n'en cite pas. Les balances de laboratoire décrites par Wikipédia (grade C) vont bien au-delà de ce que demande un jardin. « Demande conseil » vise une jardinerie."
+        },
+        "sources": [
+          {
+            "label": "Wikipédia (en), Analytical balance",
+            "url": "https://en.wikipedia.org/wiki/Analytical_balance",
+            "grade": "C"
+          }
+        ]
+      }
+    }
+  ]
+}
