@@ -27,14 +27,13 @@ test('vingt-six symptômes ouvrent une page ; aucun n’est encore « en prépar
   await expect(page.locator('.doctor-symptom__link')).toHaveCount(26);
   await expect(page.getByRole('link', { name: 'Feuilles collantes', exact: true })).toHaveCount(1);
   const pictures = page.locator('.doctor-symptom__link img');
-  // trois symptômes n'ont pas encore d'image (TODO-IMAGES) : cloques, fruits déformés
-  await expect(pictures).toHaveCount(24);
+  await expect(pictures).toHaveCount(26);
   expect(await pictures.evaluateAll((images) => Promise.all(images.map(async (image) => {
     const img = image as HTMLImageElement;
     img.loading = 'eager';
     await img.decode();
     return img.naturalWidth > 0 && !!img.alt;
-  })))).toEqual(Array(24).fill(true));
+  })))).toEqual(Array(26).fill(true));
 
   await expect(page.locator('.doctor-symptom')).toHaveCount(26);
   await expect(page.getByText('En préparation')).toHaveCount(0);
