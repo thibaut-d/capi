@@ -2546,7 +2546,7 @@ Photos libres posées (Commons, licence et auteur lus par l'API) : fleur de roco
 - Écran : capsicum-flexuosum-le-piment-qui-supporte-le-gel / un-piment-sauvage
 
 ### guide/origine-des-piments/ou-l-annuum.webp
-- Statut : todo
+- Statut : done — 2026-12-09, carte réalisée avec le fond Natural Earth, zones et routes indicatives
 - Écran : origine-des-piments / écran ou-l-annuum
 - Taille : 1200 × 900, paysage 4:3
 - Style : carte simple, fond ivoire, pinceau (charte § 2), aucun texte dans l'image
@@ -2554,7 +2554,7 @@ Photos libres posées (Commons, licence et auteur lus par l'API) : fleur de roco
 - Brief : carte du Mexique avec trois zones repérées par des taches de couleur, sans noms écrits : le centre-est (vallée de Tehuacán), le nord-est, et les plaines du Yucatán et de la côte sud du Guerrero. Les zones sont des estimations : bords flous.
 
 ### guide/diffusion-mondiale-du-piment/les-routes.webp
-- Statut : todo
+- Statut : done — 2026-12-09, carte réalisée avec le fond Natural Earth, zones et routes indicatives
 - Écran : diffusion-mondiale-du-piment / écran les-routes
 - Taille : 1200 × 900, paysage 4:3
 - Style : carte simple, fond ivoire, pinceau (charte § 2), aucun texte dans l'image
@@ -2621,7 +2621,7 @@ Trois photos libres posées (Commons, licence et auteur lus par l'API). Un sché
 Aucune photo libre posée. Deux images seraient utiles.
 
 ### guide/les-piments-dans-les-ameriques/carte-des-traces.webp
-- Statut : todo
+- Statut : done — 2026-12-09, carte réalisée avec le fond Natural Earth, zones et routes indicatives
 - Écran : les-piments-dans-les-ameriques / avant-1492
 - Taille : 1200 × 900, paysage 4:3
 - Style : carte simple des Amériques, fond ivoire, pinceau (charte § 2), aucun texte dans l'image
@@ -2686,15 +2686,15 @@ Trois photos libres posées (chiltepin de Sonora, chacoense en pot, cardenasii d
 Aucune photo libre posée. Quatre cartes seraient utiles, à dessiner à la main : aucune carte libre dont le contenu colle n'a été trouvée. Toutes les routes et zones sont des hypothèses : traits en pointillés, bords flous.
 
 ### guide/domestication-des-capsicum/foyers-de-domestication.webp
-- Statut : todo
-- Écran : domestication-des-capsicum / mexique-trois-recits
+- Statut : done — 2026-12-09, carte réalisée avec le fond Natural Earth, zones et routes indicatives
+- Écran : domestication-des-capsicum / cinq-fois
 - Taille : 1200 × 900, paysage 4:3
 - Style : carte simple, fond ivoire, pinceau (charte § 2), aucun texte dans l'image
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Brief : carte des Amériques, du Mexique au sud du Pérou, avec quelques taches douces et floues : deux zones de plaines au Mexique (péninsule du Yucatán et côte sud du Guerrero), une zone dans les Andes et une dans le bassin amazonien. Aucune flèche, aucune date : ce sont des zones possibles, pas des centres prouvés.
 
 ### guide/arrivee-du-piment-en-europe/entree-par-l-iberie.webp
-- Statut : todo
+- Statut : done — 2026-12-09, carte réalisée avec le fond Natural Earth, zones et routes indicatives
 - Écran : arrivee-du-piment-en-europe / par-l-iberie
 - Taille : 1200 × 900, paysage 4:3
 - Style : carte simple, fond ivoire, pinceau (charte § 2), aucun texte dans l'image
@@ -2702,7 +2702,7 @@ Aucune photo libre posée. Quatre cartes seraient utiles, à dessiner à la main
 - Brief : carte de l'Europe de l'Ouest et de la Méditerranée avec un point à l'Espagne et au Portugal et trois traits en pointillés fins qui partent vers la Méditerranée, les Balkans et l'Europe centrale. Traits incertains, sans flèche pleine ni date.
 
 ### guide/arrivee-du-piment-en-afrique/trois-voies.webp
-- Statut : todo
+- Statut : done — 2026-12-09, carte réalisée avec le fond Natural Earth, zones et routes indicatives
 - Écran : arrivee-du-piment-en-afrique / trois-voies
 - Taille : 1200 × 900, paysage 4:3
 - Style : carte simple, fond ivoire, pinceau (charte § 2), aucun texte dans l'image
@@ -2710,7 +2710,7 @@ Aucune photo libre posée. Quatre cartes seraient utiles, à dessiner à la main
 - Brief : carte de l'Afrique avec la côte ouest, le bassin du Congo et la côte est en teinte plus douce, et des traits en pointillés qui arrivent de l'Atlantique et du cap de Bonne-Espérance. Aucune date, aucune flèche pleine : voies proposées, non datées.
 
 ### guide/arrivee-du-piment-en-asie/deux-routes.webp
-- Statut : todo
+- Statut : done — 2026-12-09, carte réalisée avec le fond Natural Earth, zones et routes indicatives
 - Écran : arrivee-du-piment-en-asie / deux-routes
 - Taille : 1200 × 900, paysage 4:3
 - Style : carte simple, fond ivoire, pinceau (charte § 2), aucun texte dans l'image
