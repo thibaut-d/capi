@@ -2504,7 +2504,7 @@ Photo libre réutilisée : « Chenilles » (sphinx sur piment, Commons, domaine 
 Photos libres posées : « Tarsonèmes » (plant décrit comme atteint, Commons, CC BY 3.0 US, Bugwood) et « Mineuses » (feuilles de piment décrites comme atteintes, Commons, CC BY 3.0, David Riley). Aucune photo libre trouvée pour un fruit de piment piqué par une punaise (Commons : seulement des scans de livres anciens) : picto en attendant. La page « Quel ravageur ? » n'a pas de photo.
 
 ### guide/punaises/fruit-pique.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : punaises / écran ce-que-tu-vois
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2608,7 +2608,7 @@ Trois photos libres posées (Commons, licence et auteur lus par l'API). Un sché
 - Écran : comment-nait-une-variete / un-exemple-le-carolina-reaper
 
 ### guide/aromes-des-piments/des-familles-de-molecules.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : aromes-des-piments / des-familles
 - Taille : 1200 × 900, paysage 4:3
 - Style : schéma simple, fond ivoire, pinceau (charte § 2), aucun texte dans l'image
@@ -2648,7 +2648,7 @@ Aucune photo libre posée. Deux images seraient utiles.
 - Brief : une grande fenêtre à gauche, le soleil derrière. Trois pots de piment à trois distances de la vitre, le plus proche en pleine lumière, le deuxième plus doux, le dernier dans une ombre légère. Aucun chiffre de distance : la page ne donne que des ordres de grandeur.
 
 ### guide/lux-ou-ppfd/deux-facons-de-voir-la-lumiere.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : lux-ou-ppfd / deux-unites
 - Taille : 1200 × 900, paysage 4:3
 - Style : illustration pinceau sur fond ivoire, aucun texte dans l'image
@@ -2758,7 +2758,7 @@ Aucune photo libre posée (pas de fichier Commons vérifié pour ces montages). 
 Aucune photo libre posée : Commons n'a pas été fouillé pour ces signes, et aucune source lue ne donne de photo libre de piment atteint d'un excès. Trois images seraient utiles, photoréalistes et signalées comme générées, sans texte.
 
 ### guide/exces-d-azote-feuilles-en-griffe/plant-tres-feuillu.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : exces-d-azote-feuilles-en-griffe / beaucoup-de-vert
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2766,7 +2766,7 @@ Aucune photo libre posée : Commons n'a pas été fouillé pour ces signes, et a
 - Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Un plant de piment en pot, très feuillu, aux feuilles larges d'un vert foncé, avec seulement deux ou trois fleurs et aucun fruit, posé à côté d'un plant de même taille plus aéré, avec des fleurs et de petits fruits verts. Même terreau, mêmes pots, fond neutre calme. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
 
 ### guide/exces-d-oligoelements-mn-zn-cu-fe/eau-qui-sort-du-pot.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : exces-d-oligoelements-mn-zn-cu-fe / verifier
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2774,7 +2774,7 @@ Aucune photo libre posée : Commons n'a pas été fouillé pour ces signes, et a
 - Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Un pot de piment en terreau posé sur un bac transparent propre, de l'eau claire qui vient de sortir des trous du fond et qui s'est recueillie dans le bac, un pH-mètre à stylo posé à côté sur un plan de travail. Grande zone calme pour le texte. Aucun texte, aucun chiffre sur l'appareil, aucune lettre, aucune marque, aucune main.
 
 ### guide/toxicite-au-bore/vieilles-feuilles-abimees.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : toxicite-au-bore / ce-qu-on-voit
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2802,7 +2802,7 @@ Trois pages reprennent une photo libre déjà au manifeste (toile de tétranyque
 - Prompt : Photographie éditoriale réaliste, objectif macro, lumière naturelle douce. Côte à côte sur un fond neutre calme : à gauche des racines de pois avec de petites boules rondes et molles, dont une coupée en deux montre un intérieur rose ; à droite des racines avec des boules irrégulières et dures de la couleur de la racine, dont une coupée montre un centre blanc grisâtre. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
 
 ### guide/cochenilles/cochenilles-a-bouclier-sur-tige.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : cochenilles / trois-sortes
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2892,7 +2892,7 @@ Trois pages reprennent une photo libre déjà au manifeste (toile de tétranyque
 Aucune photo libre posée. Deux images seraient utiles.
 
 ### guide/lire-une-carte-ppfd/carte-vue-de-dessus.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : lire-une-carte-ppfd / centre-et-bords
 - Taille : 1200 × 900, paysage 4:3
 - Style : schéma simple sur fond ivoire, pinceau (charte § 2), aucun texte ni chiffre dans l'image
@@ -2900,7 +2900,7 @@ Aucune photo libre posée. Deux images seraient utiles.
 - Brief : une grille de carrés vue de dessus sous une lampe rectangulaire, du doré chaud au centre vers un jaune pâle aux bords et aux quatre coins, en dégradé doux. Aucune échelle chiffrée, aucune marque, aucun logo.
 
 ### guide/dli/lumiere-qui-s-additionne.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : dli / la-somme-du-jour
 - Taille : 1200 × 900, paysage 4:3
 - Style : illustration pinceau sur fond ivoire, aucun texte dans l'image
@@ -2932,7 +2932,7 @@ Aucune photo libre posée. Deux images seraient utiles.
 Aucune photo libre posée. Deux images seraient utiles.
 
 ### guide/ec-trop-elevee/bords-bruns-et-croute.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : ec-trop-elevee / les-signes (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -3055,7 +3055,7 @@ Aucune photo libre posée. Deux images seraient utiles.
 Aucune photo libre posée. Une image serait utile par page ; aucun produit, aucune étiquette, aucun enfant, aucune main.
 
 ### guide/kno-et-germination/comparaison-levee.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : kno-et-germination / chaleur-d-abord (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -3063,7 +3063,7 @@ Aucune photo libre posée. Une image serait utile par page ; aucun produit, aucu
 - Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Deux godets de terreau côte à côte sur un tapis chauffant, dans chacun une jeune plantule de piment qui vient de lever, de même taille. Aucun produit, aucun flacon, aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
 
 ### guide/ga-et-germination/graines-lentes.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : ga-et-germination / dernier-recours (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -3071,7 +3071,7 @@ Aucune photo libre posée. Une image serait utile par page ; aucun produit, aucu
 - Prompt : Photographie éditoriale réaliste, macro, lumière naturelle douce. Quelques graines de piment posées sur un essuie-tout humide dans une boîte transparente, certaines avec une toute petite racine blanche, d'autres encore intactes. Aucun produit, aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
 
 ### guide/scarification-et-bain-de-the/graine-de-piment-gros-plan.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : scarification-et-bain-de-the / ce-qui-freine (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -3099,7 +3099,7 @@ Aucune photo libre posée. Trois images seraient utiles ; aucun texte dans l'ima
 - Prompt : Photographie macro éditoriale réaliste, lumière douce sur fond neutre. Une graine de piment couleur paille, de forme aplatie, posée entière à côté d'une autre graine ouverte en deux qui laisse voir une petite plante enroulée dans sa réserve claire. Aucun texte, aucun chiffre, aucune lettre, aucune flèche, aucune main.
 
 ### guide/de-la-graine-aux-cotyledons/crosse.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : de-la-graine-aux-cotyledons / la-tige-en-crosse (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -3133,7 +3133,7 @@ Aucune image posée : pictos. Entrées au format de TODO-IMAGES.md, à fusionner
 - Prompt : Photo réaliste en gros plan d'un jeune plant de piment dont la tige est pliée près du sol, une feuille déchirée et quelques grains de terre soulevés autour, jardin ouvert, lumière naturelle, aucune main d'enfant, aucun texte.
 
 ### guide/vpd/un-exemple.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (ambiance seulement)
@@ -3226,7 +3226,7 @@ Pages : recolter-sans-abimer-la-plante, faire-des-flocons, faire-un-moulin-a-pim
 - Prompt : Photo photoréaliste d'un moulin de table en bois sans marque, rempli de petits piments rouges secs, avec le réservoir transparent visible, posé sur une table de cuisine à côté d'un bol blanc. Lumière naturelle. Aucun logo, aucun texte dans l'image.
 
 ### guide/manipuler-de-la-poudre-de-piment/protections.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Taille : 1600 px de large, vertical 4:5
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (ambiance seulement)
@@ -3380,7 +3380,7 @@ Pages : nouaison, charge-en-fruits, accelerer-la-maturation-en-fin-de-saison, li
 Les quatre pages sont publiées avec des pictos. Une image serait utile pour « Bore » seulement ; la chlorose entre les nervures reste sur « Jaunissement entre les nervures ».
 
 ### guide/bore/bout-de-pousse-tordu.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : bore / quand-il-manque (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -3392,7 +3392,7 @@ Les quatre pages sont publiées avec des pictos. Une image serait utile pour « 
 Aucune photo libre posée : les quatre pages sont publiées avec des pictos. Trois images seraient utiles.
 
 ### guide/vie-biologique-du-sol/ver-et-cloporte-dans-la-terre.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : vie-biologique-du-sol / s-vers (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -3476,7 +3476,7 @@ Aucune photo libre posée. Les quatre pages sont publiées avec des pictos. Une 
 - Prompt : Photographie macro éditoriale réaliste, lumière naturelle douce, vue de dessus. Un petit tas de frass d'insectes, de fins granulés bruns foncés, posé sur un plan clair, avec quelques larves de ténébrion sur le côté. Fond neutre et calme. Aucune main, aucun texte, aucun chiffre, aucune lettre, aucune marque.
 
 ### guide/preparations-maison-knf-jadam/couvercle-respirant.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : preparations-maison-knf-jadam / gaz-et-odeurs (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -3488,7 +3488,7 @@ Aucune photo libre posée. Les quatre pages sont publiées avec des pictos. Une 
 Aucune photo libre posée (aucune licence lue). Les quatre pages sont publiées avec des pictos. Une image serait utile pour trois écrans.
 
 ### guide/piments-doux-a-rotir-et-a-farcir-corno-di-toro-marconi-jimmy-nardello-piquillo-poblano/cornes-italiennes.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : piments-doux-a-rotir-et-a-farcir-corno-di-toro-marconi-jimmy-nardello-piquillo-poblano / cornes (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -3496,7 +3496,7 @@ Aucune photo libre posée (aucune licence lue). Les quatre pages sont publiées 
 - Prompt : Photographie éditoriale réaliste, lumière naturelle douce, vue de dessus sur un plan clair. Trois piments doux longs et effilés posés côte à côte, un rouge, un jaune, un vert virant au rouge, avec une règle en bois pour l'échelle. Aucune main, aucun texte, aucun chiffre, aucune lettre, aucune marque.
 
 ### guide/chinense-et-baccatum-sans-piquant-habanada-trinidad-perfume-aji-dulce-biquinho-aji-delight/habanada-biquinho.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : chinense-et-baccatum-sans-piquant-habanada-trinidad-perfume-aji-dulce-biquinho-aji-delight / habanada (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -3504,7 +3504,7 @@ Aucune photo libre posée (aucune licence lue). Les quatre pages sont publiées 
 - Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Sur un plan clair, des piments orange vif effilés et en zigzag, et à côté de petits piments rouges à bout pointu en forme de bec. Aucune main, aucun texte, aucun chiffre, aucune lettre, aucune marque.
 
 ### guide/piments-doux-a-secher-et-a-moudre-paprika-nora-ancho-senise-espelette/piments-secs.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : piments-doux-a-secher-et-a-moudre-paprika-nora-ancho-senise-espelette / pourquoi (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -3528,7 +3528,7 @@ Aucune photo libre posée. Une image serait utile pour les écrans ci-dessous (p
 - Prompt : Un pot de piment posé tout contre un mur de pierre éclairé par le soleil du soir, un second pot rentré dans l'entrée d'une maison au second plan, lumière chaude, aucun texte.
 
 ### guide/altitude-et-saison/versant-et-creux.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Taille : 1600 px de large, vertical 4:5
 - Style : photoréaliste
 - Prompt : Un petit vallon de montagne à l'aube, une brume froide qui s'amasse au fond du creux et une pente ensoleillée au-dessus avec un potager en pots, aucun texte.
@@ -3572,7 +3572,7 @@ Les quatre pages sont publiées avec un picto. Une image serait utile aux écran
 - Prompt : Photographie éditoriale réaliste, lumière naturelle douce, fond neutre clair. Deux mottes de terreau sorties de pots de piment posées côte à côte : à gauche des racines claires, fermes, avec beaucoup de fines racines ; à droite des racines brunes, molles, dont la peau se détache en laissant un cœur blanc. Aucun texte dans l'image.
 
 ### guide/fusariose-et-verticilliose/tige-coupee-en-long.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : fusariose-et-verticilliose / regarde-la-coupe (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -3588,7 +3588,7 @@ Les quatre pages sont publiées avec un picto. Une image serait utile aux écran
 - Prompt : Macrophotographie réaliste, lumière naturelle douce. Le dessous d'une feuille de piment Capsicum annuum avec quelques aleurodes adultes blancs, des œufs minuscules et de petites larves plates, ovales et pâles, immobiles. Aucun texte dans l'image.
 
 ### guide/bacillus-thuringiensis/petite-chenille-sur-feuille.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : bacillus-thuringiensis / il-faut-le-manger (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -3600,7 +3600,7 @@ Les quatre pages sont publiées avec un picto. Une image serait utile aux écran
 Les quatre pages utilisent des photos déjà au manifeste (fiches Puceron, Thrips, Sciaride adulte et larve, Steinernema). Deux écrans gagneraient une image dédiée.
 
 ### guide/thrips/traces-sur-feuille.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : thrips / ce-que-tu-vois (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -3608,7 +3608,7 @@ Les quatre pages utilisent des photos déjà au manifeste (fiches Puceron, Thrip
 - Prompt : Photographie macro réaliste, lumière naturelle douce. Une feuille verte de piment avec des plages argentées et de petits points noirs luisants, vue de près. Aucune main, aucun insecte visible, aucun texte, aucun chiffre, aucune lettre, aucune marque.
 
 ### guide/pucerons/pucerons-et-fourmis.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : pucerons / miellat (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -3636,7 +3636,7 @@ Les quatre pages utilisent des photos déjà au manifeste (fiches Puceron, Thrip
 - Prompt : Deux mains gantées cassent un piment rouge séché en deux avec un petit bruit sec, un autre piment souple et plié posé à côté, fond ivoire, lumière douce, aucun texte.
 
 ### guide/que-faire-apres-avoir-mange-trop-fort/du-lait.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Taille : 1600 px de large, vertical 4:5
 - Style : photoréaliste
 - Prompt : Un petit verre de lait posé sur une table de bois clair à côté d'une assiette, fond ivoire, lumière douce, aucun texte, aucune marque, pas d'enfant.
@@ -3684,7 +3684,7 @@ Les quatre pages utilisent des photos déjà au manifeste (fiches Puceron, Thrip
 # Entrées TODO-IMAGES à reporter (lot conv-plante, 2026-12-08)
 
 ### guide/la-seve/deux-circuits.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Taille : 1600 px de large, vertical 4:5
 - Style : schéma pédagogique sobre, fond ivoire (charte § 2)
 - Prompt : Un plant de piment en coupe schématique : une flèche bleue monte des racines vers les feuilles (eau et minéraux), une flèche orange va des feuilles vers les racines et vers un fruit (sucre), aucun texte.
@@ -3704,19 +3704,19 @@ Les quatre pages utilisent des photos déjà au manifeste (fiches Puceron, Thrip
 # Entrées TODO-IMAGES à reporter (lot conv-sol, 2026-12-08)
 
 ### guide/compost/eponge.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Taille : 1600 px de large, vertical 4:5
 - Style : photoréaliste (style commun de la charte § 2)
 - Prompt : Une main gantée serre une poignée de compost sombre et humide au-dessus d'un seau, une seule goutte d'eau tombe, fond ivoire, lumière douce, aucun texte.
 
 ### guide/choisir-son-paillage/matieres.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Taille : 1600 px de large, vertical 4:5
 - Style : photoréaliste
 - Prompt : Quatre petits tas côte à côte sur fond ivoire : paille dorée, feuilles mortes déchiquetées, copeaux de bois, gravier gris, chacun vu de près, aucune étiquette, aucun texte.
 
 ### guide/connaitre-son-sol-le-test-du-trou-d-eau/trou.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Taille : 1600 px de large, vertical 4:5
 - Style : photoréaliste
 - Prompt : Un trou rond d'environ 30 cm de profondeur dans une terre brune, de l'eau claire au fond, une règle graduée plantée droite dans l'eau, paroi du trou visible avec quelques taches rouille, lumière du jour, aucun texte.
@@ -3726,7 +3726,7 @@ Les quatre pages utilisent des photos déjà au manifeste (fiches Puceron, Thrip
 Aucune photo libre posée : les quatre pages sont publiées avec des pictos. Deux images seraient utiles.
 
 ### guide/comment-la-plante-utilise-l-eau/voyage-de-l-eau.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : comment-la-plante-utilise-l-eau / de-la-racine-aux-feuilles (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -3734,7 +3734,7 @@ Aucune photo libre posée : les quatre pages sont publiées avec des pictos. Deu
 - Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Un jeune piment en pot devant une vitre ensoleillée, les racines visibles à travers un pot transparent, de fines gouttes d'eau qui perlent sur le dessous des feuilles. Aucun texte, aucun chiffre, aucune lettre, aucune marque.
 
 ### guide/drybacks-laisser-secher-entre-deux-arrosages/pot-leger-pot-lourd.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : drybacks-laisser-secher-entre-deux-arrosages / chez-toi (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -3774,8 +3774,8 @@ Aucune photo libre posée. Trois images seraient utiles (pictos en attendant).
 Aucune photo libre posée : les quatre pages sont publiées avec des pictos. Deux images seraient utiles.
 
 ### guide/oxygene-et-germination/terreau-tasse-ou-aere.webp
-- Statut : todo
-- Écran : oxygene-et-germination / l-air-du-terreau (non branché : la page est publiée avec un picto)
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
+- Écran : oxygene-et-germination / elle-respire
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
@@ -3818,7 +3818,7 @@ Aucune photo libre posée : les quatre pages sont publiées avec des pictos. Deu
 - Prompt : Une main d'adulte qui débranche une prise murale protégée, à distance d'un seau d'hydroponie posé au sol avec un tuyau, aucune goutte d'eau près de la prise, fond neutre ivoire, aucun texte.
 
 ### guide/quel-systeme-pour-un-piment/seau-hollandais.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Taille : 1600 px de large, vertical 4:5
 - Style : photoréaliste
 - Prompt : Un seau hollandais rempli de perlite avec un jeune plant de piment et un fin tube goutte-à-goutte, un tuyau de retour vers une cuve, fond neutre ivoire, lumière douce, aucun texte.
@@ -3834,7 +3834,7 @@ Aucune photo libre posée : les quatre pages sont publiées avec des pictos. Deu
 Aucune photo libre posée : les quatre pages sont publiées avec des pictos. Trois images seraient utiles.
 
 ### guide/photosynthese/spectre-de-la-chlorophylle.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : photosynthese / quelles-couleurs (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : schéma éditorial propre (style commun de la charte § 2)
@@ -3843,7 +3843,7 @@ Aucune photo libre posée : les quatre pages sont publiées avec des pictos. Tro
 - Note : une photo libre ou un graphique CC BY-SA de l'absorption de la chlorophylle (Wikimedia Commons, « Chlorophyll Absorption Spectrum », CC BY-SA 4.0) pourrait servir aussi, après lecture de la licence sur la page du fichier.
 
 ### guide/intensite-lumineuse/faible-et-forte-lumiere.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : intensite-lumineuse / c-est-quoi (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -3851,7 +3851,7 @@ Aucune photo libre posée : les quatre pages sont publiées avec des pictos. Tro
 - Prompt : Photographie éditoriale réaliste, deux plants de piment identiques côte à côte près d'une fenêtre : à gauche un plant dans un coin sombre de la pièce, tige longue et fine, feuilles pâles ; à droite un plant près de la vitre ensoleillée, tige courte et feuilles vertes. Aucun texte, aucun chiffre, aucune lettre, aucune marque.
 
 ### guide/ppfd/pluie-de-grains-de-lumiere.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Écran : ppfd / c-est-quoi (non branché : la page est publiée avec un picto)
 - Taille : 1200 × 900, paysage 4:3
 - Style : schéma éditorial propre (style commun de la charte § 2)
@@ -3948,14 +3948,14 @@ Aucune photo libre posée : les quatre pages sont publiées avec des pictos. Deu
 - Prompt : Coupe très agrandie, vue de côté, du pistil d'une fleur de piment blanche : un stigmate au sommet, un grain de pollen jaune posé dessus, un tube très fin qui descend dans le style vers un ovule rond dans l'ovaire vert. Fond clair neutre, lumière douce de studio, aspect de planche botanique photographique. Aucun texte, aucune flèche, aucune étiquette.
 
 ### guide/segregation-genetique/carre-f2.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Taille : 1600 px de large, carré
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Prompt : Quatre petites cases côte à côte, en carré 2 par 2, chacune montrant un piment posé sur un plan de bois clair : trois piments rouges et un piment jaune, tous de forme identique, éclairage doux de studio. Les trois rouges sont disposés en L autour du jaune. Aucun texte, aucune lettre, aucun chiffre.
 
 ### guide/stabiliser-une-variete/rangees.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Taille : 1600 px de large, bandeau 3:1
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
@@ -3964,7 +3964,7 @@ Aucune photo libre posée : les quatre pages sont publiées avec des pictos. Deu
 ## Taille et conduite, lot taille2 (2026-12-08)
 
 ### guide/palissage/deux-systemes.webp
-- Statut : todo
+- Statut : done — 2026-12-09, ImageGen intégré, prompt au manifeste
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : palissage / écran deux-systemes
