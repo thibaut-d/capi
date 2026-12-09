@@ -24,7 +24,10 @@
     "temperature-du-sol",
     "cultiver-en-bac-potager",
     "utiliser-des-gants",
-    "que-faire-en-cas-de-contact-avec-les-yeux"
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "preparer-le-sol",
+    "no-till",
+    "amender-un-sol"
   ],
   "tags": [
     "lasagne",
@@ -71,10 +74,10 @@
       "id": "s-carton",
       "icon": "scissors",
       "title": {
-        "fr": "Le carton : brun, mouillé, chevauché"
+        "fr": "Le carton : brun, mouillé, recouvert"
       },
       "text": {
-        "fr": "Prends du carton brun uni, sans ruban ni agrafes, et mouille-le bien. Les bords se chevauchent d'au moins 20 cm."
+        "fr": "Prends du carton brun uni, sans ruban ni agrafes, et mouille-le bien. Un adulte le pose, les bords recouverts d'au moins 20 cm."
       },
       "block": {
         "kind": "stepFlow",
@@ -86,7 +89,7 @@
             "fr": "Mouille bien le carton."
           },
           {
-            "fr": "Pose-le en chevauchant les bords de 20 cm."
+            "fr": "Un adulte le pose, les bords recouverts de 20 cm."
           },
           {
             "fr": "Couvre-le vite, ou cale-le."
@@ -113,11 +116,11 @@
         "fr": "Alterne vert et brun"
       },
       "text": {
-        "fr": "Fais des couches de 2,5 à 15 cm, en alternant vert et brun, sur 45 cm de haut au moins. Termine par une couche brune."
+        "fr": "Un adulte commence par du vert sur le carton, puis alterne vert et brun, en couches de 2,5 à 15 cm. Il monte à 45 cm au moins et termine par du brun."
       },
       "details": {
         "text": {
-          "fr": "OSU : chaque couche fait environ 1 à 6 pouces (2,5 à 15 cm), plus mince elle se décompose plus vite, plus épaisse elle se monte plus vite ; commencer par une couche azotée sur le carton, qui est riche en carbone ; couches vertes et brunes de volume égal ; quelques poignées de terre entre les couches ; arroser légèrement chaque couche ; hauteur d'au moins 18 pouces (45 cm), jusqu'à 3 pieds (environ 90 cm) selon la section de la méthode ; finir par une couverture brune pour empêcher les mouches de pondre sur les restes de cuisine. Une bâche noire lestée sur les côtés peut couvrir un tas trop mouillé : elle le réchauffe et limite le lessivage par la pluie."
+          "fr": "OSU : chaque couche fait environ 1 à 6 pouces (2,5 à 15 cm), plus mince elle se décompose plus vite, plus épaisse elle se monte plus vite ; commencer par une couche azotée sur le carton, qui est riche en carbone ; couches vertes et brunes de volume égal, contrairement au compost et sa règle de deux bruns pour un vert ; quelques poignées de terre entre les couches ; arroser légèrement chaque couche ; hauteur d'au moins 18 pouces (45 cm), jusqu'à 3 pieds (environ 90 cm) selon la section de la méthode ; finir par une couverture brune pour empêcher les mouches de pondre sur les restes de cuisine. Une bâche noire lestée sur les côtés peut couvrir un tas trop mouillé : elle le réchauffe et limite le lessivage par la pluie. Des tontes fraîches en couche épaisse se tassent et sentent mauvais : les mélanger à du brun. Pour un paillis, voir « Choisir son paillage ». OSU donne 1 à 6 pouces pour toute couche."
         },
         "sources": [
           {
@@ -132,7 +135,7 @@
       "id": "s-avant",
       "icon": "shield",
       "title": {
-        "fr": "Avant : ôte les vivaces"
+        "fr": "Avant : ôte ronces et chiendent"
       },
       "text": {
         "fr": "Enlève d'abord ronces, liseron et chiendent : la lasagne ne les étouffe pas toujours. Pas de mauvaises herbes montées en graines dans les couches."
@@ -141,7 +144,7 @@
         "kind": "doDont",
         "do": [
           {
-            "fr": "Retirer les vivaces tenaces"
+            "fr": "Retirer les herbes qui repoussent chaque année"
           },
           {
             "fr": "Un adulte porte et coupe, gants aux mains"
@@ -149,16 +152,19 @@
         ],
         "dont": [
           {
-            "fr": "Herbes montées en graines"
+            "fr": "Herbes montées en graines, plante malade"
           },
           {
-            "fr": "Plante malade dans les couches"
+            "fr": "Tontes d'une pelouse traitée"
+          },
+          {
+            "fr": "Viande, poisson, laitages, crottes d'animaux"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "OSU : les vivaces tenaces (ronce, liseron, volubilis, chiendent) risquent de survivre sous la lasagne et sont à retirer avant ; les mauvaises herbes fraîches servent de couche azotée, mais sans têtes à graines. La page ne liste pas de matières interdites. Par prudence (non sourcé) : une plante malade ne va jamais dans les couches, mais dans un sac fermé, puis à la poubelle, et un adulte porte les matières lourdes avec des gants."
+          "fr": "OSU : les vivaces tenaces (ronce, liseron, volubilis, chiendent) risquent de survivre sous la lasagne et sont à retirer avant ; les mauvaises herbes fraîches servent de couche azotée, mais sans têtes à graines. OSU ne liste pas de matières interdites : par prudence, la page reprend « Compost » (ni viande, ni poisson, ni laitages, ni crottes d'animaux) et « Choisir son paillage » (pas de tontes d'une pelouse traitée). La lasagne n'est pas un paillis simple : le carton étouffe les herbes annuelles laissées dessous, alors que « Préparer le sol » conseille d'ôter les herbes avant un paillis (voir son écran sur bêcher ou non). OSU recommande aussi d'ameublir le sol dessous à la fourche : non repris ici. Par prudence (non sourcé) : une plante malade ne va jamais dans les couches, mais dans un sac fermé, puis à la poubelle, et un adulte porte les matières lourdes avec des gants."
         },
         "sources": [
           {
@@ -180,7 +186,7 @@
       },
       "details": {
         "text": {
-          "fr": "OSU : commencer plusieurs mois avant de planter ; l'automne est idéal car les matières se décomposent lentement pendant l'hiver ; environ six mois, parfois plus, car la réaction de chaleur est faible ou nulle ; prête quand les matières d'origine ne sont plus reconnaissables et que la lasagne « ressemble à de la terre fraîche et en a l'odeur ». Pour planter tout de suite : une couche de 2 à 3 pouces (5 à 8 cm) de compost ou de terre de jardin tamisée, ou des trous découpés dans le carton ; planter directement dans le carton demande un goutte-à-goutte posé avant, car on ne voit pas si la terre dessous est humide."
+          "fr": "OSU : commencer plusieurs mois avant de planter ; l'automne est idéal car les matières se décomposent lentement pendant l'hiver ; environ six mois selon le climat, parfois plus, car la réaction de chaleur est faible ou nulle ; prête quand les matières d'origine ne sont plus reconnaissables et que la lasagne « ressemble à de la terre fraîche et en a l'odeur ». Pour planter tout de suite : une couche de 2 à 3 pouces (5 à 8 cm) de compost ou de terre de jardin tamisée, ou des trous découpés dans le carton ; planter directement dans le carton demande un goutte-à-goutte posé avant, car on ne voit pas si la terre dessous est humide."
         },
         "sources": [
           {
@@ -198,7 +204,7 @@
         "fr": "Ses limites"
       },
       "text": {
-        "fr": "Un carton épais peut bloquer l'eau et l'air vers le sol. Ça marche inégalement : demande conseil à ton service agricole local."
+        "fr": "Un carton épais peut bloquer l'eau et l'air vers le sol. Ça ne marche pas partout : demande conseil à ton service d'agriculture."
       },
       "details": {
         "text": {
@@ -220,11 +226,11 @@
         "fr": "Et pour le piment ?"
       },
       "text": {
-        "fr": "Aucun essai n'a mesuré de lasagne sous des piments. Plante dans la couche de compost du dessus, quand la terre est chaude."
+        "fr": "Aucun essai n'a mesuré de lasagne sous des piments. Par prudence, plante dans la couche de compost du dessus, quand la terre est chaude."
       },
       "details": {
         "text": {
-          "fr": "Aucune source lue ne traite le piment sur lasagne. Le sol froid freine un piment : voir « Température du sol » et « Cultiver en pleine terre ». OSU note que la décomposition produit peu de chaleur, ce qui ne dit rien de la chaleur du sol en surface. Le manque d'azote pendant la décomposition de matières brunes est expliqué dans « Rapport carbone / azote » : par prudence, planter dans la couche de compost du dessus plutôt que dans les couches qui se décomposent encore (déduction de la page, non testée)."
+          "fr": "Aucune source lue ne traite le piment sur lasagne. Le sol froid freine un piment : voir « Température du sol » et « Cultiver en pleine terre ». OSU note que la décomposition produit peu de chaleur, ce qui ne dit rien de la chaleur du sol en surface. Le manque d'azote pendant la décomposition de matières brunes est expliqué dans « Rapport carbone / azote » : par prudence, planter dans la couche de compost du dessus plutôt que dans les couches qui se décomposent encore (déduction de la page, non testée). « Amender un sol » rappelle que trop de matière organique peut nuire aux plants : 45 cm de couches en décomposition en font beaucoup, et OSU ne parle pas du piment."
         },
         "sources": [
           {

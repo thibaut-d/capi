@@ -1577,11 +1577,11 @@ Page : plantes-amendantes. Mode de lecture : WebFetch. **Aucune source lue ne me
 - [SARE, Managing Cover Crops Profitably, Buckwheat](https://www.sare.org/publications/managing-cover-crops-profitably/nonlegume-cover-crops/buckwheat/) — ★★ (B) · même page
   · Ce qu'on y prend : 70 à 90 jours, ne résiste pas au gel, à détruire 7 à 10 jours après le début de la floraison avant les graines, phosphore, fleurs pour les auxiliaires.
 - [Utah State University Extension, Comfrey in the garden](https://extension.usu.edu/yardandgarden/research/comfrey-in-the-garden) — fiche ★★ (B), 2023 · même page
-  · Ce qu'on y prend : potassium et azote, usages au jardin ; consoude de Russie (Bocking 14) ; rarement des graines, se propage par fragments de racine, peut envahir ; alcaloïdes toxiques pour le foie. Garde-fou : la fiche ne parle pas de gants ni du passage dans un légume.
+  · Ce qu'on y prend : potassium et azote, usages au jardin ; consoude de Russie (Bocking 14) ; rarement des graines, se propage par fragments de racine, peut envahir ; alcaloïdes toxiques pour le foie. Elle liste la tisane et l'usage frais parmi les emplois et conseille l'avis d'un médecin pour le foie. Garde-fou : la fiche ne parle pas de gants ni du passage dans un légume.
 - [University of Minnesota et University of Wisconsin Extension, Comfrey (1992)](https://corn.agronomy.wisc.edu/Crops/Comfrey.aspx) — fiche ancienne ★★ (B) · même page
-  · Ce qu'on y prend : tire tout son azote du sol, contrairement aux légumineuses ; alcaloïdes pyrrolizidiniques, dommages au foie, « ne devrait plus être considérée comme une culture consommable sans risque » ; rendements non supérieurs aux autres fourrages. Source de 1992 : à croiser avec une révision plus récente si elle existe.
+  · Ce qu'on y prend : tire tout son azote du sol, contrairement aux légumineuses ; alcaloïdes pyrrolizidiniques, dommages au foie, « ne devrait plus être considérée comme une culture consommable sans risque » ; rendements non supérieurs aux autres fourrages. Rendement presque aussi haut que la luzerne, pas plus haut que les autres fourrages dans la plupart des comparaisons (tableau de 1976). Source de 1992 : à croiser avec une révision plus récente si elle existe.
 - [UC IPM, Burning and stinging nettles, Pest Notes 74146](https://ipm.ucanr.edu/PMG/PESTNOTES/pn74146.html) — fiche ★★ (B) · même page
-  · Ce qu'on y prend : plaques rouges, démangeaisons, brûlure, picotement de plus de 12 heures ; gants pour l'arracher ; rhizomes à retirer. Manches longues : prudence de la page, non sourcée.
+  · Ce qu'on y prend : plaques rouges, démangeaisons, brûlure, picotement de plus de 12 heures ; gants pour l'arracher ; rhizomes à retirer. Manches longues : prudence de la page, non sourcée. Ne traite l'ortie que comme une mauvaise herbe : aucun usage d'amendement lu.
 
 ### Tentés sans succès
 
@@ -1606,14 +1606,14 @@ Pages : no-till, le-calendrier-d-un-sol-vivant-top-dressing-chop-and-drop-reamen
 - [University of Maryland Extension, Organic matter and soil amendments](https://extension.umd.edu/resource/organic-matter-and-soil-amendments) et [Improve soil health for a climate-resilient garden](https://extension.umd.edu/resource/improve-soil-health-climate-resilient-garden) — fiches ★★ (B) · pages : no-till, calendrier
   · Ce qu'on y prend : un pouce de compost par an, compost à n'importe quelle période, compost en top-dressing ou paillis, pas de sol nu, couverts plantés à l'automne. Aucune fréquence de test de sol ; aucune date de fin de couvert.
 - [South Dakota State University Extension, Clover cover crops as a living mulch for pepper production, 2022](https://extension.sdstate.edu/clover-cover-crops-living-mulch-pepper-production-eastern-south-dakota-2022-preliminary-results) — fiche ★★ (B), première année · pages : no-till, calendrier
-  · Ce qu'on y prend : 0,2 à 0,3 contre 1,5 fruit de la plus belle catégorie par plant sur sol nu, Red Knight, Brookings.
+  · Ce qu'on y prend : 0,2 à 0,3 contre 1,5 fruit de la plus belle catégorie par plant sur sol nu, Red Knight, Brookings ; Red Knight est un poivron doux.
 - [Oregon State, Fertilizing your garden (EC 1503)](https://extension.oregonstate.edu/pub/ec-1503) — fiche ★★ (B) · pages : calendrier, hivernage
   · Ce qu'on y prend : un azote apporté tard est mal utilisé, les sources organiques doivent être transformées par les bactéries et les champignons du sol, conseils fondés sur le test de sol. Rien sur le froid (cet effet vient de la page Top-dressing, Mikkelsen, C).
 - [LSU AgCenter, Can you reuse your potting soil?](https://www.lsuagcenter.com/articles/page1671725785873) — article ★★ (B) · pages : calendrier, hivernage
   · Ce qu'on y prend : terreau de plantes saines réutilisable en retirant racines et larves, jamais celui d'une plante morte de maladie, mélange 1 neuf pour 3 vieux.
 - [Ecothrive, Reusing living soil](https://ecothrive.co.uk/blogs/living-soil-academy/reusing-living-soil-how-to-re-amend-for-the-next-cycle) — vendeur (D) · pages : no-till, calendrier, hivernage
   · Ce qu'on y prend : petit pot, tout le contenu ; pot de plus de 25 cm, la couche du haut ; remuer légèrement le haut « ne semble pas nuire » ; laisser se stabiliser. Rien sur le plant gardé dans le sol.
-- [KIS Organics, How to re-amend and reuse your soil](https://www.kisorganics.com/blogs/news/how-to-re-amend-your-soil) — vendeur (D) · pages : no-till, calendrier
+- [KIS Organics, How to re-amend and reuse your soil](https://www.kisorganics.com/blogs/news/how-to-re-amend-your-soil) — vendeur (D) · page : calendrier
   · Ce qu'on y prend : repartir 24 à 36 heures après la récolte, analyse après environ 5 cycles.
 - [University of Maryland Extension, HGIC, Ask Extension (id 890162)](https://ask.extension.org/kb/faq.php?id=890162) — réponse d'extension ★★ (B) · pages : hivernage, calendrier
   · Ce qu'on y prend : rentrer le plant, tailler les tiges facultatif, ne pas tailler les racines, laisser sécher légèrement le haut, soucoupe vidée, pas de terre détrempée, surveiller acariens, thrips, cochenilles, pucerons.
@@ -1621,10 +1621,10 @@ Pages : no-till, le-calendrier-d-un-sol-vivant-top-dressing-chop-and-drop-reamen
   · Ce qu'on y prend : laver la terre du pain de racines, terreau neuf, arroser peu sans laisser sécher complètement, 50 à 60 °F.
 - [Pepper Geek, Overwintering pepper plants](https://peppergeek.com/overwintering-pepper-plants/) — site de passionné (D) · page : hivernage
   · Ce qu'on y prend : terre fraîche indispensable, racines lavées, pot de 0,5 à 1 gallon, 13 à 15 °C, arroser tous les 3 à 4 semaines. Le point de friction avec le sol vivant est dit à l'écran.
-- [Riga 2008, Spanish Journal of Agricultural Research 6(3):430-433](https://sjar.revistas.csic.es/index.php/sjar/article/view/343) — essai ★★★ (A), résumé relu (page de la revue) · page : hivernage
+- [Riga 2008, Spanish Journal of Agricultural Research 6(3):430-433](https://sjar.revistas.csic.es/index.php/sjar/article/view/343) — essai ★★★ (A), résumé relu (page de la revue), pas de pays dans le résumé (auteur au Pays basque) · page : hivernage
   · Ce qu'on y prend : poivron hors sol rabattu tous les six mois pendant deux ans, jusqu'à 27 % de production vendable en plus que des plants neufs (p < 0,03) ; limites : virus transmis par contact, santé des racines.
 - [Li et coll. 2025, Agronomy 15(8):2010](https://www.mdpi.com/2073-4395/15/8/2010) — essai ★★★ (A), résumé et figures lus · page : hivernage
-  · Ce qu'on y prend : poivron, 0, 1, 2 et 6 ans de culture continue, essais en pots de serre, terre venue de champs de Fujian ; baisse de 42,37 % du rendement à six ans, exsudat racinaire (3,4-diméthylbenzaldéhyde) ; rotation ou amendements suggérés, non testés. Crossref relu le 2026-12-10 : aucun updated-by ni update-to.
+  · Ce qu'on y prend : poivron, 0, 1, 2 et 6 ans de culture continue, essais en pots de serre, terre de serres de poivron de Fujian, plants neufs en pots de 12 kg, une saison ; baisse de 42,37 % du rendement à six ans, exsudat racinaire (3,4-diméthylbenzaldéhyde) ; rotation ou amendements suggérés, non testés. Crossref relu le 2026-12-10 : aucun updated-by ni update-to.
 
 ### Page non écrite : sol-vivant-en-interieur-moucherons-humidite-odeurs
 
