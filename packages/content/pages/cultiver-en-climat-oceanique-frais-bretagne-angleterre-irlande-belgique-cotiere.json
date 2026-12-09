@@ -1,0 +1,253 @@
+{
+  "id": "cultiver-en-climat-oceanique-frais-bretagne-angleterre-irlande-belgique-cotiere",
+  "domain": "07-temperature-humidite-et-climat",
+  "title": {
+    "fr": "Cultiver en climat océanique frais (Bretagne, Angleterre, Irlande, Belgique côtière)"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qui manque à un piment près de l’océan quand l’été reste frais, et quoi faire."
+  },
+  "brief": {
+    "fr": "Zone océanique fraîche (plan 2.7). Lu le 2026-12-09 : Met Office (fiche climatique du sud-ouest de l’Angleterre, PDF local : jours de gel, nuits de l’été en plage de cartes), Wubs 2010 (thèse : durée du fruit à 18, 21, 24 °C de moyenne ; ombrage), RHS (piment et serre), Teagasc (Irlande), RHS serre (humidité). Les chiffres du climat viennent du seul sud-ouest de l’Angleterre : dit dans les détails, aucun chiffre pour la Bretagne, l’Irlande ou la Belgique. Pas de nom de variété ni de rendement : aucune source lue en garantit. Pas de page de typologie des zones publiée : pas de renvoi. Variante continentale et côte du Pacifique du plan non traitées : pas de source lue. Pas d’image : pictos."
+  },
+  "body": [],
+  "related": [
+    "reussir-le-piment-en-climat-frais-les-regles-d-or",
+    "saison-courte",
+    "prolonger-la-saison",
+    "temperature-minimale",
+    "serre-non-chauffee",
+    "tunnel-bas-et-voile",
+    "chassis-froid",
+    "aerer-une-serre",
+    "botrytis",
+    "oidium",
+    "humidite-et-maladies",
+    "pas-assez-de-lumiere",
+    "maturation",
+    "que-faire-des-fruits-verts-en-fin-de-saison",
+    "manger-un-piment-frais",
+    "microclimats",
+    "proteger-du-vent"
+  ],
+  "tags": [
+    "climat océanique",
+    "été frais",
+    "humidité",
+    "serre",
+    "nuit"
+  ],
+  "screens": [
+    {
+      "id": "cote-et-interieur",
+      "icon": "snowflake",
+      "title": {
+        "fr": "La côte n’est pas l’intérieur"
+      },
+      "text": {
+        "fr": "Dans le sud-ouest de l’Angleterre, il gèle 15 à 20 jours par an près de la côte. Dans certains creux de l’intérieur, il gèle plus de 50 jours."
+      },
+      "figure": {
+        "value": "15-20",
+        "unit": "jours",
+        "label": {
+          "fr": "de gel par an près de la côte"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Met Office, normales 1971-2000 : fréquence annuelle des gelées d’air d’environ 15 à 20 jours sur le littoral de la Cornouailles et du Devon, de moins de 2 jours aux îles Scilly, de plus de 50 jours dans des creux de l’intérieur du Somerset et de l’Avon. La mer retarde les gelées d’automne sur la côte. Ces chiffres décrivent le sud-ouest de l’Angleterre, pas la Bretagne, l’Irlande ni la Belgique : pour ton coin, cherche les relevés d’une station proche (« Dernières gelées »)."
+        },
+        "sources": [
+          {
+            "label": "Met Office, Climate of South-West England (Factsheet 7, 2023)",
+            "url": "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_7-climate-of-south-west-england_2023.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuits-fraiches",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Les nuits d’été restent fraîches"
+      },
+      "text": {
+        "fr": "Au cœur de l’été, la nuit moyenne va de 9 à 14 °C selon l’endroit, dans cette région. Sous 12 °C, le piment ralentit."
+      },
+      "details": {
+        "text": {
+          "fr": "Met Office : la carte des minimales moyennes du mois le plus chaud (1971-2000) va de 9 à 14,2 °C, et les maximales moyennes de 19 °C sur la côte à 21 °C à l’intérieur. Le repère de 12 °C vient de la RHS (un piment supporte en général une nuit minimale d’environ 12 °C) et de Teagasc (sous 12 °C, mauvaise nouaison et fruits déformés). Voir « Température minimale ». Les chiffres du Met Office sont ceux d’une région d’Angleterre, sur 30 ans, pas ceux de ton jardin."
+        },
+        "sources": [
+          {
+            "label": "Met Office, Climate of South-West England (Factsheet 7, 2023)",
+            "url": "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_7-climate-of-south-west-england_2023.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "Teagasc (Irlande), Chilli peppers : greenhouse salad crops",
+            "url": "https://teagasc.ie/crops/horticulture/vegetables/chilli-peppers---greenhouse-salad-crops/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fruit-lent",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Au frais, le fruit mûrit lentement"
+      },
+      "text": {
+        "fr": "Chez un poivron de serre, le fruit met 88 jours à 18 °C de moyenne, et 64 jours à 24 °C."
+      },
+      "details": {
+        "text": {
+          "fr": "Wubs 2010 (thèse, cultivar de poivron Mazurka, serre vitrée, 18, 21 et 24 °C de moyenne sur 24 heures, 15 litres par plant) : durée moyenne du fruit de la fleur à la récolte à maturité, 88, 76 puis 64 jours. Ce sont des fruits de poivron, en serre régulée, avec une lumière correcte : un piment fort en pot au frais mettra une autre durée, qu’aucune source lue ne mesure. Pour la lecture des durées de sachet : « Maturation »."
+        },
+        "sources": [
+          {
+            "label": "Wubs 2010, thèse, Université de Wageningen (revue de littérature de l’introduction)",
+            "url": "https://edepot.wur.nl/150654",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-lumiere",
+      "icon": "sun",
+      "title": {
+        "fr": "La lumière manque aussi"
+      },
+      "text": {
+        "fr": "Un ciel couvert donne moins de lumière. Sur des poivrons de serre, une semaine très ombrée a fait tomber plus de fleurs."
+      },
+      "details": {
+        "text": {
+          "fr": "Wubs 2010, d’après Turner et Wien 1994 : sept jours à 80 % d’ombre ont fait passer les pertes de fleurs et de boutons de 2-26 % à 7-43 % pour un cultivar, et de 31-67 % à 54-85 % pour un autre. Un ombrage artificiel n’est pas un ciel couvert : l’effet des journées grises sur un piment en pot n’est pas mesuré. Garde le plant au plus clair, sans ombre portée : voir « Pas assez de lumière »."
+        },
+        "sources": [
+          {
+            "label": "Wubs 2010, thèse, Université de Wageningen (revue de littérature de l’introduction)",
+            "url": "https://edepot.wur.nl/150654",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-humidite",
+      "icon": "droplet",
+      "title": {
+        "fr": "Humide : gare à la moisissure"
+      },
+      "text": {
+        "fr": "Un abri trop serré garde l’humidité. Espace les plants et aère, car la pourriture grise s’installe sur les fruits."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS (serre) : donner de la place à chaque plant, car la surcharge crée de l’humidité, d’où des fruits qui pourrissent à cause du botrytis (pourriture grise) ; par temps chaud et ensoleillé, aérer davantage. La page ne donne pas de seuil d’humidité. Voir « Botrytis », « Oïdium », « Humidité et maladies » et « Aérer une serre ». Un doute sur une maladie : demande un avis à un service de conseil agricole, avec une photo, et ne jette pas le plant avant confirmation."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, Greenhouse growing and planting out tender crops",
+            "url": "https://www.rhs.org.uk/advice/grow-your-own/features/greenhouse-growing-tender-crops",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-abri",
+      "icon": "window",
+      "title": {
+        "fr": "Serre ou tunnel, sans chauffage"
+      },
+      "text": {
+        "fr": "En Irlande, il faut une serre ou un tunnel pour bien produire. Dehors, quelques fruits mûrissent seulement dans les zones très douces."
+      },
+      "details": {
+        "text": {
+          "fr": "Teagasc : le piment demande la protection d’une serre en verre ou d’un tunnel en plastique pour réussir dans le climat irlandais ; dans les zones très douces, quelques fruits peuvent mûrir dehors plus tard. Un chauffage peut servir lors des périodes grises et froides. RHS : en site doux, planter dehors est envisageable une fois les nuits régulièrement à 12 °C au moins, avec moins de fruits les étés frais. Voir « Serre non chauffée », « Tunnel bas et voile » et « Prolonger la saison ». Un chauffage d’appoint : demande à un adulte, il peut mettre le feu."
+        },
+        "sources": [
+          {
+            "label": "Teagasc (Irlande), Chilli peppers : greenhouse salad crops",
+            "url": "https://teagasc.ie/crops/horticulture/vegetables/chilli-peppers---greenhouse-salad-crops/",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cueille-vert",
+      "icon": "basket",
+      "title": {
+        "fr": "Cueille les fruits encore verts"
+      },
+      "text": {
+        "fr": "Les fruits tardent à mûrir quand l’été est frais. Tu peux les cueillir encore verts et les utiliser verts."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : cueillir les piments encore verts, pour les utiliser à ce stade ou les laisser mûrir à la cuisine. Un fruit vert n’a pas la même force ni le même goût qu’un fruit mûr. Pour goûter : un adulte coupe un petit morceau, gants retirés et mains lavées, et jamais de piment très fort pour un enfant (« Manger un piment frais »). Avant un gel annoncé : voir « Que faire des fruits verts en fin de saison ? »."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "search",
+      "title": {
+        "fr": "Ce qu’on ne sait pas"
+      },
+      "text": {
+        "fr": "On n’a pas de mesure sur un piment en pot dans ce climat. Les chiffres viennent d’une région et de serres de poivron."
+      },
+      "details": {
+        "text": {
+          "fr": "Les chiffres de gel et de nuits viennent du Met Office pour le sud-ouest de l’Angleterre. Les durées de fruit viennent de poivrons en serre régulée (Wubs). Teagasc et la RHS donnent des conseils sans chiffre de gain. Aucune source lue ne mesure l’avance d’un tunnel, d’un mur au sud ou d’un pot sombre pour un piment, et aucune ne donne de chiffres pour la Bretagne, l’Irlande ou la Belgique."
+        },
+        "sources": [
+          {
+            "label": "Met Office, Climate of South-West England (Factsheet 7, 2023)",
+            "url": "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_7-climate-of-south-west-england_2023.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Wubs 2010, thèse, Université de Wageningen (revue de littérature de l’introduction)",
+            "url": "https://edepot.wur.nl/150654",
+            "grade": "B"
+          },
+          {
+            "label": "Teagasc (Irlande), Chilli peppers : greenhouse salad crops",
+            "url": "https://teagasc.ie/crops/horticulture/vegetables/chilli-peppers---greenhouse-salad-crops/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

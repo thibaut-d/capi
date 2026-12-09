@@ -1,0 +1,247 @@
+{
+  "id": "co2-utile-ou-pas",
+  "domain": "07-temperature-humidite-et-climat",
+  "title": {
+    "fr": "CO₂ : utile ou pas ?"
+  },
+  "level": 3,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras quand ajouter du CO₂ peut servir une plante, et ce que l’on sait pour le poivron."
+  },
+  "brief": {
+    "fr": "CO₂ (plan 2.7, niveau 3). Lu le 2026-12-09 : Virginia Cooperative Extension SPES-817 (PDF, texte extrait : 430 ppm, 200 ppm en espace fermé, 700-1 500 ppm, lumière et chaleur à accompagner, brûleurs et gaz dangereux), Oklahoma State HLA-6723 (400 ppm, 800-1 000 ppm), Wubs 2010 (revue : poivron, +18-22 % de rendement à environ 700 ppm, +58 % de fruits de 380 à 780 ppm, 55 contre 36 fruits par m²), Alonso 2012 (résumé AGRIS). Ontario (403) et Michigan State (page vide) non lus : non cités. Tous les chiffres portent sur le poivron de serre commerciale. Aucun conseil de dosage pour la maison : sécurité d’abord, adulte. Pas d’image : pictos."
+  },
+  "body": [],
+  "related": [
+    "photosynthese",
+    "ppfd",
+    "dli",
+    "stomates",
+    "vpd",
+    "temperature-ideale-du-piment",
+    "pas-assez-de-lumiere",
+    "cultiver-sous-led",
+    "cultiver-en-tente",
+    "aerer-une-serre",
+    "cultiver-sous-serre"
+  ],
+  "tags": [
+    "CO₂",
+    "photosynthèse",
+    "serre",
+    "ppm",
+    "lumière"
+  ],
+  "screens": [
+    {
+      "id": "le-gaz-de-l-air",
+      "icon": "leaf",
+      "title": {
+        "fr": "Le CO₂, un gaz de l’air"
+      },
+      "text": {
+        "fr": "La feuille prend du CO₂ dans l’air pour fabriquer son sucre. Dehors, il y en a environ 400 à 430 ppm, des parties par million."
+      },
+      "figure": {
+        "value": "400-430",
+        "unit": "ppm",
+        "label": {
+          "fr": "dans l’air dehors"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Virginia Cooperative Extension : le CO₂ est la source de carbone de la photosynthèse ; la concentration extérieure est d’environ 430 à 432 ppm au niveau de la mer. Oklahoma State : 0,04 % de l’air, soit 400 ppm. Les deux chiffres varient avec le lieu et la saison. Voir « Photosynthèse »."
+        },
+        "sources": [
+          {
+            "label": "Virginia Cooperative Extension, Controlled environment agriculture facilities’ atmospheres (SPES-817)",
+            "url": "https://www.pubs.ext.vt.edu/content/dam/pubs_ext_vt_edu/spes/spes-817/SPES-817.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Carbon dioxide (CO2) in the greenhouse (HLA-6723)",
+            "url": "https://pods.okstate.edu/fact-sheets/HLA-6723.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "espace-ferme",
+      "icon": "window",
+      "title": {
+        "fr": "Dans un espace fermé, il baisse"
+      },
+      "text": {
+        "fr": "Dans un espace très fermé, les plantes peuvent faire tomber le CO₂ jusqu’à 200 ppm. Aérer le renouvelle."
+      },
+      "details": {
+        "text": {
+          "fr": "Virginia Cooperative Extension : dans des serres ou des chambres de culture, des niveaux aussi bas que 200 ppm ont été rapportés ; plus l’espace est fermé et peu aéré, plus le CO₂ peut tomber sous le niveau extérieur, et aérer le renouvelle. Dans une chambre très fermée, il baisse même sous l’extérieur sans apport. Ces observations portent sur des installations professionnelles : aucune source lue ne mesure le CO₂ dans une tente de maison. Voir « Aérer une serre » et « Cultiver en tente »."
+        },
+        "sources": [
+          {
+            "label": "Virginia Cooperative Extension, Controlled environment agriculture facilities’ atmospheres (SPES-817)",
+            "url": "https://www.pubs.ext.vt.edu/content/dam/pubs_ext_vt_edu/spes/spes-817/SPES-817.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-reste-d-abord",
+      "icon": "scales",
+      "title": {
+        "fr": "Le reste d’abord"
+      },
+      "text": {
+        "fr": "Ajouter du CO₂ ne sert que si la plante a déjà assez de lumière. Sinon, elle ne peut pas l’utiliser."
+      },
+      "details": {
+        "text": {
+          "fr": "Virginia Cooperative Extension : la plante ne peut pas utiliser le CO₂ en plus si un autre facteur, comme la lumière, la limite ; pour profiter au maximum du CO₂ ajouté, il faut souvent un éclairage d’appoint, une température plus haute de 5 à 10 °F (environ 3 à 6 °C selon la plante) et plus de fertilité. Cela coûte, et le gain doit payer l’ensemble. Si les aérations s’ouvrent de plus de 5 % ou si des ventilateurs d’extraction tournent, le CO₂ ajouté se maintient mal."
+        },
+        "sources": [
+          {
+            "label": "Virginia Cooperative Extension, Controlled environment agriculture facilities’ atmospheres (SPES-817)",
+            "url": "https://www.pubs.ext.vt.edu/content/dam/pubs_ext_vt_edu/spes/spes-817/SPES-817.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "combien-de-ppm",
+      "icon": "ruler",
+      "title": {
+        "fr": "Combien de ppm ?"
+      },
+      "text": {
+        "fr": "Les guides de serre visent souvent 700 à 1 500 ppm. Les chiffres changent avec la plante et la lumière."
+      },
+      "details": {
+        "text": {
+          "fr": "Virginia Cooperative Extension : on porte en général le CO₂ à 700-1 500 ppm pour la plupart des cultures, la plupart des cultures de serre répondant jusqu’à 1 500 ppm, avec un optimum qui varie selon la culture et même la variété. Oklahoma State : 800 à 1 000 ppm peuvent augmenter le rendement des plantes de type C3 jusqu’à 40 à 100 % à conditions optimales par ailleurs, avec une réponse positive jusqu’à 700-1 800 ppm et des dégâts au-delà. Les deux guides ne parlent pas du piment ; le chiffre de 40 à 100 % est une borne haute de guide, pas une mesure sur le piment."
+        },
+        "sources": [
+          {
+            "label": "Virginia Cooperative Extension, Controlled environment agriculture facilities’ atmospheres (SPES-817)",
+            "url": "https://www.pubs.ext.vt.edu/content/dam/pubs_ext_vt_edu/spes/spes-817/SPES-817.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Carbon dioxide (CO2) in the greenhouse (HLA-6723)",
+            "url": "https://pods.okstate.edu/fact-sheets/HLA-6723.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pour-le-piment",
+      "icon": "pepper",
+      "title": {
+        "fr": "Pour le piment"
+      },
+      "text": {
+        "fr": "En serre, sur le poivron, plus de CO₂ a donné 18 à 58 % de récolte ou de fruits en plus, selon l’essai."
+      },
+      "details": {
+        "text": {
+          "fr": "Wubs 2010 (revue de littérature) : Aloni et Karni 2002, environ 700 ppm le jour contre 350, 18 à 22 % de récolte en plus ; Dieleman et coll. 2003, 58 % de fruits récoltés en plus entre 380 et 780 ppm ; Nederhoff et Van Uffelen 1988, 55 contre 36 fruits par mètre carré avec 450 contre 344 ppm. Alonso et coll. 2012 (résumé) : plus de CO₂ augmente la récolte de poivron en serre. Tous ces essais portent sur du poivron de serre commerciale, en pleine lumière : aucun sur un piment fort en pot, à la fenêtre ou sous LED."
+        },
+        "sources": [
+          {
+            "label": "Wubs 2010, thèse, Université de Wageningen (revue de littérature de l’introduction)",
+            "url": "https://edepot.wur.nl/150654",
+            "grade": "B"
+          },
+          {
+            "label": "Alonso et coll. 2012, Acta Horticulturae 927 : Greenhouse sweet pepper productive response to carbon dioxide enrichment and crop pruning (résumé AGRIS)",
+            "url": "https://agris.fao.org/search/en/records/65df1cfa0f3e94b9e5d53649",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chez-toi",
+      "icon": "check",
+      "title": {
+        "fr": "Chez toi, le reste d’abord"
+      },
+      "text": {
+        "fr": "Chez toi, vérifie d’abord la lumière, la chaleur et l’air frais. Le CO₂ vient après, si le reste est déjà réglé."
+      },
+      "details": {
+        "text": {
+          "fr": "C’est la conséquence des deux guides lus : aucun ne dit que du CO₂ ajouté aide un plant qui manque de lumière ou de chaleur. Voir « Pas assez de lumière », « PPFD », « Température idéale du piment » et « Aérer une serre ». Dehors, il n’y a rien à ajouter."
+        },
+        "sources": [
+          {
+            "label": "Virginia Cooperative Extension, Controlled environment agriculture facilities’ atmospheres (SPES-817)",
+            "url": "https://www.pubs.ext.vt.edu/content/dam/pubs_ext_vt_edu/spes/spes-817/SPES-817.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "shield",
+      "title": {
+        "fr": "Un adulte pour le matériel"
+      },
+      "text": {
+        "fr": "Un brûleur à gaz ou une bouteille de CO₂ : seul un adulte formé s’en occupe. Un brûleur mal réglé produit un gaz dangereux, le monoxyde de carbone."
+      },
+      "details": {
+        "text": {
+          "fr": "Virginia Cooperative Extension : des brûleurs de CO₂ qui ne sont pas bien entretenus peuvent produire du monoxyde de carbone ou de l’éthylène, nocifs pour les plantes et dangereux pour les personnes ; le soufre du combustible peut aussi donner un gaz qui abîme les feuilles. Le guide ne donne aucun mode d’emploi de ces appareils : il n’y en a pas pour un enfant."
+        },
+        "sources": [
+          {
+            "label": "Virginia Cooperative Extension, Controlled environment agriculture facilities’ atmospheres (SPES-817)",
+            "url": "https://www.pubs.ext.vt.edu/content/dam/pubs_ext_vt_edu/spes/spes-817/SPES-817.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "search",
+      "title": {
+        "fr": "Ce qu’on ne sait pas"
+      },
+      "text": {
+        "fr": "Aucun essai lu ne mesure le CO₂ sur un piment fort en pot à la maison. Les chiffres viennent de serres de poivron."
+      },
+      "details": {
+        "text": {
+          "fr": "Les guides lus (Virginia, Oklahoma) parlent de serres et de chambres professionnelles. Les essais sur le poivron viennent d’une thèse de Wageningen qui les résume (grade B) et d’un résumé de 2012 (grade A, texte non lu). On ne sait pas quel gain un amateur peut en attendre, ni si le gain dure : le résumé AGRIS d’Alonso ne donne pas les concentrations testées."
+        },
+        "sources": [
+          {
+            "label": "Virginia Cooperative Extension, Controlled environment agriculture facilities’ atmospheres (SPES-817)",
+            "url": "https://www.pubs.ext.vt.edu/content/dam/pubs_ext_vt_edu/spes/spes-817/SPES-817.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Wubs 2010, thèse, Université de Wageningen (revue de littérature de l’introduction)",
+            "url": "https://edepot.wur.nl/150654",
+            "grade": "B"
+          },
+          {
+            "label": "Alonso et coll. 2012, Acta Horticulturae 927 : Greenhouse sweet pepper productive response to carbon dioxide enrichment and crop pruning (résumé AGRIS)",
+            "url": "https://agris.fao.org/search/en/records/65df1cfa0f3e94b9e5d53649",
+            "grade": "A"
+          }
+        ]
+      }
+    }
+  ]
+}
