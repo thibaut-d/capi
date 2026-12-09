@@ -2517,7 +2517,7 @@ Photos libres posées : « Tarsonèmes » (plant décrit comme atteint, Commons,
 Photo libre posée : « Sphinx et grosses chenilles » (sphinx du tabac couvert de cocons de guêpes, Commons, CC BY-SA 4.0, Jamesdcarroll, plante de potager qui n'est pas un piment, dit dans la légende). Les trois autres pages restent au picto. Une seule image serait utile.
 
 ### guide/auxiliaires-acariens-predateurs-et-parasitoides/acarien-predateur.webp
-- Statut : todo
+- Statut : done — 2026-12-09, photo libre au manifeste, convertie en WebP
 - Écran : auxiliaires-acariens-predateurs-et-parasitoides / écran contre-les-tetranyques
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2583,7 +2583,7 @@ Quatre photos libres posées (Commons, licence et auteur lus par l'API). Un sch�
 - Écran : les-oiseaux-disperseurs-des-piments-sauvages / un-fruit-qui-attire
 
 ### guide/especes-sauvages-de-capsicum/onze-groupes.webp
-- Statut : todo
+- Statut : done — 2026-12-09, cladogramme de Barboza et al., figure 1, recadré et converti en WebP, CC BY 4.0
 - Écran : especes-sauvages-de-capsicum / écran onze-groupes
 - Taille : 1200 × 900, paysage 4:3
 - Style : schéma simple, fond ivoire, pinceau (charte § 2), aucun texte dans l'image
@@ -3690,13 +3690,13 @@ Les quatre pages utilisent des photos déjà au manifeste (fiches Puceron, Thrip
 - Prompt : Un plant de piment en coupe schématique : une flèche bleue monte des racines vers les feuilles (eau et minéraux), une flèche orange va des feuilles vers les racines et vers un fruit (sucre), aucun texte.
 
 ### guide/stomates/petites-portes.webp
-- Statut : todo
+- Statut : done — 2026-12-09, photo libre au manifeste, convertie en WebP
 - Taille : 1600 px de large, carré
 - Style : photo libre au microscope ou schéma, fond neutre
 - Prompt : Surface d'une feuille vue au microscope avec un stomate ouvert entouré de deux cellules de garde, deuxième vue du même stomate fermé, aucun texte.
 
 ### guide/xyleme-et-phloeme/coupe-de-tige.webp
-- Statut : todo
+- Statut : done — 2026-12-09, photo libre au manifeste, convertie en WebP
 - Taille : 1600 px de large, vertical 4:5
 - Style : schéma pédagogique sobre
 - Prompt : Coupe transversale d'une tige herbacée avec des faisceaux : gros vaisseaux de xylème vers l'intérieur, petites cellules de phloème vers l'extérieur, couleurs distinctes, aucun texte.
