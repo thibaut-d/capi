@@ -102,12 +102,44 @@
       },
       "details": {
         "text": {
-          "fr": "Virginia Cooperative Extension : la plante ne peut pas utiliser le CO₂ en plus si un autre facteur, comme la lumière, la limite ; pour profiter au maximum du CO₂ ajouté, il faut souvent un éclairage d’appoint, une température plus haute de 5 à 10 °F (environ 3 à 6 °C selon la plante) et plus de fertilité. Cela coûte, et le gain doit payer l’ensemble. Si les aérations s’ouvrent de plus de 5 % ou si des ventilateurs d’extraction tournent, le CO₂ ajouté se maintient mal."
+          "fr": "Virginia Cooperative Extension : la plante ne peut pas utiliser le CO₂ en plus si un autre facteur, comme la lumière, la limite ; pour profiter au maximum du CO₂ ajouté, il faut souvent un éclairage d’appoint, une température plus haute de 5 à 10 °F (environ 3 à 6 °C selon la plante) et plus de fertilité. Cela coûte, et le gain doit payer l’ensemble. Si les aérations s’ouvrent de plus de 5 % de leur ouverture totale ou si des ventilateurs d’extraction tournent, le CO₂ ajouté se maintient mal. Oklahoma State : le CO₂ ne peut être utilisé que si les autres facteurs, comme la lumière, ne limitent pas."
         },
         "sources": [
           {
             "label": "Virginia Cooperative Extension, Controlled environment agriculture facilities’ atmospheres (SPES-817)",
             "url": "https://www.pubs.ext.vt.edu/content/dam/pubs_ext_vt_edu/spes/spes-817/SPES-817.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Carbon dioxide (CO2) in the greenhouse (HLA-6723)",
+            "url": "https://pods.okstate.edu/fact-sheets/HLA-6723.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "shield",
+      "title": {
+        "fr": "La sécurité avant les chiffres"
+      },
+      "text": {
+        "fr": "Un brûleur à gaz ou une bouteille de CO₂ : seul un adulte s’en occupe. Dans une pièce fermée, trop de CO₂ est dangereux aussi pour les personnes : aère."
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State : trop de CO₂ peut être toxique pour les plantes comme pour les personnes. Limite professionnelle de 5 000 ppm sur 8 heures, pas d’entrée au-dessus de 20 000 ppm avant d’avoir aéré, et un capteur pour surveiller le niveau. Virginia Cooperative Extension : un capteur est nécessaire pour éviter d’abîmer les cultures ; des brûleurs mal entretenus peuvent produire du monoxyde de carbone ou de l’éthylène, nocifs pour les plantes et dangereux pour les personnes, et le soufre du combustible peut donner un gaz qui abîme les feuilles. OSU décrit aussi des sources improvisées (bicarbonate et vinaigre, levure, glace sèche) : le guide n’en reprend aucune, la glace sèche pouvant dépasser 2 000 ppm. Le guide ne donne aucun mode d’emploi ni dose pour la maison : un adulte compétent seulement, par prudence."
+        },
+        "sources": [
+          {
+            "label": "Virginia Cooperative Extension, Controlled environment agriculture facilities’ atmospheres (SPES-817)",
+            "url": "https://www.pubs.ext.vt.edu/content/dam/pubs_ext_vt_edu/spes/spes-817/SPES-817.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Carbon dioxide (CO2) in the greenhouse (HLA-6723)",
+            "url": "https://pods.okstate.edu/fact-sheets/HLA-6723.pdf",
             "grade": "B"
           }
         ]
@@ -117,14 +149,14 @@
       "id": "combien-de-ppm",
       "icon": "ruler",
       "title": {
-        "fr": "Combien de ppm ?"
+        "fr": "Les chiffres des pros"
       },
       "text": {
-        "fr": "Les guides de serre visent souvent 700 à 1 500 ppm. Les chiffres changent avec la plante et la lumière."
+        "fr": "Les serres de professionnels visent souvent 700 à 1 500 ppm. Ce n’est pas un réglage pour chez toi : trop de CO₂ abîme les plantes."
       },
       "details": {
         "text": {
-          "fr": "Virginia Cooperative Extension : on porte en général le CO₂ à 700-1 500 ppm pour la plupart des cultures, la plupart des cultures de serre répondant jusqu’à 1 500 ppm, avec un optimum qui varie selon la culture et même la variété. Oklahoma State : 800 à 1 000 ppm peuvent augmenter le rendement des plantes de type C3 jusqu’à 40 à 100 % à conditions optimales par ailleurs, avec une réponse positive jusqu’à 700-1 800 ppm et des dégâts au-delà. Les deux guides ne parlent pas du piment ; le chiffre de 40 à 100 % est une borne haute de guide, pas une mesure sur le piment."
+          "fr": "Virginia Cooperative Extension : on porte en général le CO₂ à 700-1 500 ppm pour la plupart des cultures, la plupart des cultures de serre répondant jusqu’à 1 500 ppm, avec un optimum qui varie selon la culture et même la variété. Oklahoma State : 800 à 1 000 ppm peuvent augmenter le rendement des plantes de type C3 jusqu’à 40 à 100 % à conditions optimales par ailleurs, avec une réponse positive jusqu’à 700-1 800 ppm et des dégâts au-delà. Les deux guides ne parlent pas du piment ; le chiffre de 40 à 100 % est une borne haute de guide, pas une mesure sur le piment. Virginia Cooperative Extension : un CO₂ trop élevé abîme les plantes (feuilles qui s’enroulent, jaunissent ou meurent) ; au-dessus de 1 500 ppm, des dégâts ont été rapportés sur le concombre, à 1 600 ppm sur le gerbera ; un capteur est obligatoire pour injecter du CO₂, et il est conseillé d’essayer d’abord à petite échelle. Ces chiffres sont ceux de professionnels, pas un réglage pour chez toi."
         },
         "sources": [
           {
@@ -147,11 +179,11 @@
         "fr": "Pour le piment"
       },
       "text": {
-        "fr": "En serre, sur le poivron, plus de CO₂ a donné 18 à 58 % de récolte ou de fruits en plus, selon l’essai."
+        "fr": "En serre, sur le poivron, plus de CO₂ a donné 18 à 58 % de récolte ou de fruits en plus, selon les mesures."
       },
       "details": {
         "text": {
-          "fr": "Wubs 2010 (revue de littérature) : Aloni et Karni 2002, environ 700 ppm le jour contre 350, 18 à 22 % de récolte en plus ; Dieleman et coll. 2003, 58 % de fruits récoltés en plus entre 380 et 780 ppm ; Nederhoff et Van Uffelen 1988, 55 contre 36 fruits par mètre carré avec 450 contre 344 ppm. Alonso et coll. 2012 (résumé) : plus de CO₂ augmente la récolte de poivron en serre. Tous ces essais portent sur du poivron de serre commerciale, en pleine lumière : aucun sur un piment fort en pot, à la fenêtre ou sous LED."
+          "fr": "Wubs 2010 (revue de littérature) : Aloni et Karni 2002, environ 700 ppm le jour contre 350, 18 à 22 % de récolte en plus ; Dieleman et coll. 2003, 58 % de fruits récoltés en plus entre 380 et 780 ppm ; Nederhoff et Van Uffelen 1988, 55 contre 36 fruits par mètre carré sur 3,5 mois avec 450 contre 344 ppm. Alonso et coll. 2012 (résumé) : plus de CO₂ augmente la récolte de poivron en serre. Tous ces essais portent sur du poivron de serre commerciale, en pleine lumière : aucun sur un piment fort en pot, à la fenêtre ou sous LED. Wubs note que l’effet sur la chute de fruits n’a pas été étudié dans les deux premiers de ces essais."
         },
         "sources": [
           {
@@ -178,34 +210,17 @@
       },
       "details": {
         "text": {
-          "fr": "C’est la conséquence des deux guides lus : aucun ne dit que du CO₂ ajouté aide un plant qui manque de lumière ou de chaleur. Voir « Pas assez de lumière », « PPFD », « Température idéale du piment » et « Aérer une serre ». Dehors, il n’y a rien à ajouter."
+          "fr": "C’est la conséquence des guides lus : Virginia et Oklahoma disent que la plante ne peut pas utiliser le CO₂ en plus si un autre facteur, comme la lumière, la limite ; aucun ne dit que du CO₂ ajouté aide un plant qui manque de lumière ou de chaleur. Voir « Pas assez de lumière », « PPFD », « Température idéale du piment » et « Aérer une serre ». Dehors, il n’y a rien à ajouter : par prudence, ne cherche pas à en apporter."
         },
         "sources": [
           {
             "label": "Virginia Cooperative Extension, Controlled environment agriculture facilities’ atmospheres (SPES-817)",
             "url": "https://www.pubs.ext.vt.edu/content/dam/pubs_ext_vt_edu/spes/spes-817/SPES-817.pdf",
             "grade": "B"
-          }
-        ]
-      }
-    },
-    {
-      "id": "securite",
-      "icon": "shield",
-      "title": {
-        "fr": "Un adulte pour le matériel"
-      },
-      "text": {
-        "fr": "Un brûleur à gaz ou une bouteille de CO₂ : seul un adulte formé s’en occupe. Un brûleur mal réglé produit un gaz dangereux, le monoxyde de carbone."
-      },
-      "details": {
-        "text": {
-          "fr": "Virginia Cooperative Extension : des brûleurs de CO₂ qui ne sont pas bien entretenus peuvent produire du monoxyde de carbone ou de l’éthylène, nocifs pour les plantes et dangereux pour les personnes ; le soufre du combustible peut aussi donner un gaz qui abîme les feuilles. Le guide ne donne aucun mode d’emploi de ces appareils : il n’y en a pas pour un enfant."
-        },
-        "sources": [
+          },
           {
-            "label": "Virginia Cooperative Extension, Controlled environment agriculture facilities’ atmospheres (SPES-817)",
-            "url": "https://www.pubs.ext.vt.edu/content/dam/pubs_ext_vt_edu/spes/spes-817/SPES-817.pdf",
+            "label": "Oklahoma State University Extension, Carbon dioxide (CO2) in the greenhouse (HLA-6723)",
+            "url": "https://pods.okstate.edu/fact-sheets/HLA-6723.pdf",
             "grade": "B"
           }
         ]
@@ -218,7 +233,7 @@
         "fr": "Ce qu’on ne sait pas"
       },
       "text": {
-        "fr": "Aucun essai lu ne mesure le CO₂ sur un piment fort en pot à la maison. Les chiffres viennent de serres de poivron."
+        "fr": "Personne n’a mesuré le CO₂ sur un piment fort en pot à la maison. Les chiffres viennent de serres de poivron."
       },
       "details": {
         "text": {

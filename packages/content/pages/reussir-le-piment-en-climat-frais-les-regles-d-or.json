@@ -11,7 +11,7 @@
     "fr": "Tu sauras gagner de la chaleur et de la lumière quand l’été est frais, avec des règles simples."
   },
   "brief": {
-    "fr": "Règles d’or du climat frais (plan 2.7). Lu le 2026-12-09 : de Swart 2007 (thèse, PDF local, croissance relative −41 % et −46 % à 3-4 °C de moins, jeunes plants jusqu’au branchement), Wubs 2010 (thèse, revue de littérature : lumière, nuits, charge en fruits), Rajametov 2021 (résumé de la page MDPI : 39 accessions, 10 contre 15 °C la nuit), RHS et Teagasc (abri), INRAE (sol mouillé froid), NMSU (gel), Fatalii (grade D, jamais seul). Les règles de semis, de variété précoce et d’abri en détail restent dans Saison courte et Prolonger la saison : ici, seul ce que ces pages ne disent pas. Seuil de sortie 10 °C : prudence du guide, comme dans Endurcir un plant. Aucun rendement chiffré en t/ha repris : aucune source lue. Gel : pas de seuil de pépinière, seul C. flexuosum est documenté. Pas d’image : pictos."
+    "fr": "Règles d’or du climat frais (plan 2.7). Lu le 2026-12-09 : de Swart 2007 (thèse, PDF local, croissance relative −41 % et −46 % à 3-4 °C de moins, jeunes plants jusqu’au branchement), Wubs 2010 (thèse, revue de littérature : lumière, nuits, charge en fruits), Rajametov 2021 (résumé de la page MDPI : 39 accessions, 10 contre 15 °C la nuit), RHS et Teagasc (abri), INRAE (sol mouillé froid), NMSU (gel), Fatalii (grade D, jamais seul). Les règles de semis, de variété précoce et d’abri en détail restent dans Saison courte et Prolonger la saison : ici, seul ce que ces pages ne disent pas. Seuil de nuit pour sortir : au moins 10 °C, 12 °C pour être tranquille, comme dans Endurcir un plant. Aucun rendement chiffré en t/ha repris : aucune source lue. Gel : pas de seuil de pépinière, seul C. flexuosum est documenté. Pas d’image : pictos."
   },
   "body": [],
   "related": [
@@ -32,7 +32,11 @@
     "premieres-gelees",
     "microclimats",
     "altitude-et-saison",
-    "cultiver-en-climat-oceanique-frais-bretagne-angleterre-irlande-belgique-cotiere"
+    "cultiver-en-climat-oceanique-frais-bretagne-angleterre-irlande-belgique-cotiere",
+    "acclimater-au-soleil",
+    "resister-a-un-gel-leger-ce-que-rustique-veut-dire-pour-un-piment",
+    "capsicum-flexuosum-le-piment-qui-supporte-le-gel",
+    "proteger-un-piment-d-un-gel-leger-voile-paillage-mur-pot-rentre-une-nuit"
   ],
   "tags": [
     "climat frais",
@@ -46,7 +50,7 @@
       "id": "quand-l-ete-est-frais",
       "icon": "snowflake",
       "title": {
-        "fr": "Un été frais ralentit tout"
+        "fr": "Un été frais ralentit le plant"
       },
       "text": {
         "fr": "Un été frais ralentit le piment. Voici des règles pour lui garder chaleur et lumière."
@@ -55,7 +59,7 @@
         "value": "41-46",
         "unit": "%",
         "label": {
-          "fr": "de croissance en moins, avec 3 à 4 °C de moins"
+          "fr": "de croissance en moins chez de jeunes plants, avec 3 à 4 °C de moins"
         }
       },
       "details": {
@@ -72,44 +76,17 @@
       }
     },
     {
-      "id": "seme-tot",
-      "icon": "calendar",
-      "title": {
-        "fr": "Sème tôt, sors tard"
-      },
-      "text": {
-        "fr": "Sème tôt à l’intérieur : le plant prend de l’avance. Par prudence, ne le sors que quand la nuit reste à 10 °C ou plus."
-      },
-      "details": {
-        "text": {
-          "fr": "RHS : on sème à l’intérieur de la fin de l’hiver au milieu du printemps, car les piments demandent une longue saison. Fatalii (cultivateur finlandais, grade D) : en climat froid la saison est de toute façon trop courte, mieux vaut semer trop tôt que trop tard, et une journée de lumière de printemps vaut environ trois journées d’automne : c’est un avis, pas une mesure. Le nombre de semaines est dans « Saison courte ». RHS : un piment supporte en général une nuit minimale d’environ 12 °C. Le repère de 10 °C pour sortir est une prudence du guide, la même que dans « Endurcir un plant » et « Quand sortir les plants »."
-        },
-        "sources": [
-          {
-            "label": "Royal Horticultural Society, How to grow chilli peppers",
-            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
-            "grade": "B"
-          },
-          {
-            "label": "Fatalii, Growing chile peppers (site de cultivateur, Finlande)",
-            "url": "https://fatalii.net/growing_chile_peppers/",
-            "grade": "D"
-          }
-        ]
-      }
-    },
-    {
       "id": "la-lumiere",
       "icon": "sun",
       "title": {
         "fr": "La lumière compte autant"
       },
       "text": {
-        "fr": "Place le plant au plein soleil, sans ombre sur lui. Sur des poivrons de serre, moins de lumière faisait tomber plus de fleurs."
+        "fr": "Garde le plant à la lumière la plus claire, sans ombre sur lui. Sur des poivrons de serre, moins de lumière faisait tomber plus de fleurs."
       },
       "details": {
         "text": {
-          "fr": "Wubs 2010 (revue de littérature, lue de seconde main) : Aloni et coll. 1996 ont fait varier la lumière de 200 à 920 µmol par mètre carré et par seconde sur cinq cultivars de C. annuum et compté les fleurs tombées au bout de 15 jours : de 100 % à 15 % pour un poivron de type bell, de 21 % à 0 % pour un paprika. Turner et Wien 1994 : sept jours à 80 % d’ombre ont fait passer les pertes de 2-26 % à 7-43 % pour un cultivar, de 31-67 % à 54-85 % pour un autre. Ce sont des poivrons de serre : on ne sait pas ce que fait un ciel couvert sur un piment en pot. Voir « Pas assez de lumière »."
+          "fr": "Wubs 2010 (revue de littérature, lue de seconde main) : Aloni et coll. 1996 ont fait varier la lumière de 200 à 920 µmol par mètre carré et par seconde sur cinq cultivars de C. annuum et compté les fleurs tombées au bout de 15 jours : de 100 % à 15 % pour un poivron de type bell, de 21 % à 0 % pour un paprika. Turner et Wien 1994 : sept jours à 80 % d’ombre ont fait passer les pertes de 2-26 % à 7-43 % pour un cultivar, de 31-67 % à 54-85 % pour un autre. Ce sont des poivrons de serre : on ne sait pas ce que fait un ciel couvert sur un piment en pot. Voir « Pas assez de lumière ». Un plant jeune ou rentré brûle au soleil direct : habitue-le d’abord, voir « Acclimater au soleil » et « Endurcir un plant »."
         },
         "sources": [
           {
@@ -127,11 +104,11 @@
         "fr": "Les nuits fraîches comptent"
       },
       "text": {
-        "fr": "Vers 15 °C la nuit, des fleurs tombent déjà, mais des fruits se forment encore, parfois sans graines. Sous 12 °C, peu de fleurs font un fruit."
+        "fr": "Une nuit fraîche donne parfois des fruits sans graines. Ne sors le plant qu’avec au moins 10 °C la nuit, 12 °C pour être tranquille."
       },
       "details": {
         "text": {
-          "fr": "Wubs 2010, d’après Rylski et Spigelman 1982 (poivron bell Ma’or, jour à 26 °C) : en passant d’une nuit à 24 °C à une nuit à 15 °C, les pertes de fleurs passent de 88 % à 70 % et la part de fruits sans graines monte de 1 % à 34 %. Mercado et coll. 1997 : une nuit à 10 °C au lieu de 21 °C abîme le pollen, seulement si les boutons ont moins de 5 mm. Teagasc : sous 12 °C, mauvaise nouaison et fruits déformés. Ce sont des poivrons, en serre. Les seuils de « Température minimale » et de « Nouaison » restent la référence : les sources diffèrent de quelques degrés."
+          "fr": "Wubs 2010, d’après Rylski et Spigelman 1982 (poivron bell Ma’or, jour à 26 °C) : en passant d’une nuit à 24 °C à une nuit à 15 °C, la chute de fleurs baisse de 88 % à 70 % et la part de fruits sans graines monte de 1 % à 34 %. Bakker 1989, dans la même revue : 59 % de chute à 16 °C de moyenne sur 24 heures, 83 % à 24 °C. Dans ces essais, la chute de fleurs baisse donc avec la nuit fraîche : les guides sur la chute de fleurs sous 15 °C (voir « Température minimale ») et ces essais ne vont pas dans le même sens. Mercado et coll. 1997 : une nuit à 10 °C au lieu de 21 °C abîme le pollen, seulement si les boutons ont moins de 5 mm. Teagasc : sous 12 °C, les fruits se forment mal et se déforment. RHS : un piment supporte en général une nuit minimale d’environ 12 °C. Pour sortir un plant, le guide garde au moins 10 °C la nuit, 12 °C pour être tranquille, comme dans « Endurcir un plant » ; les guides s’écartent de quelques degrés. Ce sont des poivrons, en serre."
         },
         "sources": [
           {
@@ -143,6 +120,11 @@
             "label": "Teagasc (Irlande), Chilli peppers : greenhouse salad crops",
             "url": "https://teagasc.ie/crops/horticulture/vegetables/chilli-peppers---greenhouse-salad-crops/",
             "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
           }
         ]
       }
@@ -151,14 +133,14 @@
       "id": "variete",
       "icon": "label",
       "title": {
-        "fr": "Choisis une variété tolérante"
+        "fr": "Les variétés ne tiennent pas toutes"
       },
       "text": {
-        "fr": "Une variété précoce n’est pas forcément à l’aise au frais. Dans un essai à 10 °C la nuit, presque toutes ont donné bien moins de fruits."
+        "fr": "Presque toutes les variétés testées ont donné bien moins de fruits avec des nuits à 10 °C. Seules deux variétés de poivron ont tenu."
       },
       "details": {
         "text": {
-          "fr": "Rajametov et coll. 2021 (résumé lu sur la page de la revue, texte intégral non lu) : 39 accessions de C. annuum, 27 piments et 12 poivrons, comparées avec des nuits à 15 °C puis à 10 °C. Le rendement en fruits a fortement baissé dans presque toutes, sauf pour deux accessions de poivron ; la hauteur des plants a aussi baissé, et les accessions se répartissent en sept groupes de tolérance. Le résumé et les résultats ne s’accordent pas sur le nombre de fleurs. de Swart 2007 : une seule accession de C. pubescens a moins souffert (−20 % de croissance contre −41 % en moyenne) : c’est un cas, pas une règle d’espèce. Aucune source lue ne compare précocité et tolérance au frais pour une même variété. Pas de nom de variété : aucune source lue n’en donne qui soit garantie au frais."
+          "fr": "Rajametov et coll. 2021 (résultats lus sur la page MDPI, texte intégral en PDF non lu) : 39 accessions de C. annuum, 27 piments et 12 poivrons, comparées avec des nuits à 15 °C puis à 10 °C. Le groupe témoin à 15 °C est lui-même décrit comme sous l’optimum. Le rendement en fruits a fortement baissé dans presque toutes, sauf pour deux accessions de poivron (P08 et P09) ; la hauteur des plants a aussi baissé, et les accessions se répartissent en sept groupes de tolérance. Le résumé et les résultats ne s’accordent pas sur le nombre de fleurs. de Swart 2007 : une seule accession de C. pubescens a moins souffert (−20 % de croissance contre −41 % en moyenne) : c’est un cas, pas une règle d’espèce. Aucune source lue ne compare précocité et tolérance au froid pour une même variété. Pas de nom de variété : aucune source lue n’en donne une garantie au frais."
         },
         "sources": [
           {
@@ -196,28 +178,6 @@
           {
             "label": "Teagasc (Irlande), Chilli peppers : greenhouse salad crops",
             "url": "https://teagasc.ie/crops/horticulture/vegetables/chilli-peppers---greenhouse-salad-crops/",
-            "grade": "B"
-          }
-        ]
-      }
-    },
-    {
-      "id": "le-sol",
-      "icon": "droplet",
-      "title": {
-        "fr": "Un sol mouillé reste froid"
-      },
-      "text": {
-        "fr": "Un sol très mouillé se réchauffe plus tard. Attends qu’il ne soit plus détrempé avant de planter."
-      },
-      "details": {
-        "text": {
-          "fr": "INRAE : l’eau garde bien mieux la chaleur que le reste du sol (4 200 J par kilo et par degré, contre 800 pour un sol sec et 966 pour l’air), donc un sol humide met plus longtemps à se réchauffer à la sortie de l’hiver. Surélever le sol ou cultiver en pot sont des gestes de bon sens, non mesurés ici : dits par prudence. Voir « Température du sol »."
-        },
-        "sources": [
-          {
-            "label": "INRAE, Excès d’eau : conséquences (vocabulaire de l’agronomie)",
-            "url": "https://mots-agronomie.inrae.fr/index.php?title=Exc%C3%A8s_d%27eau_%3A_cons%C3%A9quences",
             "grade": "B"
           }
         ]
@@ -262,11 +222,11 @@
         "fr": "Un gel annoncé : cueille tout"
       },
       "text": {
-        "fr": "Un piment ordinaire ne supporte pas le gel. Si un gel est annoncé, cueille tous les fruits, même verts."
+        "fr": "Un piment ordinaire ne supporte pas le gel. Si tu ne peux pas le protéger, cueille tous les fruits, même verts."
       },
       "details": {
         "text": {
-          "fr": "NMSU : les piments sont très sensibles au gel, il faut attendre la fin des dernières gelées pour les mettre en terre. Le guide ne donne aucun seuil de température pour protéger un plant. Seul Capsicum flexuosum est documenté pour le gel ; le rocoto et le chiltepin ne survivent, au mieux, qu’une nuit. L’altitude d’origine d’une espèce ne la rend pas rustique. Voir « Premières gelées » et « Altitude et saison »."
+          "fr": "NMSU : les piments sont très sensibles au gel, il faut attendre la fin des dernières gelées pour les mettre en terre. Le guide ne donne aucun seuil de température pour protéger un plant. Seul Capsicum flexuosum est documenté pour le gel (grade A) ; le rocoto et le chiltepin ne survivent, au mieux, qu’une nuit (grade B) ; l’altitude d’origine d’une espèce ne la rend pas rustique. Le détail et les sources sont dans « Résister à un gel léger : ce que rustique veut dire pour un piment » et « Capsicum flexuosum, le piment qui supporte le gel ». Pour protéger un plant : « Protéger un piment d’un gel léger ». Pour cueillir des fruits forts, un adulte le fait, gants aux mains. Voir aussi « Premières gelées » et « Altitude et saison »."
         },
         "sources": [
           {
@@ -284,7 +244,7 @@
         "fr": "Ce qu’on ne sait pas"
       },
       "text": {
-        "fr": "On ne sait pas de combien chaque règle avance un piment en pot. Les essais lus portent surtout sur le poivron, en serre."
+        "fr": "On ne sait pas de combien chaque règle avance un piment en pot. Les mesures connues portent surtout sur le poivron, en serre."
       },
       "details": {
         "text": {
