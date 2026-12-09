@@ -11,7 +11,7 @@
     "fr": "Tu sauras lire ton climat avec deux questions, l’été et l’hiver, et trouver la page de ta zone."
   },
   "brief": {
-    "fr": "Page d’entrée de la typologie (plan 2.7, zones1). Typologie : docs/content/climate-zones.md (seuils posés à la main par le guide, dits dans les détails). Chiffres des exemples : normales du dépôt (climate-normals-fr.json et climate-normals-ghcn.json, pas d’autre jeu de données), valeurs lues le 2026-12-09 ; repère de nuit : NMSU H-240 (PDF local lu). Aucun nom de mois : les moments se disent par rapport à la saison. Gel : un piment ordinaire ne le supporte pas, flexuosum seul documenté (A), rocoto et chiltepin une nuit (B), aucun seuil de pépinière. Les pages de zone non publiées au moment de l’écriture sont nommées dans les détails sans lien. Pas d’image : pictos."
+    "fr": "Page d’entrée de la typologie (plan 2.7, zones1). Typologie : docs/content/climate-zones.md (seuils posés à la main par le guide, dits dans les détails). Chiffres des exemples : normales du dépôt (climate-normals-fr.json et climate-normals-ghcn.json, pas d’autre jeu de données), valeurs lues le 2026-12-09 ; repère de nuit : NMSU H-240 (PDF local lu). Aucun nom de mois : les moments se disent par rapport à la saison. Gel : un piment ordinaire ne le supporte pas, flexuosum seul documenté (A), rocoto et chiltepin une nuit (B), aucun seuil de pépinière. Les pages de zone non publiées au moment de l’écriture sont nommées dans les détails sans lien. Pas d’image : pictos. Relecture zones1 appliquée le 2026-12-09 : fruits et serre pour Kim, « pas de perte significative » pour Ntanasi, maximum moyen du jour, degrés-jours du CSV partout dans le visible (calcul quotidien seulement dans les détails), 8 écrans au plus. Relecture : RHS (aération par temps chaud lue pour le concombre), de Swart en chambres climatisées."
   },
   "body": [],
   "related": [
@@ -53,16 +53,16 @@
       },
       "details": {
         "text": {
-          "fr": "Une zone du guide est un cas de climat, pas une région. Elle croise une case d’été, une case d’hiver et des modificateurs (nuits, eau). Les villes citées dans les pages servent d’exemples : une ville de l’autre bout du monde peut avoir la même zone que la tienne. Typologie : docs/content/climate-zones.md, bâtie sur un jeu de 1 147 villes de référence (docs/content/climate-reference-cities.csv)."
+          "fr": "Une zone du guide est un cas de climat, pas une région. Elle croise une case d’été, une case d’hiver et des modificateurs (nuits, eau). Les villes citées dans les pages servent d’exemples : une ville de l’autre bout du monde peut avoir la même zone que la tienne. La typologie repose sur un jeu de 1 147 villes de référence, avec leurs normales 1991-2020."
         },
         "sources": [
           {
-            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (reprises dans docs/content/climate-normals-fr.json)",
+            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://meteo.data.gouv.fr/",
             "grade": "A"
           },
           {
-            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (reprises dans docs/content/climate-normals-ghcn.json)",
+            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
             "grade": "A"
           }
@@ -73,59 +73,42 @@
       "id": "l-ete",
       "icon": "sun",
       "title": {
-        "fr": "L’été : combien de chaleur ?"
+        "fr": "L’été : chaleur et nuits"
       },
       "text": {
-        "fr": "On compte la chaleur de la saison en degrés-jours, une somme de chaleur. Plus il y en a, plus de variétés mûrissent dehors."
+        "fr": "On compte la chaleur de la saison en degrés-jours : plus il y en a, plus de variétés mûrissent dehors. Un piment aime des nuits de 16 à 21 °C."
       },
       "figure": {
-        "value": "2 150",
+        "value": "2 159",
         "unit": "degrés-jours",
         "label": {
-          "fr": "à Nice, contre 910 à Brest"
+          "fr": "à Nice, contre 935 à Brest"
         }
       },
       "details": {
         "text": {
-          "fr": "Degrés-jours base 10 °C : pour chaque jour, on prend la moyenne de la plus basse et de la plus haute température, on retire 10, et on additionne sur les sept mois centrés sur l’été. Cases du guide : chaud, 2 000 et plus (Nice 2 150), tempéré, 1 250 à 2 000 (Bordeaux 1 672), court ou frais, 700 à 1 250 (Brest 910), insuffisant, moins de 700. Ces seuils sont des choix du guide, posés à la main sur le jeu de villes, pas des valeurs publiées par une source. Les sommes viennent des normales du dépôt, valeurs quotidiennes de Météo-France pour Nice, Bordeaux, Nantes et Brest."
+          "fr": "Degrés-jours base 10 °C : pour chaque jour, on prend la moyenne de la plus basse et de la plus haute température, on retire 10, et on additionne sur les sept mois centrés sur l’été. Cases du guide : chaud, 2 000 et plus, ou 1 800 et plus avec des nuits d’au moins 19 °C (Nice 2 159 ; Chicago 1 862 avec 20,1 °C la nuit). Tempéré, 1 250 à 2 000 (Bordeaux 1 745, Nantes 1 348). Court ou frais, 700 à 1 250 (Brest 935). Insuffisant, moins de 700. Ces seuils sont des choix du guide, posés à la main, pas des valeurs publiées. Valeurs : CSV de référence, calcul sur douze moyennes mensuelles. Calcul quotidien : Nice 2 150, Bordeaux 1 672, Nantes 1 316, Brest 910, les deux méthodes différant de quelques pour cent, jusqu’à 8 % pour Paris. Nuits : NMSU, fleurs au mieux avec des nuits de 60 à 70 °F (16 à 21 °C), et qui peuvent ne pas nouer sous 60 °F ou au-dessus de 90 °F (32 °C). La RHS cite plutôt 30 °C pour le jour : les sources diffèrent. Le guide traite les nuits comme un modificateur : fraîches sous 15 °C, chaudes dès 21 °C. Nuit moyenne du mois le plus chaud : Brest 13,2, Nantes 14,3, Nice 21,1 °C (Météo-France), New York 21,9 °C (NOAA). Pour sortir un plant, le guide garde au moins 10 °C la nuit, 12 °C pour être tranquille (voir « Quand sortir les plants ? »)."
         },
         "sources": [
           {
-            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (reprises dans docs/content/climate-normals-fr.json)",
+            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://meteo.data.gouv.fr/",
             "grade": "A"
-          }
-        ]
-      }
-    },
-    {
-      "id": "les-nuits",
-      "icon": "thermometer",
-      "title": {
-        "fr": "Les nuits comptent aussi"
-      },
-      "text": {
-        "fr": "Un piment aime des nuits de 16 à 21 °C. Une nuit plus fraîche ou plus chaude change les conseils."
-      },
-      "details": {
-        "text": {
-          "fr": "NMSU : floraison et fruits au mieux avec des nuits de 60 à 70 °F (16 à 21 °C), et des fleurs qui peuvent ne pas nouer sous 60 °F (16 °C) ou au-dessus de 90 °F (32 °C). Le guide traite les nuits comme un modificateur : fraîches sous 15 °C, chaudes dès 21 °C. Exemples de nuit moyenne du mois le plus chaud : Brest 13,2 °C, Nantes 14,3 °C, Nice 21,1 °C (Météo-France), New York 21,9 °C (NOAA). Pour sortir un plant, le guide garde au moins 10 °C la nuit, 12 °C pour être tranquille (voir « Quand sortir les plants ? »)."
-        },
-        "sources": [
+          },
+          {
+            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (normales du jeu de villes de référence du guide)",
+            "url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
+            "grade": "A"
+          },
           {
             "label": "NMSU, Guide H-240, Growing chile peppers in gardens",
             "url": "https://pubs.nmsu.edu/_h/H240/index.html",
             "grade": "B"
           },
           {
-            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (reprises dans docs/content/climate-normals-fr.json)",
-            "url": "https://meteo.data.gouv.fr/",
-            "grade": "A"
-          },
-          {
-            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (reprises dans docs/content/climate-normals-ghcn.json)",
-            "url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
-            "grade": "A"
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
           }
         ]
       }
@@ -141,16 +124,16 @@
       },
       "details": {
         "text": {
-          "fr": "Trois cases d’hiver, d’après la nuit moyenne du mois le plus froid : hors gel au-dessus de 5 °C (Nice 5,8 °C), gel modéré de −5 à 5 °C (Marseille 3,6 °C, New York −2,1 °C), hiver rigoureux sous −5 °C (Minneapolis −13,2 °C, Montréal −13,4 °C). Seuils du guide, posés à la main. Valeurs : Météo-France pour Nice et Marseille, NOAA et Environnement Canada pour les autres. Un piment ordinaire ne supporte pas le gel. Seul Capsicum flexuosum est documenté comme survivant à des gels (grade A, voir « Rustique, ça veut dire quoi ? »). Le rocoto et le chiltepin passent au mieux une nuit légère (grade B). Le guide ne donne aucun seuil de gel « de pépinière »."
+          "fr": "Trois cases d’hiver, d’après la nuit moyenne du mois le plus froid : hors gel au-dessus de 5 °C (Nice 5,8 °C), gel modéré de −5 à 5 °C (Marseille 3,7 °C, New York −2,1 °C), hiver rigoureux sous −5 °C (Minneapolis −13,2 °C, Montréal −13,4 °C). Seuils du guide, posés à la main. Valeurs : CSV de référence (Météo-France, NOAA, Environnement Canada). Un piment ordinaire ne supporte pas le gel. Seul Capsicum flexuosum est documenté comme survivant à des gels (grade A, voir « Rustique, ça veut dire quoi ? »). Le rocoto et le chiltepin passent au mieux une nuit légère (grade B). Le guide ne donne aucun seuil de gel « de pépinière »."
         },
         "sources": [
           {
-            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (reprises dans docs/content/climate-normals-fr.json)",
+            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://meteo.data.gouv.fr/",
             "grade": "A"
           },
           {
-            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (reprises dans docs/content/climate-normals-ghcn.json)",
+            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
             "grade": "A"
           }
@@ -168,11 +151,11 @@
       },
       "details": {
         "text": {
-          "fr": "Modificateurs du guide, posés à la main : aride sous 300 mm de pluie par an, ou neuf mois et plus sous 30 mm, été très humide au-dessus de 800 mm sur les six mois chauds, chaleur extrême quand les jours du mois chaud dépassent 38 °C en moyenne. Exemples du dépôt (NOAA) : Athènes, 368 mm par an et six mois sous 30 mm, New York, 1 150 mm par an dont 611 mm sur les six mois chauds, aucun mois sec. Voir « Combien arroser ? » et « Humidité et maladies »."
+          "fr": "Modificateurs du guide, posés à la main : aride sous 300 mm de pluie par an, ou neuf mois et plus sous 30 mm, été très humide au-dessus de 800 mm sur les six mois chauds, chaleur extrême quand le maximum du jour du mois chaud dépasse 38 °C en moyenne. Exemples des normales (NOAA) : Athènes, 368 mm par an et six mois sous 30 mm, New York, 1 150 mm par an dont 611 mm sur les six mois chauds, aucun mois sec. Voir « Combien arroser ? » et « Humidité et maladies »."
         },
         "sources": [
           {
-            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (reprises dans docs/content/climate-normals-ghcn.json)",
+            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
             "grade": "A"
           }
@@ -186,20 +169,20 @@
         "fr": "Quand chaleur ou temps manquent"
       },
       "text": {
-        "fr": "Six zones manquent de chaleur ou de temps : tempéré de plaine, océanique frais, moyenne montagne, continental court, nordique, subarctique."
+        "fr": "Sept zones manquent de chaleur ou de temps : tempéré de plaine, océanique doux, océanique frais, montagne, continental court, nordique, subarctique."
       },
       "details": {
         "text": {
-          "fr": "Zones du guide : « Cultiver en climat tempéré de plaine (Paris, Lyon, Alsace, Allemagne, Suisse, Autriche) », « Cultiver en climat océanique frais » (page publiée), « Cultiver en moyenne montagne (Massif central, Vosges, Jura, Préalpes) », « Cultiver en climat continental à été chaud et court (Montréal, Ontario, Grands Lacs, Minnesota) », « Cultiver en climat nordique et continental frais (Scandinavie, Baltique, Prairies, Québec, Maritimes) » et « Cultiver en climat subarctique et subpolaire (Laponie, Islande, Écosse du nord, Alaska) ». Deux manques différents : l’été long mais frais de la côte atlantique du nord (la chaleur manque), et l’été chaud mais court du continent (les semaines manquent). Exemples du dépôt : Brest, 910 degrés-jours et 263 jours sans gel, Montréal, 1 337 degrés-jours et 173 jours sans gel (NOAA, Environnement Canada)."
+          "fr": "Zones du guide : « Cultiver en climat tempéré de plaine (Paris, Lyon, Alsace, Allemagne, Suisse, Autriche) », « Cultiver en climat océanique à été doux (Bordeaux, Pays basque, Galice, Nantes) », « Cultiver en climat océanique frais (Bretagne, Angleterre, Irlande, Belgique côtière) », « Cultiver en moyenne montagne (Massif central, Vosges, Jura, Préalpes) », « Cultiver en climat continental à été chaud et court (Montréal, Ontario, Grands Lacs, Minnesota) » et « Cultiver en climat nordique et continental frais (Scandinavie, Baltique, Prairies, Québec, Maritimes) » : six pages publiées. « Cultiver en climat subarctique et subpolaire (Laponie, Islande, Écosse du nord, Alaska) » : page à venir. Deux manques différents : l’été long mais frais de la côte atlantique du nord (la chaleur manque), et l’été chaud mais court du continent (les semaines manquent). Exemples : Brest, 935 degrés-jours (CSV) et 263 jours sans gel. Montréal, 1 265 degrés-jours (CSV, calcul mensuel) et 173 jours sans gel (normales quotidiennes, Environnement Canada). Nantes, 1 348 degrés-jours, est en zone « océanique doux » mais proche de la frontière avec le frais."
         },
         "sources": [
           {
-            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (reprises dans docs/content/climate-normals-fr.json)",
+            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://meteo.data.gouv.fr/",
             "grade": "A"
           },
           {
-            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (reprises dans docs/content/climate-normals-ghcn.json)",
+            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
             "grade": "A"
           }
@@ -207,43 +190,26 @@
       }
     },
     {
-      "id": "ete-chaud",
+      "id": "ete-chaud-ou-hiver-doux",
       "icon": "heat",
       "title": {
-        "fr": "Quand l’été est chaud"
+        "fr": "Été chaud ou hiver doux"
       },
       "text": {
-        "fr": "Quatre zones ont un été chaud ou assez chaud : méditerranéen littoral, méditerranéen intérieur, océanique doux, continental chaud."
+        "fr": "Sept autres zones ont un été chaud ou un hiver doux, avec d’autres soucis : chaleur, eau, humidité ou gel."
       },
       "details": {
         "text": {
-          "fr": "Zones du guide : « Cultiver en climat méditerranéen littoral (Nice, Palerme, Athènes, Split) » et « Cultiver en climat subtropical humide et méditerranéen intérieur (Marseille, Rome, Madrid, plaine du Pô, New York) » (pages publiées), « Cultiver en climat océanique à été doux (Bordeaux, Pays basque, Galice, Nantes) » (page publiée) et « Cultiver en climat continental à été chaud (Chicago, Kansas City, St. Louis) ». Là, le piment mûrit, et les soucis deviennent la chaleur, l’eau, l’humidité ou le gel de l’hiver. Chicago, dans le dépôt : 1 926 degrés-jours mais −6,8 °C la nuit du mois le plus froid (NOAA)."
+          "fr": "Zones du guide : « Cultiver en climat méditerranéen littoral (Nice, Palerme, Athènes, Split) » et « Cultiver en climat subtropical humide et méditerranéen intérieur (Marseille, Rome, Madrid, plaine du Pô, New York) » : deux pages publiées. Pages à venir : « Cultiver en climat continental à été chaud (Chicago, Kansas City, St. Louis) », « Cultiver en climat tropical de plaine (Bangkok, Lagos, Manaus, La Havane) », « Cultiver en climat subtropical chaud à hiver doux (Canton, Hong Kong, Delhi, Monterrey, Houston) », « Cultiver en climat aride et désertique (Le Caire, Riyad, Phoenix, Marrakech) » et « Cultiver en climat tropical d’altitude (Mexico, Bogota, Nairobi, São Paulo) ». Le piment n’y est pas à l’abri de tout : chaleur extrême, manque d’eau, pluies, nuits fraîches en altitude, gel en hiver. Exemple : Chicago, 1 862 degrés-jours (CSV) et −6,9 °C la nuit du mois le plus froid. Cette page ne reprend pas de chiffres pour les autres zones : voir leurs pages."
         },
         "sources": [
           {
-            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (reprises dans docs/content/climate-normals-ghcn.json)",
-            "url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
+            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (normales du jeu de villes de référence du guide)",
+            "url": "https://meteo.data.gouv.fr/",
             "grade": "A"
-          }
-        ]
-      }
-    },
-    {
-      "id": "pas-de-saison",
-      "icon": "plant",
-      "title": {
-        "fr": "Quand l’hiver est doux, ou absent"
-      },
-      "text": {
-        "fr": "Quatre zones ont un hiver doux ou sans saison froide : tropical de plaine, subtropical chaud, aride, tropical d’altitude. D’autres soucis y arrivent."
-      },
-      "details": {
-        "text": {
-          "fr": "Zones du guide : « Cultiver en climat tropical de plaine (Bangkok, Lagos, Manaus, La Havane) », « Cultiver en climat subtropical chaud à hiver doux (Canton, Hong Kong, Delhi, Monterrey, Houston) », « Cultiver en climat aride et désertique (Le Caire, Riyad, Phoenix, Marrakech) » et « Cultiver en climat tropical d’altitude (Mexico, Bogota, Nairobi, São Paulo) ». Le piment n’y est pas à l’abri de tout : chaleur extrême, manque d’eau, pluies, nuits fraîches en altitude. Cette page ne reprend pas de chiffres pour ces quatre zones : voir leurs pages."
-        },
-        "sources": [
+          },
           {
-            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (reprises dans docs/content/climate-normals-ghcn.json)",
+            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
             "grade": "A"
           }
@@ -261,11 +227,11 @@
       },
       "details": {
         "text": {
-          "fr": "Dans les normales du dépôt, l’hémisphère Sud est traité à part : l’été et les gelées de printemps y sont comptés sur les mois calendaires inverses, et la case se lit sur le « mois le plus chaud » et le « mois le plus froid », pas sur des noms de mois. Les pages du guide disent donc « quelques semaines après la dernière gelée » ou « avant la première gelée ». Les zones sont les mêmes des deux côtés de l’équateur."
+          "fr": "Dans les normales du jeu de villes, l’hémisphère Sud est traité à part : l’été et les gelées de printemps y sont comptés sur les mois calendaires inverses, et la case se lit sur le « mois le plus chaud » et le « mois le plus froid », pas sur des noms de mois. Les pages du guide disent donc « quelques semaines après la dernière gelée » ou « avant la première gelée ». Les zones sont les mêmes des deux côtés de l’équateur."
         },
         "sources": [
           {
-            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (reprises dans docs/content/climate-normals-ghcn.json)",
+            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
             "grade": "A"
           }
@@ -276,50 +242,23 @@
       "id": "trouver-ta-zone",
       "icon": "search",
       "title": {
-        "fr": "Trouver ta zone"
+        "fr": "Trouver ta zone et ses limites"
       },
       "text": {
-        "fr": "Regarde les gelées de ton coin, puis la chaleur de tes nuits d’été. Ton coin peut aussi tomber entre deux zones."
+        "fr": "Regarde les gelées de ton coin, puis la chaleur de tes nuits d’été. Les zones donnent des repères, pas ta récolte."
       },
       "details": {
         "text": {
-          "fr": "Tes dates de gel et ta propre température doivent primer sur une ville citée en exemple. Auprès d’un service de météo ou de conseil agricole, cherche la date moyenne de dernière gelée et de première gelée (voir « Dernières gelées » et « Premières gelées »). L’altitude déplace tout : l’air perd en moyenne 6,5 °C par 1 000 m (voir « Altitude et saison »), et un creux ou un mur changent encore ton coin (voir « Microclimats »). Plusieurs villes sont à quelques degrés-jours d’une limite : Nantes (1 316) et Saint-Jacques-de-Compostelle (1 321) sont près de la frontière avec l’océanique frais, qui commence à 1 250."
+          "fr": "Tes dates de gel et ta propre température doivent primer sur une ville citée en exemple. Auprès d’un service de météo ou de conseil agricole, cherche la date moyenne de dernière gelée et de première gelée (voir « Dernières gelées » et « Premières gelées »). L’altitude déplace tout : l’air perd en moyenne 6,5 °C par 1 000 m (voir « Altitude et saison »), et un creux ou un mur changent encore ton coin (voir « Microclimats »). Plusieurs villes sont près d’une limite : Nantes (1 348) et Saint-Jacques-de-Compostelle (1 302) dépassent de 98 et de 52 degrés-jours la frontière de l’océanique frais, qui s’arrête à 1 250. Les seuils des cases sont des choix du guide, et une station météo (souvent un aéroport) ne dit pas ce que vit ton pot. Aucune source lue ne mesure un piment en pot dans chaque zone. Pour le gel, voir aussi « Rustique, ça veut dire quoi ? »."
         },
         "sources": [
           {
-            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (reprises dans docs/content/climate-normals-fr.json)",
+            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://meteo.data.gouv.fr/",
             "grade": "A"
           },
           {
-            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (reprises dans docs/content/climate-normals-ghcn.json)",
-            "url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
-            "grade": "A"
-          }
-        ]
-      }
-    },
-    {
-      "id": "ce-qu-on-ne-sait-pas",
-      "icon": "magnifier",
-      "title": {
-        "fr": "Ce qu’on ne sait pas"
-      },
-      "text": {
-        "fr": "Aucune étude ne mesure un piment en pot dans chacune de ces zones. Les zones aident à choisir des repères, pas à prédire ta récolte."
-      },
-      "details": {
-        "text": {
-          "fr": "Les seuils des cases sont des choix du guide, posés à la main sur un jeu de villes, et les degrés-jours sont des approximations, parfois calculées sur douze moyennes mensuelles. Une station météo (souvent un aéroport) ne dit pas ce que vit ton pot : l’îlot de chaleur d’une ville, un mur au sud ou un creux changent des degrés. Plusieurs villes d’exemple sont mesurées sur une station voisine, dite dans le dépôt. Pour le gel, voir aussi « Rustique, ça veut dire quoi ? »."
-        },
-        "sources": [
-          {
-            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (reprises dans docs/content/climate-normals-fr.json)",
-            "url": "https://meteo.data.gouv.fr/",
-            "grade": "A"
-          },
-          {
-            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (reprises dans docs/content/climate-normals-ghcn.json)",
+            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
             "grade": "A"
           }

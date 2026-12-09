@@ -11,7 +11,7 @@
     "fr": "Tu sauras ce que change un été chaud suivi d’un hiver qui gèle, sec ou mouillé selon l’endroit."
   },
   "brief": {
-    "fr": "Zone 2 (plan 2.7, zones1) : même été chaud que le littoral, mais gel l’hiver. Chiffres lus le 2026-12-09 dans les normales du dépôt : Marseille (Météo-France), Madrid, New York, Philadelphie, Atlanta (NOAA daily), Rome (NOAA, voie synoptique, gelées et pluie non mesurées). Milan et Bologne : valeurs du CSV de référence seulement (Tn du mois froid), aucune pluie dans le dépôt : rien sur le brouillard ni l’humidité de la plaine du Pô, dit dans la page. Conseils : NMSU H-240 (PDF local lu) et RHS serre (lue), pages publiées d’humidité. Pas de variété ni de calendrier : pas de source lue pour cette zone. Aucun nom de mois. Pas d’image : pictos."
+    "fr": "Zone 2 (plan 2.7, zones1) : même été chaud que le littoral, mais gel l’hiver. Chiffres lus le 2026-12-09 dans les normales du dépôt : Marseille (Météo-France), Madrid, New York, Philadelphie, Atlanta (NOAA daily), Rome (NOAA, voie synoptique, gelées et pluie non mesurées). Milan et Bologne : valeurs du CSV de référence seulement (Tn du mois froid), aucune pluie dans le dépôt : rien sur le brouillard ni l’humidité de la plaine du Pô, dit dans la page. Conseils : NMSU H-240 (PDF local lu) et RHS serre (lue), pages publiées d’humidité. Pas de variété ni de calendrier : pas de source lue pour cette zone. Aucun nom de mois. Pas d’image : pictos. Relecture zones1 appliquée le 2026-12-09 : fruits et serre pour Kim, « pas de perte significative » pour Ntanasi, maximum moyen du jour, degrés-jours du CSV partout dans le visible (calcul quotidien seulement dans les détails), 8 écrans au plus. Relecture : RHS (aération par temps chaud lue pour le concombre), de Swart en chambres climatisées."
   },
   "body": [],
   "related": [
@@ -48,10 +48,10 @@
         "fr": "Un été chaud, comme la côte"
       },
       "text": {
-        "fr": "Au cœur de l’été, la nuit moyenne est de 19,5 à 22 °C. Le jour, il fait 30 à 33 °C en moyenne."
+        "fr": "Au cœur de l’été, la nuit moyenne est de 19,5 à 22 °C. Le jour, le maximum moyen est de 30 à 33 °C."
       },
       "figure": {
-        "value": "2 170-2 220",
+        "value": "2 140-2 370",
         "unit": "degrés-jours",
         "label": {
           "fr": "de chaleur de la saison"
@@ -59,16 +59,16 @@
       },
       "details": {
         "text": {
-          "fr": "Normales 1991-2020 du dépôt, nuit puis jour du mois le plus chaud : Marseille 19,7 et 30,7 °C (Météo-France), Rome 19,7 et 31,5 °C, Madrid 19,5 et 32,8 °C, New York 21,9 et 30,1 °C (NOAA). Somme de chaleur : Marseille 2 200, Rome 2 221, Madrid 2 215, New York 2 169 degrés-jours, donc la case « été chaud » du guide (2 000 et plus), comme sur le littoral. Repère de nuit : NMSU H-240, 16 à 21 °C, à New York, la nuit dépasse ce repère."
+          "fr": "Nuit moyenne puis maximum moyen du jour au mois le plus chaud, normales 1991-2020 : Marseille 19,7 et 30,7 °C (Météo-France), Rome 19,7 et 31,5 °C, Madrid 19,5 et 32,8 °C, New York 21,9 et 30,1 °C (NOAA). Degrés-jours du CSV : Marseille 2 242, Rome 2 370, Madrid 2 202, New York 2 138, donc la case « été chaud » du guide (2 000 et plus), comme sur le littoral. Calcul quotidien : Marseille 2 200, Rome 2 221, Madrid 2 215, New York 2 169. Les degrés-jours sont ceux du CSV de référence du guide (calcul sur douze moyennes mensuelles), avec lesquels le guide classe les villes. Un calcul quotidien, donné seulement ici, diffère de quelques pour cent dans les deux sens. Repère de nuit : NMSU H-240, 16 à 21 °C. À New York, la nuit dépasse ce repère."
         },
         "sources": [
           {
-            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (reprises dans docs/content/climate-normals-fr.json)",
+            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://meteo.data.gouv.fr/",
             "grade": "A"
           },
           {
-            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (reprises dans docs/content/climate-normals-ghcn.json)",
+            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
             "grade": "A"
           },
@@ -91,16 +91,16 @@
       },
       "details": {
         "text": {
-          "fr": "Jours de gel par an, 1991-2020 : Madrid 12,7, Marseille 20,3, Atlanta 35,7, New York 62,1, Philadelphie 77,5. Jours sans gel : Madrid 296, Marseille 286, New York 242, Philadelphie 227. Rome : gelées non mesurées dans le dépôt, la nuit moyenne du mois le plus froid est de 3,3 °C. Milan (−0,4 °C) et Bologne (−0,5 °C), d’après le CSV de référence, ont un hiver plus froid. Un piment ordinaire ne supporte pas le gel. Seul Capsicum flexuosum est documenté comme survivant à des gels (grade A, voir « Rustique, ça veut dire quoi ? »). Le rocoto et le chiltepin passent au mieux une nuit légère (grade B). Le guide ne donne aucun seuil de gel « de pépinière »."
+          "fr": "Jours de gel par an, 1991-2020 : Madrid 12,7, Marseille 20,3, Atlanta 35,7, New York 62,1, Philadelphie 77,5. Jours sans gel : Madrid 296, Marseille 286, New York 242, Philadelphie 227. Rome : gelées non mesurées, la nuit moyenne du mois le plus froid est de 3,3 °C. Milan (−0,4 °C) et Bologne (−0,5 °C), d’après le CSV de référence, ont un hiver plus froid. Un piment ordinaire ne supporte pas le gel. Seul Capsicum flexuosum est documenté comme survivant à des gels (grade A, voir « Rustique, ça veut dire quoi ? »). Le rocoto et le chiltepin passent au mieux une nuit légère (grade B). Le guide ne donne aucun seuil de gel « de pépinière »."
         },
         "sources": [
           {
-            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (reprises dans docs/content/climate-normals-fr.json)",
+            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://meteo.data.gouv.fr/",
             "grade": "A"
           },
           {
-            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (reprises dans docs/content/climate-normals-ghcn.json)",
+            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
             "grade": "A"
           }
@@ -114,20 +114,20 @@
         "fr": "Rentre le plant, ou non"
       },
       "text": {
-        "fr": "Ces villes ont 227 à 296 jours sans gel : une longue saison. Avant la première gelée, un pot peut rentrer."
+        "fr": "Dans ces villes mesurées, on compte 227 à 296 jours sans gel : une longue saison. Avant la première gelée, un pot peut rentrer."
       },
       "details": {
         "text": {
-          "fr": "Jours sans gel, 1991-2020 : de 227 (Philadelphie) à 296 (Madrid). Ensuite, le premier gel arrête la saison, d’où le choix : laisser le plant finir sa saison, ou le rentrer. Pour rentrer : « Préparer l’hivernage » (regarder la nuit annoncée, sous 10 °C ou 12 °C par prudence) et « Hiverner un piment ». Un gel annoncé : « Premières gelées ». On ne connaît pas de mesure qui dise combien de plants survivent à l’hiver dans ces villes."
+          "fr": "Jours sans gel, 1991-2020 : de 227 (Philadelphie) à 296 (Madrid). Ensuite, le premier gel arrête la saison, d’où le choix : laisser le plant finir sa saison, ou le rentrer. Pour rentrer : « Préparer l’hivernage » (regarder la nuit annoncée, sous 10 °C ou 12 °C par prudence) et « Hiverner un piment ». Un gel annoncé : « Premières gelées ». Rome, Milan et Bologne n’ont pas de mesure de jours sans gel. On ne connaît pas de mesure qui dise combien de plants survivent à l’hiver dans ces villes."
         },
         "sources": [
           {
-            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (reprises dans docs/content/climate-normals-fr.json)",
+            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://meteo.data.gouv.fr/",
             "grade": "A"
           },
           {
-            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (reprises dans docs/content/climate-normals-ghcn.json)",
+            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
             "grade": "A"
           }
@@ -141,15 +141,15 @@
         "fr": "Nuits chaudes à New York"
       },
       "text": {
-        "fr": "Dans ces villes du sud-est américain, la nuit moyenne dépasse 21 °C. C’est au-dessus du repère de 16 à 21 °C."
+        "fr": "Dans ces villes de la côte est américaine, la nuit moyenne dépasse 21 °C. C’est au-dessus du repère de 16 à 21 °C."
       },
       "details": {
         "text": {
-          "fr": "Nuit moyenne du mois le plus chaud, NOAA 1991-2020 : New York (LaGuardia) 21,9 °C, Philadelphie 21,3 °C, Atlanta 22,0 °C. Le repère de nuit de NMSU H-240 va de 16 à 21 °C pour la floraison et les fruits. On ne sait pas mesurer l’effet de ces nuits sur un piment en pot : le guide les note comme un modificateur « nuits chaudes ». LaGuardia est un aéroport : Central Park, dans la ville, mesure 20,9 °C la nuit (note du CSV de référence)."
+          "fr": "Nuit moyenne du mois le plus chaud, NOAA 1991-2020 : New York (LaGuardia) 21,9 °C, Philadelphie 21,3 °C, et Atlanta, dans le Sud-Est, 22,0 °C. Le repère de nuit de NMSU H-240 va de 16 à 21 °C pour la floraison et les fruits. On ne sait pas mesurer l’effet de ces nuits sur un piment en pot : le guide les note comme un modificateur « nuits chaudes ». LaGuardia est un aéroport : Central Park, dans la ville, mesure 20,9 °C la nuit (note du CSV de référence)."
         },
         "sources": [
           {
-            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (reprises dans docs/content/climate-normals-ghcn.json)",
+            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
             "grade": "A"
           },
@@ -172,16 +172,16 @@
       },
       "details": {
         "text": {
-          "fr": "Normales du dépôt : Madrid 417 mm par an, 159 mm sur les six mois chauds, quatre mois sous 30 mm. Marseille 532 mm par an, 236 mm sur les six mois chauds, cinq mois sous 30 mm. L’arrosage fait la saison : voir « Combien arroser ? », « Goutte-à-goutte » et « Choisir son paillage ». NMSU H-240 : goutte-à-goutte et paillis économisent l’eau, et un paillis organique rafraîchit la terre par temps chaud. Pour l’effet d’un manque d’eau selon la variété, voir la page du littoral."
+          "fr": "Normales : Madrid 417 mm par an, 159 mm sur les six mois chauds, quatre mois sous 30 mm. Marseille 532 mm par an, 236 mm sur les six mois chauds, cinq mois sous 30 mm. L’arrosage fait la saison : voir « Combien arroser ? », « Goutte-à-goutte » et « Choisir son paillage ». NMSU H-240 : goutte-à-goutte et paillis économisent l’eau, et un paillis organique rafraîchit la terre par temps chaud. Pour l’effet d’un manque d’eau selon la variété, voir la page du littoral."
         },
         "sources": [
           {
-            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (reprises dans docs/content/climate-normals-fr.json)",
+            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://meteo.data.gouv.fr/",
             "grade": "A"
           },
           {
-            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (reprises dans docs/content/climate-normals-ghcn.json)",
+            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
             "grade": "A"
           },
@@ -208,7 +208,7 @@
         },
         "sources": [
           {
-            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (reprises dans docs/content/climate-normals-ghcn.json)",
+            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
             "grade": "A"
           },
@@ -231,7 +231,7 @@
       },
       "details": {
         "text": {
-          "fr": "La page « Humidité et maladies » donne les conditions : le botrytis aime la fraîcheur douce et le mouillé, la tache bactérienne le chaud et le mouillé, l’oïdium les périodes fraîches et humides. RHS (serre) : donner de la place à chaque plant, car la surcharge crée de l’humidité, et aérer davantage par temps chaud. Aucun chiffre d’humidité sûr n’est connu pour un piment en pot. Un doute sur une maladie : demande un avis à un service de conseil agricole, avec une photo, et ne jette pas le plant avant confirmation."
+          "fr": "La page « Humidité et maladies » donne les conditions : le botrytis aime la fraîcheur douce et le mouillé, la tache bactérienne le chaud et le mouillé, l’oïdium les périodes fraîches et humides. RHS (serre) : donner de la place à chaque plant, car la surcharge crée de l’humidité et des fruits qui pourrissent à cause du botrytis. Pour l’aération par temps chaud, la RHS le dit pour le concombre et la ventilation en général : par prudence, le guide l’applique au piment. Aucun chiffre d’humidité sûr n’est connu pour un piment en pot. Un doute sur une maladie : demande un avis à un service de conseil agricole, avec une photo, et ne jette pas le plant avant confirmation."
         },
         "sources": [
           {
@@ -243,48 +243,26 @@
       }
     },
     {
-      "id": "plaine-du-po",
-      "icon": "magnifier",
-      "title": {
-        "fr": "Plaine du Pô : sans chiffres"
-      },
-      "text": {
-        "fr": "Pour Milan et Bologne, le dépôt n’a pas de chiffres de pluie ni de brouillard. On ne peut donc rien en dire."
-      },
-      "details": {
-        "text": {
-          "fr": "Milan et Bologne ont, dans le CSV de référence, 2 106 et 2 134 degrés-jours et un hiver à −0,4 et −0,5 °C : même zone que Marseille. Mais aucune pluie ni aucun brouillard n’est mesuré dans le dépôt pour elles, et aucune source lue ne traite de la plaine du Pô. Le brouillard et l’humidité de fin de saison que décrit le plan de la zone ne sont donc pas établis ici."
-        },
-        "sources": [
-          {
-            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (reprises dans docs/content/climate-normals-fr.json)",
-            "url": "https://meteo.data.gouv.fr/",
-            "grade": "A"
-          }
-        ]
-      }
-    },
-    {
-      "id": "ce-qu-on-ne-sait-pas",
+      "id": "plaine-du-po-et-limites",
       "icon": "search",
       "title": {
-        "fr": "Ce qu’on ne sait pas"
+        "fr": "Plaine du Pô et limites"
       },
       "text": {
-        "fr": "Une zone regroupe des climats assez différents. Regarde si ton coin est plutôt sec, plutôt mouillé, ou très chaud la nuit."
+        "fr": "Pour la plaine du Pô, nous n’avons ni pluie ni brouillard, donc rien à en dire. Regarde si ton coin est plutôt sec, mouillé, ou très chaud la nuit."
       },
       "details": {
         "text": {
-          "fr": "Trois variantes, d’après les chiffres du dépôt : intérieur sec (Madrid, Marseille), côte est mouillée aux nuits chaudes (New York, Atlanta), plaine plus froide (Milan, Bologne). Les chiffres viennent de stations (aéroports pour plusieurs), pas de ton jardin. Aucune source lue ne mesure un piment en pot dans ces villes, ni ne donne de calendrier ou de variété pour la zone. Le guide ne donne donc aucune date de semis ici : cherche tes dates de gel (« Dernières gelées »)."
+          "fr": "Milan et Bologne ont, dans le CSV de référence, 2 106 et 2 134 degrés-jours (calcul mensuel) et un hiver à −0,4 et −0,5 °C : même zone que Marseille. Mais aucune pluie ni aucun brouillard n’est mesuré pour elles dans le jeu de villes, et aucune source lue ne traite de la plaine du Pô. Le brouillard et l’humidité de fin de saison que décrit le plan de la zone ne sont donc pas établis ici. Trois variantes, d’après les chiffres : intérieur sec (Madrid, Marseille), côte est mouillée aux nuits chaudes (New York, Atlanta), plaine plus froide (Milan, Bologne). Les chiffres viennent de stations (aéroports pour plusieurs), pas de ton jardin. Aucune source lue ne mesure un piment en pot dans ces villes, ni ne donne de calendrier ou de variété pour la zone : cherche tes dates de gel (« Dernières gelées »)."
         },
         "sources": [
           {
-            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (reprises dans docs/content/climate-normals-fr.json)",
+            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://meteo.data.gouv.fr/",
             "grade": "A"
           },
           {
-            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (reprises dans docs/content/climate-normals-ghcn.json)",
+            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
             "grade": "A"
           }

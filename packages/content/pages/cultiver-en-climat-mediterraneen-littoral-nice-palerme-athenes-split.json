@@ -11,7 +11,7 @@
     "fr": "Tu sauras ce que changent un été très chaud et un hiver presque sans gel pour un piment."
   },
   "brief": {
-    "fr": "Zone méditerranéenne littorale (plan 2.7, zones1). Typologie : climate-zones.md, zone 1, été chaud et hiver hors gel. Chiffres lus le 2026-12-09 dans les normales du dépôt : Nice (Météo-France), Split et Athènes (NOAA GHCN-Daily, Athènes en voie synoptique : gelées non mesurées), Lisbonne (NOAA). Palerme n’a pas de station dans les normales du dépôt : citée comme exemple, aucun chiffre. Conseils : NMSU H-240 (PDF local lu), Kim 2023 et Ntanasi 2025 (PMC, résumés et résultats lus), Park 2025 via la page publiée « Protéger de la chaleur ». Pas de nom de variété ni de rendement : aucune source lue ne relie un nom de variété à cette zone. Aucun nom de mois. Gel : règles du propriétaire. Pas d’image : pictos."
+    "fr": "Zone méditerranéenne littorale (plan 2.7, zones1). Typologie : climate-zones.md, zone 1, été chaud et hiver hors gel. Chiffres lus le 2026-12-09 dans les normales du dépôt : Nice (Météo-France), Split et Athènes (NOAA GHCN-Daily, Athènes en voie synoptique : gelées non mesurées), Lisbonne (NOAA). Palerme n’a pas de station dans les normales du dépôt : citée comme exemple, aucun chiffre. Conseils : NMSU H-240 (PDF local lu), Kim 2023 et Ntanasi 2025 (PMC, résumés et résultats lus), Park 2025 via la page publiée « Protéger de la chaleur ». Pas de nom de variété ni de rendement : aucune source lue ne relie un nom de variété à cette zone. Aucun nom de mois. Gel : règles du propriétaire. Pas d’image : pictos. Relecture zones1 appliquée le 2026-12-09 : fruits et serre pour Kim, « pas de perte significative » pour Ntanasi, maximum moyen du jour, degrés-jours du CSV partout dans le visible (calcul quotidien seulement dans les détails), 8 écrans au plus. Relecture : RHS (aération par temps chaud lue pour le concombre), de Swart en chambres climatisées."
   },
   "body": [],
   "related": [
@@ -57,16 +57,16 @@
       },
       "details": {
         "text": {
-          "fr": "Nuit moyenne du mois le plus chaud, normales 1991-2020 du dépôt : Nice 21,1 °C (Météo-France), Split 22,9 °C et Athènes 23,6 °C (NOAA, Athènes sur 24 années en voie synoptique). Somme de chaleur de la saison : Nice 2 150, Split 2 526, Athènes 2 827 degrés-jours. Repère de nuit : NMSU H-240, 60 à 70 °F, soit 16 à 21 °C. C’est la case « été chaud » du guide, à 2 000 degrés-jours et plus. Ces villes sont des exemples : Palerme n’a pas de station dans les normales du dépôt, aucun chiffre ici. Voir « Température idéale du piment »."
+          "fr": "Nuit moyenne du mois le plus chaud, normales 1991-2020 : Nice 21,1 °C (Météo-France), Split 22,9 °C et Athènes 23,6 °C (NOAA, Athènes sur 24 années en voie synoptique). Palerme, d’après le CSV de référence (moyennes mensuelles, station de Boccadifalco) : 22,5 °C la nuit au mois chaud, 8,9 °C au mois froid, 2 722 degrés-jours. Degrés-jours du CSV : Nice 2 159, Split 2 523, Athènes 3 034, Palerme 2 722, donc la case « été chaud » du guide (2 000 et plus). Calcul quotidien : Nice 2 150, Split 2 526, Athènes 2 827. Les degrés-jours sont ceux du CSV de référence du guide (calcul sur douze moyennes mensuelles), avec lesquels le guide classe les villes. Un calcul quotidien, donné seulement ici, diffère de quelques pour cent dans les deux sens. Repère de nuit : NMSU H-240, 60 à 70 °F, soit 16 à 21 °C. Voir « Température idéale du piment »."
         },
         "sources": [
           {
-            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (reprises dans docs/content/climate-normals-fr.json)",
+            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://meteo.data.gouv.fr/",
             "grade": "A"
           },
           {
-            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (reprises dans docs/content/climate-normals-ghcn.json)",
+            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
             "grade": "A"
           },
@@ -89,16 +89,16 @@
       },
       "details": {
         "text": {
-          "fr": "Jours de gel par an, 1991-2020 : Nice 1,1 jour (317 jours sans gel), Split 5,3 jours (302 jours sans gel), Lisbonne 0 jour. À Athènes, les gelées ne sont pas mesurées dans le dépôt. La nuit moyenne du mois le plus froid reste au-dessus de 5 °C (Nice 5,8 °C, Split 5,9 °C, Athènes 6,9 °C), ce qui range la zone en « hors gel ». Une moyenne n’est pas une garantie : une nuit de gel reste possible. Un piment ordinaire ne supporte pas le gel. Seul Capsicum flexuosum est documenté comme survivant à des gels (grade A, voir « Rustique, ça veut dire quoi ? »). Le rocoto et le chiltepin passent au mieux une nuit légère (grade B). Le guide ne donne aucun seuil de gel « de pépinière ». Pour protéger une nuit : « Protéger d’un gel léger »."
+          "fr": "Jours de gel par an, 1991-2020 : Nice 1,1 jour (317 jours sans gel), Split 5,3 jours (302 jours sans gel), Lisbonne 0 jour. À Athènes et à Palerme, les gelées ne sont pas mesurées. La nuit moyenne du mois le plus froid reste au-dessus de 5 °C (Nice 5,8 °C, Split 5,9 °C, Athènes 6,9 °C, Palerme 8,9 °C d’après le CSV), ce qui range la zone en « hors gel ». Une moyenne n’est pas une garantie : une nuit de gel reste possible. Un piment ordinaire ne supporte pas le gel. Seul Capsicum flexuosum est documenté comme survivant à des gels (grade A, voir « Rustique, ça veut dire quoi ? »). Le rocoto et le chiltepin passent au mieux une nuit légère (grade B). Le guide ne donne aucun seuil de gel « de pépinière ». Pour protéger une nuit : « Protéger d’un gel léger »."
         },
         "sources": [
           {
-            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (reprises dans docs/content/climate-normals-fr.json)",
+            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://meteo.data.gouv.fr/",
             "grade": "A"
           },
           {
-            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (reprises dans docs/content/climate-normals-ghcn.json)",
+            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
             "grade": "A"
           }
@@ -112,20 +112,20 @@
         "fr": "La gelée n’est pas le signal"
       },
       "text": {
-        "fr": "Ici la dernière gelée tombe tôt. Mais la nuit ne passe 10 °C que deux mois plus tard."
+        "fr": "Ici la dernière gelée tombe tôt. Mais la nuit moyenne ne passe 10 °C que deux mois plus tard."
       },
       "details": {
         "text": {
-          "fr": "Dans le dépôt, la dernière gelée moyenne de Nice et de Split tombe vers la fin de l’hiver. Les nuits moyennes des mois suivants sont de 8,3 puis 10,8 °C à Nice, et de 8,5 puis 11,8 °C à Split : la moyenne mensuelle passe 10 °C environ deux mois après la dernière gelée. C’est un calcul sur des moyennes de mois, pas une mesure de ton jardin. Le guide garde, pour sortir un plant, au moins 10 °C la nuit, 12 °C pour être tranquille : voir « Quand sortir les plants ? ». Une date de gel ne le remplace pas."
+          "fr": "Dans les normales, la dernière gelée moyenne de Nice et de Split tombe vers la fin de l’hiver. Les nuits moyennes des mois suivants sont de 8,3 puis 10,8 °C à Nice, et de 8,5 puis 11,8 °C à Split : la moyenne mensuelle passe 10 °C environ deux mois après la dernière gelée. C’est un calcul sur des moyennes de mois, pas une mesure de ton jardin. La règle du guide parle de nuits réelles : au moins 10 °C la nuit, plusieurs de suite, et 12 °C pour être tranquille. Voir « Quand sortir les plants ? ». Une date de gel ne la remplace pas."
         },
         "sources": [
           {
-            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (reprises dans docs/content/climate-normals-fr.json)",
+            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://meteo.data.gouv.fr/",
             "grade": "A"
           },
           {
-            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (reprises dans docs/content/climate-normals-ghcn.json)",
+            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
             "grade": "A"
           },
@@ -144,26 +144,31 @@
         "fr": "Le jour, chaleur et fleurs"
       },
       "text": {
-        "fr": "Au plus chaud, le jour moyen va de 28 à 33 °C. Vers 32 °C, des fleurs risquent de ne pas nouer."
+        "fr": "Au plus chaud, la journée monte en moyenne de 28 à 33 °C. Vers 30 à 32 °C, des fleurs risquent de ne pas nouer."
       },
       "details": {
         "text": {
-          "fr": "Température moyenne du jour au mois le plus chaud : Nice 27,9 °C, Split 30,9 °C, Athènes 33,3 °C. NMSU H-240 : les fleurs peuvent ne pas nouer au-dessus de 90 °F (32 °C). Ce sont des moyennes : les jours de pointe sont plus chauds. Pour les signes (fleurs et petits fruits qui tombent) et les gestes, voir « Stress dû à la chaleur » et « Protéger de la chaleur ». En serre, ouvre largement : « Serre ouverte en été »."
+          "fr": "Maximum moyen de la journée au mois le plus chaud : Nice 27,9 °C, Split 30,9 °C, Athènes 33,3 °C. Ce sont des moyennes : les jours de pointe sont plus chauds. NMSU H-240 : les fleurs peuvent ne pas nouer au-dessus de 90 °F (32 °C). RHS : plus de 30 °C peut réduire la fructification. Les sources diffèrent de quelques degrés. Pour les signes (fleurs et petits fruits qui tombent) et les gestes, voir « Stress dû à la chaleur » et « Protéger de la chaleur ». En serre, ouvre largement : « Serre ouverte en été »."
         },
         "sources": [
           {
-            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (reprises dans docs/content/climate-normals-fr.json)",
+            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://meteo.data.gouv.fr/",
             "grade": "A"
           },
           {
-            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (reprises dans docs/content/climate-normals-ghcn.json)",
+            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
             "grade": "A"
           },
           {
             "label": "NMSU, Guide H-240, Growing chile peppers in gardens",
             "url": "https://pubs.nmsu.edu/_h/H240/index.html",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
             "grade": "B"
           }
         ]
@@ -176,16 +181,21 @@
         "fr": "Chaque variété encaisse à sa façon"
       },
       "text": {
-        "fr": "Dans un essai à 35 °C de jour pendant 75 jours, la perte de récolte allait de 13 à 78 % selon la variété."
+        "fr": "Dans une serre à 35 °C de jour, les fruits pesaient 53 à 79 % de moins selon la variété. Avec 40 % d’eau en moins, la récolte baissait de 15 à 33 %, sauf pour une variété."
       },
       "details": {
         "text": {
-          "fr": "Kim et coll. 2023 : trois génotypes de piment fort (Capsicum annuum) élevés à 30 °C (témoin) puis 35 °C le jour, en serre, 75 jours. Perte de rendement à 75 jours : −13 % pour le plus tolérant, −48 % pour l’intermédiaire, −78 % pour le plus sensible. C’est une serre coréenne, trois génotypes de recherche, pas un jardin et pas une variété du commerce. Park 2025 (simulation, voir « Protéger de la chaleur ») voit aussi une baisse de 31 à 53 % pour 3 à 5 °C de plus. On ne sait pas classer les variétés vendues : observe tes plants."
+          "fr": "Kim et coll. 2023 : trois accessions de recherche de piment fort (Capsicum annuum, PHR5, PHR18, PHR23), serre plastique de Wanju, Corée du Sud. À 75 jours, par rapport à la serre témoin (moyenne 28 °C), la serre chauffée (réglée à 35 °C le jour, moyenne 30 °C, maximum au-dessus de 40 °C pendant 40 jours) donne un poids total de plante de −13 %, −48 % et −78 % selon l’accession, et un poids de fruits de −62 %, −53 % et −79 %. Le moins touché sur le total perd donc 62 % de ses fruits. Park 2025 (simulation, voir « Protéger de la chaleur ») voit aussi une baisse de 31 à 53 % pour 3 à 5 °C de plus. Ntanasi et coll. 2025 (Capsicum annuum, serre de verre, culture hors sol sur perlite, Athènes) : 40 % d’irrigation en moins. Pertes de rendement de 28 % pour Yolo Wonder, 15 % pour l’hybride Sammy, 33 % pour la variété locale JO204, et aucune réduction statistiquement significative pour JO109. JO109 et JO204 sont des variétés locales jordaniennes. La discussion de l’article parle de pertes allant jusqu’à 20-25 %, ce qui ne colle pas avec 28 et 33 % des résultats : le guide garde les résultats. Ce sont deux essais en serre, pas des jardins, et pas un conseil de réduire l’eau. On ne sait pas classer les variétés vendues : observe tes plants."
         },
         "sources": [
           {
             "label": "Kim et coll. 2023, Comparative heat stress responses of three hot pepper genotypes, Scientific Reports 13",
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468523/",
+            "grade": "A"
+          },
+          {
+            "label": "Ntanasi et coll. 2025, Physiological and yield responses of pepper genotypes to drought stress, Plants 14(13)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12251583/",
             "grade": "A"
           }
         ]
@@ -202,11 +212,11 @@
       },
       "details": {
         "text": {
-          "fr": "La page « Coup de soleil sur les fruits » donne les signes et la conduite (par prudence, ne pas couper les feuilles qui ombragent les fruits). Le soleil est abondant : Nice compte environ 2 760 heures de soleil par an (CSV de référence du dépôt). Un filet d’ombrage, s’il en faut un, se garde à distance des feuilles et le plus léger possible (« Serre ouverte en été »). On ne mesure pas, pour un piment en pot, de quel pourcentage un ombrage protège."
+          "fr": "La page « Coup de soleil sur les fruits » donne les signes et la conduite (par prudence, ne pas couper les feuilles qui ombragent les fruits). Le soleil est abondant : Nice compte environ 2 760 heures de soleil par an (CSV de référence, niveau B). Un filet d’ombrage, s’il en faut un, se garde à distance des feuilles et le plus léger possible (« Serre ouverte en été »). On ne mesure pas, pour un piment en pot, de quel pourcentage un ombrage protège."
         },
         "sources": [
           {
-            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (reprises dans docs/content/climate-normals-fr.json)",
+            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://meteo.data.gouv.fr/",
             "grade": "A"
           }
@@ -224,16 +234,16 @@
       },
       "details": {
         "text": {
-          "fr": "Normales du dépôt : Athènes 368 mm par an dont 79 mm sur les six mois chauds, six mois sous 30 mm. Nice 791 mm par an dont 257 mm sur les six mois chauds, deux mois secs. Split 801 mm dont 308 mm, un mois sec. NMSU H-240 : un goutte-à-goutte avec un paillis économise beaucoup d’eau, et un paillis organique rafraîchit la terre par temps chaud. Un excès d’eau fait aussi du mal : il peut causer la pourriture des racines (Phytophthora). Voir « Combien arroser ? », « Goutte-à-goutte » et « Choisir son paillage »."
+          "fr": "Normales : Athènes 368 mm par an dont 79 mm sur les six mois chauds, six mois sous 30 mm. Nice 791 mm par an dont 257 mm sur les six mois chauds, deux mois secs. Split 801 mm dont 308 mm, un mois sec. NMSU H-240 : un goutte-à-goutte avec un paillis économise beaucoup d’eau, et un paillis organique rafraîchit la terre par temps chaud. Un excès d’eau fait aussi du mal : il peut causer la pourriture des racines (Phytophthora). Voir « Combien arroser ? », « Goutte-à-goutte » et « Choisir son paillage »."
         },
         "sources": [
           {
-            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (reprises dans docs/content/climate-normals-fr.json)",
+            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://meteo.data.gouv.fr/",
             "grade": "A"
           },
           {
-            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (reprises dans docs/content/climate-normals-ghcn.json)",
+            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
             "grade": "A"
           },
@@ -246,48 +256,26 @@
       }
     },
     {
-      "id": "moins-d-eau",
-      "icon": "scales",
-      "title": {
-        "fr": "40 % d’eau en moins"
-      },
-      "text": {
-        "fr": "Avec 40 % d’eau en moins, trois variétés sur quatre ont perdu 15 à 33 % de récolte. La quatrième n’a rien perdu."
-      },
-      "details": {
-        "text": {
-          "fr": "Ntanasi et coll. 2025 (Capsicum annuum, Grèce) : 40 % d’irrigation en moins. Pertes de rendement : 28 % pour Yolo Wonder, 15 % pour l’hybride Sammy, 33 % pour la variété locale JO204, aucune perte significative pour la variété locale JO109. C’est un essai sur quatre variétés, pas une consigne d’arrosage : le guide ne conseille pas de réduire l’eau. Il montre seulement que la sensibilité varie, et qu’un manque d’eau coûte de la récolte."
-        },
-        "sources": [
-          {
-            "label": "Ntanasi et coll. 2025, Physiological and yield responses of pepper genotypes to drought stress, Plants 14(13)",
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12251583/",
-            "grade": "A"
-          }
-        ]
-      }
-    },
-    {
       "id": "ce-qu-on-ne-sait-pas",
       "icon": "search",
       "title": {
         "fr": "Ce qu’on ne sait pas"
       },
       "text": {
-        "fr": "On ne sait pas quelle variété choisir pour ton balcon. Les chiffres viennent de stations, de serres et d’essais en champ."
+        "fr": "On ne sait pas quelle variété choisir pour ton balcon. Les chiffres viennent de stations météo et de serres d’essai."
       },
       "details": {
         "text": {
-          "fr": "Les chiffres de climat viennent des normales du dépôt, de stations proches des villes citées, pas de ton jardin. Les essais de chaleur et d’eau (Kim, Ntanasi) sont des serres et des champs d’essai. Aucune source lue ne donne de calendrier de plantation sans nom de mois pour cette zone ni ne classe des variétés vendues. Pas de chiffre pour l’hivernage dehors d’un piment : voir « Hiverner un piment »."
+          "fr": "Les chiffres de climat viennent de stations proches des villes citées, pas de ton jardin. Les essais de chaleur et d’eau (Kim, Ntanasi) sont deux essais en serre, l’un en Corée, l’autre en Grèce. Aucune source lue ne donne de calendrier de plantation sans nom de mois pour cette zone ni ne classe des variétés vendues. Pas de chiffre pour l’hivernage dehors d’un piment : voir « Hiverner un piment »."
         },
         "sources": [
           {
-            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (reprises dans docs/content/climate-normals-fr.json)",
+            "label": "Météo-France, données climatologiques de base quotidiennes, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://meteo.data.gouv.fr/",
             "grade": "A"
           },
           {
-            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (reprises dans docs/content/climate-normals-ghcn.json)",
+            "label": "NOAA NCEI, GHCN-Daily, normales 1991-2020 (normales du jeu de villes de référence du guide)",
             "url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
             "grade": "A"
           },
