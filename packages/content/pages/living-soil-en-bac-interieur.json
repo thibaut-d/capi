@@ -1,0 +1,283 @@
+{
+  "id": "living-soil-en-bac-interieur",
+  "domain": "13-living-soil-et-no-till",
+  "title": {
+    "fr": "Sol vivant en bac intérieur"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qui change quand un sol vivant est dans une pièce fermée, et ce qu’on surveille."
+  },
+  "brief": {
+    "fr": "Page du chapitre Sol vivant et pleine terre, niveau 2, universelle. Ce que l’intérieur change : espace fermé et apports concentrés (Hopcroft 2026, D), poids, eau qui s’évapore d’un pot en tissu (Million et Yeager 2022, A, houx en pépinière), compost jeune et moucherons (UC IPM, B), paillis léger (Hopcroft, D), vers en petit pot (Jing 2023, A, piment chinense). Ne redit pas les pages Moucherons, Drainage, Arroser un living soil, Sécurité électrique et eau : renvoie. Aucune marque, aucune dose. Arkansas (substrats de serre) refusé en 403 : non cité."
+  },
+  "body": [],
+  "related": [
+    "moucherons-du-terreau-sciarides",
+    "pourquoi-des-moucherons",
+    "si-les-moucherons-continuent",
+    "drainage-et-eau-stagnante",
+    "le-test-du-poids-du-pot",
+    "cultiver-en-tente",
+    "securite-electrique-et-eau",
+    "humidite-de-l-air",
+    "un-lombricomposteur-a-la-maison",
+    "vermicompost",
+    "arroser-un-living-soil",
+    "sol-vivant-en-petit-pot-possible",
+    "choisir-son-paillage",
+    "ramasser-ses-amendements-dehors-sans-ramener-de-parasites",
+    "couverts-vegetaux",
+    "chop-and-drop",
+    "quel-volume-de-pot",
+    "utiliser-des-gants",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
+  ],
+  "tags": [
+    "sol vivant",
+    "intérieur",
+    "bac",
+    "tente",
+    "moucherons"
+  ],
+  "screens": [
+    {
+      "id": "s-ferme",
+      "icon": "window",
+      "title": {
+        "fr": "Dedans, tout est plus serré"
+      },
+      "text": {
+        "fr": "Dehors, la nature équilibre le sol. Dedans, l’espace est limité, les apports sont concentrés, et les petites bêtes se multiplient vite."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Peu de place"
+          },
+          {
+            "fr": "Des apports concentrés"
+          },
+          {
+            "fr": "Des populations qui grandissent vite"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Hopcroft, Garden Culture Magazine, 2026 (D, article de praticien, sans mesure) : la plupart des idées du sol vivant viennent de l’agriculture de plein air, où les systèmes sont ouverts et tamponnés. Dans un espace contrôlé, l’espace est limité, les apports sont concentrés et les populations peuvent croître très vite. L’auteur ne critique pas la méthode : il décrit où cela se passe mal. Aucune étude lue ne mesure un sol vivant à l’intérieur avec un piment : ce qui suit vient de fiches d’extension pour les points les plus solides, et d’avis de praticiens pour les autres, dits comme tels."
+        },
+        "sources": [
+          {
+            "label": "Hopcroft 2026, Living soil indoors, Garden Culture Magazine (praticien)",
+            "url": "https://gardenculturemagazine.com/living-soil-indoors-guidance/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-poids",
+      "icon": "scales",
+      "title": {
+        "fr": "Un bac mouillé est lourd"
+      },
+      "text": {
+        "fr": "Un litre d’eau pèse un kilo, et la terre en garde beaucoup. Un adulte pense au poids avant de poser ou de déplacer le bac."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte pose le bac à sa place avant de le remplir"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Déplacer un bac plein et mouillé"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "C’est un calcul de la page, sans source : un litre d’eau pèse un kilo, et un bac de quelques dizaines de litres de terre humide pèse donc plusieurs dizaines de kilos. Une fiche de l’Université d’Arkansas sur les propriétés des substrats de serre aurait pu donner un chiffre : elle répond en erreur 403 et n’a pas été lue, donc aucun chiffre n’est repris. « Poser le bac à sa place avant de le remplir » est une prudence de la page. Voir « Le test du poids du pot » pour s’en servir au moment d’arroser, et « Quel volume de pot ? »."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "s-eau",
+      "icon": "droplet",
+      "title": {
+        "fr": "L’eau part dans la pièce"
+      },
+      "text": {
+        "fr": "Dans un essai sur des arbustes en pépinière, un pot en tissu a demandé 66 % d’eau de plus qu’un pot en plastique. Cette eau peut humidifier l’air d’une pièce fermée."
+      },
+      "details": {
+        "text": {
+          "fr": "Million et Yeager 2022, HortScience (A, résumé lu) : des houx nains en pots de 36 cm de large (18 litres), en tissu ou en plastique, dans un mélange écorce et tourbe avec engrais à libération lente. Le tissu a demandé 66 % d’irrigation de plus, à cause de l’évaporation par les parois, a réduit de 6 °C la température maximale de la terre à 3 cm de la paroi et la perte d’azote de 30 % dans l’eau de drainage. L’article ne parle ni de piment ni d’intérieur : que cette eau monte dans l’air d’une pièce fermée est une déduction de la page. Voir « Humidité de l’air » et « Cultiver en tente » pour la mesurer."
+        },
+        "sources": [
+          {
+            "label": "Million et Yeager 2022, Fabric containers and irrigation demand, HortScience (résumé)",
+            "url": "https://doi.org/10.21273/HORTSCI16570-22",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-compost",
+      "icon": "eye",
+      "title": {
+        "fr": "Un compost jeune attire les moucherons"
+      },
+      "text": {
+        "fr": "Les larves de moucherons mangent compost, paillis et engrais organiques qui se décomposent. Un compost pas fini en est souvent infesté."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un compost fini"
+          },
+          {
+            "fr": "Le dessus de la terre qui sèche entre deux arrosages"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Un compost pas fini"
+          },
+          {
+            "fr": "Une épaisse couche de paillis humide"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM (B) : les larves de sciarides mangent le paillis organique, le terreau de feuilles, les tontes, le compost, les poils racinaires et les champignons. Les tontes, composts, engrais organiques et paillis humides qui se décomposent sont des lieux de ponte favoris. Éviter un compost pas fini dans un terreau, sauf pasteurisé, car il est souvent infesté. Laisser sécher la surface entre deux arrosages, améliorer le drainage, retirer les débris en décomposition. Voir « Moucherons du terreau », « Pourquoi ils sont là » et « Si ça continue » pour reconnaître et traiter. Une odeur d’ammoniac ou de pourri montre un compost pas fini : voir « Compost »."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Fungus gnats",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/fungus-gnats/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-paillis",
+      "icon": "texture",
+      "title": {
+        "fr": "Un paillis léger"
+      },
+      "text": {
+        "fr": "Un paillis épais garde l’humidité et laisse moins passer l’air. Un cultivateur conseille une couche légère qui ombrage la terre."
+      },
+      "details": {
+        "text": {
+          "fr": "Hopcroft, Garden Culture Magazine, 2026 (D) : une couche épaisse de paille ou de foin retient l’humidité et réduit la circulation d’air en surface, ce qui favorise des organismes comme Botrytis, naturellement présent et qui colonise la matière en décomposition, puis peut passer sur la plante vivante. Elle crée aussi un habitat stable pour les ravageurs et les détritivores. Il suffit d’une couche légère et aérée qui ombrage la terre et réduit l’évaporation. Pour un jardin au sol, « Choisir son paillage » donne 5 à 10 cm de paille : ce conseil n’est pas fait pour un bac d’intérieur, et aucune étude lue ne compare les deux."
+        },
+        "sources": [
+          {
+            "label": "Hopcroft 2026, Living soil indoors, Garden Culture Magazine (praticien)",
+            "url": "https://gardenculturemagazine.com/living-soil-indoors-guidance/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-vers",
+      "icon": "recycle",
+      "title": {
+        "fr": "Des vers en petit bac ?"
+      },
+      "text": {
+        "fr": "En pots de 5 litres, des piments avec des vers Eisenia ont donné moins de fruits mûrs par semaine que sans vers. Un autre ver en a donné plus."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pots de 5 litres, bouse de vache à moitié décomposée"
+          },
+          {
+            "fr": "Un seul essai, un piment chinense"
+          },
+          {
+            "fr": "Grands bacs : non testés"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Jing et coll. 2023, Scientific Reports (A, résumé lu) : Capsicum chinense en pots plastique de 5 litres avec 150 g de bouse de vache à moitié décomposée. La récolte hebdomadaire de piments mûrs était de 17,59 g avec le ver Perionyx excavatus, 13,91 g sans ver et 9,24 g avec Eisenia fetida, soit 26 % de plus pour Perionyx. Le résumé ne donne pas de test statistique pour cet écart. Eisenia a mieux réussi sur le maïs. Seul le petit pot est testé : dans un grand bac, rien n’est mesuré. Voir « Un lombricomposteur à la maison » pour le bac à vers lui-même."
+        },
+        "sources": [
+          {
+            "label": "Jing et coll. 2023, Perionyx excavatus and Eisenia fetida in pots of Capsicum chinense, Scientific Reports (résumé)",
+            "url": "https://doi.org/10.1038/s41598-023-45288-9",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-dehors",
+      "icon": "package",
+      "title": {
+        "fr": "Matières ramassées dehors"
+      },
+      "text": {
+        "fr": "Des matières ramassées dehors peuvent ramener des parasites, ou un produit qui tue les herbes. Lis d’abord « Ramasser ses amendements dehors sans ramener de parasites »."
+      },
+      "details": {
+        "text": {
+          "fr": "La page « Ramasser ses amendements dehors sans ramener de parasites » traite ce point avec ses sources. Dans une pièce fermée, un parasite qui entre ne trouve ni froid ni prédateur de plein air : c’est une déduction de la page, qui s’accorde avec Hopcroft (D) sur le fait que les populations croissent vite à l’intérieur. Voir aussi « Les pièges des composts et terreaux du commerce » pour ce qu’on achète."
+        },
+        "sources": [
+          {
+            "label": "Hopcroft 2026, Living soil indoors, Garden Culture Magazine (praticien)",
+            "url": "https://gardenculturemagazine.com/living-soil-indoors-guidance/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-securite",
+      "icon": "shield",
+      "title": {
+        "fr": "Eau, prises et gants"
+      },
+      "text": {
+        "fr": "Garde l’eau du bac loin des prises et des câbles de la lampe. Un adulte met des gants pour toucher compost et poudres, et se lave les mains après."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Un câble qui chauffe ou un appareil mouillé : n’y touche plus et préviens un adulte. Si de la poussière ou du liquide touche l’œil : rince tout de suite à l’eau, et appelle un adulte en même temps. Ne frotte pas ton œil (voir « Que faire en cas de contact avec les yeux ? »)."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Voir « Sécurité électrique et eau » : l’eau, les prises et la minuterie restent séparées, et un adulte s’occupe de tout branchement. University of Maryland Extension, FS-1077 (B) : gants et mains lavées avant de manger. Une tente rassemble eau, lampe et ventilateur au même endroit, et la condensation peut mouiller les prises : voir « Cultiver en tente ». Aucun produit n’est destiné à l’enfant."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, FS-1077, Food safety in your school gardens, classrooms and greenhouses",
+            "url": "https://extension.umd.edu/resource/food-safety-your-school-gardens-classrooms-and-greenhouses-fs-1077",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "id": "chop-and-drop",
+  "domain": "13-living-soil-et-no-till",
+  "title": {
+    "fr": "Chop and drop"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qu’est le chop and drop, quoi couper, et pourquoi il vaut mieux y aller doucement."
+  },
+  "brief": {
+    "fr": "Page du chapitre Sol vivant et pleine terre, niveau 2, universelle. Le geste : couper une plante et la laisser sur la terre. Sources lues : RHS et SARE (B) pour le moment de la coupe et l’attente, Hopcroft 2026 (D, praticien) pour les excès en bac, Hefner 2026 (A, chou et céleri) pour le paillis mort. Rien n’est mesuré sur un piment ni en pot : dit. Aucune marque, aucune dose. Plante malade : sac fermé puis poubelle, jamais au compost ou sur la terre. Renvoie vers « Couverts végétaux »."
+  },
+  "body": [],
+  "related": [
+    "couverts-vegetaux",
+    "rapport-carbone-azote",
+    "choisir-son-paillage",
+    "pourquoi-pailler",
+    "top-dressing",
+    "living-soil-en-bac-interieur",
+    "moucherons-du-terreau-sciarides",
+    "utiliser-des-gants",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
+  ],
+  "tags": [
+    "chop and drop",
+    "couvert végétal",
+    "paillis",
+    "sol vivant"
+  ],
+  "screens": [
+    {
+      "id": "s-geste",
+      "icon": "scissors",
+      "title": {
+        "fr": "Couper, puis laisser tomber"
+      },
+      "text": {
+        "fr": "Chop and drop veut dire « couper et laisser tomber ». On coupe une plante, et on laisse les morceaux sur la terre comme paillis."
+      },
+      "details": {
+        "text": {
+          "fr": "Hopcroft, Garden Culture Magazine, 2026 (D) décrit le geste ainsi : on fait pousser de la biomasse, on la coupe, et on la rend au sol, ce qui nourrit la biologie et construit de la matière organique avec le temps. Le nom est celui de la pratique des cultivateurs de sol vivant. La fiche RHS sur les engrais verts (B) décrit la même idée pour un trèfle incarnat : une fois le feuillage coupé au ras du sol, on peut laisser les parties coupées à la surface pour qu’elles pourrissent, ou les mettre au compost. Cette page ne parle pas de la paille ni des tontes ramassées ailleurs : voir « Choisir son paillage »."
+        },
+        "sources": [
+          {
+            "label": "Hopcroft 2026, Living soil indoors, Garden Culture Magazine (praticien)",
+            "url": "https://gardenculturemagazine.com/living-soil-indoors-guidance/",
+            "grade": "D"
+          },
+          {
+            "label": "Royal Horticultural Society, Green manures",
+            "url": "https://www.rhs.org.uk/soil-composts-mulches/green-manures",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-quoi",
+      "icon": "plant",
+      "title": {
+        "fr": "Couper quoi ?"
+      },
+      "text": {
+        "fr": "On coupe surtout un couvert végétal, ou des feuilles saines d’une taille. Une plante malade ne reste jamais sur la terre."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un couvert, avant qu’il fasse des graines"
+          },
+          {
+            "fr": "Des feuilles saines"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Une plante malade ou pleine d’insectes"
+          },
+          {
+            "fr": "Un couvert aux graines déjà mûres"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "SARE, sarrasin (B) : il peut devenir une mauvaise herbe, à couper dans les 7 à 10 jours après le début de la floraison, avant que les graines durcissent. Rien n’a été lu sur les feuilles d’un piment taillé laissées sur la terre. Par prudence, la page ne garde que des feuilles saines : une plante malade va dans un sac fermé puis à la poubelle, jamais au compost ni sur la terre, et en cas de doute sur une maladie, un adulte s’adresse à un laboratoire ou à un service de conseil agricole avant de jeter la plante. Voir « Couverts végétaux » pour le choix des plantes."
+        },
+        "sources": [
+          {
+            "label": "SARE, Managing cover crops profitably, buckwheat",
+            "url": "https://www.sare.org/publications/managing-cover-crops-profitably/nonlegume-cover-crops/buckwheat/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-quand",
+      "icon": "calendar",
+      "title": {
+        "fr": "Couper à la fleur"
+      },
+      "text": {
+        "fr": "Un trèfle donne le plus d’azote à la fin de sa floraison. Un sarrasin se coupe dans les dix jours après les premières fleurs."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Trèfle incarnat : à la fin de la floraison, plus tôt donne moins d’azote"
+          },
+          {
+            "fr": "Sarrasin : de 7 à 10 jours après les premières fleurs"
+          },
+          {
+            "fr": "Un autre couvert : le bon moment dépend de la plante"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "SARE (B), au champ : le trèfle incarnat donne son maximum d’azote à la fin de la floraison ou au début des graines, et jusqu’à 50 livres d’azote par acre de moins s’il est tué à la fin du stade végétatif, environ 30 jours plus tôt. Le sarrasin se coupe dans les 7 à 10 jours qui suivent le début de la floraison, avant que les graines durcissent. Le sarrasin repousse après une fauche faite avant 25 % de floraison. Ce sont des chiffres de champ pour des cultures entières, pas pour des pots."
+        },
+        "sources": [
+          {
+            "label": "SARE, Managing cover crops profitably, crimson clover",
+            "url": "https://www.sare.org/publications/managing-cover-crops-profitably/legume-cover-crops/crimson-clover/",
+            "grade": "B"
+          },
+          {
+            "label": "SARE, Managing cover crops profitably, buckwheat",
+            "url": "https://www.sare.org/publications/managing-cover-crops-profitably/nonlegume-cover-crops/buckwheat/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-attendre",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Attendre avant de semer"
+      },
+      "text": {
+        "fr": "Des maladies du sol peuvent attaquer les jeunes plants pendant que la matière se décompose. Attends de deux à quatre semaines avant de semer ou de planter là."
+      },
+      "details": {
+        "text": {
+          "fr": "SARE, trèfle incarnat (B) : attendre 2 à 3 semaines après la coupe avant de semer, pour que la biomasse commence à se décomposer, car un flux de Pythium et de Rhizoctonia attaque les plantes qui pourrissent vite et peut atteindre les semis. RHS (B) : un mois après avoir enfoui des engrais verts, avant de semer ou de planter, car la matière verte en décomposition peut gêner la croissance. Les deux fiches parlent de semis et de planches : aucune ne parle d’un plant de piment repiqué. La fourchette de la page est une lecture prudente des deux fiches. Voir « Rapport carbone / azote » pour la raison du manque d’azote."
+        },
+        "sources": [
+          {
+            "label": "SARE, Managing cover crops profitably, crimson clover",
+            "url": "https://www.sare.org/publications/managing-cover-crops-profitably/legume-cover-crops/crimson-clover/",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, Green manures",
+            "url": "https://www.rhs.org.uk/soil-composts-mulches/green-manures",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-peu",
+      "icon": "drop",
+      "title": {
+        "fr": "Peu à la fois, en bac"
+      },
+      "text": {
+        "fr": "Beaucoup de matière fraîche d’un coup fait pulluler cloportes et collemboles, et peut priver le plant d’azote un temps. Un cultivateur conseille de petits apports, souvent."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "De petits apports, souvent"
+          },
+          {
+            "fr": "Sécher ou composter à part le surplus"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Tout couper et tout poser d’un coup"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Hopcroft, Garden Culture Magazine, 2026 (D, avis de praticien sans mesure) : de grandes quantités de matière fraîche déposées d’un coup, souvent après un couvert resté longtemps, provoquent un pic d’activité biologique et une montée rapide de détritivores comme les collemboles et les cloportes. Sous forte population, des collemboles ont été vus manger des tissus tendres, dont les poils racinaires de jeunes plants repiqués : mauvaise reprise et croissance arrêtée. L’azote est aussi retenu pendant la décomposition, surtout avec de grands volumes. Son conseil : ne pas traiter le chop and drop comme un apport en masse, mais en petites quantités fréquentes. S’il y a beaucoup de matière, la composter à part ou la sécher et la remettre peu à peu. Voir « Moucherons du terreau » et « Sol vivant en bac intérieur »."
+        },
+        "sources": [
+          {
+            "label": "Hopcroft 2026, Living soil indoors, Garden Culture Magazine (praticien)",
+            "url": "https://gardenculturemagazine.com/living-soil-indoors-guidance/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-piment",
+      "icon": "chili",
+      "title": {
+        "fr": "Et pour un piment ?"
+      },
+      "text": {
+        "fr": "Aucun essai n’a mesuré le chop and drop sur un piment, ni dans un pot. On connaît des essais de paillis morts sur d’autres légumes."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Chou et céleri, au champ : un paillis de seigle coupé a gardé la récolte, avec un apport d’engrais"
+          },
+          {
+            "fr": "Piment : rien mesuré"
+          },
+          {
+            "fr": "Pot ou bac : rien mesuré"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Hefner et coll. 2026, Plant and Soil (A, résumé lu) : essai de deux ans, chou et céleri-rave cultivés avec un paillis de seigle coupé sur bandes travaillées, un trèfle vivant ou un sol nu. Le trèfle vivant a réduit les rendements de 17 à 25 %. Le paillis de seigle a réduit de 40 % l’azote disponible en plein été de la seconde année mais donné des rendements proches du sol nu avec une fertilisation élevée, et les auteurs conseillent un paillis de seigle avec un apport d’engrais plutôt qu’un trèfle vivant. Ce n’est ni un piment ni un pot. Les deux articles sur le piment avec couverts d’hiver coupés (Campiglia 2012, Leslie 2024) n’ont pas pu être lus : ils ne sont pas cités."
+        },
+        "sources": [
+          {
+            "label": "Hefner et coll. 2026, Strip-tillage with rye mulch or clover living mulch, cabbage and celeriac, Plant and Soil (résumé)",
+            "url": "https://doi.org/10.1007/s11104-026-08491-x",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-securite",
+      "icon": "glove",
+      "title": {
+        "fr": "Un adulte coupe, avec des gants"
+      },
+      "text": {
+        "fr": "Un adulte coupe avec un outil propre et met des gants. Les plantes malades vont dans un sac fermé, puis à la poubelle."
+      },
+      "details": {
+        "text": {
+          "fr": "University of Maryland Extension, FS-1077 (B) : les gants protègent les mains, et on se lave les mains avant de manger. « Outil propre » est une prudence de la page, non sourcée : il évite de passer une maladie d’une plante à l’autre. Le sac fermé et la poubelle pour une plante malade sont la règle du guide, sans source propre : voir les pages sur les maladies. Aucun outil n’est confié à l’enfant. Si un éclat ou de la poussière de plante touche l’œil : rince tout de suite à l’eau, et appelle un adulte en même temps. Ne frotte pas ton œil (voir « Que faire en cas de contact avec les yeux ? »)."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, FS-1077, Food safety in your school gardens, classrooms and greenhouses",
+            "url": "https://extension.umd.edu/resource/food-safety-your-school-gardens-classrooms-and-greenhouses-fs-1077",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
