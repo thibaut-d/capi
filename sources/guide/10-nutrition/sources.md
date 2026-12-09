@@ -492,3 +492,28 @@ Lectures du 2026-12-09. Aucun retrait Crossref (`updated-by` absent) pour les tr
 - Aucune source lue ne décrit ni ne mesure le « chargement » du biochar avant emploi sur piment : la page le dit non prouvé.
 - Aucune source lue sur une fabrication de biochar sûre à la maison : la page ne la conseille pas.
 - La page « Fiches produit et dosages : Plagron Cocos A+B » du plan n'est pas écrite : le guide n'a pas de page de marque et n'affiche aucune dose de fabricant.
+
+## Pages « Chlore » et « Nickel, silicium et autres éléments discrets » (lot part6, 2026-12-10)
+
+Pictos, aucune photo. Aucune dose. Les trois pages « amendement ciblé » du plan ne sont pas écrites : le catalogue des amendements et « Amendement équilibré » couvrent déjà chaque matière ciblée.
+
+### Lues
+
+- [University of Wisconsin Extension, A3556, Soil and applied chlorine (Schulte, 1999)](https://corn.aae.wisc.edu/Management/pdfs/a3556.pdf) — **B** · PDF converti par `pdftotext` (`tmp/part6/wisc-a3556.txt`), texte entier · preuve du rôle en 1954, chlore et chlorure, manque rare, signes, toxicité et effet sel, pas de test de sol ; grandes cultures, Wisconsin.
+- [UF/IFAS, HS1191, Nickel nutrition in plants](https://ask.ifas.ufl.edu/publication/HS1191) — **B** · PDF converti (`tmp/conv-nutri-ni.txt`), texte entier · essentiel depuis 1987, uréase, signes sur pacanier et légumineuses, toxicité à 10 mg/kg de tissu, pH, zinc et cuivre ; pas de piment. Doses de nickel de la fiche non reprises.
+- [Texas A&M AgriLife Extension, Essential nutrients for plants](https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants) — **B** · relu (`tmp/el/tamu-nutrients.txt`) · tableau 1 du chlorure, liste de cinq éléments rares dont nickel et silicium.
+- [Rutgers Cooperative Extension, FS1278, Silicon in plant nutrition](https://extension.rutgers.edu/fs1278) — **B** · WebFetch (résumé de la page par l'outil, pas copie du texte) · silicium non essentiel pour la plupart des plantes, riz et canne, terreaux de tourbe pauvres, sous-produits industriels et métaux lourds ; ne parle pas du piment.
+- [LSU AgCenter, Silicon's role in plant stress reduction and why this element is not used routinely](https://repository.lsu.edu/plantcrop_pubs/71) — **B** · résumé seul via WebFetch · sept raisons de non-emploi courant.
+- [Yang et coll. 2025, Nano-silica and pepper seedlings under waterlogging, BMC Plant Biol. 25:1511](https://pmc.ncbi.nlm.nih.gov/articles/PMC12590791/) — **A** · WebFetch, 100 000 premiers caractères sur 107 989 · un cultivar, une concentration, semis en pots sous inondation ; chiffres du résumé et des résultats parfois différents, donc aucun chiffre repris. Crossref : ni `updated-by` ni relation de retrait.
+- [Poison Control, Lawn chemicals](https://www.poison.org/articles/lawn-chemicals) — **B** · lecture déjà notée au lot conv-nutri.
+
+### Tentés sans succès (lot part6)
+
+- `https://homegarden-cahnr.media.uconn.edu/…/Chloride-as-an-essential-micronutrient-HT-4-23.pdf` (UConn) — 404. Non citée.
+- Kansas State MF2570 et Nebraska CropWatch sur le chlorure : vus seulement dans une liste de résultats de recherche, jamais ouverts. Non cités.
+
+### Limites (lot part6)
+
+- Aucune source lue sur le chlorure, le nickel ou le silicium pour un piment en pot (un seul essai sur semis de piment, nano-silice, inondation). Les pages le disent.
+- Aucune source lue ne donne la teneur en chlorure d'un terreau ou de l'eau du robinet : non dit.
+- Cobalt, sodium, vanadium : seulement la liste de Texas A&M, non détaillés.

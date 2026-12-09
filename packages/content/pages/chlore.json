@@ -1,0 +1,253 @@
+{
+  "id": "chlore",
+  "domain": "10-nutrition",
+  "title": {
+    "fr": "Chlore"
+  },
+  "level": 3,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que fait le chlorure, pourquoi son manque est rare et pourquoi on n’en ajoute pas."
+  },
+  "brief": {
+    "fr": "Fiche élément, niveau 3 : Wisconsin A3556 (B, grandes cultures) et Texas A&M (B). Distingue chlore du robinet (voir chlore-et-chloramine) et chlorure nutriment. Manque rare, rien sur piment ni pot. Aucune dose, aucun produit."
+  },
+  "body": [],
+  "related": [
+    "chlore-et-chloramine",
+    "eau-du-robinet",
+    "oligoelements",
+    "potassium",
+    "accumulation-de-sels",
+    "bords-des-feuilles-bruns",
+    "exces-d-engrais",
+    "feuilles-jaunes",
+    "corriger-une-carence-verifier-avant-d-agir",
+    "lire-une-etiquette-d-engrais",
+    "produits-de-culture-et-securite",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
+  ],
+  "tags": [
+    "nutrition",
+    "oligoélément",
+    "chlore",
+    "chlorure"
+  ],
+  "screens": [
+    {
+      "id": "chlore-ou-chlorure",
+      "icon": "flask",
+      "title": {
+        "fr": "Chlore ou chlorure ?"
+      },
+      "text": {
+        "fr": "Le chlore de l’eau du robinet sert à la désinfecter. Pour la plante, c’est le chlorure, un sel dissous dans la terre, qui compte."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "L’eau du robinet et la chloramine ont leur page : « Chlore et chloramine »."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Wisconsin : les mots chlore et chlorure sont souvent confondus. Le chlore gazeux (Cl₂), utilisé pour purifier l’eau, n’existe pas dans la nature et est très réactif. Le chlorure, non réactif, est la forme présente dans le sol et celle qui concerne la culture. Texas A&M écrit « chlorine » pour l’élément et « chloride » pour l’ion que la racine prend. Cette fiche parle de l’élément nutritif. Pour le désinfectant de l’eau, voir « Chlore et chloramine »."
+        },
+        "sources": [
+          {
+            "label": "University of Wisconsin Extension, A3556, Soil and applied chlorine (Schulte, 1999)",
+            "url": "https://corn.aae.wisc.edu/Management/pdfs/a3556.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Texas A&M AgriLife Extension, Essential nutrients for plants",
+            "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-il-fait",
+      "icon": "leaf",
+      "title": {
+        "fr": "À quoi il sert"
+      },
+      "text": {
+        "fr": "Le chlorure aide la plante dans la photosynthèse, la fabrication de l’énergie à partir de la lumière. Il joue aussi sur l’eau dans les cellules."
+      },
+      "details": {
+        "text": {
+          "fr": "Wisconsin : le chlore n’a été prouvé essentiel qu’en 1954, quand des chercheurs ont purifié le milieu de culture. La plante le prend sous forme de chlorure et en a besoin pour certaines réactions de la photosynthèse. Son absorption joue sur l’hydratation des cellules et équilibre les charges positives pendant le transport des ions. Texas A&M (tableau 1) : chlorure, entrée par interception racinaire, rôle dans la formation de la chlorophylle, l’activité des enzymes et le développement des cellules, environ 0,01 pour cent de la plante. Ces fiches ne parlent pas du piment."
+        },
+        "sources": [
+          {
+            "label": "University of Wisconsin Extension, A3556, Soil and applied chlorine (Schulte, 1999)",
+            "url": "https://corn.aae.wisc.edu/Management/pdfs/a3556.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Texas A&M AgriLife Extension, Essential nutrients for plants",
+            "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quand-il-manque",
+      "icon": "search",
+      "title": {
+        "fr": "Un manque, très rare"
+      },
+      "text": {
+        "fr": "Un plant qui manque de chlorure flétrit plus vite et ses racines se ramifient trop. Ses feuilles peuvent prendre un reflet bronze."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Décrit : champs de grandes cultures"
+          },
+          {
+            "fr": "Mesuré sur un piment en pot : rien"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Wisconsin : le manque de chlore est rare aux États-Unis et inexistant dans le Wisconsin. Une réponse à un apport a été vue dans l’Oregon et les deux Dakota, des régions naturellement très riches en potassium. Signes d’un manque : la plante flétrit plus facilement, les racines latérales se ramifient trop, un bronzage des feuilles peut apparaître. La même fiche note que l’idéal en chlorure est inconnu pour la plupart des plantes. Aucune source lue ne décrit un manque sur piment ni en pot. Un flétrissement, un bronzage peuvent venir de bien d’autres causes : voir « Feuilles jaunes » et « Bords des feuilles bruns »."
+        },
+        "sources": [
+          {
+            "label": "University of Wisconsin Extension, A3556, Soil and applied chlorine (Schulte, 1999)",
+            "url": "https://corn.aae.wisc.edu/Management/pdfs/a3556.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d-ou-il-vient",
+      "icon": "drop",
+      "title": {
+        "fr": "D’où il vient"
+      },
+      "text": {
+        "fr": "Le chlorure est partout : eau de pluie près de la mer, fumier, engrais de potasse, eau d’arrosage. Une plante en manque rarement."
+      },
+      "details": {
+        "text": {
+          "fr": "Wisconsin : le chlorure est un « contaminant universel », présent dans l’eau de mer et les embruns, et les sols près des côtes en reçoivent par la pluie. Le fumier en contient, et l’engrais de potasse sous forme de chlorure de potassium apporte du chlorure en même temps que le potassium. Dans un pot, les apports de pluie et de fumier ne sont pas ceux d’un champ : aucune fiche lue ne donne la teneur d’un terreau ni celle de l’eau du robinet en chlorure. La page ne dit donc pas combien un pot en reçoit. Voir « Potassium » et « Lire une étiquette d’engrais »."
+        },
+        "sources": [
+          {
+            "label": "University of Wisconsin Extension, A3556, Soil and applied chlorine (Schulte, 1999)",
+            "url": "https://corn.aae.wisc.edu/Management/pdfs/a3556.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quand-il-y-en-a-trop",
+      "icon": "shield",
+      "title": {
+        "fr": "Trop, c’est surtout les sels"
+      },
+      "text": {
+        "fr": "Trop de chlorure vient d’un apport excessif de sels ou d’une eau d’arrosage très chargée. Souvent, le vrai problème est l’ensemble des sels, qui empêche la plante de boire."
+      },
+      "details": {
+        "text": {
+          "fr": "Wisconsin : la toxicité vient d’un apport excessif de sels de chlorure, d’une eau d’irrigation riche en chlorure (grave en région semi-aride), de sols salés naturellement, de déchets ou d’engrais très chlorurés ou de déversements. Le cation associé est autant responsable que le chlorure. Plus souvent qu’une vraie toxicité, c’est l’effet sel : l’eau du sol est si chargée que la plante ne peut plus s’en servir et flétrit. Cet effet n’est pas propre au chlorure mais celui de tous les ions dissous. Aucun seuil n’est repris : aucune fiche lue n’en donne pour un piment en pot. Voir « Accumulation de sels »."
+        },
+        "sources": [
+          {
+            "label": "University of Wisconsin Extension, A3556, Soil and applied chlorine (Schulte, 1999)",
+            "url": "https://corn.aae.wisc.edu/Management/pdfs/a3556.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verifier",
+      "icon": "scales",
+      "title": {
+        "fr": "Vérifie avant de penser chlorure"
+      },
+      "text": {
+        "fr": "Un plant qui flétrit ou jaunit n’a presque jamais un manque de chlorure. Cherche d’abord l’eau, les racines et les sels, avec un adulte."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Eau et racines : le pot est-il trempé ou sec à fond ?"
+          },
+          {
+            "fr": "Sels : demande à un adulte de mesurer la conductivité."
+          },
+          {
+            "fr": "Engrais : relis l’étiquette, sans rien ajouter."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Wisconsin : aucune interprétation d’analyse de sol pour le chlorure n’existe dans le Wisconsin, car un manque y est très improbable ; les cultures saines contiennent en général 70 à 100 ppm de chlore en poids sec mais peuvent en contenir 20 000 sans effet. Ces nombres ne servent pas à juger un piment en pot : aucune fiche lue ne donne de test fiable pour un terreau. L’ordre « eau, racines, sels » est celui de « Corriger une carence : vérifier avant d’agir ». Voir « Mesurer l’EC »."
+        },
+        "sources": [
+          {
+            "label": "University of Wisconsin Extension, A3556, Soil and applied chlorine (Schulte, 1999)",
+            "url": "https://corn.aae.wisc.edu/Management/pdfs/a3556.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "glove",
+      "title": {
+        "fr": "Un adulte, jamais à l’aveugle"
+      },
+      "text": {
+        "fr": "Aucun engrais n’est destiné à l’enfant. Un adulte lit l’étiquette, met des gants et range le produit fermé, hors de portée des enfants et des animaux."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte met des gants et lit l’étiquette."
+          },
+          {
+            "fr": "Rince tout de suite à l’eau, et appelle un adulte en même temps. Ne frotte pas ton œil. Voir la page « Que faire en cas de contact avec les yeux ? »."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne devine jamais la quantité d’un produit."
+          },
+          {
+            "fr": "Par prudence, ne mélange pas deux produits."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : un engrais peut irriter les yeux, le nez et la bouche et donner mal au ventre s’il est avalé ; garder le produit dans son emballage d’origine, hors de portée. Rincer la peau ou l’œil à l’eau courante 15 à 20 minutes, appeler le centre antipoison en cas d’ingestion. Cette fiche parle de produits de pelouse. Les gants et le non-mélange de deux produits sont donnés par prudence. Voir « Produits de culture et sécurité »."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (National Capital Poison Center), Lawn chemicals",
+            "url": "https://www.poison.org/articles/lawn-chemicals",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

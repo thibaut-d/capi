@@ -1,0 +1,295 @@
+{
+  "id": "nickel-silicium-et-autres-elements-discrets",
+  "domain": "10-nutrition",
+  "title": {
+    "fr": "Nickel, silicium et autres éléments discrets"
+  },
+  "level": 3,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras lequel du nickel et du silicium est essentiel, et pourquoi on n’en ajoute pas au pot."
+  },
+  "brief": {
+    "fr": "Page regroupée niveau 3 (nickel trop mince pour une page seule). Nickel : IFAS HS1191 (B), essentiel, uréase, rien sur piment. Silicium : Rutgers FS1278 (B), LSU (B), non essentiel ; un seul essai de piment, nano-silice sur semis sous inondation (Yang 2025, A, un cultivar, une concentration). Cobalt, sodium, vanadium : Texas A&M seulement. Aucune dose, aucun produit, nickel jamais ajouté."
+  },
+  "body": [],
+  "related": [
+    "oligoelements",
+    "azote",
+    "chlore",
+    "comprendre-le-ph",
+    "mesurer-le-ph",
+    "ph-trop-haut",
+    "exces-d-oligoelements-mn-zn-cu-fe",
+    "corriger-une-carence-verifier-avant-d-agir",
+    "comprendre-les-engrais",
+    "lire-une-etiquette-d-engrais",
+    "feuilles-jaunes",
+    "produits-de-culture-et-securite",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
+  ],
+  "tags": [
+    "nutrition",
+    "oligoélément",
+    "nickel",
+    "silicium",
+    "non essentiel"
+  ],
+  "screens": [
+    {
+      "id": "essentiel-ou-utile",
+      "icon": "scales",
+      "title": {
+        "fr": "Essentiel ou seulement utile ?"
+      },
+      "text": {
+        "fr": "Un élément est essentiel quand la plante ne peut pas finir son cycle sans lui. Le nickel l’est, le silicium ne l’est pas."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Nickel : essentiel, en minuscule quantité"
+          },
+          {
+            "fr": "Silicium : utile à certaines plantes, pas essentiel"
+          },
+          {
+            "fr": "Cobalt, sodium, vanadium : quelques plantes seulement"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UF/IFAS : un élément est essentiel si la plante ne boucle pas son cycle sans lui, si un autre élément ne peut pas le remplacer et s’il intervient directement dans son métabolisme ; le nickel remplit ces critères depuis 1987, et les contrôleurs d’engrais américains l’ont reconnu en 2004. Rutgers : le silicium n’est pas classé essentiel pour la plupart des plantes, avec les prêles et certaines algues pour exceptions. Texas A&M met le nickel dans une liste de cinq éléments dont, dit-il, très peu de plantes ont besoin : cobalt, nickel, silicium, sodium, vanadium. Les deux fiches se contredisent sur le nickel : la page suit UF/IFAS, la plus précise. Cobalt, sodium et vanadium ne sont pas détaillés ici, faute de lecture au-delà de cette liste."
+        },
+        "sources": [
+          {
+            "label": "UF/IFAS, HS1191, Nickel nutrition in plants",
+            "url": "https://ask.ifas.ufl.edu/publication/HS1191",
+            "grade": "B"
+          },
+          {
+            "label": "Rutgers Cooperative Extension, FS1278, Silicon in plant nutrition",
+            "url": "https://extension.rutgers.edu/fs1278",
+            "grade": "B"
+          },
+          {
+            "label": "Texas A&M AgriLife Extension, Essential nutrients for plants",
+            "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nickel-role",
+      "icon": "flask",
+      "title": {
+        "fr": "Le nickel aide l’urée"
+      },
+      "text": {
+        "fr": "Le nickel fait marcher une enzyme qui transforme l’urée, un composé azoté, en azote utilisable. C’est le besoin le plus petit de tous les éléments essentiels."
+      },
+      "details": {
+        "text": {
+          "fr": "UF/IFAS : le nickel entre dans huit enzymes, dont l’uréase, qui coupe l’urée en ammonium utilisable par la plante ; sans nickel, cette conversion est impossible. Le besoin est le plus bas des éléments essentiels, moins de 0,5 mg par kg de matière sèche. L’urée se forme dans le métabolisme normal, quelle que soit la source d’azote. La fiche décrit surtout des légumineuses et le pacanier ; elle ne parle pas du piment. Voir « Azote »."
+        },
+        "sources": [
+          {
+            "label": "UF/IFAS, HS1191, Nickel nutrition in plants",
+            "url": "https://ask.ifas.ufl.edu/publication/HS1191",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nickel-manque",
+      "icon": "search",
+      "title": {
+        "fr": "Un manque de nickel, jamais décrit"
+      },
+      "text": {
+        "fr": "Un manque de nickel est décrit sur le pacanier et des légumineuses, avec des bouts de feuilles morts. Personne ne l’a décrit sur un piment."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Décrit : pacanier, haricot, niébé"
+          },
+          {
+            "fr": "Mesuré sur un piment en pot : rien"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UF/IFAS : un manque donne des bouts de feuilles nécrosés, parfois jaunes ou bronzés, des feuilles en « oreille de souris » sur le pacanier. Il serait plus probable en sol à pH au-dessus de 6,7, ou après de gros apports de zinc ou de cuivre, ces éléments partageant le même chemin d’entrée. Ces notions viennent de champs et de vergers, pas de pots. La fiche dit que personne ne sait si le manque de nickel pose un problème dans les cultures : la page ne donne aucune fréquence. Les signes ressemblent à ceux d’un manque d’azote ou d’un autre souci : voir « Feuilles jaunes » et « Corriger une carence : vérifier avant d’agir »."
+        },
+        "sources": [
+          {
+            "label": "UF/IFAS, HS1191, Nickel nutrition in plants",
+            "url": "https://ask.ifas.ufl.edu/publication/HS1191",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nickel-pas-ajouter",
+      "icon": "shield",
+      "title": {
+        "fr": "Nickel : on n’en ajoute pas"
+      },
+      "text": {
+        "fr": "Un tout petit besoin laisse très peu de marge. La fiche note que trop de nickel est toxique, donc on n’en ajoute pas au pot."
+      },
+      "details": {
+        "text": {
+          "fr": "UF/IFAS : des teneurs de 10 mg par kg dans les tissus sont généralement toxiques pour les espèces ou variétés sensibles, et le tableau donne 10 à 83 pour le haricot ; le nickel de la fiche est apporté en pulvérisation très diluée sur de grandes cultures, au sol, ou par des boues d’épuration. Ces méthodes ne sont pas reprises : aucune source lue ne décrit un apport de nickel sur un piment en pot, et la page ne donne ni produit ni dose. La règle « n’en ajoute pas » est une prudence de la page, fondée sur l’étroitesse de la marge. Le nickel est aussi présent par traces dans le terreau et l’eau : la page ne dit pas combien."
+        },
+        "sources": [
+          {
+            "label": "UF/IFAS, HS1191, Nickel nutrition in plants",
+            "url": "https://ask.ifas.ufl.edu/publication/HS1191",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "silicium-utile",
+      "icon": "plant",
+      "title": {
+        "fr": "Silicium : un plus seulement"
+      },
+      "text": {
+        "fr": "Le silicium n’est pas essentiel. Il aiderait surtout des plantes comme le riz et la canne à sucre à mieux supporter certains stress."
+      },
+      "details": {
+        "text": {
+          "fr": "Rutgers : le silicium n’est pas classé essentiel pour la plupart des plantes. Beaucoup d’espèces, surtout des graminées, en prennent autant que des éléments majeurs. Le riz et la canne à sucre sont les cultures qui répondent le mieux, et la fiche cite des protections possibles contre la verse, la sécheresse, les températures extrêmes, la lumière ultraviolette, le sel et certaines maladies. LSU : malgré de nombreux travaux, le silicium n’est pas d’usage courant, faute notamment de test de sol validé, de reconnaissance comme élément essentiel et d’études économiques. Rutgers ne parle pas du piment."
+        },
+        "sources": [
+          {
+            "label": "Rutgers Cooperative Extension, FS1278, Silicon in plant nutrition",
+            "url": "https://extension.rutgers.edu/fs1278",
+            "grade": "B"
+          },
+          {
+            "label": "LSU AgCenter, Silicon’s role in plant stress reduction and why this element is not used routinely for managing plant health",
+            "url": "https://repository.lsu.edu/plantcrop_pubs/71",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "silicium-essai",
+      "icon": "science",
+      "title": {
+        "fr": "Un seul essai sur des semis"
+      },
+      "text": {
+        "fr": "Un essai en pots, sur un seul piment, a donné de meilleures levées et de meilleurs semis sous eau stagnante. Un seul essai ne dit pas quoi faire chez soi."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Une variété de piment, une seule concentration"
+          },
+          {
+            "fr": "Semis, sous eau stagnante, pas des plants adultes"
+          },
+          {
+            "fr": "Pas d’effet net sans le stress"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Yang et coll. 2025 (texte lu sur ses 100 000 premiers caractères sur 108 000) : Capsicum annuum, une variété, nano-silice à une seule concentration, en trempage des graines puis en pulvérisation sur les semis, en pots, avec quatre traitements par essai et trois répétitions. Sous inondation de 5 à 7 jours, les semis traités levaient mieux et avaient plus de racines et de chlorophylle que les semis inondés sans traitement. Sans stress, le traitement n’avait pas d’effet significatif sur la plupart des mesures. Limites notées : pas de dose-réponse, mécanismes en partie déduits, et des chiffres du résumé qui ne se retrouvent pas tous dans les résultats. Aucun chiffre n’est repris ici. Aucun retrait Crossref pour ce DOI. Ce produit, une nanoparticule de laboratoire, n’est pas conseillé."
+        },
+        "sources": [
+          {
+            "label": "Yang et al., Nano-silica and pepper seedlings under waterlogging, BMC Plant Biology 25:1511 (2025)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12590791/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "terreau-et-produits",
+      "icon": "pot",
+      "title": {
+        "fr": "Et le terreau ?"
+      },
+      "text": {
+        "fr": "Un terreau à base de tourbe contient très peu de silicium. Pour un piment en pot, aucun effet de l’ajouter n’est prouvé."
+      },
+      "details": {
+        "text": {
+          "fr": "Rutgers : les terreaux à base de tourbe apportent très peu de silicium, certains mélanges du commerce en sont enrichis, et des essais en serre ont montré des bénéfices sur des cultures qui ne sont pas des piments. La fiche déconseille les pulvérisations sur les feuilles, juge un apport continu aux racines plus utile, signale que des engrais issus de sous-produits industriels peuvent contenir des métaux lourds, et note qu’il n’y a pas de test de sol courant pour le silicium. La page ne donne aucun produit ni aucune dose, et ne conseille pas d’en ajouter."
+        },
+        "sources": [
+          {
+            "label": "Rutgers Cooperative Extension, FS1278, Silicon in plant nutrition",
+            "url": "https://extension.rutgers.edu/fs1278",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "glove",
+      "title": {
+        "fr": "Un adulte, avec un avis"
+      },
+      "text": {
+        "fr": "Pour tout produit contenant un de ces éléments, un adulte demande d’abord un avis. Il met des gants et lit l’étiquette."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte vérifie l’eau, les racines et le pH d’abord."
+          },
+          {
+            "fr": "Rince tout de suite à l’eau, et appelle un adulte en même temps. Ne frotte pas ton œil. Voir la page « Que faire en cas de contact avec les yeux ? »."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne devine jamais la quantité d’un produit."
+          },
+          {
+            "fr": "Par prudence, ne mélange pas deux produits."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Rutgers signale que des produits issus de sous-produits industriels peuvent dépasser les limites de métaux lourds. Poison Control : un engrais peut irriter les yeux, le nez et la bouche, et se range dans son emballage d’origine, hors de portée des enfants et des animaux ; la conduite pour les yeux suit « Que faire en cas de contact avec les yeux ? ». Les gants, le non-mélange de deux produits et la demande d’avis sont donnés par prudence. Voir « Produits de culture et sécurité »."
+        },
+        "sources": [
+          {
+            "label": "Rutgers Cooperative Extension, FS1278, Silicon in plant nutrition",
+            "url": "https://extension.rutgers.edu/fs1278",
+            "grade": "B"
+          },
+          {
+            "label": "Poison Control (National Capital Poison Center), Lawn chemicals",
+            "url": "https://www.poison.org/articles/lawn-chemicals",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
