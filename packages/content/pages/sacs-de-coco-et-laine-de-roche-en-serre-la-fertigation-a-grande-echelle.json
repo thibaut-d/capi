@@ -27,7 +27,10 @@
     "securite-electrique-et-eau",
     "drain-to-waste",
     "drainage",
-    "substrat"
+    "substrat",
+    "ec-entree-et-ec-sortie",
+    "goutte-a-goutte",
+    "drainage-et-eau-stagnante"
   ],
   "tags": [
     "fertigation",
@@ -69,14 +72,14 @@
       "id": "goutteur",
       "icon": "droplet",
       "title": {
-        "fr": "Un goutteur par plante"
+        "fr": "Un goutteur par plaque"
       },
       "text": {
-        "fr": "Un petit goutteur verse la solution nutritive plante par plante. En Floride, un guide cite environ 150 ml par arrosage pour une plaque."
+        "fr": "Un petit goutteur, un bec qui laisse tomber l’eau, verse la solution dans chaque plaque ou sac. En Floride, on cite environ 150 ml par arrosage."
       },
       "details": {
         "text": {
-          "fr": "UF/IFAS (HS786, légumes de serre en général, essais en laine de roche et en perlite) : la solution doit couler dans chaque plaque ou sac à environ 150 ml par arrosage, et l’uniformité du débit se vérifie sur toute la serre. Les goutteurs se posent sur un piquet au-dessus du substrat pour être inspectés, et un filtre de 150 mailles protège contre le bouchage. Ce guide ne parle pas du piment fort ; il ne donne pas de fréquence d’arrosage."
+          "fr": "UF/IFAS (HS786, légumes de serre en général, consignes pour la laine de roche et la perlite) : la solution doit couler dans chaque plaque ou sac à environ 150 ml par arrosage (le chiffre est celui d’une plaque ou d’un sac, pas d’une plante, et pas une quantité d’engrais), et l’uniformité du débit se vérifie sur toute la serre. Les goutteurs se posent sur un piquet au-dessus du substrat pour être inspectés, et un filtre de 150 mailles protège contre le bouchage. Ce guide ne parle pas du piment fort ; il ne donne pas de fréquence d’arrosage."
         },
         "sources": [
           {
@@ -98,7 +101,7 @@
       },
       "details": {
         "text": {
-          "fr": "UF/IFAS (HS786) : le drainage est en général d’environ 10 à 20 % de l’eau apportée ; l’EC de l’eau qui ressort ne devrait pas s’écarter de plus de 1,0 de celle de l’eau apportée ; une EC plus haute dans la plaque signale un arrosage insuffisant. Guide de l’Alberta (poivron) : environ 5 % de drainage au début, jusqu’à 30 % en été ; EC de la solution de 2,5 à 3,0, visée de 3,5 à 4,0 dans le substrat. Wageningen (GTB-1435, poivron) : drainage vers 30 % et EC du drainage gardée vers 4,5. Les sources ne s’accordent pas sur un chiffre : ce sont des repères de professionnels. Voir « EC en coco »."
+          "fr": "UF/IFAS (HS786) : le drainage est en général d’environ 10 à 20 % de l’eau apportée ; l’EC de l’eau qui ressort ne devrait pas s’écarter de plus de 1,0 de celle de l’eau apportée ; une EC plus haute dans la plaque signale un arrosage insuffisant. Guide de l’Alberta (poivron) : environ 5 % de drainage au début, jusqu’à 30 % en été ; EC de la solution de 2,5 à 3,0, visée de 3,5 à 4,0 dans le substrat. Wageningen (GTB-1435, poivron) : drainage vers 30 % et EC du drainage gardée vers 4,5. Les sources ne s’accordent pas sur un chiffre : ce sont des repères de professionnels. Wamser et coll. 2017 (grade A, poivron doux en coco, en serre) retient 10 à 20 % de drainage et une limite d’EC de 1,5 dS/m dans le substrat. Voir « EC en coco » et « EC entrée et EC sortie »."
         },
         "sources": [
           {
@@ -115,6 +118,11 @@
             "label": "Wageningen UR, Paprikateelt in de hooggeïsoleerde VenLow Energy kas (rapport GTB-1435, 2017, résumé et rapport lus)",
             "url": "https://edepot.wur.nl/413270",
             "grade": "B"
+          },
+          {
+            "label": "Wamser et coll. 2017, PLoS ONE 12(7) : drainage et solution nutritive de poivron doux en substrat de coco (résumé)",
+            "url": "https://doi.org/10.1371/journal.pone.0180529",
+            "grade": "A"
           }
         ]
       }
@@ -126,7 +134,7 @@
         "fr": "L’eau qui ressort, réutilisée"
       },
       "text": {
-        "fr": "Certaines serres récupèrent l’eau qui ressort et la désinfectent. Cela demande des appareils et des mesures sérieuses."
+        "fr": "Certaines serres récupèrent l’eau qui ressort et la désinfectent avec de l’ozone, un gaz qui tue les microbes. Cela demande des appareils et des mesures."
       },
       "details": {
         "text": {
@@ -153,16 +161,16 @@
         "fr": "Coco ou laine de roche ?"
       },
       "text": {
-        "fr": "Sur un poivron néerlandais, la laine de roche a donné 28,1 kg par m² et la coco 26,5 kg. Les auteurs l’expliquent par le pilotage du début."
+        "fr": "Sur un poivron néerlandais, la laine de roche a donné 28,1 kg de fruits par m² et la coco 26,5 kg. Les auteurs l’expliquent en partie par le pilotage du début."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Laine de roche : 28,1 kg par m²"
+            "fr": "Laine de roche : 28,1 kg de fruits par m²"
           },
           {
-            "fr": "Coco : 26,5 kg par m²"
+            "fr": "Coco : 26,5 kg de fruits par m²"
           },
           {
             "fr": "Poivron, une seule culture"
@@ -171,7 +179,7 @@
       },
       "details": {
         "text": {
-          "fr": "Wageningen (GTB-1416, résumé) : poivron Maranello, une culture, un site ; les auteurs attribuent le retard de la coco à un pilotage moins « génératif » dès le début. Qaryouti 2023 (résumé) : sur du poivron doux, un substrat à base de déchets de palmier a fait jeu égal avec la laine de roche. Tuckeldoe 2023 (résumé) : sur du poivron doux, la coco fertiguée a été comparée à la terre, pas à la laine de roche. Aucun de ces essais ne porte sur un piment fort. Voir « Hydroponie ou coco »."
+          "fr": "Wageningen (GTB-1416, résumé) : poivron Maranello, une culture, un site ; les auteurs attribuent en partie le retard de la coco à un pilotage moins « génératif » dès le début. Qaryouti 2023 (résumé) : sur du poivron doux, un substrat à base de déchets de palmier a donné le même rendement total que la laine de roche. Tuckeldoe 2023 (résumé) : sur du poivron doux, la coco fertiguée a été comparée à la terre, pas à la laine de roche. Aucun de ces essais ne porte sur un piment fort. Voir « Hydroponie ou coco »."
         },
         "sources": [
           {
@@ -199,7 +207,7 @@
         "fr": "La laine de roche pique"
       },
       "text": {
-        "fr": "La laine de roche irrite la peau et les yeux. Un adulte la coupe, avec des gants."
+        "fr": "La poussière de laine de roche pique la peau. Par prudence, un adulte la coupe, après l’avoir mouillée, avec des gants."
       },
       "block": {
         "kind": "callout",
@@ -232,13 +240,24 @@
         "fr": "Chez toi, en pot"
       },
       "text": {
-        "fr": "Un pot de coco, arrosé avec soin, reprend l’idée du sac de serre. Ni goutteur ni pompe ne sont nécessaires."
+        "fr": "Un pot de coco, arrosé avec soin, reprend l’idée du sac de serre. Tu peux arroser à la main, sans goutteur ni pompe."
       },
       "details": {
         "text": {
-          "fr": "C’est une transposition du guide, pas un résultat d’essai : aucune source lue ne compare un pot de coco à un sac de serre. Voir « Cultiver en coco » et « Arroser en coco ». Un goutteur ou une pompe se branche par un adulte, l’eau loin des prises : voir « Sécurité électrique et eau »."
+          "fr": "Idée du guide, par prudence : aucune source lue ne compare un pot de coco à un sac de serre. UF/IFAS (HS786) : dans les sacs, l’apport se règle jusqu’au point où l’eau ressort ; Wamser et coll. 2017 suit un poivron doux en coco, en serre. Voir « Cultiver en coco » et « Arroser en coco ». Un goutteur ou une pompe se branche par un adulte, l’eau loin des prises : voir « Sécurité électrique et eau »."
         },
-        "sources": []
+        "sources": [
+          {
+            "label": "UF/IFAS, Irrigation of Greenhouse Vegetables, Florida Greenhouse Vegetable Production Handbook (HS786)",
+            "url": "https://edis.ifas.ufl.edu/publication/CV264",
+            "grade": "B"
+          },
+          {
+            "label": "Wamser et coll. 2017, PLoS ONE 12(7) : drainage et solution nutritive de poivron doux en substrat de coco (résumé)",
+            "url": "https://doi.org/10.1371/journal.pone.0180529",
+            "grade": "A"
+          }
+        ]
       }
     },
     {
@@ -248,7 +267,7 @@
         "fr": "Ce qu’on ne sait pas"
       },
       "text": {
-        "fr": "Aucun essai lu ne compare la coco et la laine de roche sur un piment fort. Les chiffres viennent du poivron ou des légumes de serre."
+        "fr": "Personne n’a comparé la coco et la laine de roche sur un piment fort. Les chiffres viennent du poivron ou des légumes de serre."
       },
       "details": {
         "text": {
