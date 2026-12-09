@@ -1,0 +1,217 @@
+{
+  "id": "living-soil-en-pleine-terre",
+  "domain": "13-living-soil-et-no-till",
+  "title": {
+    "fr": "Sol vivant en pleine terre"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras comment nourrir un sol de jardin en place, et pourquoi cela se compte en saisons."
+  },
+  "brief": {
+    "fr": "Page du chapitre Sol vivant et pleine terre, niveau 2, universelle. Le sol en place ne se remplace pas : connaître sa terre (pages sol), peu de compost à la fois (Amender un sol), changement lent de la matière organique (UNL, B), gain modeste d’un apport de champignons sur un sol bio déjà cultivé (Koziol et Bever 2023, A, piment, Kansas). Ne redit pas Amender un sol, Cultiver en pleine terre, Arroser en pleine terre, Couverts végétaux, Chop and drop : renvoie. La page No-till n’est pas publiée : pas de renvoi. Aucune marque, aucune dose. Aucun essai trouvé sur un sol vivant suivi plusieurs saisons avec un piment."
+  },
+  "body": [],
+  "related": [
+    "cultiver-en-pleine-terre",
+    "amender-un-sol",
+    "preparer-le-sol",
+    "connaitre-son-sol-le-test-du-bocal",
+    "connaitre-son-sol-le-test-du-trou-d-eau",
+    "mesurer-le-ph",
+    "compost",
+    "arroser-en-pleine-terre",
+    "pourquoi-pailler",
+    "choisir-son-paillage",
+    "couverts-vegetaux",
+    "chop-and-drop",
+    "les-champignons-du-sol",
+    "le-coin-neglige-cultiver-sans-s-en-occuper",
+    "reconnaitre-un-sol-en-bonne-sante",
+    "utiliser-des-gants",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
+  ],
+  "tags": [
+    "sol vivant",
+    "pleine terre",
+    "jardin",
+    "amender",
+    "saisons"
+  ],
+  "screens": [
+    {
+      "id": "s-en-place",
+      "icon": "plant",
+      "title": {
+        "fr": "Un sol qu’on ne remplace pas"
+      },
+      "text": {
+        "fr": "En pleine terre, on ne remplit pas un bac. On nourrit la terre déjà là, et elle change peu à peu."
+      },
+      "details": {
+        "text": {
+          "fr": "Le contraste avec un bac est une déduction de la page : en bac on choisit la terre au départ, au jardin on part de celle qui existe, avec son argile ou son sable. Aucune étude lue ne suit un sol vivant de piment en pleine terre sur plusieurs saisons. Pour les bases, voir « Cultiver en pleine terre » et « Qu’est-ce que le living soil ? »."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "s-connaitre",
+      "icon": "search",
+      "title": {
+        "fr": "D’abord, connaître ta terre"
+      },
+      "text": {
+        "fr": "Regarde comment ta terre garde l’eau, et mesure son pH, c’est-à-dire son acidité. Ensuite seulement, on ajoute quelque chose."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Un adulte fait le test du trou d’eau"
+          },
+          {
+            "fr": "Mesure le pH de la terre"
+          },
+          {
+            "fr": "Choisis une seule chose à apporter"
+          },
+          {
+            "fr": "Regarde ce qui change avant d’en ajouter"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Voir « Amender un sol » : un test dit ce qui manque et ce qui est en trop, et on n’ajoute une poudre que si le test le dit. Voir aussi « Le test du bocal », « Le test du trou d’eau » et « Mesurer le pH ». Un sol argileux, sableux ou calcaire demande des gestes différents : « Sol argileux », « Sol sableux », « Sol calcaire »."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "s-compost",
+      "icon": "leaf",
+      "title": {
+        "fr": "Du compost, peu à la fois"
+      },
+      "text": {
+        "fr": "Étale un peu de compost mûr sur la terre. Laisse-le en surface sous un paillis, ou fais-le mêler par un adulte."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Du compost mûr"
+          },
+          {
+            "fr": "Un paillis par-dessus"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Un fumier frais près des racines"
+          },
+          {
+            "fr": "Bêcher une terre trop mouillée"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Voir « Amender un sol » (compost mûr, sombre et sans odeur forte, jamais de fumier frais près des racines, trop de matière organique peut nuire, les deux gestes de surface ou de mélange se pratiquent) et « Compost ». La page ne reprend aucune quantité. Voir « Pourquoi pailler ? » et « Choisir son paillage » pour couvrir la terre."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "s-lent",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Les gains sont lents"
+      },
+      "text": {
+        "fr": "Gagner 1 % de matière organique dans le sol prend plutôt une dizaine d’années qu’un an. Compte en saisons, pas en semaines."
+      },
+      "details": {
+        "text": {
+          "fr": "University of Nebraska-Lincoln (B) : un objectif de 1 % de matière organique en plus est « bien plus réaliste sur une décennie que sur un an », et 1 % par an à l’échelle d’un champ est jugé irréaliste. L’article parle de champs et de fumier de ferme, pas de piment ni de jardin : le sens pour un jardin est une déduction de la page. Il ne décrit pas de bénéfices rapides, la page n’en promet pas."
+        },
+        "sources": [
+          {
+            "label": "University of Nebraska-Lincoln, Building soil organic matter takes time",
+            "url": "https://water.unl.edu/article/animal-manure-management/building-soil-organic-matter-takes-time",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-champignons",
+      "icon": "flask",
+      "title": {
+        "fr": "Un sol déjà cultivé gagne peu"
+      },
+      "text": {
+        "fr": "Dans un sol de ferme bio, des champignons du sol ajoutés ont donné 2 à 8 % de plante en plus au piment. Le gain est petit."
+      },
+      "details": {
+        "text": {
+          "fr": "Koziol et Bever 2023, Microorganisms (A, résumé lu) : une saison dans une ferme en agriculture biologique à Lawrence, Kansas, cinq variétés de piment et cinq de tomate, inoculation de champignons de racine natifs. Biomasse totale du piment plus haute de 2 à 8 % selon la date de récolte, variable selon la variété. Un essai, une saison, un lieu. Que le gain soit plus petit dans un sol déjà vivant qu’en substrat neuf est une déduction de la page, aucune comparaison n’est lue. Voir « Les champignons du sol »."
+        },
+        "sources": [
+          {
+            "label": "Koziol et Bever 2023, Native mycorrhizal fungi and tomato and pepper in organically farmed soil, Microorganisms (résumé)",
+            "url": "https://doi.org/10.3390/microorganisms11082012",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-eau",
+      "icon": "droplet",
+      "title": {
+        "fr": "Arroser, c’est autre chose qu’en pot"
+      },
+      "text": {
+        "fr": "Un sol de jardin contient beaucoup de terre, donc il garde plus d’eau qu’un pot. Il s’arrose moins souvent, mais à fond."
+      },
+      "details": {
+        "text": {
+          "fr": "Voir « Arroser en pleine terre » (arrosage en profondeur, toucher la terre à 5 à 10 cm avant d’arroser, sol sableux ou argileux) et « Le coin négligé » pour les campagnols autour d’un paillis épais. Pour les couverts et le chop and drop en plein sol, voir « Couverts végétaux » et « Chop and drop »."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "s-securite",
+      "icon": "shield",
+      "title": {
+        "fr": "Gants, mains propres, compost mûr"
+      },
+      "text": {
+        "fr": "Un adulte met des gants pour toucher compost et poudres, et se lave les mains après. Aucun produit n’est pour l’enfant."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Si de la poussière, de la terre ou du liquide touche l’œil : rince tout de suite à l’eau, et appelle un adulte en même temps. Ne frotte pas ton œil (voir « Que faire en cas de contact avec les yeux ? »)."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "University of Maryland Extension, FS-1077 (B) : gants pour le compost, mains lavées après et avant de manger. Fumier, déchets d’animaux et restes de cuisine ne vont pas dans un compost de maison selon cette fiche. Voir « Amender un sol » pour demander l’origine d’un compost ou d’un fumier à un adulte."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, FS-1077, Food safety in your school gardens, classrooms and greenhouses",
+            "url": "https://extension.umd.edu/resource/food-safety-your-school-gardens-classrooms-and-greenhouses-fs-1077",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

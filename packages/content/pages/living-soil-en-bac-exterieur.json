@@ -1,0 +1,255 @@
+{
+  "id": "living-soil-en-bac-exterieur",
+  "domain": "13-living-soil-et-no-till",
+  "title": {
+    "fr": "Sol vivant en bac extérieur"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que soleil, pluie et petites bêtes changent pour un sol vivant en bac dehors."
+  },
+  "brief": {
+    "fr": "Page du chapitre Sol vivant et pleine terre, niveau 2, universelle. Dehors : chaleur d’un contenant sombre (Witcher 2020, A, arbuste), eau d’un pot en tissu (Million et Yeager 2022, A), eau qui reste au fond d’un bac (Purdue, B), cloportes (UC IPM, B). Ne répète pas Sol vivant en bac intérieur (moucherons, poids, paillis léger), Le pot qui chauffe au soleil, Drainage : renvoie. Aucune marque, aucune dose. Schindler 2019 (arthropodes de toits verts) non rouvert : non cité. Aucun essai trouvé sur un sol vivant en bac dehors avec un piment."
+  },
+  "body": [],
+  "related": [
+    "living-soil-en-bac-interieur",
+    "living-soil-sur-dalle-beton",
+    "le-pot-qui-chauffe-au-soleil",
+    "pots-textiles-ou-plastique",
+    "drainage-et-eau-stagnante",
+    "proteger-de-la-pluie",
+    "arroser-un-living-soil",
+    "le-test-du-poids-du-pot",
+    "choisir-son-paillage",
+    "ramasser-ses-amendements-dehors-sans-ramener-de-parasites",
+    "cultiver-en-pot-exterieur",
+    "sol-vivant-en-petit-pot-possible",
+    "utiliser-des-gants",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
+  ],
+  "tags": [
+    "sol vivant",
+    "extérieur",
+    "bac",
+    "soleil",
+    "pluie"
+  ],
+  "screens": [
+    {
+      "id": "s-dehors",
+      "icon": "sun",
+      "title": {
+        "fr": "Ce que le dehors change"
+      },
+      "text": {
+        "fr": "Dehors, le bac reçoit le soleil, la pluie et le vent. Les règles du sol vivant restent les mêmes, mais l’eau et la chaleur bougent plus."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Soleil"
+          },
+          {
+            "fr": "Pluie"
+          },
+          {
+            "fr": "Vent"
+          },
+          {
+            "fr": "Petites bêtes"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune étude lue ne suit un sol vivant dans un bac extérieur avec un piment. Cette page assemble des mesures faites sur des arbustes en pot et des fiches d’extension, et le dit à chaque écran. Pour construire le bac et le démarrer, voir « Construire un living soil » et « Démarrer un living soil ». Pour le côté enfermé d’une pièce, voir « Sol vivant en bac intérieur »."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "s-chaleur",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Un bac sombre chauffe longtemps"
+      },
+      "text": {
+        "fr": "Dans un essai sur des arbustes en pot, les pots noirs sont restés plus longtemps très chauds que les pots blancs. Un bac clair chauffe moins."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un bac de couleur claire"
+          },
+          {
+            "fr": "Un adulte regarde si le côté du bac reçoit le plein soleil"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Un bac noir en plein soleil sans y avoir pensé"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Witcher et coll. 2020 (A, résumé lu) : thuyas Green Giant en pots noirs, blancs ou à parois perforantes, à deux endroits, dans de l’écorce de pin avec ou sans tourbe. La zone des racines a été la plus chaude dans les pots noirs, qui sont restés au-dessus de 38 °C et de 46 °C plus longtemps (15 % et 17 % de plus que les pots blancs et perforants). Les plus grandes plantes poussaient dans des pots blancs avec le mélange à la tourbe. Ce sont des arbustes en pépinière, pas un piment ni un sol vivant : la « consigne » de choisir un bac clair est une déduction de la page. Voir « Le pot qui chauffe au soleil » pour les pistes et ce qu’on ne sait pas."
+        },
+        "sources": [
+          {
+            "label": "Witcher, Pickens et Blythe 2020, Container type, substrate and root zone temperature, Horticulturae (résumé)",
+            "url": "https://doi.org/10.3390/horticulturae6020022",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-eau",
+      "icon": "droplet",
+      "title": {
+        "fr": "Un bac ouvert boit plus"
+      },
+      "text": {
+        "fr": "Dans un essai sur des arbustes, un pot en tissu a demandé 66 % d’eau en plus qu’un pot en plastique. Il a aussi gardé la terre plus fraîche."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte soupèse le bac avant d’arroser"
+          },
+          {
+            "fr": "Touche la terre avec ton doigt"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Arroser sans regarder, parce qu’il a plu hier"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Million et Yeager 2022, HortScience (A, résumé lu) : houx nains en pots en tissu ou en plastique. Le tissu a demandé 66 % d’irrigation de plus, a réduit de 6 °C la température maximale de la terre près de la paroi et la perte d’azote de 30 % dans l’eau de drainage. Rien n’est mesuré sur un piment ni en sol vivant. Dehors, soleil et vent s’ajoutent : voir « Arroser un living soil », « Le test du poids du pot » et « Pots textiles ou plastique »."
+        },
+        "sources": [
+          {
+            "label": "Million et Yeager 2022, Fabric containers and irrigation demand, HortScience (résumé)",
+            "url": "https://doi.org/10.21273/HORTSCI16570-22",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-pluie",
+      "icon": "droplet",
+      "title": {
+        "fr": "Un fond reste mouillé"
+      },
+      "text": {
+        "fr": "Même avec des trous, un peu d’eau reste au fond d’un bac. Dans un bac bas, ce fond mouillé pèse plus dans toute la terre."
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue, Controlled Environment Agriculture (B) : une partie de la terre au fond d’un contenant ne se vide jamais, car la gravité y agit peu. Cette « zone d’eau perchée » n’a presque pas d’air. Elle prend plus de place, en proportion, quand le contenant est moins haut. La page ne parle pas de graviers au fond : voir « Drainage et eau stagnante », qui dit qu’ils n’aident guère. Si l’eau reste en flaque après une pluie, voir aussi « Protéger de la pluie »."
+        },
+        "sources": [
+          {
+            "label": "Purdue, Pore space in soilless substrates",
+            "url": "https://www.purdue.edu/hla/sites/cea/?p=2120",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-betes",
+      "icon": "eye",
+      "title": {
+        "fr": "Des cloportes sous le paillis"
+      },
+      "text": {
+        "fr": "Les cloportes aiment la terre humide et les restes qui pourrissent. Ils mangent surtout des restes, mais peuvent grignoter un fruit posé sur la terre mouillée."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Garde les fruits en l’air, loin de la terre mouillée"
+          },
+          {
+            "fr": "Arrose tôt dans la journée"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Un paillis épais collé à la tige"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM (B) : cloportes et aselles se nourrissent surtout de matière qui se décompose, mais peuvent aussi mordre semis, jeunes racines, feuilles du bas et fruits qui touchent la terre mouillée. Ils aiment l’humidité et la matière en décomposition, surtout contre les plantes. La fiche conseille de garder les fruits loin de la terre humide, d’arroser tôt pour que la surface sèche le soir et d’éloigner compost et paillis des plantes. Un paillis garde pourtant l’eau : voir « Choisir son paillage ». Aucune étude lue ne mesure ces bêtes dans un bac de sol vivant."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pillbugs and sowbugs",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/pillbugs-and-sowbugs/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-ramasser",
+      "icon": "package",
+      "title": {
+        "fr": "Ce qu’on ramasse dehors"
+      },
+      "text": {
+        "fr": "Des feuilles ou de l’herbe ramassées dehors peuvent ramener des parasites ou un produit qui tue les herbes. Lis « Ramasser ses amendements dehors sans ramener de parasites »."
+      },
+      "details": {
+        "text": {
+          "fr": "Cette page publiée traite le point avec ses sources. Un bac dehors n’est pas protégé pour autant : le danger vient de la matière ramassée, pas du lieu. Aucune source lue ne dit qu’un bac extérieur dispense de ces précautions."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "s-securite",
+      "icon": "shield",
+      "title": {
+        "fr": "Gants, poids et mains propres"
+      },
+      "text": {
+        "fr": "Un adulte met des gants pour toucher compost et poudres, et se lave les mains après. Un adulte déplace le bac plein."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Si de la poussière, de la terre ou du liquide touche l’œil : rince tout de suite à l’eau, et appelle un adulte en même temps. Ne frotte pas ton œil (voir « Que faire en cas de contact avec les yeux ? »)."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "University of Maryland Extension, FS-1077 (B) : gants pour manipuler le compost, mains lavées après et avant de manger. Un bac plein et mouillé est lourd : calcul de la page sans source, voir « Le test du poids du pot » et « Cultiver en pot à l’extérieur ». Sur un balcon, voir « Sol vivant sur dalle béton ». Aucun produit n’est destiné à l’enfant."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, FS-1077, Food safety in your school gardens, classrooms and greenhouses",
+            "url": "https://extension.umd.edu/resource/food-safety-your-school-gardens-classrooms-and-greenhouses-fs-1077",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

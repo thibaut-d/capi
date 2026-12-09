@@ -1,0 +1,190 @@
+{
+  "id": "living-soil-sur-dalle-beton",
+  "domain": "13-living-soil-et-no-till",
+  "title": {
+    "fr": "Sol vivant sur dalle béton"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras quoi vérifier avant de poser un bac de sol vivant sur du béton : poids, eau, chaleur."
+  },
+  "brief": {
+    "fr": "Page du chapitre Sol vivant et pleine terre, niveau 2, universelle. Poids du bac plein (calcul de la page, aucune source de chiffre : Arkansas en 403, résultats de recherche non autoritatifs non repris), avis d’un professionnel pour un balcon ou un toit (renvoi vers Cultiver sur un toit et Cultiver en bac potager), eau qui s’écoule (Purdue, B), chaleur d’un contenant sombre (Witcher 2020, A, arbuste). Aucune mesure sur un sol vivant ni sur du béton. Aucune marque, aucune dose."
+  },
+  "body": [],
+  "related": [
+    "living-soil-en-bac-exterieur",
+    "living-soil-en-bac-interieur",
+    "cultiver-en-bac-potager",
+    "cultiver-en-pot-exterieur",
+    "cultiver-sur-un-toit",
+    "le-test-du-poids-du-pot",
+    "quel-volume-de-pot",
+    "drainage-et-eau-stagnante",
+    "le-pot-qui-chauffe-au-soleil",
+    "proteger-du-vent",
+    "utiliser-des-gants",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
+  ],
+  "tags": [
+    "sol vivant",
+    "dalle",
+    "béton",
+    "balcon",
+    "terrasse",
+    "poids"
+  ],
+  "screens": [
+    {
+      "id": "s-poids",
+      "icon": "scales",
+      "title": {
+        "fr": "Le poids passe en premier"
+      },
+      "text": {
+        "fr": "Un litre d’eau pèse un kilo, et la terre en garde beaucoup. Un bac plein de sol vivant mouillé est donc très lourd."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte choisit la place du bac avant de le remplir"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Déplacer un bac plein et mouillé"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Calcul de la page, sans source : un litre d’eau pèse un kilo, un bac de quelques dizaines de litres de terre humide pèse plusieurs dizaines de kilos. Un chiffre précis par litre de terre aurait demandé une fiche de l’Université d’Arkansas : elle répond en erreur 403 et n’a pas été lue, donc aucun chiffre n’est repris. Voir « Le test du poids du pot » et « Quel volume de pot ? ». Un grand volume est utile à un sol vivant, mais plus il est grand, plus il pèse : voir « Sol vivant en petit pot : possible ? »."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "s-sol-ou-etage",
+      "icon": "pin",
+      "title": {
+        "fr": "Au sol ou à l’étage ?"
+      },
+      "text": {
+        "fr": "Une dalle posée sur le sol et un balcon d’étage ne se ressemblent pas. Pour un balcon ou un toit, un adulte demande l’avis d’un professionnel."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte demande au propriétaire ou au syndic si le balcon porte un bac plein"
+          },
+          {
+            "fr": "Un adulte fait vérifier par un professionnel en cas de doute"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Poser un grand bac sur un balcon sans avoir demandé"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Voir « Cultiver sur un toit » et « Cultiver en bac potager » : un toit ou un balcon ne porte qu’un poids limité, le propriétaire ou le syndic dit s’il peut porter des pots, et un ingénieur ou un expert du bâtiment peut vérifier en cas de doute. Les chiffres de charge de balcon trouvés en ligne viennent de sites non spécialisés : la page ne les reprend pas. Aucun chiffre n’est donné ici pour ta dalle."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "s-eau",
+      "icon": "droplet",
+      "title": {
+        "fr": "Où va l’eau qui sort ?"
+      },
+      "text": {
+        "fr": "Sur du béton, l’eau d’un bac plein coule sur la dalle, parfois chez le voisin du dessous. Prévois où elle ira avant de poser le bac."
+      },
+      "details": {
+        "text": {
+          "fr": "Voir « Cultiver en bac potager » (sur une dalle, l’eau doit trouver une sortie par des trous percés par un adulte, et ne pas couler chez le voisin du dessous) et « Cultiver en pot à l’extérieur » (soucoupe vidée après quelques heures). Purdue (B) : même troué, un contenant garde un fond mouillé qui ne se vide pas : un bac sans sortie pour l’eau reste donc plus mouillé encore. Voir « Drainage et eau stagnante »."
+        },
+        "sources": [
+          {
+            "label": "Purdue, Pore space in soilless substrates",
+            "url": "https://www.purdue.edu/hla/sites/cea/?p=2120",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-cales",
+      "icon": "cube",
+      "title": {
+        "fr": "Des cales sous le bac"
+      },
+      "text": {
+        "fr": "Par prudence, pose le bac sur des cales basses et larges. L’eau peut sortir par-dessous et l’air passe sous le fond."
+      },
+      "details": {
+        "text": {
+          "fr": "Prudence de la page, reprise de « Cultiver en pot à l’extérieur » (cales basses et larges pour que l’air passe dessous). Aucune étude lue ne compare un bac sur cales et un bac posé à plat sur du béton, ni pour l’eau ni pour la vie du sol. Un bac sur cales plus haut offre plus de prise au vent : voir « Protéger du vent »."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "s-chaleur",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Le soleil chauffe le bac"
+      },
+      "text": {
+        "fr": "Un sol dur renvoie la lumière et peut surchauffer un pot. Dans un essai sur des arbustes, les pots noirs sont restés plus longtemps très chauds que les blancs."
+      },
+      "details": {
+        "text": {
+          "fr": "Witcher et coll. 2020 (A, résumé lu) : zone des racines la plus chaude dans les pots noirs, au-dessus de 38 °C et de 46 °C plus longtemps (15 % et 17 % de plus que les pots blancs et perforants), chez des thuyas en pépinière. Le renvoi de la lumière par un sol dur vient de « Cultiver en pot à l’extérieur » : cette page n’a pas lu de mesure sur du béton. On ne sait pas si cette chaleur gêne la vie d’un sol vivant. Voir « Le pot qui chauffe au soleil »."
+        },
+        "sources": [
+          {
+            "label": "Witcher, Pickens et Blythe 2020, Container type, substrate and root zone temperature, Horticulturae (résumé)",
+            "url": "https://doi.org/10.3390/horticulturae6020022",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-securite",
+      "icon": "shield",
+      "title": {
+        "fr": "Gants et mains propres"
+      },
+      "text": {
+        "fr": "Un adulte met des gants pour toucher compost et poudres, et se lave les mains après. Il perce et porte tout ce qui est lourd."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Si de la poussière, de la terre ou du liquide touche l’œil : rince tout de suite à l’eau, et appelle un adulte en même temps. Ne frotte pas ton œil (voir « Que faire en cas de contact avec les yeux ? »)."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "University of Maryland Extension, FS-1077 (B) : gants pour le compost, mains lavées après. Percer un bac, soulever un bac plein : toujours un adulte. Un bac de terre sur un balcon près d’une barrière peut tomber : voir « Cultiver en pot à l’extérieur ». Aucun produit n’est destiné à l’enfant."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, FS-1077, Food safety in your school gardens, classrooms and greenhouses",
+            "url": "https://extension.umd.edu/resource/food-safety-your-school-gardens-classrooms-and-greenhouses-fs-1077",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
