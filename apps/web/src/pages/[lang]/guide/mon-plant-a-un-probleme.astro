@@ -41,13 +41,13 @@ const groups = entry ? doctorGroups(entry, lang, pathIds).map((group) => ({
 
   {groups.map((group) => (
     <section class="doctor-group" aria-labelledby={`doctor-${group.id}`} data-doctor-group={group.id}>
+      <h2 class="doctor-group__title" id={`doctor-${group.id}`}>{group.title}</h2>
       {group.picture && (
         <figure class="doctor-group__media">
           <img class="doctor-group__picture" src={group.picture.src} alt="" width={group.picture.width} height={group.picture.height} loading="lazy" decoding="async" />
           <ImageCredit label={group.picture.credit.label} href={group.picture.credit.href} title={group.picture.credit.title} />
         </figure>
       )}
-      <h2 class="doctor-group__title" id={`doctor-${group.id}`}>{group.title}</h2>
       <ul class="doctor-list">
         {group.symptoms.map((symptom) => (
           symptom.href ? (

@@ -31,6 +31,7 @@ type Props = {
   sourcesLabel: string;
 };
 const { screen: s, learnMoreLabel, sourcesLabel } = Astro.props;
+const titleIcon = !s.image && !s.comparison && !s.figure && s.block?.kind !== 'lookalikes' ? s.icon : undefined;
 ---
 
 <section class="screen" id={s.id} data-screen>
@@ -45,12 +46,15 @@ const { screen: s, learnMoreLabel, sourcesLabel } = Astro.props;
       <p class="screen__value">{s.figure.value}{s.figure.unit && <span class="screen__unit">{s.figure.unit}</span>}</p>
       <p class="screen__figure-label">{s.figure.label}</p>
     </div>
-  ) : !s.comparison && s.icon && s.block?.kind !== 'lookalikes' ? (
-    <div class="screen__figure screen__figure--icon"><span class="icon screen__figure-icon" aria-hidden="true" data-icon={s.icon}></span></div>
   ) : null}
 
-  <h2 class="screen__title">{s.title}</h2>
-  <p class="screen__text">{s.text}</p>
+  <header class="screen__intro">
+    <h2 class:list={['screen__title', { 'screen__title--with-icon': titleIcon }]}>
+      {titleIcon && <span class="icon" aria-hidden="true" data-icon={titleIcon}></span>}
+      <span>{s.title}</span>
+    </h2>
+    <p class="screen__text">{s.text}</p>
+  </header>
 
   {s.comparison && (
     <div class:list={['screen__comparison', { 'screen__comparison--three': s.comparison.length === 3 }]}>

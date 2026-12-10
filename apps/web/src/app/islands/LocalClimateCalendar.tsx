@@ -26,10 +26,12 @@ function ClimateReadout({city, lang, distance}: {city: LocalClimate; lang: AppLa
   const hasNights = city.months.every(({tn}) => tn !== null);
   const hasFrostDates = city.lastFrost !== null || city.firstFrost !== null;
   return (
-    <div className="card stack local-climate__readout">
-      <h3 ref={heading} tabIndex={-1} className="text-title">{t('city', {name: city.name, country: city.country})}</h3>
-      {distance !== undefined && <p>{t('distance', {km: whole.format(distance)})}</p>}
-      {city.zone && <p>{t('zone', {zone: city.zone})}</p>}
+    <div className="local-climate__readout">
+      <header className="local-climate__place">
+        <h3 ref={heading} tabIndex={-1} className="local-climate__city">{t('city', {name: city.name, country: city.country})}</h3>
+        {distance !== undefined && <p className="text-muted">{t('distance', {km: whole.format(distance)})}</p>}
+        {city.zone && <p>{t('zone', {zone: city.zone})}</p>}
+      </header>
       {city.frostDays === 0 && !hasFrostDates ? <p>{t('noFrost')}</p> : (
         <dl className="local-climate__summary">
           <div><dt>{t('lastFrost')}</dt><dd>{date(city.lastFrost)}</dd></div>
@@ -37,6 +39,7 @@ function ClimateReadout({city, lang, distance}: {city: LocalClimate; lang: AppLa
         </dl>
       )}
       {city.frostBasis !== 'unknown' && <p className="text-muted">{t(`frostBasis.${city.frostBasis}`)}</p>}
+      {hasNights && <p className="local-climate__warm">{t('warmNights', {low: warmMonths(12), high: warmMonths(15)})}</p>}
       <table className="local-climate__table">
         <caption>{t('months')}</caption>
         <thead><tr><th scope="col">{t('month')}</th><th scope="col">{t('night')}</th><th scope="col">{t('average')}</th></tr></thead>
@@ -49,7 +52,6 @@ function ClimateReadout({city, lang, distance}: {city: LocalClimate; lang: AppLa
           ))}
         </tbody>
       </table>
-      {hasNights && <p>{t('warmNights', {low: warmMonths(12), high: warmMonths(15)})}</p>}
       <details className="details">
         <summary className="details__head">{t('details')}</summary>
         <div className="details__body stack">
@@ -123,7 +125,7 @@ export function LocalClimateCalendar({lang}: {lang: AppLang}) {
 
   return (
     <section className="stack local-climate" aria-labelledby={`${id}-heading`}>
-      <h2 id={`${id}-heading`} className="text-title">{t('title')}</h2>
+      <h2 id={`${id}-heading`} className="local-climate__title">{t('title')}</h2>
       {error ? <p role="status">{t('error')}</p> : !cities ? <p role="status">{t('loading')}</p> : (
         <>
           <div className="field">
