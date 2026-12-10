@@ -522,4 +522,5 @@ Pictos, aucune photo. Aucune dose. Les trois pages « amendement ciblé » du pl
 
 - [Plagron, Cocos A & B](https://plagron.com/en/hobby/products/cocos-a-cocos-b) — D, notice lue sur le Web. Même quantité de chaque partie, plafond 4 mL/L pour chacune. Exemples pour 1, 5 et 10 L par conversion.
 - [Plagron, 100 % Coco](https://plagron.com/downloads/en/grow-schedule-100-coco) — D, PDF lu. La grille par phase concerne des plantes à fleurs et fruits en général, pas des essais sur le piment. Addition des deux solutions à l’eau, sans dosage de booster repris.
+- Relecture du 2026-12-10 : [Plagron, changement de formule Cocos A & B](https://plagron.com/en/hobby/news/improvement-recipe-cocos-a-b) — D, consigne du fabricant de garder les deux flacons de la même version. [Poison Control, Lawn chemicals](https://www.poison.org/articles/lawn-chemicals) — B, rinçage immédiat à l’eau en cas de contact d’un produit de jardin avec l’œil. Pages consultées sur le Web.
 - Droits : inspiration seule, aucune reproduction de la grille ni de visuels commerciaux.

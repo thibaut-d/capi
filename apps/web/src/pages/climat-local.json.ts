@@ -1,5 +1,6 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
+import { referenceFrostDay } from '@capi/content/schemas';
 import { gdd } from '@capi/domain';
 import type { LocalClimate } from '../lib/local-climate';
 
@@ -17,9 +18,12 @@ export const GET: APIRoute = async () => {
     const country = city.country ?? countries[id] ?? '';
     const ref = engine.get(key(city.name, country));
     const zone = zones.get(key(city.name, country));
-    const frost = ref && ref.lastFrost !== null && ref.firstFrost !== null && ref.frostBasis !== 'none'
-      ? {lastFrost: ref.lastFrost, firstFrost: ref.firstFrost, frostBasis: ref.frostBasis}
-      : {lastFrost: null, firstFrost: null, frostBasis: 'unknown' as const};
+    const observed = {lastFrost: referenceFrostDay(city.lastSpringFrost), firstFrost: referenceFrostDay(city.firstAutumnFrost)};
+    const frost = observed.lastFrost !== null || observed.firstFrost !== null
+      ? {...observed, frostBasis: 'measured' as const}
+      : ref?.frostBasis === 'estimated' && ref.lastFrost !== null && ref.firstFrost !== null
+        ? {lastFrost: ref.lastFrost, firstFrost: ref.firstFrost, frostBasis: ref.frostBasis}
+        : {...observed, frostBasis: 'unknown' as const};
     const annualHeat = city.gddYearDaily ?? (ref ? Math.round(gdd(ref.tm, 1, 365, 10)) : null);
     return [{
       id: `${id}/${city.id}/${city.name}`, name: city.name, country, lat: city.lat, lon: city.lon,

@@ -81,6 +81,20 @@ export const climateCityNormalsSchema = z.object({
 });
 export type ClimateCityNormals = z.infer<typeof climateCityNormalsSchema>;
 
+const frostMonths = ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'];
+
+/** Convertit la date civile des normales en jour de l’année, hors année bissextile. */
+export function referenceFrostDay(date: string | null | undefined): number | null {
+  if (!date) return null;
+  const [day, month] = date.split(' ');
+  const index = frostMonths.indexOf(month ?? '');
+  const number = Number(day);
+  if (index < 0 || !Number.isInteger(number) || number < 1 || number > new Date(Date.UTC(2021, index + 1, 0)).getUTCDate()) {
+    throw new Error(`Date de gel illisible : « ${date} »`);
+  }
+  return Math.round((Date.UTC(2021, index, number) - Date.UTC(2021, 0, 1)) / 86_400_000) + 1;
+}
+
 const climateCitySchema = z.union([climateCityMissingSchema, climateCityNormalsSchema]);
 
 export const climateNormalsSchema = z.object({

@@ -1,12 +1,13 @@
 import { describe, expect, it } from 'vitest';
-import { buildEngineCities, parseFrenchDay } from '../src/climate/engine-cities';
+import { referenceFrostDay } from '@capi/content/schemas';
+import { buildEngineCities } from '../src/climate/engine-cities';
 
 describe('engine.json', () => {
   it('lit les dates françaises', () => {
-    expect(parseFrenchDay('23 mars')).toBe(82);
-    expect(parseFrenchDay('1 déc.')).toBe(335);
-    expect(parseFrenchDay('10 févr.')).toBe(41);
-    expect(parseFrenchDay(null)).toBeNull();
+    expect(referenceFrostDay('23 mars')).toBe(82);
+    expect(referenceFrostDay('1 déc.')).toBe(335);
+    expect(referenceFrostDay('10 févr.')).toBe(41);
+    expect(referenceFrostDay(null)).toBeNull();
   });
   const cities = JSON.parse(buildEngineCities()) as { name: string; frostBasis: string; south: boolean; tn: number[]; lastFrost: number | null; firstFrost: number | null }[];
   it('toutes les villes à normales, sans les manquantes', () => {
