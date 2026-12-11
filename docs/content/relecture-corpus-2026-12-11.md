@@ -43,7 +43,7 @@ Le premier rapprochement parcourt les 2 025 lignes. Il utilise les identifiant
 
 ## Poursuite de la relecture pH, EC et hydroponie
 
-Les dossiers des deux chapitres ont reçu 88 nouvelles décisions et deux rapprochements précédemment partiels ont été revus. Les mesures d’EC en pleine terre et les cibles par stade restent partiellement traitées. Les fiches qui donnent une dimension précise pour un réservoir ou une valeur par stade demandent des essais dans des conditions comparables.
+Les dossiers des deux chapitres ont reçu 88 nouvelles décisions et deux rapprochements précédemment partiels ont été revus. Les cibles d’EC par stade restent partiellement traitées. Les fiches qui donnent une dimension précise pour un réservoir ou une valeur par stade demandent des essais dans des conditions comparables.
 
 - [Solution nutritive](../../packages/content/pages/solution-nutritive.json) réunit les deux mesures dans un même écran. Les cas se lisent par rapport aux plages d’un réservoir hydroponique. Même dans les plages, un plant qui va mal demande d’autres observations.
 - [Nettoyer un système](../../packages/content/pages/nettoyer-un-systeme.json) ajoute trois points de comparaison avant le nettoyage. Une zone verte éclairée, un film visqueux ou une croûte blanche orientent des vérifications différentes.
@@ -77,8 +77,8 @@ La quatrième passe documente les 1 012 lignes restées à relire. Le registre
 | État | Notions |
 | --- | ---: |
 | Couvertes par un guide existant | 1 471 |
-| Complétées dans les guides | 24 |
-| Partiellement couvertes | 303 |
+| Complétées dans les guides | 28 |
+| Partiellement couvertes | 299 |
 | À instruire | 156 |
 | Ressources, catalogue variétal ou autres chantiers en cours | 35 |
 | Autres cultures | 36 |
@@ -89,7 +89,7 @@ Trois compléments issus des fiches de diagnostic sont intégrés aux guides.
 - [Tige noire ou molle](../../packages/content/pages/tige-noire-ou-molle.json) précise quoi observer au collet. La base gonflée et fissurée du poivron cultivé hors sol est distinguée de la lésion humide qui s’étend. Le guide indique quand faire vérifier les racines.
 - [Botrytis](../../packages/content/pages/botrytis.json) ajoute une entrée sur l’attache du fruit. Le pédoncule brun et humide oriente l’observation vers la collerette, la texture et le duvet éventuel. Le guide [Fruits déformés](../../packages/content/pages/fruits-deformes.json) y renvoie.
 
-Les rapprochements partiels et les sujets à instruire totalisent 459 lignes. Les principaux ensembles portent sur la faune et les auxiliaires du jardin (127), la nutrition et les matières d’amendement (67), les recettes et la conservation (41), ainsi que le sol vivant et la pleine terre (38). Le registre précise les lacunes, dont des fiches d’espèces encore absentes, des chiffres de protocole propres à un matériel et des recettes dont la conservation demande une procédure testée.
+Les rapprochements partiels et les sujets à instruire totalisent 455 lignes. Les principaux ensembles portent sur la faune et les auxiliaires du jardin (127), la nutrition et les matières d’amendement (65), les recettes et la conservation (41), ainsi que le sol vivant et la pleine terre (37). Le registre précise les lacunes, dont des fiches d’espèces encore absentes, des chiffres de protocole propres à un matériel et des recettes dont la conservation demande une procédure testée.
 
 ## Compléments après le premier rapprochement
 
@@ -100,6 +100,9 @@ Les rapprochements partiels et les sujets à instruire totalisent 459 lignes. Le
 - [Accumulation de sels](../../packages/content/pages/accumulation-de-sels.json) distingue les sels dissous et l’excès de sodium échangeable dans un sol minéral. Le détail indique quelles mesures demander au laboratoire.
 - [Arroser un sol vivant](../../packages/content/pages/arroser-un-living-soil.json) donne un contrôle à plusieurs points, avant et après l’arrosage, pour repérer les zones qui restent sèches dans un bac.
 - [Fertilité du sol](../../packages/content/pages/fertilite-du-sol.json) précise quels matériaux peuvent retenir des ions positifs ou négatifs et pourquoi le pH et la méthode du laboratoire comptent pour comparer les résultats.
+- [Mesurer l’EC](../../packages/content/pages/mesurer-l-ec.json) donne une méthode de terrain sur un extrait de terre. [Accumulation de sels](../../packages/content/pages/accumulation-de-sels.json) indique quand choisir cette mesure, celle du drainage d’un pot ou celle d’un réservoir.
+- [Eau du robinet](../../packages/content/pages/eau-du-robinet.json) montre quelles lignes lire sur l’analyse pour le sodium et les chlorures. Le cas du poivron arrosé par aspersion documente le risque foliaire.
+- [Fertilité du sol](../../packages/content/pages/fertilite-du-sol.json) relie une croissance irrégulière à trois vérifications distinctes dans la zone touchée et une zone voisine. L’infiltration, les sels dissous et la réserve d’ions renseignent chacun sur une propriété du sol.
 
 ## Fiches en dehors du référentiel des guides
 

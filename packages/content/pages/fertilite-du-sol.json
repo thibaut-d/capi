@@ -22,6 +22,7 @@
     "connaitre-son-sol-le-test-du-bocal",
     "connaitre-son-sol-le-test-du-boudin",
     "connaitre-son-sol-le-test-du-trou-d-eau",
+    "mesurer-l-ec",
     "cultiver-en-pleine-terre",
     "nourrir-le-sol-plutot-que-la-plante"
   ],
@@ -112,6 +113,53 @@
           { "label": "USDA NRCS, National Agronomy Manual, partie 508 Soils, 2011", "url": "https://www.nrcs.usda.gov/sites/default/files/2022-10/National-Agronomy-Manual.pdf#page=230", "grade": "B" },
           { "label": "University of Georgia Cooperative Extension, Cation Exchange Capacity and Base Saturation", "url": "https://fieldreport.caes.uga.edu/publications/C1040/cation-exchange-capacity-and-base-saturation/", "grade": "B" },
           { "label": "University of Hawaiʻi CTAHR, Soil Nutrient Relationships, Anion Exchange", "url": "https://www3.ctahr.hawaii.edu/mauisoil/c_relationship.aspx", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "sels-reserve-et-infiltration",
+      "icon": "search",
+      "title": {
+        "fr": "Sels, réserve ou infiltration ?",
+        "en": "Salts, storage or infiltration?"
+      },
+      "text": {
+        "fr": "Quand un plant pousse mal, vérifie ce que ta mesure te dit. Un test de sels et une flaque répondent à deux questions différentes.",
+        "en": "When a plant grows poorly, check what each observation tells you. A salt test and a puddle answer different questions."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Sels dissous. L’EC d’un extrait de terre estime la quantité de sels qui passent dans l’eau.",
+            "en": "Dissolved salts. EC from a soil extract estimates how much salt goes into the water."
+          },
+          {
+            "fr": "Réserve possible. La CEC indique combien d’ions positifs l’argile et la matière organique peuvent retenir.",
+            "en": "Potential storage. CEC indicates how many positively charged ions clay and organic matter can hold."
+          },
+          {
+            "fr": "Passage de l’eau. Après une pluie, regarde si l’eau stagne ou ruisselle. Vérifie le drainage avec le test du trou d’eau.",
+            "en": "Water movement. After rain, look for ponding or runoff. Check drainage with a hole filled with water."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’eau qui traverse la zone des racines peut emporter des sels dissous si le sol draine. La capacité de rétention des ions renseigne sur une autre propriété. Une CEC élevée ne prouve ni que les nutriments utiles occupent cette réserve, ni que l’eau pénètre bien. Des piments qui poussent mal à un seul endroit invitent à comparer la zone touchée et une zone voisine, en observant l’eau et en prélevant la terre séparément.",
+          "en": "Water moving below the roots can carry dissolved salts away if the soil drains. Ion storage is a separate property. A high CEC cannot show which nutrients are held or how readily water enters the soil. If peppers struggle in one spot, compare it with a nearby area. Observe water movement and sample the soils separately."
+        },
+        "sources": [
+          {
+            "label": "University of Georgia Cooperative Extension, Cation Exchange Capacity and Base Saturation",
+            "url": "https://fieldreport.caes.uga.edu/publications/C1040/cation-exchange-capacity-and-base-saturation/",
+            "grade": "B"
+          },
+          {
+            "label": "University of California Davis, Water Quality Guidelines for Vegetable and Row Crops",
+            "url": "https://www.lawr.ucdavis.edu/water-quality-guidelines-vegetable-and-row-crops",
+            "grade": "B"
+          }
         ]
       }
     },

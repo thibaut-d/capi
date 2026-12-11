@@ -177,6 +177,58 @@
       }
     },
     {
+      "id": "sodium-et-chlorures",
+      "icon": "flask",
+      "title": {
+        "fr": "Sodium et chlorures dans l’eau",
+        "en": "Sodium and chloride in water"
+      },
+      "text": {
+        "fr": "Les sels dissous peuvent contenir du sodium et des chlorures. Si tu soupçonnes un excès, cherche ces deux lignes sur l’analyse de ton eau.",
+        "en": "Chloride is part of the dissolved salts. If you suspect an excess in your water, look for sodium and chloride on the test report."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "L’EC indique la quantité globale de sels dissous. Demande une analyse de l’eau pour connaître les deux teneurs séparément.",
+            "en": "EC indicates the overall level of dissolved salts. A water test can report both concentrations separately."
+          },
+          {
+            "fr": "En pot, les sels peuvent s’accumuler autour des racines. Un bord de feuille brun peut avoir plusieurs causes.",
+            "en": "In pots, salts can build up around roots. Brown leaf edges can have several causes."
+          },
+          {
+            "fr": "Si une eau riche en sels mouille le feuillage, passe à l’arrosage au pied. Vérifie aussi l’eau utilisée.",
+            "en": "If salty water wets the leaves, water at the base instead. Check the water source too."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les chlorures (Cl⁻) sont utiles à la plante en très petite quantité. Il s’agit d’ions dissous, distincts du chlore et des chloramines utilisés pour désinfecter l’eau. En excès, ils peuvent être absorbés par les racines ou entrer par les feuilles mouillées. L’Université de Californie décrit des brûlures sur les bords des feuilles âgées de poivrons arrosés par aspersion avec une eau chargée en sels. L’arrosage au pied évite ce contact, mais l’eau apporte toujours ses sels aux racines. Pour interpréter le résultat, précise au laboratoire si tu cultives en pot ou en pleine terre et comment tu arroses.",
+          "en": "Plants need a small amount of chloride (Cl⁻). These dissolved ions are distinct from chlorine and chloramines used to disinfect water. Excess chloride can be taken up by roots or absorbed by wet leaves. The University of California describes edge burn on older pepper leaves exposed to salty sprinkler water. Watering at the base avoids wetting leaves, but the water still carries salts to the roots. Tell the lab whether you grow in pots or in the ground and how you water so it can interpret the results."
+        },
+        "sources": [
+          {
+            "label": "FAO, Water quality for agriculture, Toxicity problems",
+            "url": "https://www.fao.org/4/t0234e/T0234E05.htm",
+            "grade": "B"
+          },
+          {
+            "label": "New Mexico State University Extension, Irrigation Water Analysis and Interpretation",
+            "url": "https://pubs.nmsu.edu/_w/W102/index.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of California Davis, Water Quality Guidelines for Vegetable and Row Crops",
+            "url": "https://www.lawr.ucdavis.edu/water-quality-guidelines-vegetable-and-row-crops",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "verifier",
       "icon": "magnifier",
       "title": {

@@ -8,7 +8,7 @@
   "scope": "universel",
   "status": "published",
   "summary": {
-    "fr": "Tu mesureras l'EC d'une solution ou d'un substrat sans comparer des nombres obtenus par des méthodes différentes."
+    "fr": "Tu sauras mesurer l’EC dans l’eau, le terreau ou la terre du jardin et comparer les résultats."
   },
   "brief": {
     "fr": "Mesurer l'EC : régler avant (Purdue HO-286, UMass), mesure directe dans un bac (UMass, OSU), EC qui trompe dans une solution recyclée (Purdue), pot : pas de stylo planté, runoff, pour-through, extrait 1:2 (UMass, Purdue, NC State), un chiffre dépend de la méthode (Purdue tableau 1), température et unités (ARS, Purdue), sécurité. Aucune cible chiffrée ici : voir ec-en-hydroponie. Cohérent avec comprendre-l-ec, calibrer-un-ec-metre, ms-cm-ppm-500-ppm-700-les-unites-de-l-ec."
@@ -211,6 +211,58 @@
           {
             "label": "NC State Extension, The Pour-Through Extraction Procedure (AG-717-W)",
             "url": "https://content.ces.ncsu.edu/pdf/the-pour-through-extraction-proc/2014-09-29/the-pour-through-extraction-procedure-a-nutrient-management-tool-for-nursery-crops.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "en-pleine-terre",
+      "icon": "flask",
+      "title": {
+        "fr": "Mesure en pleine terre",
+        "en": "Measure salinity in garden soil"
+      },
+      "text": {
+        "fr": "Pour estimer les sels solubles du sol, mesure un mélange d’eau distillée et de terre. Garde la même préparation pour comparer deux endroits.",
+        "en": "To estimate soluble salts in soil, measure a mix of distilled water and soil. Use the same preparation to compare two areas."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Prélève de la terre à la même profondeur dans la zone qui va mal et dans une zone voisine. Garde-les séparées.",
+            "en": "Take soil at the same depth in the struggling area and a nearby area. Keep the samples separate."
+          },
+          {
+            "fr": "Pour chaque échantillon, mélange 50 g de terre à 250 mL d’eau distillée. Agite bien.",
+            "en": "For each sample, mix 50 g of soil with 250 mL of distilled water. Shake well."
+          },
+          {
+            "fr": "Mesure le liquide avec le stylo étalonné. Note le résultat, son unité et la méthode 1:5.",
+            "en": "Measure the liquid with your calibrated meter. Record the reading, the unit and the 1:5 method."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le guide d’Australie-Occidentale décrit cette mesure de terrain. Le laboratoire peut utiliser un autre extrait, comme celui de la pâte de sol saturée en eau, noté ECe. Ici, le rapport de 1 à 5 correspond à 50 g de terre pour 250 mL d’eau. Compare des mesures préparées de la même façon et demande au laboratoire un repère adapté à sa méthode. Le service de recherche de l’USDA déconseille les conversions fixes entre extraits. Ce chiffre estime les sels solubles. Pour savoir quels sels sont présents ou si le sol manque d’un nutriment, il faut d’autres mesures.",
+          "en": "The Western Australian guide describes this field test. A lab may use a different extract, such as a saturated soil paste extract, reported as ECe. Here, the 1:5 ratio means 50 g of soil per 250 mL of water. Compare readings prepared the same way and ask the lab for guidance suited to its method. USDA researchers advise against fixed conversions between extracts. The reading estimates soluble salts. Other tests can identify the salts or show whether a nutrient is missing."
+        },
+        "sources": [
+          {
+            "label": "Western Australia DPIRD, A simple guide for describing soils, Soil salinity",
+            "url": "https://www.agric.wa.gov.au/sites/gateway/files/A%20simple%20guide%20for%20describing%20soils%20%28PDF%204.3MB%29.pdf#page=23",
+            "grade": "B"
+          },
+          {
+            "label": "USDA ARS, Corwin et Lesch, Protocols for Field-scale Mapping of Soil Salinity",
+            "url": "https://www.ars.usda.gov/ARSUserFiles/20360500/pdf_pubs/P2348.pdf#page=21",
+            "grade": "B"
+          },
+          {
+            "label": "University of California Davis, Water Quality Guidelines for Vegetable and Row Crops",
+            "url": "https://www.lawr.ucdavis.edu/water-quality-guidelines-vegetable-and-row-crops",
             "grade": "B"
           }
         ]

@@ -793,3 +793,7 @@ Pages : lasagne-de-jardin, planche-permanente-et-permaculture, keyhole-garden. M
 - [USDA NRCS, In-field Soil Health Assessment, p. 3 de la note](https://www.nrcs.usda.gov/sites/default/files/2023-06/Tech%20Note%20Cropland_In-field%20Soil%20Health%20Assessment-Guide.pdf#page=7) — B, lu. L’observation après la pluie et le soulèvement d’un morceau de croûte aident à reconnaître la battance. Droits « inspiration seule ».
 - [University of Georgia Extension, Cation Exchange Capacity and Base Saturation](https://fieldreport.caes.uga.edu/publications/C1040/cation-exchange-capacity-and-base-saturation/) — B, lu. La méthode et le pH font varier la CEC mesurée. Droits « inspiration seule ».
 - [University of Hawaiʻi, relations entre les propriétés chimiques du sol](https://www3.ctahr.hawaii.edu/mauisoil/c_relationship.aspx) — B, lu. Décrit la rétention d’anions et l’effet du pH sur les charges des surfaces à charge variable. Le cas hawaïen documente le mécanisme sans fournir de valeur générale pour les mélanges. Droits « inspiration seule ».
+
+## Sels solubles, réserve et passage de l’eau (2026-12-11)
+
+- [University of California Davis, Water Quality Guidelines for Vegetable and Row Crops](https://www.lawr.ucdavis.edu/water-quality-guidelines-vegetable-and-row-crops) — B, lu. Décrit les sels qui traversent la zone des racines et les prélèvements comparés pour un problème localisé. La lecture de la réserve possible reprend University of Georgia Extension, citée ci-dessus. Droits « inspiration seule ».
