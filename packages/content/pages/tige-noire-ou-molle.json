@@ -150,13 +150,33 @@
     {
       "id": "regle-le-collet",
       "icon": "shield",
-      "title": { "fr": "Si c'est le collet" },
-      "text": { "fr": "Pas de soin connu : un adulte envoie une photo du plant et des racines à un laboratoire ou au service de conseil agricole. Pour les prochains : plants sains, terreau pas tassé, jamais détrempé." },
+      "title": { "fr": "Observe le pied du plant", "en": "Check the base of the plant" },
+      "text": {
+        "fr": "Le collet est la base de la tige, au ras du terreau. Regarde s’il est gonflé, fissuré ou mou, et si le plant se flétrit.",
+        "en": "The crown is the base of the stem at soil level. Look for swelling, cracks or soft tissue, and check whether the plant is wilting."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Base gonflée avec des fentes. En serre hors sol, c’est un signe décrit chez le poivron.",
+            "en": "Swollen base with cracks. This has been documented in greenhouse peppers grown without soil."
+          },
+          {
+            "fr": "Tache sombre et humide qui s’étend. Si le plant se flétrit aussi, fais vérifier le collet et les racines.",
+            "en": "A spreading dark, wet patch. If the plant is also wilting, have the crown and roots checked."
+          }
+        ]
+      },
       "details": {
-        "text": { "fr": "UC IPM (pourriture des racines et du collet du piment, Phytophthora capsici) : mort rapide, racines brun très foncé et détrempées, très peu de racines ; la tache du collet peut faire le tour de la tige ; pas de graine porteuse, mais des plants ou un sol contaminés ; prévention non chimique : plants sains, éviter de tasser le sol, éviter les sols frais, conduire l'irrigation, rotation de deux ans ; les variétés du commerce sont en général très sensibles. La page liste des produits de champ, non repris. Université du Minnesota (fiche de diagnostic) : aucun traitement donné. L'avis demandé à une pépinière est une prudence de la page, pas un fait lu. Ces fiches portent sur des cultures de champ : pour un pot, on garde le principe, un terreau non tassé qui n'est jamais détrempé." },
+        "text": {
+          "fr": "Jovicich et Cantliffe (2004) ont étudié des poivrons cultivés hors sol en serre. Ils décrivent une base gonflée et fissurée et une association avec les sels déposés sur le bas de la tige. Ils appellent ce trouble « pied d’éléphant ». Ce résultat porte sur leurs conditions de culture. La fiche de la Colombie-Britannique décrit une lésion humide, brune à noire, qui peut faire le tour du collet dans le cas du phytophthora. Les signes peuvent se recouper. Une photo du pied et des racines, avec la progression du flétrissement, aide un service de conseil agricole à orienter le diagnostic. Pour les plants suivants, UC IPM recommande de partir de plants sains et d’éviter un milieu tassé ou détrempé.",
+          "en": "Jovicich and Cantliffe (2004) studied greenhouse bell peppers grown without soil. They describe a swollen, cracked stem base associated with salts deposited on the lower stem and call the disorder elephant’s foot. The result applies to their growing conditions. British Columbia’s Phytophthora guide describes a wet, brown to black lesion that can circle the crown. Symptoms can overlap. A photo of the crown and roots, together with a record of how the wilting progressed, can help an agricultural advisory service assess the plant. For future plants, UC IPM advises starting with healthy plants and avoiding compacted or waterlogged growing media."
+        },
         "sources": [
           { "label": "UC IPM, Peppers: root and crown rots and damping-off diseases", "url": "https://ipm.ucanr.edu/agriculture/peppers/root-and-crown-rots-and-damping-off-diseases/", "grade": "B" },
-          { "label": "Université du Minnesota, Pepper: discolored or spotted stems (outil de diagnostic)", "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/stemdiscolored.html", "grade": "B" }
+          { "label": "Jovicich et Cantliffe, HortScience 39(1), 2004, p. 36–39", "url": "https://era.dpi.qld.gov.au/id/eprint/14894/", "grade": "A" },
+          { "label": "British Columbia, Phytophthora Blight of Cucurbits and Pepper, p. 3", "url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/agriculture-and-seafood/animal-and-crops/plant-health/disease-factsheets/field-vegetables/phytophthora_blight_of_cucurbits_and_pepper.pdf#page=3", "grade": "B" }
         ]
       }
     }

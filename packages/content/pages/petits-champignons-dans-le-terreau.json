@@ -20,7 +20,8 @@
     "pourquoi-des-moucherons",
     "terreau-qui-reste-mouille",
     "compost",
-    "croute-dure-ou-blanche-sur-le-terreau"
+    "croute-dure-ou-blanche-sur-le-terreau",
+    "algues-dans-un-germoir"
   ],
   "tags": [
     "diagnostic",
@@ -94,34 +95,71 @@
     {
       "id": "regarde-le-champignon",
       "icon": "magnifier",
+      "comparison": [
+        {
+          "image": "guide/plant-doctor/petits-champignons-dans-le-terreau/champignons-jaunes.webp",
+          "label": {
+            "fr": "Pied et chapeau",
+            "en": "Stalk and cap"
+          }
+        },
+        {
+          "image": "guide/algues-dans-un-germoir/couche-verte.webp",
+          "label": {
+            "fr": "Film vert sur le terreau",
+            "en": "Green film on potting mix"
+          }
+        }
+      ],
       "title": {
-        "fr": "Regarde ce qui pousse"
+        "fr": "Regarde ce qui pousse",
+        "en": "Look at what is growing"
       },
       "text": {
-        "fr": "Un champignon a un pied et un chapeau, et un voile de fils blancs est son corps. On ne reconnaît pas un champignon à l'œil : on n'en mange aucun."
+        "fr": "Compare l’aspect du dépôt et regarde si le terreau reste humide. Laisse les champignons du pot hors de portée des enfants et des animaux.",
+        "en": "Compare the buildup and check whether the potting mix stays damp. Keep mushrooms from the pot away from children and pets."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Chapeau jaune pâle, pied fin : sans doute le champignon jaune des pots. Mais on ne mange rien"
+            "fr": "Pied fin et chapeau jaune. Cela évoque le champignon jaune des pots.",
+            "en": "Thin stalk and yellow cap. It could be the yellow houseplant mushroom."
           },
           {
-            "fr": "Des fils blancs serrés, comme un voile : le corps du champignon"
+            "fr": "Voile de fils blancs. Il peut s’agir de mycélium, les filaments du champignon.",
+            "en": "A web of white threads. These could be mycelium, the fine strands of a fungus."
           },
           {
-            "fr": "Des petits sauteurs blancs quand on arrose : des collemboles, sans danger"
+            "fr": "Film vert sur le terreau humide. Pense aux algues et vérifie l’arrosage.",
+            "en": "Green film on damp mix. Look for algae and check your watering."
           },
           {
-            "fr": "Du blanc dur, sans fils, aussi sur le pot : plutôt des sels : voir la page sur la croûte"
+            "fr": "Petits points blancs qui sautent à l’arrosage. Regarde la fiche des collemboles.",
+            "en": "Tiny white specks that jump when watered. See the springtail guide."
+          },
+          {
+            "fr": "Croûte dure et blanche, aussi sur le pot. Pense à un dépôt de sels.",
+            "en": "Hard white crust, including on the pot. It could be mineral buildup."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Iowa State : le champignon des pots est le plus souvent trouvé toute l'année sur les plantes en pot ou en serre. Royal Horticultural Society : le blanc du champignon est fait de fils (mycélium) ; une petite partie des espèces ont un champignon toxique pour les personnes et les animaux qui le mangent ; aucun champignon ne fait de mal au toucher. Colorado State : la croûte de sels se voit aussi sur le bord du pot et autour des trous. Collembole : fiche du guide, sans danger dans un pot. Aucune source lue ne propose de moyen sûr de reconnaître à l'œil un champignon sans danger."
+          "fr": "L’université du Maryland distingue une couche verdâtre d’algues et une couche blanche à grise due à des champignons, parfois sur le même terreau. Elle conseille de laisser sécher la surface entre les arrosages et de favoriser la circulation de l’air. Utah State décrit aussi ce film vert dans les godets de semis. Iowa State décrit le champignon jaune des pots. La RHS décrit le mycélium blanc. Colorado State signale que la croûte de sels se voit aussi sur le bord du pot et autour des trous. L’illustration du film vert est générée. L’aspect donne une piste, et la comestibilité d’un champignon demande une identification spécialisée.",
+          "en": "The University of Maryland distinguishes a greenish algal layer from white or grey fungal growth. Both can occur on the same potting mix. It advises letting the surface dry between waterings and improving airflow. Utah State also describes green film on seedling pots. Iowa State describes the yellow houseplant mushroom, and the RHS describes white mycelium. Colorado State notes that mineral crust can also form around the pot rim and drainage holes. The green film illustration is generated. Appearance gives clues, and deciding whether a mushroom is edible requires expert identification."
         },
         "sources": [
+          {
+            "label": "University of Maryland Extension, Algae and Fungal Growth on the Soil of Indoor Plants",
+            "url": "https://extension.umd.edu/resource/algae-and-fungal-growth-soil-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Starting Vegetable Seeds Indoors: IV. Seedling Culture and Transplanting",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-seeding-culture-and-transplanting",
+            "grade": "B"
+          },
           {
             "label": "Iowa State University Extension, Will yellow mushrooms harm my houseplant?",
             "url": "https://yardandgarden.extension.iastate.edu/faq/will-yellow-mushrooms-harm-my-houseplant",

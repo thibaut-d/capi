@@ -68,7 +68,28 @@ Neuf autres lignes portent sur l’hydroponie et les propriétés communes aux m
 
 35 lignes relient le choix du lieu et le calendrier aux guides de démarrage. Sur la biologie du sol et les sujets transversaux, 30 lignes rapprochent notamment les échanges dans la rhizosphère, le rôle des décomposeurs et la mesure du volume réel d’un pot. Les cycles microbiens détaillés au-delà de l’azote et les conditions propres aux produits inoculants restent à approfondir.
 
-Le registre atteint 977 lignes, soit 434 nouvelles décisions durant cette passe. 1 012 lignes restent dans la file de relecture et 36 relèvent du chantier des autres cultures.
+Le registre atteint alors 977 lignes, soit 434 nouvelles décisions durant cette passe.
+
+## Relecture des dernières notions des guides
+
+La quatrième passe documente les 1 012 lignes restées à relire. Le registre atteint 1 989 notions avec une décision éditoriale. Les 36 autres lignes du référentiel relèvent du chantier des autres cultures. Aucune ligne du référentiel ne reste sans affectation.
+
+| État | Notions |
+| --- | ---: |
+| Couvertes par un guide existant | 1 471 |
+| Complétées dans les guides | 13 |
+| Partiellement couvertes | 313 |
+| À instruire | 157 |
+| Ressources, catalogue variétal ou autres chantiers en cours | 35 |
+| Autres cultures | 36 |
+
+Trois compléments issus des fiches de diagnostic sont intégrés aux guides.
+
+- [Petits champignons dans le terreau](../../packages/content/pages/petits-champignons-dans-le-terreau.json) met côte à côte une photo de champignons et l’illustration déjà utilisée pour les algues. Les filaments blancs, les collemboles et les sels complètent le tri.
+- [Tige noire ou molle](../../packages/content/pages/tige-noire-ou-molle.json) précise quoi observer au collet. La base gonflée et fissurée du poivron cultivé hors sol est distinguée de la lésion humide qui s’étend. Le guide indique quand faire vérifier les racines.
+- [Botrytis](../../packages/content/pages/botrytis.json) ajoute une entrée sur l’attache du fruit. Le pédoncule brun et humide oriente l’observation vers la collerette, la texture et le duvet éventuel. Le guide [Fruits déformés](../../packages/content/pages/fruits-deformes.json) y renvoie.
+
+Les rapprochements partiels et les sujets à instruire totalisent 470 lignes. Les principaux ensembles portent sur la faune et les auxiliaires du jardin (127), la nutrition et les matières d’amendement (68), le sol vivant et la pleine terre (42) et les recettes ou la conservation (41). Les lacunes sont précisées dans le registre. Elles comprennent des fiches d’espèces encore absentes, des chiffres de protocole propres à un matériel et des recettes dont la conservation demande une procédure testée. Les familles de sujets peuvent être étudiées ensemble lorsqu’elles répondent à la même question du lecteur.
 
 ## Fiches en dehors du référentiel des guides
 

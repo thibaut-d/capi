@@ -369,3 +369,8 @@ Page : « Auxiliaires : coccinelles, chrysopes ». Mode de lecture : fetch Node,
 Tentés sans succès : aucun dans ce lot. Les pages UC IPM « Natural Enemy Releases for Biological Control of Crop Pests » et le PDF « Lady Beetle Releases for Aphid Control » ne sont pas lus : non cités.
 
 Limites connues : espèces et chiffres américains (coccinelle convergente) ; aucune source lue ne teste ces alliés ni un lâcher sur un piment en pot ; pas de photo libre de larve : entrées d'images proposées.
+
+## Diagnostic à l’attache du fruit (2026-12-11)
+
+- [UMass Amherst Extension, Pepper, Soft Rot](https://www.umass.edu/agriculture-food-environment/pt/vegetable/fact-sheets/pepper-soft-rot) — B · lu · inspiration seule. Le pédoncule et le calice sont souvent les premiers tissus atteints par la pourriture molle du poivron. Écarter les fruits partiellement pourris.
+- [British Columbia, Phytophthora Blight of Cucurbits and Pepper, p. 3](https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/agriculture-and-seafood/animal-and-crops/plant-health/disease-factsheets/field-vegetables/phytophthora_blight_of_cucurbits_and_pepper.pdf#page=3) — B · lu · inspiration seule. Chez le piment, la pourriture du fruit peut elle aussi commencer au pédoncule. L’emplacement seul ne permet pas de départager ces causes.

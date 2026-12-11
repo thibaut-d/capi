@@ -206,8 +206,9 @@ lecture et d'ergonomie ; faisons-le correctement avec Opus ».
      Le guide compte 698 pages publiées dans les données. Les six sujets « À propos » (§ 2.31)
      restent suivis par le chantier distinct déjà en cours ;
    - relecture du corpus du 2026-12-11 : [matrice et décisions](docs/content/relecture-corpus-2026-12-11.md).
-     Le rapprochement couvre les 2 025 lignes du référentiel. La relecture des correspondances
-     continue par notion. Neuf guides ont été complétés ou corrigés sur les trois premières passes.
+     Les 2 025 lignes ont reçu un rapprochement éditorial, dont 36 pour les autres cultures.
+     Douze guides ont été complétés ou corrigés en quatre passes. Les 470 lignes partiellement
+     couvertes ou à instruire conservent leurs cibles et les points à vérifier dans le registre.
    - le calendrier réutilise les normales du référentiel et les zones déjà attribuées aux villes.
      Une saisie de dates de gel reste disponible sans ville. La classification Köppen-Geiger
      directe d’un point hors référentiel reste le travail décrit ci-dessous ;
