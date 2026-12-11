@@ -87,6 +87,53 @@
       }
     },
     {
+      "id": "trois-sels-de-potassium",
+      "icon": "flask",
+      "title": {
+        "fr": "Quel sel apporte le potassium ?",
+        "en": "Which salt supplies potassium?"
+      },
+      "text": {
+        "fr": "Deux engrais peuvent apporter autant de potassium et ajouter des éléments différents. Regarde le nom du sel sur l’étiquette.",
+        "en": "Two fertilizers may supply the same amount of potassium while adding different elements. Look for the salt’s name on the label."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Chlorure de potassium. Il apporte aussi du chlorure. Vérifie le cumul si l’eau est déjà riche en sels.",
+            "en": "Potassium chloride. It also supplies chloride. Check the combined inputs if the water is already salty."
+          },
+          {
+            "fr": "Sulfate de potassium. Il apporte aussi du soufre sous forme de sulfate.",
+            "en": "Potassium sulfate. It also supplies sulfur as sulfate."
+          },
+          {
+            "fr": "Langbeinite. Ce sulfate de potassium et de magnésium apporte aussi du soufre.",
+            "en": "Langbeinite. This potassium magnesium sulfate also supplies sulfur."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les sources agricoles comparent les apports associés avant de choisir une matière. En pot ou en solution, tiens compte de tout ce qu’apportent déjà l’eau et l’engrais complet. En pleine terre, utilise le résultat du test de sol pour savoir si le potassium ou le magnésium manque. L’étiquette du produit donne le titre de la formulation utilisée.",
+          "en": "Agricultural guides compare what else each material supplies. In pots or nutrient solution, consider what the water and complete fertilizer already provide. In garden soil, use a test to check whether potassium or magnesium is low. Read the label for the analysis of your actual product."
+        },
+        "sources": [
+          {
+            "label": "Mississippi State University Extension, Potassium Sources",
+            "url": "https://extension.msstate.edu/agriculture/crops/cotton/potassium-sources",
+            "grade": "B"
+          },
+          {
+            "label": "California Department of Food and Agriculture, Principles of NPK Management",
+            "url": "https://www-test.cdfa.ca.gov/is/ffldrs/frep/FertilizationGuidelines/Annual_Crops.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "a-verifier",
       "icon": "search",
       "title": { "fr": "Vérifie avant d'en ajouter" },

@@ -268,6 +268,53 @@
       }
     },
     {
+      "id": "trois-phosphates",
+      "icon": "flask",
+      "title": {
+        "fr": "Que contient ce phosphate ?",
+        "en": "What else comes with phosphate?"
+      },
+      "text": {
+        "fr": "Lis la composition avant d’ajouter du phosphore. Le nom de la matière aide à repérer l’azote ou le potassium apporté en plus.",
+        "en": "Read the analysis before adding phosphorus. The material name helps you spot added nitrogen or potassium."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Monoammonique (MAP). Il apporte du phosphore et de l’azote sous forme ammoniacale.",
+            "en": "Monoammonium phosphate (MAP). It supplies phosphorus and ammonium nitrogen."
+          },
+          {
+            "fr": "Diammonique (DAP). Il apporte aussi ces deux éléments, avec davantage d’azote par unité de phosphore.",
+            "en": "Diammonium phosphate (DAP). It supplies the same two nutrients, with more nitrogen per unit of phosphorus."
+          },
+          {
+            "fr": "Monopotassique (MKP). Il apporte du phosphore et du potassium.",
+            "en": "Monopotassium phosphate (MKP). It supplies phosphorus and potassium."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les teneurs commerciales peuvent varier. Relis le N-P-K et vérifie le phosphore soluble indiqué pour ton produit. En hydroponie, compte l’apport associé dans l’ensemble de la solution. Quand tu prépares des concentrés, sépare le phosphate du calcium pour éviter un dépôt. La page « Solution nutritive » décrit les deux bacs. En pleine terre, l’analyse de sol aide à décider si un apport de phosphore est utile.",
+          "en": "Commercial grades vary. Read the N-P-K and check the listed soluble phosphorus for your product. In hydroponics, account for the other nutrients in the whole solution. When preparing concentrates, keep phosphate and calcium separate to prevent a precipitate. The nutrient solution guide explains the two tanks. In the ground, use a soil test to decide whether to add phosphorus."
+        },
+        "sources": [
+          {
+            "label": "Alabama Cooperative Extension, Phosphorus Basics",
+            "url": "https://www.aces.edu/blog/topics/crop-production/phosphorus-basics-deficiency-symptoms-sufficiency-ranges-and-common-sources/",
+            "grade": "B"
+          },
+          {
+            "label": "California Department of Food and Agriculture, Principles of NPK Management",
+            "url": "https://www-test.cdfa.ca.gov/is/ffldrs/frep/FertilizationGuidelines/Annual_Crops.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "a-verifier",
       "icon": "search",
       "title": {

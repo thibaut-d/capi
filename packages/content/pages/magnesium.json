@@ -83,6 +83,53 @@
       }
     },
     {
+      "id": "sulfate-ou-nitrate",
+      "icon": "flask",
+      "title": {
+        "fr": "Quel apport avec le magnésium ?",
+        "en": "What comes with magnesium?"
+      },
+      "text": {
+        "fr": "Deux sources peuvent apporter du magnésium avec un autre nutriment. Vérifie si ton plant a aussi besoin de soufre ou d’azote.",
+        "en": "Two sources can supply magnesium together with another nutrient. Check whether sulfur or nitrogen is also needed."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Kiesérite et sel d’Epsom. Deux formes de sulfate de magnésium qui apportent aussi du soufre.",
+            "en": "Kieserite and Epsom salt. Two forms of magnesium sulfate that also add sulfur."
+          },
+          {
+            "fr": "Nitrate de magnésium. Cette forme ajoute de l’azote nitrique. Compte-le dans l’apport total.",
+            "en": "Magnesium nitrate. This form adds nitrate nitrogen. Count it in the total nutrient input."
+          },
+          {
+            "fr": "Dolomie. Elle apporte du magnésium et du calcium et relève le pH d’un sol acide.",
+            "en": "Dolomitic lime. It adds magnesium and calcium and raises the pH of acid soil."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "La kiesérite et le sel d’Epsom contiennent des quantités d’eau de cristallisation différentes. À masse égale, ils n’apportent donc pas la même quantité de magnésium. Vérifie la teneur de ton produit, exprimée en Mg ou en MgO selon l’étiquette. Pour une solution nutritive, vérifie aussi la solubilité déclarée. Un test de sol ou de substrat aide à décider avant de modifier l’apport.",
+          "en": "Kieserite and Epsom salt contain different amounts of water in their crystals. Equal masses therefore supply different amounts of magnesium. Check the grade on the label, which may be expressed as Mg or MgO. For a nutrient solution, also verify the stated solubility. A soil or growing media test can guide the decision."
+        },
+        "sources": [
+          {
+            "label": "University of Georgia, Soil Test Handbook for Georgia, Magnesium Sources",
+            "url": "https://aesl.ces.uga.edu/publications/soil/sthandbook.pdf#page=74",
+            "grade": "B"
+          },
+          {
+            "label": "Ohio State University Extension, Commercial sources of magnesium fertilizer",
+            "url": "https://ashtabula.osu.edu/sites/ashtabula/files/imce/Program_Pages/ANR/Newsletter/Jul31-NEAgNewsletter.pdf#page=11",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "a-verifier",
       "icon": "search",
       "title": { "fr": "Vérifie avant d'en ajouter" },

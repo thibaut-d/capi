@@ -311,6 +311,49 @@
       }
     },
     {
+      "id": "diglyphus",
+      "icon": "search",
+      "title": {
+        "fr": "Un auxiliaire dans la galerie",
+        "en": "A natural enemy inside the mine"
+      },
+      "text": {
+        "fr": "Une petite guêpe, Diglyphus isaea, vise certaines larves de mouches mineuses. Sous serre, elle agit pendant que la larve est encore dans la feuille.",
+        "en": "A tiny wasp, Diglyphus isaea, targets some leafminer fly larvae. In greenhouses it acts while the larva is still inside the leaf."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Galerie active. Regarde la feuille à la lumière pour chercher une larve près du bout de la galerie.",
+            "en": "Active mine. Hold the leaf up to the light and look for a larva near the end of the tunnel."
+          },
+          {
+            "fr": "Galerie ancienne. Marque une feuille et compare les nouvelles traces lors de la prochaine inspection.",
+            "en": "Old mine. Mark a leaf and compare fresh damage on your next inspection."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UConn décrit une femelle qui immobilise la larve dans sa galerie et pond à côté d’elle. UC IPM signale l’usage de Diglyphus contre les mouches du genre Liriomyza en serre. Une galerie en lacet peut avoir d’autres auteurs. Le suivi des nouvelles traces aide à savoir si l’attaque continue avant de choisir un auxiliaire.",
+          "en": "UConn describes a female that paralyses a larva in its mine and lays eggs beside it. UC IPM reports the use of Diglyphus against Liriomyza leafminers in greenhouses. Other insects can make winding mines too. Track new damage before choosing a natural enemy."
+        },
+        "sources": [
+          {
+            "label": "UConn IPM, Leafminer Pests of Greenhouse Crops",
+            "url": "https://ipm.cahnr.uconn.edu/leafminer-pests-of-greenhouse-crops/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Leafminers",
+            "url": "https://ipm.ucanr.edu/agriculture/floriculture-and-ornamental-nurseries/leafminers/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "produits",
       "icon": "flask",
       "title": {

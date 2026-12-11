@@ -272,6 +272,53 @@
       }
     },
     {
+      "id": "lire-le-chelate",
+      "icon": "flask",
+      "title": {
+        "fr": "Quel chélate de fer ?",
+        "en": "Which iron chelate?"
+      },
+      "text": {
+        "fr": "Un chélate aide le fer à rester dissous. Si un apport est utile, regarde le pH autour des racines et lis le nom sur l’étiquette.",
+        "en": "A chelate helps keep iron dissolved. If an addition is needed, check the pH around the roots and read the chelate name."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "EDTA. Ce chélate retient mieux le fer en milieu acide.",
+            "en": "EDTA. This chelate holds iron better in acidic media."
+          },
+          {
+            "fr": "DTPA. Il reste utile à un pH un peu plus élevé que l’EDTA.",
+            "en": "DTPA. It stays useful at a slightly higher pH than EDTA."
+          },
+          {
+            "fr": "EDDHA. Il garde mieux le fer dissous quand le pH est élevé.",
+            "en": "EDDHA. It keeps iron dissolved more effectively at high pH."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les essais de serre présentés par Michigan State à pH 7 comparent l’EDDHA et le DTPA sur calibrachoa. Ils illustrent la différence entre chélates, sans établir de dose pour le piment. Vérifie la plage déclarée par le fabricant. Contrôle aussi le drainage, le pH du substrat et les apports déjà faits quand les jeunes feuilles jaunissent.",
+          "en": "Michigan State describes greenhouse trials comparing EDDHA and DTPA at pH 7 on calibrachoa. This illustrates how chelates differ. Use the manufacturer’s stated pH range. If young leaves yellow, also check drainage, growing-medium pH and previous applications."
+        },
+        "sources": [
+          {
+            "label": "Michigan State University, Greening Up Calibrachoa and Petunia",
+            "url": "https://www.canr.msu.edu/uploads/resources/pdfs/greening-up-calibrachoa-petunia.pdf#page=1",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, Iron Chlorosis of Trees and Shrubs",
+            "url": "https://www.extension.purdue.edu/extmedia/BP/BP-27-W.pdf#page=4",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "que-faire",
       "icon": "shield",
       "title": {

@@ -452,6 +452,128 @@
       }
     },
     {
+      "id": "larves-dans-la-terre",
+      "icon": "eye",
+      "title": {
+        "fr": "Trois larves dans la terre",
+        "en": "Three larvae in the soil"
+      },
+      "text": {
+        "fr": "Une larve claire dans le compost et une larve près d’une racine abîmée appellent des vérifications différentes. Observe la forme et l’endroit.",
+        "en": "A pale grub in compost and a larva near a damaged root call for different checks. Look at its shape and where you found it."
+      },
+      "comparison": [
+        {
+          "image": "guide/quel-ravageur-reconnaitre-en-un-coup-d-oeil/taupin.webp",
+          "label": {
+            "fr": "Taupin",
+            "en": "Wireworm"
+          }
+        },
+        {
+          "image": "guide/quel-ravageur-reconnaitre-en-un-coup-d-oeil/hanneton.webp",
+          "label": {
+            "fr": "Hanneton",
+            "en": "Cockchafer"
+          }
+        },
+        {
+          "image": "guide/quel-ravageur-reconnaitre-en-un-coup-d-oeil/cetoine.webp",
+          "label": {
+            "fr": "Cétoine",
+            "en": "Rose chafer"
+          }
+        }
+      ],
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Taupin. Corps fin, dur, souvent jaune à brun. Cherche près des racines et des jeunes plants qui dépérissent.",
+            "en": "Wireworm. A slender, firm body, often yellow to brown. Look near the roots of struggling seedlings."
+          },
+          {
+            "fr": "Hanneton. Larve charnue en C, tête brune et trois paires de pattes près de la tête. Vérifie si les racines sont rongées.",
+            "en": "Cockchafer. A plump, C-shaped grub with a brown head and three pairs of legs near it. Check for chewed roots."
+          },
+          {
+            "fr": "Cétoine. Une larve claire en C peut vivre dans le compost et y décomposer les matières mortes.",
+            "en": "Rose chafer. A pale, C-shaped grub can live in compost and help break down dead material."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Plusieurs larves de scarabées ont une forme en C. Le lieu de découverte et les dégâts sur les racines orientent le tri. La cétoine dorée se rencontre souvent dans le compost. Si tu trouves une larve auprès d’un piment qui dépérit, observe les racines et prends une photo avant de choisir une intervention. Les exemples sont à des grossissements différents.",
+          "en": "Several scarab beetle larvae are C-shaped. Where you find one and whether roots are damaged help narrow down the possibilities. Rose chafer grubs are often found in compost. If you find a larva near a struggling pepper, examine the roots and take a photo before deciding what to do. The examples are shown at different scales."
+        },
+        "sources": [
+          {
+            "label": "RHS, Chafer grubs in garden borders",
+            "url": "https://www.rhs.org.uk/biodiversity/chafer-grubs-in-garden-borders",
+            "grade": "B"
+          },
+          {
+            "label": "University of Idaho Extension, Wireworms",
+            "url": "https://www.uidaho.edu/extension/food/ipm/ag-pests/wireworms",
+            "grade": "B"
+          },
+          {
+            "label": "University of Florida IFAS Extension, White Grubs",
+            "url": "https://ask.ifas.ufl.edu/publication/IN202",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "appat-pour-les-taupins",
+      "icon": "search",
+      "title": {
+        "fr": "Repérer les taupins avant de planter",
+        "en": "Look for wireworms before planting"
+      },
+      "text": {
+        "fr": "Une pomme de terre enterrée peut attirer des taupins. Déterre-la ensuite pour chercher des galeries et inspecter la terre autour.",
+        "en": "A buried potato can attract wireworms. Dig it up later to look for tunnels and check the soil around it."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Avant de planter, enterre une pomme de terre crue à environ 10 à 15 cm de profondeur et marque l’emplacement.",
+            "en": "Before planting, bury a raw potato about 10–15 cm deep and mark the spot."
+          },
+          {
+            "fr": "Après environ deux semaines, cherche des galeries dans la pomme de terre et des larves dans la terre voisine.",
+            "en": "After about two weeks, look for tunnels in the potato and larvae in the surrounding soil."
+          },
+          {
+            "fr": "Une larve trouvée confirme sa présence à cet endroit. Si tu n’en vois aucune, vérifie plusieurs zones.",
+            "en": "Finding a larva confirms it is present in that spot. If you find none, check several areas."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le gouvernement de l’Alberta décrit un appât pour surveiller des champs de pommes de terre. L’exemple du jardin reprend ce geste de repérage. La température, l’humidité et la répartition des larves influencent les captures. Une galerie sans larve donne une piste. Les seuils de décision du champ de pommes de terre ne sont pas repris pour un piment.",
+          "en": "The Alberta government describes this bait for monitoring potato fields. The garden example uses it to check for presence. Temperature, moisture and patchy larval distribution affect catches. A tunnel without a larva is a clue. Commercial potato-field thresholds are unsuitable for deciding what to do with a pepper plant."
+        },
+        "sources": [
+          {
+            "label": "Gouvernement de l’Alberta, Wireworm, Potato sampling",
+            "url": "https://www.alberta.ca/wireworm",
+            "grade": "B"
+          },
+          {
+            "label": "University of Idaho Extension, Wireworms",
+            "url": "https://www.uidaho.edu/extension/food/ipm/ag-pests/wireworms",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "doute",
       "icon": "shield",
       "title": {

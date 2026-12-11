@@ -76,10 +76,10 @@ La quatrième passe documente les 1 012 lignes restées à relire. Le registre
 
 | État | Notions |
 | --- | ---: |
-| Couvertes par un guide existant | 1 471 |
-| Complétées dans les guides | 37 |
-| Partiellement couvertes | 293 |
-| À instruire | 153 |
+| Couvertes par un guide existant | 1 472 |
+| Complétées dans les guides | 68 |
+| Partiellement couvertes | 268 |
+| À instruire | 146 |
 | Ressources, catalogue variétal ou autres chantiers en cours | 35 |
 | Autres cultures | 36 |
 
@@ -89,7 +89,7 @@ Trois compléments issus des fiches de diagnostic sont intégrés aux guides.
 - [Tige noire ou molle](../../packages/content/pages/tige-noire-ou-molle.json) précise quoi observer au collet. La base gonflée et fissurée du poivron cultivé hors sol est distinguée de la lésion humide qui s’étend. Le guide indique quand faire vérifier les racines.
 - [Botrytis](../../packages/content/pages/botrytis.json) ajoute une entrée sur l’attache du fruit. Le pédoncule brun et humide oriente l’observation vers la collerette, la texture et le duvet éventuel. Le guide [Fruits déformés](../../packages/content/pages/fruits-deformes.json) y renvoie.
 
-Les rapprochements partiels et les sujets à instruire totalisent 446 lignes. Les principaux ensembles portent sur la faune et les auxiliaires du jardin (118), la nutrition et les matières d’amendement (65), les recettes et la conservation (41), ainsi que le sol vivant et la pleine terre (37). Le registre précise les lacunes, dont des fiches d’espèces encore absentes, des chiffres de protocole propres à un matériel et des recettes dont la conservation demande une procédure testée.
+Les rapprochements partiels et les sujets à instruire totalisent 414 lignes. Les principaux ensembles portent sur la faune et les auxiliaires du jardin (106), la nutrition et les matières d’amendement (54), les recettes et la conservation (41), ainsi que le sol vivant et la pleine terre (37). Le registre précise les lacunes, dont des fiches d’espèces encore absentes, des chiffres de protocole propres à un matériel et des recettes dont la conservation demande une procédure testée.
 
 ## Compléments après le premier rapprochement
 
@@ -106,6 +106,15 @@ Les rapprochements partiels et les sujets à instruire totalisent 446 lignes. Le
 - [Coccinelles et chrysopes](../../packages/content/pages/auxiliaires-coccinelles-chrysopes.json) compare trois coccinelles adultes et montre l’hémérobe. Les repères portent sur les points, le pronotum et les pattes pour les coccinelles, puis sur les ailes et la ponte pour l’hémérobe.
 - [La vie biologique du sol](../../packages/content/pages/vie-biologique-du-sol.json) met côte à côte trois photos pour distinguer carabes, staphylins et lithobies. [Biodiversité et auxiliaires au jardin](../../packages/content/pages/biodiversite-et-auxiliaires-au-jardin.json) y renvoie.
 - [Moucherons du terreau](../../packages/content/pages/moucherons-du-terreau-sciarides.json) explique le rôle de Dalotia coriaria contre les larves de sciarides. L’écran situe les observations sous serre et revient aux vérifications adaptées au pot isolé.
+
+## Choisir une mesure ou un geste selon la situation
+
+- [Auxiliaires](../../packages/content/pages/auxiliaires-acariens-predateurs-et-parasitoides.json) et [Mineuses](../../packages/content/pages/mineuses.json) relient la guêpe au ravageur et au stade visé. Les cas traités sont les momies de pucerons, les œufs de pyrale et les larves dans les galeries.
+- [Quel ravageur ?](../../packages/content/pages/quel-ravageur-reconnaitre-en-un-coup-d-oeil.json) compare trois larves en photo et détaille le repérage des taupins avec une pomme de terre. La [fiche du charançon du piment](../../packages/content/pages/picudo-del-chile-charancon-du-piment.json) couvrait déjà les symptômes et les confusions laissés ouverts dans le registre.
+- Les guides [Potassium](../../packages/content/pages/potassium.json), [Phosphore](../../packages/content/pages/phosphore.json), [Magnésium](../../packages/content/pages/magnesium.json), [Calcium](../../packages/content/pages/calcium.json) et [Fer](../../packages/content/pages/fer.json) aident à lire les apports associés et la plage de pH d’un chélate. Ils s’appuient sur l’étiquette et les conditions du milieu.
+- [VPD](../../packages/content/pages/vpd.json) précise où mesurer l’air et comment isoler la feuille dans une mesure infrarouge. [Humidité et maladies](../../packages/content/pages/humidite-et-maladies.json) calcule un exemple de point de rosée et le compare à deux feuilles.
+- [Goutte-à-goutte](../../packages/content/pages/goutte-a-goutte.json) détaille les vérifications dans un grand pot. [Lire la fiche d’une lampe](../../packages/content/pages/lire-la-fiche-technique-d-une-lampe.json) calcule les kWh et le coût d’usage à partir des watts à la prise.
+- [Mesurer l’EC](../../packages/content/pages/mesurer-l-ec.json) précise le prélèvement du terreau de pot pour le laboratoire. [Taches sur les feuilles](../../packages/content/pages/taches-sur-les-feuilles.json) donne trois indices à vérifier après une pulvérisation.
 
 ## Fiches en dehors du référentiel des guides
 

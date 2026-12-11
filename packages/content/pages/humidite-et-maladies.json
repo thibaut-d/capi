@@ -27,6 +27,7 @@
     "espacement-des-plants",
     "proteger-de-la-pluie",
     "thermo-hygrometre",
+    "vpd",
     "prevenir-plutot-que-guerir",
     "tunnel-bas-et-voile"
   ],
@@ -73,6 +74,58 @@
             "label": "Elad et al. 2007, Effect of microclimate on Leveillula taurica powdery mildew of sweet pepper, Phytopathology 97",
             "url": "https://pubmed.ncbi.nlm.nih.gov/18943930/",
             "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "point-de-rosee",
+      "icon": "drop",
+      "title": {
+        "fr": "Quand la rosée se forme",
+        "en": "When condensation forms"
+      },
+      "text": {
+        "fr": "Une feuille peut être plus froide que l’air. Des gouttes peuvent s’y former quand sa température atteint le point de rosée de l’air.",
+        "en": "A leaf can be colder than the air. Droplets can form when the leaf reaches the dew point of the air around it."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Mesure l’air près des feuilles. Avec 20 °C et 80 % d’humidité relative, le point de rosée est proche de 16,4 °C.",
+            "en": "Measure air near the leaves. At 20°C and 80% relative humidity, the dew point is about 16.4°C."
+          },
+          {
+            "fr": "Compare à la feuille. À 15 °C, la feuille peut se couvrir de gouttes. À 18 °C, elle reste au-dessus du seuil dans cet exemple.",
+            "en": "Compare with the leaf. At 15°C, droplets may form. At 18°C, the leaf stays above the threshold in this example."
+          },
+          {
+            "fr": "Vérifie après le refroidissement du soir. Une feuille près d’une paroi froide peut se mouiller en premier.",
+            "en": "Check after evening cooling. A leaf near a cold wall may be among the first to get wet."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Calcule le point de rosée à partir de la température et de l’humidité relative mesurées ensemble. Avec l’approximation de Magnus, calcule g = ln(HR / 100) + 17,625 × T / (243,04 + T), puis Td = 243,04 × g / (17,625 − g). T et Td sont en degrés Celsius. Une mesure infrarouge de la feuille aide à estimer si elle passe sous ce seuil. La durée pendant laquelle le feuillage reste mouillé compte aussi.",
+          "en": "Calculate the dew point from temperature and relative humidity measured together. With the Magnus approximation, calculate g = ln(RH / 100) + 17.625 × T / (243.04 + T), then Td = 243.04 × g / (17.625 − g). T and Td are in Celsius. An infrared leaf reading helps check whether the leaf drops below this level. How long the foliage stays wet matters too."
+        },
+        "sources": [
+          {
+            "label": "FAA, AEDT Technical Manual, équation 2-2",
+            "url": "https://aedt.faa.gov/Documents/AEDT3e_TechManual.pdf#page=65",
+            "grade": "B"
+          },
+          {
+            "label": "Both et coll., Guidelines for measuring and reporting environmental parameters for experiments in greenhouses",
+            "url": "https://link.springer.com/article/10.1186/s13007-015-0083-5",
+            "grade": "C"
+          },
+          {
+            "label": "University of Florida IFAS Extension, Greenhouse Ventilation",
+            "url": "https://ask.ifas.ufl.edu/publication/AE030",
+            "grade": "B"
           }
         ]
       }

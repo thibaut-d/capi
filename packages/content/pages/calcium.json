@@ -96,6 +96,53 @@
       }
     },
     {
+      "id": "nitrate-de-calcium",
+      "icon": "flask",
+      "title": {
+        "fr": "Le nitrate apporte aussi l’azote",
+        "en": "Calcium nitrate adds nitrogen"
+      },
+      "text": {
+        "fr": "Le nitrate de calcium apporte du calcium et de l’azote. Si ton engrais en contient déjà, compte les deux apports avant d’en ajouter.",
+        "en": "Calcium nitrate supplies calcium and nitrogen. If your fertilizer already contains it, count both nutrients before adding more."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Dans le mélange. Lis la teneur en calcium et le titre en azote du produit.",
+            "en": "In the mix. Check the calcium and nitrogen percentages on the product label."
+          },
+          {
+            "fr": "En concentré. Garde le calcium à part des phosphates et des sulfates. Voir « Solution nutritive ».",
+            "en": "In concentrate. Keep calcium separate from phosphates and sulfates. See the nutrient solution guide."
+          },
+          {
+            "fr": "Sur le fruit. Quand le bout noircit, vérifie d’abord si les racines reçoivent régulièrement de l’eau.",
+            "en": "On the fruit. If the blossom end turns black, first check whether roots receive water steadily."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Missouri Extension cite le nitrate de calcium pour ajuster l’azote d’un substrat de serre. En pleine terre, regarde le pH et le test de sol pour savoir si un apport de calcium, un chaulage ou un ajustement de l’arrosage répond à ton problème.",
+          "en": "Missouri Extension lists calcium nitrate as a nitrogen source for greenhouse media. In garden soil, check pH and soil-test results to decide whether calcium, lime, or a watering change addresses the issue."
+        },
+        "sources": [
+          {
+            "label": "University of Missouri Extension, Greenhouse media analysis",
+            "url": "https://extension.missouri.edu/programs/soil-and-plant-testing-laboratory/spl-greenhouse-media-analysis",
+            "grade": "B"
+          },
+          {
+            "label": "University of Missouri Extension, Hydroponic Nutrient Solutions",
+            "url": "https://extension.missouri.edu/media/wysiwyg/Extensiondata/Pub/pdf/agguides/hort/g06984.pdf#page=3",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "a-verifier",
       "icon": "search",
       "title": { "fr": "Vérifie avant d'en ajouter" },

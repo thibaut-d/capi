@@ -203,6 +203,58 @@
       }
     },
     {
+      "id": "deux-mesures-pres-des-feuilles",
+      "icon": "search",
+      "title": {
+        "fr": "Où placer les capteurs ?",
+        "en": "Where should sensors go?"
+      },
+      "text": {
+        "fr": "Pour connaître le climat du plant, mesure l’air près du feuillage. Une mesure infrarouge te donne la température de la feuille elle-même.",
+        "en": "Measure air close to the leaves to check the plant’s climate. An infrared reading gives the temperature of the leaf itself."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Air. Suspends le capteur à hauteur des feuilles, à l’abri du soleil et du souffle direct d’un ventilateur.",
+            "en": "Air. Hang the sensor at leaf level, shielded from direct sun and the direct blast of a fan."
+          },
+          {
+            "fr": "Feuille. Approche le thermomètre infrarouge pour que sa zone de mesure tienne dans la feuille.",
+            "en": "Leaf. Bring the infrared thermometer close enough that its measuring spot fits on the leaf."
+          },
+          {
+            "fr": "Deux hauteurs. Compare deux capteurs côte à côte, puis pose-les à deux hauteurs et relève-les au même moment.",
+            "en": "Two heights. Compare the sensors side by side first, then place them at two heights and read them at the same time."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "La chaleur de la lampe, d’une paroi et l’air venant d’une ouverture peuvent fausser une lecture censée représenter tout le feuillage. Suis la hauteur du plant à mesure qu’il grandit. Pour l’infrarouge, vérifie le rapport distance–taille de la zone mesurée du fabricant. Compare plusieurs feuilles, au soleil et à l’ombre si les deux situations existent. Observe un écart avant de modifier le brassage.",
+          "en": "Heat from lamps or walls and air from vents can bias readings meant to represent the foliage. Adjust sensor height as the plant grows. For infrared readings, check the manufacturer’s distance-to-spot ratio. Compare several leaves, including sunny and shaded leaves if both are present. Measure the difference before changing airflow."
+        },
+        "sources": [
+          {
+            "label": "Both et coll., Guidelines for measuring and reporting environmental parameters for experiments in greenhouses",
+            "url": "https://link.springer.com/article/10.1186/s13007-015-0083-5",
+            "grade": "C"
+          },
+          {
+            "label": "University of Nebraska–Lincoln Extension, Infrared temperature sensors",
+            "url": "https://extensionpubs.unl.edu/publication/g2301/na/html/view",
+            "grade": "B"
+          },
+          {
+            "label": "ASHRAE, Environmental Control for Animals and Plants",
+            "url": "https://handbook.ashrae.org/Handbooks/A23/IP/A23_Ch25/a23_ch25_ip.aspx",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
       "id": "pourquoi-ca-compte",
       "icon": "magnifier",
       "title": {

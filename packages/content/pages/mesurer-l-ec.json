@@ -217,6 +217,53 @@
       }
     },
     {
+      "id": "prelever-le-terreau",
+      "icon": "flask",
+      "title": {
+        "fr": "Prélever le terreau d’un pot",
+        "en": "Sample a pot’s growing mix"
+      },
+      "text": {
+        "fr": "Pour une analyse de terreau, prélève près des racines. Garde séparés le pot qui va mal et un pot comparable où la plante pousse bien.",
+        "en": "For a growing mix test, sample near the roots. Keep the struggling pot separate from a comparable pot with a healthy plant."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Écarte le paillis et la couche de surface. Prends quelques petites portions à la profondeur des racines.",
+            "en": "Move aside mulch and the top layer. Take small portions from root depth."
+          },
+          {
+            "fr": "Garde chaque ensemble dans un contenant propre, avec une étiquette qui identifie le pot ou le groupe de pots.",
+            "en": "Keep each sample in its own clean container, labelled with the pot or group of pots it came from."
+          },
+          {
+            "fr": "Précise le terreau, l’arrosage et l’engrais utilisé. Le laboratoire indique le volume et l’état souhaités pour l’envoi.",
+            "en": "Describe the mix, irrigation and fertilizer used. The lab will specify how much to send and how to prepare it."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass compare les échantillons de pots sains et touchés. La couche de surface peut être plus chargée en sels que la zone des racines. Les conditions de préparation et d’envoi varient selon le laboratoire. Si tu n’as qu’un pot, signale-le et demande si la quantité disponible suffit. Une analyse du terreau renseigne sur les sels et la nutrition. Pour identifier une maladie, demande quel échantillon de plante le service attend.",
+          "en": "UMass compares samples from healthy and affected pots. The surface layer can have more salts than the root zone. Preparation and submission instructions vary by lab. If you only have one pot, say so and ask whether you can supply enough mix. A media test gives information about salts and nutrition. To identify a disease, ask the lab what plant sample it needs."
+        },
+        "sources": [
+          {
+            "label": "UMass Extension, Soil Testing",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/soil-testing",
+            "grade": "B"
+          },
+          {
+            "label": "North Carolina Department of Agriculture, Soilless Media Sample Collection Guidelines",
+            "url": "https://www.ncagr.gov/agronomic/soilless-media-grower/collect-samples",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "en-pleine-terre",
       "icon": "flask",
       "title": {

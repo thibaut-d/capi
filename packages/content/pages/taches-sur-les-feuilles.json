@@ -105,6 +105,48 @@
       }
     },
     {
+      "id": "apres-une-pulverisation",
+      "icon": "search",
+      "title": {
+        "fr": "Des taches après un traitement",
+        "en": "Spots after a spray"
+      },
+      "text": {
+        "fr": "Des taches apparues après une pulvérisation peuvent venir du produit. Compare les feuilles touchées, la zone mouillée et les nouvelles pousses.",
+        "en": "Spots after spraying may be an injury from the product. Compare affected leaves, where the spray landed and new growth."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Date. Note le jour du traitement et celui où tu as vu les premières taches.",
+            "en": "Timing. Note the spray date and when you first saw spots."
+          },
+          {
+            "fr": "Répartition. Cherche si les feuilles du même âge ou les plus exposées sont touchées ensemble.",
+            "en": "Pattern. Check whether leaves of the same age or those most exposed are affected together."
+          },
+          {
+            "fr": "Évolution. Prends une photo et observe les nouvelles feuilles avant de pulvériser de nouveau.",
+            "en": "Change. Take a photo and watch the new leaves before spraying again."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UConn décrit des dégâts qui peuvent apparaître en même temps sur des feuilles du même âge, parfois plusieurs jours après la pulvérisation. Si la cause était un seul traitement, les nouvelles feuilles peuvent rester saines tandis que les anciennes gardent les marques. Le motif reste un indice. Si les taches continuent d’apparaître, reprends la recherche de ravageurs et de maladies.",
+          "en": "UConn describes damage that may appear together on similarly aged leaves, sometimes several days after spraying. If a single treatment was the cause, new leaves may stay healthy while older leaves retain marks. The pattern is a clue. If more spots keep appearing, resume checking for pests and disease."
+        },
+        "sources": [
+          {
+            "label": "UConn IPM, Preventing and Diagnosing Spray Damage in the Greenhouse",
+            "url": "https://ipm.cahnr.uconn.edu/preventing-and-diagnosing-spray-damage-in-the-greenhouse/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "regle-la-bacterie",
       "icon": "plant",
       "title": { "fr": "Si c'est une bactérie" },

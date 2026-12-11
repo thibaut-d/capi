@@ -23,6 +23,7 @@
     "unites-et-conversions",
     "distance-entre-lampe-et-plante",
     "cultiver-sous-led",
+    "comparer-les-setups-place-cout-temps-bio-rendement",
     "securite-electrique-et-eau",
     "cultiver-en-tente"
   ],
@@ -109,6 +110,48 @@
             "label": "Kusuma, Pattison et Bugbee 2020, From physics to fixtures to food: current and potential LED efficacy (Horticulture Research)",
             "url": "https://doi.org/10.1038/s41438-020-0283-7",
             "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cout-de-la-lampe",
+      "icon": "scales",
+      "title": {
+        "fr": "Combien coûte la lampe allumée ?",
+        "en": "What does the lamp cost to run?"
+      },
+      "text": {
+        "fr": "Prends les watts mesurés à la prise et le nombre d’heures d’allumage. Tu peux calculer les kilowattheures puis le coût.",
+        "en": "Take the watts measured at the wall and the number of hours the lamp is on. Use them to calculate kilowatt-hours and cost."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Une lampe de 100 W pendant 12 h utilise 1,2 kWh. Multiplie les watts par les heures et divise par 1 000.",
+            "en": "A 100 W lamp running for 12 hours uses 1.2 kWh. Multiply watts by hours and divide by 1,000."
+          },
+          {
+            "fr": "Sur 30 jours à ce rythme, elle utilise 36 kWh.",
+            "en": "After 30 days at this rate, it uses 36 kWh."
+          },
+          {
+            "fr": "Multiplie ces 36 kWh par ton prix du kWh. À 0,25 € le kWh, cela donne 9 € dans cet exemple.",
+            "en": "Multiply the 36 kWh by your price per kWh. At €0.25 per kWh, the example costs €9."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le prix employé ici est fictif. Relis le tarif de ta facture. Avec des heures pleines et creuses, calcule les deux durées séparément. Si tu changes souvent la puissance ou la durée, relève les kWh sur un wattmètre pendant une période représentative. Pour estimer le coût de toute l’installation, ajoute les autres appareils comme le ventilateur.",
+          "en": "The rate here is hypothetical. Check the rate on your bill. With peak and off-peak rates, calculate the two periods separately. If power or runtime varies, use a plug-in meter to read kWh over a representative period. Add other equipment, such as a fan, to estimate the full setup’s running cost."
+        },
+        "sources": [
+          {
+            "label": "U.S. Department of Energy, Intermediate Energy Infobook, Measuring Electricity",
+            "url": "https://www.energy.gov/sites/default/files/2014/06/f16/basics_intermediateenergyinfobook.pdf#page=42",
+            "grade": "B"
           }
         ]
       }

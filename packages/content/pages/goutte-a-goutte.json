@@ -208,6 +208,53 @@
       }
     },
     {
+      "id": "repartir-dans-un-grand-pot",
+      "icon": "drop",
+      "title": {
+        "fr": "Arroser tout le grand pot",
+        "en": "Water the whole large pot"
+      },
+      "text": {
+        "fr": "Un goutteur mouille d’abord la zone autour de lui. Dans un grand pot, vérifie aussi le terreau entre les goutteurs et près du bord.",
+        "en": "An emitter wets the area around it first. In a large pot, also check the mix between emitters and near the edge."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Répartis les points d’eau autour du plant. Laisse un espace autour de la tige.",
+            "en": "Spread the watering points around the plant. Leave some room around the stem."
+          },
+          {
+            "fr": "Après un cycle, vérifie à la même profondeur sous chaque goutteur et entre les zones mouillées.",
+            "en": "After a cycle, check at the same depth below each emitter and between wet zones."
+          },
+          {
+            "fr": "Si le terreau reste sec entre deux points, déplace-les ou ajoute un point d’eau, puis vérifie de nouveau le débit total.",
+            "en": "If the mix stays dry between two points, move them or add a watering point, then check total flow again."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le manuel de Colombie-Britannique décrit plusieurs points par contenant de pépinière et des diffuseurs répartissant l’eau dans les grands pots. Le nombre utile dépend du diamètre du pot, du terreau et du débit. Avec un anneau distributeur, utilise le même contrôle sous la surface. Ajouter un goutteur change le volume reçu pendant une durée donnée.",
+          "en": "British Columbia’s manual describes using several watering points per nursery container and spreaders in larger pots. The useful number depends on pot diameter, growing mix and flow rate. With a watering ring, make the same checks below the surface. Adding an emitter changes how much water is delivered during a cycle."
+        },
+        "sources": [
+          {
+            "label": "British Columbia, Trickle Irrigation Manual, § 5.6",
+            "url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/agriculture-and-seafood/agricultural-land-and-environment/water/irrigation/trickle-irrigation-manual/chapter5.pdf#page=21",
+            "grade": "B"
+          },
+          {
+            "label": "Washington State University Extension, Drip Irrigation for the Yard and Garden",
+            "url": "https://pubs.extension.wsu.edu/product/drip-irrigation-for-the-yard-and-garden/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "le-programmateur",
       "icon": "timer",
       "title": {

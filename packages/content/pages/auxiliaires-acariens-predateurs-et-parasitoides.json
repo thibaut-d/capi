@@ -20,6 +20,8 @@
     "thrips-californien",
     "aleurode",
     "puceron",
+    "chenilles",
+    "mineuses",
     "sciaride",
     "steinernema-feltiae",
     "nematodes-auxiliaires",
@@ -236,6 +238,91 @@
           {
             "label": "UConn IPM, Managing whiteflies in the greenhouse",
             "url": "https://ipm.cahnr.uconn.edu/managing-whiteflies-in-the-greenhouse/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "momies-de-pucerons",
+      "icon": "eye",
+      "title": {
+        "fr": "Des momies sous la feuille",
+        "en": "Mummies under the leaf"
+      },
+      "text": {
+        "fr": "Un puceron gonflé et immobile peut abriter une petite guêpe. Cherche une coque dure et parfois un trou rond.",
+        "en": "A swollen, motionless aphid may contain a tiny wasp. Look for a firm shell and sometimes a round hole."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pucerons petits. Aphidius colemani vise notamment les pucerons du pêcher et du melon.",
+            "en": "Small aphids. Aphidius colemani targets species such as green peach and melon aphids."
+          },
+          {
+            "fr": "Pucerons plus grands. Aphidius ervi vise notamment le puceron de la pomme de terre et celui de la digitale.",
+            "en": "Larger aphids. Aphidius ervi targets species such as potato and foxglove aphids."
+          },
+          {
+            "fr": "Momie noire. Aphelinus abdominalis en laisse souvent. La couleur donne un indice à rapprocher du puceron observé.",
+            "en": "Black mummy. Aphelinus abdominalis often leaves one. Use the colour alongside the aphid’s other features."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Chez Aphidius, les momies sont souvent beige à brun doré. Un trou rond signale qu’un insecte est sorti de la coque. La couleur de la momie dépend aussi du puceron et du parasitoïde. Pour choisir une guêpe sous serre, confirme d’abord l’espèce de puceron. La taille sert de premier tri. Les conditions de serre et du pot peuvent modifier les résultats.",
+          "en": "Aphidius mummies are often tan or golden brown. A round hole shows that an insect has emerged. Mummy colour also depends on the aphid and its parasitoid. Confirm the aphid species before choosing a wasp for a greenhouse. Size is a first clue. Results depend on the growing conditions."
+        },
+        "sources": [
+          {
+            "label": "Kansas State Research and Extension, Aphid Management in Greenhouse Production Systems",
+            "url": "https://bookstore.ksre.ksu.edu/download/aphid-management-in-greenhouse-production-systems_MF3442#page=4",
+            "grade": "B"
+          },
+          {
+            "label": "Queensland Government, Aphid parasitoids",
+            "url": "https://www.business.qld.gov.au/industries/farms-fishing-forestry/agriculture/biosecurity/plants/insects/beneficial/aphid-parasitoids",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trichogrammes",
+      "icon": "leaf",
+      "title": {
+        "fr": "Des guêpes dans les œufs",
+        "en": "Wasps that target eggs"
+      },
+      "text": {
+        "fr": "Les trichogrammes se développent dans des œufs de papillons. Pour comprendre leur rôle, regarde à quel stade en est le ravageur.",
+        "en": "Trichogramma wasps develop inside moth eggs. Check which life stage the pest has reached to understand where they can help."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Œufs présents. Certaines espèces de trichogrammes peuvent parasiter les œufs avant l’éclosion.",
+            "en": "Eggs present. Some Trichogramma species can parasitize eggs before they hatch."
+          },
+          {
+            "fr": "Chenille déjà dans le fruit. Cherche plutôt l’entrée et les déjections pour identifier le ravageur.",
+            "en": "Caterpillar already inside the fruit. Look for an entrance hole and droppings to identify the pest."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell documente Trichogramma ostriniae contre les œufs de la pyrale du maïs, notamment en culture de poivron au champ. La guêpe peut aussi parasiter d’autres œufs en essai, avec une efficacité différente. Le choix dépend de l’espèce de papillon et du stade présent. Sur un piment isolé, observe d’abord les dégâts et cherche le ravageur.",
+          "en": "Cornell documents Trichogramma ostriniae against European corn borer eggs, including in field-grown peppers. The wasp can also parasitize other eggs in trials, with different results. Its suitability depends on the moth species and life stage. For a single pepper plant, start by inspecting the damage and looking for the pest."
+        },
+        "sources": [
+          {
+            "label": "Cornell IPM, Trichogramma ostriniae",
+            "url": "https://cals.cornell.edu/integrated-pest-management/outreach-education/fact-sheets/trichogramma-ostriniae-biocontrol-agent-factsheet",
             "grade": "B"
           }
         ]
