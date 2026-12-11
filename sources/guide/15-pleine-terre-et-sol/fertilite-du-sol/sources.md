@@ -34,3 +34,8 @@ Lecture : HTML récupéré par `fetch` de Node et dépouillé de ses balises, co
 - [UMass Amherst, Pepper](https://nevegetable.org/crops/pepper) — B : mentionne le test de nitrate avant apport d'azote, qui nuance « l'azote n'est pas mesuré ».
 - Aucune fiche ne définit la fertilité en une phrase : la liste de la page est une synthèse.
 - Tentée sans succès : University of Minnesota, soil testing for lawns and gardens (403 aux robots).
+
+## 2026-12-11 — Humus et réserve du sol
+
+- [USDA NRCS, Soil Health – Organic Matter, 2014](https://www.nrcs.usda.gov/sites/default/files/2022-10/Soil%20Organic%20Matter.pdf) · grade B · inspiration seule. La matière organique du sol comprend les résidus frais, les organismes, la fraction qui se décompose et la fraction stabilisée dite humus.
+- [USDA NRCS, National Agronomy Manual, partie 508 Soils, 2011](https://www.nrcs.usda.gov/sites/default/files/2022-10/National-Agronomy-Manual.pdf#page=230) · grade B · inspiration seule. Eau retenue par la matière organique, et échanges d’éléments chargés avec l’argile et la matière organique. La CEC mesure la capacité d’échange. Elle se distingue des mesures individuelles de potassium, calcium et magnésium.

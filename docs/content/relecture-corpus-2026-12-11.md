@@ -2,7 +2,7 @@
 
 Le point de départ est le [référentiel des notions](referentiel-notions.json). Ses 2 025 lignes représentent 9 214 notices, regroupées par question de lecture. Le reste de l’[inventaire documentaire](inventaire-base-connaissances.md), dont les séries variétales et les collections, appelle ses propres rapprochements. Un titre commun ou une occurrence de mot dans une page indique une piste. La couverture est confirmée quand la page répond à la question utile de la fiche.
 
-Le premier rapprochement parcourt les 2 025 lignes. Il utilise les identifiants, les cibles explicites du manifeste éditorial, les titres et les textes publiés, y compris les écrans et leurs détails. Il fait ressortir 634 lignes avec une cible de même nom ou explicitement reliée et 38 sans proposition après les ajouts. Ces nombres décrivent le repérage. La première passe éditoriale a documenté 255 décisions ou constats, dont 62 rapprochements repris du plan de rédaction du 9 décembre et contrôlés sur les pages actuelles. La [liste vérifiée](relecture-corpus-2026-12-11.tsv) conserve le sujet, sa cible et le motif du classement. La commande `python scripts/compare-guide-notions.py` recrée la matrice complète dans `tmp/guide-notion-coverage.tsv`.
+Le premier rapprochement parcourt les 2 025 lignes. Il utilise les identifiants, les cibles explicites du manifeste éditorial, les titres et les textes publiés, y compris les écrans et leurs détails. La première passe éditoriale a documenté 255 décisions ou constats, dont 62 rapprochements repris du plan de rédaction du 9 décembre et contrôlés sur les pages actuelles. La deuxième porte le registre à 543 lignes relues. La [liste vérifiée](relecture-corpus-2026-12-11.tsv) conserve le sujet, sa cible et le motif du classement. La commande `python scripts/compare-guide-notions.py` recrée la matrice complète dans `tmp/guide-notion-coverage.tsv`.
 
 ## Relecture des principaux rapprochements
 
@@ -34,6 +34,12 @@ Le premier rapprochement parcourt les 2 025 lignes. Il utilise les identifiant
 - Les lignes du référentiel peuvent fusionner plusieurs fiches ou répartir des fiches provenant du même dossier. Un seul rapprochement par ligne ne prouve pas que tous les sous-angles sont écrits.
 - Les lignes sans proposition mélangent des notions déjà couvertes sous un autre nom (étiolation, lombricompostage et sub-irrigation), des noms d’organismes ou de recettes à instruire et des sujets hors guide.
 - Les correspondances de la première passe servent de file de relecture. Elles ne valident ni les faits des fiches générées, ni la couverture de leur contenu. Les extensions de catalogue demandent notamment des preuves propres à chaque matière ou espèce et une provenance visuelle vérifiée.
+
+## Compléments de la deuxième passe
+
+- [Trous dans les feuilles](../../packages/content/pages/trous-dans-les-feuilles.json) inclut désormais le perce-oreille, avec une photo libre. Le guide aide à l’observer avant de lui attribuer les dégâts. Il rappelle que le même insecte mange aussi des pucerons.
+- [Fertilité du sol](../../packages/content/pages/fertilite-du-sol.json) distingue la part stable de la matière organique et la capacité du sol à retenir des nutriments. La page traite déjà les questions à poser au laboratoire et le prélèvement pour une analyse.
+- [Bac auto-irrigant](../../packages/content/pages/bac-auto-irrigant-sip-earthbox.json) couvre désormais le grand bac à réserve, ou wicking bed. La hauteur du terreau intervient dans la remontée de l’eau. Les résultats d’un essai sur tomate restent dans les détails.
 
 ## Fiches en dehors du référentiel des guides
 

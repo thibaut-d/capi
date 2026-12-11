@@ -49,6 +49,24 @@
       }
     },
     {
+      "id": "grand-bac-capillaire",
+      "icon": "container",
+      "title": { "fr": "Un grand bac à réserve", "en": "A larger wicking bed" },
+      "text": {
+        "fr": "Dans un grand bac surélevé, appelé « wicking bed », l’eau monte aussi depuis une réserve. La hauteur du terreau compte autant que cette réserve.",
+        "en": "In a large raised container called a wicking bed, water also rises from a reservoir. The depth of the soil matters as well as the reservoir."
+      },
+      "details": {
+        "text": {
+          "fr": "L’essai australien sur la tomate décrit un réservoir, un tuyau de remplissage, une couche qui sépare la terre du réservoir et un trop-plein. Une partie des bacs utilise une colonne de terre pour relier la réserve à la zone des racines. Si la terre est trop haute pour le mélange choisi, moins d’eau peut atteindre le haut par capillarité. Dans l’essai, un des bacs profonds a donné moins de tomates que le bac de même profondeur arrosé par le dessus. L’essai ne fixe ni hauteur idéale ni économie d’eau pour le piment.",
+          "en": "The Australian tomato trial describes a reservoir, fill pipe, layer separating the soil from the reservoir and overflow. Some beds used a soil column to connect the reservoir to the root zone. With deeper soil, less water may reach the upper layers by capillary action, depending on the mix. In the trial, one deep wicking bed yielded fewer tomatoes than a surface-watered container of the same depth. The trial establishes neither an ideal depth nor water savings for chilies."
+        },
+        "sources": [
+          { "label": "Evaluating the Efficiency of Wicking Bed Irrigation Systems for Small-Scale Urban Agriculture, Horticulturae, 2016", "url": "https://www.mdpi.com/2311-7524/2/4/13", "grade": "A" }
+        ]
+      }
+    },
+    {
       "id": "moins-d-arrosage",
       "icon": "droplet",
       "title": {
@@ -216,6 +234,7 @@
   ],
   "tags": [
     "pot",
-    "arrosage"
+    "arrosage",
+    "wicking bed"
   ]
 }
