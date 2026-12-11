@@ -194,3 +194,8 @@ Aucun de ces documents n'a de DOI : pas de contrôle de rétractation à faire. 
 ### Tentés sans succès (lot phec)
 
 - Aucune fiche lue ne dit que le rapport d'un distributeur d'eau contient l'alcalinité ; la page ne l'affirme pas.
+
+## Salinité et sodicité (2026-12-11)
+
+- [USDA NRCS, Soil Survey Field and Laboratory Methods Manual, p. 54 du PDF](https://www.nrcs.usda.gov/sites/default/files/2023-01/SSIR51.pdf#page=54) — B, lu. Distingue la salinité mesurée par la conductivité et la part de sodium parmi les cations échangeables. Droits « inspiration seule ».
+- [Utah State University Extension, Managing Saline and Sodic Soils](https://extension.usu.edu/irrigation/research/managing-saline-and-sodic-soils) — B, lu. Explique la dispersion des argiles et la baisse d’infiltration avec un excès de sodium. L’écran se limite à l’observation et à l’analyse du sol minéral avant de choisir un amendement. Droits « inspiration seule ».

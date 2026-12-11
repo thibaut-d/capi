@@ -223,30 +223,45 @@
       "id": "s-gestes",
       "icon": "scales",
       "title": {
-        "fr": "Soupeser, toucher, ou mesurer ?"
+        "fr": "Cherche les zones sèches",
+        "en": "Check for dry spots"
       },
       "text": {
-        "fr": "Soupèse le pot et touche la terre, comme dans les pages du terreau. Un fabricant juge ces gestes moins fiables dans un grand pot."
+        "fr": "Dans un grand bac, vérifie l’humidité en plusieurs endroits, sous la surface. Une zone mouillée près du goutteur peut cacher un coin sec.",
+        "en": "In a large planter, check moisture below the surface in several places. Wet soil near an emitter can hide a dry patch."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Écarte le paillis. Compare la terre à la même profondeur près du goutteur et entre les goutteurs.",
+            "en": "Move the mulch aside. Compare the soil at the same depth near an emitter and between emitters."
+          },
+          {
+            "fr": "Arrose comme d’habitude. Quand l’eau a pénétré, compare de nouveau les mêmes zones.",
+            "en": "Water as usual. Once the water has soaked in, check the same spots again."
+          },
+          {
+            "fr": "Si une zone reste sèche, vérifie le débit et l’emplacement des goutteurs avant d’arroser plus longtemps.",
+            "en": "If a patch stays dry, check emitter flow and placement before watering for longer."
+          }
+        ]
       },
       "details": {
         "text": {
-          "fr": "BuildASoil et Couple of Plants (D) conseillent de soulever le pot avant et après l’arrosage pour apprendre son poids, BuildASoil aussi de taper sur la paroi pour écouter si elle sonne creux. Ecothrive (D) juge que peser ou toucher le dessus est moins fiable en sol vivant et en grand pot, et recommande un tensiomètre, un instrument qui mesure l’effort des racines pour prendre l’eau. Cet avis vient d’un vendeur de sol vivant, non mesuré, et vise des pots de grande taille. Le désaccord entre vendeurs est réel. Voir « Le test du poids du pot » et « Le test du doigt »."
+          "fr": "Soupeser un petit pot donne un repère global. Utah State compare des prélèvements à plusieurs endroits avant et après arrosage pour voir jusqu’où l’eau est entrée. Rutgers conseille de vérifier les zones sèches près d’un goutteur qui pourrait être bouché. La page adapte ces observations au grand bac de sol vivant, sans donner de profondeur ou de délai universel. Évite de creuser près de la tige ou de déranger les racines. Un tensiomètre peut suivre l’humidité au point où il est posé.",
+          "en": "Lifting a small pot gives an overall clue. Utah State compares soil samples from several places before and after watering to see how far the water has travelled. Rutgers recommends checking dry patches near emitters that might be clogged. This guide adapts those checks to large living-soil planters. Suitable depth and timing depend on the planter. Avoid digging close to the stem or disturbing the roots. A tensiometer can track moisture where it is installed."
         },
         "sources": [
           {
-            "label": "BuildASoil, How To Water Living Soil, Over Water vs. Under Water (vendeur)",
-            "url": "https://buildasoil.com/blogs/news/how-to-water-living-soil-over-water-vs-under-water",
-            "grade": "D"
+            "label": "Utah State University Extension, Water-Wise Landscaping: Monitoring Irrigation with Probes",
+            "url": "https://extension.usu.edu/yardandgarden/research/water-wise-landscaping-monitoring-irrigation-with-probes",
+            "grade": "B"
           },
           {
-            "label": "Couple of Plants, Living Soil richtig anwenden (fabricant)",
-            "url": "https://www.couple-of-plants.de/post/living-soil-anleitung",
-            "grade": "D"
-          },
-          {
-            "label": "Ecothrive, Watering in Living Soil: Getting It Right (vendeur, 2026)",
-            "url": "https://ecothrive.co.uk/blogs/living-soil-academy/watering-in-living-soil-getting-it-right",
-            "grade": "D"
+            "label": "Rutgers Cooperative Extension, Drip Irrigation Inspection Checklist for Agriculture (FS1292)",
+            "url": "https://extension.rutgers.edu/fs1292",
+            "grade": "B"
           }
         ]
       }

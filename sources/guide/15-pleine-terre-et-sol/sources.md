@@ -786,3 +786,10 @@ Pages : lasagne-de-jardin, planche-permanente-et-permaculture, keyhole-garden. M
 - garden.org (article 4676) : 403 ; non cité.
 - Aucune source lue ne mesure la chaleur renvoyée par un mur sur un piment en pot.
 - Les sources du dossier (ollas, Arizona AZ1911 ; épaisseur du paillis, Scientific Reports) n'ont pas été relues pour ce lot : non citées.
+
+## Croûte de battance et échanges d’ions (2026-12-11)
+
+- [INRAE, Battance des sols](https://mots-agronomie.inrae.fr/index.php?title=Battance_des_sols) — B, lu. Décrit la fine croûte en surface, la baisse d’infiltration, la gêne à la levée et l’effet protecteur du paillis. Droits « inspiration seule ».
+- [USDA NRCS, In-field Soil Health Assessment, p. 3 de la note](https://www.nrcs.usda.gov/sites/default/files/2023-06/Tech%20Note%20Cropland_In-field%20Soil%20Health%20Assessment-Guide.pdf#page=7) — B, lu. L’observation après la pluie et le soulèvement d’un morceau de croûte aident à reconnaître la battance. Droits « inspiration seule ».
+- [University of Georgia Extension, Cation Exchange Capacity and Base Saturation](https://fieldreport.caes.uga.edu/publications/C1040/cation-exchange-capacity-and-base-saturation/) — B, lu. La méthode et le pH font varier la CEC mesurée. Droits « inspiration seule ».
+- [University of Hawaiʻi, relations entre les propriétés chimiques du sol](https://www3.ctahr.hawaii.edu/mauisoil/c_relationship.aspx) — B, lu. Décrit la rétention d’anions et l’effet du pH sur les charges des surfaces à charge variable. Le cas hawaïen documente le mécanisme sans fournir de valeur générale pour les mélanges. Droits « inspiration seule ».

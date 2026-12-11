@@ -120,6 +120,53 @@
       }
     },
     {
+      "id": "salinite-et-sodicite",
+      "icon": "search",
+      "title": {
+        "fr": "Sels ou excès de sodium ?",
+        "en": "Salinity or excess sodium?"
+      },
+      "text": {
+        "fr": "La salinité mesure les sels dissous. Dans certains sols, trop de sodium fixé à l’argile défait aussi les mottes et ralentit l’entrée de l’eau.",
+        "en": "Salinity measures dissolved salts. In some soils, excess sodium attached to clay also breaks up soil aggregates and slows water entry."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Salinité. Les sels dissous compliquent la prise d’eau par les racines.",
+            "en": "Salinity. Dissolved salts make it harder for roots to take up water."
+          },
+          {
+            "fr": "Sodicité. Trop de sodium fixé au sol peut faire croûter la surface et favoriser le ruissellement.",
+            "en": "Sodicity. Too much sodium attached to soil particles can promote crusting and runoff."
+          },
+          {
+            "fr": "Vérifie avant d’amender. L’EC renseigne sur les sels dissous. Une analyse du sol peut aussi mesurer le sodium échangeable.",
+            "en": "Check before adding amendments. EC indicates dissolved salts. A soil test can also measure exchangeable sodium."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le manuel USDA mesure la sodicité par la part de sodium parmi les cations échangeables. Utah State explique que le sodium peut disperser les particules d’argile et réduire les pores où circule l’eau. Les deux problèmes peuvent coexister. Une croûte seule et une mesure d’EC seule ne départagent pas leurs causes. Si l’eau s’infiltre mal et que tu soupçonnes un excès de sodium, demande une analyse du sol et précise quelle eau tu utilises. Ces repères concernent les sols minéraux. Un substrat hors sol se lit avec ses propres méthodes.",
+          "en": "The USDA manual measures sodicity by sodium’s share of exchangeable cations. Utah State explains that sodium can disperse clay particles and reduce the pores water flows through. Salinity and sodicity can coexist. A crust or an EC reading on its own cannot separate their causes. If infiltration is poor and you suspect excess sodium, ask for a soil test and say what water you use. This guidance concerns mineral soils. Soilless mixes have their own measurement methods."
+        },
+        "sources": [
+          {
+            "label": "USDA NRCS, Soil Survey Field and Laboratory Methods Manual, Saline and Sodic Soils",
+            "url": "https://www.nrcs.usda.gov/sites/default/files/2023-01/SSIR51.pdf#page=54",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Managing Saline and Sodic Soils and Irrigation Water",
+            "url": "https://extension.usu.edu/irrigation/research/managing-saline-and-sodic-soils",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "les-signes",
       "icon": "eye",
       "title": {

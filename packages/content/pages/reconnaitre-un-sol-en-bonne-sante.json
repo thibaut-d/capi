@@ -164,6 +164,53 @@
       }
     },
     {
+      "id": "croute-de-battance",
+      "icon": "search",
+      "title": {
+        "fr": "Une croûte après la pluie",
+        "en": "A crust after rain"
+      },
+      "text": {
+        "fr": "Sur une terre nue, la pluie peut casser les petites mottes et former une croûte dure en séchant. C’est la battance.",
+        "en": "On bare soil, rain can break up small clumps of earth and leave a hard crust as the surface dries. This is called surface sealing or crusting."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Regarde après la pluie. Une pellicule lisse peut durcir et se soulever en plaques.",
+            "en": "Look after rain. A smooth surface layer can harden and lift in flakes."
+          },
+          {
+            "fr": "Observe sous la croûte. Si la terre résiste aussi plus bas, vérifie si elle est tassée.",
+            "en": "Look under the crust. If the soil also feels hard farther down, check for compaction."
+          },
+          {
+            "fr": "Protège le sol nu avec un paillis. Il amortit les gouttes qui frappent la terre.",
+            "en": "Protect bare soil with mulch. It cushions raindrops before they hit the soil."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "INRAE décrit la formation d’une croûte quand la pluie désagrège les mottes et réorganise les particules de surface. Une croûte peut freiner l’entrée de l’eau et gêner la levée des plantules. Les sols limoneux sont souvent concernés, selon leur structure et leur couverture. L’USDA conseille d’observer après pluie ou arrosage et de comparer les zones. Une croûte qui se détache en plaques est un indice de surface. Une résistance en profondeur peut avoir d’autres causes, dont le tassement. Les résidus au sol ou un couvert bas réduisent l’impact de la pluie.",
+          "en": "INRAE describes how rain breaks up aggregates and rearranges particles into a surface crust. A crust can slow water entry and make it harder for seedlings to emerge. Silty soils are often prone to this, depending on their structure and cover. The USDA recommends looking after rain or irrigation and comparing areas. A crust that lifts in flakes is a surface clue. Hard soil deeper down can have other causes, including compaction. Crop residues or low plant cover reduce the impact of rain."
+        },
+        "sources": [
+          {
+            "label": "INRAE, Les Mots de l’agronomie, Battance des sols",
+            "url": "https://mots-agronomie.inrae.fr/index.php?title=Battance_des_sols",
+            "grade": "B"
+          },
+          {
+            "label": "USDA NRCS, In-field Soil Health Assessment, Surface Crusts",
+            "url": "https://www.nrcs.usda.gov/sites/default/files/2023-06/Tech%20Note%20Cropland_In-field%20Soil%20Health%20Assessment-Guide.pdf#page=7",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "s-racines",
       "icon": "plant",
       "title": {

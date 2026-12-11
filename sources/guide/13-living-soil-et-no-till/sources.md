@@ -1641,3 +1641,8 @@ Le sujet est déjà couvert : moucherons (Pourquoi des moucherons, Moucherons du
 - [UConn Extension, Composting at Home](https://extension.uconn.edu/publication/composting-at-home-guide/) — B, diagnostic des odeurs et compost mûr lus sur le Web. Excès d’eau, tassement ou excès de matières fraîches peuvent accompagner une odeur. Le conseil de retournement vise un tas de compost et n’est pas repris pour un bac planté.
 - [UC IPM, Fungus Gnats](https://ipm.ucanr.edu/home-and-landscape/fungus-gnats/) — B, relu. Confirme le rôle de l’humidité du substrat et du drainage.
 - Droits : inspiration seule. L’écran est ajouté au guide du bac existant.
+
+## Zones sèches dans un bac (2026-12-11)
+
+- [Utah State University Extension, Monitoring Irrigation with Probes](https://extension.usu.edu/yardandgarden/research/water-wise-landscaping-monitoring-irrigation-with-probes) — B, lu. Préconise de contrôler l’humidité à plusieurs endroits avant et après l’arrosage. Le principe est repris dans le bac. Droits « inspiration seule ».
+- [Rutgers Cooperative Extension, Drip Irrigation Inspection Checklist for Agriculture](https://extension.rutgers.edu/fs1292) — B, lu. Les zones sèches peuvent signaler un goutteur bouché. Droits « inspiration seule ».

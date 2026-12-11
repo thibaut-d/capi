@@ -43,7 +43,7 @@ Le premier rapprochement parcourt les 2 025 lignes. Il utilise les identifiant
 
 ## Poursuite de la relecture pH, EC et hydroponie
 
-Les dossiers des deux chapitres ont reçu 88 nouvelles décisions et deux rapprochements précédemment partiels ont été revus. Les mesures d’EC en pleine terre, la sodicité et les cibles par stade restent partiellement traitées. Les fiches qui donnent une dimension précise pour un réservoir ou une valeur par stade demandent des essais dans des conditions comparables.
+Les dossiers des deux chapitres ont reçu 88 nouvelles décisions et deux rapprochements précédemment partiels ont été revus. Les mesures d’EC en pleine terre et les cibles par stade restent partiellement traitées. Les fiches qui donnent une dimension précise pour un réservoir ou une valeur par stade demandent des essais dans des conditions comparables.
 
 - [Solution nutritive](../../packages/content/pages/solution-nutritive.json) réunit les deux mesures dans un même écran. Les cas se lisent par rapport aux plages d’un réservoir hydroponique. Même dans les plages, un plant qui va mal demande d’autres observations.
 - [Nettoyer un système](../../packages/content/pages/nettoyer-un-systeme.json) ajoute trois points de comparaison avant le nettoyage. Une zone verte éclairée, un film visqueux ou une croûte blanche orientent des vérifications différentes.
@@ -77,9 +77,9 @@ La quatrième passe documente les 1 012 lignes restées à relire. Le registre
 | État | Notions |
 | --- | ---: |
 | Couvertes par un guide existant | 1 471 |
-| Complétées dans les guides | 18 |
-| Partiellement couvertes | 308 |
-| À instruire | 157 |
+| Complétées dans les guides | 24 |
+| Partiellement couvertes | 303 |
+| À instruire | 156 |
 | Ressources, catalogue variétal ou autres chantiers en cours | 35 |
 | Autres cultures | 36 |
 
@@ -89,13 +89,17 @@ Trois compléments issus des fiches de diagnostic sont intégrés aux guides.
 - [Tige noire ou molle](../../packages/content/pages/tige-noire-ou-molle.json) précise quoi observer au collet. La base gonflée et fissurée du poivron cultivé hors sol est distinguée de la lésion humide qui s’étend. Le guide indique quand faire vérifier les racines.
 - [Botrytis](../../packages/content/pages/botrytis.json) ajoute une entrée sur l’attache du fruit. Le pédoncule brun et humide oriente l’observation vers la collerette, la texture et le duvet éventuel. Le guide [Fruits déformés](../../packages/content/pages/fruits-deformes.json) y renvoie.
 
-Les rapprochements partiels et les sujets à instruire totalisent 465 lignes. Les principaux ensembles portent sur la faune et les auxiliaires du jardin (127), la nutrition et les matières d’amendement (68), le sol vivant et la pleine terre (42) et les recettes ou la conservation (41). Les lacunes sont précisées dans le registre. Elles comprennent des fiches d’espèces encore absentes, des chiffres de protocole propres à un matériel et des recettes dont la conservation demande une procédure testée. Les familles de sujets peuvent être étudiées ensemble lorsqu’elles répondent à la même question du lecteur.
+Les rapprochements partiels et les sujets à instruire totalisent 459 lignes. Les principaux ensembles portent sur la faune et les auxiliaires du jardin (127), la nutrition et les matières d’amendement (67), les recettes et la conservation (41), ainsi que le sol vivant et la pleine terre (38). Le registre précise les lacunes, dont des fiches d’espèces encore absentes, des chiffres de protocole propres à un matériel et des recettes dont la conservation demande une procédure testée.
 
 ## Compléments après le premier rapprochement
 
 - [Goutte-à-goutte](../../packages/content/pages/goutte-a-goutte.json) explique comment passer du débit mesuré à une durée au programmateur. Le détail de mesure donne aussi le calcul d’uniformité et aide à repérer les goutteurs faibles.
 - [Réserve d’eau, mèches et ollas](../../packages/content/pages/reserve-d-eau-meches-et-ollas.json) explique comment mesurer la baisse de la réserve, estimer le volume utile pendant une absence et vérifier que l’eau atteint encore le pot.
 - [Reconnaître une maladie](../../packages/content/pages/reconnaitre-une-maladie.json) relie le plant, l’agent et les conditions du milieu. Ces trois observations aident à chercher une cause de maladie infectieuse et à choisir la prévention.
+- [Reconnaître un sol en bonne santé](../../packages/content/pages/reconnaitre-un-sol-en-bonne-sante.json) montre comment vérifier si la couche dure observée après la pluie se limite à une croûte de surface.
+- [Accumulation de sels](../../packages/content/pages/accumulation-de-sels.json) distingue les sels dissous et l’excès de sodium échangeable dans un sol minéral. Le détail indique quelles mesures demander au laboratoire.
+- [Arroser un sol vivant](../../packages/content/pages/arroser-un-living-soil.json) donne un contrôle à plusieurs points, avant et après l’arrosage, pour repérer les zones qui restent sèches dans un bac.
+- [Fertilité du sol](../../packages/content/pages/fertilite-du-sol.json) précise quels matériaux peuvent retenir des ions positifs ou négatifs et pourquoi le pH et la méthode du laboratoire comptent pour comparer les résultats.
 
 ## Fiches en dehors du référentiel des guides
 
