@@ -118,17 +118,17 @@
       },
       "details": {
         "text": {
-          "fr": "Clemson : le débit d'un goutteur varie peu avec la pression s'il est autorégulant, un peu plus s'il est à flux turbulent. Sans goutteur, chaque trou donnerait un peu moins d'eau que le précédent le long du tuyau. Penn State : le bouchage est la menace la plus sérieuse pour un goutte-à-goutte. Le geste de recueillir l'eau pour la comparer est une prudence de la page, aucune fiche lue ne le détaille pour des pots."
+          "fr": "Dans une installation en pots, Virginia Cooperative Extension mesure le volume recueilli sous un goutteur pendant une durée connue. Compare les goutteurs de même débit prévu. Pour un réseau plus grand, l’Université de Californie mesure l’uniformité en divisant la moyenne du quart des débits les plus faibles par la moyenne de tous les débits, puis en multipliant par 100. Avec huit goutteurs identiques, utilise la moyenne des deux plus faibles. Une baisse localisée peut signaler un bouchon ou une pression moindre. Contrôle les goutteurs faibles avant d’allonger l’arrosage de tout le réseau."
         },
         "sources": [
           {
-            "label": "Clemson HGIC, Landscape irrigation equipment, part 2: drip irrigation",
-            "url": "https://hgic.clemson.edu/factsheet/landscape-irrigation-equipment-part-2-drip-irrigation",
+            "label": "Virginia Cooperative Extension, Measuring Nursery Plant Water Use in Containers (SPES-750P)",
+            "url": "https://www.soiltest.vt.edu/content/dam/pubs_ext_vt_edu/spes/spes-750/SPES-750.pdf#page=2",
             "grade": "B"
           },
           {
-            "label": "Penn State Extension, Drip irrigation for vegetable production",
-            "url": "https://extension.psu.edu/drip-irrigation-for-vegetable-production",
+            "label": "University of California Agriculture and Natural Resources, Surface Drip Tubing Distribution Uniformity Measures",
+            "url": "https://ucanr.edu/site/maintenance-microirrigation-systems/surface-drip-tubing-distribution-uniformity-measures",
             "grade": "B"
           }
         ]
@@ -211,24 +211,44 @@
       "id": "le-programmateur",
       "icon": "timer",
       "title": {
-        "fr": "Il ne voit pas la plante"
+        "fr": "Règle la durée d’arrosage",
+        "en": "Set the watering duration"
       },
       "text": {
-        "fr": "Un programmateur ouvre l'eau à des heures fixes. Il ne sait pas si la plante a soif, alors regarde ton pot de temps en temps."
+        "fr": "Divise le volume voulu par le débit mesuré en millilitres par minute. Après l’essai, vérifie jusqu’où l’eau a mouillé le terreau.",
+        "en": "Divide the volume you want by the measured flow in millilitres per minute. After the trial, check how far the water spread through the potting mix."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Mesure 120 mL en 3 minutes, soit 40 mL par minute.",
+            "en": "Collect 120 mL in 3 minutes to get a flow of 40 mL per minute."
+          },
+          {
+            "fr": "Pour verser 400 mL à ce débit, règle 10 minutes.",
+            "en": "To deliver 400 mL at that flow, set the timer for 10 minutes."
+          },
+          {
+            "fr": "Ajuste le réglage selon l’humidité du pot et la météo.",
+            "en": "Adjust the setting based on pot moisture and the weather."
+          }
+        ]
       },
       "details": {
         "text": {
-          "fr": "WSU : un goutte-à-goutte à minuteur est une solution efficace quand on a beaucoup de pots. Une photo de la fiche montre un réglage à dix minutes par jour : un exemple, pas une consigne. UF, pour l'extérieur : installer le montage environ une semaine à l'avance pour régler les durées. Pour un tensiomètre qui déclenche l'arrosage, voir « Tensiomètre ». Pour les absences, voir « Partir en vacances »."
+          "fr": "Les 400 mL servent au calcul. Choisis le volume d’après le terreau et l’eau nécessaire pour mouiller la motte. Si plusieurs goutteurs alimentent le même pot au même moment, additionne leurs débits réels pour ce pot. Pour un débit exprimé en litres par heure, divise les litres souhaités par les litres par heure, puis multiplie par 60 pour obtenir des minutes. Le programmateur ouvre selon son horaire. Vérifie le terreau pour savoir quand recommencer. Un capteur ou un tensiomètre peut aussi servir à piloter l’arrosage.",
+          "en": "The 400 mL is a worked example. Choose a volume based on the potting mix and how much water wets the root ball. If several emitters water the same pot at the same time, add their measured flow rates. For flow in litres per hour, divide the desired litres by litres per hour, then multiply by 60 for minutes. The timer follows its schedule. Check the mix to decide when to water again. A moisture sensor or tensiometer can also control watering."
         },
         "sources": [
           {
-            "label": "Washington State University Extension, Vacation time and watering containers (2019)",
-            "url": "https://wpcdn.web.wsu.edu/extension/uploads/sites/57/2019/09/Vacation-Time-Watering-Containers.pdf",
+            "label": "Texas A&M AgriLife Extension, Efficient Use of Water in the Garden and Landscape",
+            "url": "https://aggie-horticulture.tamu.edu/earthkind/drought/efficient-use-of-water-in-the-garden-and-landscape/",
             "grade": "B"
           },
           {
-            "label": "University of Florida IFAS, Vacation plant care",
-            "url": "https://gardeningsolutions.ifas.ufl.edu/design/outdoor-living/vacation-plant-care/",
+            "label": "University of Arkansas System Division of Agriculture, The Math Behind the Drip (FSA6174)",
+            "url": "https://uaex.uada.edu/publications/pdf/FSA6174.pdf",
             "grade": "B"
           }
         ]

@@ -198,14 +198,38 @@
       "id": "combien-de-jours",
       "icon": "hourglass",
       "title": {
-        "fr": "Combien de jours tiennent-ils ?"
+        "fr": "Combien d’eau faut-il ?",
+        "en": "How much water is needed?"
       },
       "text": {
-        "fr": "Pour des plantes d'intérieur, une mèche depuis un seau ajoute environ deux semaines. Pour un piment dehors, aucun chiffre sûr : essaie avant de partir."
+        "fr": "Repère combien d’eau la réserve perd en une journée d’essai. Multiplie par tes jours d’absence, puis prévois une marge.",
+        "en": "Measure how much water the reservoir loses in a trial day. Multiply by the days you will be away, then allow some extra."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Remplis la réserve à un niveau repéré, avec tous les pots branchés.",
+            "en": "Fill to a marked level with all pots connected."
+          },
+          {
+            "fr": "Le lendemain, mesure l’eau qu’il faut pour revenir au repère.",
+            "en": "The next day, measure how much water it takes to bring the level back up to the mark."
+          },
+          {
+            "fr": "Exemple. À 1,5 L par jour, compte 4,5 L pour trois jours, puis ajoute une marge.",
+            "en": "For example, at 1.5 L per day, allow 4.5 L for three days plus some extra."
+          },
+          {
+            "fr": "Vérifie que la pompe ou la mèche atteint encore l’eau quand le niveau descend.",
+            "en": "Check that the pump or wick can still reach the water as the level falls."
+          }
+        ]
       },
       "details": {
         "text": {
-          "fr": "UF : une mèche depuis un réservoir plus haut ajoute environ deux semaines, un lit de galets ou une baignoire environ une semaine, pour des plantes d'intérieur. UF ne chiffre pas le pot à réserve. Mississippi State conseille de remplir chaque jour la réserve de ses bacs à légumes. WSU : plus le pot est petit, plus il faut remplir souvent. Ces chiffres ne sont pas une autonomie à promettre. Voir « Partir en vacances »."
+          "fr": "Le calcul estime l’eau prise dans la réserve par tout le montage, y compris les pertes. Répète l’essai sur plusieurs journées qui ressemblent à la météo prévue. Pars de la journée où tu as dû remettre le plus d’eau. Le volume utile s’arrête au niveau minimal de fonctionnement de la pompe ou de la mèche. Pour une mèche, vérifie aussi que l’eau arrive encore au pot à ce niveau. L’Université de Floride et Washington State recommandent de préparer ou d’essayer le montage avant une absence. La multiplication et la marge sont des repères pratiques, sans durée garantie pour un piment dehors.",
+          "en": "The calculation estimates how much water the whole setup draws from the reservoir, including losses. Repeat the trial on days with weather like the forecast. Use the day when you had to add the most water. The usable volume ends at the lowest level at which the pump or wick works. For a wick, also check that water is still reaching the pot at that level. The University of Florida and Washington State recommend preparing or testing the setup before a trip. The calculation and extra allowance are planning tools. Actual watering time for an outdoor pepper will vary."
         },
         "sources": [
           {

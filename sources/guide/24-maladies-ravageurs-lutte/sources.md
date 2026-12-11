@@ -374,3 +374,7 @@ Limites connues : espèces et chiffres américains (coccinelle convergente) ; au
 
 - [UMass Amherst Extension, Pepper, Soft Rot](https://www.umass.edu/agriculture-food-environment/pt/vegetable/fact-sheets/pepper-soft-rot) — B · lu · inspiration seule. Le pédoncule et le calice sont souvent les premiers tissus atteints par la pourriture molle du poivron. Écarter les fruits partiellement pourris.
 - [British Columbia, Phytophthora Blight of Cucurbits and Pepper, p. 3](https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/agriculture-and-seafood/animal-and-crops/plant-health/disease-factsheets/field-vegetables/phytophthora_blight_of_cucurbits_and_pepper.pdf#page=3) — B · lu · inspiration seule. Chez le piment, la pourriture du fruit peut elle aussi commencer au pédoncule. L’emplacement seul ne permet pas de départager ces causes.
+
+## Triangle de la maladie (2026-12-11)
+
+- [Oregon State University, Disease Triangle](https://horticulture.oregonstate.edu/nursery/nursery/disease-triangle) — B · lu · inspiration seule. Hôte sensible, agent pathogène et milieu favorable doivent coïncider pour qu’une maladie infectieuse se développe. Le drainage est donné comme exemple d’action sur le milieu pour limiter le phytophthora.
