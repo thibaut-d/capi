@@ -70,6 +70,40 @@
       }
     },
     {
+      "id": "trois-coccinelles",
+      "icon": "eye",
+      "title": { "fr": "Trois coccinelles à comparer", "en": "Compare three ladybirds" },
+      "text": {
+        "fr": "Observe les points, le dessin derrière la tête et la couleur des pattes. Deux coccinelles de la même espèce peuvent avoir des couleurs différentes.",
+        "en": "Look at the spots, the pattern behind the head and the colour of the legs. Individuals of the same species can look very different."
+      },
+      "comparison": [
+        { "image": "guide/auxiliaires-coccinelles-chrysopes/deux-points.webp", "label": { "fr": "Deux points, forme rouge", "en": "Two-spot, red form" } },
+        { "image": "guide/auxiliaires-coccinelles-chrysopes/sept-points.webp", "label": { "fr": "Sept points", "en": "Seven-spot" } },
+        { "image": "guide/auxiliaires-coccinelles-chrysopes/asiatique.webp", "label": { "fr": "Asiatique, forme orangée", "en": "Harlequin, orange form" } }
+      ],
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Deux points. La forme rouge porte un point noir sur chaque aile dure. Il existe aussi des formes noires à taches rouges.", "en": "Two-spot. The red form has one black spot on each wing cover. Black forms with red marks also occur." },
+          { "fr": "Sept points. Trois points sur chaque aile dure et un point commun près de la tête.", "en": "Seven-spot. Three spots on each wing cover and one shared spot near the head." },
+          { "fr": "Asiatique. Les points varient. Un M noir derrière la tête et des pattes brun clair donnent deux indices possibles.", "en": "Harlequin. The spots vary. A black M behind the head and light brown legs are two possible clues." }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Adalia bipunctata et Coccinella septempunctata chassent les pucerons. Les ailes dures s’appellent les élytres. La plaque derrière la tête est le pronotum. La coccinelle asiatique, Harmonia axyridis, mange elle aussi des pucerons. Introduite pour la lutte biologique, elle est devenue envahissante en Europe et peut concurrencer les espèces locales ou manger leurs larves. Le dessin du pronotum varie et le M est un indice parmi d’autres. Prends une photo de dessus où l’on voit la tête et les pattes si tu veux vérifier ton identification.",
+          "en": "Adalia bipunctata and Coccinella septempunctata prey on aphids. Their hard wing covers are called elytra. The plate behind the head is the pronotum. Harlequin ladybirds, Harmonia axyridis, also eat aphids. Introduced for biological control, they became invasive in Europe and can compete with native ladybirds or eat their larvae. Pronotum patterns vary and the M is one clue among several. Take a photo from above that shows the head and legs if you want to check your identification."
+        },
+        "sources": [
+          { "label": "INRAE, Encyclopédie des pucerons, Adalia bipunctata", "url": "https://encyclopedie-pucerons.hub.inrae.fr/fiche-especes/predateurs-insectes/coleoptera-coccinellidae/adalia-bipunctata", "grade": "B" },
+          { "label": "INRAE Ephytia, Coccinella septempunctata, morphologie et cycle", "url": "https://ephytia.inrae.fr/fr/C/20822/Biocontrol-Cycle-conditions-de-developpement", "grade": "B" },
+          { "label": "Royal Horticultural Society, Harlequin ladybird", "url": "https://www.rhs.org.uk/biodiversity/harlequin-ladybird", "grade": "B" },
+          { "label": "FREDON Lorraine, Bulletin de santé du végétal, indices de différenciation des coccinelles", "url": "https://rdf.codex.cati.inrae.fr/bsv/files/pdf/Q18677983/2018/20180425_BSV_JEVI_cle0e5cfe.pdf#page=6", "grade": "B" }
+        ]
+      }
+    },
+    {
       "id": "la-larve-coccinelle",
       "icon": "eye",
       "image": "organisms/coccinelle/hero.webp",
@@ -131,6 +165,34 @@
         "sources": [
           { "label": "UC IPM, Natural Enemies Gallery : Green Lacewings", "url": "https://ipm.ucanr.edu/natural-enemies/green-lacewings", "grade": "B" },
           { "label": "Cornell University, Biological Control : Chrysoperla carnea, C. rufilabris", "url": "https://biocontrol.entomology.cornell.edu/predators/Chrysoperla.php", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "l-hemerobe",
+      "icon": "eye",
+      "image": "guide/auxiliaires-coccinelles-chrysopes/hemerobe.webp",
+      "title": { "fr": "L’hémérobe aux ailes brunes", "en": "Meet the brown lacewing" },
+      "text": {
+        "fr": "L’hémérobe ressemble à une chrysope. Cherche des ailes brunâtres en toit et des œufs posés directement sur la plante.",
+        "en": "Brown and green lacewings look similar. Look for brownish wings held like a roof and eggs laid directly on the plant."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Hémérobe. Les ailes sont souvent brunâtres et les œufs sont sans fil.", "en": "Brown lacewing. The wings are often brownish and the eggs have no stalk." },
+          { "fr": "Chrysope verte. Les œufs sont au bout d’un fil fin.", "en": "Green lacewing. The eggs sit on the tip of a thin stalk." },
+          { "fr": "Pucerons. L’hémérobe en chasse à l’état de larve et d’adulte.", "en": "Aphids. Brown lacewings hunt them as larvae and as adults." }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les hémérobes forment la famille des Hemerobiidae. Les ailes sont souvent velues. À la loupe, certaines nervures du bord de l’aile avant se divisent en fourche. Les œufs sans fil ressemblent à ceux d’autres insectes comme les syrphes. Croise plusieurs indices pour reconnaître le groupe. La photo montre un Hemerobius humulinus adulte photographié aux États-Unis.",
+          "en": "Brown lacewings belong to the family Hemerobiidae. Their wings are often hairy. Under magnification, some veins along the front wing edge fork. Eggs without stalks look like those of other insects such as hoverflies. Use several clues together to identify the group. The photo shows an adult Hemerobius humulinus photographed in the United States."
+        },
+        "sources": [
+          { "label": "NC State Extension, Brown Lacewing", "url": "https://entomology.ces.ncsu.edu/biological-control-information-center/beneficial-predators/brown-lacewing/", "grade": "B" },
+          { "label": "UC IPM, Natural Enemies Gallery, Brown Lacewings", "url": "https://ipm.ucanr.edu/natural-enemies/brown-lacewings/", "grade": "B" }
         ]
       }
     },

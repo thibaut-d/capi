@@ -77,9 +77,9 @@ La quatrième passe documente les 1 012 lignes restées à relire. Le registre
 | État | Notions |
 | --- | ---: |
 | Couvertes par un guide existant | 1 471 |
-| Complétées dans les guides | 28 |
-| Partiellement couvertes | 299 |
-| À instruire | 156 |
+| Complétées dans les guides | 37 |
+| Partiellement couvertes | 293 |
+| À instruire | 153 |
 | Ressources, catalogue variétal ou autres chantiers en cours | 35 |
 | Autres cultures | 36 |
 
@@ -89,7 +89,7 @@ Trois compléments issus des fiches de diagnostic sont intégrés aux guides.
 - [Tige noire ou molle](../../packages/content/pages/tige-noire-ou-molle.json) précise quoi observer au collet. La base gonflée et fissurée du poivron cultivé hors sol est distinguée de la lésion humide qui s’étend. Le guide indique quand faire vérifier les racines.
 - [Botrytis](../../packages/content/pages/botrytis.json) ajoute une entrée sur l’attache du fruit. Le pédoncule brun et humide oriente l’observation vers la collerette, la texture et le duvet éventuel. Le guide [Fruits déformés](../../packages/content/pages/fruits-deformes.json) y renvoie.
 
-Les rapprochements partiels et les sujets à instruire totalisent 455 lignes. Les principaux ensembles portent sur la faune et les auxiliaires du jardin (127), la nutrition et les matières d’amendement (65), les recettes et la conservation (41), ainsi que le sol vivant et la pleine terre (37). Le registre précise les lacunes, dont des fiches d’espèces encore absentes, des chiffres de protocole propres à un matériel et des recettes dont la conservation demande une procédure testée.
+Les rapprochements partiels et les sujets à instruire totalisent 446 lignes. Les principaux ensembles portent sur la faune et les auxiliaires du jardin (118), la nutrition et les matières d’amendement (65), les recettes et la conservation (41), ainsi que le sol vivant et la pleine terre (37). Le registre précise les lacunes, dont des fiches d’espèces encore absentes, des chiffres de protocole propres à un matériel et des recettes dont la conservation demande une procédure testée.
 
 ## Compléments après le premier rapprochement
 
@@ -103,6 +103,9 @@ Les rapprochements partiels et les sujets à instruire totalisent 455 lignes. Le
 - [Mesurer l’EC](../../packages/content/pages/mesurer-l-ec.json) donne une méthode de terrain sur un extrait de terre. [Accumulation de sels](../../packages/content/pages/accumulation-de-sels.json) indique quand choisir cette mesure, celle du drainage d’un pot ou celle d’un réservoir.
 - [Eau du robinet](../../packages/content/pages/eau-du-robinet.json) montre quelles lignes lire sur l’analyse pour le sodium et les chlorures. Le cas du poivron arrosé par aspersion documente le risque foliaire.
 - [Fertilité du sol](../../packages/content/pages/fertilite-du-sol.json) relie une croissance irrégulière à trois vérifications distinctes dans la zone touchée et une zone voisine. L’infiltration, les sels dissous et la réserve d’ions renseignent chacun sur une propriété du sol.
+- [Coccinelles et chrysopes](../../packages/content/pages/auxiliaires-coccinelles-chrysopes.json) compare trois coccinelles adultes et montre l’hémérobe. Les repères portent sur les points, le pronotum et les pattes pour les coccinelles, puis sur les ailes et la ponte pour l’hémérobe.
+- [La vie biologique du sol](../../packages/content/pages/vie-biologique-du-sol.json) met côte à côte trois photos pour distinguer carabes, staphylins et lithobies. [Biodiversité et auxiliaires au jardin](../../packages/content/pages/biodiversite-et-auxiliaires-au-jardin.json) y renvoie.
+- [Moucherons du terreau](../../packages/content/pages/moucherons-du-terreau-sciarides.json) explique le rôle de Dalotia coriaria contre les larves de sciarides. L’écran situe les observations sous serre et revient aux vérifications adaptées au pot isolé.
 
 ## Fiches en dehors du référentiel des guides
 

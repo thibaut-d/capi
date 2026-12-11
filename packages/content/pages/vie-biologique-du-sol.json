@@ -26,6 +26,8 @@
     "qu-est-ce-que-le-living-soil",
     "sol-vivant-en-petit-pot-possible",
     "un-lombricomposteur-a-la-maison",
+    "biodiversite-et-auxiliaires-au-jardin",
+    "moucherons-du-terreau-sciarides",
     "collembole"
   ],
   "tags": [
@@ -56,6 +58,39 @@
             "url": "https://www.envirothonpa.org/wp-content/uploads/2014/04/7-Soil-Biology-Primer.pdf",
             "grade": "B"
           }
+        ]
+      }
+    },
+    {
+      "id": "chasseurs-au-sol",
+      "icon": "eye",
+      "title": { "fr": "Trois chasseurs au sol", "en": "Three hunters on the ground" },
+      "text": {
+        "fr": "Sous une feuille morte ou une pierre, une bête qui court peut être une alliée. Observe ses pattes et son dos.",
+        "en": "A fast-moving animal under a fallen leaf or stone may be a garden ally. Look at its legs and back."
+      },
+      "comparison": [
+        { "image": "guide/vie-biologique-du-sol/carabe.webp", "label": { "fr": "Carabe des bois", "en": "Bronze ground beetle" } },
+        { "image": "guide/vie-biologique-du-sol/staphylin.webp", "label": { "fr": "Staphylin noir", "en": "Devil’s coach horse beetle" } },
+        { "image": "guide/vie-biologique-du-sol/lithobie.webp", "label": { "fr": "Lithobie", "en": "Stone centipede" } }
+      ],
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Carabe. Six pattes, souvent longues. Des ailes dures couvrent généralement son abdomen.", "en": "Ground beetle. Six legs, often long. Hard wing covers usually cover its abdomen." },
+          { "fr": "Staphylin. Six pattes et des ailes dures courtes. L’arrière du corps reste visible.", "en": "Rove beetle. Six legs and short wing covers. The rear of its body remains exposed." },
+          { "fr": "Lithobie. Un corps aplati et une paire de pattes par segment qui en porte.", "en": "Stone centipede. A flat body with one pair of legs on each leg-bearing segment." }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Beaucoup de carabes et de staphylins chassent d’autres animaux au sol. Leurs proies varient selon l’espèce. Certains carabes mangent aussi des graines. Les lithobies sont des chilopodes prédateurs que l’on peut trouver sous des pierres ou du bois. Les diplopodes, un autre groupe appelé mille-pattes, ont souvent deux paires de pattes sur la plupart des segments visibles. Les photos montrent un exemple de chaque groupe, avec des grossissements différents.",
+          "en": "Many ground beetles and rove beetles hunt other animals on the ground. Their prey varies by species. Some ground beetles also eat seeds. Stone centipedes are predatory centipedes that can be found under rocks or wood. Millipedes, a different group, often have two pairs of legs on most visible segments. The photos show one example of each group at different scales."
+        },
+        "sources": [
+          { "label": "Royal Horticultural Society, Ground beetles and rove beetles", "url": "https://www.rhs.org.uk/biodiversity/ground-beetles-and-rove-beetles", "grade": "B" },
+          { "label": "University of Wisconsin–Madison Extension, Ground Beetles", "url": "https://hort.extension.wisc.edu/articles/ground-beetles/", "grade": "B" },
+          { "label": "Royal Horticultural Society, Centipedes", "url": "https://www.rhs.org.uk/biodiversity/centipedes", "grade": "B" }
         ]
       }
     },

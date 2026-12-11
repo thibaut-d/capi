@@ -1646,3 +1646,9 @@ Le sujet est déjà couvert : moucherons (Pourquoi des moucherons, Moucherons du
 
 - [Utah State University Extension, Monitoring Irrigation with Probes](https://extension.usu.edu/yardandgarden/research/water-wise-landscaping-monitoring-irrigation-with-probes) — B, lu. Préconise de contrôler l’humidité à plusieurs endroits avant et après l’arrosage. Le principe est repris dans le bac. Droits « inspiration seule ».
 - [Rutgers Cooperative Extension, Drip Irrigation Inspection Checklist for Agriculture](https://extension.rutgers.edu/fs1292) — B, lu. Les zones sèches peuvent signaler un goutteur bouché. Droits « inspiration seule ».
+
+## Carabes, staphylins et lithobies (2026-12-11)
+
+- [RHS, Ground beetles and rove beetles](https://www.rhs.org.uk/biodiversity/ground-beetles-and-rove-beetles) et [University of Wisconsin–Madison Extension, Ground Beetles](https://hort.extension.wisc.edu/articles/ground-beetles/) — B, lus. Élytres courts des staphylins, pattes adaptées à la course chez de nombreux carabes, prédation et diversité des régimes. Droits « inspiration seule ».
+- [RHS, Centipedes](https://www.rhs.org.uk/biodiversity/centipedes) — B, lu. Lithobies de surface sous les pierres ou le bois et distinction entre chilopodes et diplopodes par leurs pattes. Droits « inspiration seule ».
+- Photos consultées et licences contrôlées par fichier. [Carabe, Ryan Hodnett, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Bronze_Ground_Beetle_(Carabus_nemoralis)_-_B%C3%A6rum,_Norway_2021-05-13.jpg), [staphylin noir, Quartl, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Ocypus_olens_qtl1.jpg) et [lithobie, Ilona Loser, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Lithobius_forficatus_3.jpg). Images redimensionnées et converties en WebP.
