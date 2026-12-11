@@ -422,3 +422,9 @@ Aucun DOI n'a de champ `updated-by` dans Crossref (contrôle du jour, script `tm
 
 - Chakravarti : la page de l'article (accscience.com) ne donne que le résumé ; le PDF est lu via la redirection de journal.hep.com.cn.
 - Aucune source lue ne compare un sol vivant et l'hydroponie sur un piment, doux ou fort.
+
+## Relecture des fiches pH, EC et dépôts (2026-12-11)
+
+- [Oklahoma State University Extension, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722)](https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics) — B · relu · inspiration seule. L’EC renseigne sur les sels dissous, le pH sur l’acidité qui influence la disponibilité des nutriments. La fiche distingue aussi l’alcalinité et les proportions de nutriments. Mesures sur solution brassée, sondes étalonnées, lecture à heure fixe. Régler l’EC, puis contrôler le pH. Le guide combine ces principes en quatre cas de lecture du réservoir. L’infographie d’origine associe les valeurs à des symptômes visuels, dont la valeur diagnostique n’est pas établie.
+- [Oklahoma State University Extension, Algae Control for Greenhouse Production (HLA-6727)](https://extension.okstate.edu/fact-sheets/algae-control-for-greenhouse-production) — B · relu · inspiration seule. Un couvercle opaque limite la lumière qui favorise le développement des algues dans une cuve hydroponique.
+- [Virginia Cooperative Extension, Filtration, Treatment, and Maintenance Considerations for Micro-Irrigation Systems (442-757)](https://ext.vt.edu/content/pubs_ext_vt_edu/en/442/442-757/442-757.html) — B · lu · inspiration seule. Indices de terrain en micro-irrigation : croûte blanche pouvant évoquer un dépôt calcaire et amas glissants liés à des bactéries. Le guide transpose ces observations au réservoir comme pistes à vérifier.

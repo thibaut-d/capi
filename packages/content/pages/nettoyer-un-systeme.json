@@ -65,6 +65,53 @@
       }
     },
     {
+      "id": "depots-du-reservoir",
+      "icon": "search",
+      "title": {
+        "fr": "Quel dépôt vois-tu ?",
+        "en": "What kind of buildup?"
+      },
+      "text": {
+        "fr": "Regarde la couleur, la texture et l’endroit où le dépôt apparaît. L’aspect donne une piste pour vérifier ce qui se passe dans le réservoir.",
+        "en": "Look at the colour and texture of the buildup and where it appears. These clues help you decide what to check in the reservoir."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Dépôt vert près de la lumière. Pense aux algues et vérifie que le couvercle est opaque.",
+            "en": "Green buildup near light. Look for algae and check that the lid blocks light."
+          },
+          {
+            "fr": "Film glissant sur les parois. Un biofilm est possible. Vérifie aussi le filtre et les tuyaux.",
+            "en": "Slippery film on the walls. It could be biofilm. Check the filter and tubing too."
+          },
+          {
+            "fr": "Croûte blanche et dure. Pense à un dépôt de sels, comme le calcaire. Vérifie la dureté de ton eau.",
+            "en": "Hard white crust. Think of mineral buildup such as limescale. Check the hardness of your water."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State recommande de couvrir les cuves hydroponiques pour limiter l’accès de la lumière aux algues. En micro-irrigation, Virginia Cooperative Extension donne une croûte blanche comme indice de calcaire et décrit les amas glissants liés aux bactéries. On utilise ces signes comme pistes dans le réservoir. Un biofilm est une couche de micro-organismes fixés à une surface. Des dépôts peuvent se superposer. Leur aspect seul ne permet pas de confirmer une maladie des racines.",
+          "en": "Oklahoma State recommends covering hydroponic tanks to keep light from reaching algae. In microirrigation, Virginia Cooperative Extension points to white crust as a clue for limescale and describes slippery buildup linked to bacteria. These are clues for inspecting a reservoir. A biofilm is a layer of microorganisms attached to a surface. Deposits can overlap. Appearance alone cannot confirm root disease."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Algae Control for Greenhouse Production (HLA-6727)",
+            "url": "https://extension.okstate.edu/fact-sheets/algae-control-for-greenhouse-production",
+            "grade": "B"
+          },
+          {
+            "label": "Virginia Cooperative Extension, Filtration, Treatment, and Maintenance Considerations for Micro-Irrigation Systems (442-757)",
+            "url": "https://ext.vt.edu/content/pubs_ext_vt_edu/en/442/442-757/442-757.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "avant",
       "icon": "glove",
       "title": {

@@ -67,7 +67,8 @@
         "kind": "keyPoints",
         "items": [
           {
-            "fr": "L'EC : dit si l'eau est riche ou pauvre en engrais"
+            "fr": "L'EC donne une idée de la quantité de sels dissous",
+            "en": "EC gives an estimate of dissolved salts"
           },
           {
             "fr": "Le pH : dit si l'eau est acide ou non"
@@ -183,6 +184,52 @@
           {
             "label": "Oklahoma State University, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
             "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lire-ph-et-ec-ensemble",
+      "icon": "search",
+      "title": {
+        "fr": "Lis les deux mesures ensemble",
+        "en": "Read both measurements together"
+      },
+      "text": {
+        "fr": "Mesure le pH et l’EC dans la même solution, puis compare chaque valeur à sa plage. Le pH agit sur l’accès aux nutriments et l’EC estime la quantité de sels dissous.",
+        "en": "Measure pH and EC in the same solution, then compare each reading with its target range. pH affects nutrient availability and EC estimates the amount of dissolved salts."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Deux valeurs dans la plage. Si le plant va mal, regarde aussi ses racines et ses conditions de culture.",
+            "en": "Both readings in range. If the plant looks unwell, also check its roots and growing conditions."
+          },
+          {
+            "fr": "Seul le pH est hors plage. Vérifie la mesure. Si elle se confirme, corrige le pH.",
+            "en": "Only pH is out of range. Verify the reading. If it holds, adjust the pH."
+          },
+          {
+            "fr": "Seule l’EC est hors plage. Vérifie l’EC de l’eau de départ et les apports d’engrais.",
+            "en": "Only EC is out of range. Check your source water EC and how much fertilizer you added."
+          },
+          {
+            "fr": "Les deux sont hors plage. Vérifie les mesures. Règle l’EC, puis remesure le pH avant de le corriger.",
+            "en": "Both readings are out of range. Verify them. Adjust EC, then measure pH again before correcting it."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State distingue quatre paramètres en hydroponie : concentration des sels, pH, alcalinité et proportions entre nutriments. Ces quatre cas sont une aide à la lecture des deux sondes dans un réservoir. L’EC inclut les sels de l’eau de départ et ne montre pas les proportions entre nutriments. Pour suivre une dérive, utilise des sondes étalonnées, brasse la solution et reprends les mesures à la même heure. En terreau, utilise une méthode de mesure et des repères adaptés au substrat.",
+          "en": "Oklahoma State distinguishes four factors in hydroponics: salt concentration, pH, alkalinity and nutrient ratios. These four cases help you read both meters in a reservoir. EC includes salts in the source water and does not show nutrient ratios. To track changes, use calibrated probes, stir the solution and take readings at the same time of day. For potting mix, use a measurement method and reference ranges suited to the growing medium."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics",
             "grade": "B"
           }
         ]

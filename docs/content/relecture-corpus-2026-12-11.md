@@ -41,6 +41,35 @@ Le premier rapprochement parcourt les 2 025 lignes. Il utilise les identifiant
 - [Fertilité du sol](../../packages/content/pages/fertilite-du-sol.json) distingue la part stable de la matière organique et la capacité du sol à retenir des nutriments. La page traite déjà les questions à poser au laboratoire et le prélèvement pour une analyse.
 - [Bac auto-irrigant](../../packages/content/pages/bac-auto-irrigant-sip-earthbox.json) couvre désormais le grand bac à réserve, ou wicking bed. La hauteur du terreau intervient dans la remontée de l’eau. Les résultats d’un essai sur tomate restent dans les détails.
 
+## Poursuite de la relecture pH, EC et hydroponie
+
+Les dossiers des deux chapitres ont reçu 88 nouvelles décisions et deux rapprochements précédemment partiels ont été revus. Les mesures d’EC en pleine terre, la sodicité et les cibles par stade restent partiellement traitées. Les fiches qui donnent une dimension précise pour un réservoir ou une valeur par stade demandent des essais dans des conditions comparables.
+
+- [Solution nutritive](../../packages/content/pages/solution-nutritive.json) réunit les deux mesures dans un même écran. Les cas se lisent par rapport aux plages d’un réservoir hydroponique. Même dans les plages, un plant qui va mal demande d’autres observations.
+- [Nettoyer un système](../../packages/content/pages/nettoyer-un-systeme.json) ajoute trois points de comparaison avant le nettoyage. Une zone verte éclairée, un film visqueux ou une croûte blanche orientent des vérifications différentes.
+
+## Poursuite de la relecture du diagnostic
+
+115 lignes ont été ajoutées au registre pour les dossiers de diagnostic. Plusieurs questions du parcours « Mon plant a un problème » trouvent leur réponse dans d’autres chapitres, dont les [gouttes au bord des feuilles](../../packages/content/pages/comment-les-racines-absorbent-l-eau.json), la [coque qui reste coincée à la levée](../../packages/content/pages/plantule-bloquee-dans-la-graine.json) et le [brunissement des vaisseaux](../../packages/content/pages/fusariose-et-verticilliose.json). Le registre indique les écrans correspondants et les sujets à instruire, dont les lésions du pédoncule et les tiges gonflées ou fissurées.
+
+Neuf autres lignes portent sur l’hydroponie et les propriétés communes aux milieux de culture, dont la rhizosphère, le drainage et la définition du substrat.
+
+## Ravageurs et conduite
+
+42 rapprochements portent sur la reconnaissance des ravageurs, les maladies et leurs auxiliaires. Les pages couvrent déjà le cycle du thrips, les dégâts des altises et le tri entre racines noyées et pourries. Les auxiliaires nommés par espèce demandent souvent leur propre fiche et des sources adaptées. Sur la taille et la conduite, 16 rapprochements documentent le bon emplacement de la coupe, le palissage, le lien entre taille et lumière et le coût d’une coupe sur le calendrier.
+
+## Semis, levée et plantation
+
+51 rapprochements supplémentaires couvrent les conditions de germination, les gestes de semis, la levée et l’acclimatation. Les guides décrivent déjà le rôle des réserves de la graine, le premier apport à une plantule et la protection des racines au rempotage. Le registre garde ouvertes les aides peu documentées, dont l’aloès et le moringa, ainsi que l’association de deux traitements lorsqu’aucune comparaison directe n’a été vérifiée.
+
+## Croisements, choix du milieu et vie du sol
+
+48 lignes concernent la récolte de graines, le bouturage et la sélection. Les guides traitent déjà l’isolement des fleurs, la différence entre une lignée stable et un hybride et l’effet des conditions sur un caractère observé. La conservation des lignées parentales ou le retour vers l’un des parents d’un croisement demandent des rapprochements plus précis.
+
+35 lignes relient le choix du lieu et le calendrier aux guides de démarrage. Sur la biologie du sol et les sujets transversaux, 30 lignes rapprochent notamment les échanges dans la rhizosphère, le rôle des décomposeurs et la mesure du volume réel d’un pot. Les cycles microbiens détaillés au-delà de l’azote et les conditions propres aux produits inoculants restent à approfondir.
+
+Le registre atteint 977 lignes, soit 434 nouvelles décisions durant cette passe. 1 012 lignes restent dans la file de relecture et 36 relèvent du chantier des autres cultures.
+
 ## Fiches en dehors du référentiel des guides
 
 L’inventaire contient aussi 886 notices en annexe. Pour les variétés, 715 notices se répartissent en 233 groupes. Le rapprochement avec les identifiants et alias du catalogue donne 190 groupes associés à une fiche en ligne, 42 associés à un identifiant sans fiche et un groupe à identifier. Ce contrôle vérifie la destination possible de la matière. Le contenu de chaque fiche de variété reste à comparer avec ses propres sources.
