@@ -83,3 +83,7 @@ Fiche complète (droits, auteur, date) dans `13-living-soil-et-no-till/sources.m
 - [Schindler et al. 2019 — Arthropod communities on green roofs over three years](https://doi.org/10.7717/peerj.6445) — *PeerJ* 7:e6445, PMC6430103 · CC BY 4.0 · Niveau A
   · Ce qu'on y prend ici : un substrat neuf dehors passe de 250 à 2 000 arthropodes par placette en trois ans, dominés par collemboles, acariens, fourmis, pucerons et sciarides ; c'est l'emplacement qui décide.
 
+
+## 2026-12-11 — Les groupes de vers de terre
+
+- [USDA NRCS, Agricultural Management Effects on Earthworm Populations, note Soil Quality–Agronomy 11, 2001](https://directives.nrcs.usda.gov/sites/default/files2/1719848692/Soil%20Quality%20-%20Agronomy%20190-11%2C%20Agricultural%20Management%20Effects%20on%20Earthworm%20Populations.pdf) · grade B · inspiration seule. Décrit les vers de litière, de la couche supérieure du sol et des galeries profondes. Les anéciques remontent chercher des résidus végétaux. Le ver des composts est un épigé. Le texte décrit les sols agricoles, pas les pots de piment.

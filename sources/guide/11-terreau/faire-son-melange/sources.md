@@ -29,3 +29,8 @@
 **Limite conservée :** Pas de recette universelle ni de pourcentage d’amendement transposé sans essai du mélange et du contenant.
 
 <!-- source-reinforcement-2026-10-16:end -->
+
+## 2026-12-11 — Zéolite dans un mélange
+
+- [Harland, Lane et Price, Further experiences with recycled zeolite as a substrate for the sweet pepper crop, 1999](https://ishs.org/ishs-article/481_19/) · grade A, résumé lu · inspiration seule. La clinoptilolite échange en particulier ammonium et potassium. Le recyclage de ce substrat en serre et sa stérilisation à la vapeur sont propres à l’essai.
+- [Jankauskienė, Laužikas et Laužikė, Effect of Peat-Zeolite Substrates Used During Seedling Cultivation, 2025](https://www.mdpi.com/2311-7524/11/12/1465) · grade A, méthodes, résultats et conclusion lus · inspiration seule. Comparaison de trois mélanges tourbe-zéolite avec la tourbe seule à l’étape des plants, variété Reda, puis récolte en serre. Le résultat ne fixe aucun dosage pour une variété cultivée sur un balcon ni pour un mélange sans tourbe.

@@ -25,6 +25,7 @@
     "rapport-carbone-azote",
     "qu-est-ce-que-le-living-soil",
     "sol-vivant-en-petit-pot-possible",
+    "un-lombricomposteur-a-la-maison",
     "collembole"
   ],
   "tags": [
@@ -144,14 +145,27 @@
       "text": {
         "fr": "Les vers mélangent la terre et creusent des passages pour l’air et l’eau. Leurs crottes, les turricules, forment de petits grumeaux solides."
       },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Vers de surface : ils vivent parmi les feuilles mortes. Les vers rouges du lombricomposteur en font partie.", "en": "Surface dwellers live among dead leaves. Red composting worms belong to this group." },
+          { "fr": "Vers de la terre : ils creusent surtout dans les couches du haut.", "en": "Topsoil dwellers burrow mainly through the upper layers." },
+          { "fr": "Vers des galeries profondes : ils remontent chercher des feuilles et les entraînent sous terre.", "en": "Deep burrowers come to the surface to collect leaves and pull them underground." }
+        ]
+      },
       "details": {
         "text": {
-          "fr": "NRCS : les vers stimulent l’activité des microbes, mélangent et agrègent la terre (leurs déjections, les « casts », sont un type d’agrégat), augmentent l’infiltration de l’eau et peuvent améliorer sa capacité de rétention. Le texte précise qu’ils ne sont pas indispensables à tous les sols sains, mais que leur présence est en général un bon signe. Les vers de compost sont des vers de surface qui, d’après le même texte, survivent mal dans une terre pauvre en matière organique. Ces constats viennent de sols de jardin et de champ : pour un pot de piment, voir « Sol vivant en petit pot : possible ? » et « Vermicompost »."
+          "fr": "NRCS : les vers peuvent stimuler l’activité des microbes, former des agrégats et faire pénétrer l’eau dans la terre. Leur rôle dépend de leurs habitudes. Les épigés vivent dans la litière, les endogés creusent dans les couches supérieures et les anéciques, comme le lombric commun, occupent des galeries profondes et souvent verticales. C’est un repère de milieu de vie. Il ne suffit pas à reconnaître une espèce à l’œil. Les constats viennent de sols de jardin ou de champ. Pour les vers de bac, voir « Un lombricomposteur à la maison »."
         },
         "sources": [
           {
             "label": "USDA NRCS, Soil Biology Primer (chapitres 1 à 8, Ingham, Moldenke et coll.)",
             "url": "https://www.envirothonpa.org/wp-content/uploads/2014/04/7-Soil-Biology-Primer.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "USDA NRCS, Agricultural Management Effects on Earthworm Populations, note Soil Quality–Agronomy 11, 2001",
+            "url": "https://directives.nrcs.usda.gov/sites/default/files2/1719848692/Soil%20Quality%20-%20Agronomy%20190-11%2C%20Agricultural%20Management%20Effects%20on%20Earthworm%20Populations.pdf",
             "grade": "B"
           }
         ]

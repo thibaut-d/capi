@@ -59,20 +59,19 @@
     {
       "id": "recessif-deja-fixe",
       "icon": "eye",
-      "title": { "fr": "Un trait récessif est déjà fixé" },
-      "text": { "fr": "Un trait récessif se voit seulement quand la plante a deux versions du gène. Un plant qui le montre est donc déjà pur pour ce gène." },
+      "title": { "fr": "Deux copies pour un trait récessif" },
+      "text": { "fr": "Pour un trait récessif lié à un seul gène, le plant montre ce trait s’il porte deux copies de la même version récessive." },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Un trait dominant, lui, peut cacher une version récessive" },
-          { "fr": "Seuls les plants nés de ses graines disent ce que porte un plant" }
+          { "fr": "Un plant qui montre le trait dominant peut porter une copie récessive." },
+          { "fr": "Un croisement de contrôle peut révéler cette copie chez ses descendants." }
         ]
       },
       "details": {
-        "text": { "fr": "Wikipedia (hérédité mendélienne, C) : en hérédité dominant-récessif, les plants à deux versions différentes montrent le trait dominant (ils sont dits porteurs), et seuls les plants à deux versions récessives montrent le trait récessif. Il en suit qu'un plant qui montre un trait récessif a deux versions récessives pour ce gène : c'est la conséquence de la définition, pas un essai sur le piment. Un trait dominant caché doit être cherché dans la descendance, comme dans l'essai de Gomes et collègues (2025, A) où un trait absent des parents est apparu en F3." },
+        "text": { "fr": "Le NHGRI décrit le cas mendélien simple. Avec une version dominante et une version récessive du même gène, le caractère dominant se voit. Deux copies identiques de la version récessive donnent un plant homozygote pour cette version. Cela renseigne sur ce gène seulement. Pour un caractère qui dépend de plusieurs gènes, voir « Ségrégation génétique »." },
         "sources": [
-          { "label": "Wikipedia, Mendelian inheritance", "url": "https://en.wikipedia.org/wiki/Mendelian_inheritance", "grade": "C" },
-          { "label": "Gomes et al. 2025, Selection Strategy for Breeding Pepper Lines with Ornamental Potential, Horticulturae 11(7), 789", "url": "https://www.mdpi.com/2311-7524/11/7/789/htm", "grade": "A" }
+          { "label": "National Human Genome Research Institute, Recessive Traits and Alleles", "url": "https://www.genome.gov/genetics-glossary/Recessive-Traits-Alleles?id=172", "grade": "B" }
         ]
       }
     },
