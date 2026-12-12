@@ -76,9 +76,9 @@ La quatrième passe documente les 1 012 lignes restées à relire. Le registre
 
 | État | Notions |
 | --- | ---: |
-| Couvertes par un guide existant | 1 474 |
+| Couvertes par un guide existant | 1 476 |
 | Complétées dans les guides | 127 |
-| Partiellement couvertes | 237 |
+| Partiellement couvertes | 235 |
 | À instruire | 116 |
 | Ressources, catalogue variétal ou autres chantiers en cours | 35 |
 | Autres cultures | 36 |
@@ -89,7 +89,7 @@ Trois compléments issus des fiches de diagnostic sont intégrés aux guides.
 - [Tige noire ou molle](../../packages/content/pages/tige-noire-ou-molle.json) précise quoi observer au collet. La base gonflée et fissurée du poivron cultivé hors sol est distinguée de la lésion humide qui s’étend. Le guide indique quand faire vérifier les racines.
 - [Botrytis](../../packages/content/pages/botrytis.json) ajoute une entrée sur l’attache du fruit. Le pédoncule brun et humide oriente l’observation vers la collerette, la texture et le duvet éventuel. Le guide [Fruits déformés](../../packages/content/pages/fruits-deformes.json) y renvoie.
 
-Les rapprochements partiels et les sujets à instruire totalisent 353 lignes. Les principaux ensembles portent sur la faune et les auxiliaires du jardin (104), la nutrition et les matières d’amendement (48), le sol vivant et la pleine terre (27), ainsi que les recettes et la conservation (24). Le registre précise les lacunes, dont des fiches d’espèces encore absentes, des chiffres de protocole propres à un matériel et des recettes dont la conservation demande une procédure testée.
+Les rapprochements partiels et les sujets à instruire totalisent 351 lignes. Les principaux ensembles portent sur la faune et les auxiliaires du jardin (104), la nutrition et les matières d’amendement (48), le sol vivant et la pleine terre (27), ainsi que les recettes et la conservation (24). Le registre précise les lacunes, dont des fiches d’espèces encore absentes, des chiffres de protocole propres à un matériel et des recettes dont la conservation demande une procédure testée.
 
 ## Compléments après le premier rapprochement
 
@@ -142,6 +142,11 @@ Les rapprochements partiels et les sujets à instruire totalisent 353 lignes. Le
 - [Choisir son paillage](../../packages/content/pages/choisir-son-paillage.json) distingue paille, foin de prairie et luzerne et montre comment évaluer les feuilles déchiquetées après arrosage. Une photo libre permet de reconnaître le feutrage qui reste sur les copeaux. L’exemple avec le compost mûr et la paille réutilise la photo du guide sur les apports en surface. L’ordre précis des couches vertes et brunes reste à évaluer.
 - [Couverts végétaux](../../packages/content/pages/couverts-vegetaux.json) précise quand l’avoine de printemps peut couvrir la parcelle en automne, quoi faire des résidus après le gel et comment tenir compte d’un hiver doux.
 - [Choisir son paillage](../../packages/content/pages/choisir-son-paillage.json) distingue chènevotte de chanvre, anas de lin et miscanthus broyé. Deux photos libres montrent la chènevotte et le miscanthus. Les détails situent les essais par culture et laissent ouverte l’épaisseur optimale sur piment. Un autre écran couvre la protection d’une petite zone où un chat vient creuser.
+
+## Vérification de deux repères de diagnostic
+
+- [Hiverner un piment](../../packages/content/pages/hiverner-un-piment.json) couvre déjà les contrôles de température, de lumière, de substrat, de racines et de ravageurs décrits dans la fiche d’hivernage.
+- [Fruits déformés](../../packages/content/pages/fruits-deformes.json) distingue déjà un fruit exceptionnellement aplati et pauvre en graines de la forme normale de la variété. [Thrips](../../packages/content/pages/thrips.json) couvre le cas des points noirs luisants associés à des plages argentées. Le registre conserve ouverts les autres aspects de la ligne sur les points noirs.
 
 ## Fiches en dehors du référentiel des guides
 
