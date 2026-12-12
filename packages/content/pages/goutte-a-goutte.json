@@ -338,6 +338,44 @@
           }
         ]
       }
+    },
+    {
+      "id": "vidanger-avant-le-gel",
+      "icon": "snowflake",
+      "title": {
+        "fr": "Vide les tuyaux avant le gel",
+        "en": "Drain the lines before freezing weather"
+      },
+      "text": {
+        "fr": "Coupe l’eau et ouvre les bouts de ligne pour la laisser s’écouler. Range hors gel les pièces démontables qui peuvent garder de l’eau.",
+        "en": "Turn off the water and open the line ends to drain it. Store removable parts that can hold water somewhere frost-free."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Programmateur et régulateur amovibles. Débranche-les, vide-les et range-les au sec.",
+            "en": "Removable timer and pressure regulator. Disconnect them, drain them and store them dry."
+          },
+          {
+            "fr": "Circuit enterré ou points bas. Repère les sorties de vidange prévues par le fabricant.",
+            "en": "Buried lines or low spots. Look for the drain points specified by the manufacturer."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Colorado State University Extension recommande de retirer les régulateurs et autres organes sensibles au gel, puis d’ouvrir les extrémités d’une ligne qui peut se vider par gravité. Pour un réseau enterré ou complexe, les étapes dépendent des pièces et des points bas. Au redémarrage, reprends la mesure du débit décrite plus haut.",
+          "en": "Colorado State University Extension recommends removing pressure regulators and other frost-sensitive parts, then opening the ends of lines that can drain by gravity. For a buried or complex system, the steps depend on the parts and low spots. When restarting the system, measure the flow again as described above."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, Winterizing drip irrigation",
+            "url": "https://ask.extension.org/kb/faq.php?id=616756",
+            "grade": "B"
+          }
+        ]
+      }
     }
   ]
 }

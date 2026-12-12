@@ -165,3 +165,8 @@ Lectures du 2026-12-09.
 ## Taches après une pulvérisation (2026-12-11)
 
 - [UConn IPM, Preventing and Diagnosing Spray Damage in the Greenhouse](https://ipm.cahnr.uconn.edu/preventing-and-diagnosing-spray-damage-in-the-greenhouse/) — B, lu. Chronologie parfois décalée, répartition des dégâts et nouvelles pousses. Les signes aident au tri sans identifier seuls la cause. Droits « inspiration seule ».
+
+## Tiges cassées et fruits qui ramollissent (2026-12-12)
+
+- [Agriculture et Agroalimentaire Canada, Crop Profile for Greenhouse Peppers, éd. 2006](https://publications.gc.ca/collections/collection_2009/agr/A118-10-21-2006E.pdf#page=15) — B, lu. Pourriture molle bactérienne, brunissement de la moelle et porte d’entrée des blessures. [Seminis, Bacterial Stem & Peduncle Canker](https://www.vegetables.bayer.com/ca/en-ca/resources/disease-guides/pepper-eggplant/bacterial-stem-peduncle-canker-soft-rot.html) — D, lu. La description confirme la moelle creuse et la branche qui peut casser. Droits « inspiration seule ».
+- [Agriculture et Agroalimentaire Canada, Crop Profile for Greenhouse Peppers, éd. 2023](https://publications.gc.ca/collections/collection_2024/aac-aafc/A118-10-21-2023-eng.pdf#page=18) et [AHDB, Pepper fruit rots](https://horticulture.ahdb.org.uk/knowledge-library/pepper-fruit-rots-disease-recognition-and-biology) — B, lus. Pourriture peu visible de l’extérieur, aspect des graines et des cloisons à la coupe, et cas distinct de la peau qui suinte. Droits « inspiration seule ».

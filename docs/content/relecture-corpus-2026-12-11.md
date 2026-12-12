@@ -77,9 +77,9 @@ La quatrième passe documente les 1 012 lignes restées à relire. Le registre
 | État | Notions |
 | --- | ---: |
 | Couvertes par un guide existant | 1 472 |
-| Complétées dans les guides | 68 |
-| Partiellement couvertes | 268 |
-| À instruire | 146 |
+| Complétées dans les guides | 83 |
+| Partiellement couvertes | 259 |
+| À instruire | 140 |
 | Ressources, catalogue variétal ou autres chantiers en cours | 35 |
 | Autres cultures | 36 |
 
@@ -89,7 +89,7 @@ Trois compléments issus des fiches de diagnostic sont intégrés aux guides.
 - [Tige noire ou molle](../../packages/content/pages/tige-noire-ou-molle.json) précise quoi observer au collet. La base gonflée et fissurée du poivron cultivé hors sol est distinguée de la lésion humide qui s’étend. Le guide indique quand faire vérifier les racines.
 - [Botrytis](../../packages/content/pages/botrytis.json) ajoute une entrée sur l’attache du fruit. Le pédoncule brun et humide oriente l’observation vers la collerette, la texture et le duvet éventuel. Le guide [Fruits déformés](../../packages/content/pages/fruits-deformes.json) y renvoie.
 
-Les rapprochements partiels et les sujets à instruire totalisent 414 lignes. Les principaux ensembles portent sur la faune et les auxiliaires du jardin (106), la nutrition et les matières d’amendement (54), les recettes et la conservation (41), ainsi que le sol vivant et la pleine terre (37). Le registre précise les lacunes, dont des fiches d’espèces encore absentes, des chiffres de protocole propres à un matériel et des recettes dont la conservation demande une procédure testée.
+Les rapprochements partiels et les sujets à instruire totalisent 399 lignes. Les principaux ensembles portent sur la faune et les auxiliaires du jardin (104), la nutrition et les matières d’amendement (54), les recettes et la conservation (41), ainsi que le sol vivant et la pleine terre (37). Le registre précise les lacunes, dont des fiches d’espèces encore absentes, des chiffres de protocole propres à un matériel et des recettes dont la conservation demande une procédure testée.
 
 ## Compléments après le premier rapprochement
 
@@ -115,6 +115,13 @@ Les rapprochements partiels et les sujets à instruire totalisent 414 lignes. Le
 - [VPD](../../packages/content/pages/vpd.json) précise où mesurer l’air et comment isoler la feuille dans une mesure infrarouge. [Humidité et maladies](../../packages/content/pages/humidite-et-maladies.json) calcule un exemple de point de rosée et le compare à deux feuilles.
 - [Goutte-à-goutte](../../packages/content/pages/goutte-a-goutte.json) détaille les vérifications dans un grand pot. [Lire la fiche d’une lampe](../../packages/content/pages/lire-la-fiche-technique-d-une-lampe.json) calcule les kWh et le coût d’usage à partir des watts à la prise.
 - [Mesurer l’EC](../../packages/content/pages/mesurer-l-ec.json) précise le prélèvement du terreau de pot pour le laboratoire. [Taches sur les feuilles](../../packages/content/pages/taches-sur-les-feuilles.json) donne trois indices à vérifier après une pulvérisation.
+
+## Tiges, fruits et larves à reconnaître
+
+- [Tige noire ou molle](../../packages/content/pages/tige-noire-ou-molle.json) compare des grains beige-brun au sol et des grains noirs sur une tige blanchie. Un deuxième écran indique quoi observer quand une branche se casse. [Fruits déformés](../../packages/content/pages/fruits-deformes.json) distingue le fruit qui suinte de la pourriture visible à la coupe.
+- [Taches sur les feuilles](../../packages/content/pages/taches-sur-les-feuilles.json) donne des repères pour la cercosporiose. [Fleurs qui tombent](../../packages/content/pages/fleurs-qui-tombent.json) relie les tissus mous et le duvet à pointes sombres à la piste Choanephora.
+- [Quel ravageur ?](../../packages/content/pages/quel-ravageur-reconnaitre-en-un-coup-d-oeil.json) montre la larve d’otiorhynque et les vérifications à faire dans la motte. Les symphyles restent à documenter. [Compost](../../packages/content/pages/compost.json) montre les larves de mouche soldat sur des déchets végétaux.
+- [Arrosage piloté par capteurs](../../packages/content/pages/arrosage-pilote-par-capteurs.json) précise où placer un capteur de pluie et quand vérifier le terreau d’un pot abrité. [Goutte-à-goutte](../../packages/content/pages/goutte-a-goutte.json) détaille les gestes de vidange avant le gel.
 
 ## Fiches en dehors du référentiel des guides
 

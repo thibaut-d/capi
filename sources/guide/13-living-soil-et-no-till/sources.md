@@ -1652,3 +1652,8 @@ Le sujet est déjà couvert : moucherons (Pourquoi des moucherons, Moucherons du
 - [RHS, Ground beetles and rove beetles](https://www.rhs.org.uk/biodiversity/ground-beetles-and-rove-beetles) et [University of Wisconsin–Madison Extension, Ground Beetles](https://hort.extension.wisc.edu/articles/ground-beetles/) — B, lus. Élytres courts des staphylins, pattes adaptées à la course chez de nombreux carabes, prédation et diversité des régimes. Droits « inspiration seule ».
 - [RHS, Centipedes](https://www.rhs.org.uk/biodiversity/centipedes) — B, lu. Lithobies de surface sous les pierres ou le bois et distinction entre chilopodes et diplopodes par leurs pattes. Droits « inspiration seule ».
 - Photos consultées et licences contrôlées par fichier. [Carabe, Ryan Hodnett, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Bronze_Ground_Beetle_(Carabus_nemoralis)_-_B%C3%A6rum,_Norway_2021-05-13.jpg), [staphylin noir, Quartl, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Ocypus_olens_qtl1.jpg) et [lithobie, Ilona Loser, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Lithobius_forficatus_3.jpg). Images redimensionnées et converties en WebP.
+
+## Larves de mouche soldat noire (2026-12-12)
+
+- [Purdue Extension, Black Soldier Fly Composting Guide](https://extension.entm.purdue.edu/publications/E-276/E-276.pdf#page=1) et [University of Maryland Extension, Maggots in my compost bin](https://ask.extension.org/kb/faq.php?id=877138) — B, lus. Larves décomposeuses, place dans le compost et effets d'un bac trop humide. Droits « inspiration seule ».
+- [Larves autour de morceaux d’igname, Zenyrgarden](https://commons.wikimedia.org/wiki/File:Black_soldier_fly_larvae_eating_yam.jpg) — photo consultée, CC BY-SA 4.0, redimensionnée et convertie en WebP.

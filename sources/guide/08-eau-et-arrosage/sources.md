@@ -325,3 +325,8 @@ Droits : **inspiration seule** (texte réécrit). Aucune marque. Textes de lectu
 ## Humecter un grand pot (2026-12-11)
 
 - [British Columbia, Trickle Irrigation Manual, § 5.6](https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/agriculture-and-seafood/agricultural-land-and-environment/water/irrigation/trickle-irrigation-manual/chapter5.pdf#page=21) et [Washington State University Extension, Drip Irrigation for the Yard and Garden](https://pubs.extension.wsu.edu/product/drip-irrigation-for-the-yard-and-garden/) — B, lus. Plusieurs points et diffuseurs en pépinière, observation de la zone humide sous la surface. Le guide transpose le contrôle au pot et à l’anneau. Droits « inspiration seule ».
+
+## Détecteur de pluie et vidange du goutte-à-goutte (2026-12-12)
+
+- [UF/IFAS Extension, The Rain Sensor: Is your Rainy Season Hero Alive and Well?](https://blogs.ifas.ufl.edu/manateeco/2022/06/14/rain-sensor-rainy-season-hero/) — B, lu. Emplacement exposé, blocage après la pluie et séchage des disques. La comparaison avec les pots abrités applique la distinction entre pluie et humidité du support. Droits « inspiration seule ».
+- [Colorado State University Extension, Winterizing drip irrigation](https://ask.extension.org/kb/faq.php?id=616756) — B, lu. Vidange par gravité et protection des pièces démontables sensibles au gel. La procédure dépend des points bas et du matériel. Droits « inspiration seule ».

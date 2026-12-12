@@ -88,6 +88,44 @@
       }
     },
     {
+      "id": "bloquer-apres-la-pluie",
+      "icon": "eye",
+      "title": {
+        "fr": "Couper un arrosage après la pluie",
+        "en": "Skip watering after rain"
+      },
+      "text": {
+        "fr": "Un capteur de pluie peut bloquer le prochain arrosage prévu. Place-le là où la pluie tombe librement.",
+        "en": "A rain sensor can skip the next scheduled watering. Put it where rain can fall on it freely."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pleine terre exposée. Le capteur de pluie peut faire sauter un tour d’arrosage.",
+            "en": "Open garden beds. A rain sensor can skip a watering cycle."
+          },
+          {
+            "fr": "Pots sous un toit. Vérifie l’humidité de leur terreau avant de bloquer leur arrosage.",
+            "en": "Pots under a roof. Check their potting mix before skipping their watering cycle."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le capteur de pluie réagit à l’eau tombée à son emplacement. Certains modèles interrompent l’arrosage le temps que leurs disques sèchent. Si tes pots restent au sec sous un toit quand il pleut, la sonde de terreau décrite sur cette page renseigne sur ce que reçoivent leurs racines.",
+          "en": "A rain sensor responds to rain at its location. Some models pause watering until their discs dry. If your pots stay dry under a roof when it rains, the potting mix sensor described on this page tells you what their roots are getting."
+        },
+        "sources": [
+          {
+            "label": "UF/IFAS Extension, The Rain Sensor: Is your Rainy Season Hero Alive and Well?",
+            "url": "https://blogs.ifas.ufl.edu/manateeco/2022/06/14/rain-sensor-rainy-season-hero/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "petit-coin",
       "icon": "pin",
       "title": {

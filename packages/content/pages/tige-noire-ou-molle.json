@@ -179,6 +179,102 @@
           { "label": "British Columbia, Phytophthora Blight of Cucurbits and Pepper, p. 3", "url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/agriculture-and-seafood/animal-and-crops/plant-health/disease-factsheets/field-vegetables/phytophthora_blight_of_cucurbits_and_pepper.pdf#page=3", "grade": "B" }
         ]
       }
+    },
+    {
+      "id": "feutre-blanc-et-grains",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Feutre blanc et petits grains",
+        "en": "White growth and grains near the base"
+      },
+      "text": {
+        "fr": "Cherche de petits grains dans le feutre blanc. Regarde au ras du sol et, si la tige est déjà cassée, à l’intérieur.",
+        "en": "Look for small grains in the white growth. Check at soil level and, if the stem has already broken, look inside."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Billes beiges ou brunes, comme de la moutarde, au ras du sol. Compare avec la pourriture due à Athelia.",
+            "en": "Tan or brown balls like mustard seeds at soil level. Compare with southern blight caused by Athelia."
+          },
+          {
+            "fr": "Grains noirs sur une tige blanchie ou dans une tige cassée. Compare avec la sclérotiniose.",
+            "en": "Black grains on a bleached stem or inside a broken one. Compare with white mold."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Ces grains s’appellent des sclérotes. Les photos de Rutgers montrent les deux formes sur des tiges de piment. Athelia rolfsii, aussi nommé Sclerotium rolfsii, laisse de petites billes qui brunissent près du sol. Sclerotinia sclerotiorum peut rendre la tige cassante et laisser des grains noirs à l’extérieur ou dans la cavité. Si des plants se flétrissent, photographie les grains et garde la terre du pied suspect à l’écart des autres pots.",
+          "en": "These grains are called sclerotia. The Rutgers photos show both forms on pepper stems. Athelia rolfsii, also called Sclerotium rolfsii, produces small balls that turn brown near the soil. Sclerotinia sclerotiorum can make the stem brittle and leave black grains on the outside or in the hollow. If plants are wilting, photograph the grains and keep soil from the affected plant away from other pots."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Southern Blight Problem in Peppers",
+            "url": "https://extension.umd.edu/resource/southern-blight-problem-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Pacific Northwest Plant Disease Management Handbook, Pepper — White Mold",
+            "url": "https://pnwhandbooks.org/plantdisease/host-disease/pepper-capsicum-spp-white-mold",
+            "grade": "B"
+          },
+          {
+            "label": "Rutgers Cooperative Extension, Diagnosing important diseases in Pepper",
+            "url": "https://plant-pest-advisory.rutgers.edu/diagnosing-important-diseases-in-pepper-reference-guide-2/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "branche-creuse-et-molle",
+      "icon": "eye",
+      "title": {
+        "fr": "Une branche creuse ou cassée",
+        "en": "A hollow or broken branch"
+      },
+      "text": {
+        "fr": "Si une branche s’est cassée, regarde l’intérieur à l’endroit de la rupture. Cherche du tissu brun et mou, des grains noirs ou une trace de morsure à l’extérieur.",
+        "en": "If a branch has broken, look inside at the break. Check for brown, soft tissue, black grains or signs of chewing on the outside."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Une cavité sombre et humide peut orienter vers une pourriture bactérienne.",
+            "en": "A dark, wet hollow can point to bacterial soft rot."
+          },
+          {
+            "fr": "Une tige cassante avec des grains noirs fait penser à la sclérotiniose.",
+            "en": "A brittle stem with black grains suggests white mold."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Des cas en serre en Ontario décrivent du brunissement près des nœuds, à l’intérieur de la tige, et parfois une moelle qui se creuse. Ces signes peuvent se recouper avec ceux d’autres maladies. Photographier la cassure, la surface de la tige et le plant entier aide à faire vérifier le cas. Nettoie l’outil si tu as coupé la tige.",
+          "en": "Ontario greenhouse cases describe browning near the nodes and inside the stem, with the pith sometimes breaking down and leaving a hollow. Symptoms can overlap with other diseases. Photographing the break, the outside of the stem and the whole plant helps with diagnosis. Clean the tool if you used it to cut the stem."
+        },
+        "sources": [
+          {
+            "label": "Agriculture et Agroalimentaire Canada, Crop Profile for Greenhouse Peppers, p. 15",
+            "url": "https://publications.gc.ca/collections/collection_2009/agr/A118-10-21-2006E.pdf#page=15",
+            "grade": "B"
+          },
+          {
+            "label": "Seminis, Pepper and Eggplant Disease Guide — Bacterial stem and peduncle canker",
+            "url": "https://www.vegetables.bayer.com/ca/en-ca/resources/disease-guides/pepper-eggplant/bacterial-stem-peduncle-canker-soft-rot.html",
+            "grade": "D"
+          },
+          {
+            "label": "Rutgers Cooperative Extension, Diagnosing important diseases in Pepper",
+            "url": "https://plant-pest-advisory.rutgers.edu/diagnosing-important-diseases-in-pepper-reference-guide-2/",
+            "grade": "B"
+          }
+        ]
+      }
     }
   ]
 }
