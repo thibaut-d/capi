@@ -125,3 +125,8 @@ Réserves à garder sur la page :
   surveiller dehors au printemps ;
 - les essais au champ avec trèfle vivant sous un jeune piment (SDSU 2023, Tarrant 2024, Leslie 2024)
   restent le contrepoint à citer : la pratique est courante et cohérente, pas mesurée en bac.
+
+## Avoine de printemps en couvert d’automne
+
+- [University of Maryland Extension — Cover Crops For Gardens](https://extension.umd.edu/resource/cover-crops-gardens) · B · inspiration seule. Avoine de printemps semée en fin d’été ou en automne, paillis laissé par la végétation détruite par le gel.
+- [Purdue Extension — Cover Crops in the Home Garden, HO-324](https://ag.purdue.edu/department/hla/extension/extension-publications-library/ext-pubs/ho-324-w.html) · B · inspiration seule. Prévoir une méthode de retrait si l’avoine survit à un hiver doux.

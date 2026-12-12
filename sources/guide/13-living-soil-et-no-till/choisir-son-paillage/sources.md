@@ -15,3 +15,10 @@ Fiche complète dans le `sources.md` du domaine, section « lot 5 », complémen
 - [El-Mogy et al. 2026 — Partially composted organic mulches under greenhouse colored pepper](https://doi.org/10.1002/nzc2.70130) — *NZ J. Crop Hortic. Sci.* 54(1) · © résumé lu · Niveau A
   · Ce qu'on y prend ici : parmi paille de riz, sciure, taille d'olivier et fientes partiellement compostées, la paille de riz mi-compostée fait le mieux sous poivron de serre.
 
+## Foin, feuilles et feutrage des copeaux
+
+- [New Mexico State University Extension — Mulches for Vegetable Production in New Mexico](https://pubs.nmsu.edu/_h/H261/index.html) · B · inspiration seule. Foin fauché avant la montée en graines, feuilles déchiquetées et compost mûr sous un paillis.
+- [Washington State University Extension — Guide to Mulches, C075](https://wpcdn.web.wsu.edu/extension/uploads/sites/44/2025/03/C075-Guide-to-Mulches-23.pdf#page=3) · B · inspiration seule. Différences entre paille, foin et luzerne, et risque de tassement des feuilles broyées trop fin.
+- [University of Maryland Extension — Mulch turned to white mat, réponse 883459](https://ask.extension.org/kb/faq.php?id=883459) · B · inspiration seule. Le feutrage limité au paillis est compatible avec sa décomposition, sans identification du champignon.
+- [White fungus in wood chips](https://commons.wikimedia.org/wiki/File:White_fungus_in_wood_chips.jpg) · Geo Lightspeed7 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en). Photo redimensionnée en 1200 × 900 et convertie en WebP, diffusée sous la même licence.
+

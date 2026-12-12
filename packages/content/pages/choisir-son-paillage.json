@@ -23,7 +23,9 @@
     "cultiver-en-pleine-terre",
     "amender-un-sol",
     "sol-argileux",
-    "sol-sableux"
+    "sol-sableux",
+    "tige-noire-ou-molle",
+    "les-champignons-du-sol"
   ],
   "tags": [
     "paillage",
@@ -104,6 +106,53 @@
       }
     },
     {
+      "id": "foin-de-prairie",
+      "icon": "plant",
+      "title": {
+        "fr": "Paille, foin ou luzerne ?",
+        "en": "Straw, meadow hay or alfalfa?"
+      },
+      "text": {
+        "fr": "Pour limiter les nouvelles herbes, choisis une paille sans graines. Le foin de prairie peut en apporter.",
+        "en": "To limit new weeds, choose seed-free straw. Meadow hay can introduce seeds."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Paille · tiges de céréales. Vérifie s’il reste des épis.",
+            "en": "Straw · cereal stalks. Check for seed heads."
+          },
+          {
+            "fr": "Foin de prairie · herbes séchées. Préfère une coupe faite avant la montée en graines.",
+            "en": "Meadow hay · dried grasses and other plants. Choose hay cut before seed set."
+          },
+          {
+            "fr": "Foin de luzerne · matière plus riche en azote que la paille.",
+            "en": "Alfalfa hay · richer in nitrogen than straw."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le New Mexico State University conseille de faucher les herbes avant la formation des graines. Washington State distingue la paille des foins d’herbes ou de légumineuses comme la luzerne. Le risque de semer des herbes dépend du lot. Aucun de ces guides ne fixe une dose de foin de luzerne pour un piment.",
+          "en": "New Mexico State University recommends cutting grasses before they set seed. Washington State distinguishes straw from grass and legume hays such as alfalfa. The risk of introducing weeds varies by batch. Neither guide gives an alfalfa hay dose for a pepper plant."
+        },
+        "sources": [
+          {
+            "label": "New Mexico State University Extension, Mulches for Vegetable Production in New Mexico",
+            "url": "https://pubs.nmsu.edu/_h/H261/index.html",
+            "grade": "B"
+          },
+          {
+            "label": "Washington State University Extension, Guide to Mulches, C075",
+            "url": "https://wpcdn.web.wsu.edu/extension/uploads/sites/44/2025/03/C075-Guide-to-Mulches-23.pdf#page=3",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "p-feuilles",
       "icon": "leaf",
       "title": {
@@ -125,6 +174,53 @@
           {
             "label": "Trott (University of Minnesota Extension), Mulching for soil and garden health",
             "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/mulching-for-soil-and-garden-health",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dechiqueter-les-feuilles",
+      "icon": "leaf",
+      "title": {
+        "fr": "Garde des morceaux de feuilles",
+        "en": "Keep leaf pieces coarse"
+      },
+      "text": {
+        "fr": "Déchiquette grossièrement les grandes feuilles. Des miettes très fines peuvent former une couche qui freine l’eau.",
+        "en": "Shred large leaves coarsely. Fine fragments can form a mat that slows water infiltration."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Feuilles entières · le vent peut les emporter.",
+            "en": "Whole leaves · wind can blow them away."
+          },
+          {
+            "fr": "Morceaux grossiers · plus faciles à étaler.",
+            "en": "Coarse pieces · easier to spread."
+          },
+          {
+            "fr": "Après l’arrosage · soulève le paillis pour voir si la terre est humide.",
+            "en": "After watering · lift the mulch to see whether the soil is moist."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Washington State recommande un déchiquetage grossier. Le guide de New Mexico State conseille aussi de déchiqueter les feuilles pour qu’elles se tassent moins. Le contrôle sous le paillis aide à vérifier le résultat chez toi. La taille des copeaux de bois se choisit séparément.",
+          "en": "Washington State recommends coarse shredding. New Mexico State also recommends shredding leaves to reduce matting. Looking under your mulch helps you check the result in your own garden. Choose wood-chip size separately."
+        },
+        "sources": [
+          {
+            "label": "Washington State University Extension, Guide to Mulches, C075",
+            "url": "https://wpcdn.web.wsu.edu/extension/uploads/sites/44/2025/03/C075-Guide-to-Mulches-23.pdf#page=3",
+            "grade": "B"
+          },
+          {
+            "label": "New Mexico State University Extension, Mulches for Vegetable Production in New Mexico",
+            "url": "https://pubs.nmsu.edu/_h/H261/index.html",
             "grade": "B"
           }
         ]
@@ -163,6 +259,45 @@
       }
     },
     {
+      "id": "blanc-sur-les-copeaux",
+      "image": "guide/choisir-son-paillage/filaments-sur-copeaux.webp",
+      "icon": "tree",
+      "title": {
+        "fr": "Du blanc sous les copeaux",
+        "en": "White growth under wood chips"
+      },
+      "text": {
+        "fr": "Soulève quelques copeaux. Si le blanc reste sur le bois et que la tige est ferme, un champignon décompose souvent le paillis.",
+        "en": "Lift a few wood chips. If the white growth stays on the wood and the stem is firm, a fungus is often breaking down the mulch."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Sur le bois seul · laisse le paillis en place et observe.",
+            "en": "Only on the wood · leave the mulch in place and watch."
+          },
+          {
+            "fr": "Sur une tige molle ou noircie · regarde le guide « Tige noire ou molle ».",
+            "en": "On a soft or blackened stem · see the guide for a black or soft stem."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’extension du Maryland décrit un feutrage clair dans un bac de légumes comme une décomposition probable lorsqu’il se limite au paillis. La photo montre un cas sur bois. La couleur seule ne permet pas de reconnaître le champignon. La photo a été redimensionnée et convertie en WebP.",
+          "en": "University of Maryland Extension describes a white mat in a vegetable bed as likely decomposition when it is confined to the mulch. The photograph shows an example on wood. Colour alone cannot identify the fungus. The photograph was resized and converted to WebP."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Mulch turned to white mat, réponse 883459",
+            "url": "https://ask.extension.org/kb/faq.php?id=883459",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "p-compost",
       "icon": "recycle",
       "title": {
@@ -185,6 +320,49 @@
             "label": "El-Mogy et coll. 2026, Application of Partially Composted Organic Materials as Mulch Improves Soil Fertility, Weed Suppression, and Agro-Physiological Properties of Colored Pepper Grown Under Greenhouse Conditions, New Zealand Journal of Crop and Horticultural Science",
             "url": "https://doi.org/10.1002/nzc2.70130",
             "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "compost-sous-la-paille",
+      "image": "guide/top-dressing/amendement-sous-paillis.webp",
+      "icon": "recycle",
+      "title": {
+        "fr": "Le compost sous la paille",
+        "en": "Compost under straw"
+      },
+      "text": {
+        "fr": "Si tu ajoutes du compost mûr, écarte la paille. Étale le compost sur la terre, puis remets la paille.",
+        "en": "To add mature compost, move the straw aside. Spread the compost on the soil, then put the straw back."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "En bas · du compost mûr sur la terre.",
+            "en": "Below · mature compost on the soil."
+          },
+          {
+            "fr": "Au-dessus · un paillis aéré qui couvre la terre.",
+            "en": "Above · a loose layer of mulch protects the soil."
+          },
+          {
+            "fr": "Près du piment · laisse un espace libre autour de la tige.",
+            "en": "By the plant · keep the area around the stem clear."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "New Mexico State University cite le compost mûr seul ou sous un autre paillis. La photo, déjà utilisée dans « Apporter du compost en surface », montre le geste. C’est une façon de superposer deux matières. La source ne compare pas des empilements de couches vertes et brunes sur piment.",
+          "en": "New Mexico State University describes using mature compost on its own or under another mulch. The picture, also used in the top-dressing guide, shows the action. This is one way to layer two materials. The source does not compare different stacks of green and brown materials on peppers."
+        },
+        "sources": [
+          {
+            "label": "New Mexico State University Extension, Mulches for Vegetable Production in New Mexico",
+            "url": "https://pubs.nmsu.edu/_h/H261/index.html",
+            "grade": "B"
           }
         ]
       }
