@@ -207,6 +207,49 @@
       }
     },
     {
+      "id": "eau-encore-disponible",
+      "icon": "drop",
+      "title": {
+        "fr": "Toute l’eau est-elle disponible ?",
+        "en": "Can roots use all the water?"
+      },
+      "text": {
+        "fr": "Après l’arrosage, une partie de l’eau s’écoule et une autre reste dans le terreau. Les racines prélèvent surtout l’eau que le terreau retient le moins fort.",
+        "en": "After watering, some water drains out and some stays in the mix. Roots mostly take up the water the mix holds less tightly."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Eau drainée. Elle sort par les trous et laisse revenir l’air.",
+            "en": "Drained water. It leaves through the holes and makes room for air."
+          },
+          {
+            "fr": "Eau retenue. Une part reste accessible aux racines, une autre leur demande de plus en plus d’effort.",
+            "en": "Water held in the mix. Some stays available while some becomes increasingly hard for roots to extract."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "La capacité en eau du pot désigne l’eau retenue après égouttage. L’eau disponible représente une partie de cette quantité, mesurée en laboratoire entre deux niveaux de succion. Les limites varient selon le protocole et la culture. La hauteur du pot change aussi la répartition de l’eau et de l’air, même avec le même terreau. Une mesure de poids suit le séchage du pot sans déterminer seule l’eau disponible.",
+          "en": "Container capacity means how much water remains after drainage. Available water is a portion of that amount, measured in the lab between two levels of suction. Limits depend on the method and crop. Pot height also changes the balance of water and air even with the same mix. Weighing tracks drying without measuring available water by itself."
+        },
+        "sources": [
+          {
+            "label": "Rutgers Cooperative Extension, Fundamentals of Container Media Management: Part I",
+            "url": "https://extension.rutgers.edu/fs812",
+            "grade": "B"
+          },
+          {
+            "label": "Schindler et al., Hydraulic Performance of Horticultural Substrates",
+            "url": "https://www.mdpi.com/2311-7524/3/1/6",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
       "id": "sac-sec",
       "icon": "package",
       "title": {

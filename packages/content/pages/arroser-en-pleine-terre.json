@@ -201,6 +201,92 @@
       }
     },
     {
+      "id": "poser-un-tuyau-poreux",
+      "icon": "drop",
+      "title": {
+        "fr": "Essaie un tuyau poreux",
+        "en": "Test a soaker hose"
+      },
+      "text": {
+        "fr": "Un tuyau poreux mouille le sol tout le long. Essaie une ligne courte sous le paillis, puis regarde où la terre s’est humidifiée.",
+        "en": "A soaker hose wets the ground along its length. Try a short run under the mulch and check where the soil gets wet."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Début et fin. Regarde sous la surface aux deux endroits après le même arrosage.",
+            "en": "Start and end. Check below the surface in both spots after the same watering cycle."
+          },
+          {
+            "fr": "Tuyau enterré. Vérifie que sa notice accepte la pose sous la terre.",
+            "en": "Buried hose. Check the manual to see whether the hose can be installed underground."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Colorado State décrit les tuyaux qui suintent sur toute leur longueur et les lignes qui ont des points de sortie espacés. Une ligne poreuse longue ou placée sur une pente peut mouiller inégalement. La longueur et la pression dépendent du modèle. En cas d’écart, essaie des sections plus courtes et vérifie à nouveau la profondeur humidifiée.",
+          "en": "Colorado State distinguishes hoses that seep along their full length from lines with spaced emitters. A long soaker hose or a hose on a slope can water unevenly. Length and pressure depend on the model. If the ends water differently, try shorter runs and recheck the wetting depth."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, Irrigating the Vegetable Garden",
+            "url": "https://extension.colostate.edu/resource/irrigating-the-vegetable-garden/",
+            "grade": "B"
+          },
+          {
+            "label": "New Mexico State University, Low-Pressure Drip Irrigation for Small Plots",
+            "url": "https://pubs.nmsu.edu/research/agmech_eng/RR773/index.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verifier-les-jets",
+      "icon": "drop",
+      "title": {
+        "fr": "Compare ce que donnent les jets",
+        "en": "Compare what the sprays deliver"
+      },
+      "text": {
+        "fr": "Si tu arroses par aspersion, place plusieurs récipients identiques entre les jets et près des bords. Compare ce qu’ils reçoivent après le même essai.",
+        "en": "If you use sprinklers, place identical containers between the sprays and near the edges. Compare what they collect during the same test."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un bord reçoit peu. Vérifie l’orientation du jet ou un obstacle avant d’allonger l’arrosage.",
+            "en": "A border gets little water. Check the spray angle or obstructions before watering longer."
+          },
+          {
+            "fr": "Une zone est sèche entre deux jets. Vérifie que leurs zones arrosées se rejoignent et se recouvrent.",
+            "en": "A spot is dry between two sprays. Check whether their watering patterns reach and overlap each other."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’essai avec des récipients vient des audits d’aspersion. Les résultats se comparent avec des récipients de même ouverture et par temps calme. Si une zone reçoit l’eau de deux asperseurs, observe un essai qui fait jouer les deux. Au potager, retiens toujours le temps de mouillage des feuilles lorsque tu compares les systèmes.",
+          "en": "The container test comes from sprinkler audits. Compare containers with the same opening on a calm day. If two sprinklers water one area, test it with both contributing. In a vegetable garden, also consider how long the leaves stay wet when comparing watering methods."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension, Landscape Irrigation Auditing Made Simple",
+            "url": "https://content.ces.ncsu.edu/landscape-irrigation-auditing-made-simple",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, Irrigating the Vegetable Garden",
+            "url": "https://extension.colostate.edu/resource/irrigating-the-vegetable-garden/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "regulier",
       "icon": "calendar",
       "title": {

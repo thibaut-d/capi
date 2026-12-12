@@ -77,9 +77,9 @@ La quatrième passe documente les 1 012 lignes restées à relire. Le registre
 | État | Notions |
 | --- | ---: |
 | Couvertes par un guide existant | 1 472 |
-| Complétées dans les guides | 83 |
-| Partiellement couvertes | 259 |
-| À instruire | 140 |
+| Complétées dans les guides | 104 |
+| Partiellement couvertes | 247 |
+| À instruire | 131 |
 | Ressources, catalogue variétal ou autres chantiers en cours | 35 |
 | Autres cultures | 36 |
 
@@ -89,7 +89,7 @@ Trois compléments issus des fiches de diagnostic sont intégrés aux guides.
 - [Tige noire ou molle](../../packages/content/pages/tige-noire-ou-molle.json) précise quoi observer au collet. La base gonflée et fissurée du poivron cultivé hors sol est distinguée de la lésion humide qui s’étend. Le guide indique quand faire vérifier les racines.
 - [Botrytis](../../packages/content/pages/botrytis.json) ajoute une entrée sur l’attache du fruit. Le pédoncule brun et humide oriente l’observation vers la collerette, la texture et le duvet éventuel. Le guide [Fruits déformés](../../packages/content/pages/fruits-deformes.json) y renvoie.
 
-Les rapprochements partiels et les sujets à instruire totalisent 399 lignes. Les principaux ensembles portent sur la faune et les auxiliaires du jardin (104), la nutrition et les matières d’amendement (54), les recettes et la conservation (41), ainsi que le sol vivant et la pleine terre (37). Le registre précise les lacunes, dont des fiches d’espèces encore absentes, des chiffres de protocole propres à un matériel et des recettes dont la conservation demande une procédure testée.
+Les rapprochements partiels et les sujets à instruire totalisent 378 lignes. Les principaux ensembles portent sur la faune et les auxiliaires du jardin (104), la nutrition et les matières d’amendement (48), les recettes et la conservation (41), ainsi que le sol vivant et la pleine terre (33). Le registre précise les lacunes, dont des fiches d’espèces encore absentes, des chiffres de protocole propres à un matériel et des recettes dont la conservation demande une procédure testée.
 
 ## Compléments après le premier rapprochement
 
@@ -122,6 +122,13 @@ Les rapprochements partiels et les sujets à instruire totalisent 399 lignes. Le
 - [Taches sur les feuilles](../../packages/content/pages/taches-sur-les-feuilles.json) donne des repères pour la cercosporiose. [Fleurs qui tombent](../../packages/content/pages/fleurs-qui-tombent.json) relie les tissus mous et le duvet à pointes sombres à la piste Choanephora.
 - [Quel ravageur ?](../../packages/content/pages/quel-ravageur-reconnaitre-en-un-coup-d-oeil.json) montre la larve d’otiorhynque et les vérifications à faire dans la motte. Les symphyles restent à documenter. [Compost](../../packages/content/pages/compost.json) montre les larves de mouche soldat sur des déchets végétaux.
 - [Arrosage piloté par capteurs](../../packages/content/pages/arrosage-pilote-par-capteurs.json) précise où placer un capteur de pluie et quand vérifier le terreau d’un pot abrité. [Goutte-à-goutte](../../packages/content/pages/goutte-a-goutte.json) détaille les gestes de vidange avant le gel.
+
+## Arrosage, compostage et choix des apports
+
+- [Goutte-à-goutte](../../packages/content/pages/goutte-a-goutte.json), [Réserve d’eau](../../packages/content/pages/reserve-d-eau-meches-et-ollas.json) et [Panne de pompe](../../packages/content/pages/panne-de-pompe.json) expliquent comment lire une maille, estimer la pression d’une réserve et choisir une pompe pour le débit requis à la hauteur utile.
+- [Arroser en pleine terre](../../packages/content/pages/arroser-en-pleine-terre.json) propose de comparer l’humidité aux deux bouts d’un tuyau poreux ou les volumes reçus entre deux jets. [Arrosage piloté](../../packages/content/pages/arrosage-pilote-par-capteurs.json) part du ruissellement pour régler les pauses. [Arrosage par le bas](../../packages/content/pages/arrosage-par-le-bas.json) et [Arroser en terreau](../../packages/content/pages/arroser-en-terreau.json) couvrent le tapis partagé et la fraction d’eau accessible aux racines.
+- [Compost](../../packages/content/pages/compost.json) compare le tas chaud, le tas froid et le compostage en couches. Deux écrans décrivent la suite de la fermentation du bokashi et la place du marc parmi les feuilles et les autres matières.
+- [Azote](../../packages/content/pages/azote.json) et [Comprendre les engrais](../../packages/content/pages/comprendre-les-engrais.json) relient la forme de l’azote aux pertes possibles, au pH et aux conditions de libération des granulés. Le [catalogue des amendements](../../packages/content/pages/catalogue-des-amendements-ce-que-chaque-matiere-apporte.json) explique comment comparer les coquilles broyées et les produits issus de plumes, de poisson ou de guano. Les indications propres aux préparations de poisson liquides restent à vérifier.
 
 ## Fiches en dehors du référentiel des guides
 

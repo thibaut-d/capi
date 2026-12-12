@@ -95,6 +95,49 @@
       }
     },
     {
+      "id": "feuilles-et-marc-de-cafe",
+      "icon": "leaf",
+      "title": {
+        "fr": "Mélange feuilles et marc de café",
+        "en": "Mix leaves and coffee grounds"
+      },
+      "text": {
+        "fr": "Les feuilles mortes apportent des matières brunes et le marc compte parmi les matières vertes. Mélange le marc au tas pour éviter une couche compacte.",
+        "en": "Fallen leaves count as browns and used coffee grounds count as greens. Mix grounds into the pile to avoid a compact layer."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Feuilles. Garde-en pour recouvrir les apports frais.",
+            "en": "Leaves. Set some aside to cover fresh additions."
+          },
+          {
+            "fr": "Marc. Le repère de WSU va jusqu’à un cinquième du volume du tas.",
+            "en": "Grounds. WSU suggests using up to one fifth of the pile by volume."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "WSU recommande au plus 20 % de marc en volume dans un tas, et signale que le marc frais peut freiner la germination et la croissance. Les essais cités sur l’acidité du compost de marc donnent des valeurs variables. Utilise le marc dans un mélange de compostage plutôt que pour fixer le pH d’un pot ou en couche au contact de jeunes racines.",
+          "en": "WSU recommends at most 20% grounds by volume in a pile and reports that fresh grounds can slow germination and growth. The studies it cites report a range of acidity levels for composted grounds. Use them as part of a compost blend, rather than to set potting mix pH or as a layer next to young roots."
+        },
+        "sources": [
+          {
+            "label": "Washington State University Extension, Using Coffee Grounds in Gardens and Landscapes",
+            "url": "https://pubs.extension.wsu.edu/product/using-coffee-grounds-in-gardens-and-landscapes-home-garden-series/",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Three methods for no-turn cold composting",
+            "url": "https://extension.oregonstate.edu/catalog/em-9480-three-methods-no-turn-cold-composting",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "c-eau",
       "icon": "droplet",
       "title": {
@@ -196,6 +239,53 @@
       }
     },
     {
+      "id": "choisir-sa-facon-de-composter",
+      "icon": "container",
+      "title": {
+        "fr": "Tas chaud, froid ou en couches",
+        "en": "Hot, cold or layered compost"
+      },
+      "text": {
+        "fr": "Choisis selon la place et le temps que tu veux y consacrer. Vérifie la maturité avant d’en mélanger au terreau.",
+        "en": "Choose based on your space and how much time you want to spend. Check maturity before mixing it into potting soil."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Tas chaud. Il monte en température si le volume, l’humidité et l’air conviennent.",
+            "en": "Hot pile. It heats if volume, moisture and airflow are right."
+          },
+          {
+            "fr": "Tas froid. Ajoute au fil des jours et laisse davantage de temps.",
+            "en": "Cold pile. Add scraps as they come and allow more time."
+          },
+          {
+            "fr": "Couches au sol. Laisse les matières se décomposer là où tu veux préparer une planche.",
+            "en": "Layers on the ground. Let materials break down where you want to prepare a bed."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oregon State décrit le tas sans retournement ainsi que le compostage en couches à l’emplacement final. Un tas froid peut garder des graines de mauvaises herbes. Pour planifier les couches, consulte aussi « Lasagne de jardin ». La chaleur d’un tas maison varie selon la zone et le moment. La maturité se vérifie séparément, dans l’écran « Attends un compost fini ».",
+          "en": "Oregon State describes both no-turn piles and building layers directly on the future bed. A cold pile can leave weed seeds viable. For setting up layers, see the garden lasagna guide. Temperatures in a home pile vary across the pile and over time. Check maturity separately, using the finished compost section."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, Three methods for no-turn cold composting",
+            "url": "https://extension.oregonstate.edu/catalog/em-9480-three-methods-no-turn-cold-composting",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Slow composting works when you have more time than labor",
+            "url": "https://extension.oregonstate.edu/news/slow-composting-works-when-you-have-more-time-labor",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "larves-de-mouche-soldat",
       "icon": "eye",
       "image": "guide/compost/larves-mouche-soldat.webp",
@@ -283,6 +373,49 @@
             "label": "Mikkelsen (IPNI), What is the nitrogen contribution from added organic materials? (présentation, conférence FREP, 2017)",
             "url": "https://www.cdfa.ca.gov/IS/ffldrs/frep/pdfs/2017FREPPresentations/12MikkelsenNContributionfromOrganicMaterials.pdf",
             "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bokashi-apres-le-seau",
+      "icon": "container",
+      "title": {
+        "fr": "Après le seau de bokashi",
+        "en": "After the bokashi bucket"
+      },
+      "text": {
+        "fr": "Le bokashi fermente les restes dans un seau fermé. Après la fermentation, laisse la matière se décomposer dans le sol ou le compost.",
+        "en": "Bokashi ferments scraps in a sealed bucket. After fermentation, let the material break down in soil or a compost pile."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Au compost. Mélange le contenu fermenté aux matières déjà présentes.",
+            "en": "In compost. Mix the fermented scraps into the existing pile."
+          },
+          {
+            "fr": "Au jardin. Enterre-les loin des racines en place et laisse-les se décomposer avant de planter.",
+            "en": "In a garden bed. Bury them away from growing roots and let them break down before planting."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le produit qui sort du seau peut encore contenir des morceaux reconnaissables. WSU le décrit comme un précompost fermenté. L’Université de Saskatchewan signale une acidité temporaire dans la zone qui reçoit le mélange. La vitesse de décomposition dépend du lieu et des conditions. Attends que la décomposition soit avancée avant de mélanger la matière au terreau d’un piment.",
+          "en": "The bucket contents can still include recognizable pieces. WSU describes them as fermented pre-compost. The University of Saskatchewan notes that the area where the material is buried is temporarily acidic. Breakdown depends on the site and conditions. Wait for the material to break down before mixing it into a pepper plant’s potting soil."
+        },
+        "sources": [
+          {
+            "label": "Washington State University Extension, Bokashi Composting",
+            "url": "https://extension.wsu.edu/kitsap/bokashi-composting/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Saskatchewan, Bokashi composting",
+            "url": "https://gardening.usask.ca/articles-and-lists/articles-healthysoils/bokashi.php",
+            "grade": "B"
           }
         ]
       }

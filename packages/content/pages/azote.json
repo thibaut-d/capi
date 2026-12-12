@@ -82,6 +82,54 @@
       }
     },
     {
+      "id": "uree-et-sulfate-ammonium",
+      "icon": "eye",
+      "title": {
+        "fr": "Urée et sulfate d’ammonium",
+        "en": "Urea and ammonium sulfate"
+      },
+      "text": {
+        "fr": "Lis la forme d’azote sur l’étiquette. L’urée et le sulfate d’ammonium diffèrent par leurs apports et leur effet dans le sol.",
+        "en": "Read the form of nitrogen on the label. Urea and ammonium sulfate add different nutrients and behave differently in soil."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Urée. Si les granulés restent en surface par temps chaud, une partie de l’azote peut s’échapper dans l’air.",
+            "en": "Urea. If granules sit on the surface in warm weather, some nitrogen can escape into the air."
+          },
+          {
+            "fr": "Sulfate d’ammonium. Il apporte aussi du soufre et peut acidifier le sol avec les apports répétés.",
+            "en": "Ammonium sulfate. It also supplies sulfur and can acidify soil with repeated use."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’urée non enrobée est transformée dans le sol en ammonium. L’Université du Minnesota décrit des pertes d’ammoniac en surface et recommande de faire pénétrer l’engrais dans le sol, notamment par l’eau, selon les conditions et le produit. Purdue explique l’acidification lors de la transformation de l’ammonium. En pot, suis l’étiquette prévue pour ce milieu et contrôle le pH avant de répéter les apports.",
+          "en": "Uncoated urea is converted to ammonium in soil. The University of Minnesota documents surface ammonia losses and advises moving the fertilizer into the soil, including with water, depending on conditions and the product. Purdue explains why the conversion of ammonium acidifies soil. In a pot, use directions intended for that growing mix and check pH before repeated applications."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Fertilizer urea",
+            "url": "https://extension.umn.edu/agriculture/crop-production/nutrient-management-for-minnesota-crops/fertilizer-urea",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, Lowering Soil pH for Horticulture Crops",
+            "url": "https://ag.purdue.edu/department/hla/extension/extension-publications-library/ext-pubs/ho-241-w.html",
+            "grade": "B"
+          },
+          {
+            "label": "Kansas State University Extension, Forms of sulfur in soil, p. 5",
+            "url": "https://eupdate.agronomy.ksu.edu/eupdates/eUpdate120921.pdf#page=5",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "a-verifier",
       "icon": "search",
       "title": { "fr": "Vérifie avant d'en ajouter" },

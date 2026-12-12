@@ -185,3 +185,7 @@ Non lues, donc non citées : SOP de balance analytique de Missouri State Univers
 - [UMN Extension, Lighting for indoor plants and starting seeds](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/lighting-for-indoor-plants) — B, section distance lue sur le Web. L’écart lampe-feuillage compte, même pour les LED. Les valeurs d’exemple sont celles de semis ou d’autres cultures et ne sont pas reprises.
 - [TropiGrow, Tentes de culture et accessoires](https://www.tropigrow.be/collections/tentes-de-culture-et-accessoires) — D, catalogue lu sur le Web. Deux tailles de la même gamme, 60 × 60 cm à 68,90 € et 80 × 80 cm à 84,90 €, les deux épuisées sur la page. Prix affichés, aucune disponibilité ni fourchette de marché supposée.
 - Droits : inspiration seule. Mesurer le passage et poser les pots à blanc sont des vérifications d’encombrement. Les règles d’électricité sont celles du guide.
+
+## Lire la courbe d’une pompe (2026-12-12)
+
+- [NC State Extension, Choosing a Pump for Rainwater Harvesting](https://content.ces.ncsu.edu/choosing-a-pump-for-rainwater-harvesting) — B, lu. Débit de la zone, dénivelé, pertes dans les tronçons et pression requise aux sorties. La courbe donne le débit à la hauteur totale requise. Droits « inspiration seule ».

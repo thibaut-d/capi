@@ -162,6 +162,44 @@
       }
     },
     {
+      "id": "choisir-la-maille",
+      "icon": "eye",
+      "title": {
+        "fr": "Choisis la maille du filtre",
+        "en": "Choose the filter screen"
+      },
+      "text": {
+        "fr": "Cherche la finesse demandée par tes goutteurs, puis compare-la à celle du filtre. Vérifie aussi le débit que le filtre accepte.",
+        "en": "Look up the screen size your emitters require and check it against the filter rating. Check the filter’s flow rating as well."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Finesse. Quand les deux fiches donnent des microns, compare directement la taille des ouvertures.",
+            "en": "Screen size. If both specifications give microns, compare the opening sizes directly."
+          },
+          {
+            "fr": "Débit. Vérifie que le filtre accepte le débit de la ligne entière.",
+            "en": "Flow. Check that the filter can handle the flow of the whole line."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Quand l’eau apporte des algues ou des matières en suspension, le type de filtre compte aussi. Virginia Tech recommande de suivre la finesse indiquée par le fabricant du goutteur et d’adapter le filtre à la qualité de l’eau et au débit. Le mot mesh compte les ouvertures sur une longueur donnée. La taille d’ouverture en microns dépend aussi de l’épaisseur des fils.",
+          "en": "If the water carries algae or other suspended material, the filter type also matters. Virginia Tech recommends following the emitter manufacturer’s filtration requirement and matching the filter to water quality and flow. Mesh counts openings along a given length. The opening in microns also depends on the thickness of the wires."
+        },
+        "sources": [
+          {
+            "label": "Virginia Tech Extension, Filtration, Treatment, and Maintenance for Micro-Irrigation",
+            "url": "https://www.pubs.ext.vt.edu/442/442-757/442-757.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "la-terre",
       "icon": "pot",
       "title": {

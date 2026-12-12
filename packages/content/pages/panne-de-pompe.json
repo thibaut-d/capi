@@ -248,6 +248,44 @@
       }
     },
     {
+      "id": "lire-debit-a-la-hauteur",
+      "icon": "eye",
+      "title": {
+        "fr": "Quel débit à cette hauteur ?",
+        "en": "How much flow at that height?"
+      },
+      "text": {
+        "fr": "Pour choisir une pompe de remplacement, relève le débit de ta zone et la hauteur à franchir. Lis ensuite la courbe de la pompe.",
+        "en": "To choose a replacement pump, note your zone’s flow and the height the pump must lift the water. Then check the pump curve."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Débit. Additionne les débits des sorties ouvertes en même temps.",
+            "en": "Flow. Add the flows of the outlets that run together."
+          },
+          {
+            "fr": "Hauteur totale. Compte le dénivelé, la pression demandée aux sorties et les pertes dans le réseau.",
+            "en": "Total head. Include the elevation change, required outlet pressure and losses in the system."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Débit maximal et hauteur maximale correspondent à des points différents de la courbe. Pour lire une table de pertes, relève le diamètre, la longueur et le débit de chaque tronçon. Additionne les pertes sur le trajet d’une sortie, son dénivelé et la pression dont elle a besoin, en exprimant ces trois valeurs en mètres de colonne d’eau. Prends le trajet qui demande le plus de hauteur. Lis sur la courbe le débit que la pompe fournit à cette hauteur.",
+          "en": "Maximum flow and maximum head are different points on the curve. To use a friction table, note the diameter, length and flow of each pipe section. Add the losses along the path to an outlet, its elevation change and its required pressure, expressing them all as metres of water head. Use the path that requires the most head. On the curve, read the flow the pump delivers at that head."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension, Choosing a Pump for Rainwater Harvesting",
+            "url": "https://content.ces.ncsu.edu/choosing-a-pump-for-rainwater-harvesting",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "si-le-courant-saute",
       "icon": "flag",
       "title": {

@@ -168,6 +168,44 @@
       }
     },
     {
+      "id": "granules-et-chaleur",
+      "icon": "sun",
+      "title": {
+        "fr": "Les granulés et la chaleur",
+        "en": "Granules and heat"
+      },
+      "text": {
+        "fr": "En pot, certains granulés enrobés libèrent leur engrais plus vite dans un terreau chaud. Cherche la température associée à la durée sur l’étiquette.",
+        "en": "Some coated granules release fertilizer faster in warm potting mix. Look for the temperature associated with the duration on the label."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Durée annoncée. Elle correspond à des conditions d’essai et varie selon l’enrobage.",
+            "en": "Label duration. It reflects the test conditions and varies with the coating."
+          },
+          {
+            "fr": "Granulés déjà présents. Vérifie le terreau et l’état du plant avant de rajouter de l’engrais.",
+            "en": "Granules already present. Check the mix and the plant before adding fertilizer again."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Ransom et ses collègues ont mesuré des rythmes de libération différents selon le produit, son placement et la température. Dans des granulés enrobés de polymère, l’eau entre et les nutriments dissous traversent l’enrobage. L’enveloppe peut rester visible après une partie de la libération. Un granulé encore visible ne mesure donc pas la quantité qui reste.",
+          "en": "Ransom and colleagues measured different release rates depending on the product, placement and temperature. In polymer-coated granules, water enters and dissolved nutrients pass through the coating. The casing can still be visible after some nutrients have been released, so a visible granule does not show how much remains."
+        },
+        "sources": [
+          {
+            "label": "Ransom et al., Nitrogen release rates from slow- and controlled-release fertilizers",
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0234544",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
       "id": "plus-n-est-pas-mieux",
       "icon": "scales",
       "title": {

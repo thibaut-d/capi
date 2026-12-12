@@ -126,6 +126,44 @@
       }
     },
     {
+      "id": "fractionner-si-ca-ruisselle",
+      "icon": "drop",
+      "title": {
+        "fr": "Fractionne si l’eau ruisselle",
+        "en": "Split watering if water runs off"
+      },
+      "text": {
+        "fr": "Si l’eau s’échappe avant de pénétrer, essaie plusieurs passages courts avec une pause. Vérifie ensuite la profondeur mouillée.",
+        "en": "If water runs away before it sinks in, try short watering cycles with a pause in between. Then check the wetting depth."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Même durée totale au premier essai. Change la répartition des minutes, puis compare le résultat.",
+            "en": "Start with the same total watering time. Change how you split the minutes and compare the result."
+          },
+          {
+            "fr": "Encore du ruissellement. Raccourcis le passage ou vérifie le débit et l’état de la surface.",
+            "en": "Still running off. Shorten the cycle or check the flow and the soil surface."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Texas A&M décrit la méthode sur sol en pente ou peu infiltrant sous aspersion. Le départ du ruissellement donne un repère pour choisir une durée par passage. La pause dépend du sol, de la pente et du débit. En pot, un canal sur le bord ou l’eau qui ressort vite peut aussi signaler un terreau très sec, à remouiller selon le guide « Arroser en terreau ».",
+          "en": "Texas A&M describes this method for sprinkler irrigation where the ground slopes or takes water slowly. The point at which runoff starts helps choose a cycle length. The pause depends on soil, slope and flow. In a pot, water running through quickly or down an edge may also signal very dry potting mix, which the watering guide explains how to rewet."
+        },
+        "sources": [
+          {
+            "label": "Texas A&M AgriLife Extension, Preventing Water Runoff with Cycle and Soak Irrigation",
+            "url": "https://mytexas.ag.tamu.edu/publications/preventing-water-runoff-with-cycle-and-soak-irrigation/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "petit-coin",
       "icon": "pin",
       "title": {

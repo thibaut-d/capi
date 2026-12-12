@@ -146,6 +146,44 @@
       }
     },
     {
+      "id": "goutteurs-par-gravite",
+      "icon": "drop",
+      "title": {
+        "fr": "Des goutteurs sans pompe",
+        "en": "Drip emitters without a pump"
+      },
+      "text": {
+        "fr": "La pression vient de la hauteur d’eau au-dessus des goutteurs. Choisis des goutteurs prévus pour fonctionner à basse pression.",
+        "en": "Pressure comes from the height of the water above the emitters. Choose emitters designed to run at low pressure."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "1 m de hauteur d’eau donne environ 0,1 bar à l’arrêt.",
+            "en": "A 1 m difference in water level gives about 0.1 bar with the flow off."
+          },
+          {
+            "fr": "Réserve presque vide. Mesure encore le débit au premier et au dernier goutteur.",
+            "en": "Nearly empty tank. Measure the flow again at the first and last emitters."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les essais de New Mexico State University portent sur des lignes choisies pour la très basse pression. La hauteur se mesure entre la surface de l’eau et le goutteur. La pression baisse si la réserve se vide et le filtre, les raccords et le tuyau prennent une partie de la pression dès que l’eau circule. Le débit mesuré renseigne sur ton propre montage.",
+          "en": "New Mexico State University tested lines selected for very low pressure. Measure height from the water surface to the emitter. Pressure drops as the reservoir empties, and the filter, fittings and pipe use up some of that pressure once water flows. Measuring flow tells you what your own setup delivers."
+        },
+        "sources": [
+          {
+            "label": "New Mexico State University, Low-Pressure Drip Irrigation for Small Plots",
+            "url": "https://pubs.nmsu.edu/research/agmech_eng/RR773/index.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "choisir",
       "icon": "scales",
       "title": {

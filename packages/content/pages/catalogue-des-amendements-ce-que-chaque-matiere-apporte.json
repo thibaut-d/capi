@@ -131,6 +131,44 @@
       }
     },
     {
+      "id": "farine-plumes-poisson-et-guano",
+      "icon": "eye",
+      "title": {
+        "fr": "Plumes, poisson et guano",
+        "en": "Feather meal, fish and guano"
+      },
+      "text": {
+        "fr": "Lis l’azote, le phosphore et la forme du produit sur l’étiquette. Une poudre de poisson hydrolysée et une farine riche en arêtes correspondent à des matières différentes.",
+        "en": "Read the nitrogen, phosphorus and product form on the label. Hydrolyzed fish powder and a meal rich in fish bones are different materials."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Plumes ou guano. Vérifie les teneurs avant de les associer à un autre apport.",
+            "en": "Feather meal or guano. Check their nutrient contents before combining them with another amendment."
+          },
+          {
+            "fr": "Poisson. Compare les étiquettes du produit hydrolysé et de la farine pour voir ce que chacun apporte.",
+            "en": "Fish. Compare labels to see what the hydrolyzed product and the meal each supply."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Hartz et Johnstone ont comparé une farine de plumes, un guano d’oiseaux marins, une poudre de poisson hydrolysée et une farine de sang. Une partie importante de l’azote organique est devenue minérale assez tôt dans leur essai en sol aéré à humidité constante. L’étude concerne les produits testés et ne donne ni calendrier ni dose pour un pot de piment. Le guano peut varier selon sa provenance et sa préparation.",
+          "en": "Hartz and Johnstone compared feather meal, seabird guano, hydrolyzed fish powder and blood meal. A substantial share of organic nitrogen became mineral nitrogen fairly early in their trial in aerated soil at constant moisture. The study covers the products tested and gives no schedule or rate for a pepper pot. Guano can vary with its origin and processing."
+        },
+        "sources": [
+          {
+            "label": "Hartz et Johnstone, Nitrogen Availability from High-nitrogen-containing Organic Fertilizers",
+            "url": "https://ucanr.edu/sites/default/files/2015-05/212718.pdf#page=1",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
       "id": "s-phosphore",
       "icon": "flask",
       "title": {
@@ -267,6 +305,49 @@
             "label": "Royal Horticultural Society, Seaweed products for gardening",
             "url": "https://www.rhs.org.uk/soil-composts-mulches/seaweed-products",
             "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "coquilles-poudre-ou-morceaux",
+      "icon": "eye",
+      "title": {
+        "fr": "Coquilles en poudre ou morceaux",
+        "en": "Shell powder or pieces"
+      },
+      "text": {
+        "fr": "Des coquilles finement broyées peuvent agir comme un amendement calcaire. Vérifie le pH avant d’en ajouter et distingue poudre et gros morceaux.",
+        "en": "Finely ground shells can act as a liming material. Check the pH before adding them and distinguish powder from large pieces."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Œuf ou huître. Lis la finesse et la valeur neutralisante si elles figurent sur l’étiquette.",
+            "en": "Egg or oyster shells. Check the fineness and liming value if the label gives them."
+          },
+          {
+            "fr": "Fruit noir au bout. Vérifie d’abord la régularité de l’eau et l’état des racines.",
+            "en": "Dark blossom end. First check whether water is supplied steadily and whether the roots are healthy."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les essais sur les coquilles d’œuf broyées ont été menés en sol acide, sur des parcelles de maïs et de soja. L'étude sur les coquilles d’huître portait sur de la poudre en sol et sur du chou. Ces résultats éclairent l’effet calcaire et ne donnent ni dose ni effet rapide pour un piment en pot. De gros morceaux n’ont pas la même surface de contact qu’une poudre.",
+          "en": "The ground eggshell trials were conducted on acidic soils planted with maize and soybeans. The oyster shell study used crushed meal in soil planted with cabbage. These results explain the liming effect but give no rate or immediate benefit for a container pepper. Large pieces have less surface in contact with soil than fine powder."
+        },
+        "sources": [
+          {
+            "label": "Holmes et al., Using Ground Eggshells as a Liming Material",
+            "url": "https://www.agronext.iastate.edu/soilfertility/info/eggshell.pdf#page=1",
+            "grade": "A"
+          },
+          {
+            "label": "Lee et al., Effects of oyster shell as a liming material",
+            "url": "https://experts.illinois.edu/en/publications/effects-of-oyster-shell-on-soil-chemical-and-biological-propertie/",
+            "grade": "A"
           }
         ]
       }
