@@ -340,6 +340,49 @@
           }
         ]
       }
+    },
+    {
+      "id": "climat-tropical-sol-local",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Chaque jardin a son sol",
+        "en": "Each garden has its own soil"
+      },
+      "text": {
+        "fr": "Deux jardins sous le même climat peuvent avoir des sols très différents. Regarde la profondeur, les cailloux et la vitesse à laquelle l’eau s’évacue.",
+        "en": "Two gardens in the same climate can have very different soils. Check depth, stones and how quickly water drains."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Exemple en Jamaïque · le guide du Scotch Bonnet demande une terre assez profonde où l’eau s’évacue.",
+            "en": "Example from Jamaica · the Scotch Bonnet guide calls for fairly deep soil that drains well."
+          },
+          {
+            "fr": "Avant de planter · la carte donne un contexte et l’observation se fait au jardin.",
+            "en": "Before planting · a soil map gives context, and you check conditions in the garden."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les cartes du service forestier jamaïcain recensent plusieurs types de sols, parfois même mélangés à l’échelle de la carte. Pour choisir une parcelle de Scotch Bonnet, le guide du ministère de l’Agriculture de Jamaïque regarde notamment la profondeur et le drainage. La texture s’observe à l’échelle de la parcelle.",
+          "en": "Jamaica’s Forestry Department maps record multiple soil types, sometimes combined within the map scale. When choosing a Scotch Bonnet field, Jamaica’s Ministry of Agriculture guide considers depth and drainage. Assess texture at the field or garden scale."
+        },
+        "sources": [
+          {
+            "label": "Jamaica Forestry Department, Inventaire et cartes des sols",
+            "url": "https://www.forestry.gov.jm/resourcedocs/bio_invent_entire_rpt.pdf#page=47",
+            "grade": "B"
+          },
+          {
+            "label": "Ministry of Agriculture, Growing Scotch Bonnet pepper in Jamaica",
+            "url": "https://www.moa.gov.jm/sites/default/files/pdfs/Scotch-Bonnet-Production.pdf#page=13",
+            "grade": "B"
+          }
+        ]
+      }
     }
   ]
 }

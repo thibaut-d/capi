@@ -248,3 +248,36 @@ compost ajouter à un terreau du commerce déjà dans un pot de piment : les par
   · Ce qu'on y prend : l'idée d'une couche de compost ajoutée en surface après la plantation ; ses quantités visent un sol et un volume précis, aucune n'est reprise.
 
 **Tentés sans succès (2026-12-08)** : aucun pour ces deux pages. Aucune source lue ne traite le guano.
+
+## Substrats végétaux, granulats et échanges d’ions (2026-12-13)
+
+- [Evans et Gachukia, Balles de riz étuvées et perlite dans un substrat](https://journals.ashs.org/downloadpdf/view/journals/hortsci/39/2/article-p232.pdf#page=1) (A) — lu. Droits « inspiration seule ».
+- [Journal of Applied Horticulture, Balles de riz compostées et broyées](https://www.horticultureresearch.net/jah/2010_12_1_16_20.PDF#page=1) (A) — lu. Droits « inspiration seule ».
+- [Oklahoma State University Extension, Soilless Growing Mediums](https://extension.okstate.edu/fact-sheets/soilless-growing-mediums) (B) — lu. Droits « inspiration seule ».
+- [Altland et coll., Comparaison physique du sable dans les écorces](https://woodsubstrates.cals.ncsu.edu/wp-content/uploads/sites/39/2020/02/phys-hydro-prop-comm-pine-bark.pdf#page=2) (A) — lu. Droits « inspiration seule ».
+- [North Carolina State Extension, Substrates](https://nurserycrops.ces.ncsu.edu/substrates/) (B) — lu. Droits « inspiration seule ».
+- [Universidade de Lisboa, Essais de résidus de liège en substrat](https://researchportal.ulisboa.pt/en/publications/valorisation-of-production-residues-from-the-cork-stoppers-indust/) (A) — lu. Droits « inspiration seule ».
+- [Altland et coll., Essai du miscanthus broyé en conteneur](https://www.ars.usda.gov/ARSUserFiles/50820500/GPRG/2011PublicationsandSummaries/UseOfGroundMiscanthusStrawInContainerNurserySubstrates%5BArticle%5D.pdf#page=1) (A) — lu. Droits « inspiration seule ».
+- [Frontiers, Revue des substituts à la tourbe](https://www.frontiersin.org/journals/horticulture/articles/10.3389/fhort.2025.1657037/full) (B) — lu. Droits « inspiration seule ».
+- [Royal Horticultural Society, Peat-Free Compost Choices](https://www.rhs.org.uk/soil-composts-mulches/peat-free) (B) — lu. Droits « inspiration seule ».
+- [Koh et coll., Rétention d’eau des agrégats d’akadama](https://www.jstage.jst.go.jp/article/jila1934/55/5/55_5_145/_pdf#page=1) (A) — lu. Droits « inspiration seule ».
+- [Japanese Society of Soil Physics, Composition et propriétés du kanuma](https://www.jstage.jst.go.jp/article/jssoilphysics/69/0/69_11/_article/-char/ja) (A) — lu. Droits « inspiration seule ».
+- [Materials, Propriétés comparées des zéolithes naturelles](https://www.mdpi.com/1996-1944/17/23/5977) (B) — lu. Droits « inspiration seule ».
+- [University of Florida Extension, Common Media Used in Hydroponics](https://edis.ifas.ufl.edu/publication/EP623/pdf#page=3) (B) — lu. Droits « inspiration seule ».
+- [USDA NRCS, Soil Survey Laboratory Information Manual](https://www.nrcs.usda.gov/sites/default/files/2022-10/SSIR45.pdf#page=145) (B) — lu. Droits « inspiration seule ».
+- [University of Hawaiʻi at Mānoa, Soil nutrient relationships](https://www3.ctahr.hawaii.edu/mauisoil/c_relationship.aspx) (B) — lu. Droits « inspiration seule ».
+- [U.S. Geological Survey, Ion exchange in clays and other minerals](https://www.usgs.gov/publications/ion-exchange-clays-and-other-minerals) (B) — lu. Droits « inspiration seule ».
+- [Pabalan et Bertetti, Cation-Exchange Properties of Natural Zeolites](https://repository.geologyscience.ru/bitstream/handle/123456789/25856/Paba_01.pdf?sequence=1#page=32) (B) — lu. Droits « inspiration seule ».
+- [USGS, Cation exchange and determination of capacity](https://pubs.usgs.gov/wsp/1616/report.pdf#page=73) (B) — lu. Droits « inspiration seule ».
+- [WHO IPCS, Bentonite, Kaolin and Selected Clay Minerals](https://www.inchem.org/documents/ehc/ehc/ehc231.htm) (B) — lu. Droits « inspiration seule ».
+- [U.S. EPA, Role of Soils and Sediment in Water Pollution Control](https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=91023BQ3.TXT) (B) — lu. Droits « inspiration seule ».
+- [ACS Omega, Application of Layered Double Hydroxides as a Slow-Release Phosphate Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC10157694/) (A) — lu. Droits « inspiration seule ».
+- [Gillman et coll., Basalt dust and soil cation chemistry](https://researchonline.jcu.edu.au/13112/) (A) — lu. Droits « inspiration seule ».
+- [PLOS ONE, Essai du basalte sur avoine de printemps](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0295031) (A) — lu. Droits « inspiration seule ».
+- [University of Georgia Extension, Organic Cool-Season Vegetable Crop Rotations](https://secure.caes.uga.edu/extension/publications/files/pdf/B%201498_3.PDF#page=10) (B) — lu. Droits « inspiration seule ».
+- [Agronomy, Enhancing Soil Physical Quality with Diatomite Amendments](https://www.mdpi.com/2073-4395/15/2/424) (A) — lu. Droits « inspiration seule ».
+- [Essai de substrats avec diatomite sur jeunes tomates](https://dergipark.org.tr/en/download/article-file/3806736#page=1) (A) — lu. Droits « inspiration seule ».
+- [Jamaica Forestry Department, Inventaire et cartes des sols](https://www.forestry.gov.jm/resourcedocs/bio_invent_entire_rpt.pdf#page=47) (B) — lu. Droits « inspiration seule ».
+- [Ministry of Agriculture, Growing Scotch Bonnet pepper in Jamaica](https://www.moa.gov.jm/sites/default/files/pdfs/Scotch-Bonnet-Production.pdf#page=13) (B) — lu. Droits « inspiration seule ».
+- [Photo de Nick Hubbard](https://commons.wikimedia.org/wiki/File:Rice_hulls_(5142989621).jpg) — consultée. Licence CC-BY-2.0. Conversion en WebP et recadrage lorsqu’indiqué dans le guide.
+- [Photo de Abrahami](https://commons.wikimedia.org/wiki/File:Akadama_dry_and_wet.JPG) — consultée. Licence CC-BY-SA-3.0. Conversion en WebP et recadrage lorsqu’indiqué dans le guide.

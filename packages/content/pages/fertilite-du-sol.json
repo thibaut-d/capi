@@ -117,6 +117,58 @@
       }
     },
     {
+      "id": "cec-et-cea",
+      "icon": "flask",
+      "title": {
+        "fr": "CEC et CEA, deux charges",
+        "en": "CEC and AEC, two charges"
+      },
+      "text": {
+        "fr": "La CEC décrit ce que la terre peut échanger comme ions positifs. La CEA concerne les ions négatifs.",
+        "en": "CEC describes how much the soil can exchange in positive ions. AEC concerns negatively charged ions."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Ions positifs · potassium, magnésium et calcium.",
+            "en": "Positive ions · potassium, magnesium and calcium."
+          },
+          {
+            "fr": "Ions négatifs · nitrate, sulfate et certaines formes du phosphore.",
+            "en": "Negative ions · nitrate, sulfate and some forms of phosphorus."
+          },
+          {
+            "fr": "Sur une analyse · compare des chiffres obtenus avec la même méthode et le même pH de mesure.",
+            "en": "On a report · compare figures obtained using the same method and measurement pH."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "La capacité d’échange cationique décrit une capacité de rétention et d’échange, pas la quantité d’un nutriment déjà prêt à entrer dans la racine. Certaines surfaces à charge variable peuvent retenir des anions, notamment en milieu acide. Le nitrate est généralement moins retenu que le phosphate. Le phosphate peut se lier fortement ou précipiter selon la composition et le pH. La seule valeur de CEA ne prédit donc pas la quantité de phosphore accessible.",
+          "en": "Cation exchange capacity describes how much can be held and exchanged. It does not give the supply of nutrients ready for roots to absorb. Some variable-charge surfaces can hold anions, especially in acidic conditions. Nitrate is generally held less strongly than phosphate. Phosphate can bind strongly or precipitate depending on pH and composition. AEC alone therefore cannot predict the phosphorus available to a plant."
+        },
+        "sources": [
+          {
+            "label": "USDA NRCS, Soil Survey Laboratory Information Manual",
+            "url": "https://www.nrcs.usda.gov/sites/default/files/2022-10/SSIR45.pdf#page=145",
+            "grade": "B"
+          },
+          {
+            "label": "University of Hawaiʻi at Mānoa, Soil nutrient relationships",
+            "url": "https://www3.ctahr.hawaii.edu/mauisoil/c_relationship.aspx",
+            "grade": "B"
+          },
+          {
+            "label": "U.S. Geological Survey, Ion exchange in clays and other minerals",
+            "url": "https://www.usgs.gov/publications/ion-exchange-clays-and-other-minerals",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "sels-reserve-et-infiltration",
       "icon": "search",
       "title": {

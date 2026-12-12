@@ -535,6 +535,49 @@
       }
     },
     {
+      "id": "glauconite-et-potassium",
+      "icon": "flask",
+      "title": {
+        "fr": "Glauconite, potassium lent",
+        "en": "Glauconite releases potassium slowly"
+      },
+      "text": {
+        "fr": "Certains sables verts contiennent de la glauconite. Une teneur élevée en potassium sur le papier peut donner peu de potassium aux racines à court terme.",
+        "en": "Some greensands contain glauconite. A high potassium content on paper can still supply little to roots over a short period."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Sur le produit · regarde la teneur annoncée et la forme du potassium.",
+            "en": "On the product · check the declared content and the form of potassium."
+          },
+          {
+            "fr": "Si le sol en manque · choisis un apport dont la disponibilité est documentée.",
+            "en": "If soil is deficient · choose a source with documented availability."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "La fiche de Géorgie indique que le sable vert est peu soluble et difficile à utiliser pour maintenir assez de potassium disponible. La teneur d’un lot et la quantité qu’il fournit aux racines sur la saison sont deux mesures différentes.",
+          "en": "The Georgia guide describes greensand as poorly soluble and difficult to use to maintain sufficient available potassium. The total content of a lot and what it supplies to roots through a season are different measurements."
+        },
+        "sources": [
+          {
+            "label": "University of Georgia Extension, Organic Cool-Season Vegetable Crop Rotations",
+            "url": "https://secure.caes.uga.edu/extension/publications/files/pdf/B%201498_3.PDF#page=10",
+            "grade": "B"
+          },
+          {
+            "label": "U.S. Geological Survey, Ion exchange in clays and other minerals",
+            "url": "https://www.usgs.gov/publications/ion-exchange-clays-and-other-minerals",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "s-calcium",
       "icon": "mountain",
       "title": {
@@ -680,6 +723,144 @@
       }
     },
     {
+      "id": "argiles-et-grains",
+      "icon": "flask",
+      "title": {
+        "fr": "Des argiles aux propriétés différentes",
+        "en": "Clays behave differently"
+      },
+      "text": {
+        "fr": "Une fine argile peut retenir de l’eau et des ions. Le nom exact du minéral change la façon dont elle se comporte dans le mélange.",
+        "en": "Fine clay can hold water and ions. The exact mineral changes how it behaves in a mix."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Bentonite · peut gonfler en s’humidifiant.",
+            "en": "Bentonite · can swell when it gets wet."
+          },
+          {
+            "fr": "Kaolin et illite · vérifie la nature du produit et sa capacité d’échange.",
+            "en": "Kaolin and illite · check what the product contains and its exchange capacity."
+          },
+          {
+            "fr": "Halloysite, attapulgite et sépiolite · lis la fiche du produit avant de les comparer.",
+            "en": "Halloysite, attapulgite and sepiolite · read the product sheet before comparing them."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le rapport international EHC 231 décrit les propriétés de gonflement des bentonites et les propriétés distinctes du kaolin et de l’illite. Les valeurs d’échange de l’USGS varient selon le minéral et l’échantillon, y compris selon l’hydratation de l’halloysite. L’attapulgite, aussi appelée palygorskite, et la sépiolite ont des structures fibreuses. Ces données concernent la minéralogie et ne donnent pas de dose horticole.",
+          "en": "The EHC 231 international report describes swelling in bentonite and the distinct properties of kaolin and illite. USGS exchange values vary by mineral and sample, including when halloysite is differently hydrated. Attapulgite, also called palygorskite, and sepiolite have fibrous structures. These are mineralogical data, which give no horticultural rate."
+        },
+        "sources": [
+          {
+            "label": "U.S. Geological Survey, Ion exchange in clays and other minerals",
+            "url": "https://www.usgs.gov/publications/ion-exchange-clays-and-other-minerals",
+            "grade": "B"
+          },
+          {
+            "label": "WHO IPCS, Bentonite, Kaolin and Selected Clay Minerals",
+            "url": "https://www.inchem.org/documents/ehc/ehc/ehc231.htm",
+            "grade": "B"
+          },
+          {
+            "label": "U.S. EPA, Role of Soils and Sediment in Water Pollution Control",
+            "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=91023BQ3.TXT",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hydrotalcite-et-phosphates",
+      "icon": "flask",
+      "title": {
+        "fr": "Des minéraux retiennent des anions",
+        "en": "Some minerals hold anions"
+      },
+      "text": {
+        "fr": "L’hydrotalcite appartient à une famille de minéraux en feuillets. Des matériaux de cette famille ont été testés pour retenir puis libérer du phosphate.",
+        "en": "Hydrotalcite belongs to a family of layered minerals. Materials in this family have been tested for holding and releasing phosphate."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "En laboratoire · les produits de l’essai ont été préparés avec du phosphate.",
+            "en": "In the lab · the tested materials were prepared with phosphate."
+          },
+          {
+            "fr": "Dans un essai sur tomate · le résultat a changé entre terre et hydroponie.",
+            "en": "In a tomato trial · results differed between soil and hydroponics."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’étude a testé des hydroxydes doubles lamellaires modifiés. Certaines préparations ont libéré progressivement du phosphore. Sur tomate, l’effet sur la croissance dépendait du système et de la formulation. Ce travail ne donne pas une dose ni une règle d’emploi pour de l’hydrotalcite brute dans un pot de piment.",
+          "en": "The study tested modified layered double hydroxides. Some preparations released phosphorus gradually. Growth responses in tomato varied with the system and formulation. The work gives no application rate or rule for raw hydrotalcite in a pepper pot."
+        },
+        "sources": [
+          {
+            "label": "USDA NRCS, Soil Survey Laboratory Information Manual",
+            "url": "https://www.nrcs.usda.gov/sites/default/files/2022-10/SSIR45.pdf#page=145",
+            "grade": "B"
+          },
+          {
+            "label": "ACS Omega, Application of Layered Double Hydroxides as a Slow-Release Phosphate Source",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10157694/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "poudre-de-basalte",
+      "icon": "flask",
+      "title": {
+        "fr": "Basalte broyé et pH",
+        "en": "Ground basalt and soil pH"
+      },
+      "text": {
+        "fr": "La poudre de basalte se transforme lentement dans le sol. Son effet dépend de la roche et du sol de départ.",
+        "en": "Ground basalt changes gradually in soil. Its effect depends on the rock and the starting soil."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Avant d’ajouter · vérifie le pH et le besoin du sol.",
+            "en": "Before adding it · check pH and soil need."
+          },
+          {
+            "fr": "Sur le produit · cherche la composition et la finesse du broyage.",
+            "en": "On the product · check the composition and grind size."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Gillman et coll. ont incubé sept sols tropicaux très altérés avec deux fractions de basalte. Ils ont mesuré une hausse de pH et des cations échangeables. Un essai sur avoine de printemps a également mesuré une hausse de pH. Le basalte de cet essai contenait une petite fraction de calcite, qui a pu contribuer à l’effet. Les études portent sur des sols et ne fixent pas la dose d’une poudre pour un piment en pot.",
+          "en": "Gillman and colleagues incubated seven highly weathered tropical soils with two basalt fractions. They measured higher pH and more exchangeable base cations. A spring oat field trial also measured a rise in pH. The basalt used contained a small calcite fraction, which may have contributed to the effect. These studies concern soils and do not establish a powder rate for potted peppers."
+        },
+        "sources": [
+          {
+            "label": "Gillman et coll., Basalt dust and soil cation chemistry",
+            "url": "https://researchonline.jcu.edu.au/13112/",
+            "grade": "A"
+          },
+          {
+            "label": "PLOS ONE, Essai du basalte sur avoine de printemps",
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0295031",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
       "id": "s-matiere",
       "icon": "recycle",
       "title": {
@@ -770,6 +951,49 @@
           {
             "label": "Gravel et coll., Organic Fertilization and Its Effect on Development of Sweet Pepper Transplants",
             "url": "https://journals.ashs.org/hortsci/downloadpdf/journals/hortsci/47/2/article-p198.pdf#page=1",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diatomite-dans-un-melange",
+      "icon": "flask",
+      "title": {
+        "fr": "Diatomite et rétention d’eau",
+        "en": "Diatomite and water retention"
+      },
+      "text": {
+        "fr": "La diatomite, aussi appelée terre de diatomée, peut changer la quantité d’eau qu’un mélange retient. Prends en compte sa forme et le reste du mélange.",
+        "en": "Diatomite, also called diatomaceous earth, can change how much water a mix holds. Consider its form and the other ingredients."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Au sol · l’effet dépend de la texture de départ.",
+            "en": "In soil · the effect depends on the starting texture."
+          },
+          {
+            "fr": "En substrat · les essais comparent des mélanges, comme tourbe, diatomite et vermicompost.",
+            "en": "In potting media · trials compare blends, such as peat, diatomite and worm compost."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Des essais en sol sableux et dans d’autres textures ont mesuré la rétention d’eau après un apport de diatomite. Dans un essai sur plantules de tomate, la diatomite entrait avec d’autres matières dans certaines formulations. Cela ne permet pas de déduire une proportion de diatomite pour un piment ni une efficacité comme traitement contre les ravageurs.",
+          "en": "Trials in sandy soil and other textures measured water retention after adding diatomite. In one tomato seedling trial, diatomite was combined with other materials in some blends. The results do not establish a diatomite proportion for peppers or an effect as a pest treatment."
+        },
+        "sources": [
+          {
+            "label": "Agronomy, Enhancing Soil Physical Quality with Diatomite Amendments",
+            "url": "https://www.mdpi.com/2073-4395/15/2/424",
+            "grade": "A"
+          },
+          {
+            "label": "Essai de substrats avec diatomite sur jeunes tomates",
+            "url": "https://dergipark.org.tr/en/download/article-file/3806736#page=1",
             "grade": "A"
           }
         ]

@@ -175,6 +175,59 @@
       }
     },
     {
+      "id": "balles-de-riz-et-air",
+      "image": "guide/faire-son-melange/balles-de-riz.webp",
+      "icon": "eye",
+      "title": {
+        "fr": "Balles de riz, regarde leur forme",
+        "en": "Look at the shape of rice hulls"
+      },
+      "text": {
+        "fr": "La balle est l’enveloppe du grain de riz. Les balles entières peuvent laisser de l’air entre les particules du mélange.",
+        "en": "The hull is the outer cover of a rice grain. Whole hulls can leave air spaces between particles in a mix."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Entières · leur forme allongée est visible en photo.",
+            "en": "Whole · the photo shows their long shape."
+          },
+          {
+            "fr": "Finement broyées · elles peuvent donner un mélange qui retient davantage d’eau.",
+            "en": "Finely ground · they may give a mix that holds more water."
+          },
+          {
+            "fr": "Sur le sac · vérifie aussi le traitement, par exemple étuvées ou compostées.",
+            "en": "On the bag · also check how they were processed, such as parboiled or composted."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Evans et Gachukia ont comparé des balles entières étuvées à de la perlite, chacune mélangée à une tourbe. Un autre essai a utilisé des balles broyées et compostées avec de la tourbe ou de la coco. Les effets sur l’air, l’eau et le pH dépendaient des matières et de leurs proportions. Une balle carbonisée, une balle étuvée et une balle compostée sont des produits différents. Photo de Nick Hubbard, recadrée et convertie en WebP.",
+          "en": "Evans and Gachukia compared whole parboiled hulls with perlite, each blended with peat. A separate trial added ground composted hulls to peat or coir. Effects on air, moisture and pH depended on the materials and proportions. Carbonized, parboiled and composted hulls are different products. Nick Hubbard photograph, cropped and converted to WebP."
+        },
+        "sources": [
+          {
+            "label": "Evans et Gachukia, Balles de riz étuvées et perlite dans un substrat",
+            "url": "https://journals.ashs.org/downloadpdf/view/journals/hortsci/39/2/article-p232.pdf#page=1",
+            "grade": "A"
+          },
+          {
+            "label": "Journal of Applied Horticulture, Balles de riz compostées et broyées",
+            "url": "https://www.horticultureresearch.net/jah/2010_12_1_16_20.PDF#page=1",
+            "grade": "A"
+          },
+          {
+            "label": "Oklahoma State University Extension, Soilless Growing Mediums",
+            "url": "https://extension.okstate.edu/fact-sheets/soilless-growing-mediums",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "coco-dans-le-melange",
       "icon": "leaf",
       "title": {
@@ -202,6 +255,53 @@
             "label": "Altema, Wessel-Beaver et Linares Ramírez 2022, Container production of four sweet chili pepper lines using soilless substrates, J. Agric. Univ. P.R. 106(1)",
             "url": "https://doi.org/10.46429/jaupr.v106i1.21048",
             "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ecorces-de-pin-fines-ou-grossieres",
+      "icon": "eye",
+      "title": {
+        "fr": "Écorces de pin, fines ou grosses",
+        "en": "Fine or coarse pine bark"
+      },
+      "text": {
+        "fr": "Les gros fragments d’écorce laissent des espaces d’air. Une écorce plus fine peut retenir davantage d’eau dans le même type de pot.",
+        "en": "Large bark pieces leave air gaps. Finer bark may hold more water in the same kind of pot."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pour un semis · regarde la finesse du mélange autour de la petite graine.",
+            "en": "For sowing · check how fine the mix is around the tiny seed."
+          },
+          {
+            "fr": "Pour rempoter · choisis un grade horticole et regarde les morceaux.",
+            "en": "For repotting · choose a horticultural grade and check the particle size."
+          },
+          {
+            "fr": "Après arrosage · vérifie combien de temps ton pot reste humide.",
+            "en": "After watering · check how long your pot stays damp."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Altland et coll. ont comparé des écorces de pin de six provenances. Le vieillissement a augmenté la fraction fine dans cet essai, puis la quantité d’eau retenue après drainage. La part d’air a diminué. Les écorces de paillage et les grades de substrat peuvent différer par la taille, l’âge et le traitement. L’article étudie les propriétés physiques en conteneur et ne donne pas une formule pour un piment.",
+          "en": "Altland and colleagues compared pine bark from six sources. In that trial, aging increased the fine fraction and the amount of water held after drainage. Air space fell. Mulch bark and substrate grades can differ in size, age and treatment. The paper studied physical properties in containers and does not provide a pepper mix recipe."
+        },
+        "sources": [
+          {
+            "label": "Altland et coll., Propriétés physiques des écorces commerciales de pin",
+            "url": "https://woodsubstrates.cals.ncsu.edu/wp-content/uploads/sites/39/2020/02/phys-hydro-prop-comm-pine-bark.pdf#page=2",
+            "grade": "A"
+          },
+          {
+            "label": "North Carolina State Extension, Substrates",
+            "url": "https://nurserycrops.ces.ncsu.edu/substrates/",
+            "grade": "B"
           }
         ]
       }
@@ -277,6 +377,115 @@
             "label": "Jankauskienė, Laužikas et Laužikė, Effect of Peat-Zeolite Substrates Used During Seedling Cultivation, Horticulturae, 2025",
             "url": "https://www.mdpi.com/2311-7524/11/12/1465",
             "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "materiaux-vegetaux-a-comparer",
+      "icon": "eye",
+      "title": {
+        "fr": "Liège, bois et miscanthus",
+        "en": "Cork, wood and miscanthus"
+      },
+      "text": {
+        "fr": "Des granulés de liège et des fibres végétales peuvent entrer dans un terreau. Compare le produit et sa préparation avant de changer tout ton mélange.",
+        "en": "Cork granules and plant fibres can be ingredients in potting mix. Compare the product and how it is processed before changing your whole mix."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Liège · les essais portent sur des granulés et des mélanges préparés.",
+            "en": "Cork · trials concern prepared granules and blends."
+          },
+          {
+            "fr": "Miscanthus · la taille des brins et leur proportion jouent sur l’air et l’eau.",
+            "en": "Miscanthus · particle length and share in the mix affect air and water."
+          },
+          {
+            "fr": "Bois · fibre horticole et branchages broyés en BRF ont des préparations différentes.",
+            "en": "Wood · horticultural fibre and chipped branches are prepared differently."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les essais portugais sur le liège ont évalué des résidus broyés sur cresson, chou chinois et plants de pin. Des essais sur hibiscus et sur les propriétés de substrats montrent que la proportion et la préparation du miscanthus comptent. La terre de bruyère désigne un produit différent d’une fibre de bois, dont l’acidité se vérifie sur le sac. Pour un piment, comparer un seul changement à la fois avec un terreau de référence permet de mieux lire l’effet du mélange.",
+          "en": "Portuguese cork trials tested ground industrial residues on cress, Chinese cabbage and pine seedlings. Hibiscus trials and substrate measurements show that miscanthus rate and processing matter. Ericaceous compost is a different product from wood fibre, so check the bag for its acidity. For peppers, compare one change at a time with a familiar potting mix to see its effect more clearly."
+        },
+        "sources": [
+          {
+            "label": "Universidade de Lisboa, Essais de résidus de liège en substrat",
+            "url": "https://researchportal.ulisboa.pt/en/publications/valorisation-of-production-residues-from-the-cork-stoppers-indust/",
+            "grade": "A"
+          },
+          {
+            "label": "Altland et coll., Essai du miscanthus broyé en conteneur",
+            "url": "https://www.ars.usda.gov/ARSUserFiles/50820500/GPRG/2011PublicationsandSummaries/UseOfGroundMiscanthusStrawInContainerNurserySubstrates%5BArticle%5D.pdf#page=1",
+            "grade": "A"
+          },
+          {
+            "label": "Frontiers, Revue des substituts à la tourbe",
+            "url": "https://www.frontiersin.org/journals/horticulture/articles/10.3389/fhort.2025.1657037/full",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, Peat-Free Compost Choices",
+            "url": "https://www.rhs.org.uk/soil-composts-mulches/peat-free",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zeolites-et-origine",
+      "icon": "flask",
+      "title": {
+        "fr": "Les zéolithes échangent des ions",
+        "en": "Zeolites exchange ions"
+      },
+      "text": {
+        "fr": "Le mot zéolithe couvre plusieurs minéraux. Le nom exact et la composition du lot aident à comprendre ce qu’il peut retenir.",
+        "en": "The name zeolite covers several minerals. The exact mineral and lot composition help explain what it can hold."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Regarde le minéral · clinoptilolite, chabasite, heulandite, laumontite ou analcime.",
+            "en": "Look for the mineral · clinoptilolite, chabazite, heulandite, laumontite or analcime."
+          },
+          {
+            "fr": "Regarde l’analyse · un gisement peut contenir plusieurs minéraux dans le même lot.",
+            "en": "Check the analysis · a deposit can contain several minerals in the same lot."
+          },
+          {
+            "fr": "Dans un pot · la rétention dépend aussi de l’ion, du pH et des autres matières.",
+            "en": "In a pot · retention also depends on the ion, the pH and the other ingredients."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les zéolithes naturelles diffèrent par la forme de leurs pores et la composition des ions qui s’y échangent. La synthèse minéralogique compare les cinq types nommés. Laumontite et clinoptilolite ont des profils distincts. Dans la revue sur l’échange ionique, une laumontite testée avait plus d’affinité pour le calcium que pour l’ammonium et le potassium. Une analyse du produit vaut mieux qu’une capacité théorique calculée pour un minéral pur.",
+          "en": "Natural zeolites differ in pore structure and exchangeable ions. The mineralogical review compares the five named types. Laumontite and clinoptilolite have different profiles. In the ion-exchange review, a tested laumontite had greater affinity for calcium than for ammonium and potassium. A product analysis is more informative than a theoretical capacity for a pure mineral."
+        },
+        "sources": [
+          {
+            "label": "Materials, Propriétés comparées des zéolithes naturelles",
+            "url": "https://www.mdpi.com/1996-1944/17/23/5977",
+            "grade": "B"
+          },
+          {
+            "label": "Pabalan et Bertetti, Cation-Exchange Properties of Natural Zeolites",
+            "url": "https://repository.geologyscience.ru/bitstream/handle/123456789/25856/Paba_01.pdf?sequence=1#page=32",
+            "grade": "B"
+          },
+          {
+            "label": "USGS, Cation exchange and determination of capacity",
+            "url": "https://pubs.usgs.gov/wsp/1616/report.pdf#page=73",
+            "grade": "B"
           }
         ]
       }
