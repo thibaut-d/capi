@@ -76,10 +76,10 @@ La quatrième passe documente les 1 012 lignes restées à relire. Le registre
 
 | État | Notions |
 | --- | ---: |
-| Couvertes par un guide existant | 1 472 |
-| Complétées dans les guides | 104 |
-| Partiellement couvertes | 247 |
-| À instruire | 131 |
+| Couvertes par un guide existant | 1 474 |
+| Complétées dans les guides | 119 |
+| Partiellement couvertes | 241 |
+| À instruire | 120 |
 | Ressources, catalogue variétal ou autres chantiers en cours | 35 |
 | Autres cultures | 36 |
 
@@ -89,7 +89,7 @@ Trois compléments issus des fiches de diagnostic sont intégrés aux guides.
 - [Tige noire ou molle](../../packages/content/pages/tige-noire-ou-molle.json) précise quoi observer au collet. La base gonflée et fissurée du poivron cultivé hors sol est distinguée de la lésion humide qui s’étend. Le guide indique quand faire vérifier les racines.
 - [Botrytis](../../packages/content/pages/botrytis.json) ajoute une entrée sur l’attache du fruit. Le pédoncule brun et humide oriente l’observation vers la collerette, la texture et le duvet éventuel. Le guide [Fruits déformés](../../packages/content/pages/fruits-deformes.json) y renvoie.
 
-Les rapprochements partiels et les sujets à instruire totalisent 378 lignes. Les principaux ensembles portent sur la faune et les auxiliaires du jardin (104), la nutrition et les matières d’amendement (48), les recettes et la conservation (41), ainsi que le sol vivant et la pleine terre (33). Le registre précise les lacunes, dont des fiches d’espèces encore absentes, des chiffres de protocole propres à un matériel et des recettes dont la conservation demande une procédure testée.
+Les rapprochements partiels et les sujets à instruire totalisent 361 lignes. Les principaux ensembles portent sur la faune et les auxiliaires du jardin (104), la nutrition et les matières d’amendement (48), le sol vivant et la pleine terre (33), ainsi que les recettes et la conservation (24). Le registre précise les lacunes, dont des fiches d’espèces encore absentes, des chiffres de protocole propres à un matériel et des recettes dont la conservation demande une procédure testée.
 
 ## Compléments après le premier rapprochement
 
@@ -129,6 +129,13 @@ Les rapprochements partiels et les sujets à instruire totalisent 378 lignes. Le
 - [Arroser en pleine terre](../../packages/content/pages/arroser-en-pleine-terre.json) propose de comparer l’humidité aux deux bouts d’un tuyau poreux ou les volumes reçus entre deux jets. [Arrosage piloté](../../packages/content/pages/arrosage-pilote-par-capteurs.json) part du ruissellement pour régler les pauses. [Arrosage par le bas](../../packages/content/pages/arrosage-par-le-bas.json) et [Arroser en terreau](../../packages/content/pages/arroser-en-terreau.json) couvrent le tapis partagé et la fraction d’eau accessible aux racines.
 - [Compost](../../packages/content/pages/compost.json) compare le tas chaud, le tas froid et le compostage en couches. Deux écrans décrivent la suite de la fermentation du bokashi et la place du marc parmi les feuilles et les autres matières.
 - [Azote](../../packages/content/pages/azote.json) et [Comprendre les engrais](../../packages/content/pages/comprendre-les-engrais.json) relient la forme de l’azote aux pertes possibles, au pH et aux conditions de libération des granulés. Le [catalogue des amendements](../../packages/content/pages/catalogue-des-amendements-ce-que-chaque-matiere-apporte.json) explique comment comparer les coquilles broyées et les produits issus de plumes, de poisson ou de guano. Les indications propres aux préparations de poisson liquides restent à vérifier.
+
+## Préparations à table et conserves
+
+- [Quel piment pour quel usage ?](../../packages/content/pages/quel-piment-pour-quel-usage.json) ajoute le pico de gallo, l’ají de gallina et la sauce des penne all’arrabbiata. Les photos montrent la taille des dés dans la salsa et l’aspect du plat péruvien. [Rôtir et farcir les piments doux](../../packages/content/pages/piments-doux-a-rotir-et-a-farcir-corno-di-toro-marconi-jimmy-nardello-piquillo-poblano.json) relie le choix du fruit à deux recettes institutionnelles.
+- [Accords culinaires](../../packages/content/pages/accords-culinaires.json) donne des repères sur le jerk, le piri-piri, le poulet yassa, le doro wat et le vindaloo. Le [guide des piments séchés](../../packages/content/pages/piments-doux-a-secher-et-a-moudre-paprika-nora-ancho-senise-espelette.json) situe ancho, mulato et pasilla dans une recette de mole poblano. Les recettes précises au poulet restent ouvertes lorsque la source établit seulement l’usage du piment ou décrit un autre ingrédient principal.
+- [Condiments](../../packages/content/pages/condiments.json) décrit la harissa, le sambal, le shito et le muhammara à partir de versions attribuées, puis renvoie une recette testée de chutney pomme-serrano. [Sauce vinaigrée](../../packages/content/pages/sauce-vinaigree.json) présente le pikliz au service. [Sauce pimentée simple](../../packages/content/pages/sauce-pimentee-simple.json) explique quand épaissir et pourquoi la mesure du pH ne remplace pas un procédé testé.
+- [Cuisson et piquant](../../packages/content/pages/cuisson-et-piquant.json) rapproche les mesures sur le séchage et la fermentation avec leurs limites. Le pelage après grillage et les petits piments entiers au vinaigre étaient déjà décrits dans [Piment rôti](../../packages/content/pages/piment-roti.json) et [Pickles de piments](../../packages/content/pages/pickles-de-piments.json).
 
 ## Fiches en dehors du référentiel des guides
 
