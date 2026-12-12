@@ -51,7 +51,8 @@ test('les filtres goût 4-5 gardent les cartes statiques et isolent les données
   const unknown = page.locator('.catalogue-filters__unknown');
   await expect(unknown.getByText(/Pas encore connu/)).toBeVisible();
   await unknown.getByText(/Pas encore connu/).click();
-  expect(await unknown.locator('[data-id]').count()).toBeGreaterThanOrEqual(1);
+  // Le chargement des cartes peut se terminer après l’ouverture de la section.
+  await expect(unknown.locator('[data-id]').first()).toBeVisible({ timeout: 15_000 });
 });
 
 test('le tri par force suit les maxima SHU observés et les filtres avancés sont accessibles', async ({ page, request }) => {
