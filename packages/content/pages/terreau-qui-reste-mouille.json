@@ -8,7 +8,7 @@
   "summary": { "fr": "Tu sauras pourquoi le terreau de ton pot reste mouillé, et comment l'aider à sécher." },
   "brief": { "fr": "Page de Plant Doctor (action). Cinq causes dans l'ordre de contrôle : arrosage trop souvent, trous et soucoupe, pot trop grand pour le plant, matière du pot, mélange tassé. Aucune source lue ne chiffre la fréquence des causes, ni un intervalle d'arrosage, ni un rapport de taille de pot au-delà de « une taille au-dessus » ; aucune dose de perlite. Les sources sont des pages d'extension sur les plantes en pots et d'intérieur, pas sur le piment seul : dit dans « En savoir plus ». Le gravier au fond du pot n'aide guère : limite visible. Illustration générée d’un pot qui baigne dans sa soucoupe, après recherche de photo libre. Un lien vers « Perlite, pouzzolane ou pierre ponce ? » pour aérer le mélange." },
   "body": [],
-  "related": ["feuilles-molles-qui-tombent", "feuilles-jaunes", "les-racines-ont-besoin-d-oxygene", "perlite-pouzzolane-ou-pierre-ponce", "drainage", "pourquoi-des-moucherons", "terre-cuite-plastique-bois-quel-contenant",
+  "related": ["reconnaitre-des-racines-saines", "mesurer-le-ph", "mesurer-l-ec", "feuilles-molles-qui-tombent", "feuilles-jaunes", "les-racines-ont-besoin-d-oxygene", "perlite-pouzzolane-ou-pierre-ponce", "drainage", "pourquoi-des-moucherons", "terre-cuite-plastique-bois-quel-contenant",
     "coco-trop-humide",
     "cloques-sous-les-feuilles"
   ],
@@ -50,6 +50,68 @@
           { "label": "Nebraska Extension (Lancaster), Choosing a container for houseplants", "url": "https://lancaster.unl.edu/choosing-container-houseplants/", "grade": "B" },
           { "label": "Penn State Extension, Repotting houseplants", "url": "https://extension.psu.edu/repotting-houseplants", "grade": "B" },
           { "label": "Université du Maryland, Houseplant dieback (excès d'eau)", "url": "https://extension.umd.edu/resource/overwatered-indoor-plants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "quatre-controles-du-pot",
+      "image": "guide/plant-doctor/racines-brunes/racines-pourries.webp",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Quatre contrôles dans le pot",
+        "en": "Four checks for a container"
+      },
+      "text": {
+        "fr": "Vérifie l’humidité et l’écoulement avant de regarder les racines. Si la cause reste floue, mesure le terreau avec une méthode adaptée.",
+        "en": "Check moisture and drainage before looking at the roots. If the cause is still unclear, test the growing medium with an appropriate method."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Humidité · touche sous la surface ou soupèse le pot.",
+            "en": "Moisture · feel below the surface or lift the pot."
+          },
+          {
+            "fr": "Écoulement · vérifie les trous et vide l’eau restée dans la soucoupe.",
+            "en": "Drainage · check the holes and empty any standing water in the saucer."
+          },
+          {
+            "fr": "Racines · regarde si des racines se défont ou sont molles.",
+            "en": "Roots · look for roots that are soft or fall apart."
+          },
+          {
+            "fr": "Si le doute reste · mesure le pH et la conductivité du terreau.",
+            "en": "If in doubt · check the growing medium’s pH and electrical conductivity."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le Maryland explique que l’air revient dans les pores lorsque l’excès d’eau s’écoule. Wisconsin Extension décrit des racines molles et brunes chez des plantes qui flétrissent malgré un terreau humide. Purdue décrit plusieurs méthodes de prélèvement en pot. Une valeur de conductivité dans le terreau ne se compare pas directement à celle d’un réservoir.",
+          "en": "Maryland explains how air returns to pore spaces when excess water drains. Wisconsin Extension describes soft brown roots on plants that wilt despite moist potting mix. Purdue presents several container sampling methods. Potting-mix conductivity does not compare directly with a reservoir reading."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Growing Vegetables in Containers and Salad Tables",
+            "url": "https://extension.umd.edu/resource/growing-vegetables-containers-and-salad-tables",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Watering Indoor Plants",
+            "url": "https://extension.umd.edu/resource/watering-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "University of Wisconsin Extension, Root Rots on Houseplants",
+            "url": "https://hort.extension.wisc.edu/articles/root-rots-houseplants/",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, pH and Electrical Conductivity Measurements in Soilless Substrates",
+            "url": "https://ag.purdue.edu/department/hla/extension/extension-publications-library/ext-pubs/ho-237-w.html",
+            "grade": "B"
+          }
         ]
       }
     },

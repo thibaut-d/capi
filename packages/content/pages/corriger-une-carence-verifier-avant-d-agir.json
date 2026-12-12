@@ -8,7 +8,7 @@
   "summary": { "fr": "Tu sauras quoi vérifier avant de donner de l'engrais à un plant qui pâlit." },
   "brief": { "fr": "Page pivot de Plant Doctor (action). Message central : des feuilles pâles, jaunes ou violettes imitent un manque d'engrais, et l'engrais ne règle pas les autres causes (Montana State : sous-arrosage, excès d'eau, maladie, insectes, herbicide, Cornell : humidité, température et pH décident de ce que la plante prend, UC IPM, plantes de paysage : sauf pour l'azote, la plupart des signes de carence ne viennent pas d'un manque dans le sol). Ordre de lecture : arrosage, racines, pH, puis engrais. Aucune source lue ne donne cet ordre ni ne classe ces causes par fréquence : le texte visible dit que c'est un ordre de lecture, pas une probabilité. Renvois sans répétition vers les pages d'eau, de racines, de pH et d'engrais. Sécurité visible : produits de pH et engrais, dose de l'étiquette, premiers gestes. Aucune dose, aucun produit nommé." },
   "body": [],
-  "related": ["feuilles-jaunes", "carence-ou-exces-d-eau", "carence-ou-probleme-de-ph", "le-test-du-doigt", "le-test-du-poids-du-pot", "racines-brunes", "reconnaitre-des-racines-saines", "comprendre-le-ph", "mesurer-le-ph", "manque-d-engrais-la-plante-palit-etape-par-etape", "exces-d-engrais", "azote", "lire-une-etiquette-d-engrais"],
+  "related": ["mesurer-l-ec", "solution-nutritive", "fertilite-du-sol", "feuilles-jaunes", "carence-ou-exces-d-eau", "carence-ou-probleme-de-ph", "le-test-du-doigt", "le-test-du-poids-du-pot", "racines-brunes", "reconnaitre-des-racines-saines", "comprendre-le-ph", "mesurer-le-ph", "manque-d-engrais-la-plante-palit-etape-par-etape", "exces-d-engrais", "azote", "lire-une-etiquette-d-engrais"],
   "tags": ["diagnostic", "carence", "vérifier avant d'agir", "pH", "arrosage", "racines", "engrais", "plant doctor"],
   "screens": [
     {
@@ -95,6 +95,54 @@
         "sources": [
           { "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms", "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms", "grade": "B" },
           { "label": "UC IPM, Nutrient deficiencies (plantes de paysage)", "url": "https://ipm.ucanr.edu/home-and-landscape/nutrient-deficiencies/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "verifie-selon-ton-milieu",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Choisis le contrôle selon le milieu",
+        "en": "Choose the check for your growing medium"
+      },
+      "text": {
+        "fr": "Regarde d’abord où poussent les racines. Un test de terre et une mesure dans un réservoir ne donnent pas la même information.",
+        "en": "Start by looking at where the roots grow. A soil test and a reservoir reading tell you different things."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Terre ou sol vivant · vérifie l’eau et l’état des racines, puis fais analyser un échantillon de terre si le doute reste.",
+            "en": "Soil or living soil · check moisture and the roots, then have a soil sample tested if needed."
+          },
+          {
+            "fr": "Coco ou hydroponie · vérifie les racines, le pH et la conductivité avec la méthode de ton système.",
+            "en": "Coir or hydroponics · check roots, pH and electrical conductivity using your system’s method."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Missouri Extension distingue le suivi de la solution du contrôle autour des racines dans un substrat hors sol. Purdue rappelle que la conductivité estime les sels solubles et ne révèle pas à elle seule quel nutriment manque. En terre, les résultats se lisent selon la méthode du laboratoire. Compare les mesures du même milieu et de la même méthode avant de changer l’engrais.",
+          "en": "Missouri Extension distinguishes monitoring the feed solution from checking the root zone of a soilless medium. Purdue notes that electrical conductivity estimates soluble salts and cannot tell which nutrient is missing. In soil, interpret results using the laboratory’s method. Compare readings from the same medium and method before changing fertiliser."
+        },
+        "sources": [
+          {
+            "label": "University of Missouri Extension, Hydroponic Nutrient Solutions",
+            "url": "https://extension.missouri.edu/publications/g6984",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, pH and Electrical Conductivity Measurements in Soilless Substrates",
+            "url": "https://ag.purdue.edu/department/hla/extension/extension-publications-library/ext-pubs/ho-237-w.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Understanding Your Soil Test Report",
+            "url": "https://extension.umd.edu/resource/understanding-your-soil-test-report",
+            "grade": "B"
+          }
         ]
       }
     },

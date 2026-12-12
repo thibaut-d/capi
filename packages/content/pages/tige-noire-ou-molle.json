@@ -8,7 +8,7 @@
   "summary": { "fr": "Tu sauras chercher pourquoi une tige noircit ou ramollit, et protéger tes autres plants." },
   "brief": { "fr": "Page de Plant Doctor (action). Cinq causes dans l'ordre de contrôle : eau, froid ou gel, bête qui mâche la tige (ver gris), fonte des semis (plantule), pourriture du collet (plant plus grand). Aucune source lue ne chiffre la fréquence des causes ni ne donne un moyen sûr de les départager à l'œil : le texte visible le dit (« On ne peut pas être sûr de la cause à l'œil »). Fonte des semis : Université du Minnesota (symptômes, causes, prévention : pots et plateaux propres, terreau neuf sans terre de jardin ni compost, terreau humide mais pas détrempé, tiède, pas d'engrais avant les vraies feuilles) et UC IPM (Pythium, sensibilité jusqu'aux deux ou trois premières feuilles). Pourriture du collet : UC IPM (Phytophthora capsici ; tache au ras du sol, d'abord vert foncé et mouillée puis brune ; saturation de 5 à 6 heures ; prévention seulement) ; aucun remède lu, avis demandé à une pépinière. Non-chimique d'abord, aucun produit ni dose. Froid : Université du Minnesota (fiche de diagnostic) et Université du Maryland (voile, cloche), aucun soin lu pour une tige déjà abîmée. Ver gris : fiche de diagnostic du Minnesota, aucun soin donné. Photo : gros plan de la lésion brune au pied d’un poivron adulte atteint de phytophthora au champ. Image générée à part pour montrer la tige de la plantule au ras du terreau." },
   "body": [],
-  "related": ["terreau-qui-reste-mouille", "feuilles-molles-qui-tombent", "les-racines-ont-besoin-d-oxygene", "comprendre-les-racines", "les-premieres-semaines", "cotyledon", "fonte-des-semis", "pourriture-du-collet-phytophthora", "vers-gris"],
+  "related": ["acclimater-au-soleil", "taches-sur-les-feuilles", "terreau-qui-reste-mouille", "feuilles-molles-qui-tombent", "les-racines-ont-besoin-d-oxygene", "comprendre-les-racines", "les-premieres-semaines", "cotyledon", "fonte-des-semis", "pourriture-du-collet-phytophthora", "vers-gris"],
   "tags": ["diagnostic", "tige", "fonte des semis", "pourriture du collet", "phytophthora", "plant doctor"],
   "screens": [
     {
@@ -54,6 +54,49 @@
           { "label": "Université du Minnesota, Pepper: discolored or spotted stems (outil de diagnostic)", "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/stemdiscolored.html", "grade": "B" },
           { "label": "Université du Minnesota, Pepper: plant cut at base (outil de diagnostic)", "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/seedlingplantcutatbase.html", "grade": "B" },
           { "label": "Université du Minnesota, Pepper: discolored leaves (outil de diagnostic)", "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/leavesdiscolored.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "tige-blanchie-au-soleil",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Un côté de la tige blanchit",
+        "en": "One side of the stem turns white"
+      },
+      "text": {
+        "fr": "Sur un jeune plant qui vient de sortir, regarde si la zone claire est du côté exposé au soleil. Vérifie aussi si la tige touche un paillis noir chauffé.",
+        "en": "On a young plant just moved outdoors, check whether the pale patch faces the sun. Look for stem contact with hot black mulch as well."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Zone claire du côté exposé · pense à un coup de soleil ou de chaleur.",
+            "en": "Pale patch on the exposed side · consider sun or heat injury."
+          },
+          {
+            "fr": "Zone humide qui s’étend au pied · inspecte le collet et les racines.",
+            "en": "Wet patch spreading at the base · inspect the stem base and roots."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’Université du Minnesota décrit le blanchiment du côté exposé des jeunes tiges de piment après transplantation. Rutgers documente des atteintes là où les tiges de jeunes poivrons touchent un paillis plastique noir par forte chaleur. Acclimate les jeunes plants progressivement et dégage la tige du plastique chaud. Les repères proviennent de jeunes plants, principalement au champ.",
+          "en": "University of Minnesota Extension describes bleaching on the exposed side of young pepper stems after transplanting. Rutgers documents injury where young pepper stems touch hot black plastic mulch. Harden plants off gradually and keep the stem clear of hot plastic. The observations concern young transplants, mainly in the field."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Pepper: discoloured stems",
+            "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/stemdiscolored.html",
+            "grade": "B"
+          },
+          {
+            "label": "Rutgers Cooperative Extension, Avoid Sunscald Injury in Transplants",
+            "url": "https://plant-pest-advisory.rutgers.edu/sunscald-injury-in-transplants-2-2-2/",
+            "grade": "B"
+          }
         ]
       }
     },

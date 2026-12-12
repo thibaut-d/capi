@@ -76,11 +76,11 @@ La quatrième passe documente les 1 012 lignes restées à relire. Le registre
 
 | État | Notions |
 | --- | ---: |
-| Couvertes par un guide existant | 1 476 |
-| Complétées dans les guides | 127 |
-| Partiellement couvertes | 235 |
-| À instruire | 116 |
-| Ressources, catalogue variétal ou autres chantiers en cours | 35 |
+| Couvertes par un guide existant | 1 477 |
+| Complétées dans les guides | 131 |
+| Partiellement couvertes | 230 |
+| À instruire | 115 |
+| Ressources, catalogue variétal ou autres chantiers en cours | 36 |
 | Autres cultures | 36 |
 
 Trois compléments issus des fiches de diagnostic sont intégrés aux guides.
@@ -89,7 +89,7 @@ Trois compléments issus des fiches de diagnostic sont intégrés aux guides.
 - [Tige noire ou molle](../../packages/content/pages/tige-noire-ou-molle.json) précise quoi observer au collet. La base gonflée et fissurée du poivron cultivé hors sol est distinguée de la lésion humide qui s’étend. Le guide indique quand faire vérifier les racines.
 - [Botrytis](../../packages/content/pages/botrytis.json) ajoute une entrée sur l’attache du fruit. Le pédoncule brun et humide oriente l’observation vers la collerette, la texture et le duvet éventuel. Le guide [Fruits déformés](../../packages/content/pages/fruits-deformes.json) y renvoie.
 
-Les rapprochements partiels et les sujets à instruire totalisent 351 lignes. Les principaux ensembles portent sur la faune et les auxiliaires du jardin (104), la nutrition et les matières d’amendement (48), le sol vivant et la pleine terre (27), ainsi que les recettes et la conservation (24). Le registre précise les lacunes, dont des fiches d’espèces encore absentes, des chiffres de protocole propres à un matériel et des recettes dont la conservation demande une procédure testée.
+Les rapprochements partiels et les sujets à instruire totalisent 345 lignes. Les principaux ensembles portent sur la faune et les auxiliaires du jardin (104), la nutrition et les matières d’amendement (46), le sol vivant et la pleine terre (27), ainsi que les recettes et la conservation (24). Le registre précise les lacunes, dont des fiches d’espèces encore absentes, des chiffres de protocole propres à un matériel et des recettes dont la conservation demande une procédure testée.
 
 ## Compléments après le premier rapprochement
 
@@ -147,6 +147,12 @@ Les rapprochements partiels et les sujets à instruire totalisent 351 lignes. Le
 
 - [Hiverner un piment](../../packages/content/pages/hiverner-un-piment.json) couvre déjà les contrôles de température, de lumière, de substrat, de racines et de ravageurs décrits dans la fiche d’hivernage.
 - [Fruits déformés](../../packages/content/pages/fruits-deformes.json) distingue déjà un fruit exceptionnellement aplati et pauvre en graines de la forme normale de la variété. [Thrips](../../packages/content/pages/thrips.json) couvre le cas des points noirs luisants associés à des plages argentées. Le registre conserve ouverts les autres aspects de la ligne sur les points noirs.
+
+## Vérifier la branche, la tige ou le pot
+
+- [Feuilles molles](../../packages/content/pages/feuilles-molles-qui-tombent.json) indique où chercher lorsqu’une seule branche flétrit. [Tige noire ou molle](../../packages/content/pages/tige-noire-ou-molle.json) ajoute le blanchiment du côté exposé au soleil sur un jeune plant.
+- [Corriger une carence](../../packages/content/pages/corriger-une-carence-verifier-avant-d-agir.json) distingue les contrôles selon le milieu de culture. [Terreau qui reste mouillé](../../packages/content/pages/terreau-qui-reste-mouille.json) réunit quatre vérifications et réutilise la photo de la motte aux racines sombres.
+- Les trois brouillons sur le nickel ont été rapprochés du [guide sur les éléments discrets](../../packages/content/pages/nickel-silicium-et-autres-elements-discrets.json). Il explique le rôle de l’uréase et les limites d’un diagnostic visuel sur piment. Le dossier sans page rassemble des couvertures et des fiches composites dont les questions sont distribuées dans les guides existants.
 
 ## Fiches en dehors du référentiel des guides
 
