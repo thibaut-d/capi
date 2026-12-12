@@ -77,9 +77,9 @@ La quatrième passe documente les 1 012 lignes restées à relire. Le registre
 | État | Notions |
 | --- | ---: |
 | Couvertes par un guide existant | 1 478 |
-| Complétées dans les guides | 141 |
-| Partiellement couvertes | 225 |
-| À instruire | 109 |
+| Complétées dans les guides | 160 |
+| Partiellement couvertes | 219 |
+| À instruire | 96 |
 | Ressources, catalogue variétal ou autres chantiers en cours | 36 |
 | Autres cultures | 36 |
 
@@ -89,7 +89,7 @@ Trois compléments issus des fiches de diagnostic sont intégrés aux guides.
 - [Tige noire ou molle](../../packages/content/pages/tige-noire-ou-molle.json) précise quoi observer au collet. La base gonflée et fissurée du poivron cultivé hors sol est distinguée de la lésion humide qui s’étend. Le guide indique quand faire vérifier les racines.
 - [Botrytis](../../packages/content/pages/botrytis.json) ajoute une entrée sur l’attache du fruit. Le pédoncule brun et humide oriente l’observation vers la collerette, la texture et le duvet éventuel. Le guide [Fruits déformés](../../packages/content/pages/fruits-deformes.json) y renvoie.
 
-Les rapprochements partiels et les sujets à instruire totalisent 334 lignes. Les principaux ensembles portent sur la faune et les auxiliaires du jardin (93), la nutrition et les matières d’amendement (46), le sol vivant et la pleine terre (27), ainsi que les recettes et la conservation (24). Le registre précise les lacunes, dont des fiches d’espèces encore absentes, des chiffres de protocole propres à un matériel et des recettes dont la conservation demande une procédure testée.
+Les rapprochements partiels et les sujets à instruire totalisent 315 lignes. Les principaux ensembles portent sur la faune et les auxiliaires du jardin (93), la nutrition et les matières d’amendement, le sol vivant et la pleine terre (27), ainsi que les recettes et la conservation (24). Le registre précise les lacunes, dont des fiches d’espèces encore absentes, des chiffres de protocole propres à un matériel et des recettes dont la conservation demande une procédure testée.
 
 ## Compléments après le premier rapprochement
 
@@ -159,6 +159,12 @@ Les rapprochements partiels et les sujets à instruire totalisent 334 lignes. Le
 - [Auxiliaires](../../packages/content/pages/auxiliaires-acariens-predateurs-et-parasitoides.json) rapproche les essais sur les acariens Swirskii, Limonicus et Andersoni de leurs proies respectives. Une photo montre Anystis et les détails expliquent l’essai sur le puceron de la digitale. Les écrans sur Ceranisus et Telenomus situent précisément le stade parasité.
 - [La vie biologique du sol](../../packages/content/pages/vie-biologique-du-sol.json) ajoute une photo de Nebria et un repère sur ses proies. Un deuxième écran décrit ce qui a été observé pour Androlaelaps dans un essai sur des nématodes au laboratoire.
 - [Thrips](../../packages/content/pages/thrips.json) situe les stades qu’une première inspection peut manquer. [Prévenir plutôt que guérir](../../packages/content/pages/prevenir-plutot-que-guerir.json) applique le même suivi aux plants voisins, aux nouveaux pots et aux pousses récentes.
+
+## Farines et amendements du commerce
+
+- Le [catalogue des amendements](../../packages/content/pages/catalogue-des-amendements-ce-que-chaque-matiere-apporte.json) compare soja, coton et colza et situe la corne broyée comme source d’azote. Une photo montre le tourteau de soja à côté des graines et de l’huile. Le gluten de maïs est distingué des apports pour les semis.
+- Le catalogue montre une farine de poisson et explique comment la distinguer d’un hydrolysat ou d’une farine d’arêtes. Le guano, la farine de crustacés et la vinasse de betterave sont accompagnés de repères de lecture de l’étiquette. Les essais servent à situer l’origine, la composition et la disponibilité des éléments.
+- Le guide sur les [extraits d’algues](../../packages/content/pages/extrait-d-algues.json) renvoie à la comparaison des farines, poudres d’extrait et extraits liquides. L’essai sur les jeunes poivrons a testé plusieurs engrais ensemble.
 
 ## Fiches en dehors du référentiel des guides
 

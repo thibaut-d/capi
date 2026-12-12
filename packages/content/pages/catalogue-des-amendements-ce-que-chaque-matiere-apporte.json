@@ -11,10 +11,12 @@
     "fr": "Tu sauras ce qu’apporte chaque grande famille d’amendements, et pourquoi on en choisit un pour un besoin précis."
   },
   "brief": {
-    "fr": "Page du chapitre Sol vivant et pleine terre, niveau 2, universelle. Range les matières par ce qu’elles apportent : azote, phosphore, potassium, calcium et magnésium, matière et structure. Teneurs et précautions tirées de fiches d’extension universitaire (B) lues le 2026-12-09, sur des jardins au sol, jamais sur un piment en pot. Aucune marque, aucune dose reprise : les doses des fiches sont données pour des planches de jardin. Renvoie vers compost, biochar, paillage, kits, achats, pièges plutôt que de les redire. Engrais d’origine animale : délais de 90 à 120 jours avant la récolte (Nebraska, B, via « Engrais minéral ou organique ? »). Le règlement européen 2021/1165 n’est pas cité pour les farines : sa mention « parties comestibles » ne vise que les protéines hydrolysées et les digestats animaux."
+    "fr": "Page du chapitre Sol vivant et pleine terre, niveau 2, universelle. Range les matières par ce qu’elles apportent : azote, phosphore, potassium, calcium et magnésium, matière et structure. Les fiches institutionnelles (B) donnent des exemples de composition et d’usage. Les essais (A) sur sols incubés, planches ou jeunes poivrons sont décrits selon le produit, le milieu et les conditions propres à chacun. Aucune marque, aucune dose reprise : les doses des fiches sont données pour des planches de jardin. Renvoie vers compost, biochar, paillage, kits, achats, pièges plutôt que de les redire. Engrais d’origine animale : délais de 90 à 120 jours avant la récolte (Nebraska, B, via « Engrais minéral ou organique ? »). Le règlement européen 2021/1165 n’est pas cité pour les farines : sa mention « parties comestibles » ne vise que les protéines hydrolysées et les digestats animaux."
   },
   "body": [],
   "related": [
+    "solution-nutritive",
+    "extrait-d-algues",
     "amendement-equilibre",
     "top-dressing",
     "compost",
@@ -131,6 +133,140 @@
       }
     },
     {
+      "id": "soja-coton-et-colza",
+      "image": "guide/catalogue-des-amendements-ce-que-chaque-matiere-apporte/tourteau-soja.webp",
+      "icon": "leaf",
+      "title": {
+        "fr": "Tourteaux de soja, coton, colza",
+        "en": "Soybean, cottonseed and canola meals"
+      },
+      "text": {
+        "fr": "Un tourteau est ce qui reste après l’extraction de l’huile d’une graine. Le soja, le coton et le colza peuvent apporter de l’azote au sol.",
+        "en": "Seed meal is what remains after the oil is extracted. Soybean, cottonseed and canola meals can supply nitrogen to the soil."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Dans la pelle · le tourteau de soja, à côté des graines et de l’huile.",
+            "en": "In the scoop · soybean meal sits next to the beans and oil."
+          },
+          {
+            "fr": "Sur le sac · compare le N du NPK et le reste de la composition.",
+            "en": "On the bag · compare the N in NPK and the other ingredients."
+          },
+          {
+            "fr": "Dans le sol · laisse du temps à la décomposition.",
+            "en": "In soil · allow time for decomposition."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le tableau du Nebraska donne 7 % d’azote pour ses exemples de soja et de coton, avec des vitesses de libération distinctes. Dans un essai d’incubation, le canola et le coton ont accru l’azote disponible du sol. Le produit, le sol et les conditions modifient le rythme. L’étude ne permet pas de déduire une teneur en soufre d’un tourteau de colza. Photo de l’United Soybean Board redimensionnée et convertie en WebP.",
+          "en": "The Nebraska table lists 7% nitrogen for its soybean and cottonseed examples, with different release rates. In a soil incubation trial, canola and cottonseed meals increased available nitrogen. Product, soil and conditions affect the rate. The study does not establish how much sulfur a rapeseed meal contains. Photograph by the United Soybean Board, resized and converted to WebP."
+        },
+        "sources": [
+          {
+            "label": "University of Nebraska–Lincoln Extension, Nutrient Management in Organic Farming",
+            "url": "https://extensionpubs.unl.edu/publication/g2295/na/html/view",
+            "grade": "B"
+          },
+          {
+            "label": "HortScience, Minéralisation de l’azote des tourteaux de canola et de coton",
+            "url": "https://journals.ashs.org/downloadpdf/journals/hortsci/48/7/article-p891.pdf#page=1",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gluten-de-mais-et-semis",
+      "icon": "plant",
+      "title": {
+        "fr": "Gluten de maïs et semis",
+        "en": "Corn gluten meal and seedlings"
+      },
+      "text": {
+        "fr": "Le gluten de maïs apporte de l’azote à un sol planté. Laisse-le hors des godets de semis.",
+        "en": "Corn gluten meal adds nitrogen to planted soil. Keep it out of seed trays."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Sur le sac · repère le gluten de maïs parmi les ingrédients.",
+            "en": "On the label · look for corn gluten meal in the ingredients."
+          },
+          {
+            "fr": "Autour d’un semis · certaines jeunes racines poussent moins bien à son contact.",
+            "en": "Around seedlings · some young roots grow poorly in contact with it."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "C’est un coproduit de la fabrication d’amidon. Des essais de l’Iowa ont observé une baisse de survie chez plusieurs légumes semés dans une terre qui en contenait. La synthèse de WSU relève des résultats de désherbage variables et un effet fertilisant sur les plantes établies. Les essais ne donnent pas de dose pour une plantule de piment.",
+          "en": "It is a by-product of starch manufacturing. Iowa trials found lower survival in several vegetables sown in treated soil. The WSU review reports variable weed control and a fertilizer effect on established plants. The trials give no rate for pepper seedlings."
+        },
+        "sources": [
+          {
+            "label": "McDade, Iowa State University, Corn Gluten Meal and Corn Gluten Hydrolysate for Weed Control",
+            "url": "https://www.hort.iastate.edu/horticulture-research/corn-gluten-meal-research/corn-gluten-meal-and-corn-gluten-hydrolysate-for-weed-control/",
+            "grade": "A"
+          },
+          {
+            "label": "Washington State University Extension, Cornmeal and corn gluten meal applications",
+            "url": "https://wpcdn.web.wsu.edu/wp-ecommerce/uploads/sites/2/product-3476-sku-FS326E.pdf#page=4",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "corne-et-azote",
+      "icon": "leaf",
+      "title": {
+        "fr": "Corne broyée, réserve d’azote",
+        "en": "Crushed horn supplies nitrogen"
+      },
+      "text": {
+        "fr": "La corne broyée apporte surtout de l’azote. Prévois cet apport à l’avance si la terre en a besoin.",
+        "en": "Crushed horn mainly supplies nitrogen. Plan its use ahead if the soil needs it."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Sur le sac · vérifie la teneur en azote et la finesse du broyage.",
+            "en": "On the bag · check nitrogen content and grind size."
+          },
+          {
+            "fr": "Si le plant pâlit · vérifie l’eau et les racines avant tout apport.",
+            "en": "If a plant turns pale · check water and roots before feeding."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "La fiche de Géorgie classe la farine de sabots et de corne parmi les apports à libération moyenne à lente. Dans un essai sur un sol de Madagascar, l’azote minéral a augmenté dès les quinze premiers jours avec le lot de corne de zébu broyée. Cela illustre la différence entre un rythme estimé pour une catégorie et le comportement mesuré d’un produit dans un sol donné.",
+          "en": "The Georgia guide classes hoof and horn meal as medium to slow release. In one Madagascar soil trial, mineral nitrogen increased in the first fifteen days with the crushed zebu horn tested. This shows how an estimate for a broad category can differ from a product measurement in a particular soil."
+        },
+        "sources": [
+          {
+            "label": "University of Georgia Extension, How to Convert an Inorganic Fertilizer Recommendation to an Organic One",
+            "url": "https://fieldreport.caes.uga.edu/publications/C853/how-to-convert-an-inorganic-fertilizer-recommendation-to-an-organic-one/",
+            "grade": "B"
+          },
+          {
+            "label": "Raminoarison et coll., Essai d’incubation des fertilisants à Madagascar",
+            "url": "https://www.sciencedirect.com/science/article/pii/S2352340922006539/pdfft?md5=34e59baaa633c0373979f41416177818&pid=1-s2.0-S2352340922006539-main.pdf#page=9",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
       "id": "farine-plumes-poisson-et-guano",
       "icon": "eye",
       "title": {
@@ -164,6 +300,111 @@
             "label": "Hartz et Johnstone, Nitrogen Availability from High-nitrogen-containing Organic Fertilizers",
             "url": "https://ucanr.edu/sites/default/files/2015-05/212718.pdf#page=1",
             "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "poisson-farine-ou-hydrolysat",
+      "image": "guide/catalogue-des-amendements-ce-que-chaque-matiere-apporte/farine-poisson.webp",
+      "icon": "flask",
+      "title": {
+        "fr": "Poisson, farine ou hydrolysat ?",
+        "en": "Fish meal or hydrolysate?"
+      },
+      "text": {
+        "fr": "Le poisson donne plusieurs engrais. Lis le nom complet et les teneurs avant de choisir.",
+        "en": "Fish is used to make several fertilizers. Read the full name and nutrient amounts before choosing."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Farine de poisson · poudre sèche, souvent azotée et phosphorée.",
+            "en": "Fish meal · dry powder, often supplying nitrogen and phosphorus."
+          },
+          {
+            "fr": "Farine d’arêtes · regarde surtout le phosphore et le calcium.",
+            "en": "Fish bone meal · look mainly at phosphorus and calcium."
+          },
+          {
+            "fr": "Hydrolysat liquide · lis la dilution et le milieu d’emploi indiqués.",
+            "en": "Liquid hydrolysate · read the stated dilution and growing medium."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le USDA décrit la fabrication de farines et la décomposition des protéines dans les hydrolysats par plusieurs procédés, dont des enzymes. Certains hydrolysats sont stabilisés avec un acide. Le Nebraska et la Saskatchewan distinguent la farine, riche en azote dans leur exemple, et la farine d’arêtes, plus riche en phosphore et calcium. L’odeur des produits du poisson peut attirer des animaux. Les guides n’établissent ni délai de libération universel dans un pot ni dilution commune aux formulations. En hydroponie, utilise une formulation prévue pour le système. Photo de farine sèche de Phu Thinh Co, convertie en WebP.",
+          "en": "The USDA describes how meals are made and how proteins are broken down in hydrolysates by several processes, including enzymes. Some hydrolysates are acid-stabilized. Nebraska and Saskatchewan distinguish the meal, high in nitrogen in the example, and fish bone meal, higher in phosphorus and calcium. Fish products can attract animals by their smell. The guides establish neither a universal release period in pots nor a dilution that works across formulations. In hydroponics, use a formulation intended for the system. Dry meal photographed by Phu Thinh Co and converted to WebP."
+        },
+        "sources": [
+          {
+            "label": "USDA, Fish-Based Fertilizers: Technical Evaluation Report",
+            "url": "https://www.ams.usda.gov/sites/default/files/media/FishBasedFertilizersTR07262019.pdf#page=2",
+            "grade": "B"
+          },
+          {
+            "label": "University of Nebraska–Lincoln Extension, Nutrient Management in Organic Farming",
+            "url": "https://extensionpubs.unl.edu/publication/g2295/na/html/view",
+            "grade": "B"
+          },
+          {
+            "label": "University of Saskatchewan, Natural Fertilizers: Animal-based",
+            "url": "https://gardening.usask.ca/articles-and-lists/articles-healthysoils/natural-fertilizers-animal-based.php",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "guano-lire-azote-et-phosphore",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Guano, lis azote et phosphore",
+        "en": "Check nitrogen and phosphorus in guano"
+      },
+      "text": {
+        "fr": "Le guano peut apporter beaucoup d’azote ou de phosphore. Lis le NPK de ton produit, même si tu connais son origine.",
+        "en": "Guano can supply a lot of nitrogen or phosphorus. Read your product’s NPK even if you know where it comes from."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pour compléter l’azote · regarde aussi le phosphore déjà présent dans la terre.",
+            "en": "When topping up nitrogen · check how much phosphorus the soil already has."
+          },
+          {
+            "fr": "Pour compléter le phosphore · vérifie d’abord le besoin avec une analyse de terre.",
+            "en": "When topping up phosphorus · first check that the soil needs it with a soil test."
+          },
+          {
+            "fr": "Sur le sac · vérifie l’origine, la préparation et la composition déclarée.",
+            "en": "On the bag · check the origin, preparation and declared composition."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "La synthèse de Grant et coll. trouve des teneurs en azote et phosphore très variables entre échantillons d’oiseaux marins. Hatibu et coll. observent, en incubation de sol, une quantité de phosphore libérée différente selon le dépôt de guano de chauves-souris. Le tableau de Géorgie donne des exemples commerciaux, qui ne remplacent pas la lecture du sac. La teneur totale et la part que les racines peuvent prendre à un moment donné sont deux mesures différentes.",
+          "en": "Grant and colleagues found large differences in nitrogen and phosphorus content among seabird samples. In incubated soil, Hatibu and colleagues measured different amounts of released phosphorus depending on the bat guano deposit. The Georgia table gives commercial examples, which cannot replace reading the bag. Total nutrient content and what roots can take up at a given time are different measurements."
+        },
+        "sources": [
+          {
+            "label": "Grant et coll., Revue systématique des effets et des dépôts d’oiseaux marins",
+            "url": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2656.13699",
+            "grade": "B"
+          },
+          {
+            "label": "Hatibu et coll., Libération du phosphore de trois dépôts de guano de chauve-souris",
+            "url": "https://ijasre.net/index.php/ijasre/article/view/1101",
+            "grade": "A"
+          },
+          {
+            "label": "University of Georgia Extension, Exemples de teneurs par engrais",
+            "url": "https://fieldreport.caes.uga.edu/publications/C853/how-to-convert-an-inorganic-fertilizer-recommendation-to-an-organic-one/",
+            "grade": "B"
           }
         ]
       }
@@ -250,6 +491,44 @@
           {
             "label": "Oregon State University Extension, EC 1503, Fertilizing your garden: vegetables, fruits and ornamentals",
             "url": "https://extension.oregonstate.edu/pub/ec-1503",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vinasse-de-betterave",
+      "icon": "flask",
+      "title": {
+        "fr": "Vinasse de betterave, regarde le K",
+        "en": "Beet vinasse, check the K"
+      },
+      "text": {
+        "fr": "La vinasse de betterave vient de la transformation de sa mélasse. Lis la teneur en potassium du produit.",
+        "en": "Beet vinasse comes from processing beet molasses. Check the product’s potassium content."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Sur le bidon · vérifie le K du NPK et la dilution indiquée.",
+            "en": "On the bottle · check the K in NPK and the stated dilution."
+          },
+          {
+            "fr": "Sur la liste d’ingrédients · une vinasse peut aussi entrer dans un mélange.",
+            "en": "In the ingredients list · vinasse can also be one component of a blend."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le rapport technique de l’USDA compare plusieurs vinasses de canne et de betterave. Le potassium et d’autres éléments, dont le sodium, dépendent de la matière première et de la préparation. Les chiffres du rapport concernent les échantillons analysés. La formulation d’un engrais et le volume de terre déterminent ce qu’un apport représente pour les racines.",
+          "en": "The USDA technical report compares cane and beet vinasses. Potassium and other elements, including sodium, depend on the feedstock and processing. The report’s figures apply to the samples tested. The fertilizer formulation and soil volume determine what an application means for the roots."
+        },
+        "sources": [
+          {
+            "label": "USDA, Vinasse: Technical Evaluation Report",
+            "url": "https://www.ams.usda.gov/sites/default/files/media/Vinasse%20report%202013.pdf#page=2",
             "grade": "B"
           }
         ]
@@ -353,6 +632,54 @@
       }
     },
     {
+      "id": "farine-de-crustaces",
+      "icon": "eye",
+      "title": {
+        "fr": "Farine de crustacés",
+        "en": "Crustacean meal"
+      },
+      "text": {
+        "fr": "Les farines de crustacés sont des produits séchés et broyés, à base de crevette ou de crabe par exemple. Vérifie la composition du produit.",
+        "en": "Crustacean meals are dried, ground products made from material such as shrimp or crab. Check the composition of the product."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Sur le sac · cherche l’azote, le phosphore et le calcium s’il est indiqué.",
+            "en": "On the bag · look for nitrogen, phosphorus and calcium when listed."
+          },
+          {
+            "fr": "Pour ajuster le pH · mesure-le et choisis un apport dont l’effet est documenté.",
+            "en": "To adjust pH · measure it and choose a material with a documented effect."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "La farine peut contenir de la chitine, un composant des carapaces. Les analyses de farines diffèrent selon leur origine. Gravel et coll. ont testé un mélange de farines de crevette et de kelp sur de jeunes poivrons. La combinaison étudiée comprend aussi un engrais liquide. L’essai évalue la nutrition et la croissance des plants, pas une protection contre les ravageurs ni un effet universel sur le pH.",
+          "en": "Meal can contain chitin, a component of shells. Analyses vary with the source. Gravel and colleagues tested a blend of shrimp and kelp meals on sweet pepper transplants. The studied combination also included liquid fertilizer. The trial assessed nutrition and growth, and did not establish pest protection or a universal effect on pH."
+        },
+        "sources": [
+          {
+            "label": "Agence canadienne d’inspection des aliments, Liste des matières premières",
+            "url": "https://inspection.canada.ca/en/plant-health/fertilizers/regulatory-modernization/list-primary-fertilizer-and-supplement-material",
+            "grade": "B"
+          },
+          {
+            "label": "University of Saskatchewan, Natural Fertilizers: Animal-based",
+            "url": "https://gardening.usask.ca/articles-and-lists/articles-healthysoils/natural-fertilizers-animal-based.php",
+            "grade": "B"
+          },
+          {
+            "label": "Gravel et coll., Organic Fertilization and Its Effect on Development of Sweet Pepper Transplants",
+            "url": "https://journals.ashs.org/hortsci/downloadpdf/journals/hortsci/47/2/article-p198.pdf#page=1",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
       "id": "s-matiere",
       "icon": "recycle",
       "title": {
@@ -392,6 +719,58 @@
             "label": "Royal Horticultural Society, Seaweed products for gardening",
             "url": "https://www.rhs.org.uk/soil-composts-mulches/seaweed-products",
             "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "algues-farine-ou-extrait",
+      "icon": "eye",
+      "title": {
+        "fr": "Algues sèches, poudres et extraits",
+        "en": "Dried seaweed, powders and extracts"
+      },
+      "text": {
+        "fr": "La farine d’algues contient la matière broyée. Un extrait peut aussi se vendre en poudre, lis les ingrédients du sachet.",
+        "en": "Seaweed meal contains ground seaweed. Extract can also be sold as powder, so read the ingredients."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Farine de kelp · les guides la décrivent surtout comme un apport d’oligoéléments.",
+            "en": "Kelp meal · guides mainly describe it as a source of trace nutrients."
+          },
+          {
+            "fr": "Extrait enrichi · lis le NPK indiqué pour savoir ce qui a été ajouté.",
+            "en": "Fortified extract · read the stated NPK to see the added nutrients."
+          },
+          {
+            "fr": "En pot · suis l’usage du produit. Le mot « algues » ne donne pas une dose.",
+            "en": "In a pot · follow the product’s stated use. The word ‘seaweed’ does not give a rate."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "La RHS distingue farine sèche, extrait liquide et extrait séché. Colorado State classe la farine de kelp comme une matière à libération plus lente que la poudre d’extrait dans son tableau. Les teneurs, notamment le potassium, dépendent de la préparation. L’essai de Gravel et coll. sur de jeunes poivrons associait la farine de kelp à d’autres engrais. Il ne chiffre pas l’effet propre de la farine.",
+          "en": "The RHS distinguishes dried meal, liquid extract and dried extract. The Colorado State table lists kelp meal as slower releasing than extract powder. Nutrient levels, including potassium, depend on the formulation. Gravel and colleagues used kelp meal alongside other fertilizers for sweet pepper transplants. The trial does not measure the effect of the meal alone."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, Seaweed Products for Gardening",
+            "url": "https://www.rhs.org.uk/soil-composts-mulches/seaweed-products",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, Organic Fertilizers, GardenNotes 234",
+            "url": "https://cmg.extension.colostate.edu/wp-content/uploads/sites/59/2024/10/2024-1-Soils-Full-Section.pdf#page=84",
+            "grade": "B"
+          },
+          {
+            "label": "Gravel et coll., Organic Fertilization and Its Effect on Development of Sweet Pepper Transplants",
+            "url": "https://journals.ashs.org/hortsci/downloadpdf/journals/hortsci/47/2/article-p198.pdf#page=1",
+            "grade": "A"
           }
         ]
       }
