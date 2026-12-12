@@ -2,13 +2,15 @@
   "id": "un-lombricomposteur-a-la-maison",
   "domain": "13-living-soil-et-no-till",
   "title": {
-    "fr": "Un lombricomposteur à la maison"
+    "fr": "Un lombricomposteur à la maison",
+    "en": "A worm bin at home"
   },
   "level": 1,
   "scope": "universel",
   "status": "published",
   "summary": {
-    "fr": "Tu sauras monter un lombricomposteur, ce qu’on y met et ce qu’on n’y met pas, et comment récolter le vermicompost."
+    "fr": "Tu sauras monter un lombricomposteur, ce qu’on y met et ce qu’on n’y met pas, et comment récolter le vermicompost.",
+    "en": "Set up a worm bin, find out what to put in it and learn how to harvest the compost."
   },
   "brief": {
     "fr": "Page du chapitre Sol vivant et pleine terre, niveau 1. Montage d’un bac de vers de compost (Eisenia fetida) : bac, litière, restes, apports, conditions, récolte. Sources : NC State (B), NMSU H-164 (B), USU (B), UMD FS-1077 (B). Les fiches divergent sur les restes de piment fort et sur le liquide du fond : dit dans les détails. Pas de viande ni de gras. On ne remue pas le bac. Ce que le vermicompost apporte est dans « Vermicompost ». Sécurité : adulte, gants, mains lavées."
@@ -112,6 +114,53 @@
             "label": "Utah State University Extension, Vermicomposting",
             "url": "https://extension.usu.edu/yardandgarden/research/vermicomposting",
             "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quels-vers-dans-le-bac",
+      "icon": "eye",
+      "title": {
+        "fr": "Quels vers dans le bac ?",
+        "en": "Which worms for the bin?"
+      },
+      "text": {
+        "fr": "Les vers de compost traitent les débris riches en matière organique. Vérifie le nom de l’espèce et les conditions du bac.",
+        "en": "Composting worms process scraps rich in organic material. Check the species name and conditions in the bin."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Eisenia · le ver rouge du compost présenté dans ce guide.",
+            "en": "Eisenia · the red compost worm described in this guide."
+          },
+          {
+            "fr": "Dendrobaena veneta · une autre espèce étudiée pour le lombricompostage.",
+            "en": "Dendrobaena veneta · another species studied for vermicomposting."
+          },
+          {
+            "fr": "Eudrilus eugeniae · une espèce tropicale qui demande plus de chaleur.",
+            "en": "Eudrilus eugeniae · a tropical species with a greater need for warmth."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Eisenia fetida et Dendrobaena veneta ont transformé différents déchets végétaux en essais. L’étude sur Eudrilus eugeniae a comparé sa croissance et sa reproduction à différentes températures dans des déchets de bétail. Dans cet essai, les meilleurs résultats ont été obtenus à 25 °C sur les quatre températures testées. En dehors de ces conditions, la réponse peut changer. Le rendement dépend aussi du déchet, de l’humidité et des conditions d’élevage.",
+          "en": "Eisenia fetida and Dendrobaena veneta processed different plant waste in trials. The Eudrilus eugeniae study compared growth and reproduction at different temperatures in cattle waste. In that trial, 25 °C gave the best results of the four temperatures tested. Responses can change under other conditions. Output also depends on waste type, moisture and bin conditions."
+        },
+        "sources": [
+          {
+            "label": "Yahyaabadi, Eisenia fetida and Dendrobaena veneta in vermicomposting",
+            "url": "https://www.aejournals.org/index.php/AEJ/article/view/1281",
+            "grade": "A"
+          },
+          {
+            "label": "Domínguez et coll., Biology and population dynamics of Eudrilus eugeniae",
+            "url": "https://jdguez.webs.uvigo.es/wp-content/uploads/2011/10/biology-and-population-dynamics-of-Eudrilus-eugeniae.pdf#page=10",
+            "grade": "A"
           }
         ]
       }

@@ -1677,3 +1677,42 @@ Le sujet est déjà couvert : moucherons (Pourquoi des moucherons, Moucherons du
 - [Royal Horticultural Society, Seaweed Products for Gardening](https://www.rhs.org.uk/soil-composts-mulches/seaweed-products) (B) et [Colorado State University Extension, Organic Fertilizers, GardenNotes 234](https://cmg.extension.colostate.edu/wp-content/uploads/sites/59/2024/10/2024-1-Soils-Full-Section.pdf#page=84) (B) et [Gravel et coll., Organic Fertilization and Its Effect on Development of Sweet Pepper Transplants](https://journals.ashs.org/hortsci/downloadpdf/journals/hortsci/47/2/article-p198.pdf#page=1) (A) — lus. Farine de kelp, extrait et produit enrichi. La comparaison porte sur la forme et les teneurs. L’essai sur poivron porte sur des mélanges. Droits « inspiration seule ».
 - [Photo de United Soybean Board](https://commons.wikimedia.org/wiki/File:Soybean_Oil,_Meal_and_Beans_(10059732523).jpg) — consultée, licence CC-BY-2.0. Conversion en WebP et redimensionnement lorsque nécessaire.
 - [Photo de Phu Thinh Co](https://commons.wikimedia.org/wiki/File:Fishmeal_powder.jpg) — consultée, licence CC-BY-SA-2.0. Conversion en WebP et redimensionnement lorsque nécessaire.
+
+## Animaux du compost et de la litière (2026-12-13)
+
+- [Università di Parma, Soil Arthropod Atlas](https://www.soilarthropo-lab.unipr.it/index.php/soil-arthropod-atlas/) (B) — lu. Droits « inspiration seule ».
+- [University of Minnesota Extension, Springtails](https://extension.umn.edu/garden-and-home/home-maintenance/household-insects/springtails) (B) — lu. Droits « inspiration seule ».
+- [University of California IPM, Garden Symphylans](https://ipm.ucanr.edu/agriculture/lettuce/garden-symphylans/) (B) — lu. Droits « inspiration seule ».
+- [INRAE, Scutigerella immaculata, description et dégâts sur pomme de terre](https://ephytia.inrae.fr/en/C/20949/Potato-Scutigerella-immaculata-Garden-centipedes) (B) — lu. Droits « inspiration seule ».
+- [Environnement et Changement climatique Canada, Collemboles du sol](https://www.canada.ca/en/environment-climate-change/services/wildlife-research-landscape-science/biological-test-method-publications/survival-springtails/chapter-1.html) (B) — lu. Droits « inspiration seule ».
+- [Colorado State University, Soil fauna identification](https://www.nrel.colostate.edu/assets/nrel_files/projects/ssi/docs/lab_protocols/Protocol_fauna.pdf#page=13) (B) — lu. Droits « inspiration seule ».
+- [Xerces Society, Formes et habitats des collemboles du sol](https://xerces.org/sites/default/files/publications/22-014_01_Soil-Bioindicators-Guide_web-screen.pdf#page=13) (C) — lu. Droits « inspiration seule ».
+- [Zhang et coll., Révision des Orchesellidae](https://www.zootax.com.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=252#page=25) (A) — lu. Droits « inspiration seule ».
+- [EFSA, Groupes d’organismes du sol](https://www.efsa.europa.eu/sites/default/files/consultation/160503.pdf#page=17) (B) — lu. Droits « inspiration seule ».
+- [British Myriapod and Isopod Group, Les groupes de myriapodes et d’isopodes](https://bmig.org.uk/index.php/page/introducing-taxa) (C) — lu. Droits « inspiration seule ».
+- [University of Kentucky Extension, Sowbugs & Pillbugs](https://entomology.mgcafe.uky.edu/ef439) (B) — lu. Droits « inspiration seule ».
+- [British Myriapod and Isopod Group, Porcellio scaber](https://bmig.org.uk/species/porcellio-scaber) (C) — lu. Droits « inspiration seule ».
+- [British Myriapod and Isopod Group, Glomeris marginata](https://bmig.org.uk/species/glomeris-marginata) (C) — lu. Droits « inspiration seule ».
+- [British Myriapod and Isopod Group, Trichorhina tomentosa](https://bmig.org.uk/species/trichorhina-tomentosa) (C) — lu. Droits « inspiration seule ».
+- [British Myriapod and Isopod Group, Armadillidium vulgare](https://bmig.org.uk/species/armadillidium-vulgare) (C) — lu. Droits « inspiration seule ».
+- [British Myriapod and Isopod Group, Porcellionides pruinosus](https://bmig.org.uk/species/porcellionides-pruinosus) (C) — lu. Droits « inspiration seule ».
+- [British Myriapod and Isopod Group, Porcellio laevis](https://bmig.org.uk/index.php/species/porcellio-laevis) (C) — lu. Droits « inspiration seule ».
+- [British Myriapod and Isopod Group, Philoscia muscorum](https://bmig.org.uk/species/philoscia-muscorum) (C) — lu. Droits « inspiration seule ».
+- [Texas A&M AgriLife Extension, Indoor Flies and Their Control](https://agrilifeextension.tamu.edu/library/insects/indoor-flies-and-their-control/) (B) — lu. Droits « inspiration seule ».
+- [US EPA, Composting At Home](https://www.epa.gov/recycle/composting-home) (B) — lu. Droits « inspiration seule ».
+- [University of Kentucky Extension, Rat-Tailed Maggots and Moth Flies](https://entomology.mgcafe.uky.edu/ef500) (B) — lu. Droits « inspiration seule ».
+- [Muséum national d’Histoire naturelle, Obama nungara dans les jardins](https://isyeb.mnhn.fr/fr/actualites/obama-nungara-le-ver-venu-dargentine-qui-envahit-les-jardins-francais-6365) (B) — lu. Droits « inspiration seule ».
+- [Justine et coll., Obama chez moi, description et observations](https://pmc.ncbi.nlm.nih.gov/articles/PMC7007977/pdf/#page=8) (A) — lu. Droits « inspiration seule ».
+- [Naturhistorisches Museum Wien, Identifier et signaler Obama nungara](https://www.nhm.at/en/press/press-releases/flatworm-obama-nungara) (B) — lu. Droits « inspiration seule ».
+- [US EPA, Identify and Prevent Rodent Infestations](https://www.epa.gov/rodenticides/identify-and-prevent-rodent-infestations) (B) — lu. Droits « inspiration seule ».
+- [Yahyaabadi, Eisenia fetida and Dendrobaena veneta in vermicomposting](https://www.aejournals.org/index.php/AEJ/article/view/1281) (A) — lu. Droits « inspiration seule ».
+- [Domínguez et coll., Biology and population dynamics of Eudrilus eugeniae](https://jdguez.webs.uvigo.es/wp-content/uploads/2011/10/biology-and-population-dynamics-of-Eudrilus-eugeniae.pdf#page=10) (A) — lu. Droits « inspiration seule ».
+- [University of Connecticut Extension, Jumping Worms](https://extension.uconn.edu/publication/jumping-worms/) (B) — lu. Droits « inspiration seule ».
+- [Ortiz-Ceballos et coll., Pontoscolex corethrurus en sols tropicaux](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0222337) (A) — lu. Droits « inspiration seule ».
+- [INRAE, JardiBiodiv, gendarmes](https://ephytia.inrae.fr/en/C/25132/JardiBiodiv-Gendarmes-Bugs) (B) — lu. Droits « inspiration seule ».
+- [Photo de USDA Forest Service](https://commons.wikimedia.org/wiki/File:1977._Adult_garden_symphylan_(Scutigerella_immaculata),_5.8_mm_long._Figure_11_on_page_53_in_Furniss_and_Carolin._1977._Western_Forest_Insects._(37909742864).jpg) — consultée. Licence public-domain. Conversion en WebP et recadrage lorsqu’indiqué dans le guide.
+- [Photo de Andy Murray](https://commons.wikimedia.org/wiki/File:Folsomia_candida_-_Flickr_-_andybadger.jpg) — consultée. Licence CC-BY-SA-2.0. Conversion en WebP et recadrage lorsqu’indiqué dans le guide.
+- [Photo de Hans Hillewaert](https://commons.wikimedia.org/wiki/File:Porcellio_scaber_(habitus).jpg) — consultée. Licence CC-BY-SA-4.0. Conversion en WebP et recadrage lorsqu’indiqué dans le guide.
+- [Photo de gailhampshire](https://commons.wikimedia.org/wiki/File:Glomeris_marginata_._Pill_Millipede_-_Flickr_-_gailhampshire.jpg) — consultée. Licence CC-BY-2.0. Conversion en WebP et recadrage lorsqu’indiqué dans le guide.
+- [Photo de Adrian Tync](https://commons.wikimedia.org/wiki/File:Rat-tailed_maggot_Bytom.jpg) — consultée. Licence CC-BY-SA-4.0. Conversion en WebP et recadrage lorsqu’indiqué dans le guide.
+- [Photo de Pierre Gros, Justine et coll.](https://commons.wikimedia.org/wiki/File:Obama_nungara_Justine_et_al_PeerJ_2020_fig-01-full.png) — consultée. Licence CC-BY-SA-4.0. Conversion en WebP et recadrage lorsqu’indiqué dans le guide.

@@ -50,6 +50,106 @@
       }
     },
     {
+      "id": "point-blanc-saut-ou-pattes",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Un point blanc qui bouge",
+        "en": "A tiny white animal moving"
+      },
+      "text": {
+        "fr": "Un point blanc dans le terreau peut être un collembole, un acarien ou un autre petit animal. Regarde comment il bouge et où tu le vois.",
+        "en": "A white speck in potting mix could be a springtail, a mite or another small animal. Watch how it moves and where you see it."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Il bondit · pense au collembole, surtout si les feuilles sont intactes.",
+            "en": "It jumps · consider a springtail, especially if the leaves are intact."
+          },
+          {
+            "fr": "Il court sur beaucoup de pattes · compare avec les symphyles.",
+            "en": "Many legs run beneath it · compare it with symphylans."
+          },
+          {
+            "fr": "Il marche sans antennes visibles · sous la loupe, compte les pattes pour reconnaître les acariens adultes.",
+            "en": "It walks with no visible antennae · under magnification, count the legs to recognize adult mites."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Beaucoup de collemboles sautent, mais certaines formes du sol le font peu. Les acariens adultes ont généralement quatre paires de pattes, tandis que leurs larves en ont trois. La couleur varie et ne permet pas de savoir si l’acarien chasse ou mange des matières du sol. Compare aussi l’état du plant avant d’agir.",
+          "en": "Many springtails jump, but some soil forms seldom do. Adult mites generally have four pairs of legs, while their larvae have three. Colour varies and cannot say whether a mite hunts or eats soil material. Check the plant’s condition before acting."
+        },
+        "sources": [
+          {
+            "label": "Università di Parma, Soil Arthropod Atlas",
+            "url": "https://www.soilarthropo-lab.unipr.it/index.php/soil-arthropod-atlas/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Springtails",
+            "url": "https://extension.umn.edu/garden-and-home/home-maintenance/household-insects/springtails",
+            "grade": "B"
+          },
+          {
+            "label": "University of California IPM, Garden Symphylans",
+            "url": "https://ipm.ucanr.edu/agriculture/lettuce/garden-symphylans/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "symphyle-aux-racines",
+      "image": "guide/est-ce-vraiment-un-ravageur/scutigerella.webp",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Un symphyle près des racines",
+        "en": "A symphylan near the roots"
+      },
+      "text": {
+        "fr": "Le symphyle du jardin est petit, blanc et allongé. Regarde ses longues antennes et les nombreuses paires de pattes.",
+        "en": "A garden symphylan is small, pale and elongated. Look for its long antennae and many pairs of legs."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Sur la photo · les pattes courent presque tout le long du corps.",
+            "en": "In the photo · legs run along most of the body."
+          },
+          {
+            "fr": "Si le jeune plant stagne · regarde les jeunes racines et les pointes des radicelles.",
+            "en": "If a young plant stalls · check young roots and the tips of rootlets."
+          },
+          {
+            "fr": "À côté · des racines brunies et un support trempé orientent aussi vers des causes liées à l’eau.",
+            "en": "Also check · brown roots and soaked mix can point to water-related causes."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Chez Scutigerella immaculata, l’adulte peut porter jusqu’à douze paires de pattes, et les antennes sont longues et segmentées. Des fiches sur laitue et pomme de terre décrivent des radicelles attaquées près des jeunes plants. Une présence dans le sol et un retard de croissance ne suffisent pas à attribuer un dégât. Photo de l’USDA Forest Service redimensionnée et convertie en WebP.",
+          "en": "Adult Scutigerella immaculata can have up to twelve pairs of legs and long segmented antennae. Lettuce and potato references describe damaged rootlets near young plants. Finding one in soil alongside stunting is not enough to assign cause. USDA Forest Service photograph resized and converted to WebP."
+        },
+        "sources": [
+          {
+            "label": "INRAE, Scutigerella immaculata, description et dégâts sur pomme de terre",
+            "url": "https://ephytia.inrae.fr/en/C/20949/Potato-Scutigerella-immaculata-Garden-centipedes",
+            "grade": "B"
+          },
+          {
+            "label": "University of California IPM, Garden Symphylans",
+            "url": "https://ipm.ucanr.edu/agriculture/lettuce/garden-symphylans/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "laisse-les",
       "icon": "recycle",
       "title": { "fr": "Sans tête noire ? Laisse-les" },

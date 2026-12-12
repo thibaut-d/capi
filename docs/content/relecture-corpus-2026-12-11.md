@@ -76,10 +76,10 @@ La quatrième passe documente les 1 012 lignes restées à relire. Le registre
 
 | État | Notions |
 | --- | ---: |
-| Couvertes par un guide existant | 1 478 |
-| Complétées dans les guides | 203 |
-| Partiellement couvertes | 188 |
-| À instruire | 84 |
+| Couvertes par un guide existant | 1 480 |
+| Complétées dans les guides | 235 |
+| Partiellement couvertes | 170 |
+| À instruire | 68 |
 | Ressources, catalogue variétal ou autres chantiers en cours | 36 |
 | Autres cultures | 36 |
 
@@ -89,7 +89,7 @@ Trois compléments issus des fiches de diagnostic sont intégrés aux guides.
 - [Tige noire ou molle](../../packages/content/pages/tige-noire-ou-molle.json) précise quoi observer au collet. La base gonflée et fissurée du poivron cultivé hors sol est distinguée de la lésion humide qui s’étend. Le guide indique quand faire vérifier les racines.
 - [Botrytis](../../packages/content/pages/botrytis.json) ajoute une entrée sur l’attache du fruit. Le pédoncule brun et humide oriente l’observation vers la collerette, la texture et le duvet éventuel. Le guide [Fruits déformés](../../packages/content/pages/fruits-deformes.json) y renvoie.
 
-Les rapprochements partiels et les sujets à instruire totalisent 272 lignes. Les principaux ensembles portent sur la faune et les auxiliaires du jardin (93), la nutrition et les matières d’amendement, le sol vivant et la pleine terre (27), ainsi que les recettes et la conservation (24). Le registre précise les lacunes, dont des fiches d’espèces encore absentes, des chiffres de protocole propres à un matériel et des recettes dont la conservation demande une procédure testée.
+Les rapprochements partiels et les sujets à instruire totalisent 238 lignes. Les principaux ensembles portent sur la faune et les auxiliaires du jardin, la nutrition et les matières d’amendement, le sol vivant et la pleine terre (27), ainsi que les recettes et la conservation (24). Le registre précise les lacunes, dont des fiches d’espèces encore absentes, des chiffres de protocole propres à un matériel et des recettes dont la conservation demande une procédure testée.
 
 ## Compléments après le premier rapprochement
 
@@ -177,6 +177,12 @@ Les rapprochements partiels et les sujets à instruire totalisent 272 lignes. Le
 - [Faire son mélange](../../packages/content/pages/faire-son-melange.json) illustre les balles de riz, distingue leurs formes et compare la taille des écorces de pin. Le liège et le miscanthus sont situés dans les essais qui les ont mesurés. Une photo d’akadama sec et humide complète la [comparaison des granulats](../../packages/content/pages/perlite-pouzzolane-ou-pierre-ponce.json).
 - La [fertilité du sol](../../packages/content/pages/fertilite-du-sol.json) distingue l’échange des ions positifs et négatifs. Le [catalogue](../../packages/content/pages/catalogue-des-amendements-ce-que-chaque-matiere-apporte.json) explique ce que documentent les essais sur les argiles, l’hydrotalcite, la diatomite, le basalte et le sable vert. Les valeurs d’un minéral pur restent distinctes de celles d’un produit et de la disponibilité pour les racines.
 - Le guide des [billes d’argile](../../packages/content/pages/cultiver-dans-des-billes-d-argile.json) explique l’usage du gravier dans la zone racinaire en hydroponie. Le [test du bocal](../../packages/content/pages/connaitre-son-sol-le-test-du-bocal.json) rappelle, avec des sources jamaïcaines, que le choix d’une parcelle se fait selon son sol et son drainage.
+
+## Faune du terreau, de la litière et du compost
+
+- [Est-ce vraiment un ravageur ?](../../packages/content/pages/est-ce-vraiment-un-ravageur.json) aide à distinguer les points blancs du terreau par la façon de se déplacer, les antennes et les pattes. La photo de symphyles montre ce qui justifie de regarder les jeunes racines.
+- [Vie biologique du sol](../../packages/content/pages/vie-biologique-du-sol.json) illustre un collembole, un cloporte rugueux et un gloméris. Les groupes qui demandent un microscope ou une clé sont détaillés à la demande. Le [guide des vers du compost](../../packages/content/pages/un-lombricomposteur-a-la-maison.json) distingue trois genres, dont un ver tropical.
+- Le guide du [compost](../../packages/content/pages/compost.json) montre le tube respiratoire d’une larve à queue de rat et la silhouette lisse d’un planaire. Les indices d’un foyer de moucherons ou du passage de rongeurs renvoient à une vérification concrète du bac.
 
 ## Fiches en dehors du référentiel des guides
 

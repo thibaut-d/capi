@@ -330,6 +330,101 @@
       }
     },
     {
+      "id": "mouches-autour-du-bac",
+      "icon": "eye",
+      "title": {
+        "fr": "Quelles mouches autour du bac ?",
+        "en": "Which flies around the bin?"
+      },
+      "text": {
+        "fr": "De petites mouches au-dessus des déchets peuvent venir des fruits ou de résidus jusque dans les recoins. Commence par regarder où elles se rassemblent.",
+        "en": "Tiny flies above the scraps may come from fruit or from residues tucked into corners. Start by checking where they gather."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Drosophile · souvent autour des fruits très mûrs, parfois avec des yeux rouges.",
+            "en": "Fruit fly · often around overripe fruit, sometimes with red eyes."
+          },
+          {
+            "fr": "Phoride · petit dos bombé, court par à-coups sur une surface.",
+            "en": "Phorid · small hump-backed fly that scuttles across surfaces."
+          },
+          {
+            "fr": "Grosses mouches · les mouches à viande sont souvent métalliques, les domestiques généralement grises.",
+            "en": "Larger flies · blowflies often look metallic, while houseflies are usually grey."
+          },
+          {
+            "fr": "Le geste · recouvre les restes frais avec de la matière sèche et enlève la source de résidus autour du bac.",
+            "en": "What to do · bury fresh scraps under dry material and remove residues around the bin."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "La fiche de Texas A&M distingue ces familles et les matières humides où leur développement peut se faire. Écarte viande, poisson et produits laitiers du compost domestique d’après le guide de l’EPA. Un animal de passage ne suffit pas à localiser le foyer.",
+          "en": "The Texas A&M guide distinguishes these fly families and the moist material in which they can breed. EPA guidance advises keeping meat, fish and dairy out of home compost. A fly passing through is insufficient to locate the breeding site."
+        },
+        "sources": [
+          {
+            "label": "Texas A&M AgriLife Extension, Indoor Flies and Their Control",
+            "url": "https://agrilifeextension.tamu.edu/library/insects/indoor-flies-and-their-control/",
+            "grade": "B"
+          },
+          {
+            "label": "US EPA, Composting At Home",
+            "url": "https://www.epa.gov/recycle/composting-home",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "larve-a-queue-de-rat",
+      "image": "guide/compost/larve-eristale.webp",
+      "icon": "eye",
+      "title": {
+        "fr": "Larve à queue de rat",
+        "en": "Rat-tailed maggot"
+      },
+      "text": {
+        "fr": "Un asticot avec un tube à l’arrière peut être une larve de syrphe. Observe surtout les endroits où de l’eau chargée de matière organique stagne.",
+        "en": "A maggot with a tube at the rear may be a hoverfly larva. Check especially for standing water rich in organic material."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le tube visible sur la photo · il sert à respirer à la surface de l’eau.",
+            "en": "The tube in the photo · it reaches the surface so the larva can breathe."
+          },
+          {
+            "fr": "Dans un bac trempé · débloque l’écoulement et ajuste la matière sèche.",
+            "en": "In a soaked bin · restore drainage and adjust the amount of dry material."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le Kentucky décrit des larves de syrphes, dont certaines éristales, dans des eaux chargées de matière organique. Elles se distinguent par un tube respiratoire extensible. La photo montre une larve de type éristale avec le tube déployé. Photo d’Adrian Tync redimensionnée et convertie en WebP.",
+          "en": "Kentucky Extension describes hoverfly larvae, including some drone flies, in water rich in organic material. They have an extendable breathing tube. The photo shows a drone fly-type larva with its tube extended. Adrian Tync photograph resized and converted to WebP."
+        },
+        "sources": [
+          {
+            "label": "University of Kentucky Extension, Rat-Tailed Maggots and Moth Flies",
+            "url": "https://entomology.mgcafe.uky.edu/ef500",
+            "grade": "B"
+          },
+          {
+            "label": "US EPA, Composting At Home",
+            "url": "https://www.epa.gov/recycle/composting-home",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "c-pas-fini",
       "icon": "hourglass",
       "title": {
@@ -447,6 +542,102 @@
           {
             "label": "Hoidal, Rosen et Pagliari (University of Minnesota Extension), Too much compost and manure",
             "url": "https://extension.umn.edu/agriculture/specialty-crops/too-much-compost-and-manure",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ver-plat-dans-le-compost",
+      "image": "guide/compost/obama-nungara.webp",
+      "icon": "eye",
+      "title": {
+        "fr": "Un ver plat et lisse",
+        "en": "A smooth, flattened worm"
+      },
+      "text": {
+        "fr": "Un ver plat terrestre peut ressembler à un ruban lisse. Examine son contour avant de déplacer le compost ou un pot où tu l’as trouvé.",
+        "en": "A land flatworm can look like a smooth ribbon. Check its outline before moving compost or a pot where you found it."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Ver de terre · corps cylindrique avec des anneaux visibles.",
+            "en": "Earthworm · cylindrical body with visible rings."
+          },
+          {
+            "fr": "Planaire · corps aplati, lisse et sans anneaux visibles.",
+            "en": "Flatworm · flat, smooth body without visible rings."
+          },
+          {
+            "fr": "Si tu hésites · photographie le dos avec une échelle et suis les consignes locales de signalement.",
+            "en": "If unsure · photograph the back with a scale and follow local reporting guidance."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Obama nungara est un exemple documenté dans des jardins français et ailleurs en Europe. Ce prédateur mange notamment des vers de terre. La forme et les couleurs varient et la détermination à l’espèce peut demander un spécialiste. Évite de partager la terre ou le compost suspect jusqu’à l’identification. Photo de Pierre Gros redimensionnée et convertie en WebP.",
+          "en": "Obama nungara is one example documented in gardens in France and elsewhere in Europe. The predator eats earthworms among other prey. Shape and colours vary, and species identification may need a specialist. Avoid sharing the suspect soil or compost until it is identified. Pierre Gros photograph resized and converted to WebP."
+        },
+        "sources": [
+          {
+            "label": "Muséum national d’Histoire naturelle, Obama nungara dans les jardins",
+            "url": "https://isyeb.mnhn.fr/fr/actualites/obama-nungara-le-ver-venu-dargentine-qui-envahit-les-jardins-francais-6365",
+            "grade": "B"
+          },
+          {
+            "label": "Justine et coll., Obama chez moi, description et observations",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7007977/pdf/#page=8",
+            "grade": "A"
+          },
+          {
+            "label": "Naturhistorisches Museum Wien, Identifier et signaler Obama nungara",
+            "url": "https://www.nhm.at/en/press/press-releases/flatworm-obama-nungara",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rongeurs-pres-du-bac",
+      "icon": "package",
+      "title": {
+        "fr": "Des rongeurs près du bac",
+        "en": "Rodents near the compost bin"
+      },
+      "text": {
+        "fr": "Tu vois des traces de grignotage près du bac ? Cherche par où les rongeurs entrent et ce qu’ils trouvent à manger.",
+        "en": "If you see a run, gnaw marks or an opening under the bin, first check where they enter and what they can eat."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Restes accessibles · enfouis les épluchures sous du brun sec et écarte viande, poisson et produits laitiers.",
+            "en": "Accessible scraps · bury peelings under dry brown material and leave out meat, fish and dairy."
+          },
+          {
+            "fr": "Accès · choisis un couvercle ajusté. Inspecte les ouvertures, y compris au niveau du sol.",
+            "en": "Access · use a snug lid. Inspect openings, including at ground level."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’EPA privilégie l’accès réduit aux aliments et aux abris. Son guide conseille un bac fermé ou conçu pour limiter les entrées, et de recouvrir les restes de cuisine par des matières carbonées. La prévention repose à la fois sur les apports et sur l’état du bac.",
+          "en": "EPA guidance prioritizes restricting access to food and shelter. Its compost guide recommends an enclosed or rodent-resistant bin and covering kitchen scraps with carbon-rich material. Prevention depends on both what goes in and the condition of the bin."
+        },
+        "sources": [
+          {
+            "label": "US EPA, Composting At Home",
+            "url": "https://www.epa.gov/recycle/composting-home",
+            "grade": "B"
+          },
+          {
+            "label": "US EPA, Identify and Prevent Rodent Infestations",
+            "url": "https://www.epa.gov/rodenticides/identify-and-prevent-rodent-infestations",
             "grade": "B"
           }
         ]
