@@ -95,6 +95,45 @@
       }
     },
     {
+      "id": "nebria-et-proies",
+      "image": "guide/vie-biologique-du-sol/nebria.webp",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Nebria chasse au sol",
+        "en": "Nebria hunts on the ground"
+      },
+      "text": {
+        "fr": "Nebria brevicollis est un carabe sombre. Il mange plusieurs petites proies, selon ce qu’il rencontre.",
+        "en": "Nebria brevicollis is a dark ground beetle. It eats several kinds of small prey, depending on what it encounters."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Sur la photo · regarde les longues pattes et les sillons du dos.",
+            "en": "In the photo · look at the long legs and grooves on the back."
+          },
+          {
+            "fr": "Au jardin · sa présence seule ne prédit pas la baisse des limaces.",
+            "en": "In the garden · its presence alone does not predict fewer slugs."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Mair et Port ont observé en expérimentation la consommation de pucerons, de limaces et d’autres proies. Dans leurs choix, les deux carabes étudiés préféraient les larves de mouche aux limaces adultes. Les stries et les pattes servent à observer la photo. Plusieurs carabes se ressemblent. Photo d’Udo Schmidt redimensionnée et convertie en WebP.",
+          "en": "Mair and Port recorded consumption of aphids, slugs and other prey in experiments. When given a choice, both ground beetles tested preferred fly larvae to adult slugs. The grooves and legs are features to observe in the photograph. Several ground beetles look similar. Photograph by Udo Schmidt, resized and converted to WebP."
+        },
+        "sources": [
+          {
+            "label": "Mair et Port, Prédation des limaces par deux carabes",
+            "url": "https://eprints.ncl.ac.uk/65026",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
       "id": "s-decomposeurs",
       "icon": "recycle",
       "title": {
@@ -134,6 +173,44 @@
             "label": "USDA NRCS, Soil Biology Primer (chapitres 1 à 8, Ingham, Moldenke et coll.)",
             "url": "https://www.envirothonpa.org/wp-content/uploads/2014/04/7-Soil-Biology-Primer.pdf",
             "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "androlaelaps-dans-le-sol",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Androlaelaps chasse dans le sol",
+        "en": "Androlaelaps hunts in the soil"
+      },
+      "text": {
+        "fr": "Androlaelaps casalis est un acarien prédateur du sol. Des essais l’ont vu manger de jeunes nématodes, de petits vers souvent invisibles à l’œil nu.",
+        "en": "Androlaelaps casalis is a predatory soil mite. Laboratory tests observed it eating young nematodes, tiny worms usually invisible to the naked eye."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Sous la terre · sa proie étudiée est différente des pucerons sur les tiges.",
+            "en": "In the soil · the studied prey differs from aphids on stems."
+          },
+          {
+            "fr": "Résultat d’essai · on ne sait pas s’il protège un piment au jardin.",
+            "en": "Trial result · we do not know whether it protects peppers in a garden."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’essai a observé la consommation de jeunes Tylenchulus semipenetrans et Meloidogyne incognita en enceinte de laboratoire. Il a aussi observé le développement des acariens nourris de ces proies. La transposition à une motte ou à un sol de culture demande encore des essais.",
+          "en": "The researchers observed predation on juvenile Tylenchulus semipenetrans and Meloidogyne incognita in laboratory arenas. They also observed the development of mites feeding on those prey. Applying this finding to a root ball or garden soil still requires trials."
+        },
+        "sources": [
+          {
+            "label": "Biology, Essais de prédation par Androlaelaps casalis au laboratoire",
+            "url": "https://www.mdpi.com/2079-7737/15/13/1013",
+            "grade": "A"
           }
         ]
       }

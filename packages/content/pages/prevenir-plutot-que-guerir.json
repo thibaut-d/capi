@@ -66,6 +66,33 @@
       }
     },
     {
+      "id": "si-les-ravageurs-reviennent",
+      "icon": "magnifier",
+      "title": { "fr": "Si les ravageurs reviennent", "en": "If pests come back" },
+      "text": {
+        "fr": "Inspecte de nouveau le plant et ses voisins. Des jeunes peuvent sortir d’une cachette, ou des adultes arriver d’un autre plant.",
+        "en": "Inspect the plant and its neighbours again. Young pests can emerge from hiding, or adults can arrive from another plant."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Sur le plant · regarde les jeunes feuilles, les boutons et le dessous du feuillage.", "en": "On the plant · check young leaves, buds and leaf undersides." },
+          { "fr": "Autour · inspecte les nouveaux pots et enlève les débris du plant.", "en": "Nearby · inspect new pots and clear away plant debris." },
+          { "fr": "Entre deux contrôles · regarde si les dégâts progressent sur les nouvelles feuilles.", "en": "Between checks · see whether damage is spreading on new leaves." }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’Université du Missouri recommande de contrôler les plants entrants et de surveiller régulièrement les cultures sous serre. Elle décrit des arrivées d’aleurodes, de thrips et de pucerons ailés. Le guide de l’Université du Connecticut montre pourquoi les thrips des fleurs peuvent rester cachés à plusieurs stades. Ces repères aident à chercher l’origine d’un retour.",
+          "en": "University of Missouri Extension recommends inspecting incoming plants and regularly scouting greenhouse crops. It describes arrivals of whiteflies, thrips and winged aphids. University of Connecticut Extension explains why western flower thrips can remain hidden at several life stages. These checks help trace the source of a recurrence."
+        },
+        "sources": [
+          { "label": "University of Missouri Extension, Using Integrated Pest Management in Greenhouses and Herbaceous Nurseries", "url": "https://extension.missouri.edu/publications/ipm1026", "grade": "B" },
+          { "label": "University of Connecticut Extension, Managing Western Flower Thrips on Greenhouse Crops", "url": "https://ipm.cahnr.uconn.edu/managing-western-flower-thrips-on-greenhouse-crops/", "grade": "B" }
+        ]
+      }
+    },
+    {
       "id": "plants-sains",
       "icon": "plant",
       "title": {
