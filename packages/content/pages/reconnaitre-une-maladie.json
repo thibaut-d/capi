@@ -301,6 +301,44 @@
       }
     },
     {
+      "id": "petites-feuilles-et-fleurs-deformees",
+      "icon": "plant",
+      "title": {
+        "fr": "Petites feuilles, fleurs déformées",
+        "en": "Small leaves and distorted flowers"
+      },
+      "text": {
+        "fr": "Un plant qui jaunit peut aussi former des feuilles serrées et des fleurs inhabituelles. Observe les nouvelles pousses et compare plusieurs fleurs.",
+        "en": "A yellowing pepper can also develop crowded leaves and unusual flowers. Watch the new growth and compare several flowers."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Plusieurs signes ensemble · regarde si les entre-nœuds sont courts et les nouvelles feuilles petites.",
+            "en": "Several signs together · check for short internodes and small new leaves."
+          },
+          {
+            "fr": "Fleurs inhabituelles · photographie ce qui change et garde le pot à l’écart en attendant le diagnostic.",
+            "en": "Unusual flowers · photograph what has changed and keep the pot apart while seeking a diagnosis."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’INRAE décrit ce tableau pour plusieurs phytoplasmes signalés sur piments et poivrons. Il s’agit de bactéries du phloème, le tissu qui transporte la sève élaborée. Une croissance serrée ou une fleur déformée peut avoir une autre cause. Une analyse et l’examen d’autres symptômes aident à établir le diagnostic.",
+          "en": "INRAE describes this pattern for several phytoplasmas reported in sweet and chilli peppers. They are bacteria found in the phloem, the tissue carrying sugars. Compact growth or a misshapen flower can have another cause. Testing and examining other symptoms can help establish a diagnosis."
+        },
+        "sources": [
+          {
+            "label": "INRAE, Symptômes des phytoplasmes sur piments et poivrons",
+            "url": "https://ephytia.inra.fr/en/C/25112/Tropileg-Symptoms-on-Pepper-and-Chilli",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "en-attendant",
       "icon": "shield",
       "title": {
@@ -350,6 +388,44 @@
             "label": "Utah State University Extension, TMV and ToMV",
             "url": "https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/TMV-ToMV",
             "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "imagerie-hyperspectrale",
+      "icon": "flask",
+      "title": {
+        "fr": "Une caméra mesure plusieurs bandes",
+        "en": "What a hyperspectral camera measures"
+      },
+      "text": {
+        "fr": "Une caméra hyperspectrale mesure comment la plante renvoie la lumière dans de nombreuses bandes. Certaines bandes échappent à l’œil.",
+        "en": "A hyperspectral camera measures how a plant reflects light in many bands. Some bands are invisible to the eye."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Dans un essai sur poivron · elle a aidé à distinguer plusieurs dégâts de ravageurs avec des plantes observées sous conditions contrôlées.",
+            "en": "In a bell pepper study · it helped distinguish several types of pest damage under controlled conditions."
+          },
+          {
+            "fr": "Pour ton plant · une photo nette du plant entier et du symptôme aide à demander un diagnostic.",
+            "en": "For your plant · clear photos of the whole plant and the symptom help when asking for a diagnosis."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’étude a distingué certains plants atteints et témoins avec une caméra spécialisée. Les images prises en conditions de serre plus proches du réel étaient plus difficiles à interpréter. La lumière, le fond et des stress qui se recouvrent changent les mesures. Un résultat expérimental ne confirme pas une maladie chez un particulier.",
+          "en": "The study used a specialized camera to distinguish some affected plants from controls. Images under greenhouse conditions closer to ordinary practice were harder to interpret. Light, background and overlapping stresses affect the signal. An experimental result does not confirm a disease in a home setting."
+        },
+        "sources": [
+          {
+            "label": "Krüger et coll., Hyperspectral imaging for pest symptom detection in bell pepper",
+            "url": "https://link.springer.com/article/10.1186/s13007-024-01273-5",
+            "grade": "A"
           }
         ]
       }

@@ -81,6 +81,50 @@
       }
     },
     {
+      "id": "points-noirs-ou-lesions",
+      "image": "guide/thrips/traces-sur-feuille.webp",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Points noirs ou tissu taché ?",
+        "en": "Black specks or damaged tissue?"
+      },
+      "text": {
+        "fr": "Un point noir peut être posé sur la feuille ou faire partie de la feuille. Approche une loupe avant de choisir la piste.",
+        "en": "A black speck may be sitting on the leaf or be part of the leaf itself. Use a hand lens before deciding what to check next."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Points minuscules sur une surface argentée · inspecte le revers, les plis et les fleurs pour chercher des thrips.",
+            "en": "Tiny dots on silvered tissue · check the underside, folds and flowers for thrips."
+          },
+          {
+            "fr": "Tache dans le tissu · regarde son contour, un éventuel halo et son évolution.",
+            "en": "Spot within the tissue · look at its edge, any halo and how it changes."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’UC IPM décrit des déjections de thrips comme de minuscules points noirs associés à des marques pâles ou argentées. Les lésions bactériennes peuvent au contraire devenir brunes à noires dans le tissu. Vérifie des signes associés et l’insecte lui-même avant d’attribuer tous les points à la même cause.",
+          "en": "UC IPM describes thrips droppings as tiny black specks associated with pale or silvery feeding marks. Bacterial lesions can instead turn brown to black within the tissue. Check accompanying signs and the insect itself before assigning all the spots to one cause."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Dégâts de thrips sur piments et poivrons",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/thrips/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Taches bactériennes sur piment",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/bacterial-spot/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "regle-les-betes",
       "icon": "magnifier",
       "title": { "fr": "Si ce sont des petites bêtes" },
@@ -159,6 +203,55 @@
       }
     },
     {
+      "id": "poudre-ou-lesion-humide",
+      "image": "guide/oidium/feutrage-sous-la-feuille.webp",
+      "icon": "eye",
+      "title": {
+        "fr": "Poudre ou lésion humide ?",
+        "en": "Powder or water-soaked damage?"
+      },
+      "text": {
+        "fr": "Retourne la feuille si le dessus jaunit. Une poudre au revers et une lésion humide orientent vers des causes différentes.",
+        "en": "Turn the leaf over if the top yellows. Powder underneath and a water-soaked patch point towards different causes."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Poudre au revers · l’oïdium interne du piment est une piste.",
+            "en": "Powder underneath · pepper powdery mildew is one possibility."
+          },
+          {
+            "fr": "Taches humides, pied sombre ou flétrissement · vérifie aussi le collet et les racines.",
+            "en": "Water-soaked spots, dark stem base or wilting · also check the crown and roots."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’INRAE documente l’oïdium dû à Leveillula taurica et le mildiou du poivron dû à Phytophthora capsici. Ce dernier peut atteindre les racines, le collet ou des organes aériens. L’humidité et des taches seules restent insuffisantes pour une identification certaine. La photo montre le feutrage au revers d’une feuille.",
+          "en": "INRAE describes powdery mildew caused by Leveillula taurica and Phytophthora blight caused by Phytophthora capsici. The latter can affect roots, the crown or aboveground parts. Moist conditions and spots alone cannot confirm the cause. The photograph shows powdery growth under a leaf."
+        },
+        "sources": [
+          {
+            "label": "INRAE Vigi-Semences, Mildiou du poivron",
+            "url": "https://ephytia.inrae.fr/fr/C/25219/Vigi-Semences-Phytophthora-capsici-Mildiou-du-poivron",
+            "grade": "B"
+          },
+          {
+            "label": "INRAE Tropilég, Oïdium interne des Solanacées",
+            "url": "https://ephytia.inrae.fr/fr/C/23059/Tropileg-Oidium-interne-Solanacees-Leveillula-taurica",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell Vegetables, Phytophthora blight",
+            "url": "https://www.vegetables.cornell.edu/pest-management/disease-factsheets/phytophthora-blight-and-its-management-in-cucurbit-crops-and-other-vegetables/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "regle-le-phytophthora",
       "icon": "flask",
       "title": { "fr": "Si c'est le phytophthora" },
@@ -179,6 +272,58 @@
         "text": { "fr": "NC State, pour la cercosporiose : au jardin, retirer tôt les feuilles atteintes ; l'agent survit d'une saison à l'autre sur les débris, d'où enterrer ou retirer les débris, alterner les cultures et choisir des variétés résistantes. La maladie préfère le temps chaud et humide. La page liste aussi des fongicides pour les producteurs conventionnels, dont un cuivre fixe, sans donner de dose : lis l'étiquette et la réglementation locale avant tout produit. Pour les producteurs biologiques, elle ne liste que des gestes de culture." },
         "sources": [
           { "label": "NC State Extension, Cercospora leaf spot (frogeye leaf spot) on pepper", "url": "https://content.ces.ncsu.edu/cercospora-leaf-spot-frogeye-leaf-spot-on-pepper", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "taches-de-champignons-proches",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Deux taches qui se ressemblent",
+        "en": "Two similar-looking leaf spots"
+      },
+      "text": {
+        "fr": "Une petite tache avec un centre gris et un bord brun peut avoir plusieurs causes. Regarde aussi les pétioles, les tiges et les fruits.",
+        "en": "A small spot with a grey centre and brown edge can have several causes. Also check the leaf stalks, stems and fruit."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Stemphyliose · petites taches rouges à brunes qui peuvent pâlir au centre. Les taches peuvent s’allonger sur les pétioles.",
+            "en": "Gray leaf spot · small red to brown marks that may develop pale centres. Spots can elongate on leaf stalks."
+          },
+          {
+            "fr": "Alternaria · certaines espèces tachent les feuilles. Sur fruit, regarde si la pourriture part d’un endroit déjà abîmé.",
+            "en": "Alternaria · some species cause leaf spots. On fruit, check whether rot started in tissue that was already damaged."
+          },
+          {
+            "fr": "Pour les départager · une feuille entière et une tache en gros plan aident à faire examiner le symptôme.",
+            "en": "To tell them apart · a whole-leaf photo and a close-up help get the symptom checked."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’INRAE décrit de petites lésions de Stemphylium qui s’élargissent sur piment et poivron. UConn rapporte des taches foliaires occasionnelles d’Alternaria solani sur piment et des pourritures par A. alternata, notamment après un coup de soleil ou une nécrose apicale. La cercosporiose et certaines taches bactériennes peuvent aussi avoir un centre clair.",
+          "en": "INRAE describes small Stemphylium lesions that expand on peppers. UConn reports occasional Alternaria solani leaf spots on pepper and A. alternata rot, particularly after sunscald or blossom-end rot. Cercospora leaf spot and some bacterial spots can also have pale centres."
+        },
+        "sources": [
+          {
+            "label": "INRAE, Stemphyliose du piment et du poivron",
+            "url": "https://ephytia.inrae.fr/fr/C/24062/Tropileg-Symptomes-Piment-Poivron",
+            "grade": "B"
+          },
+          {
+            "label": "UConn Extension, Alternaria sur feuilles et fruits de piment",
+            "url": "https://ipm.cahnr.uconn.edu/minor-diseases-of-pepper/",
+            "grade": "B"
+          },
+          {
+            "label": "INRAE, Alternarioses des légumes",
+            "url": "https://ephytia.inrae.fr/fr/C/23054/Tropileg-Alternarioses-Alternaria-spp",
+            "grade": "B"
+          }
         ]
       }
     },

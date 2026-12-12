@@ -413,3 +413,35 @@ Limites connues : espèces et chiffres américains (coccinelle convergente) ; au
 - [Anystis baccarum, Fabien Piednoir](https://commons.wikimedia.org/wiki/File:Anystis_baccarum_169358340.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en). Image recadrée et convertie en WebP sous la même licence.
 - [Nebria brevicollis, Udo Schmidt](https://commons.wikimedia.org/wiki/File:Nebria_brevicollis_(Fabricius,_1792)_(2890634926).jpg) — [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/deed.en). Image redimensionnée et convertie en WebP sous la même licence.
 - [UC IPM, Thrips in Floriculture and Ornamental Nurseries](https://ipm.ucanr.edu/agriculture/floriculture-and-ornamental-nurseries/thrips/), [University of Connecticut Extension, Managing Western Flower Thrips on Greenhouse Crops](https://ipm.cahnr.uconn.edu/managing-western-flower-thrips-on-greenhouse-crops/) et [University of Missouri Extension, Using Integrated Pest Management in Greenhouses and Herbaceous Nurseries](https://extension.missouri.edu/publications/ipm1026) — B · inspiration seule. Œufs de thrips du californien dans les tissus, transformation dans le substrat ou les fleurs et contrôle des plants entrants et voisins.
+
+## Viroses et taches des piments (2026-12-13)
+
+- [UC IPM, Mosaïque du concombre sur piment](https://ipm.ucanr.edu/agriculture/peppers/cucumber-mosaic/) (B) — lu. Droits « inspiration seule ».
+- [UC IPM, Mosaïque de la luzerne sur piment](https://ipm.ucanr.edu/agriculture/peppers/alfalfa-mosaic/) (B) — lu. Droits « inspiration seule ».
+- [UC IPM, Mosaïques virales du piment et de l’aubergine](https://ipm.ucanr.edu/home-and-landscape/mosaic-viruses-of-peppers-and-eggplants/) (B) — lu. Droits « inspiration seule ».
+- [Kumari et coll., PMMoV chez le piment, figure 2](https://www.frontiersin.org/journals/virology/articles/10.3389/fviro.2023.1208853/full#F2) (B) — lu. Droits « inspiration seule ».
+- [OEPP, Signalement du virus PeWBVYV et symptômes](https://gd.eppo.int/reporting/article-8106) (B) — lu. Droits « inspiration seule ».
+- [INRAE, Symptômes des phytoplasmes sur piments et poivrons](https://ephytia.inra.fr/en/C/25112/Tropileg-Symptoms-on-Pepper-and-Chilli) (B) — lu. Droits « inspiration seule ».
+- [Krüger et coll., Hyperspectral imaging for pest symptom detection in bell pepper](https://link.springer.com/article/10.1186/s13007-024-01273-5) (A) — lu. Droits « inspiration seule ».
+- [UC IPM, Dégâts de thrips sur piments et poivrons](https://ipm.ucanr.edu/agriculture/peppers/thrips/) (B) — lu. Droits « inspiration seule ».
+- [UC IPM, Taches bactériennes sur piment](https://ipm.ucanr.edu/agriculture/peppers/bacterial-spot/) (B) — lu. Droits « inspiration seule ».
+- [INRAE, Stemphyliose du piment et du poivron](https://ephytia.inrae.fr/fr/C/24062/Tropileg-Symptomes-Piment-Poivron) (B) — lu. Droits « inspiration seule ».
+- [UConn Extension, Alternaria sur feuilles et fruits de piment](https://ipm.cahnr.uconn.edu/minor-diseases-of-pepper/) (B) — lu. Droits « inspiration seule ».
+- [INRAE, Alternarioses des légumes](https://ephytia.inrae.fr/fr/C/23054/Tropileg-Alternarioses-Alternaria-spp) (B) — lu. Droits « inspiration seule ».
+- [Ontario Crop IPM, Taches bactériennes à Pseudomonas sur piment](https://cropipm.omafra.gov.on.ca/en-ca/crops/peppers/diseases/df60a010-cc3f-47bc-9123-349731f6b39e) (B) — lu. Droits « inspiration seule ».
+- [APS, Taches bactériennes sur tomate et piment](https://www.apsnet.org/edcenter/pdlessons/Pages/Bacterialspot.aspx) (B) — lu. Droits « inspiration seule ».
+- [Plant Disease Research, Chancre bactérien du poivron sous abri](https://indianjournals.com/article/pdr-30-1-011) (A) — lu. Droits « inspiration seule ».
+- [UC IPM, Mosaïques à potyvirus du piment](https://ipm.ucanr.edu/agriculture/peppers/potyvirus-mosaic-diseases/) (B) — lu. Droits « inspiration seule ».
+- [Embrapa, Principais viroses que afetam a pimenteira](https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1112701/1/CT169.pdf#page=5) (B) — lu. Droits « inspiration seule ».
+- [American Phytopathological Society, Noms des maladies des piments](https://www.apsnet.org/edcenter/resources/commonnames/Pages/Pepper.aspx) (C) — lu. Droits « inspiration seule ».
+- [OEPP, Pepper golden mosaic virus](https://qbank.eppo.int/virus/taxon/PEPGMV/) (B) — lu. Droits « inspiration seule ».
+- [OEPP, Fiche Comovirus andesense, distinction du PepMMV](https://gd.eppo.int/taxon/APMOV0/download/datasheet_pdf#page=1) (B) — lu. Droits « inspiration seule ».
+- [OEPP, Agents signalés sur Capsicum annuum](https://gd.eppo.int/taxon/CPSAN/pests) (B) — lu. Droits « inspiration seule ».
+- [Étude des viroses des Solanacées au Kosovo](https://www.mdpi.com/2223-7747/14/9/1273) (A) — lu. Droits « inspiration seule ».
+- [INRAE Vigi-Semences, Mildiou du poivron](https://ephytia.inrae.fr/fr/C/25219/Vigi-Semences-Phytophthora-capsici-Mildiou-du-poivron) (B) — lu. Droits « inspiration seule ».
+- [INRAE Tropilég, Oïdium interne des Solanacées](https://ephytia.inrae.fr/fr/C/23059/Tropileg-Oidium-interne-Solanacees-Leveillula-taurica) (B) — lu. Droits « inspiration seule ».
+- [Cornell Vegetables, Phytophthora blight](https://www.vegetables.cornell.edu/pest-management/disease-factsheets/phytophthora-blight-and-its-management-in-cucurbit-crops-and-other-vegetables/) (B) — lu. Droits « inspiration seule ».
+- [UC Davis, Heat Treatment](https://airnursery.ucdavis.edu/heat-treatment) (B) — lu. Droits « inspiration seule ».
+- [Oregon State University Extension, Prévenir les contaminations en pépinière](https://extension.oregonstate.edu/catalog/em-9330-preventing-phytophthora-infestations-restoration-nurseries) (B) — lu. Droits « inspiration seule ».
+- [Photo de Kumari et coll., Frontiers in Virology](https://www.frontiersin.org/journals/virology/articles/10.3389/fviro.2023.1208853/full#F2) — consultée. Licence CC-BY-4.0. Conversion en WebP et recadrage lorsqu’indiqué dans le guide.
+- [Photo de Kumari et coll., Frontiers in Virology](https://www.frontiersin.org/journals/virology/articles/10.3389/fviro.2023.1208853/full#F2) — consultée. Licence CC-BY-4.0. Conversion en WebP et recadrage lorsqu’indiqué dans le guide.

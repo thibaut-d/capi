@@ -188,6 +188,230 @@
       }
     },
     {
+      "id": "deux-mosaiques-des-feuilles",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Deux mosaïques des feuilles",
+        "en": "Two leaf mosaic patterns"
+      },
+      "text": {
+        "fr": "Une mosaïque forme des plages claires et foncées sur la feuille. Plusieurs virus peuvent produire des motifs voisins sur un piment.",
+        "en": "A mosaic makes light and dark patches on a leaf. Several viruses can produce similar patterns on peppers."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Mosaïque du concombre · des plages vert clair et vert foncé sur les jeunes feuilles.",
+            "en": "Cucumber mosaic · light and dark green patches on young leaves."
+          },
+          {
+            "fr": "Mosaïque de la luzerne · des plages parfois jaune vif ou blanchâtres.",
+            "en": "Alfalfa mosaic · sometimes bright yellow or whitish patches."
+          },
+          {
+            "fr": "Si la mosaïque progresse · éloigne le pot et fais identifier la cause avant de garder des graines ou des boutures.",
+            "en": "If the mottling spreads · move the pot apart and get the cause identified before keeping seed or cuttings."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM décrit des feuilles parfois enroulées ou déformées et des fruits parfois petits ou irréguliers. Le CMV et l’AMV se transmettent notamment par des pucerons. Des symptômes se recouvrent, et des infections mixtes sont possibles. L’aspect et la présence d’un puceron orientent l’observation. Un test distingue les virus.",
+          "en": "UC IPM describes leaves that sometimes curl or deform and fruit that can be small or misshapen. Aphids are among the vectors for CMV and AMV. Symptoms overlap, and mixed infections occur. Appearance and aphid sightings can guide the check. A test distinguishes the viruses."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Mosaïque du concombre sur piment",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/cucumber-mosaic/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Mosaïque de la luzerne sur piment",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/alfalfa-mosaic/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Mosaïques virales du piment et de l’aubergine",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/mosaic-viruses-of-peppers-and-eggplants/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "marbrures-pmmov",
+      "comparison": [
+        {
+          "image": "guide/virus-tmv-tswv/pmmov-feuilles.webp",
+          "label": {
+            "fr": "Feuilles marbrées",
+            "en": "Mottled leaves"
+          }
+        },
+        {
+          "image": "guide/virus-tmv-tswv/pmmov-fruit.webp",
+          "label": {
+            "fr": "Fruit marbré",
+            "en": "Mottled fruit"
+          }
+        }
+      ],
+      "icon": "magnifier",
+      "title": {
+        "fr": "Marbrures et fruits irréguliers",
+        "en": "Mottling and misshapen fruit"
+      },
+      "text": {
+        "fr": "Avec le virus de la marbrure légère, les nouvelles feuilles peuvent se gaufrer. Les fruits peuvent aussi porter des marbrures ou être déformés.",
+        "en": "Pepper mild mottle virus can pucker new leaves. Fruit can also appear mottled or misshapen."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Sur les feuilles · regarde les plages vert clair et le relief.",
+            "en": "On leaves · look for pale green patches and puckering."
+          },
+          {
+            "fr": "Sur le fruit · compare la couleur et la forme à celles d’un fruit sain de la même variété.",
+            "en": "On fruit · compare colour and shape with a healthy fruit of the same variety."
+          },
+          {
+            "fr": "En attendant l’identification · isole le plant et évite de partager graines ou matériel qui l’a touché.",
+            "en": "While waiting for identification · isolate the plant and avoid sharing seed or equipment that touched it."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le PMMoV appartient, comme le TMV, au genre Tobamovirus. Les symptômes varient selon le plant et les conditions. La figure publiée montre ici deux exemples de symptômes, sur feuille et sur fruit. Une photo ne départage pas le PMMoV des autres causes. Photos de Kumari et coll., figure 2, parties B et F recadrées et redimensionnées.",
+          "en": "PMMoV belongs to the genus Tobamovirus, as does TMV. Symptoms vary with the plant and conditions. Two published photographs show examples on foliage and fruit. A photograph cannot distinguish PMMoV from other causes. Photographs from Kumari et al., Figure 2 panels B and F, cropped and resized."
+        },
+        "sources": [
+          {
+            "label": "Kumari et coll., PMMoV chez le piment, figure 2",
+            "url": "https://www.frontiersin.org/journals/virology/articles/10.3389/fviro.2023.1208853/full#F2",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Mosaïques virales du piment et de l’aubergine",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/mosaic-viruses-of-peppers-and-eggplants/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lire-les-noms-des-mosaiques",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Des noms qui se ressemblent",
+        "en": "Similar names for different viruses"
+      },
+      "text": {
+        "fr": "Les sigles des virus se ressemblent parfois. Si tu lis un compte rendu, garde le nom complet et le sigle ensemble.",
+        "en": "Some virus abbreviations look alike. If you have a lab report, keep the full name and the abbreviation together."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "PVY et TEV · des potyvirus décrits sur piment. Certains potyvirus donnent des mosaïques voisines.",
+            "en": "PVY and TEV · potyviruses described in peppers. Some potyviruses produce similar mosaics."
+          },
+          {
+            "fr": "TMV et ToMV · les virus de la mosaïque du tabac et de la tomate sont des tobamovirus.",
+            "en": "TMV and ToMV · tobacco and tomato mosaic viruses are tobamoviruses."
+          },
+          {
+            "fr": "PepYMV et PepGMV · le premier désigne la mosaïque jaune et le second la mosaïque dorée.",
+            "en": "PepYMV and PepGMV · the former means yellow mosaic, while the latter means golden mosaic."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le PVMV, virus de la marbrure nervaire, est un potyvirus différent du PepMoV et du PepYMV. Le PepGMV est un bégomovirus. Les tableaux de l’UC IPM et de l’Embrapa décrivent la variabilité des symptômes selon le virus et le contexte. Une feuille jaune ou marbrée seule ne permet pas de choisir le sigle.",
+          "en": "PVMV, pepper veinal mottle virus, is a different potyvirus from PepMoV and PepYMV. PepGMV is a begomovirus. UC IPM and Embrapa describe how symptoms vary with the virus and context. A yellowed or mottled leaf alone does not establish which abbreviation applies."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Mosaïques à potyvirus du piment",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/potyvirus-mosaic-diseases/",
+            "grade": "B"
+          },
+          {
+            "label": "Embrapa, Principais viroses que afetam a pimenteira",
+            "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1112701/1/CT169.pdf#page=5",
+            "grade": "B"
+          },
+          {
+            "label": "American Phytopathological Society, Noms des maladies des piments",
+            "url": "https://www.apsnet.org/edcenter/resources/commonnames/Pages/Pepper.aspx",
+            "grade": "C"
+          },
+          {
+            "label": "OEPP, Pepper golden mosaic virus",
+            "url": "https://qbank.eppo.int/virus/taxon/PEPGMV/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "autres-virus-dans-un-rapport",
+      "icon": "magnifier",
+      "title": {
+        "fr": "D’autres virus dans un rapport",
+        "en": "Other viruses in a lab report"
+      },
+      "text": {
+        "fr": "Un examen peut trouver plusieurs virus sur un même piment. Demande à quelle plante correspond chaque résultat avant d’en tirer une conclusion pour les autres pots.",
+        "en": "A test can find several viruses in one pepper plant. Check which plant each result belongs to before drawing conclusions about other pots."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "PVX · virus X de la pomme de terre, aussi signalé sur Capsicum. Il appartient à un groupe différent du PVY.",
+            "en": "PVX · potato virus X, also reported in Capsicum. It belongs to a different group from PVY."
+          },
+          {
+            "fr": "PepMMV · comovirus décrit chez un piment Tabasco. Le sigle PMMoV désigne la marbrure légère, d’un autre groupe.",
+            "en": "PepMMV · a comovirus described in Tabasco pepper. PMMoV abbreviates mild mottle virus, from a different group."
+          },
+          {
+            "fr": "BBWV2 · le virus 2 du flétrissement de la fève peut aussi être détecté chez le poivron.",
+            "en": "BBWV2 · broad bean wilt virus 2 can also be detected in sweet pepper."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le rapport de l’OEPP sur les comovirus andins distingue le comovirus du Tabasco de l’APMoV. L’OEPP répertorie le PVX sur Capsicum annuum. Des infections associant plusieurs virus ont été observées dans une étude au Kosovo, qui a aussi détecté BBWV2 chez des poivrons. Ce résultat local ne permet pas d’estimer la fréquence d’une cause chez toi.",
+          "en": "EPPO’s Andean comovirus report distinguishes the Tabasco comovirus from APMoV. EPPO lists Capsicum annuum as a PVX host. A study in Kosovo observed mixed infections and detected BBWV2 in peppers. That local result cannot establish how common any cause is where you grow."
+        },
+        "sources": [
+          {
+            "label": "OEPP, Fiche Comovirus andesense, distinction du PepMMV",
+            "url": "https://gd.eppo.int/taxon/APMOV0/download/datasheet_pdf#page=1",
+            "grade": "B"
+          },
+          {
+            "label": "OEPP, Agents signalés sur Capsicum annuum",
+            "url": "https://gd.eppo.int/taxon/CPSAN/pests",
+            "grade": "B"
+          },
+          {
+            "label": "Étude des viroses des Solanacées au Kosovo",
+            "url": "https://www.mdpi.com/2223-7747/14/9/1273",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
       "id": "si-tu-en-as-un",
       "icon": "magnifier",
       "title": {
