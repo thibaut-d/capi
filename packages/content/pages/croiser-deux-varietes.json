@@ -56,6 +56,102 @@
       }
     },
     {
+      "id": "ou-le-croisement-bloque",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Entre espèces, où ça bloque ?",
+        "en": "Where can a cross fail?"
+      },
+      "text": {
+        "fr": "Un piment peut être fécondé par son propre pollen. Entre espèces, le pollen étranger, la graine et le plant issu du croisement peuvent s’arrêter à des étapes différentes.",
+        "en": "A pepper can be fertilized by its own pollen. Between species, the foreign pollen, seed and resulting plant can fail at different stages."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Dans la fleur · le pollen peut ne pas germer.",
+            "en": "In the flower · pollen may fail to germinate."
+          },
+          {
+            "fr": "Dans le fruit · l’embryon peut cesser de grandir.",
+            "en": "In the fruit · the embryo may stop developing."
+          },
+          {
+            "fr": "Au plant suivant · le pollen du jeune hybride peut être peu ou pas fertile.",
+            "en": "In the offspring · the hybrid’s pollen may have little or no fertility."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Dans les essais sur Capsicum, la compatibilité dépend des lignées et de celle qui porte le fruit. Yoon et coll. ont obtenu des hybrides annuum × baccatum dont le pollen était stérile dans leurs combinaisons. Manzur et coll. ont aussi utilisé certaines lignées de chinense comme intermédiaire entre ces espèces. Ce parent-pont a fonctionné pour des combinaisons précises. Une liste d’espèces apparentées ne donne pas les chances de réussite de deux plants.",
+          "en": "In Capsicum trials, compatibility depends on the lines and on which one bears the fruit. Yoon and colleagues obtained annuum × baccatum hybrids with sterile pollen in the combinations they studied. Manzur and colleagues also used certain chinense lines as an intermediate between these species. This bridge parent worked for particular combinations. A list of related species cannot give the success rate for two plants."
+        },
+        "sources": [
+          {
+            "label": "Martins et coll., Formation des fruits et barrières entre espèces de Capsicum",
+            "url": "https://www.scielo.br/pdf/cbab/v15n3/1984-7033-cbab-15-03-00139.pdf#page=1",
+            "grade": "A"
+          },
+          {
+            "label": "Yoon et coll., Deux barrières après fécondation chez Capsicum",
+            "url": "https://www.jstage.jst.go.jp/article/jsbbs/56/1/56_1_31/_article/-char/en",
+            "grade": "A"
+          },
+          {
+            "label": "Manzur et coll., Hybridation entre C. annuum et C. baccatum",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4671682/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "embryon-fragile-en-laboratoire",
+      "image": "guide/croiser-deux-varietes/graines-de-deux-croisements.webp",
+      "icon": "flask",
+      "title": {
+        "fr": "Un embryon cultivé au laboratoire",
+        "en": "An embryo grown in the lab"
+      },
+      "text": {
+        "fr": "Les chercheurs peuvent parfois aider un très jeune embryon à finir son développement au laboratoire. Ils appellent cela le sauvetage d’embryon.",
+        "en": "Researchers can sometimes help a very young embryo finish developing in a lab. This is called embryo rescue."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Photo A · les graines du croisement Bierzo × Ají Rojo sont déformées.",
+            "en": "Photo A · the seeds from the Bierzo × Ají Rojo cross are misshapen."
+          },
+          {
+            "fr": "Photo B · les graines de Bierzo autofécondé sont rondes et claires.",
+            "en": "Photo B · seeds from self-pollinated Bierzo are round and pale."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Manzur et coll. ont cultivé des embryons immatures d’annuum × baccatum et obtenu des plants adultes pour certaines combinaisons. Dans d’autres, ils n’ont trouvé aucun embryon à récupérer. Yoon et coll. observent qu’un plant obtenu peut encore être stérile par son pollen. Ces résultats expliquent pourquoi la présence d’un fruit et la réussite d’un croisement sont deux observations différentes. Figure 6 de Manzur et coll. redimensionnée et convertie en WebP.",
+          "en": "Manzur and colleagues cultured immature annuum × baccatum embryos and obtained adult plants from some combinations. In others they found no embryo to recover. Yoon and colleagues showed that a recovered plant can still have sterile pollen. These results explain why finding a fruit and confirming a successful cross are different observations. Figure 6 by Manzur and colleagues, resized and converted to WebP."
+        },
+        "sources": [
+          {
+            "label": "Manzur et coll., Hybridation entre C. annuum et C. baccatum",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4671682/",
+            "grade": "A"
+          },
+          {
+            "label": "Yoon et coll., Deux barrières après fécondation chez Capsicum",
+            "url": "https://www.jstage.jst.go.jp/article/jsbbs/56/1/56_1_31/_article/-char/en",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
       "id": "securite",
       "icon": "shield",
       "title": { "fr": "Prépare tes outils et tes mains" },
@@ -165,6 +261,59 @@
           { "label": "NOVIC, Pepper pollination guide (Capsicum annuum)", "url": "https://www.seedsecurity.ca/images/resources/PollinationGuide_PDFVersion_PepperENGLISH_REDUCED.pdf", "grade": "C" },
           { "label": "Fatalii's empire, Breeding", "url": "https://www.fatalii.net/Growing_chile_peppers/Breeding", "grade": "E" },
           { "label": "Pepper Geek, How to crossbreed peppers properly", "url": "https://peppergeek.com/how-to-crossbreed-peppers/", "grade": "E" }
+        ]
+      }
+    },
+    {
+      "id": "tester-la-descendance",
+      "image": "guide/polliniser-a-la-main/les-gestes.webp",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Le fruit cache la réponse",
+        "en": "The fruit holds the seeds"
+      },
+      "text": {
+        "fr": "Le fruit reste celui de la plante mère. Sème ses graines et compare les jeunes plants puis leurs fruits avec les deux parents.",
+        "en": "The fruit belongs to the mother plant. Sow its seeds, then compare the seedlings and their fruits with both parents."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Avant · essaie plusieurs fleurs, garde un témoin autofécondé et étiquette chaque fruit.",
+            "en": "Before · try several flowers, keep a self-pollinated control and label each fruit."
+          },
+          {
+            "fr": "Après · cherche un caractère du père qui distingue la descendance du témoin.",
+            "en": "After · look for a paternal trait that distinguishes the offspring from the control."
+          },
+          {
+            "fr": "En cas de doute · des marqueurs d’ADN peuvent distinguer des plants trop semblables à l’œil.",
+            "en": "If uncertain · DNA markers can distinguish plants that are too similar by eye."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le péricarpe, la chair du fruit, provient du tissu maternel. Plusieurs fleurs donnent plusieurs occasions d’observer la nouaison, et les essais de Manzur et coll. ont compté séparément fleurs, fruits, graines et germination. Le nombre utile de fleurs dépend de la nouaison et de l’objectif. Sur deux hybrides de poivron, l’institut taïwanais compare l’observation des plants avec des marqueurs qui distinguent les parents. Un caractère visible aide seulement s’il distingue effectivement le croisement du témoin dans les conditions d’observation.",
+          "en": "The pericarp, or fruit flesh, comes from maternal tissue. Trying several flowers creates several opportunities to observe fruit set, and Manzur and colleagues counted flowers, fruits, seeds and germination separately. How many flowers are useful depends on fruit set and the aim. On two sweet pepper hybrids, the Taiwan institute compared plant observations with markers that distinguish the parents. A visible trait is informative only when it separates the cross from the control under the observation conditions."
+        },
+        "sources": [
+          {
+            "label": "Manzur et coll., Hybridation entre C. annuum et C. baccatum",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4671682/",
+            "grade": "A"
+          },
+          {
+            "label": "Taiwan Agricultural Research Institute, Vérification de l’identité de graines hybrides de poivron",
+            "url": "https://www.tari.gov.tw/jtar/publication2/index-2.asp?Parser=99,40,1285,1283,,,3169,,,,,92",
+            "grade": "A"
+          },
+          {
+            "label": "Organic Seed Alliance, Sweet Pepper Breeding and Seed Saving Guide",
+            "url": "https://seedalliance.org/publications/sweet-pepper-breeding-and-seed-saving-guide/",
+            "grade": "C"
+          }
         ]
       }
     }

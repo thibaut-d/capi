@@ -77,9 +77,9 @@ La quatrième passe documente les 1 012 lignes restées à relire. Le registre
 | État | Notions |
 | --- | ---: |
 | Couvertes par un guide existant | 1 478 |
-| Complétées dans les guides | 160 |
-| Partiellement couvertes | 219 |
-| À instruire | 96 |
+| Complétées dans les guides | 181 |
+| Partiellement couvertes | 201 |
+| À instruire | 93 |
 | Ressources, catalogue variétal ou autres chantiers en cours | 36 |
 | Autres cultures | 36 |
 
@@ -89,7 +89,7 @@ Trois compléments issus des fiches de diagnostic sont intégrés aux guides.
 - [Tige noire ou molle](../../packages/content/pages/tige-noire-ou-molle.json) précise quoi observer au collet. La base gonflée et fissurée du poivron cultivé hors sol est distinguée de la lésion humide qui s’étend. Le guide indique quand faire vérifier les racines.
 - [Botrytis](../../packages/content/pages/botrytis.json) ajoute une entrée sur l’attache du fruit. Le pédoncule brun et humide oriente l’observation vers la collerette, la texture et le duvet éventuel. Le guide [Fruits déformés](../../packages/content/pages/fruits-deformes.json) y renvoie.
 
-Les rapprochements partiels et les sujets à instruire totalisent 315 lignes. Les principaux ensembles portent sur la faune et les auxiliaires du jardin (93), la nutrition et les matières d’amendement, le sol vivant et la pleine terre (27), ainsi que les recettes et la conservation (24). Le registre précise les lacunes, dont des fiches d’espèces encore absentes, des chiffres de protocole propres à un matériel et des recettes dont la conservation demande une procédure testée.
+Les rapprochements partiels et les sujets à instruire totalisent 294 lignes. Les principaux ensembles portent sur la faune et les auxiliaires du jardin (93), la nutrition et les matières d’amendement, le sol vivant et la pleine terre (27), ainsi que les recettes et la conservation (24). Le registre précise les lacunes, dont des fiches d’espèces encore absentes, des chiffres de protocole propres à un matériel et des recettes dont la conservation demande une procédure testée.
 
 ## Compléments après le premier rapprochement
 
@@ -165,6 +165,12 @@ Les rapprochements partiels et les sujets à instruire totalisent 315 lignes. Le
 - Le [catalogue des amendements](../../packages/content/pages/catalogue-des-amendements-ce-que-chaque-matiere-apporte.json) compare soja, coton et colza et situe la corne broyée comme source d’azote. Une photo montre le tourteau de soja à côté des graines et de l’huile. Le gluten de maïs est distingué des apports pour les semis.
 - Le catalogue montre une farine de poisson et explique comment la distinguer d’un hydrolysat ou d’une farine d’arêtes. Le guano, la farine de crustacés et la vinasse de betterave sont accompagnés de repères de lecture de l’étiquette. Les essais servent à situer l’origine, la composition et la disponibilité des éléments.
 - Le guide sur les [extraits d’algues](../../packages/content/pages/extrait-d-algues.json) renvoie à la comparaison des farines, poudres d’extrait et extraits liquides. L’essai sur les jeunes poivrons a testé plusieurs engrais ensemble.
+
+## Graines, croisements et sélection
+
+- [Croiser deux variétés](../../packages/content/pages/croiser-deux-varietes.json) suit trois étapes où un croisement interspécifique peut échouer. La photo de l’essai sur Bierzo montre les graines normales et les graines dont l’embryon a cessé de grandir. Le fruit sur le plant mère et la comparaison de la descendance restent deux observations distinctes.
+- [Lire le sachet](../../packages/content/pages/f1-lignee-stable-variete-population-ce-que-dit-le-sachet.json) distingue un F1, ses parents isolés et la génération F2. La [stabilisation](../../packages/content/pages/stabiliser-une-variete.json) explique le rétrocroisement et ce que mesure un cycle accéléré. Le [suivi de lignée](../../packages/content/pages/suivre-une-lignee.json) complète la comparaison par un lot témoin.
+- [Choisir un caractère](../../packages/content/pages/selectionner-un-caractere.json) explique l’héritabilité et le choix dans une population. Le guide sur le [gel léger](../../packages/content/pages/resister-a-un-gel-leger-ce-que-rustique-veut-dire-pour-un-piment.json) distingue la reprise au frais de la survie au gel. La page sur les [espèces sauvages](../../packages/content/pages/especes-sauvages-de-capsicum.json) situe la formation d’espèces et précise à quelle publication correspond l’arbre à onze groupes.
 
 ## Fiches en dehors du référentiel des guides
 

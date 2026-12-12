@@ -86,6 +86,49 @@
       }
     },
     {
+      "id": "floraison-et-graines-viables",
+      "icon": "plant",
+      "title": {
+        "fr": "Compte jusqu’aux graines viables",
+        "en": "Count through to viable seed"
+      },
+      "text": {
+        "fr": "Une fleur plus tôt peut faire gagner du temps. Le cycle se termine quand la prochaine génération de graines peut germer.",
+        "en": "Earlier flowers can save time. The cycle ends when seeds for the next generation can germinate."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "En serre d’essai · on règle la lumière et on mesure la durée de tout le cycle.",
+            "en": "In a research greenhouse · light is controlled and the entire cycle is timed."
+          },
+          {
+            "fr": "Pour ton calendrier · note la date des graines mûres et vérifie leur germination.",
+            "en": "For your own calendar · note when seeds are mature and check germination."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Choi et coll. ont obtenu un cycle de 110 jours de graine à graine dans leur serre, avec une lumière modifiée et des lignées de C. annuum. Liu et coll. ont trouvé qu’un allongement de l’éclairage avançait la floraison de quelques jours dans leur essai, sans amélioration mesurée du développement du fruit et des graines avec cet allongement seul. Les durées appartiennent à ces installations et variétés.",
+          "en": "Choi and colleagues obtained a 110-day seed-to-seed cycle in their greenhouse using modified lighting and C. annuum lines. Liu and colleagues found that extending the light period brought flowering forward by a few days in their trial, with no measured improvement in fruit or seed development from that change alone. The durations belong to those systems and varieties."
+        },
+        "sources": [
+          {
+            "label": "Choi et coll., Development of a speed breeding protocol in pepper",
+            "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1151765/full",
+            "grade": "A"
+          },
+          {
+            "label": "Liu et coll., Speed Breeding Scheme of Hot Pepper through Light Environment Modification",
+            "url": "https://www.mdpi.com/2071-1050/14/19/12225",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
       "id": "cas-reels",
       "icon": "calendar",
       "title": { "fr": "Trois cas chez le piment" },
@@ -122,6 +165,53 @@
         "text": { "fr": "NMSU (rapport RR763, B) cite Garcia (1921) à propos de 'New Mexico No. 9', retenue après neuf ans parmi 14 piments locaux : « La plupart des plants donnent les fruits voulus, mais il y a toujours des plants dans le champ qui tendent à revenir en arrière. Il est donc très nécessaire de choisir la graine dans le champ. » Traduction de la page. Le texte ne dit pas pourquoi (croisement, version cachée ou autre cause). Le tri des plants qui ne ressemblent pas à la variété est décrit dans « Préserver une variété »." },
         "sources": [
           { "label": "NMSU, The chile cultivars of New Mexico State University released from 1913 to 2008 (RR763)", "url": "https://pubs.nmsu.edu/research/horticulture/RR763/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "recroiser-avec-un-parent",
+      "icon": "lineage",
+      "title": {
+        "fr": "Revenir à l’un des parents",
+        "en": "Cross back to one parent"
+      },
+      "text": {
+        "fr": "Un rétrocroisement croise un descendant avec l’un de ses parents d’origine. La sélection garde le trait recherché à chaque étape.",
+        "en": "A backcross crosses an offspring with one of its original parents. Selection keeps the target trait at each step."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Donneur · le parent apporte le trait à introduire.",
+            "en": "Donor · the parent supplies the trait you want to introduce."
+          },
+          {
+            "fr": "Parent récurrent · tu reviens vers lui pour retrouver ses autres traits.",
+            "en": "Recurrent parent · you cross back to recover its other traits."
+          },
+          {
+            "fr": "Descendance · tu vérifies à nouveau le trait du donneur.",
+            "en": "Offspring · you check the donor trait again."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Iowa State distingue le donneur et le parent récurrent, et précise pourquoi leur contrôle se poursuit au fil des générations. Manzur et coll. décrivent un premier retour vers C. annuum après le croisement avec C. baccatum. Même si la descendance ressemble au parent récurrent, un trait du donneur peut se perdre. Un caractère commandé par plusieurs gènes demande des essais supplémentaires.",
+          "en": "Iowa State distinguishes the donor and recurrent parent and explains why both need checking across generations. Manzur and colleagues describe a first backcross to C. annuum after crossing with C. baccatum. The donor trait can be lost even if the offspring look like the recurrent parent. A trait controlled by several genes requires additional trials."
+        },
+        "sources": [
+          {
+            "label": "Iowa State University, Backcrossing",
+            "url": "https://iastate.pressbooks.pub/plantbreedingmethods/chapter/backcrossing/",
+            "grade": "B"
+          },
+          {
+            "label": "Manzur et coll., Hybridation entre C. annuum et C. baccatum",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4671682/",
+            "grade": "A"
+          }
         ]
       }
     },

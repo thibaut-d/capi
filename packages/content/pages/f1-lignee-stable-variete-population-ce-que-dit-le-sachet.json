@@ -139,6 +139,100 @@
       }
     },
     {
+      "id": "garder-les-deux-parents",
+      "icon": "package",
+      "title": {
+        "fr": "Deux parents, deux lots",
+        "en": "Two parents, two seed lots"
+      },
+      "text": {
+        "fr": "Pour refaire un hybride F1 dont tu as les parents, garde les graines de chaque lignée séparément. Étiquette qui porte le fruit et qui donne le pollen.",
+        "en": "To recreate an F1 cross whose parents you have, keep each parental seed line separately. Label which parent bears the fruit and which supplies pollen."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Parent mère · un lot identifié et isolé.",
+            "en": "Seed parent · a labelled, isolated lot."
+          },
+          {
+            "fr": "Parent père · un autre lot identifié et isolé.",
+            "en": "Pollen parent · another labelled, isolated lot."
+          },
+          {
+            "fr": "Graines du F1 · elles produisent la génération suivante, la F2.",
+            "en": "Seeds from the F1 · these produce the next generation, F2."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le suivi de deux lignées prolonge le principe de conservation d’une accession isolée décrit pour Capsicum par Wageningen. Il faut retrouver la même lignée mère, la même lignée donneuse de pollen et le même sens du croisement. Les graines récoltées sur le F1 redistribuent les versions des gènes des parents en F2.",
+          "en": "Keeping two parental lines extends the Wageningen method of maintaining isolated Capsicum accessions. Repeating a cross requires the same seed parent, the same pollen parent and the same direction. Seeds collected from the F1 reshuffle the parental versions of genes in the F2."
+        },
+        "sources": [
+          {
+            "label": "Centre for Genetic Resources, Wageningen, Conservation des piments",
+            "url": "https://www.wur.nl/en/cgn/plant/crop-collections/fruit-vegetables/pepper",
+            "grade": "B"
+          },
+          {
+            "label": "Organic Seed Alliance, Sweet Pepper Breeding and Seed Saving Guide",
+            "url": "https://seedalliance.org/publications/sweet-pepper-breeding-and-seed-saving-guide/",
+            "grade": "C"
+          },
+          {
+            "label": "Manzur et coll., Hybridation entre C. annuum et C. baccatum",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4671682/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mesurer-la-vigueur-hybride",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Une vigueur qui se mesure",
+        "en": "Hybrid vigour can be measured"
+      },
+      "text": {
+        "fr": "Un hybride F1 peut dépasser ses parents sur un trait, comme le poids de fruits. Les sélectionneurs appellent cette avance l’hétérosis.",
+        "en": "An F1 hybrid can outperform its parents on a trait such as fruit weight. Plant breeders call this advantage heterosis."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Choisis un trait · poids de fruits ou nombre de fruits, par exemple.",
+            "en": "Choose one trait · fruit weight or fruit count, for instance."
+          },
+          {
+            "fr": "Compare trois lots · les deux parents et le F1 dans le même milieu.",
+            "en": "Compare three groups · both parents and the F1 in the same conditions."
+          },
+          {
+            "fr": "Lis la référence · la moyenne des parents et le meilleur parent répondent à deux questions.",
+            "en": "Check the benchmark · the parental average and the better parent answer different questions."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’essai sur quinze hybrides de poivron compare plusieurs caractères à la moyenne et au meilleur parent. Un F1 peut dépasser la moyenne sans dépasser le parent le plus performant sur le trait mesuré. Les résultats varient selon le caractère et le couple. La génération F2 donne des combinaisons différentes.",
+          "en": "The trial of fifteen sweet pepper hybrids compared several traits with the parental mean and the better parent. An F1 can exceed the mean while staying below the better parent for the measured trait. Results depend on the trait and the pair. The F2 generation gives different combinations."
+        },
+        "sources": [
+          {
+            "label": "Horticulture Research Journal, Mesures de l’hétérosis chez le poivron",
+            "url": "https://journals.ekb.eg/article_374847_67e35313fbf2f8174681eec5802e1aa9.pdf#page=1",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
       "id": "ressemer-un-f1",
       "icon": "science",
       "title": {

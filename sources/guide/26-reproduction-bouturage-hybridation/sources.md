@@ -344,3 +344,27 @@ Pages : `greffe-par-epissure-le-protocole-et-la-chambre-de-cicatrisation`, `suiv
 
 - Aucune source lue ne teste une greffe ni une chambre de cicatrisation à la maison pour un piment ; les guides sont ceux de pépinières. Les consignes de lumière divisent les sources (noir 3 jours, noir total, ou tamisé).
 - Aucune source lue ne décrit un carnet de lignée : numéros, colonnes et arbre sont des choix de la page, dits dans les détails.
+
+## Croisements, lignées et sélection (2026-12-13)
+
+- [Martins et coll., Formation des fruits et barrières entre espèces de Capsicum](https://www.scielo.br/pdf/cbab/v15n3/1984-7033-cbab-15-03-00139.pdf#page=1) (A) — lu. Droits « inspiration seule ».
+- [Yoon et coll., Deux barrières après fécondation chez Capsicum](https://www.jstage.jst.go.jp/article/jsbbs/56/1/56_1_31/_article/-char/en) (A) — lu. Droits « inspiration seule ».
+- [Manzur et coll., Hybridation entre C. annuum et C. baccatum](https://pmc.ncbi.nlm.nih.gov/articles/PMC4671682/) (A) — lu. Droits « inspiration seule ».
+- [Taiwan Agricultural Research Institute, Vérification de l’identité de graines hybrides de poivron](https://www.tari.gov.tw/jtar/publication2/index-2.asp?Parser=99,40,1285,1283,,,3169,,,,,92) (A) — lu. Droits « inspiration seule ».
+- [Organic Seed Alliance, Sweet Pepper Breeding and Seed Saving Guide](https://seedalliance.org/publications/sweet-pepper-breeding-and-seed-saving-guide/) (C) — lu. Droits « inspiration seule ».
+- [Centre for Genetic Resources, Wageningen, Conservation des piments](https://www.wur.nl/en/cgn/plant/crop-collections/fruit-vegetables/pepper) (B) — lu. Droits « inspiration seule ».
+- [Horticulture Research Journal, Mesures de l’hétérosis chez le poivron](https://journals.ekb.eg/article_374847_67e35313fbf2f8174681eec5802e1aa9.pdf#page=1) (A) — lu. Droits « inspiration seule ».
+- [IPGRI, Molecular markers for genebank management](https://cropgenebank.sgrp.cgiar.org/images/file/learning_space/technicalbulletin10.pdf#page=68) (B) — lu. Droits « inspiration seule ».
+- [Organic Seed Alliance, The Grower’s Guide to Conducting On-farm Variety Trials](https://seedalliance.org/wp-content/uploads/2018/02/Growers-guide-on-farm-variety-trials_FINAL_Digital.pdf#page=10) (C) — lu. Droits « inspiration seule ».
+- [Cornell Small Farms, What Can Variety Trialing Do for Your Vegetable Farm?](https://smallfarms.cornell.edu/2019/04/what-can-variety-trialing-do-for-your-vegetable-farm/) (B) — lu. Droits « inspiration seule ».
+- [Choi et coll., Development of a speed breeding protocol in pepper](https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1151765/full) (A) — lu. Droits « inspiration seule ».
+- [Liu et coll., Speed Breeding Scheme of Hot Pepper through Light Environment Modification](https://www.mdpi.com/2071-1050/14/19/12225) (A) — lu. Droits « inspiration seule ».
+- [Iowa State University, Backcrossing](https://iastate.pressbooks.pub/plantbreedingmethods/chapter/backcrossing/) (B) — lu. Droits « inspiration seule ».
+- [Iowa State University, Inheritance of Quantitative Traits](https://iastate.pressbooks.pub/cropgenetics/chapter/inheritance-of-quantitative-traits-2/) (B) — lu. Droits « inspiration seule ».
+- [Lee et coll., Sélection et tolérance au froid chez C. annuum](https://pmc.ncbi.nlm.nih.gov/articles/PMC13629056/) (A) — lu. Droits « inspiration seule ».
+- [Cornell Small Farms, Selection and Plant Breeding](https://smallfarms.cornell.edu/2019/10/on-farm-variety-improvement-part-ii-selection-and-plant-breeding/) (B) — lu. Droits « inspiration seule ».
+- [Ortega-Albero et coll., Une population de piments issue de huit parents](https://pubmed.ncbi.nlm.nih.gov/41122667/) (A) — lu. Droits « inspiration seule ».
+- [Indian Journal of Agricultural Sciences, Biochemical and molecular responses of hot pepper to cold stress](https://epubs.icar.org.in/index.php/IJAgS/article/view/111834) (A) — lu. Droits « inspiration seule ».
+- [OpenStax, Formation of New Species](https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species) (B) — lu. Droits « inspiration seule ».
+- [Carrizo García et coll., Diversification of chiles through time and space](https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2022.1030536/full) (A) — lu. Droits « inspiration seule ».
+- [Figure 6 de Manzur et coll.](https://pmc.ncbi.nlm.nih.gov/articles/PMC4671682/figure/pone.0144142.g006/) — photographie comparative, consultée. CC BY 4.0, crédit Manzur et coll. et PLOS ONE, redimensionnement et conversion WebP.

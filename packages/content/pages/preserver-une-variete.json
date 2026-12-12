@@ -75,6 +75,49 @@
       }
     },
     {
+      "id": "hasard-et-diversite",
+      "icon": "plant",
+      "title": {
+        "fr": "Le hasard change un lot",
+        "en": "Chance can change a seed lot"
+      },
+      "text": {
+        "fr": "Si tu gardes très peu de plants, une version rare d’un gène peut disparaître par hasard. On appelle cela la dérive génétique.",
+        "en": "If you save seed from very few plants, a rare version of a gene may disappear by chance. This is called genetic drift."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Plusieurs parents · garde des graines de plusieurs plants qui correspondent à la variété.",
+            "en": "Several parents · save seed from several plants that fit the variety."
+          },
+          {
+            "fr": "Lots distincts · étiquette-les si tu veux suivre chaque famille.",
+            "en": "Separate lots · label them if you want to track each family."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Une génération ne transmet qu’un échantillon de la diversité présente. La dérive résulte du hasard d’échantillonnage. La sélection favorise certains traits, tandis qu’un pollen étranger introduit du matériel génétique. Le guide de conservation de l’IPGRI distingue ces mécanismes. Le nombre de plants utile dépend de la diversité du lot à conserver et de l’objectif.",
+          "en": "Each generation passes on a sample of the diversity present. Drift comes from random sampling. Selection favours particular traits, while outside pollen introduces genetic material. The IPGRI genebank guide distinguishes these mechanisms. How many plants to keep depends on the diversity of the seed lot and the aim."
+        },
+        "sources": [
+          {
+            "label": "IPGRI, Molecular markers for genebank management",
+            "url": "https://cropgenebank.sgrp.cgiar.org/images/file/learning_space/technicalbulletin10.pdf#page=68",
+            "grade": "B"
+          },
+          {
+            "label": "Centre for Genetic Resources, Wageningen, Conservation des piments",
+            "url": "https://www.wur.nl/en/cgn/plant/crop-collections/fruit-vegetables/pepper",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "tri",
       "icon": "magnifier",
       "title": { "fr": "Trie tes plants" },

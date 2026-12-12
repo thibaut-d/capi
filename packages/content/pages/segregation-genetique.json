@@ -38,6 +38,48 @@
       }
     },
     {
+      "id": "deux-versions-pareilles-ou-differentes",
+      "icon": "science",
+      "title": {
+        "fr": "Deux versions d’un même gène",
+        "en": "Two versions of one gene"
+      },
+      "text": {
+        "fr": "Pour un gène, deux versions identiques donnent un plant homozygote à cet endroit. Deux versions différentes donnent un plant hétérozygote à cet endroit.",
+        "en": "For a gene, two identical copies make the plant homozygous there. Two different copies make it heterozygous there."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "RR ou rr · deux versions identiques.",
+            "en": "RR or rr · two identical versions."
+          },
+          {
+            "fr": "Rr · deux versions différentes.",
+            "en": "Rr · two different versions."
+          },
+          {
+            "fr": "Dans le carré F2 · les cases donnent des chances à chaque graine.",
+            "en": "In the F2 square · the boxes show the odds for each seed."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Ces mots concernent le gène considéré, appelé locus quand on désigne son emplacement. Le carré de Punnett montré sur la page dénombre les associations possibles à partir des deux parents. Ses proportions ne sont pas un quota pour quatre graines. Le modèle simple suppose un gène avec deux allèles et leur ségrégation mendélienne.",
+          "en": "These words refer to the gene under discussion, called a locus when referring to its position. The Punnett square on this page shows the combinations possible from two parents. Its proportions do not set a quota for four seeds. The simple model assumes one gene with two alleles and Mendelian segregation."
+        },
+        "sources": [
+          {
+            "label": "Cornell Small Farms, Selection and Plant Breeding",
+            "url": "https://smallfarms.cornell.edu/2019/10/on-farm-variety-improvement-part-ii-selection-and-plant-breeding/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "version-cachee",
       "icon": "eye",
       "title": { "fr": "Une version en cache une autre" },

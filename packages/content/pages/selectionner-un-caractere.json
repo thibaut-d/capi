@@ -95,6 +95,49 @@
       }
     },
     {
+      "id": "heritabilite-et-milieu",
+      "icon": "magnifier",
+      "title": {
+        "fr": "L’héritabilité dépend du groupe",
+        "en": "Heritability depends on the group"
+      },
+      "text": {
+        "fr": "L’héritabilité mesure la part des différences entre plants liée aux différences génétiques dans un groupe et des conditions donnés. Change le groupe ou les conditions et le chiffre peut changer.",
+        "en": "Heritability measures the share of variation among plants associated with genetic differences in a given group and set of conditions. Change the group or the conditions and the figure may change."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Dans un essai · compare plusieurs plants et plusieurs répétitions.",
+            "en": "In a trial · compare several plants and replicate observations."
+          },
+          {
+            "fr": "Pour choisir des parents · regarde aussi ce qui se retrouve dans leurs descendants.",
+            "en": "When choosing parents · check what also appears in their offspring."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le cours d’Iowa State distingue l’héritabilité au sens large, qui retient toute la variation génétique estimée, et au sens strict, qui retient sa part additive. Lee et coll. estiment une héritabilité fondée sur des marqueurs dans une collection d’annuum observée sous serre, avec des scores de croissance et de reprise au froid. La valeur concerne la population et les conditions étudiées. Elle ne s’applique pas à un plant isolé.",
+          "en": "The Iowa State course distinguishes broad-sense heritability, covering all estimated genetic variance, from narrow-sense heritability, covering the additive share. Lee and colleagues estimated marker-based heritability in a greenhouse annuum collection with scores for growth and recovery in cold conditions. The estimate applies to the population and conditions studied. It does not apply to a single plant."
+        },
+        "sources": [
+          {
+            "label": "Iowa State University, Inheritance of Quantitative Traits",
+            "url": "https://iastate.pressbooks.pub/cropgenetics/chapter/inheritance-of-quantitative-traits-2/",
+            "grade": "B"
+          },
+          {
+            "label": "Lee et coll., Sélection et tolérance au froid chez C. annuum",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13629056/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
       "id": "trier-semer-recommencer",
       "icon": "lineage",
       "title": { "fr": "Trier, semer, recommencer" },
@@ -112,6 +155,53 @@
         "text": { "fr": "Gomes et collègues (2025, A) : 20 plants F1 cultivés, graines F2 semées en pots en serre, 200 plants F2 cultivés jusqu'à la fruitaison, 30 progénitures choisies d'après la hauteur de plante la plus basse et les cycles de floraison et de fructification tardifs, chacune de huit plants (240 en tout). Ils ont ensuite retenu 48 plants d'après les mesures, puis 30 d'après mesures et descriptions réunies. L'essai s'arrête à cette génération : il ne montre pas de variété stabilisée. Pour la suite, voir « Stabiliser une variété »." },
         "sources": [
           { "label": "Gomes et al. 2025, Selection Strategy for Breeding Pepper Lines with Ornamental Potential, Horticulturae 11(7), 789", "url": "https://www.mdpi.com/2311-7524/11/7/789/htm", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "choisir-dans-une-population",
+      "icon": "plant",
+      "title": {
+        "fr": "Plusieurs plants, plus de choix",
+        "en": "More plants, more choice"
+      },
+      "text": {
+        "fr": "Une population de piments peut contenir des plants assez différents. Compare plusieurs plants sur le même trait avant de choisir ceux dont tu gardes les graines.",
+        "en": "A pepper population can contain quite different plants. Compare several plants for the same trait before choosing which ones to save seed from."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Exemple · pour des fruits plus précoces, note leur première maturité.",
+            "en": "Example · for earlier fruit, record the first ripe fruit."
+          },
+          {
+            "fr": "Compare à conditions égales · même date de semis et même conduite.",
+            "en": "Compare in similar conditions · same sowing date and care."
+          },
+          {
+            "fr": "Préserve le choix · garde plusieurs familles utiles quand elles diffèrent.",
+            "en": "Keep your options · retain several useful families when they differ."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell explique que la sélection utilise les différences déjà présentes dans une population ou créées par un croisement. Dans un exemple de recherche, Ortega-Albero et coll. ont constitué une population à partir de huit parents de deux espèces cultivées et mesuré une diversité de caractères. Le nombre de plants à cultiver dépend du trait recherché, de sa fréquence et de la place disponible.",
+          "en": "Cornell explains that selection uses differences already in a population or introduced by a cross. In a research example, Ortega-Albero and colleagues built a population from eight parents of two cultivated species and measured a range of traits. The number of plants to grow depends on the target trait, its frequency and available space."
+        },
+        "sources": [
+          {
+            "label": "Cornell Small Farms, Selection and Plant Breeding",
+            "url": "https://smallfarms.cornell.edu/2019/10/on-farm-variety-improvement-part-ii-selection-and-plant-breeding/",
+            "grade": "B"
+          },
+          {
+            "label": "Ortega-Albero et coll., Une population de piments issue de huit parents",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41122667/",
+            "grade": "A"
+          }
         ]
       }
     },
