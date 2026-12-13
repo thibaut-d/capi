@@ -4046,3 +4046,49 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Écran : choisir-une-tente / en-hauteur
 - Taille : 1200 × 900
 - Prompt : Une tente ouverte avec une lampe suspendue, une gaine d’extraction et un piment en pot.
+
+## Illustrations des cours · 2026-12-13
+
+65 écrans enrichis dans 45 cours, dont 37 sans illustration auparavant. [Inventaire et prochaines priorités](docs/content/illustrations-guide-2026-12-13.md). Les crédits, licences et prompts complets figurent dans le manifeste.
+
+### guide/goutte-a-goutte/goutteur.webp
+- Statut : done — public-domain · Alan.ca
+- Écran : cultiver-dans-des-billes-d-argile / ou-les-mettre, goutte-a-goutte / le-principe
+- Taille : 1200 × 800
+- Sujet : Une goutte se forme au bout d’un goutteur au-dessus de billes d’argile.
+
+### guide/goutte-a-goutte/comparer-les-debits.webp
+- Statut : done — generated · Brindilo
+- Écran : goutte-a-goutte / mesurer
+- Taille : 960 × 1200
+- Sujet : Sous trois goutteurs, le verre de droite a reçu beaucoup moins d’eau que les deux autres.
+
+### guide/aerer-une-serre/porte-et-toit.webp
+- Statut : done — generated · Brindilo
+- Écran : aerer-une-serre / porte-et-toit, cultiver-sous-serre / aerer, serre-ouverte-en-ete / ouvre-largement
+- Taille : 960 × 1200
+- Sujet : La porte de la serre et deux fenêtres sur le toit sont ouvertes.
+
+### guide/connaitre-son-sol-le-test-du-bocal/trois-couches.webp
+- Statut : done — generated · Brindilo
+- Écran : connaitre-son-sol-le-test-du-bocal / ce-que-c-est
+- Taille : 960 × 1200
+- Sujet : Sous l’eau du bocal, trois couches se distinguent. Les grains les plus gros sont au fond.
+
+### guide/pickles-de-piments/mise-en-bocal.webp
+- Statut : done — CC0 · Nutrition, Food Safety & Health
+- Écran : pickles-de-piments / deux-facons
+- Taille : 943 × 1200
+- Sujet : Un entonnoir à large ouverture repose sur un bocal rempli de morceaux de piments verts et orange.
+
+### guide/fertiliser-en-terreau/engrais-dans-arrosoir.webp
+- Statut : done — generated · Brindilo
+- Écran : fertiliser-en-terreau / ensuite
+- Taille : 960 × 1200
+- Sujet : Une jardinière gantée verse de l’engrais liquide dans l’eau d’un arrosoir.
+
+### guide/temperature-du-sol/sonde-en-terre.webp
+- Statut : done — generated · Brindilo
+- Écran : temperature-du-sol / mesure
+- Taille : 960 × 1200
+- Sujet : La sonde du thermomètre est enfoncée dans la terre près du jeune piment.
