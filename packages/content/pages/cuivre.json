@@ -321,6 +321,49 @@
       }
     },
     {
+      "id": "aluminium-et-sol-acide",
+      "icon": "science",
+      "title": {
+        "fr": "Quand le sol est très acide",
+        "en": "When soil is very acidic"
+      },
+      "text": {
+        "fr": "Un sol très acide peut libérer plus d’aluminium dans l’eau du sol. Les jeunes racines peuvent alors moins s’allonger.",
+        "en": "Very acidic soil can release more aluminium into soil water. Young roots may then grow less."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Racines courtes · observe aussi l’humidité, le tassement et le pH. Le signe seul ne confirme pas l’aluminium.",
+            "en": "Short roots · check moisture, compaction and pH as well. Short roots alone do not confirm aluminium."
+          },
+          {
+            "fr": "Cuivre · c’est un oligoélément utile à faible quantité. Son excès se vérifie séparément, notamment si un produit cuprique a déjà été utilisé.",
+            "en": "Copper · this is a trace nutrient needed in small amounts. Check excess separately, especially where a copper product has already been used."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le manuel du USDA décrit l’augmentation de l’aluminium échangeable et les limites à la croissance dans des sols fortement acides. L’analyse peut préciser le pH et le pouvoir tampon avant un amendement calcaire. Le traitement d’un excès de cuivre ne se déduit pas de cette relation avec l’aluminium.",
+          "en": "The USDA manual describes increased exchangeable aluminium and growth limitations in strongly acidic soils. Testing can establish pH and buffering capacity before liming. A response to excess copper cannot be inferred from this aluminium relationship."
+        },
+        "sources": [
+          {
+            "label": "USDA NRCS, Acidité du sol et aluminium",
+            "url": "https://www.nrcs.usda.gov/sites/default/files/2022-10/National-Agronomy-Manual.pdf#page=62",
+            "grade": "B"
+          },
+          {
+            "label": "University of Missouri Extension, Nutrition du sol et chaulage",
+            "url": "https://extension.missouri.edu/publications/mg4",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "securite",
       "icon": "glove",
       "title": {

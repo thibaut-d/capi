@@ -179,7 +179,10 @@
     },
     {
       "id": "collemboles-ronds-ou-allonges",
-      "image": "guide/vie-biologique-du-sol/folsomia-candida.webp",
+      "comparison": [
+        { "image": "guide/vie-biologique-du-sol/folsomia-candida.webp", "label": { "fr": "Allongé", "en": "Slender" } },
+        { "image": "guide/vie-biologique-du-sol/dicyrtomina-ornata.webp", "label": { "fr": "Globulaire", "en": "Globular" } }
+      ],
       "icon": "magnifier",
       "title": {
         "fr": "Collemboles ronds ou allongés",
@@ -197,8 +200,8 @@
             "en": "Folsomia candida · the photo shows a slender, pale, almost transparent body."
           },
           {
-            "fr": "Globulaires · l’abdomen arrondi se voit à la loupe.",
-            "en": "Globular forms · a hand lens shows the rounded abdomen."
+            "fr": "Dicyrtomina ornata · l’abdomen arrondi et tacheté se voit sur la deuxième photo.",
+            "en": "Dicyrtomina ornata · the second photograph shows its rounded, patterned abdomen."
           },
           {
             "fr": "Trapus ou élancés · compare avec la longueur des antennes et des pattes.",
@@ -208,8 +211,8 @@
       },
       "details": {
         "text": {
-          "fr": "Folsomia candida est un Isotomidae étudié en laboratoire. Il broute des filaments de champignons et se rencontre dans différents habitats riches en matière organique. Le guide de Colorado State illustre des Poduromorpha souvent trapus, des Entomobryomorpha souvent allongés et des Symphypleona plus globulaires. Il situe aussi Orchesella et Sinella parmi les Entomobryomorpha. Selon la classification, Orchesella est placé dans les Orchesellidae ou dans un sous-groupe des Entomobryidae. Une photo du corps aide au tri sans suffire à nommer l’espèce. Photo d’Andy Murray redimensionnée et convertie en WebP.",
-          "en": "Folsomia candida is an isotomid studied in laboratories. It grazes fungal filaments and occurs across several habitats rich in organic material. The Colorado State guide illustrates typically stout Poduromorpha, often slender Entomobryomorpha and more globular Symphypleona. It places Orchesella and Sinella in Entomobryomorpha. Classifications place Orchesella in Orchesellidae or in a subgroup of Entomobryidae. A body photograph helps narrow down the group but cannot establish a species. Andy Murray photograph resized and converted to WebP."
+          "fr": "Folsomia candida est un Isotomidae étudié en laboratoire. Il broute des filaments de champignons et se rencontre dans différents habitats riches en matière organique. Le guide de Colorado State illustre des Poduromorpha souvent trapus, des Entomobryomorpha souvent allongés et des Symphypleona plus globulaires. Il situe aussi Orchesella et Sinella parmi les Entomobryomorpha. Selon la classification, Orchesella est placé dans les Orchesellidae ou dans un sous-groupe des Entomobryidae. Une photo du corps aide au tri sans suffire à nommer l’espèce. Photos de Folsomia et Dicyrtomina d’Andy Murray converties en WebP.",
+          "en": "Folsomia candida is an isotomid studied in laboratories. It grazes fungal filaments and occurs across several habitats rich in organic material. The Colorado State guide illustrates typically stout Poduromorpha, often slender Entomobryomorpha and more globular Symphypleona. It places Orchesella and Sinella in Entomobryomorpha. Classifications place Orchesella in Orchesellidae or in a subgroup of Entomobryidae. A body photograph helps narrow down the group but cannot establish a species. Andy Murray photographs of Folsomia and Dicyrtomina converted to WebP."
         },
         "sources": [
           {
@@ -231,6 +234,59 @@
             "label": "Zhang et coll., Révision des Orchesellidae",
             "url": "https://www.zootax.com.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=252#page=25",
             "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "observer-sans-transporter",
+      "image": "organisms/enchytreide/hero.webp",
+      "icon": "eye",
+      "title": {
+        "fr": "Observe la faune sur place",
+        "en": "Observe soil life where it is"
+      },
+      "text": {
+        "fr": "Soulève un peu de litière humide ou laisse un morceau de bois dans un endroit ombragé. Tu peux y observer de petits animaux avant de remettre la litière en place.",
+        "en": "Lift a little moist litter or leave a piece of wood in a shady spot. Watch for small animals, then put the litter back."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Collemboles · regarde s’ils sautent, puis compare la forme du corps et les antennes.",
+            "en": "Springtails · see whether they jump, then compare body shape and antennae."
+          },
+          {
+            "fr": "Vers blancs · certains sont des enchytréides. Les vers Grindal élevés en aquariophilie appartiennent à ce groupe, qui comprend plusieurs espèces.",
+            "en": "White worms · some are enchytraeids. Grindal worms raised by aquarium keepers belong to this group, which contains many species."
+          },
+          {
+            "fr": "Sous une loupe · regarde aussi l’endroit où l’animal se nourrit. Les indices du plant aident à distinguer un décomposeur d’un ravageur.",
+            "en": "Under a hand lens · also watch where the animal feeds. Clues on the plant help distinguish a decomposer from a pest."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’Atlas européen décrit une diversité de collemboles et d’enchytréides. Les protocoles de laboratoire de l’OCDE et du Canada élèvent des espèces identifiées pour mesurer un effet sur leur survie ou leur reproduction. Le guide EAZA situe les vers Grindal dans un usage d’aquariophilie. Ces usages ne mesurent pas l’effet d’un élevage introduit dans un pot de piment.",
+          "en": "The European atlas describes a range of springtails and enchytraeids. OECD and Canadian laboratory protocols rear identified species to measure effects on survival or reproduction. EAZA describes Grindal worms in an aquarium context. Those uses do not measure the effect of introducing a culture to a pepper pot."
+        },
+        "sources": [
+          {
+            "label": "Centre commun de recherche de l’UE, Atlas de la biodiversité du sol",
+            "url": "https://esdac.jrc.ec.europa.eu/Library/Maps/Biodiversity_Atlas/Documents/Biodiversity_Atlas.pdf#page=105",
+            "grade": "B"
+          },
+          {
+            "label": "OCDE, Essai sur la reproduction des collemboles",
+            "url": "https://www.oecd.org/en/publications/test-no-232-collembolan-reproduction-test-in-soil_9789264264601-en.html",
+            "grade": "B"
+          },
+          {
+            "label": "EAZA, Vers Grindal en aquariophilie",
+            "url": "https://media.eaza.net/uploads/2024_Parosphromenus_EAZA_Best_Practice_Guidelines_Approved_doi_7948839010.pdf#page=51",
+            "grade": "C"
           }
         ]
       }

@@ -138,6 +138,53 @@
       }
     },
     {
+      "id": "climat-au-fil-des-stades",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Climat au fil des stades",
+        "en": "Climate through the growth stages"
+      },
+      "text": {
+        "fr": "Le semis, le jeune plant et la fleur n’ont pas le même besoin. Note surtout quand ton installation change de température ou d’humidité.",
+        "en": "Seeds, young plants and flowers have different needs. Notice when temperature or humidity changes in your setup."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Germination · mesure la température dans le terreau, là où se trouve la graine.",
+            "en": "Germination · measure temperature in the mix, where the seed is."
+          },
+          {
+            "fr": "Jeune plant · après la levée, regarde la lumière reçue, l’humidité du support et les écarts entre jour et nuit.",
+            "en": "Young plant · after emergence, check light, mix moisture and differences between day and night."
+          },
+          {
+            "fr": "Floraison et fruits · note les fortes chaleurs et les nuits fraîches. Compare-les avec la chute des fleurs et la prise des jeunes fruits.",
+            "en": "Flowers and fruit · note hot spells and cool nights. Compare them with flower drop and fruit set."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le guide de serre de l’Alberta distingue établissement des racines, croissance et mise à fruit. Une plage publiée pour un poivron conduit sous abri dépend aussi du rayonnement et du matériel. La durée du jour, les températures de jour et de nuit et le stade ne se remplacent pas les uns les autres.",
+          "en": "Alberta’s greenhouse guide distinguishes root establishment, growth and fruit set. A published range for greenhouse sweet pepper also depends on radiation and equipment. Day length, day and night temperatures and growth stage describe different things."
+        },
+        "sources": [
+          {
+            "label": "Gouvernement de l’Alberta, Production de poivrons sous serre",
+            "url": "https://www.alberta.ca/production-of-sweet-bell-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, Légumes sous serre au fil des saisons",
+            "url": "https://www.rhs.org.uk/vegetables/growing-in-greenhouse",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "la-nuit",
       "icon": "snowflake",
       "title": {
@@ -180,6 +227,53 @@
           {
             "label": "UC IPM, Poor pollination (peppers)",
             "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-abri-quatre-saisons",
+      "icon": "calendar",
+      "title": {
+        "fr": "Un abri au fil des saisons",
+        "en": "Shelter through the seasons"
+      },
+      "text": {
+        "fr": "Un abri non chauffé prolonge la saison. Pour un piment sur place en hiver, vérifie si le coin reste réellement hors gel la nuit.",
+        "en": "An unheated shelter extends the season. If you want to keep a pepper there over winter, check whether the spot stays frost-free at night."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Printemps · ouvre au soleil et protège les jeunes plants pendant les nuits froides.",
+            "en": "Spring · ventilate on sunny days and protect seedlings on cold nights."
+          },
+          {
+            "fr": "Été · ouvre et ombre si la serre chauffe trop. En automne, regarde les nuits avant de prolonger la récolte.",
+            "en": "Summer · ventilate and shade if it gets too hot. In autumn, check nights before trying to extend the harvest."
+          },
+          {
+            "fr": "Hiver · décide si l’objectif est de garder le plant vivant ou de le faire produire. Une serre chauffée et une protection passive ne donnent pas le même climat.",
+            "en": "Winter · decide whether you want to keep a plant alive or keep it producing. Heated and passive shelters provide different conditions."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les guides RHS et North Carolina State séparent les usages selon la saison, dont plantation de piments en serre non chauffée à la belle saison, ventilation lors des journées ensoleillées et prolongation avec un abri. Une mesure des minima dans l’abri est plus utile que son appellation pour décider d’un hivernage.",
+          "en": "RHS and North Carolina State distinguish seasonal uses, including peppers in an unheated greenhouse in warm months, ventilation on sunny days and ways to extend the season with shelter. The actual night minima are more useful than the shelter’s label for deciding where to overwinter."
+        },
+        "sources": [
+          {
+            "label": "RHS, Légumes sous serre au fil des saisons",
+            "url": "https://www.rhs.org.uk/vegetables/growing-in-greenhouse",
+            "grade": "B"
+          },
+          {
+            "label": "North Carolina State Extension, Prolonger la saison sous abri",
+            "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/appendix-e-season-extenders-and-greenhouses",
             "grade": "B"
           }
         ]

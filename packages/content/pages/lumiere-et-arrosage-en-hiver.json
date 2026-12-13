@@ -367,6 +367,44 @@
           }
         ]
       }
+    },
+    {
+      "id": "sous-led-regarder-la-motte",
+      "icon": "drop",
+      "title": {
+        "fr": "Sous LED, vérifie la motte",
+        "en": "Under LEDs, check the root ball"
+      },
+      "text": {
+        "fr": "Après un changement de lumière, regarde le temps que le pot met à sécher. Le nombre de watts inscrit sur la lampe ne donne pas une dose d’eau.",
+        "en": "After changing the light, check how long the pot takes to dry. Lamp wattage does not give a watering amount."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Même pot · compare son poids et l’humidité au cœur de la motte à différents moments.",
+            "en": "Same pot · compare its weight and moisture inside the root ball at different times."
+          },
+          {
+            "fr": "Plus de lumière ou de chaleur · reviens vérifier plus tôt. Un petit pot et une grande plante peuvent changer la fréquence d’arrosage.",
+            "en": "More light or warmth · check again sooner. A small pot and a large plant can change watering frequency."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’Alberta ajuste l’irrigation des poivrons de serre à la lumière, au plant et au système de culture. La puissance consommée et la lumière reçue au sommet des feuilles sont distinctes. Dans un pot, l’air, la taille du plant et le substrat changent le séchage.",
+          "en": "Alberta adjusts greenhouse pepper irrigation for light, plants and the growing system. Power consumption and light reaching leaf height are different. In a pot, air, plant size and the mix all affect drying."
+        },
+        "sources": [
+          {
+            "label": "Gouvernement de l’Alberta, Production de poivrons sous serre",
+            "url": "https://www.alberta.ca/production-of-sweet-bell-peppers",
+            "grade": "B"
+          }
+        ]
+      }
     }
   ]
 }

@@ -174,6 +174,49 @@
       }
     },
     {
+      "id": "pochonia-et-trichoderma",
+      "icon": "science",
+      "title": {
+        "fr": "Pochonia et Trichoderma",
+        "en": "Pochonia and Trichoderma"
+      },
+      "text": {
+        "fr": "Ces champignons peuvent être étudiés autour des racines pour des raisons différentes. Leur présence dans une plante n’établit pas à elle seule une protection.",
+        "en": "These fungi can be studied around roots for different reasons. Finding one in a plant does not establish protection on its own."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pochonia · certains travaux mesurent sa présence dans ou sur les racines, et d’autres étudient son lien avec des nématodes à galles.",
+            "en": "Pochonia · some research measures its presence in or on roots, and other work studies its relationship to root-knot nematodes."
+          },
+          {
+            "fr": "Trichoderma · compare l’espèce, la souche et l’objectif de l’essai. Les travaux sur la croissance ne démontrent pas toujours un effet sur une maladie.",
+            "en": "Trichoderma · compare the species, strain and trial objective. Growth measurements do not always show a disease effect."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Ceiro-Catasú et coll. ont comparé la présence de Pochonia dans les racines, à leur surface et dans le substrat, dont en présence de poivron. Le degré de présence varie selon l’hôte et la souche. Le lien avec les nématodes à galles doit être vérifié par un essai avec le ravageur mesuré.",
+          "en": "Ceiro-Catasú and colleagues compared Pochonia inside roots, on their surface and in the medium, including with sweet pepper. Its presence differed by host and strain. A link to root-knot nematode management should be checked in a trial that measures the pest."
+        },
+        "sources": [
+          {
+            "label": "Ceiro-Catasú et coll., Pochonia chez les Solanacées et Cucurbitacées",
+            "url": "https://archivo.revistas.ucr.ac.cr/index.php/agromeso/article/download/45506/47697/191416#page=1",
+            "grade": "A"
+          },
+          {
+            "label": "Consiglio Nazionale delle Ricerche, Interaction de Pochonia avec les racines de Capsicum",
+            "url": "https://iris.cnr.it/handle/20.500.14243/414907",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
       "id": "les-bacteries",
       "icon": "dna",
       "title": {
@@ -201,6 +244,105 @@
           {
             "label": "Characterization of native plant growth promoting rhizobacteria and their anti-oomycete potential against Phytophthora capsici affecting chilli pepper (Capsicum annum L.), Scientific Reports 2020",
             "url": "https://doi.org/10.1038/s41598-020-69410-3",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-nom-et-la-souche",
+      "icon": "label",
+      "title": {
+        "fr": "Lis le nom et la souche",
+        "en": "Read the name and strain"
+      },
+      "text": {
+        "fr": "Deux produits qui citent le même genre de bactérie peuvent avoir des usages différents. Pour comparer une étude et un sac, lis aussi la souche et la culture étudiée.",
+        "en": "Two products listing the same bacterial genus can have different uses. When comparing a study with a label, check the strain and crop too."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pseudomonas et Bacillus · des souches ont été comparées sur des plantules de jalapeño et de poivron, en conditions contrôlées.",
+            "en": "Pseudomonas and Bacillus · strains were compared on jalapeño and sweet pepper seedlings under controlled conditions."
+          },
+          {
+            "fr": "Streptomyces · certaines souches ont un usage de protection des plantes. Le nom du genre ne suffit pas pour le choisir.",
+            "en": "Streptomyces · some strains have plant protection uses. The genus name alone does not determine use."
+          },
+          {
+            "fr": "QST 713 · c’est l’identifiant d’une souche, évaluée sous différents noms de Bacillus. Vérifie l’étiquette du produit et son usage.",
+            "en": "QST 713 · this identifies a strain assessed under different Bacillus names. Check the product label and use."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’étude sur deux Capsicum compare des souches de Pseudomonas, Bacillus et d’autres bactéries, parfois avec des champignons mycorhiziens. Les résultats se rapportent aux plants et aux conditions étudiés. L’évaluation EFSA retient QST 713, anciennement nommé Bacillus subtilis et réévalué taxonomiquement. Bt vise certaines larves et Beauveria agit par contact. Leurs usages se lisent séparément.",
+          "en": "The study on two Capsicum cultivars compares Pseudomonas, Bacillus and other bacterial strains, sometimes with mycorrhizal fungi. Results apply to the plants and conditions tested. The EFSA assessment keeps the strain identifier QST 713, formerly named Bacillus subtilis and later reclassified. Bt targets certain larvae and Beauveria acts by contact. Their uses are distinct."
+        },
+        "sources": [
+          {
+            "label": "Essai de rhizobactéries sur deux piments, Revista de Biología Tropical",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/29054549/",
+            "grade": "A"
+          },
+          {
+            "label": "EFSA, Réexamen de la souche QST 713",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7818626/pdf/#page=7",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell IPM, Procédés de biocontrôle",
+            "url": "https://cals.cornell.edu/integrated-pest-management/eco-resilience/biocontrol/biocontrol-biology/biopesticides",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "conserver-et-comparer-inoculant",
+      "icon": "label",
+      "title": {
+        "fr": "Conserve et compare le produit",
+        "en": "Store and compare the product"
+      },
+      "text": {
+        "fr": "Vérifie sa date et les conditions sur le sac. Pour juger un effet, compare des plants du même lot dans les mêmes conditions.",
+        "en": "Check its date and storage conditions on the pack. To assess an effect, compare plants from the same batch in the same conditions."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Avant usage · lis température, humidité et fermeture du sachet. Les conditions peuvent changer après ouverture.",
+            "en": "Before use · read the temperature, moisture and sealing instructions. They may change after opening."
+          },
+          {
+            "fr": "Témoin · garde des plants comparables sans le produit, avec le même terreau, la même eau et la même lumière.",
+            "en": "Control · keep similar plants without the product, with the same mix, water and light."
+          },
+          {
+            "fr": "Observation · choisis un signe, par exemple la reprise ou le nombre de feuilles. Une différence sur un seul plant peut venir d’autre chose.",
+            "en": "Observation · choose a measure such as recovery after planting or leaf count. A change in one plant may have another cause."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "La formulation, la souche et le stockage influencent le nombre de cellules viables. Ce nombre et l’efficacité mesurée sur la plante sont deux critères distincts. Un petit comparatif peut aider à juger une situation, avec plus d’un plant, des conditions semblables et un témoin. Il ne valide pas tous les usages inscrits sur une étiquette.",
+          "en": "Formulation, strain and storage affect how many cells remain viable. That count and the measured plant response are distinct. A small comparison can help assess one situation if it uses several plants, similar conditions and a control. It does not validate all uses on a label."
+        },
+        "sources": [
+          {
+            "label": "Revue sur la viabilité et la formulation des inoculants bactériens",
+            "url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1751-7915.12880",
+            "grade": "C"
+          },
+          {
+            "label": "Ceiro-Catasú et coll., Comparaison d’isolats et de plantes hôtes",
+            "url": "https://archivo.revistas.ucr.ac.cr/index.php/agromeso/article/download/45506/47697/191416#page=1",
             "grade": "A"
           }
         ]

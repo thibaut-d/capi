@@ -223,6 +223,44 @@
       }
     },
     {
+      "id": "bleu-rouge-et-rouge-lointain",
+      "icon": "sun",
+      "title": {
+        "fr": "Bleu, rouge et rouge lointain",
+        "en": "Blue, red and far-red"
+      },
+      "text": {
+        "fr": "Lis les bandes et la quantité de lumière mesurée. Une lampe qualifiée de spectre complet peut avoir une répartition différente d’une autre.",
+        "en": "Check the wavebands and measured amount of light. Two lamps called full spectrum can distribute light differently."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Bleu et rouge · des essais les comparent avec d’autres bandes sur de jeunes poivrons. La forme et la croissance des plants peuvent changer.",
+            "en": "Blue and red · seedling trials compare them with other wavebands. Plant shape and growth can change."
+          },
+          {
+            "fr": "Rouge lointain · sa part dépend du spectre. Pour comparer des mesures, vérifie si le capteur compte aussi les photons au-delà de 700 nm.",
+            "en": "Far-red · its share depends on the spectrum. For comparisons, check whether the sensor counts photons above 700 nm."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’essai sur Changchuan No. 3 a examiné des combinaisons de bandes à plusieurs âges de plantules. Les résultats d’un éclairage particulier sur plantules ne donnent pas un ratio universel de couleurs pour améliorer une récolte sous serre. Le spectre et le nombre total de photons sont deux informations à lire ensemble.",
+          "en": "The Changchuan No. 3 trial compared combinations of wavebands at several seedling ages. Results for one lighting setup on seedlings do not establish a universal colour ratio for greenhouse yield. Read spectrum and total photon amount together."
+        },
+        "sources": [
+          {
+            "label": "Étude de spectres LED sur jeunes poivrons Changchuan No. 3",
+            "url": "https://www.mdpi.com/2311-7524/11/10/1161",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
       "id": "heures-et-chiffres",
       "icon": "clock",
       "title": {

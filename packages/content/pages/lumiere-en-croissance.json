@@ -162,6 +162,53 @@
       }
     },
     {
+      "id": "observer-la-lumiere-par-stade",
+      "icon": "sun",
+      "title": {
+        "fr": "La lumière selon le stade",
+        "en": "Light by growth stage"
+      },
+      "text": {
+        "fr": "Regarde la plante et la lumière qu’elle reçoit au niveau des feuilles. La même lampe peut éclairer différemment un semis et un plant adulte.",
+        "en": "Check the plant and the light reaching leaf height. The same lamp can light a seedling and a mature plant differently."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Après la levée · donne de la lumière aux premières feuilles. Mesure à la hauteur des plantules si tu règles une lampe.",
+            "en": "After emergence · give the first leaves light. If you adjust a lamp, measure at seedling height."
+          },
+          {
+            "fr": "En croissance · contrôle aussi les bords éclairés, puis la hauteur quand le plant monte.",
+            "en": "In growth · check light at the edges too, then check height again as the plant grows."
+          },
+          {
+            "fr": "En fruits · cumule lumière naturelle et lampe sur la journée. Compare la quantité au niveau des feuilles et l’état du plant.",
+            "en": "In fruit · count daylight and supplemental light across the day. Compare light at leaf level with plant condition."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les essais sur plantules mesurent le PPFD au sommet des feuilles et précisent la durée d’éclairage. En floraison et récolte sous serre, l’Alberta décrit aussi les effets de la lumière et de la charge en fruits. Une valeur d’essai, sans durée ni distance, ne constitue pas un réglage par stade pour toute installation.",
+          "en": "Seedling trials measure PPFD at leaf height and state the lighting duration. For flowering and production, Alberta also describes effects of light and fruit load. A trial value alone, without duration or distance, does not establish a setting for every stage and installation."
+        },
+        "sources": [
+          {
+            "label": "Étude de spectres LED sur jeunes poivrons Changchuan No. 3",
+            "url": "https://www.mdpi.com/2311-7524/11/10/1161",
+            "grade": "A"
+          },
+          {
+            "label": "Gouvernement de l’Alberta, Production de poivrons sous serre",
+            "url": "https://www.alberta.ca/production-of-sweet-bell-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "les-heures",
       "icon": "clock",
       "title": {

@@ -120,6 +120,58 @@
       }
     },
     {
+      "id": "chaleur-humidite-et-secheresse",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Chaleur, humidité et sécheresse",
+        "en": "Heat, humidity and drought"
+      },
+      "text": {
+        "fr": "Compare le risque qui te concerne. Un piment peut garder de belles feuilles et pourtant perdre des fleurs pendant une période chaude.",
+        "en": "Compare the risk that matters where you grow. A pepper can keep healthy-looking leaves and still drop flowers during a hot spell."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Chaleur · une étude de pollen compare la reproduction de plusieurs Capsicum. Le résultat ne décrit pas la tenue de la plante entière.",
+            "en": "Heat · a pollen study compared reproduction among Capsicum. It does not describe the performance of the whole plant."
+          },
+          {
+            "fr": "Humidité · précise la durée des feuilles mouillées et le renouvellement de l’air, surtout dans un abri.",
+            "en": "Humidity · consider how long leaves stay wet and whether air is renewed, especially under cover."
+          },
+          {
+            "fr": "Sécheresse · des essais trouvent des écarts de récolte entre cultivars. Vérifie le volume de racines, la durée de stress et le rendement mesuré.",
+            "en": "Drought · trials find yield differences among cultivars. Check root volume, stress duration and the yield measure used."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’étude comparant sept génotypes de Capsicum mesure germination et croissance du tube pollinique sous différentes températures. Une autre compare des cultivars de Capsicum annuum sous déficit d’eau et mesure le rendement. Les caractères de reproduction et de rendement ne décrivent pas une résistance universelle à la chaleur, à l’humidité ou au manque d’eau.",
+          "en": "A study of seven Capsicum genotypes measured pollen germination and pollen tube growth at different temperatures. Another compared Capsicum annuum cultivars under water deficit and measured yield. Reproductive and yield traits do not establish universal resistance to heat, humidity or drought."
+        },
+        "sources": [
+          {
+            "label": "Étude de tolérance thermique du pollen de Capsicum",
+            "url": "https://www.cavs.msstate.edu/publications/docs/2007/03/3792Hort_sci_Pepper%20Pollen.pdf#page=2",
+            "grade": "A"
+          },
+          {
+            "label": "Plants, Réponses de poivrons au déficit d’eau",
+            "url": "https://www.mdpi.com/2223-7747/14/13/1934",
+            "grade": "A"
+          },
+          {
+            "label": "Gouvernement de l’Alberta, Production de poivrons sous serre",
+            "url": "https://www.alberta.ca/production-of-sweet-bell-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "l-hiver",
       "icon": "snowflake",
       "title": {

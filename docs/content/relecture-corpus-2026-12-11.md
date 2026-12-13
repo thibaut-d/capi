@@ -77,10 +77,10 @@ La quatrième passe documente les 1 012 lignes restées à relire. Le registre
 | État | Notions |
 | --- | ---: |
 | Couvertes par un guide existant | 1 481 |
-| Complétées dans les guides | 380 |
-| Partiellement couvertes | 82 |
-| À instruire | 10 |
-| Ressources, catalogue variétal ou autres chantiers en cours | 36 |
+| Complétées dans les guides | 418 |
+| Partiellement couvertes | 48 |
+| À instruire | 5 |
+| Ressources, catalogue variétal ou autres chantiers en cours | 37 |
 | Autres cultures | 36 |
 
 Trois compléments issus des fiches de diagnostic sont intégrés aux guides.
@@ -89,7 +89,7 @@ Trois compléments issus des fiches de diagnostic sont intégrés aux guides.
 - [Tige noire ou molle](../../packages/content/pages/tige-noire-ou-molle.json) précise quoi observer au collet. La base gonflée et fissurée du poivron cultivé hors sol est distinguée de la lésion humide qui s’étend. Le guide indique quand faire vérifier les racines.
 - [Botrytis](../../packages/content/pages/botrytis.json) ajoute une entrée sur l’attache du fruit. Le pédoncule brun et humide oriente l’observation vers la collerette, la texture et le duvet éventuel. Le guide [Fruits déformés](../../packages/content/pages/fruits-deformes.json) y renvoie.
 
-Les rapprochements partiels et les sujets à instruire totalisent 92 lignes. Les principaux ensembles portent sur la biologie des racines, l’eau, le climat et la conduite. Les amendements et la fertilisation ont été rapprochés par fonction, par matière et par contexte d’essai. Les recettes, la science du piquant et les notions de germination ont été rapprochées des guides et de leurs sources.
+Les rapprochements partiels et les sujets à instruire totalisent 53 lignes. Les principaux ensembles portent sur l’eau, l’hydroponie, la conduite et la biologie de la plante. Les amendements et la fertilisation ont été rapprochés par fonction, par matière et par contexte d’essai. Les recettes, la science du piquant et les notions de germination ont été rapprochées des guides et de leurs sources.
 
 ## Compléments après le premier rapprochement
 
@@ -219,6 +219,16 @@ Les rapprochements partiels et les sujets à instruire totalisent 92 lignes. Les
 - Le [catalogue des amendements](../../packages/content/pages/catalogue-des-amendements-ce-que-chaque-matiere-apporte.json) distingue poudres minérales, substances humiques et matières calcaires. Il précise ce que les sources permettent de comparer pour les tourteaux, les extraits, les fumiers et les cendres. La [lecture d’étiquette](../../packages/content/pages/lire-une-etiquette-d-engrais.json) relie le choix du produit au milieu et à la dose inscrite.
 - [Construire un sol vivant](../../packages/content/pages/construire-un-living-soil.json) donne une liste courte avant achat. Le [guide des kits](../../packages/content/pages/sol-vivant-premium-kits-melanges-et-ce-qu-ils-apportent-vraiment.json) distingue deux versions déclarées de BioTabs. [Couverts](../../packages/content/pages/couverts-vegetaux.json) situe la concurrence observée avec du trèfle sur poivron, et [Butte ou cuvette](../../packages/content/pages/butte-et-hugelkultur.json) distingue leurs fonctions face à la pluie.
 - Les guides du [compost](../../packages/content/pages/compost.json), du [fer](../../packages/content/pages/fer.json) et de la [bioponie](../../packages/content/pages/bioponie-hydroponie-organique.json) expliquent les effets de l’air, de l’eau et des matières organiques dans leurs milieux respectifs. [Piment et piquant](../../packages/content/pages/pourquoi-un-piment-pique.json) précise la différence entre composition nutritionnelle et étude de santé.
+
+## Biologie du sol et des racines
+
+- [Enzymes](../../packages/content/pages/enzymes.json) compare cellulose, lignine et chitine. [Bactéries du sol](../../packages/content/pages/les-bacteries-du-sol.json) distingue les groupes microbiens et leur rôle dans les cycles du soufre, du potassium et de l’azote. Les pages sur les [microbes alliés](../../packages/content/pages/trichoderma-et-bacteries-utiles.json) et les [stimulants racinaires](../../packages/content/pages/stimulateurs-racinaires.json) précisent ce qui dépend de la souche, du produit et de la mesure choisie.
+- [Vie biologique du sol](../../packages/content/pages/vie-biologique-du-sol.json) compare le collembole allongé Folsomia et le globulaire Dicyrtomina. Elle distingue l’observation des animaux présents dans un pot des élevages documentés pour le laboratoire ou l’aquarium. [Sol vivant](../../packages/content/pages/qu-est-ce-que-le-living-soil.json) précise ce qu’observer après une période sèche ou saturée.
+
+## Lumière, température et humidité
+
+- [Lumière en croissance](../../packages/content/pages/lumiere-en-croissance.json) explique quoi mesurer selon le stade. [Fructification](../../packages/content/pages/lumiere-en-fructification.json) précise comment comparer les bandes et la plage de mesure. Le [guide de serre](../../packages/content/pages/cultiver-sous-serre.json) rapproche les stades, les écarts jour-nuit et les choix selon les saisons.
+- [VPD](../../packages/content/pages/vpd.json) distingue transpiration et ouverture des stomates. Les guides de [stress chaud](../../packages/content/pages/stress-du-a-la-chaleur.json) et de [stress froid](../../packages/content/pages/stress-du-au-froid.json) expliquent les signes sur les feuilles et les tissus. L’[hivernage](../../packages/content/pages/hiverner-un-piment.json) traite le rocoto à part. Le nom « piment ani » reste dans le registre documentaire, faute d’identité vérifiée.
 
 ## Fiches en dehors du référentiel des guides
 

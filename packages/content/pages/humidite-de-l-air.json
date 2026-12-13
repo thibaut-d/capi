@@ -158,6 +158,49 @@
         },
         "sources": []
       }
+    },
+    {
+      "id": "brume-d-air-ou-feuilles-mouillees",
+      "icon": "drop",
+      "title": {
+        "fr": "Brume d’air et feuilles mouillées",
+        "en": "Air fogging and wet leaves"
+      },
+      "text": {
+        "fr": "Une serre peut humidifier l’air avec une brume fine. Un spray sur des feuilles dans une pièce peut surtout laisser de l’eau sur le plant.",
+        "en": "A greenhouse can humidify its air with fine fog. Spraying leaves in a room may mostly leave water on the plant."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Serre · température, humidité et circulation d’air se mesurent avant et après le réglage.",
+            "en": "Greenhouse · measure temperature, humidity and air movement before and after the adjustment."
+          },
+          {
+            "fr": "Chez toi · si les feuilles restent mouillées, vérifie la condensation et l’aération. Pour un plant qui manque d’eau, regarde d’abord sa motte.",
+            "en": "At home · if leaves stay wet, check condensation and ventilation. For a thirsty plant, first check its root ball."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’essai sous serre Venlo compare une brumisation durable qui modifie l’air et une serre témoin. Il concerne du poivron et un système réglé. Il ne valide pas l’effet d’un spray manuel sur la croissance, ni la durée sûre de mouillage dans une pièce ou une tente.",
+          "en": "The Venlo greenhouse study compared long-term fogging that changed the air with a control greenhouse. It concerns sweet peppers and a managed system. It does not establish a growth benefit from hand spraying or a safe leaf wetness duration in a room or grow tent."
+        },
+        "sources": [
+          {
+            "label": "Étude de brumisation et de VPD sous serre de poivrons",
+            "url": "https://www.jstage.jst.go.jp/article/seitaikogaku/27/3/27_91/_article/-char/en",
+            "grade": "A"
+          },
+          {
+            "label": "RHS, Ventilation et ombrage des serres",
+            "url": "https://www.rhs.org.uk/garden-features/ventilation-and-shading-greenhouses",
+            "grade": "B"
+          }
+        ]
+      }
     }
   ]
 }

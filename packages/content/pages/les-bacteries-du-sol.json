@@ -26,6 +26,53 @@
       }
     },
     {
+      "id": "bacteries-archees-et-algues",
+      "icon": "science",
+      "title": {
+        "fr": "Bactéries, archées et microalgues",
+        "en": "Bacteria, archaea and microalgae"
+      },
+      "text": {
+        "fr": "Le sol abrite plusieurs groupes microscopiques. Ils se distinguent par leur parenté et par leur rôle.",
+        "en": "Soil contains several microscopic groups. They differ in ancestry and role."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Actinomycètes · groupe de bactéries dont certaines poussent en filaments et décomposent des matières organiques.",
+            "en": "Actinomycetes · bacteria, some of which grow as filaments and break down organic material."
+          },
+          {
+            "fr": "Archées · un groupe différent des bactéries. Certaines participent à la transformation de l’ammoniac dans le sol.",
+            "en": "Archaea · a group distinct from bacteria. Some help transform ammonia in soil."
+          },
+          {
+            "fr": "Microalgues · elles utilisent la lumière. Une pellicule verte en surface donne aussi une raison de vérifier humidité et aération.",
+            "en": "Microalgae · they use light. A green surface film is also a reason to check moisture and airflow."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le glossaire USDA distingue notamment bactéries filamenteuses, cyanobactéries et algues. Les archées étudiées par Leininger et coll. forment un groupe séparé impliqué dans une étape de la nitrification. Un dépôt vert peut contenir plusieurs organismes. L’aspect seul ne permet pas de reconnaître le groupe exact.",
+          "en": "The USDA glossary distinguishes filamentous bacteria, cyanobacteria and algae. Archaea studied by Leininger and colleagues are a separate group involved in one step of nitrification. A green deposit can contain several organisms. Appearance alone cannot identify the exact group."
+        },
+        "sources": [
+          {
+            "label": "USDA NRCS, Glossaire de la santé des sols",
+            "url": "https://www.nrcs.usda.gov/state-offices/north-dakota/soil-health-glossary",
+            "grade": "B"
+          },
+          {
+            "label": "Leininger et coll., Archées et oxydation de l’ammoniac dans le sol",
+            "url": "https://www.nature.com/articles/nature04983",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
       "id": "elles-mangent-le-mort",
       "icon": "recycle",
       "title": { "fr": "Elles mangent ce qui est mort" },
@@ -70,6 +117,58 @@
         "sources": [
           { "label": "UF/IFAS (2020), An Overview of Key Soil Nitrogen Cycling Transformations (Nevins, Strauss, Inglett), SL471", "url": "https://ask.ifas.ufl.edu/publication/SS684", "grade": "B" },
           { "label": "SDSU Extension (2024), The Nitrogen Biochemical Cycle in Soil (Klopp)", "url": "https://extension.sdstate.edu/nitrogen-biochemical-cycle-soil", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "soufre-et-potassium",
+      "icon": "science",
+      "title": {
+        "fr": "Soufre et potassium dans le sol",
+        "en": "Sulfur and potassium in soil"
+      },
+      "text": {
+        "fr": "Les microbes changent aussi les formes du soufre et peuvent libérer une partie du potassium de certains minéraux. Cela dépend du sol et de la matière de départ.",
+        "en": "Microbes also change the forms of sulfur and can release some potassium from certain minerals. This depends on the soil and starting material."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Soufre · des microbes transforment certaines formes en sulfate, que la racine peut absorber.",
+            "en": "Sulfur · microbes transform some forms into sulfate, which roots can absorb."
+          },
+          {
+            "fr": "Potassium · certaines bactéries participent à l’altération d’un minéral et à la libération d’ions. Ce potassium provient du minéral.",
+            "en": "Potassium · some bacteria help weather minerals and release ions. That potassium comes from the mineral."
+          },
+          {
+            "fr": "Azote · d’autres transformations convertissent l’ammonium en nitrate. Les trois éléments ne suivent pas le même cycle.",
+            "en": "Nitrogen · other transformations convert ammonium into nitrate. The three elements follow different cycles."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les revues distinguent les transformations microbiennes du soufre et l’altération des minéraux porteurs de potassium. Pour l’azote, certaines archées et bactéries participent à l’oxydation de l’ammoniac. L’activité d’un sol et un apport d’engrais sont deux choses différentes. Une présence microbienne ne garantit pas la quantité disponible.",
+          "en": "Reviews distinguish microbial sulfur transformations from weathering potassium-bearing minerals. Some archaea and bacteria take part in ammonia oxidation. Soil activity and adding fertilizer are different processes. The presence of microbes does not guarantee a nutrient supply."
+        },
+        "sources": [
+          {
+            "label": "Revue sur les bactéries et l’altération des minéraux",
+            "url": "https://www.frontiersin.org/journals/agronomy/articles/10.3389/fagro.2021.689972/full",
+            "grade": "C"
+          },
+          {
+            "label": "Revue sur les bactéries qui transforment le soufre",
+            "url": "https://academic.oup.com/jambio/article/134/8/lxad161/7231082",
+            "grade": "C"
+          },
+          {
+            "label": "Leininger et coll., Archées et oxydation de l’ammoniac dans le sol",
+            "url": "https://www.nature.com/articles/nature04983",
+            "grade": "A"
+          }
         ]
       }
     },

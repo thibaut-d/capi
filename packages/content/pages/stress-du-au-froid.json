@@ -92,6 +92,49 @@
       }
     },
     {
+      "id": "gelees-et-cellules",
+      "icon": "snowflake",
+      "title": {
+        "fr": "Ce que le gel fait",
+        "en": "What freezing does"
+      },
+      "text": {
+        "fr": "Un froid sans gel peut ralentir la croissance. Si les tissus gèlent, des dégâts peuvent apparaître au dégel.",
+        "en": "Chilling without freezing can slow growth. If tissue freezes, damage may become visible as it thaws."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Nuit froide sans gel · surveille le retard de croissance et compare avec la température au niveau du pot.",
+            "en": "Cold night without freezing · watch for slower growth and check temperatures around the pot."
+          },
+          {
+            "fr": "Après gel · les feuilles peuvent devenir flasques, translucides puis foncées. Attends que l’état des tissus soit visible avant de couper.",
+            "en": "After freezing · leaves can turn limp, translucent and then dark. Wait until tissue damage is visible before cutting."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "La glace se forme parfois d’abord à l’extérieur des cellules et y attire de l’eau, ce qui déshydrate la cellule et fragilise ses membranes. La glace à l’intérieur des cellules peut aussi les détruire. La gravité dépend de la durée, du tissu et de la température réellement atteinte.",
+          "en": "Ice sometimes forms outside cells first and draws water out, dehydrating cells and damaging membranes. Ice inside cells can also destroy them. Severity depends on duration, tissue and the temperature actually reached."
+        },
+        "sources": [
+          {
+            "label": "Revue, Réponses des plantes aux changements de température",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5800372/",
+            "grade": "C"
+          },
+          {
+            "label": "North Carolina State Extension, Prolonger la saison sous abri",
+            "url": "https://content.ces.ncsu.edu/extension-gardener-handbook/appendix-e-season-extenders-and-greenhouses",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "le-violet",
       "icon": "leaf",
       "title": {

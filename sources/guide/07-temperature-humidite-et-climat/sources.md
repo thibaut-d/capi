@@ -1567,3 +1567,20 @@ Chiffres de climat : uniquement `docs/content/climate-reference-cities.csv`, col
 - [University of Florida IFAS Extension, Greenhouse Ventilation](https://ask.ifas.ufl.edu/publication/AE030) — B, lu. Condensation sur une surface qui passe sous le point de rosée. Droits « inspiration seule ».
 - [Both et coll., Guidelines for measuring and reporting environmental parameters for experiments in greenhouses](https://link.springer.com/article/10.1186/s13007-015-0083-5) et [ASHRAE, Environmental Control for Animals and Plants](https://handbook.ashrae.org/Handbooks/A23/IP/A23_Ch25/a23_ch25_ip.aspx) — C, lus. Mesure à hauteur de feuillage, dans un emplacement représentatif et abrité du rayonnement. Droits « inspiration seule ».
 - [University of Nebraska–Lincoln Extension, Infrared temperature sensors](https://extensionpubs.unl.edu/publication/g2301/na/html/view) — B, lu. La taille de la zone mesurée dépend de la distance et du capteur. Droits « inspiration seule ».
+
+## Climat du piment, lumière et abri (2026-12-13)
+
+- [Étude de spectres LED sur jeunes poivrons Changchuan No. 3](https://www.mdpi.com/2311-7524/11/10/1161) (A) — lu. Droits « inspiration seule ».
+- [Gouvernement de l’Alberta, Production de poivrons sous serre](https://www.alberta.ca/production-of-sweet-bell-peppers) (B) — lu. Droits « inspiration seule ».
+- [RHS, Légumes sous serre au fil des saisons](https://www.rhs.org.uk/vegetables/growing-in-greenhouse) (B) — lu. Droits « inspiration seule ».
+- [North Carolina State Extension, Prolonger la saison sous abri](https://content.ces.ncsu.edu/extension-gardener-handbook/appendix-e-season-extenders-and-greenhouses) (B) — lu. Droits « inspiration seule ».
+- [ISHS, VPD et conductance stomatique du poivron en NFT](https://ishs.org/ishs-article/449_78/) (A) — lu. Droits « inspiration seule ».
+- [Legris, Lumière, température et forme des feuilles](https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.19258) (C) — lu. Droits « inspiration seule ».
+- [Étude de tolérance thermique du pollen de Capsicum](https://www.cavs.msstate.edu/publications/docs/2007/03/3792Hort_sci_Pepper%20Pollen.pdf#page=2) (A) — lu. Droits « inspiration seule ».
+- [Plants, Réponses de poivrons au déficit d’eau](https://www.mdpi.com/2223-7747/14/13/1934) (A) — lu. Droits « inspiration seule ».
+- [UICN, Déplacements responsables de plantes](https://iucn-ctsg.org/wp-content/uploads/2025/10/IUCN-Guidelines-July-2025.pdf#page=77) (B) — lu. Droits « inspiration seule ».
+- [Revue, Réponses des plantes aux changements de température](https://pmc.ncbi.nlm.nih.gov/articles/PMC5800372/) (C) — lu. Droits « inspiration seule ».
+- [FAO Ecocrop, Rocoto, Capsicum pubescens](https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=4183) (B) — lu. Droits « inspiration seule ».
+- [Capsicum pubescens, The Plantsman, culture du rocoto](https://www.eutopiagardens.org/latest/eutopia_biota/images/MD/80982/Capsicum_pubescens-the_Rocoto_Pepper_a_N.pdf#page=3) (C) — lu. Droits « inspiration seule ».
+- [Étude de brumisation et de VPD sous serre de poivrons](https://www.jstage.jst.go.jp/article/seitaikogaku/27/3/27_91/_article/-char/en) (A) — lu. Droits « inspiration seule ».
+- [RHS, Ventilation et ombrage des serres](https://www.rhs.org.uk/garden-features/ventilation-and-shading-greenhouses) (B) — lu. Droits « inspiration seule ».

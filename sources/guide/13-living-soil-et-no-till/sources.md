@@ -1752,3 +1752,32 @@ Le sujet est déjà couvert : moucherons (Pourquoi des moucherons, Moucherons du
 - [Union européenne, Equisetum arvense et protection des plantes](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02021R1165-20260101) (B) — lu. Droits « inspiration seule ».
 - [USDA NRCS, Manuel de description des sols](https://www.nrcs.usda.gov/sites/default/files/2022-09/SSM-ch3.pdf#page=95) (B) — lu. Droits « inspiration seule ».
 - [USDA FoodData Central, Composition des piments et poivrons](https://fdc.nal.usda.gov/docs/Peppers_Fact_Sheet_12-18-2025.pdf#page=1) (B) — lu. Droits « inspiration seule ».
+
+## Biologie des racines et faune du sol (2026-12-13)
+
+- [Étude des enzymes extracellulaires d’un sol forestier](https://pmc.ncbi.nlm.nih.gov/articles/PMC4098142/) (A) — lu. Droits « inspiration seule ».
+- [Centre commun de recherche de l’UE, Atlas de la biodiversité du sol](https://esdac.jrc.ec.europa.eu/Library/Maps/Biodiversity_Atlas/Documents/Biodiversity_Atlas.pdf#page=105) (B) — lu. Droits « inspiration seule ».
+- [Revue sur les bactéries et l’altération des minéraux](https://www.frontiersin.org/journals/agronomy/articles/10.3389/fagro.2021.689972/full) (C) — lu. Droits « inspiration seule ».
+- [Revue sur les bactéries qui transforment le soufre](https://academic.oup.com/jambio/article/134/8/lxad161/7231082) (C) — lu. Droits « inspiration seule ».
+- [Leininger et coll., Archées et oxydation de l’ammoniac dans le sol](https://www.nature.com/articles/nature04983) (A) — lu. Droits « inspiration seule ».
+- [USDA NRCS, Glossaire de la santé des sols](https://www.nrcs.usda.gov/state-offices/north-dakota/soil-health-glossary) (B) — lu. Droits « inspiration seule ».
+- [Essai de rhizobactéries sur deux piments, Revista de Biología Tropical](https://pubmed.ncbi.nlm.nih.gov/29054549/) (A) — lu. Droits « inspiration seule ».
+- [EFSA, Réexamen de la souche QST 713](https://pmc.ncbi.nlm.nih.gov/articles/PMC7818626/pdf/#page=7) (B) — lu. Droits « inspiration seule ».
+- [Cornell IPM, Procédés de biocontrôle](https://cals.cornell.edu/integrated-pest-management/eco-resilience/biocontrol/biocontrol-biology/biopesticides) (B) — lu. Droits « inspiration seule ».
+- [Ceiro-Catasú et coll., Comparaison d’isolats et de plantes hôtes](https://archivo.revistas.ucr.ac.cr/index.php/agromeso/article/download/45506/47697/191416#page=1) (A) — lu. Droits « inspiration seule ».
+- [Consiglio Nazionale delle Ricerche, Interaction de Pochonia avec les racines de Capsicum](https://iris.cnr.it/handle/20.500.14243/414907) (A) — lu. Droits « inspiration seule ».
+- [Revue sur la viabilité et la formulation des inoculants bactériens](https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1751-7915.12880) (C) — lu. Droits « inspiration seule ».
+- [Horticulturae, Hydrolysat protéique appliqué au poivron](https://www.mdpi.com/2311-7524/9/10/1147) (A) — lu. Droits « inspiration seule ».
+- [Phyton, Chitosane et croissance du piment Soledad](https://cdn.techscience.press/files/phyton/2026/TSP_Phyton-95-1/TSP_Phyton-95-01-73856/TSP_Phyton-95-73856.pdf#page=16) (A) — lu. Droits « inspiration seule ».
+- [Revue, Lumière et développement des racines](https://pmc.ncbi.nlm.nih.gov/articles/PMC5813542/) (C) — lu. Droits « inspiration seule ».
+- [University of Minnesota Extension, Hydroponie à petite échelle](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/small-scale-hydroponics) (B) — lu. Droits « inspiration seule ».
+- [USDA NRCS, Acidité du sol et aluminium](https://www.nrcs.usda.gov/sites/default/files/2022-10/National-Agronomy-Manual.pdf#page=62) (B) — lu. Droits « inspiration seule ».
+- [University of Missouri Extension, Nutrition du sol et chaulage](https://extension.missouri.edu/publications/mg4) (B) — lu. Droits « inspiration seule ».
+- [University of Minnesota Extension, Phosphore dans les sols](https://extension.umn.edu/agriculture/crop-production/nutrient-management-for-minnesota-crops/understanding-phosphorus-in-minnesota-soils) (B) — lu. Droits « inspiration seule ».
+- [University of Florida Extension, Chélates et pH du sol](https://ask.ifas.ufl.edu/publication/hs1208) (B) — lu. Droits « inspiration seule ».
+- [OCDE, Essai sur la reproduction des collemboles](https://www.oecd.org/en/publications/test-no-232-collembolan-reproduction-test-in-soil_9789264264601-en.html) (B) — lu. Droits « inspiration seule ».
+- [EAZA, Vers Grindal en aquariophilie](https://media.eaza.net/uploads/2024_Parosphromenus_EAZA_Best_Practice_Guidelines_Approved_doi_7948839010.pdf#page=51) (C) — lu. Droits « inspiration seule ».
+- [Revue, Résistance et résilience microbienne des sols](https://academic.oup.com/femsre/article/37/2/112/622548) (C) — lu. Droits « inspiration seule ».
+- [Étude de cultures associées, racines et agrégats](https://www.sciencedirect.com/science/article/pii/S0167198725003629) (A) — lu. Droits « inspiration seule ».
+- [RHS, Grandes tenthrèdes du rosier](https://www.rhs.org.uk/biodiversity/large-rose-sawfly) (B) — lu. Droits « inspiration seule ».
+- [Photo de Andy Murray](https://commons.wikimedia.org/wiki/File:Dicyrtomina_ornata_(7015694097).jpg) — consultée. Licence CC-BY-SA-2.0. Conversion en WebP et recadrage lorsqu’indiqué dans le guide.

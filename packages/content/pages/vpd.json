@@ -282,6 +282,49 @@
       }
     },
     {
+      "id": "vpd-bas-et-stomates",
+      "icon": "drop",
+      "title": {
+        "fr": "Air humide et stomates",
+        "en": "Humid air and stomata"
+      },
+      "text": {
+        "fr": "Quand le VPD baisse, l’air entraîne moins facilement l’eau hors de la feuille. L’ouverture des stomates peut évoluer autrement.",
+        "en": "As VPD falls, air draws water from the leaf less readily. Stomata may respond differently."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Transpiration · quand la feuille et l’air sont proches de la saturation, le moteur d’évaporation baisse.",
+            "en": "Transpiration · when air at the leaf is close to saturation, the drive for evaporation is lower."
+          },
+          {
+            "fr": "Stomates · dans un essai sur poivron, la conductance des stomates a augmenté à VPD bas. Leur réaction dépend aussi de l’eau, de la lumière et de la plante.",
+            "en": "Stomata · in one sweet pepper trial, stomatal conductance increased at low VPD. Their response also depends on water, light and the plant."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’essai ISHS en NFT compare VPD, enrichissement en CO₂ et conductivité de la solution. Il rapporte une meilleure conductance stomatique à VPD bas dans ses conditions. Le renouvellement d’air reste utile si la condensation ou le manque de mouvement d’air persiste, même sans pouvoir déduire l’ouverture des stomates d’une mesure de VPD.",
+          "en": "The ISHS nutrient-film trial compared VPD, CO₂ enrichment and solution conductivity. It reported greater stomatal conductance at low VPD under its trial conditions. Ventilation remains useful if condensation or stagnant air persists, even though a VPD reading cannot tell you how open the stomata are."
+        },
+        "sources": [
+          {
+            "label": "ISHS, VPD et conductance stomatique du poivron en NFT",
+            "url": "https://ishs.org/ishs-article/449_78/",
+            "grade": "A"
+          },
+          {
+            "label": "Gouvernement de l’Alberta, Production de poivrons sous serre",
+            "url": "https://www.alberta.ca/production-of-sweet-bell-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "et-le-piment",
       "icon": "pepper",
       "title": {
