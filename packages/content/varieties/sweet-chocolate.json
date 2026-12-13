@@ -1,0 +1,105 @@
+{
+  "id": "sweet-chocolate",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Sweet Chocolate",
+    "en": "Sweet Chocolate"
+  },
+  "subtitle": {
+    "fr": "Un poivron qui devient brun en mûrissant"
+  },
+  "aliases": [],
+  "related": [],
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert puis brun chocolat"
+      },
+      "tags": [
+        "green",
+        "chocolate"
+      ],
+      "sequence": [
+        "green",
+        "chocolate"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Oblong"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Très doux"
+      },
+      "tags": [
+        "sweet"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        60,
+        75
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Le semencier ne précise pas le départ du décompte. Le repiquage est le repère habituel des catalogues."
+      }
+    }
+  },
+  "identity": {
+    "breeder": {
+      "fr": "Elwyn Meader"
+    },
+    "breederYear": 1965,
+    "origin": {
+      "fr": "Université du New Hampshire, États-Unis"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bakercreek",
+        "role": "reseller",
+        "url": "https://www.rareseeds.com/products/sweet-pepper-seeds-sweet-chocolate",
+        "seen": "2026-12-13"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum"
+  },
+  "sourcesNote": {
+    "fr": "Baker Creek date la diffusion de 1965 et annonce 60 à 75 jours. Le brun décrit la couleur du fruit."
+  },
+  "sources": [
+    {
+      "title": "Sweet Chocolate — Baker Creek Heirloom Seeds",
+      "url": "https://www.rareseeds.com/products/sweet-pepper-seeds-sweet-chocolate",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "subtitle",
+        "fruit",
+        "taste",
+        "identity",
+        "traits.maturationDays"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "sweet-heat-f1",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Sweet Heat F1",
+    "en": "Sweet Heat F1"
+  },
+  "subtitle": {
+    "fr": "Un petit plant au piquant léger"
+  },
+  "aliases": [
+    "Sweet Heat"
+  ],
+  "related": [],
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Dressé et compact"
+      },
+      "tag": "compact"
+    },
+    "heightCm": {
+      "range": [
+        25,
+        25
+      ]
+    },
+    "widthCm": {
+      "range": [
+        36,
+        36
+      ]
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert puis rouge"
+      },
+      "tags": [
+        "green",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongé"
+      },
+      "tags": [
+        "elongated"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        9,
+        10
+      ],
+      "text": {
+        "fr": "9 à 10 cm de long"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Doux et légèrement piquant"
+      },
+      "tags": []
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        55,
+        60
+      ],
+      "from": "transplant"
+    }
+  },
+  "identity": {},
+  "market": {
+    "stability": "f1",
+    "suppliers": [
+      {
+        "id": "panamseed",
+        "role": "producer",
+        "url": "https://www.panamseed.com/Products/048300001026129/pepper-sweet-heat/",
+        "seen": "2026-12-13"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum"
+  },
+  "sourcesNote": {
+    "fr": "PanAmerican Seed annonce 40 à 45 jours après repiquage pour le vert et 55 à 60 pour le rouge."
+  },
+  "sources": [
+    {
+      "title": "Sweet Heat F1 — PanAmerican Seed",
+      "url": "https://www.panamseed.com/Products/048300001026129/pepper-sweet-heat/",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "subtitle",
+        "fruit",
+        "plant",
+        "taste",
+        "aliases",
+        "traits.maturationDays"
+      ]
+    },
+    {
+      "title": "Sweet Heat F1 — PanAmerican Seed, catalogue, p. 199",
+      "url": "https://catalog.panamseed.com/view/445948364/199/",
+      "supports": [
+        "market.stability",
+        "plant",
+        "fruit",
+        "traits.maturationDays"
+      ]
+    }
+  ]
+}

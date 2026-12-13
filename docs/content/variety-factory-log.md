@@ -5955,3 +5955,55 @@ comparés aux fiches publiées (nom, alias, formes, pages du dossier) :
   (2 956 pages), E2E 122 / 122
 - Progression : 1 387 fiches de variété publiées (6 de plus), plus peperone-di-senise et san-felipe en information
 - Arrêt : oui ; plus aucun dossier non traité, restent les dossiers tenus en réserve et les écartés
+
+## 13 et 14 décembre 2026 — Variétés des annexes
+
+Sur 42 groupes sans fiche, 31 fiches créées pour 61 notices. Le [registre](annexes-catalogue.tsv)
+conserve les motifs des onze réserves (quinze notices). Les détails de chaque lecture sont
+dans le fichier sources.md du dossier. Les identifiants déjà publiés sont des destinations
+à relire, sans présumer que toutes les affirmations des illustrations sont exactes.
+
+- Premier ensemble de dix fiches. Ace F1, Ajvarski, Banana Early Sweet, Carmen F1,
+  Cornito Giallo F1, Escamillo F1, Melrose, Mountaineer, NuMex Joe E. Parker, Sweet Chocolate.
+- Deuxième ensemble de cinq. Ashe County Pimento, Cajun Belle, MOA Scotch Bonnet Yellow,
+  Santa Lucia Yellow Seasoning, Sweet Heat F1.
+- Onze autres dossiers. Ají Russian Yellow, Cayenne Gold, Giant Marconi F1, Inferno F1,
+  North Star F1, NuMex Suave Red, Orange Blaze F1, Sugar Rush Stripey, Thai Compact,
+  Trinidad Scorpion Chocolate et Westlandia.
+- Cinq derniers. Bonita IPB, Doe Hill Golden Bell, Ají Putapario, Rocoto Giant et Trinidad Pimento.
+- Trois rectifications sur des fiches existantes. Anaheim ne regroupe plus les ventes
+  de Joe E. Parker. Les offres sont distinguées et les tranches de force recalculées.
+  Le prix de 2001 de Giant Marconi F1 n’est plus attribué au type Marconi.
+  NuMex Suave Red et Orange ont des résultats d’essais séparés. Les scores dérivés
+  gardent leur provenance. Les observations historiques associées à Anaheim restent
+  à contrôler individuellement en cas de réattribution à une lignée particulière.
+- Cinq portraits générés et signalés, sans photographie libre identifiée pour les
+  cultivars exacts lors de la recherche sur Wikimedia Commons. Carmen F1, Escamillo F1,
+  Cornito Giallo F1, Banana Early Sweet et NuMex Joe E. Parker. Vérification visuelle de
+  la forme et du stade de couleur, conversion WebP 1 200 px et vignettes de 640 px.
+
+### Semenciers ajoutés au référentiel
+
+Pages consultées les 13 et 14 décembre. Niveau D pour la présentation des vendeurs,
+B pour l’institut universitaire. Droits **inspiration seule** pour chacune. La mention
+d’une offre au catalogue ne garantit ni le stock ni la livraison en France.
+Les fiches de lots comportent leurs URL propres dans leurs dossiers respectifs.
+
+- [Baker Creek](https://www.rareseeds.com/pages/about) — Missouri, catalogue propre et contrôle des lots reçus.
+- [Fedco](https://fedcoseeds.com/about) — coopérative du Maine.
+- [Codes Fedco](https://fedcoseeds.com/supplier-codes.htm) — approvisionnement auprès de différents fournisseurs.
+- [Johnny’s](https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dw5d16e841/assets/information/about-johnnys-pdf.pdf#page=2) — sélection sous serre et au champ dans le Maine.
+- [Chile Pepper Institute](https://cpi.nmsu.edu/) — vente de semences et variétés de la NMSU.
+- [PanAmerican Seed](https://www.panamseed.com/ContactUs/) — implantation dans l’Illinois.
+- [PanAmerican Seed North America](https://www.panamseed.com/NorthAmerica/) — sélection et offre de semences.
+- [Tomatofifou](https://www.tomatofifou.com/association/?shop_mode=1%2F) — structure belge et multiplication en France et en Belgique.
+- [Utopian Seed Project](https://www.utopianseed.org/store/p/ashe-county-pimento-pepper-seeds) — producteur nommé sur le lot et envoi aux États-Unis seulement.
+- [Holmes Seed Company](https://www.holmesseed.com/information/our-history/) — historique et catalogue américain.
+- [Reimer Seeds](https://www.reimerseeds.com/about-us) — catalogue du Maryland.
+- [Seedhouse](https://seedhouse.ie/about/) — production irlandaise.
+- [Provenance Nursery](https://provenancenurseryco.com/pages/about-provenance) — multiplication dans l’Iowa.
+- [Sluis Garden](https://www.sluisgarden.com/contact/) — catalogue néerlandais de Garden Seeds BV.
+- [PT Botani Seed Indonesia](https://www.blst.co.id/pt-botani-seed-indonesia/) — production de semences issues de travaux universitaires.
+- [Sistah Seeds](https://sistahseeds.com/pages/about-us) — culture de semences aux États-Unis.
+- [HRSeeds](https://www.hrseeds.com/about-us) — production propre et recours ponctuel à d’autres producteurs.
+- [HRSeeds contact](https://www.hrseeds.com/contact-us) — implantation en Pennsylvanie.

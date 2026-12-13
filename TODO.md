@@ -11,8 +11,10 @@ depuis le 13 décembre (version dcfb09cd, indexation publique activée).
 2. [Sauvegarde locale gratuite](docs/superpowers/specs/2026-12-13-sauvegarde-design.md)
    dans les réglages, avec les photos et la progression. ZIP v1 limité à 128 Mio.
 3. [Annexes](docs/content/annexes-catalogue.tsv) et [collections](docs/content/tri-collections.tsv)
-   triées. Poursuivre la confrontation aux sources, en commençant par les cinq
-   dossiers à deux références du bilan. Reprendre ensuite les familles et portraits.
+   triées. Le 14 décembre, 31 fiches ajoutées sur 42 groupes examinés et onze
+   réserves motivées. Poursuivre la confrontation des notices aux fiches existantes.
+   Avant de nouveaux lots, alléger les justifications répétées de l’index hors ligne
+   (3 269 octets de marge). Reprendre les familles et les portraits.
 4. Le choix d’un candidat et le suivi du plant utilisent le même volume individuel.
    Restent les hypothèses de saison, d’abri et d’éclairage, puis l’accompagnement
    et la diffusion. Voir le bilan pour les limites et les priorités.

@@ -1,0 +1,101 @@
+{
+  "id": "melrose",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Melrose",
+    "en": "Melrose"
+  },
+  "subtitle": {
+    "fr": "Le poivron à frire de Melrose Park"
+  },
+  "aliases": [],
+  "related": [],
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge à maturité"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "red"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Doux et sucré"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Cru ou poêlé"
+      },
+      "tags": [
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        70,
+        80
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Le semencier ne précise pas le départ du décompte. Le repiquage est le repère habituel des catalogues."
+      }
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "De Calabre à Melrose Park, dans l’Illinois"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bakercreek",
+        "role": "reseller",
+        "url": "https://www.rareseeds.com/pepper-sweet-melrose",
+        "seen": "2026-12-13"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum"
+  },
+  "closing": {
+    "fr": "Goûte-le cru, puis fais-le revenir à la poêle."
+  },
+  "sources": [
+    {
+      "title": "Melrose — Baker Creek Heirloom Seeds",
+      "url": "https://www.rareseeds.com/pepper-sweet-melrose",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "subtitle",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "traits.maturationDays"
+      ]
+    }
+  ]
+}

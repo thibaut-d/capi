@@ -1,0 +1,114 @@
+{
+  "id": "banana-early-sweet",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Banana Early Sweet",
+    "en": "Banana Early Sweet"
+  },
+  "subtitle": {
+    "fr": "Une corne jaune qui vire au rouge"
+  },
+  "aliases": [],
+  "related": [],
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Compact"
+      },
+      "tag": "compact"
+    },
+    "heightCm": {
+      "range": [
+        60,
+        100
+      ]
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Jaune vif puis rouge"
+      },
+      "tags": [
+        "yellow",
+        "red"
+      ],
+      "sequence": [
+        "yellow",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "En corne"
+      },
+      "tags": [
+        "cone"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        10,
+        15
+      ],
+      "text": {
+        "fr": "10 à 15 cm"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Doux, fruité et juteux"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Hongrie, selon Kokopelli"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "kokopelli",
+        "role": "reseller",
+        "url": "https://kokopelli-semences.fr/fr/p/P5029-Banana-Early-Sweet",
+        "seen": "2026-12-13"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum"
+  },
+  "sourcesNote": {
+    "fr": "Kokopelli décrit le lot P5029. Le nom seul ne suffit pas à le rattacher à Sweet Banana."
+  },
+  "sources": [
+    {
+      "title": "Banana Early Sweet — Kokopelli",
+      "url": "https://kokopelli-semences.fr/fr/p/P5029-Banana-Early-Sweet",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "subtitle",
+        "fruit",
+        "plant",
+        "taste",
+        "identity"
+      ]
+    }
+  ],
+  "images": {
+    "hero": "banana-early-sweet/hero.webp"
+  }
+}

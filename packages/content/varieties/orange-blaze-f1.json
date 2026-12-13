@@ -1,0 +1,143 @@
+{
+  "id": "orange-blaze-f1",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Orange Blaze F1",
+    "en": "Orange Blaze F1"
+  },
+  "subtitle": {
+    "fr": "Un poivron orange à deux ou trois lobes"
+  },
+  "aliases": [
+    "Orange Blaze"
+  ],
+  "related": [],
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Dressé"
+      },
+      "tag": "upright"
+    },
+    "heightCm": {
+      "range": [
+        61,
+        61
+      ]
+    },
+    "widthCm": {
+      "range": [
+        61,
+        61
+      ]
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert puis orange vif"
+      },
+      "tags": [
+        "green",
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Poivron à deux ou trois lobes"
+      },
+      "tags": [
+        "bell"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        8,
+        10
+      ],
+      "text": {
+        "fr": "Environ 8 à 10 cm"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Très sucré à maturité"
+      },
+      "tags": [
+        "sweet"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        65,
+        70
+      ],
+      "from": "transplant"
+    }
+  },
+  "identity": {
+    "breeder": {
+      "fr": "Seminis Vegetable Seed"
+    }
+  },
+  "market": {
+    "stability": "f1",
+    "suppliers": [
+      {
+        "id": "holmes",
+        "role": "reseller",
+        "url": "https://www.holmesseed.com/orange-blaze-f1/",
+        "seen": "2026-12-13"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": true
+  },
+  "sources": [
+    {
+      "title": "Orange Blaze F1 — Holmes Seed Company",
+      "url": "https://www.holmesseed.com/orange-blaze-f1/",
+      "supports": [
+        "market.suppliers",
+        "subtitle",
+        "fruit",
+        "taste",
+        "aliases"
+      ]
+    },
+    {
+      "title": "All-America Selections — Orange Blaze F1",
+      "url": "https://all-americaselections.org/product/pepper-orange-blaze/",
+      "supports": [
+        "identity",
+        "plant",
+        "fruit",
+        "chili.species",
+        "traits.maturationDays",
+        "taste",
+        "highlights"
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "award",
+      "text": {
+        "fr": "Primé en 2011 par All-America Selections"
+      }
+    }
+  ]
+}

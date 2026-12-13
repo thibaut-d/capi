@@ -1,0 +1,86 @@
+{
+  "id": "north-star-f1",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "North Star F1",
+    "en": "North Star F1"
+  },
+  "subtitle": {
+    "fr": "Un petit cube rouge à chair épaisse"
+  },
+  "aliases": [
+    "North Star"
+  ],
+  "related": [],
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert puis rouge"
+      },
+      "tags": [
+        "green",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Carré à quatre lobes"
+      },
+      "tags": [
+        "bell"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Doux et juteux"
+      },
+      "tags": [
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {},
+  "market": {
+    "stability": "f1",
+    "suppliers": [
+      {
+        "id": "vreeken",
+        "role": "reseller",
+        "url": "https://www.vreeken.nl/en/products/205970",
+        "seen": "2026-12-13"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": true
+  },
+  "sourcesNote": {
+    "fr": "Vreeken décrit une variété précoce. Le sachet était épuisé lors du relevé."
+  },
+  "sources": [
+    {
+      "title": "North Star F1 — Vreeken's Zaden",
+      "url": "https://www.vreeken.nl/en/products/205970",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "subtitle",
+        "fruit",
+        "taste",
+        "aliases"
+      ]
+    }
+  ]
+}

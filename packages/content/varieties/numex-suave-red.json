@@ -1,0 +1,179 @@
+{
+  "id": "numex-suave-red",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "NuMex Suave Red",
+    "en": "NuMex Suave Red"
+  },
+  "subtitle": {
+    "fr": "Le parfum tropical d’un habanero doux"
+  },
+  "aliases": [],
+  "related": [
+    "numex-suave-orange"
+  ],
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Dense et ramifié"
+      },
+      "tag": "bushy"
+    },
+    "heightCm": {
+      "range": [
+        90,
+        90
+      ],
+      "note": {
+        "fr": "Hauteur annoncée par Kokopelli."
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert puis rouge brillant"
+      },
+      "tags": [
+        "green",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Plissé"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        5,
+        6
+      ],
+      "text": {
+        "fr": "Environ 5 à 6 cm"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Tropical et sucré"
+      },
+      "tags": [
+        "tropical",
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "breeder": {
+      "fr": "New Mexico State University"
+    },
+    "breederYear": 2004
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "kokopelli",
+        "role": "reseller",
+        "url": "https://kokopelli-semences.com/en/p/numex-suave-red-soft-pepper",
+        "seen": "2026-12-13"
+      },
+      {
+        "id": "baumaux",
+        "url": "https://www.graines-baumaux.fr/306016-piment-numex-suave-red-c-chinense.html",
+        "role": "reseller",
+        "seen": "2026-12-13"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        774,
+        850
+      ],
+      "basis": "estimated",
+      "vendorRanges": [
+        {
+          "supplierId": "baumaux",
+          "range": [
+            850,
+            850
+          ]
+        }
+      ],
+      "why": {
+        "fr": "Fourchette estimée à partir des essais universitaires et du chiffre de Baumaux."
+      }
+    }
+  },
+  "sourcesNote": {
+    "fr": "L’université distingue deux sélections en 2004. Elle rapporte 774 SHU pour la rouge et 335 pour l’orange. Leur origine avant la sélection reste inconnue."
+  },
+  "sources": [
+    {
+      "title": "NuMex Suave Red — Kokopelli",
+      "url": "https://kokopelli-semences.com/en/p/numex-suave-red-soft-pepper",
+      "supports": [
+        "market.suppliers",
+        "fruit.color",
+        "plant",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "NuMex Suave Red — Graines Baumaux",
+      "url": "https://www.graines-baumaux.fr/306016-piment-numex-suave-red-c-chinense.html",
+      "supports": [
+        "market.suppliers",
+        "fruit",
+        "taste",
+        "subtitle",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "New Mexico State University — Circular 706, NuMex Suave Red et Orange",
+      "url": "https://pubs.nmsu.edu/_circulars/CR706/index.html",
+      "supports": [
+        "identity",
+        "related",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "grade": "B",
+      "why": {
+        "fr": "Estimation d’après les 774 SHU de la New Mexico State University et les 850 SHU de Baumaux."
+      },
+      "caveat": {
+        "fr": "Les essais de l’université concernent ses propres plants."
+      },
+      "estimated": true
+    }
+  }
+}

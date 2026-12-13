@@ -1,0 +1,94 @@
+{
+  "id": "trinidad-pimento",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Trinidad Pimento",
+    "en": "Trinidad Pimento"
+  },
+  "subtitle": {
+    "fr": "Un parfum de type habanero presque sans piquant"
+  },
+  "aliases": [
+    "Trinidad Seasoning Pepper"
+  ],
+  "related": [],
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert clair, rouge orangé puis rouge vif"
+      },
+      "tags": [
+        "green",
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        8,
+        8
+      ],
+      "text": {
+        "fr": "Environ 8 cm"
+      }
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "En assaisonnement"
+      },
+      "tags": [
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Piment de cuisine à Trinité-et-Tobago"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "sistah",
+        "role": "producer",
+        "url": "https://sistahseeds.com/products/trinidad-pimento-pepper",
+        "seen": "2026-12-14"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense"
+  },
+  "closing": {
+    "fr": "Il parfume le condiment antillais aux herbes appelé green seasoning."
+  },
+  "sources": [
+    {
+      "title": "Trinidad Pimento — Sistah Seeds",
+      "url": "https://sistahseeds.com/products/trinidad-pimento-pepper",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "subtitle",
+        "fruit",
+        "taste",
+        "identity",
+        "aliases",
+        "closing"
+      ]
+    }
+  ]
+}

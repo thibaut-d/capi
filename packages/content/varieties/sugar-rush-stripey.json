@@ -1,0 +1,179 @@
+{
+  "id": "sugar-rush-stripey",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Sugar Rush Stripey",
+    "en": "Sugar Rush Stripey"
+  },
+  "subtitle": {
+    "fr": "Des rayures rouges sur un fruit orange"
+  },
+  "aliases": [],
+  "related": [
+    "sugar-rush-peach"
+  ],
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Haut et ramifié"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Orange strié de rouge"
+      },
+      "tags": [
+        "orange",
+        "red"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Long et plissé"
+      },
+      "tags": [
+        "elongated",
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité et sucré"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "À sécher"
+      },
+      "tags": [
+        "drying"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        80,
+        100
+      ],
+      "from": "transplant"
+    }
+  },
+  "identity": {},
+  "market": {
+    "stability": "stable",
+    "suppliers": [
+      {
+        "id": "provenance",
+        "role": "producer",
+        "url": "https://provenancenurseryco.com/products/sugar-rush-stripey-pepper",
+        "seen": "2026-12-13"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum"
+  },
+  "sourcesNote": {
+    "fr": "Provenance Nursery indique que cette variante rayée de Sugar Rush Peach a été repérée aux États-Unis. Sa force reste à mesurer pour ce lot."
+  },
+  "sources": [
+    {
+      "title": "Sugar Rush Stripey — Provenance Nursery",
+      "url": "https://provenancenurseryco.com/products/sugar-rush-stripey-pepper",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "subtitle",
+        "fruit",
+        "plant",
+        "taste",
+        "related",
+        "traits.maturationDays"
+      ]
+    }
+  ],
+  "scores": {
+    "ease": {
+      "score": 4,
+      "label": {
+        "fr": "Facile ~"
+      },
+      "why": {
+        "fr": "4~ — Facile · espèce baccatum (4)"
+      },
+      "grade": "E",
+      "caveat": {
+        "fr": "note d'espèce (~)"
+      },
+      "estimated": false
+    },
+    "productivity": {
+      "score": 2,
+      "label": {
+        "fr": "Peu productif"
+      },
+      "why": {
+        "fr": "2 — Peu productif · ≈ 6 fruits par plant (Chili-Pepper.de (forum)), fruits medium"
+      },
+      "grade": "B",
+      "caveat": null,
+      "estimated": false
+    },
+    "pruning": {
+      "score": 2,
+      "label": {
+        "fr": "Difficile à tenir bas ~"
+      },
+      "why": {
+        "fr": "2~ — Difficile à tenir bas · estimé d'après l'espèce et la taille du fruit (baccatum, fruits medium)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "note dérivée de l'espèce (~), aucune observation de taille sur cette variété"
+      },
+      "estimated": false
+    },
+    "smallContainer": {
+      "score": 2,
+      "label": {
+        "fr": "Gros pot ~"
+      },
+      "why": {
+        "fr": "2~ — Gros pot · estimé d'après l'espèce et la taille du fruit (baccatum, fruits medium)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "note dérivée de l'espèce (~), aucune observation en pot sur cette variété"
+      },
+      "estimated": false
+    },
+    "taste": {
+      "score": 3,
+      "label": {
+        "fr": "Bon"
+      },
+      "why": {
+        "fr": "3 — Bon · cultivateur (Hot-Pain.de (forum), Reddit r/HotPeppers)"
+      },
+      "grade": "B",
+      "caveat": {
+        "fr": "2 sources indépendantes concordantes, pas de panel ni d'appellation"
+      },
+      "estimated": false
+    }
+  }
+}

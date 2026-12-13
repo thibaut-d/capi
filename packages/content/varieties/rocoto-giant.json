@@ -1,0 +1,155 @@
+{
+  "id": "rocoto-giant",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Rocoto Giant",
+    "en": "Rocoto Giant"
+  },
+  "subtitle": {
+    "fr": "Une grosse pomme rouge à chair épaisse"
+  },
+  "aliases": [],
+  "related": [],
+  "plant": {
+    "heightCm": {
+      "range": [
+        150,
+        200
+      ]
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert puis rouge foncé"
+      },
+      "tags": [
+        "green",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Rond comme une pomme"
+      },
+      "tags": [
+        "round"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        8,
+        10
+      ],
+      "text": {
+        "fr": "8 à 10 cm de diamètre"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "À farcir"
+      },
+      "tags": [
+        "cooked"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        150,
+        200
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Le semencier ne précise pas le départ du décompte. Le repiquage est le repère habituel des catalogues."
+      }
+    }
+  },
+  "identity": {},
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-pubescens/rocoto-giant/",
+        "seen": "2026-12-14"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "pubescens",
+    "scovilleShu": {
+      "range": [
+        30000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            30000,
+            100000
+          ]
+        }
+      ]
+    }
+  },
+  "sourcesNote": {
+    "fr": "Tummelsta indique 8 à 10 cm de diamètre et une paroi atteignant 8 mm. La fiche décrit le lot rouge vendu sous ce nom."
+  },
+  "sources": [
+    {
+      "title": "Rocoto Giant — Tummelsta Chili",
+      "url": "https://tummelstachili.com/capsicum-pubescens/rocoto-giant/",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "subtitle",
+        "fruit",
+        "plant",
+        "taste",
+        "traits.maturationDays",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "grade": "D",
+      "why": {
+        "fr": "Tummelsta annonce 30 000 à 100 000 SHU."
+      },
+      "caveat": {
+        "fr": "Le titre donne une moyenne de 65 000 SHU."
+      },
+      "estimated": false
+    }
+  }
+}

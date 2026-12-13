@@ -4,18 +4,21 @@
   "kind": "variety",
   "access": "free",
   "name": {
-    "fr": "Anaheim (NuMex Joe E. Parker)"
+    "fr": "Anaheim",
+    "en": "Anaheim"
   },
   "highlights": [
     {
       "icon": "flame",
       "text": {
-        "fr": "1 500 – 3 000 SHU annoncés"
+        "fr": "Deux lobes légèrement aplatis"
       }
     }
   ],
   "aliases": [],
-  "related": [],
+  "related": [
+    "numex-joe-e-parker"
+  ],
   "scores": {
     "taste": {
       "score": 3,
@@ -86,23 +89,65 @@
       "estimated": false
     },
     "heat": {
-      "score": 1.5,
+      "score": 1,
       "label": {
-        "fr": "À peine piquant"
-      },
-      "why": {
-        "fr": "1 500 – 3 000 SHU annoncés (Tummelsta Chili, South Devon Chilli Farm, Sow Diverse, ChiliLovers.nu (Heat & Smoke AB), Graines Baumaux)"
+        "fr": "Doux"
       },
       "grade": "D",
+      "why": {
+        "fr": "Quatre semenciers annoncent 500 à 2 500 SHU."
+      },
       "caveat": {
-        "fr": "chiffres de vendeurs, jamais mesurés ; ils divergent d'un vendeur à l'autre"
+        "fr": "Svenskafrön indique 1 SHU, une valeur isolée à prendre avec prudence. South Devon donne aussi 500 à 2 000 dans son détail."
       },
       "estimated": false
     }
   },
-  "plant": {},
-  "fruit": {},
-  "taste": {},
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        50
+      ],
+      "note": {
+        "fr": "Environ 50 cm selon South Devon."
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert puis rouge foncé"
+      },
+      "tags": [
+        "green",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongé à deux lobes"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Farci, rôti ou séché"
+      },
+      "tags": [
+        "cooked",
+        "drying"
+      ]
+    }
+  },
   "traits": {},
   "strengths": [],
   "weaknesses": [],
@@ -137,26 +182,26 @@
         "id": "svenskafron",
         "role": "producer",
         "url": "https://xn--svenskafrn-mcb.se/produkt/anaheim/",
-        "seen": "2026-09-22"
+        "seen": "2026-12-13"
       },
       {
         "id": "reddragon",
         "role": "producer",
         "url": "https://www.reddragonseeds.co.uk/shop/anaheim-chilli-seeds/",
-        "seen": "2026-09-22"
+        "seen": "2026-12-13"
       },
       {
         "id": "southdevon",
         "role": "producer",
         "url": "https://southdevonchillifarm.co.uk/products/anaheim",
-        "seen": "2026-09-22",
+        "seen": "2026-12-13",
         "bestsellerRank": 25
       },
       {
         "id": "sowdiverse",
         "role": "producer",
         "url": "https://sowdiverse.ie/products/anaheim-chili-pepper-or-new-mexico-pepper",
-        "seen": "2026-09-22",
+        "seen": "2026-12-13",
         "bestsellerRank": 22
       },
       {
@@ -190,29 +235,10 @@
         "seen": "2026-09-22"
       },
       {
-        "id": "seaspring",
-        "role": "producer",
-        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/numex-joe-e-parker-chilli-seed/",
-        "seen": "2026-09-22"
-      },
-      {
-        "id": "chililovers",
-        "role": "producer",
-        "url": "https://chililovers.nu/produkt/numex-joe-e-parker-2/",
-        "seen": "2026-09-22",
-        "bestsellerRank": 29
-      },
-      {
-        "id": "pepperworld",
-        "role": "reseller",
-        "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/numex-joe-e-parker-chilli-seeds/",
-        "seen": "2026-09-22"
-      },
-      {
         "id": "baumaux",
         "role": "reseller",
         "url": "https://www.graines-baumaux.fr/181491-piment-anaheim-chili-ou-piment-du-nouveau-mexique.html",
-        "seen": "2026-09-22"
+        "seen": "2026-12-13"
       }
     ],
     "tier": "common"
@@ -222,8 +248,8 @@
     "species": "annuum",
     "scovilleShu": {
       "range": [
-        1500,
-        3000
+        1,
+        2500
       ],
       "basis": "vendor",
       "vendorRanges": [
@@ -237,29 +263,36 @@
         {
           "supplierId": "southdevon",
           "range": [
-            2500,
+            500,
             2500
           ]
         },
         {
           "supplierId": "sowdiverse",
           "range": [
-            2500,
+            500,
             2500
           ]
         },
         {
-          "supplierId": "chililovers",
+          "supplierId": "reddragon",
           "range": [
-            1500,
-            3000
+            500,
+            2500
           ]
         },
         {
           "supplierId": "baumaux",
           "range": [
-            2500,
+            500,
             2500
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            1,
+            1
           ]
         }
       ]
@@ -274,8 +307,7 @@
         "market.suppliers",
         "chili.species",
         "chili.scovilleShu",
-        "scores.heat",
-        "highlights"
+        "scores.heat"
       ]
     },
     {
@@ -298,14 +330,18 @@
       "title": "Svenskafrön.se — fiche semence",
       "url": "https://xn--svenskafrn-mcb.se/produkt/anaheim/",
       "supports": [
-        "market.suppliers"
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
       ]
     },
     {
       "title": "Red Dragon Seeds — fiche semence",
       "url": "https://www.reddragonseeds.co.uk/shop/anaheim-chilli-seeds/",
       "supports": [
-        "market.suppliers"
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
       ]
     },
     {
@@ -315,7 +351,8 @@
         "market.suppliers",
         "chili.scovilleShu",
         "scores.heat",
-        "highlights"
+        "plant",
+        "fruit"
       ]
     },
     {
@@ -326,6 +363,8 @@
         "chili.species",
         "chili.scovilleShu",
         "scores.heat",
+        "fruit",
+        "taste",
         "highlights"
       ]
     },
@@ -366,43 +405,30 @@
       ]
     },
     {
-      "title": "Sea Spring Seeds — fiche semence",
-      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/numex-joe-e-parker-chilli-seed/",
-      "supports": [
-        "market.suppliers",
-        "chili.species"
-      ]
-    },
-    {
-      "title": "ChiliLovers.nu (Heat & Smoke AB) — fiche semence",
-      "url": "https://chililovers.nu/produkt/numex-joe-e-parker-2/",
-      "supports": [
-        "market.suppliers",
-        "chili.species",
-        "chili.scovilleShu",
-        "scores.heat",
-        "highlights"
-      ]
-    },
-    {
-      "title": "Pepperworld Hot Shop — fiche semence",
-      "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/numex-joe-e-parker-chilli-seeds/",
-      "supports": [
-        "market.suppliers"
-      ]
-    },
-    {
       "title": "Graines Baumaux — fiche semence",
       "url": "https://www.graines-baumaux.fr/181491-piment-anaheim-chili-ou-piment-du-nouveau-mexique.html",
       "supports": [
         "market.suppliers",
         "chili.scovilleShu",
         "scores.heat",
+        "fruit",
+        "taste",
         "highlights"
+      ]
+    },
+    {
+      "title": "New Mexico State University — Circular 706, New Mexico 6, Sandia et NuMex Joe E. Parker",
+      "url": "https://pubs.nmsu.edu/_circulars/CR706/index.html",
+      "supports": [
+        "identity",
+        "related"
       ]
     }
   ],
   "images": {
     "hero": "anaheim/hero.webp"
+  },
+  "sourcesNote": {
+    "fr": "Anaheim et NuMex Joe E. Parker appartiennent au même type de piment. L’université du Nouveau-Mexique distingue ces deux sélections."
   }
 }

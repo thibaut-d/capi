@@ -1,0 +1,130 @@
+{
+  "id": "trinidad-scorpion-chocolate",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Trinidad Scorpion Chocolate",
+    "en": "Trinidad Scorpion Chocolate"
+  },
+  "subtitle": {
+    "fr": "Un scorpion brun à la pointe marquée"
+  },
+  "aliases": [],
+  "related": [],
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert puis brun chocolat"
+      },
+      "tags": [
+        "green",
+        "chocolate"
+      ],
+      "sequence": [
+        "green",
+        "chocolate"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Pointe en queue de scorpion"
+      },
+      "tags": [
+        "scorpionTail"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        8,
+        8
+      ],
+      "text": {
+        "fr": "Environ 8 cm"
+      }
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Sauces et marinades"
+      },
+      "tags": [
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Trinité-et-Tobago"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reimer",
+        "role": "reseller",
+        "url": "https://www.reimerseeds.com/trinidad-scorpion-chocolate-pepper-seeds",
+        "seen": "2026-12-13"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reimer",
+          "range": [
+            1000000,
+            1000000
+          ]
+        }
+      ]
+    }
+  },
+  "sourcesNote": {
+    "fr": "Reimer annonce au moins 120 jours, sans préciser la limite haute. La fiche décrit son lot de Trinidad Scorpion Chocolate."
+  },
+  "sources": [
+    {
+      "title": "Trinidad Scorpion Chocolate — Reimer Seeds",
+      "url": "https://www.reimerseeds.com/trinidad-scorpion-chocolate-pepper-seeds",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "subtitle",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "grade": "D",
+      "why": {
+        "fr": "Reimer annonce 1 000 000 SHU."
+      },
+      "caveat": {
+        "fr": "Chiffre commercial sans mesure indépendante pour ce lot."
+      },
+      "estimated": false
+    }
+  }
+}

@@ -27,3 +27,7 @@ Sources remontées par le propriétaire depuis ses recherches ChatGPT ; chaque U
 - [Welsh Dragon Chilli](https://welshdragonchilli.weebly.com/) — Chris Fowler, Pays de Galles, anglais ★★
   · Droits : **inspiration seule**
   · Ce qu'on y prend : le site existe bien et est tenu par Chris Fowler (obtenteur de Sugar Rush Peach), qui vend des espèces sauvages ; la piste « accession argentine de *C. chinense* obtenue chez Welsh Dragon Chilli » de la fiche brouillon devient plausible, mais la fiche exacte de l'accession reste à retrouver sur le site avant de l'affirmer.
+
+## Relecture du 14 décembre 2026
+
+Ce nom désigne une espèce. L’identité commerciale de l’accession argentine évoquée dans le brouillon reste inconnue.

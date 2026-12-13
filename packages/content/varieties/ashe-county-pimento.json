@@ -1,0 +1,93 @@
+{
+  "id": "ashe-county-pimento",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Ashe County Pimento",
+    "en": "Ashe County Pimento"
+  },
+  "subtitle": {
+    "fr": "Un petit cœur rouge à farcir"
+  },
+  "aliases": [],
+  "related": [],
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge vif à maturité"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Cœur aplati"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Doux"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Farci ou au vinaigre"
+      },
+      "tags": [
+        "cooked",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Montagnes de Caroline du Nord, États-Unis"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "utopianseed",
+        "role": "producer",
+        "url": "https://www.utopianseed.org/store/p/ashe-county-pimento-pepper-seeds",
+        "seen": "2026-12-13"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum"
+  },
+  "closing": {
+    "fr": "Sa chair épaisse se prête aussi au pimento cheese."
+  },
+  "sources": [
+    {
+      "title": "Ashe County Pimento — The Utopian Seed Project",
+      "url": "https://www.utopianseed.org/store/p/ashe-county-pimento-pepper-seeds",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "subtitle",
+        "fruit",
+        "taste",
+        "identity",
+        "closing"
+      ]
+    }
+  ]
+}

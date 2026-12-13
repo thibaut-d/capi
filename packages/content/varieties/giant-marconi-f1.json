@@ -1,0 +1,149 @@
+{
+  "id": "giant-marconi-f1",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Giant Marconi F1",
+    "en": "Giant Marconi F1"
+  },
+  "subtitle": {
+    "fr": "Un long poivron à griller"
+  },
+  "aliases": [
+    "Giant Marconi"
+  ],
+  "related": [
+    "marconi"
+  ],
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Dressé et ramifié"
+      },
+      "tag": "upright"
+    },
+    "heightCm": {
+      "range": [
+        76,
+        76
+      ]
+    },
+    "widthCm": {
+      "range": [
+        61,
+        61
+      ]
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert puis rouge"
+      },
+      "tags": [
+        "green",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongé à trois ou quatre lobes"
+      },
+      "tags": [
+        "elongated"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        15,
+        20
+      ],
+      "text": {
+        "fr": "Environ 15 à 20 cm"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Sucré et fumé"
+      },
+      "tags": [
+        "sweet",
+        "smoky"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Cru ou grillé"
+      },
+      "tags": [
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "breeder": {
+      "fr": "Seminis Vegetable Seeds"
+    }
+  },
+  "market": {
+    "stability": "f1",
+    "suppliers": [
+      {
+        "id": "holmes",
+        "role": "reseller",
+        "url": "https://www.holmesseed.com/giant-marconi-f1-untreated/",
+        "seen": "2026-12-13"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum"
+  },
+  "sourcesNote": {
+    "fr": "All-America Selections donne 72 jours après repiquage pour un fruit vert. Le délai jusqu’au rouge reste inconnu."
+  },
+  "sources": [
+    {
+      "title": "Giant Marconi F1 — Holmes Seed Company",
+      "url": "https://www.holmesseed.com/giant-marconi-f1-untreated/",
+      "supports": [
+        "market.suppliers",
+        "subtitle",
+        "fruit",
+        "taste",
+        "aliases"
+      ]
+    },
+    {
+      "title": "All-America Selections — Giant Marconi F1",
+      "url": "https://all-americaselections.org/product/pepper-giant-marconi/",
+      "supports": [
+        "identity",
+        "plant",
+        "fruit",
+        "chili.species",
+        "taste",
+        "highlights",
+        "related"
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "award",
+      "text": {
+        "fr": "Primé en 2001 par All-America Selections"
+      }
+    }
+  ]
+}

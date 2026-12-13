@@ -234,3 +234,13 @@ for (const url of ['/fr/recherche/', '/fr/glossaire/', '/fr/guide/', '/fr/page-i
     await expect(page).toHaveURL(/\/fr\/varietes\/?$/);
   });
 }
+
+test('à 320 px le nom tient dans la fiche avec ou sans portrait', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 780 });
+  for (const path of ['/fr/varietes/orange-blaze-f1/', '/en/varietes/melrose/', '/fr/varietes/carmen-f1/']) {
+    await page.goto(path);
+    await page.evaluate(async () => { await document.fonts.ready; });
+    await expect(page.locator('.hero__title')).toBeVisible();
+    expect(await page.evaluate(() => document.documentElement.scrollWidth), path).toBeLessThanOrEqual(320);
+  }
+});

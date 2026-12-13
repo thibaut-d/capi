@@ -1,0 +1,60 @@
+{
+  "id": "westlandia",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Westlandia",
+    "en": "Westlandia"
+  },
+  "subtitle": {
+    "fr": "Un cayenne annoncé à 75 cm de haut"
+  },
+  "aliases": [],
+  "related": [],
+  "plant": {
+    "heightCm": {
+      "range": [
+        75,
+        75
+      ],
+      "note": {
+        "fr": "Hauteur indicative de Sluis Garden."
+      }
+    }
+  },
+  "fruit": {},
+  "taste": {},
+  "traits": {},
+  "identity": {},
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "sluis",
+        "role": "reseller",
+        "url": "https://www.sluisgarden.com/product/cayenne-pepper-westlandia/",
+        "seen": "2026-12-13"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum"
+  },
+  "sourcesNote": {
+    "fr": "Sluis Garden donne une force de 4 sur son échelle de 1 à 5. Cette échelle ne permet pas de déduire une valeur en SHU."
+  },
+  "sources": [
+    {
+      "title": "Westlandia — Sluis Garden",
+      "url": "https://www.sluisgarden.com/product/cayenne-pepper-westlandia/",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "subtitle",
+        "plant"
+      ]
+    }
+  ]
+}

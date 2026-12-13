@@ -1,0 +1,85 @@
+{
+  "id": "ace-f1",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Ace F1",
+    "en": "Ace F1"
+  },
+  "subtitle": {
+    "fr": "Un poivron précoce à trois ou quatre lobes"
+  },
+  "aliases": [
+    "Ace"
+  ],
+  "related": [],
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert puis rouge"
+      },
+      "tags": [
+        "green",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Poivron à trois ou quatre lobes"
+      },
+      "tags": [
+        "bell"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {
+    "maturationDays": {
+      "range": [
+        70,
+        70
+      ],
+      "from": "transplant"
+    }
+  },
+  "identity": {},
+  "market": {
+    "stability": "f1",
+    "suppliers": [
+      {
+        "id": "johnnys",
+        "role": "producer",
+        "url": "https://www.johnnyseeds.com/vegetables/peppers/sweet-bell-peppers/ace-f1-bell-pepper-seed-574.html",
+        "seen": "2026-12-13"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": true
+  },
+  "sourcesNote": {
+    "fr": "Johnny’s annonce 50 jours pour une récolte en vert et 70 pour le rouge après repiquage. Le semencier observe peu de chute de fleurs dans ses cultures."
+  },
+  "sources": [
+    {
+      "title": "Ace F1 — Johnny’s Selected Seeds",
+      "url": "https://www.johnnyseeds.com/vegetables/peppers/sweet-bell-peppers/ace-f1-bell-pepper-seed-574.html",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "subtitle",
+        "fruit",
+        "aliases",
+        "traits.maturationDays"
+      ]
+    }
+  ]
+}

@@ -60,8 +60,12 @@ export function buildVarietyIndex(varieties: Variety[], crops: Crop[], families:
     const scoreMeta = Object.fromEntries(
       Object.entries(v.scores ?? {}).flatMap(([k, s]) => (s ? [[k, { ...(s.grade ? { grade: s.grade } : {}), estimated: s.estimated ?? false }]] : [])),
     );
+    // Les noms commerciaux sont souvent identiques. Le repli sur fr conserve alors
+    // le nom affiché et évite de stocker une seconde copie dans le cache hors ligne.
+    const name = { ...v.name };
+    if (name.en === name.fr) delete name.en;
     return {
-      id: card.id, crop: v.crop, kind: card.kind, name: v.name, access: v.access,
+      id: card.id, crop: v.crop, kind: card.kind, name, access: v.access,
       ...(card.species ? { species: card.species } : {}),
       ...(card.heightCm ? { heightCm: [...card.heightCm] as [number, number] } : {}),
       ...(card.maturationDays ? { maturationDays: [...card.maturationDays.range] as [number, number] } : {}),

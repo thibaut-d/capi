@@ -24,3 +24,9 @@ Bloc `evidence.windowProduction` de la fiche ([structure v2 § 4.5](../../../../
 Règles : jamais « produit en hiver » à partir d'une recommandation de vendeur ; « fruits mûrs en décembre » ≠ nouaison hivernale ; une fenêtre est un budget lumineux (orientation, heures de soleil direct, latitude, saison) — le verdict est celui du moteur pour le setup de l'utilisateur, la preuve ci-dessus est ce qu'il a le droit d'afficher comme « observé ».
 
 <!-- window-production:end -->
+
+## Relecture du 13 décembre 2026
+
+- [Cayenne Gold — Vreeken's Zaden](https://www.vreeken.nl/en/products/208100) — D. Droits **inspiration seule**.
+
+Le catalogue de Vreeken identifie désormais un annuum sous le nom exact Cayenne Gold, référence 208100. Fruits jaune vif de 15 × 2 cm. Très fort sans valeur Scoville. Offre épuisée à la lecture.

@@ -1,0 +1,147 @@
+{
+  "id": "inferno",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Inferno F1",
+    "en": "Inferno F1"
+  },
+  "subtitle": {
+    "fr": "Un piment banane légèrement piquant"
+  },
+  "aliases": [
+    "Inferno",
+    "Inferno Hot Banana"
+  ],
+  "related": [],
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Jaune puis rouge"
+      },
+      "tags": [
+        "yellow",
+        "red"
+      ],
+      "sequence": [
+        "yellow",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Banane allongée"
+      },
+      "tags": [
+        "elongated"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        20,
+        20
+      ],
+      "text": {
+        "fr": "Environ 20 cm"
+      }
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Cru, poêlé ou au vinaigre"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        62,
+        62
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Le semencier ne précise pas le départ du décompte. Le repiquage est le repère habituel des catalogues."
+      }
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "États-Unis selon Reimer"
+    }
+  },
+  "market": {
+    "stability": "f1",
+    "suppliers": [
+      {
+        "id": "reimer",
+        "role": "reseller",
+        "url": "https://www.reimerseeds.com/inferno-hot-banana-peppers",
+        "seen": "2026-12-13"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        1000,
+        1000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reimer",
+          "range": [
+            1000,
+            1000
+          ]
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "title": "Inferno F1 — Reimer Seeds",
+      "url": "https://www.reimerseeds.com/inferno-hot-banana-peppers",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "subtitle",
+        "fruit",
+        "taste",
+        "identity",
+        "aliases",
+        "traits.maturationDays",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ],
+  "scores": {
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "grade": "D",
+      "why": {
+        "fr": "Reimer annonce 1 000 SHU."
+      },
+      "caveat": {
+        "fr": "Chiffre commercial pour cet hybride."
+      },
+      "estimated": false
+    }
+  }
+}

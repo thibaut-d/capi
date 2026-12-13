@@ -1,0 +1,93 @@
+{
+  "id": "ajvarski",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Ajvarski",
+    "en": "Ajvarski"
+  },
+  "subtitle": {
+    "fr": "Un poivron charnu pour préparer l’ajvar"
+  },
+  "aliases": [],
+  "related": [],
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert puis rouge foncé"
+      },
+      "tags": [
+        "green",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        15,
+        18
+      ],
+      "text": {
+        "fr": "Environ 15 à 18 cm"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Très parfumé"
+      },
+      "tags": []
+    },
+    "uses": {
+      "text": {
+        "fr": "Grillé puis pelé"
+      },
+      "tags": [
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {},
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bakercreek",
+        "role": "reseller",
+        "url": "https://www.rareseeds.com/pepper-sweet-ajvarski",
+        "seen": "2026-12-13"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum"
+  },
+  "closing": {
+    "fr": "Écrase la chair grillée pour la tartiner sur du pain."
+  },
+  "sourcesNote": {
+    "fr": "Cette fiche décrit les graines commercialisées par Baker Creek. Le nom ne permet pas de les rattacher à une accession précise de la collection macédonienne."
+  },
+  "sources": [
+    {
+      "title": "Ajvarski — Baker Creek Heirloom Seeds",
+      "url": "https://www.rareseeds.com/pepper-sweet-ajvarski",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "subtitle",
+        "fruit",
+        "taste",
+        "closing"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "id": "escamillo-f1",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Escamillo F1",
+    "en": "Escamillo F1"
+  },
+  "subtitle": {
+    "fr": "La corne jaune qui accompagne Carmen"
+  },
+  "aliases": [
+    "Escamillo"
+  ],
+  "related": [
+    "carmen-f1"
+  ],
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert puis jaune doré"
+      },
+      "tags": [
+        "green",
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Large à la base, effilé en pointe"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Très sucré"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "À la poêle"
+      },
+      "tags": [
+        "cooked"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        80,
+        80
+      ],
+      "from": "transplant"
+    }
+  },
+  "identity": {
+    "breeder": {
+      "fr": "Johnny’s Selected Seeds"
+    },
+    "nameOrigin": {
+      "fr": "Escamillo, le torero de l’opéra Carmen."
+    }
+  },
+  "market": {
+    "stability": "f1",
+    "suppliers": [
+      {
+        "id": "johnnys",
+        "role": "breeder",
+        "url": "https://www.johnnyseeds.com/vegetables/peppers/sweet-peppers/escamillo-organic-f1-corno-di-toro-pepper-seed-3125G.html",
+        "seen": "2026-12-13"
+      }
+    ],
+    "tier": "specialty",
+    "proprietary": true,
+    "breeder": {
+      "name": "Johnny’s Selected Seeds",
+      "supplierId": "johnnys"
+    }
+  },
+  "chili": {
+    "species": "annuum"
+  },
+  "closing": {
+    "fr": "Réunis ses cornes dorées et celles de Carmen dans la poêle."
+  },
+  "sourcesNote": {
+    "fr": "Johnny’s annonce 60 jours après repiquage pour les fruits verts et 80 pour les jaunes. La longueur moyenne est de 15 cm."
+  },
+  "sources": [
+    {
+      "title": "Escamillo F1 — Johnny’s Selected Seeds",
+      "url": "https://www.johnnyseeds.com/vegetables/peppers/sweet-peppers/escamillo-organic-f1-corno-di-toro-pepper-seed-3125G.html",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "subtitle",
+        "fruit",
+        "taste",
+        "identity",
+        "aliases",
+        "related",
+        "closing",
+        "traits.maturationDays"
+      ]
+    }
+  ],
+  "images": {
+    "hero": "escamillo-f1/hero.webp"
+  }
+}

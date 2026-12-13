@@ -1,0 +1,155 @@
+{
+  "id": "santa-lucia-yellow-seasoning",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Santa Lucia Yellow Seasoning",
+    "en": "Santa Lucia Yellow Seasoning"
+  },
+  "subtitle": {
+    "fr": "Une lanterne jaune à sécher pour les épices"
+  },
+  "aliases": [],
+  "related": [],
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Très ramifié"
+      },
+      "tag": "bushy"
+    },
+    "heightCm": {
+      "range": [
+        50,
+        70
+      ],
+      "note": {
+        "fr": "Le vendeur indique environ 50 ou 70 cm selon la rubrique."
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert puis jaune doré"
+      },
+      "tags": [
+        "green",
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Lanterne bosselée à pointe fine"
+      },
+      "tags": [
+        "lantern"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        4,
+        6
+      ],
+      "text": {
+        "fr": "4 à 6 cm"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Séché en condiment"
+      },
+      "tags": [
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Sainte-Lucie, Caraïbes"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tomatofifou",
+        "role": "producer",
+        "url": "https://www.tomatofifou.com/en/produit/santa-lucia-yellow-seasoning/",
+        "seen": "2026-12-13"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        500,
+        1000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tomatofifou",
+          "range": [
+            500,
+            1000
+          ]
+        }
+      ]
+    }
+  },
+  "sourcesNote": {
+    "fr": "Le vendeur décrit une production surtout en seconde partie de saison. Il mentionne aussi une forme rouge."
+  },
+  "sources": [
+    {
+      "title": "Santa Lucia Yellow Seasoning — Tomatofifou",
+      "url": "https://www.tomatofifou.com/en/produit/santa-lucia-yellow-seasoning/",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "subtitle",
+        "fruit",
+        "plant",
+        "taste",
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "grade": "D",
+      "why": {
+        "fr": "Tomatofifou annonce 500 à 1 000 SHU."
+      },
+      "caveat": {
+        "fr": "Fourchette commerciale, sans mesure indépendante."
+      },
+      "estimated": false
+    }
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "id": "thai-hot-compact",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Thai Compact",
+    "en": "Thai Compact"
+  },
+  "subtitle": {
+    "fr": "Des bouquets de piments dressés"
+  },
+  "aliases": [],
+  "related": [],
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Compact"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert clair puis rouge"
+      },
+      "tags": [
+        "green",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        5,
+        5
+      ],
+      "text": {
+        "fr": "Environ 5 cm"
+      }
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "En paillettes ou au wok"
+      },
+      "tags": [
+        "flakes",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        70,
+        70
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Le semencier ne précise pas le départ du décompte. Le repiquage est le repère habituel des catalogues."
+      }
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Thaïlande selon Reimer"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reimer",
+        "role": "reseller",
+        "url": "https://www.reimerseeds.com/thai-compact-pepper-seeds",
+        "seen": "2026-12-13"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        40000,
+        40000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reimer",
+          "range": [
+            40000,
+            40000
+          ]
+        }
+      ]
+    }
+  },
+  "closing": {
+    "fr": "Regarde les fruits pousser en bouquets vers le haut."
+  },
+  "sources": [
+    {
+      "title": "Thai Compact — Reimer Seeds",
+      "url": "https://www.reimerseeds.com/thai-compact-pepper-seeds",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "subtitle",
+        "fruit",
+        "plant",
+        "taste",
+        "identity",
+        "closing",
+        "traits.maturationDays",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "grade": "D",
+      "why": {
+        "fr": "Reimer annonce 40 000 SHU."
+      },
+      "caveat": {
+        "fr": "Chiffre commercial pour ce lot."
+      },
+      "estimated": false
+    }
+  }
+}

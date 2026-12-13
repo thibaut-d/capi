@@ -1,0 +1,121 @@
+{
+  "id": "cajun-belle",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Cajun Belle",
+    "en": "Cajun Belle"
+  },
+  "subtitle": {
+    "fr": "Un mini-poivron légèrement piquant"
+  },
+  "aliases": [],
+  "related": [],
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Dressé"
+      },
+      "tag": "upright"
+    },
+    "heightCm": {
+      "range": [
+        61,
+        61
+      ]
+    },
+    "widthCm": {
+      "range": [
+        61,
+        61
+      ]
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert puis rouge"
+      },
+      "tags": [
+        "green",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Mini-poivron carré"
+      },
+      "tags": [
+        "bell"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        5,
+        8
+      ],
+      "text": {
+        "fr": "5 à 8 cm de long et de large"
+      }
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Cru ou en salsa"
+      },
+      "tags": [
+        "fresh",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        60,
+        65
+      ],
+      "from": "transplant"
+    }
+  },
+  "identity": {},
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "panamseed",
+        "role": "producer",
+        "url": "https://www.panamseed.com/Products/048300001025142/pepper-cajun-belle/",
+        "seen": "2026-12-13"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum"
+  },
+  "sourcesNote": {
+    "fr": "PanAmerican Seed annonce 45 à 50 jours après repiquage pour le vert et 60 à 65 pour le rouge."
+  },
+  "sources": [
+    {
+      "title": "Cajun Belle — PanAmerican Seed",
+      "url": "https://www.panamseed.com/Products/048300001025142/pepper-cajun-belle/",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "subtitle",
+        "fruit",
+        "plant",
+        "taste",
+        "traits.maturationDays"
+      ]
+    }
+  ]
+}

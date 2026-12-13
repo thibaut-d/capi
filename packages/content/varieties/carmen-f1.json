@@ -1,0 +1,134 @@
+{
+  "id": "carmen-f1",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Carmen F1",
+    "en": "Carmen F1"
+  },
+  "subtitle": {
+    "fr": "Une corne rouge carmin, douce à croquer"
+  },
+  "aliases": [
+    "Carmen"
+  ],
+  "related": [
+    "escamillo-f1"
+  ],
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Dressé"
+      },
+      "tag": "upright"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert puis rouge carmin"
+      },
+      "tags": [
+        "green",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "En corne de taureau"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Sucré à pleine maturité"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "En salade ou grillé"
+      },
+      "tags": [
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        80,
+        80
+      ],
+      "from": "transplant"
+    }
+  },
+  "identity": {
+    "breeder": {
+      "fr": "Johnny’s Selected Seeds"
+    },
+    "nameOrigin": {
+      "fr": "Carmen, héroïne de l’opéra du même nom."
+    }
+  },
+  "market": {
+    "stability": "f1",
+    "suppliers": [
+      {
+        "id": "johnnys",
+        "role": "breeder",
+        "url": "https://www.johnnyseeds.com/vegetables/peppers/sweet-peppers/carmen-organic-f1-corno-di-toro-pepper-seed-2993G.51.html",
+        "seen": "2026-12-13"
+      }
+    ],
+    "tier": "specialty",
+    "proprietary": true,
+    "breeder": {
+      "name": "Johnny’s Selected Seeds",
+      "supplierId": "johnnys"
+    }
+  },
+  "chili": {
+    "species": "annuum"
+  },
+  "closing": {
+    "fr": "Laisse le fruit rougir pour profiter de sa douceur."
+  },
+  "sourcesNote": {
+    "fr": "Johnny’s annonce 60 jours après repiquage pour une récolte en vert et 80 pour le rouge. Le fruit mesure en moyenne 15 cm de long."
+  },
+  "sources": [
+    {
+      "title": "Carmen F1 — Johnny’s Selected Seeds",
+      "url": "https://www.johnnyseeds.com/vegetables/peppers/sweet-peppers/carmen-organic-f1-corno-di-toro-pepper-seed-2993G.51.html",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "subtitle",
+        "fruit",
+        "plant",
+        "taste",
+        "identity",
+        "aliases",
+        "related",
+        "closing",
+        "traits.maturationDays"
+      ]
+    }
+  ],
+  "images": {
+    "hero": "carmen-f1/hero.webp"
+  }
+}

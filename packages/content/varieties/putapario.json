@@ -1,0 +1,119 @@
+{
+  "id": "putapario",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Ají Putapario",
+    "en": "Ají Putapario"
+  },
+  "subtitle": {
+    "fr": "Un petit piment sauvage à chair tendre"
+  },
+  "aliases": [
+    "Aji Putapario",
+    "Tova"
+  ],
+  "related": [],
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge orangé à maturité"
+      },
+      "tags": [
+        "red",
+        "orange"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "range": [
+        2.5,
+        2.5
+      ],
+      "text": {
+        "fr": "Environ 2,5 cm"
+      }
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Frais ou en sauce"
+      },
+      "tags": [
+        "fresh",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {},
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "hrseeds",
+        "role": "producer",
+        "url": "https://www.hrseeds.com/product-page/aji-putapario-pepper",
+        "seen": "2026-12-14"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chacoense",
+    "scovilleShu": {
+      "range": [
+        10000,
+        40000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "hrseeds",
+          "range": [
+            10000,
+            40000
+          ]
+        }
+      ]
+    }
+  },
+  "sourcesNote": {
+    "fr": "La description concerne le lot 1, référence 156-2026 de HRSeeds. Les autres populations sauvages de cette espèce peuvent différer."
+  },
+  "sources": [
+    {
+      "title": "Ají Putapario — HRSeeds",
+      "url": "https://www.hrseeds.com/product-page/aji-putapario-pepper",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "subtitle",
+        "fruit",
+        "taste",
+        "aliases",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "grade": "D",
+      "why": {
+        "fr": "HRSeeds annonce 10 000 à 40 000 SHU."
+      },
+      "caveat": {
+        "fr": "La force peut varier entre les fruits selon le semencier."
+      },
+      "estimated": false
+    }
+  }
+}

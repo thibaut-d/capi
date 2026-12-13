@@ -30,15 +30,19 @@ def report(name, rows):
         path.write_bytes(output.getvalue().encode())
 
 
-# Décisions documentaires du bilan du 13 décembre, à revoir avec chaque dossier.
+# Décisions documentaires du bilan des 13 et 14 décembre, à revoir avec chaque dossier.
 REVIEW = {
+    "aji-mono": "Homonymie possible entre baccatum et frutescens",
     "capsicum-chinense": "Espèce, accession non établie",
-    "putapario": "Espèce sauvage, lignée non établie",
+    "corazon-de-paloma-amarillo": "Accession 9ica, offre de graines non confirmée",
+    "erjingtiao": "Lot de vente distinct de la référence PI 640613 à vérifier",
+    "f7-321290-5-2-2-1-4b": "Génotype expérimental, code complet à respecter",
+    "maamouri": "Population du Cap Bon, lot non identifié",
+    "pulaipila-putih": "Lien avec G20 à confirmer",
+    "rocoto-big-brown": "Offre de graines non confirmée",
+    "rocoto-brown": "Identité avec Manzano Brown non établie",
     "rocoto-peru": "Identifier la lignée au-delà du lieu",
-    "cayenne-gold": "Citation de forum seule",
-    "sugar-rush-stripey": "Obtenir une description de la variété",
-    "trinidad-pimento": "Page produit redirigée lors de la relecture",
-    "westlandia": "Description partielle, type cayenne non établi",
+    "roulette-f1": "Espèce du lot commercial en désaccord avec le lauréat",
 }
 
 

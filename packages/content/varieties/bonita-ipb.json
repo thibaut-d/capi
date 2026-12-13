@@ -1,0 +1,102 @@
+{
+  "id": "bonita-ipb",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Bonita IPB",
+    "en": "Bonita IPB"
+  },
+  "subtitle": {
+    "fr": "Un piment fin, brillant et rouge à maturité"
+  },
+  "aliases": [],
+  "related": [],
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert clair puis rouge vif"
+      },
+      "tags": [
+        "green",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Fin et allongé"
+      },
+      "tags": [
+        "elongated"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        5,
+        7
+      ],
+      "text": {
+        "fr": "Environ 5 à 7 cm"
+      }
+    }
+  },
+  "taste": {},
+  "traits": {
+    "maturationDays": {
+      "range": [
+        70,
+        80
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Le semencier ne précise pas le départ du décompte. Le repiquage est le repère habituel des catalogues."
+      }
+    }
+  },
+  "identity": {},
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "botaniipb",
+        "role": "producer",
+        "url": "https://botaniseedipb.com/product/benih-cabai-rawit-botani-bonita-ipb/",
+        "seen": "2026-12-14"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "frutescens"
+  },
+  "sourcesNote": {
+    "fr": "Botani Seed Indonesia annonce 70 à 80 jours après plantation pour la récolte. Le stade de couleur à cette date reste à préciser."
+  },
+  "sources": [
+    {
+      "title": "Bonita IPB — PT Botani Seed Indonesia",
+      "url": "https://botaniseedipb.com/product/benih-cabai-rawit-botani-bonita-ipb/",
+      "supports": [
+        "market.suppliers",
+        "subtitle",
+        "fruit",
+        "traits.maturationDays"
+      ]
+    },
+    {
+      "title": "IPB University — Essai sur quatre variétés de Capsicum frutescens",
+      "url": "https://repository.ipb.ac.id/handle/123456789/110604",
+      "supports": [
+        "identity",
+        "chili.species"
+      ]
+    }
+  ]
+}

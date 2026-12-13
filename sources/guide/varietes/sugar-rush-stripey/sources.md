@@ -16,3 +16,9 @@
 Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
 - [Eure Tops und Flops der Chili-Saison 2025](https://chiliforum.hot-pain.de/threads/eure-tops-und-flops-der-chili-saison-2025.44995/) — Hot-Pain.de (inspiration seule) : Barbarossa616 (top) « viel Ertrag und super Aroma ».
 - [Gibt es schon Tops und Flops 2023?](https://chili-pepper.de/threads/gibt-es-schon-tops-und-flops-2023.3753/) — Chili-Pepper.de (inspiration seule) : Delta (flop) « Sugar Rush Peach Striped — Nur 6 Beeren und noch keine reif bisher ».
+
+## Relecture du 13 décembre 2026
+
+- [Sugar Rush Stripey — Provenance Nursery](https://provenancenurseryco.com/products/sugar-rush-stripey-pepper) — D. Droits **inspiration seule**.
+
+Provenance Nursery multiplie son lot à Cumming dans l’Iowa. Baccatum rayé issu de Sugar Rush Peach, stabilisé selon le vendeur. Fruit allongé et plissé, orange strié de rouge, chair mince sucrée et fruitée, séchage. 80 à 100 jours après repiquage. Les cinq notes sont recopiées des référentiels.

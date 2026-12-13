@@ -1,0 +1,135 @@
+{
+  "id": "mountaineer",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Mountaineer",
+    "en": "Mountaineer"
+  },
+  "subtitle": {
+    "fr": "Un poivron rouge sur un plant trapu"
+  },
+  "aliases": [
+    "Mountaineer Sweet Pepper",
+    "Mountaineer Sweet Bell Pepper"
+  ],
+  "related": [],
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Bas et robuste"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert puis rouge"
+      },
+      "tags": [
+        "green",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongé et pointu"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Doux et floral"
+      },
+      "tags": [
+        "sweet",
+        "floral"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "À croquer"
+      },
+      "tags": [
+        "fresh"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        68,
+        68
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Le semencier ne précise pas le départ du décompte. Le repiquage est le repère habituel des catalogues."
+      }
+    }
+  },
+  "identity": {
+    "breeder": {
+      "fr": "Will Bonsall"
+    },
+    "nameOrigin": {
+      "fr": "Will Bonsall a donné à sa sélection le nom d’un poivron de son roman."
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "fedco",
+        "role": "reseller",
+        "url": "https://fedcoseeds.com/seeds/mountaineer-organic-sweet-bell-pepper-3709",
+        "seen": "2026-12-13"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum"
+  },
+  "sourcesNote": {
+    "fr": "Fruition annonce 53 jours pour les fruits verts et 68 pour les rouges. Fedco décrit des fruits d’environ 10 cm de long."
+  },
+  "sources": [
+    {
+      "title": "Mountaineer — Fedco Seeds",
+      "url": "https://fedcoseeds.com/seeds/mountaineer-organic-sweet-bell-pepper-3709",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "identity",
+        "fruit",
+        "plant",
+        "aliases",
+        "subtitle"
+      ]
+    },
+    {
+      "title": "Mountaineer Sweet Pepper — Fruition Seeds",
+      "url": "https://www.fruitionseeds.com/shop/vegetables/peppers/sweet/organic-mountaineer-sweet-pepper/",
+      "supports": [
+        "identity.breeder",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "aliases"
+      ]
+    }
+  ]
+}

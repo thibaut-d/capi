@@ -1,0 +1,222 @@
+{
+  "id": "numex-joe-e-parker",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "NuMex Joe E. Parker",
+    "en": "NuMex Joe E. Parker"
+  },
+  "subtitle": {
+    "fr": "Une chair épaisse pour les piments farcis"
+  },
+  "aliases": [],
+  "related": [
+    "anaheim"
+  ],
+  "plant": {
+    "heightCm": {
+      "range": [
+        61,
+        76
+      ]
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert puis rouge"
+      },
+      "tags": [
+        "green",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongé, type Nouveau-Mexique"
+      },
+      "tags": [
+        "elongated"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        15,
+        20
+      ],
+      "text": {
+        "fr": "Environ 15 à 20 cm"
+      }
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Rôti ou farci"
+      },
+      "tags": [
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "breeder": {
+      "fr": "New Mexico State University"
+    },
+    "breederYear": 1990,
+    "nameOrigin": {
+      "fr": "Joe E. Parker a participé à l’évaluation de cette sélection."
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "nmsu-cpi",
+        "role": "breeder",
+        "url": "https://chilepepperinstitute.ecwid.com/NuMex-Joe-E-Parker-p616742190",
+        "seen": "2026-12-13"
+      },
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/numex-joe-e-parker-chilli-seed/",
+        "seen": "2026-12-13"
+      },
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/numex-joe-e-parker/",
+        "seen": "2026-12-13"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/numex-joe-e-parker-2/",
+        "seen": "2026-12-13"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        500,
+        3000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            800,
+            800
+          ]
+        },
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            500,
+            2500
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            1500,
+            3000
+          ]
+        }
+      ]
+    }
+  },
+  "closing": {
+    "fr": "Cueille une première vague verte, puis laisse rougir les suivantes."
+  },
+  "sourcesNote": {
+    "fr": "La sélection vient de New Mexico 6-4. L’université indique 149 jours, sa boutique environ 75 et Tummelsta 80. Les repères ne permettent pas de comparer les délais. La hauteur de 61 à 76 cm vient de l’université. Tummelsta indique 60 cm et ChiliLovers jusqu’à 90 cm."
+  },
+  "sources": [
+    {
+      "title": "NuMex Joe E. Parker — Chile Pepper Institute",
+      "url": "https://chilepepperinstitute.ecwid.com/NuMex-Joe-E-Parker-p616742190",
+      "supports": [
+        "market.suppliers",
+        "identity",
+        "chili.species",
+        "fruit",
+        "taste",
+        "subtitle"
+      ]
+    },
+    {
+      "title": "New Mexico State University — Circular 706, tableau 1 et NuMex Joe E. Parker",
+      "url": "https://pubs.nmsu.edu/_circulars/CR706/index.html",
+      "supports": [
+        "plant",
+        "identity",
+        "fruit",
+        "chili.scovilleShu",
+        "scores.heat",
+        "closing",
+        "related"
+      ]
+    },
+    {
+      "title": "NuMex Joe E. Parker — Sea Spring Seeds",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/numex-joe-e-parker-chilli-seed/",
+      "supports": [
+        "market.suppliers",
+        "fruit",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "NuMex Joe E. Parker — Tummelsta Chili",
+      "url": "https://tummelstachili.com/capsicum-annuum/numex-joe-e-parker/",
+      "supports": [
+        "market.suppliers",
+        "fruit",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "NuMex Joe E. Parker — ChiliLovers.nu (Heat & Smoke AB)",
+      "url": "https://chililovers.nu/produkt/numex-joe-e-parker-2/",
+      "supports": [
+        "market.suppliers",
+        "fruit",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "grade": "D",
+      "why": {
+        "fr": "Les vendeurs annoncent de 500 à 3 000 SHU. L’université indique 900 SHU."
+      },
+      "caveat": {
+        "fr": "Sea Spring indique 800 SHU. Tummelsta affiche 800 en titre et 500 à 2 500 dans son texte. ChiliLovers annonce 1 500 à 3 000."
+      },
+      "estimated": false
+    }
+  },
+  "images": {
+    "hero": "numex-joe-e-parker/hero.webp"
+  }
+}

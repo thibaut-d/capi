@@ -1,0 +1,111 @@
+{
+  "id": "aji-russian-yellow",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Ají Russian Yellow",
+    "en": "Ají Russian Yellow"
+  },
+  "subtitle": {
+    "fr": "Des fruits jaune citron à paroi fine"
+  },
+  "aliases": [
+    "Aji Russian Yellow"
+  ],
+  "related": [],
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        80
+      ],
+      "note": {
+        "fr": "Hauteur observée chez Seedhouse."
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert puis jaune citron"
+      },
+      "tags": [
+        "green",
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        10,
+        10
+      ],
+      "text": {
+        "fr": "Environ 10 cm"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Agrumes"
+      },
+      "tags": [
+        "citrus"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "En poudre ou en sauce"
+      },
+      "tags": [
+        "powder",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Russie selon Seedhouse"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seedhouse",
+        "role": "producer",
+        "url": "https://seedhouse.ie/product/chili-pepper-aji-russian-yellow-irish-seed/",
+        "seen": "2026-12-13"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum"
+  },
+  "sourcesNote": {
+    "fr": "Le semencier décrit un piment fort. Les indications de résistance au froid du brouillon restent à confirmer."
+  },
+  "sources": [
+    {
+      "title": "Ají Russian Yellow — Seedhouse",
+      "url": "https://seedhouse.ie/product/chili-pepper-aji-russian-yellow-irish-seed/",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "subtitle",
+        "fruit",
+        "plant",
+        "taste",
+        "identity",
+        "aliases"
+      ]
+    }
+  ]
+}

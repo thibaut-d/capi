@@ -1,6 +1,6 @@
 {
   "$schema": "suppliers/v1",
-  "updated": "2026-09-22",
+  "updated": "2026-12-14",
   "note": "Référentiel des semenciers (structure v4 § 4.7). Sources : sources/guide/varietes/sources.md (section « Semenciers-producteurs ») et seed-bestsellers.json — chaque URL a été ouverte le 2026-09-19. type : producer (cultive ses graines), reseller (catalogue propre), marketplace (jamais compté). shipsTo : zones lues sur le site ; null = non précisé sur les pages lues. Une entrée avec agentAccess = blocked n'a pas pu être relue par un agent : ses variétés viennent des autres vendeurs, à retenter à chaque campagne (TODO chantier 2, question 7). Relevé France du 2026-09-22 (docs/content/seed-suppliers-france.md) : 26 maisons françaises ajoutées, chaque URL ouverte ce jour-là ; agentAccess = unknown quand le site répond mais que la gamme piment n'a pas pu être listée (JS, page introuvable). Elles ne sont pas encore dans scripts/survey-seed-catalogues.mjs : les compter dans les niveaux courante/spécialité/rare est une décision ouverte (TODO chantier 2, étape 2).",
   "suppliers": [
     {
@@ -44,6 +44,17 @@
       "agentAccess": "ok",
       "seen": "2026-09-22",
       "note": "Alsace ; variétés rares ; 35 références « piment » dans le flux WooCommerce public"
+    },
+    {
+      "id": "bakercreek",
+      "name": "Baker Creek Heirloom Seeds",
+      "country": "US",
+      "type": "reseller",
+      "shipsTo": null,
+      "catalogUrl": "https://www.rareseeds.com/pages/about",
+      "agentAccess": "ok",
+      "seen": "2026-12-13",
+      "note": "Missouri. Catalogue propre, lots reçus et testés à Seymour."
     },
     {
       "id": "baumaux",
@@ -127,6 +138,17 @@
       "agentAccess": "ok",
       "seen": "2026-09-22",
       "note": "Pépinière sarthoise ; petite gamme de piments décoratifs et comestibles"
+    },
+    {
+      "id": "botaniipb",
+      "name": "PT Botani Seed Indonesia",
+      "country": "ID",
+      "type": "producer",
+      "shipsTo": null,
+      "catalogUrl": "https://botaniseedipb.com/product/benih-cabai-rawit-botani-bonita-ipb/",
+      "agentAccess": "ok",
+      "seen": "2026-12-14",
+      "note": "Semences issues des travaux de sélection de l’IPB University."
     },
     {
       "id": "boutiquevegetale",
@@ -352,6 +374,17 @@
       "note": "Jukka Kilpinen ; obtenteur de nombreuses variétés (Sugar Rush Stripey, Aji Omnicolor…) ; emballage certifié UE"
     },
     {
+      "id": "fedco",
+      "name": "Fedco Seeds",
+      "country": "US",
+      "type": "reseller",
+      "shipsTo": null,
+      "catalogUrl": "https://fedcoseeds.com/about",
+      "agentAccess": "ok",
+      "seen": "2026-12-13",
+      "note": "Coopérative du Maine. Les lots viennent de fournisseurs identifiés par des codes."
+    },
+    {
       "id": "germinance",
       "name": "Germinance",
       "country": "FR",
@@ -529,6 +562,28 @@
       "note": "Australie (pas Royaume-Uni) ; 600+ variétés, graines de leur ferme"
     },
     {
+      "id": "holmes",
+      "name": "Holmes Seed Company",
+      "country": "US",
+      "type": "reseller",
+      "shipsTo": null,
+      "catalogUrl": "https://www.holmesseed.com/information/our-history/",
+      "agentAccess": "ok",
+      "seen": "2026-12-13",
+      "note": "Catalogue américain de semences potagères."
+    },
+    {
+      "id": "hrseeds",
+      "name": "HRSeeds",
+      "country": "US",
+      "type": "producer",
+      "shipsTo": null,
+      "catalogUrl": "https://www.hrseeds.com/about-us",
+      "agentAccess": "ok",
+      "seen": "2026-12-14",
+      "note": "Multiplication de semences en Pennsylvanie, achats externes pour certaines commandes."
+    },
+    {
       "id": "inferno",
       "name": "Inferno Peppers",
       "country": "FR",
@@ -539,6 +594,17 @@
       "agentAccess": "ok",
       "seen": "2026-09-19",
       "note": "Prunay (Marne) ; 48 références, plants sans pesticide ; production propre des graines non explicite"
+    },
+    {
+      "id": "johnnys",
+      "name": "Johnny’s Selected Seeds",
+      "country": "US",
+      "type": "producer",
+      "shipsTo": null,
+      "catalogUrl": "https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dw5d16e841/assets/information/about-johnnys-pdf.pdf#page=2",
+      "agentAccess": "ok",
+      "seen": "2026-12-13",
+      "note": "Ferme de sélection à Albion dans le Maine. Carmen et Escamillo sont ses propres obtentions."
     },
     {
       "id": "kokopelli",
@@ -624,6 +690,17 @@
       "note": "Association-conservatoire (Loir-et-Cher), ferme de Sainte-Marthe en Sologne ; 5 piments dont « Long des Landes » ; flux WooCommerce public"
     },
     {
+      "id": "nmsu-cpi",
+      "name": "Chile Pepper Institute",
+      "country": "US",
+      "type": "producer",
+      "shipsTo": null,
+      "catalogUrl": "https://cpi.nmsu.edu/",
+      "agentAccess": "ok",
+      "seen": "2026-12-13",
+      "note": "Institut de la New Mexico State University. Vente directe de ses obtentions, dont NuMex Joe E. Parker."
+    },
+    {
       "id": "pali2razy",
       "name": "Pali2Razy",
       "country": "PL",
@@ -634,6 +711,17 @@
       "agentAccess": "ok",
       "seen": "2026-09-19",
       "note": "Graines de leurs propres fruits ; boutique Allegro"
+    },
+    {
+      "id": "panamseed",
+      "name": "PanAmerican Seed",
+      "country": "US",
+      "type": "producer",
+      "shipsTo": null,
+      "catalogUrl": "https://www.panamseed.com/NorthAmerica/",
+      "agentAccess": "ok",
+      "seen": "2026-12-13",
+      "note": "Catalogue de sélection horticole. Les fiches donnent les jours après repiquage."
     },
     {
       "id": "passionpiment",
@@ -743,6 +831,17 @@
       "note": "Hérault (Pascal et Rachel Poot) ; variétés anciennes sélectionnées sans arrosage ; belle collection de solanacées"
     },
     {
+      "id": "provenance",
+      "name": "Provenance Nursery",
+      "country": "US",
+      "type": "producer",
+      "shipsTo": null,
+      "catalogUrl": "https://provenancenurseryco.com/pages/about-provenance",
+      "agentAccess": "ok",
+      "seen": "2026-12-13",
+      "note": "Multiplication de sa propre lignée de Sugar Rush Stripey à Cumming, Iowa."
+    },
+    {
       "id": "puckerbutt",
       "name": "PuckerButt Pepper Company",
       "country": "US",
@@ -780,6 +879,17 @@
       "agentAccess": "ok",
       "seen": "2026-09-19",
       "note": "Ferme du pays de Galles du Sud ; « Rest of World » 2,95 £, droits de douane à la charge du client"
+    },
+    {
+      "id": "reimer",
+      "name": "Reimer Seeds",
+      "country": "US",
+      "type": "reseller",
+      "shipsTo": null,
+      "catalogUrl": "https://www.reimerseeds.com/about-us",
+      "agentAccess": "ok",
+      "seen": "2026-12-13",
+      "note": "Catalogue de semences du Maryland."
     },
     {
       "id": "ruhlemanns",
@@ -882,6 +992,17 @@
       "note": "Michael et Joy Michaud, Dorset ; obtenteurs du Dorset Naga, Apricot, Spaghetti… ; n'expédie ni vers l'UE ni vers l'Irlande du Nord"
     },
     {
+      "id": "seedhouse",
+      "name": "Seedhouse",
+      "country": "IE",
+      "type": "producer",
+      "shipsTo": null,
+      "catalogUrl": "https://seedhouse.ie/about/",
+      "agentAccess": "ok",
+      "seen": "2026-12-13",
+      "note": "Production et essais dans le sud-ouest de l’Irlande."
+    },
+    {
       "id": "semillas",
       "name": "Semillas.de (ex-Semillas La Palma)",
       "country": "ES",
@@ -922,6 +1043,28 @@
       "agentAccess": "ok",
       "seen": "2026-09-19",
       "note": "Wiltshire ; page « à propos » 404 ; Royaume-Uni seulement"
+    },
+    {
+      "id": "sistah",
+      "name": "Sistah Seeds",
+      "country": "US",
+      "type": "producer",
+      "shipsTo": null,
+      "catalogUrl": "https://sistahseeds.com/pages/about-us",
+      "agentAccess": "ok",
+      "seen": "2026-12-14",
+      "note": "Production de semences de variétés de la diaspora africaine."
+    },
+    {
+      "id": "sluis",
+      "name": "Sluis Garden",
+      "country": "NL",
+      "type": "reseller",
+      "shipsTo": null,
+      "catalogUrl": "https://www.sluisgarden.com/contact/",
+      "agentAccess": "ok",
+      "seen": "2026-12-13",
+      "note": "Catalogue de Garden Seeds BV, Pays-Bas."
     },
     {
       "id": "southdevon",
@@ -966,6 +1109,17 @@
       "note": "Toutes les graines cultivées en Suède"
     },
     {
+      "id": "tomatofifou",
+      "name": "Tomatofifou",
+      "country": "BE",
+      "type": "producer",
+      "shipsTo": null,
+      "catalogUrl": "https://www.tomatofifou.com/en/produit/santa-lucia-yellow-seasoning/",
+      "agentAccess": "ok",
+      "seen": "2026-12-13",
+      "note": "Production de semences en Belgique et en France. Siège et stock en Belgique."
+    },
+    {
       "id": "tummelsta",
       "name": "Tummelsta Chili",
       "country": "SE",
@@ -978,6 +1132,19 @@
       "agentAccess": "ok",
       "seen": "2026-09-19",
       "note": "≈ 500 variétés cultivées en Suède, taux de germination documentés ; obtenteur d'Icicle/Istapp, Psychedelic Black Pearl"
+    },
+    {
+      "id": "utopianseed",
+      "name": "The Utopian Seed Project",
+      "country": "US",
+      "type": "producer",
+      "shipsTo": [
+        "US"
+      ],
+      "catalogUrl": "https://www.utopianseed.org/store/p/ashe-county-pimento-pepper-seeds",
+      "agentAccess": "ok",
+      "seen": "2026-12-13",
+      "note": "Production du lot Ashe County Pimento à Leicester, Caroline du Nord."
     },
     {
       "id": "victoriana",

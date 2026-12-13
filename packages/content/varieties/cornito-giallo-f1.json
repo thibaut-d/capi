@@ -1,0 +1,114 @@
+{
+  "id": "cornito-giallo-f1",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Cornito Giallo F1",
+    "en": "Cornito Giallo F1"
+  },
+  "subtitle": {
+    "fr": "Une petite corne jaune à griller"
+  },
+  "aliases": [
+    "Cornito Giallo"
+  ],
+  "related": [
+    "carmen-f1",
+    "escamillo-f1"
+  ],
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert puis jaune"
+      },
+      "tags": [
+        "green",
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Petite corne"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Très sucré"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Grillé ou rôti"
+      },
+      "tags": [
+        "cooked"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        75,
+        75
+      ],
+      "from": "transplant"
+    }
+  },
+  "identity": {
+    "breeder": {
+      "fr": "Janika Eckert"
+    }
+  },
+  "market": {
+    "stability": "f1",
+    "suppliers": [
+      {
+        "id": "johnnys",
+        "role": "producer",
+        "url": "https://www.johnnyseeds.com/vegetables/peppers/sweet-peppers/cornito-giallo-organic-f1-corno-di-toro-pepper-seed-3986G.51.html",
+        "seen": "2026-12-13"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum"
+  },
+  "sourcesNote": {
+    "fr": "Johnny’s annonce 55 jours après repiquage en vert et 75 pour le jaune. Le fruit mesure environ 13 cm de long pour 2,5 à 4 cm de large à la base."
+  },
+  "sources": [
+    {
+      "title": "Cornito Giallo F1 — Johnny’s Selected Seeds",
+      "url": "https://www.johnnyseeds.com/vegetables/peppers/sweet-peppers/cornito-giallo-organic-f1-corno-di-toro-pepper-seed-3986G.51.html",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "subtitle",
+        "fruit",
+        "taste",
+        "identity",
+        "aliases",
+        "related",
+        "traits.maturationDays"
+      ]
+    }
+  ],
+  "images": {
+    "hero": "cornito-giallo-f1/hero.webp"
+  }
+}

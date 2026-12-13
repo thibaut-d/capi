@@ -44,3 +44,9 @@ Observations entrées dans les axes goût, productivité, facilité, précocité
 ## Identification des fiches de novembre (2026-12-01)
 
 - [New Mexico State University](https://pubs.nmsu.edu/_circulars/CR706/index.html) — B, université obtentrice. Droits **inspiration seule**. Le document distingue le cultivar californien Anaheim du type New Mexican et de la sélection NuMex Joe E. Parker. Le titre combiné de l'ancienne fiche est à corriger lors de la reprise du contenu publié.
+
+## Séparation du 13 décembre 2026
+
+[Circulaire 706 de la NMSU](https://pubs.nmsu.edu/_circulars/CR706/index.html), B, inspiration seule. Les descriptions de New Mexico 6 et Sandia citent Anaheim. Joe E. Parker est issu de New Mexico 6-4. Distinguer les offres. Les mentions historiques communes plus haut ne valent plus comme synonymes.
+
+Relecture des offres Anaheim, D, inspiration seule. South Devon indique 500 à 2 500 SHU en tête et 500 à 2 000 plus bas, environ 50 cm de haut, vert puis rouge. Red Dragon, Sow Diverse et Baumaux donnent 500 à 2 500. Les deux derniers décrivent aussi les deux lobes, la couleur et les usages. Svenskafrön écrit 1 Scoville, valeur isolée gardée avec réserve. Tummelsta, CoqHot, Chilibaron, Bjarne’s, Grelin et La Bonne Graine inaccessibles lors de cette passe, relevés antérieurs conservés.

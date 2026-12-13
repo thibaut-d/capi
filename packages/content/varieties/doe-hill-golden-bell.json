@@ -1,0 +1,117 @@
+{
+  "id": "doe-hill-golden-bell",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Doe Hill Golden Bell",
+    "en": "Doe Hill Golden Bell"
+  },
+  "subtitle": {
+    "fr": "Un poivron aplati à chair croquante"
+  },
+  "aliases": [],
+  "related": [],
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Compact"
+      },
+      "tag": "compact"
+    },
+    "heightCm": {
+      "range": [
+        50,
+        70
+      ]
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Jaune orangé"
+      },
+      "tags": [
+        "yellow",
+        "orange"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Aplati et lobé"
+      },
+      "tags": [
+        "bell"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        6,
+        8
+      ],
+      "text": {
+        "fr": "Environ 6 à 8 cm"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Très doux"
+      },
+      "tags": [
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Comté de Highland, Virginie, États-Unis"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "kokopelli",
+        "role": "reseller",
+        "url": "https://kokopelli-semences.com/en/p/doe-hill-golden-bell-sweet-bell-pepper-early-pepper",
+        "seen": "2026-12-14"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": true
+  },
+  "sourcesNote": {
+    "fr": "Kokopelli décrit des fruits de 6 à 8 cm. Southern Exposure indique quatre à six lobes et 61 jours sans préciser le stade. La durée jusqu’à la couleur orange reste à préciser."
+  },
+  "sources": [
+    {
+      "title": "Doe Hill Golden Bell — Kokopelli",
+      "url": "https://kokopelli-semences.com/en/p/doe-hill-golden-bell-sweet-bell-pepper-early-pepper",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "subtitle",
+        "fruit",
+        "plant",
+        "taste",
+        "identity"
+      ]
+    },
+    {
+      "title": "Doe Hill Golden Bell — Southern Exposure Seed Exchange",
+      "url": "https://seedracks.southernexposure.com/products/doe-hill-golden-bell-pepper-frying-seed-packet",
+      "supports": [
+        "identity",
+        "fruit",
+        "taste"
+      ]
+    }
+  ]
+}

@@ -4,3 +4,9 @@
 
 - [Orto Mio](https://www.ortomio.it/public/58/5810/listino2024v5.pdf#page=23) — D, catalogue producteur. Droits **inspiration seule**. Le produit HPF37 s'appelle Trinidad Scorpion Chocolate.
 - [Omolo et coll.](https://academicjournals.org/journal/JMPR/article-full-text/F00077059157) — A, étude primaire. Droits **inspiration seule**. Le tableau des cultivars distingue Trinidad Scorpion Chocolate et Trinidad Moruga Scorpion. Les données de force du brouillon ne sont pas reprises.
+
+## Relecture du 13 décembre 2026
+
+- [Trinidad Scorpion Chocolate — Reimer Seeds](https://www.reimerseeds.com/trinidad-scorpion-chocolate-pepper-seeds) — D. Droits **inspiration seule**.
+
+Reimer décrit un chinense de Trinité-et-Tobago de 3 pouces, vert puis brun, avec pointe en queue de scorpion. Sauces et marinades. Au moins 120 jours, 1 000 000 SHU annoncés. Ne pas transférer les chiffres de Moruga.

@@ -47,3 +47,7 @@ Règles : jamais « produit en hiver » à partir d'une recommandation de vendeu
 **Limite conservée :** Ne pas dériver les caractères d’une espèce, d’une couleur ou d’un homonyme commercial.
 
 <!-- source-reinforcement-2026-10-16:end -->
+
+## Relecture du 14 décembre 2026
+
+- [Eco Sol](https://ecosol.com.pe/products/semillas-de-rocoto-super-picante) — D. Droits **inspiration seule**. Le sachet Super Picante réunit des rocotos rouges et jaunes. Une provenance péruvienne ne suffit pas à identifier une lignée Rocoto Peru.

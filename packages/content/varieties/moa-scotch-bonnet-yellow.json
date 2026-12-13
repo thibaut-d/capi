@@ -1,0 +1,165 @@
+{
+  "id": "moa-scotch-bonnet-yellow",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "MOA Scotch Bonnet Yellow",
+    "en": "MOA Scotch Bonnet Yellow"
+  },
+  "subtitle": {
+    "fr": "Un bonnet jaune très piquant aux notes de mangue"
+  },
+  "aliases": [
+    "Scotch Bonnet Yellow MOA",
+    "Scotch Bonnet MOA Yellow"
+  ],
+  "related": [],
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        100
+      ]
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert clair puis jaune vif"
+      },
+      "tags": [
+        "green",
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Rond et plissé"
+      },
+      "tags": [
+        "round",
+        "wrinkled"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        4,
+        6
+      ],
+      "text": {
+        "fr": "4 à 6 cm"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Mangue, papaye et agrumes"
+      },
+      "tags": [
+        "tropical",
+        "citrus"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces et marinades"
+      },
+      "tags": [
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Jamaïque"
+    },
+    "nameOrigin": {
+      "fr": "MOA désigne le ministère jamaïcain de l’Agriculture."
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/scotch-bonnet-yellow-moa-chilisamen/",
+        "seen": "2026-12-13"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        250000,
+        350000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            250000,
+            350000
+          ]
+        }
+      ]
+    }
+  },
+  "sourcesNote": {
+    "fr": "La dénomination commerciale ne garantit pas la provenance du lot. Reimer indique au moins 90 jours, sans borne haute."
+  },
+  "sources": [
+    {
+      "title": "MOA Scotch Bonnet Yellow — Chilibaron",
+      "url": "https://chilibaron.ch/produkt/scotch-bonnet-yellow-moa-chilisamen/",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "subtitle",
+        "fruit",
+        "plant",
+        "taste",
+        "identity",
+        "aliases",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Scotch Bonnet MOA Yellow — Reimer Seeds",
+      "url": "https://www.reimerseeds.com/scotch-bonnet-moa-yellow-pepper-seeds",
+      "supports": [
+        "identity",
+        "aliases",
+        "fruit",
+        "chili.species"
+      ]
+    }
+  ],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "grade": "D",
+      "why": {
+        "fr": "Chilibaron annonce 250 000 à 350 000 SHU."
+      },
+      "caveat": {
+        "fr": "Fourchette commerciale, sans mesure indépendante."
+      },
+      "estimated": false
+    }
+  }
+}

@@ -26,3 +26,7 @@ Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé
 
 ## Axes précocité et goût (2026-09-19)
 - [Pepper Giant Marconi F1](https://all-americaselections.org/product/pepper-giant-marconi/) — All-America Selections, anglais, fiche de lauréat 2001 (inspiration seule) : 72 j depuis la plantation, 75 cm, Seminis ; juges « Good when eaten green, tastes super sweet when red » — hybride de la lignée, entré avec la portée « lignée ».
+
+## Distinction des lignées, 13 décembre 2026
+
+[All-America Selections](https://all-americaselections.org/product/pepper-giant-marconi/), C, inspiration seule. Le prix de 2001 concerne Giant Marconi F1 exclusivement. Le lien sert à distinguer les deux entrées.

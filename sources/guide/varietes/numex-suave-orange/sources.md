@@ -26,3 +26,7 @@ Fiches produit reportées :
   · Droits : **inspiration seule** (© Red Dragon Seeds)
   · Pages : « Identité », « Où trouver des graines »
   · Ce qu'on y prend : prix 3.99 GBP · forme « orange » (lu par script le 2026-09-20).
+
+## Distinction des lignées, 13 décembre 2026
+
+[Circulaire 706 de la NMSU](https://pubs.nmsu.edu/_circulars/CR706/index.html), B, inspiration seule. Les deux cultivars Red et Orange sont distingués dans les essais. L’offre Baumaux concerne Red et rejoint sa fiche.

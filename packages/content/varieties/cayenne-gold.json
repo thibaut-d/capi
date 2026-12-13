@@ -1,0 +1,79 @@
+{
+  "id": "cayenne-gold",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Cayenne Gold",
+    "en": "Cayenne Gold"
+  },
+  "subtitle": {
+    "fr": "Un long cayenne jaune vif"
+  },
+  "aliases": [],
+  "related": [],
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Jaune vif à maturité"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "yellow"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Long et fin"
+      },
+      "tags": [
+        "elongated"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        15,
+        15
+      ],
+      "text": {
+        "fr": "Environ 15 cm"
+      }
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "identity": {},
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "vreeken",
+        "role": "reseller",
+        "url": "https://www.vreeken.nl/en/products/208100",
+        "seen": "2026-12-13"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum"
+  },
+  "sourcesNote": {
+    "fr": "Vreeken décrit un piment très fort sans préciser les unités Scoville. Le sachet était épuisé lors du relevé."
+  },
+  "sources": [
+    {
+      "title": "Cayenne Gold — Vreeken's Zaden",
+      "url": "https://www.vreeken.nl/en/products/208100",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "subtitle",
+        "fruit"
+      ]
+    }
+  ]
+}

@@ -13,3 +13,9 @@ des Pays-Bas — le nom renvoie au Westland (région serricole), déduction non 
 Sources tentées : seedsfromholland.co.uk (redirige vers allezadenkopen.nl, 404) ; Pepperworld Hot Shop
 (inaccessible aux robots, voir readme des sources). Jours à maturité et SHU chiffrés restent à trouver ;
 la fiche brouillon annonce 15 000-30 000 SHU, cohérent avec un cayenne mais non sourcé.
+
+## Relecture du 13 décembre 2026
+
+- [Westlandia — Sluis Garden](https://www.sluisgarden.com/product/cayenne-pepper-westlandia/) — D. Droits **inspiration seule**.
+
+La fiche actuelle de Sluis Garden porte Cayenne Pepper Westlandia. Capsicum annuum, environ 75 cm de haut et 25 fruits par plant selon le vendeur. Force 4 sur 5 du vendeur, sans conversion en SHU.

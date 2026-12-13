@@ -65,3 +65,9 @@ sous-bois, et aucun cultivateur n'a rapporté un plant survivant à une tempéra
   · Ce qu'on y prend : Gran Chaco de la Bolivie et du Paraguay à l'Argentine centrale ; « typical component of the dry and subhumid Gran Chaco forests », des vallées interandines aux basses forêts ; **« in the undergrowth, beneath the shade of nurse shrubs or trees, from 50-2,700 m »** ; floraison fin octobre-avril, fruits janvier-juin ; 2n = 24 ; « ají », « cobincho ».
 - [Capsicum chacoense](https://en.wikipedia.org/wiki/Capsicum_chacoense) — Wikipédia, CC BY-SA 4.0 ★ · non relue en détail ; extrait : « perennial (annual in cooler climates) », ~80 cm-1 m, fruits 2,5 × 0,5 cm.
 - Pepperfriends : la fiche `capsicum-chacoense_001.asp` renvoie un **404** (2026-09-19).
+
+## Relecture du 14 décembre 2026
+
+- [Ají Putapario — HRSeeds](https://www.hrseeds.com/product-page/aji-putapario-pepper) — D. Droits **inspiration seule**.
+
+HRSeeds propose explicitement le lot 1 de 2026 sous le nom Aji Putapario, aussi Tova. Capsicum chacoense, fruit rouge orangé de 1 pouce, texture tendre, usage frais ou en sauce, 10 000 à 40 000 SHU. Les traits concernent ce lot et ne sont pas étendus à toute l’espèce.
