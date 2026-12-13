@@ -118,6 +118,74 @@
       }
     },
     {
+      "id": "trois-allies-des-cochenilles",
+      "comparison": [
+        {
+          "image": "guide/cochenilles/cryptolaemus-larve.webp",
+          "label": {
+            "fr": "Larve blanche",
+            "en": "White larva"
+          }
+        },
+        {
+          "image": "guide/cochenilles/novius-cardinalis.webp",
+          "label": {
+            "fr": "Novius adulte",
+            "en": "Adult Novius"
+          }
+        }
+      ],
+      "icon": "eye",
+      "title": {
+        "fr": "La cochenille guide le choix",
+        "en": "The scale insect guides the choice"
+      },
+      "text": {
+        "fr": "Un amas blanc peut cacher plusieurs espèces de cochenilles. Identifie la cochenille avant de choisir un auxiliaire.",
+        "en": "A white cluster can hide several kinds of scale insect. Identify the scale insect before choosing a natural enemy."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Cryptolaemus · sa larve blanche se déplace parmi les cochenilles farineuses.",
+            "en": "Cryptolaemus · its white larva moves among mealybugs."
+          },
+          {
+            "fr": "Novius cardinalis, ou Rodolia · la coccinelle rouge et noire en photo est connue contre Icerya purchasi.",
+            "en": "Novius cardinalis, or Rodolia · the red and black ladybird in the photo is known for preying on Icerya purchasi."
+          },
+          {
+            "fr": "Leptomastidea abnormis · une petite guêpe dont les jeunes se développent aux dépens de la cochenille des agrumes.",
+            "en": "Leptomastidea abnormis · a small wasp whose young develop at the expense of the citrus mealybug."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cryptolaemus montrouzieri est documenté sur Planococcus citri et peut être confondu avec une cochenille à l’état larvaire. La coccinelle Novius cardinalis est documentée sur la cochenille australienne Icerya purchasi, dont le sac d’œufs blanc porte des rainures. Leptomastidea abnormis est cité sur certains stades jeunes de P. citri. Ces auxiliaires ciblent des hôtes ou stades différents. Photos de Gilles San Martin et Juan Carlos Fonseca Mata redimensionnées, avec recadrage de la larve de Cryptolaemus.",
+          "en": "Cryptolaemus montrouzieri is documented on Planococcus citri, and its larva can resemble a mealybug. Novius cardinalis is documented on cottony cushion scale Icerya purchasi, whose white egg sac has ridges. Leptomastidea abnormis is reported on certain immature stages of P. citri. These natural enemies target different hosts or stages. Photographs by Gilles San Martin and Juan Carlos Fonseca Mata resized, with the Cryptolaemus larva cropped."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Cochenilles farineuses et Cryptolaemus",
+            "url": "https://ipm.ucanr.edu/agriculture/citrus/mealybugs/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Coccinelle vedalia et Icerya",
+            "url": "https://ipm.ucanr.edu/natural-enemies/vedalia/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Florida, Parasitoïdes de Planococcus citri",
+            "url": "https://ask.ifas.ufl.edu/publication/IN947/pdf#page=3",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "miellat-et-fourmis",
       "icon": "drop",
       "title": {

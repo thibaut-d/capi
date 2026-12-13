@@ -78,6 +78,58 @@
       }
     },
     {
+      "id": "thrips-du-melon-ou-occidental",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Thrips du melon ou occidental ?",
+        "en": "Melon or western flower thrips?"
+      },
+      "text": {
+        "fr": "Sur ton piment, plusieurs thrips peuvent former des traces argentées et de petits points noirs. Une couleur pâle ne suffit pas à les départager.",
+        "en": "Several thrips can leave silver patches and tiny black dots on your peppers. Pale colour alone cannot tell them apart."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Thrips occidental · Frankliniella occidentalis est étudié sur les fleurs et feuilles des poivrons.",
+            "en": "Western flower thrips · Frankliniella occidentalis is studied on sweet pepper flowers and leaves."
+          },
+          {
+            "fr": "Thrips du melon · Thrips palmi peut aussi atteindre les poivrons. L’adulte reste très petit et paraît souvent jaune.",
+            "en": "Melon thrips · Thrips palmi can also affect sweet peppers. Adults are very small and often look yellow."
+          },
+          {
+            "fr": "Si l’identité change le geste · fais vérifier un spécimen par un service de diagnostic.",
+            "en": "If identity changes what to do · have a specimen checked by a diagnostic service."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’OEPP dispose de protocoles distincts pour ces deux espèces. Thrips palmi ressemble à plusieurs autres thrips jaunes. La couleur varie aussi chez le thrips occidental. Des caractères fins observés au microscope ou une analyse spécialisée permettent une identification plus fiable que la couleur ou les seules marques de piqûre.",
+          "en": "EPPO has separate protocols for these species. Thrips palmi resembles other yellow thrips. Western flower thrips also varies in colour. Fine features examined under a microscope or specialized testing are more reliable than colour or feeding marks alone."
+        },
+        "sources": [
+          {
+            "label": "OEPP, Protocole de diagnostic Thrips palmi",
+            "url": "https://gd.eppo.int/download/standard/127/pm7-003-3-en.pdf#page=1",
+            "grade": "B"
+          },
+          {
+            "label": "OEPP, Protocole de diagnostic Frankliniella occidentalis",
+            "url": "https://onlinelibrary.wiley.com/doi/10.1111/epp.13087?af=R",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Reconnaître les thrips et les thrips prédateurs",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/thrips/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "verifier",
       "icon": "search",
       "title": { "fr": "Comment vérifier ?" },
@@ -190,6 +242,58 @@
       }
     },
     {
+      "id": "ceux-qui-chassent-les-thrips",
+      "icon": "eye",
+      "title": {
+        "fr": "Qui chasse les thrips ?",
+        "en": "What hunts thrips?"
+      },
+      "text": {
+        "fr": "Plusieurs auxiliaires chassent les thrips. Pour les comparer, relève où vit le ravageur et à quel stade tu le vois.",
+        "en": "Several natural enemies hunt thrips. To compare them, note where the pest lives and which life stage you see."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Orius · une petite punaise présente notamment dans les fleurs.",
+            "en": "Orius · a minute bug often found in flowers."
+          },
+          {
+            "fr": "Franklinothrips · un thrips prédateur étudié parmi d’autres thrips vivant sur le feuillage.",
+            "en": "Franklinothrips · a predatory thrips studied alongside other leaf-dwelling thrips."
+          },
+          {
+            "fr": "Thripobius · une petite guêpe dont les jeunes se développent aux dépens des larves de certains thrips.",
+            "en": "Thripobius · a tiny wasp whose young develop at the expense of certain thrips larvae."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’UC IPM décrit Thripobius semiluteus sur des larves du thrips des serres Heliothrips haemorrhoidalis. Franklinothrips vespiformis a été étudié contre Echinothrips americanus sur poivron. Orius capture des thrips et plusieurs autres petites proies. Une preuve sur une cible ne suffit pas pour l’étendre à tous les thrips.",
+          "en": "UC IPM describes Thripobius semiluteus on larvae of greenhouse thrips Heliothrips haemorrhoidalis. Franklinothrips vespiformis has been studied against Echinothrips americanus on sweet pepper. Orius catches thrips and several other small prey. Evidence for one target cannot be extended to all thrips."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Reconnaître les thrips et les thrips prédateurs",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/thrips/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Thrips des cultures ornementales",
+            "url": "https://ipm.ucanr.edu/agriculture/floriculture-and-ornamental-nurseries/thrips/",
+            "grade": "B"
+          },
+          {
+            "label": "Verachtert et coll., Franklinothrips contre Echinothrips sous serre de poivron",
+            "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/jen.13377",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
       "id": "produits",
       "icon": "flask",
       "title": { "fr": "Et les produits ?" },
@@ -208,6 +312,58 @@
         "text": { "fr": "UC IPM : les savons, les huiles (horticole, neem) et les pyréthrines donnent un contrôle temporaire des thrips qui vivent à découvert, à condition de couvrir à fond les bourgeons et les bouts de pousses, et de recommencer tant que des thrips et des parties tendres sont là. Ils ne laissent pas de résidu qui tue les alliés qui arrivent ensuite. Les pesticides seuls donnent rarement un bon contrôle et ne servent à rien contre un virus. Le spinosad est plus efficace mais dure plus d'une semaine, nuit aux abeilles pendant environ un jour et ne doit jamais être mis sur des plantes en fleurs. Les produits qui passent dans la plante nuisent aux abeilles et aux alliés : non repris. Aucun nom de produit ni aucune dose ne sont repris : la loi de ton pays fait règle. Voir « Savon noir et savons insecticides » (pas au-dessus de 32 °C, ni sur un plant qui manque d'eau), « Huile de neem » et « Rotation des traitements ». L'heure est la règle commune du guide : voir « Traiter sans nuire aux pollinisateurs ». La durée de rinçage de l'œil est la consigne commune du guide : voir « Que faire en cas de contact avec les yeux ? » et « Produits de culture et sécurité ». « Un adulte traite », « lave-toi les mains », « hors de portée » et « sans respirer le brouillard » sont des prudences de la page. Le numéro du centre antipoison dépend du pays : aucun n'est donné ici." },
         "sources": [
           { "label": "UC IPM, Pest Notes : Thrips", "url": "https://ipm.ucanr.edu/home-and-landscape/thrips/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "champignons-contre-les-thrips",
+      "icon": "flask",
+      "title": {
+        "fr": "Un champignon contre les thrips",
+        "en": "A fungus used against thrips"
+      },
+      "text": {
+        "fr": "Certaines préparations de Beauveria bassiana ciblent des insectes comme le thrips occidental. Les résultats dépendent du produit, du ravageur et des conditions.",
+        "en": "Some Beauveria bassiana products target insects such as western flower thrips. Results depend on the product, the pest and conditions."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le champignon agit après contact avec l’insecte.",
+            "en": "The fungus acts after contact with the insect."
+          },
+          {
+            "fr": "Avant un usage · regarde si l’étiquette couvre le piment, le ravageur et ton lieu de culture.",
+            "en": "Before using any product · check that its label covers peppers, the pest and your growing situation."
+          },
+          {
+            "fr": "Pour vérifier · compte les thrips sur les nouvelles pousses et dans les fleurs au fil du temps.",
+            "en": "To check results · track thrips on new growth and in flowers over time."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’INRAE décrit Beauveria bassiana comme un champignon entomopathogène. UMass décrit son emploi sous abri contre le thrips occidental, dont certains stades sont cachés. Une référence dans une culture ou un pays ne vaut pas pour tous les produits ni toutes les conditions. La souche et la formulation sont importantes, et les effets sur les auxiliaires doivent aussi être pris en compte.",
+          "en": "INRAE describes Beauveria bassiana as an insect-pathogenic fungus. UMass describes its use under cover against western flower thrips, some stages of which are hidden. A reference for one crop or country does not apply to all products or conditions. Strain and formulation matter, and effects on natural enemies should also be considered."
+        },
+        "sources": [
+          {
+            "label": "INRAE, Beauveria bassiana",
+            "url": "https://ephytia.inrae.fr/fr/C/11520/Hypp-encyclopedie-en-protection-des-plantes-Beauveria-bassiana",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Extension, Thrips occidental sous serre",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/western-flower-thrips-management-tospoviruses",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Thrips des cultures ornementales",
+            "url": "https://ipm.ucanr.edu/agriculture/floriculture-and-ornamental-nurseries/thrips/",
+            "grade": "B"
+          }
         ]
       }
     },

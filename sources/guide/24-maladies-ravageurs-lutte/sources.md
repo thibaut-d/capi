@@ -445,3 +445,51 @@ Limites connues : espèces et chiffres américains (coccinelle convergente) ; au
 - [Oregon State University Extension, Prévenir les contaminations en pépinière](https://extension.oregonstate.edu/catalog/em-9330-preventing-phytophthora-infestations-restoration-nurseries) (B) — lu. Droits « inspiration seule ».
 - [Photo de Kumari et coll., Frontiers in Virology](https://www.frontiersin.org/journals/virology/articles/10.3389/fviro.2023.1208853/full#F2) — consultée. Licence CC-BY-4.0. Conversion en WebP et recadrage lorsqu’indiqué dans le guide.
 - [Photo de Kumari et coll., Frontiers in Virology](https://www.frontiersin.org/journals/virology/articles/10.3389/fviro.2023.1208853/full#F2) — consultée. Licence CC-BY-4.0. Conversion en WebP et recadrage lorsqu’indiqué dans le guide.
+
+## Auxiliaires sous abri et autour du jardin (2026-12-13)
+
+- [Ghasemzadeh et coll., Acarien prédateur et pollen contre Echinothrips sur poivron](https://link.springer.com/article/10.1007/s10493-017-0191-1) (A) — lu. Droits « inspiration seule ».
+- [Étude des acariens prédateurs et du pollen dans les agrumes d’Israël](https://scijournals.onlinelibrary.wiley.com/doi/10.1002/ps.5129) (A) — lu. Droits « inspiration seule ».
+- [Experimental & Applied Acarology, Alimentation d’E. stipulatus sur agrumes](https://link.springer.com/article/10.1007/s10493-020-00588-x) (A) — lu. Droits « inspiration seule ».
+- [Alberta, Protection biologique du poivron de serre](https://www.alberta.ca/pests-of-greenhouse-sweet-bell-peppers-and-their-biological-control) (B) — lu. Droits « inspiration seule ».
+- [Ecological Entomology, Répartition de la ponte d’Iphiseius degenerans sur poivron](https://resjournals.onlinelibrary.wiley.com/doi/10.1046/j.1365-2311.2002.00456.x) (A) — lu. Droits « inspiration seule ».
+- [IOBC-WPRS, Installation d’acariens prédateurs sur poivron avant floraison](https://iobc-wprs.org/product/early-predator-catches-the-prey-pre-establishment-of-generalist-predatory-mites-in-greenhouse-crops/) (A) — lu. Droits « inspiration seule ».
+- [Ontario, Guide de protection des cultures florales sous serre](https://files.ontario.ca/omafra-guide-to-greenhouse-floriculture-370-en-2022-11-04.pdf#page=73) (B) — lu. Droits « inspiration seule ».
+- [Universidad Nacional de Colombia, Prédateurs dans le sol et thrips du rosier](https://redcol.minciencias.gov.co/Record/UNACIONAL2_66de6744e457dff01e1d4b41bef40906/Details) (A) — lu. Droits « inspiration seule ».
+- [AHDB, Acariens du substrat et stades du thrips occidental](https://projectbluearchive.blob.core.windows.net/media/Default/Research%20Papers/Horticulture/SF%20146_GS_Final_2017.pdf#page=4) (B) — lu. Droits « inspiration seule ».
+- [Cornell IPM, Typhlodromus pyri](https://cals.cornell.edu/integrated-pest-management/outreach-education/fact-sheets/typhlodromus-pyri-predatory-mite) (B) — lu. Droits « inspiration seule ».
+- [Journal of Stored Products Research, Prédateurs Cheyletus en entrepôts](https://web.natur.cuni.cz/ekologie/jarosik/cze/pdf/D58.pdf#page=1) (A) — lu. Droits « inspiration seule ».
+- [Messelink et coll., Essai de mirides contre les pucerons du poivron](https://iris.unito.it/retrieve/e27ce42f-75c7-2581-e053-d805fe0acbaa/Messelink_et_al_2015_JAE_postprint.pdf#page=2) (A) — lu. Droits « inspiration seule ».
+- [Pérez-Hedo et Urbaneja, Macrolophus contre les pucerons du poivron](https://pubmed.ncbi.nlm.nih.gov/26463201/) (A) — lu. Droits « inspiration seule ».
+- [University of Wisconsin Extension, Réduves du jardin](https://hort.extension.wisc.edu/articles/assassin-bugs-and-ambush-bugs-reduviidae/) (B) — lu. Droits « inspiration seule ».
+- [USDA ARS, Coenosia attenuata et ses proies](https://www.ars.usda.gov/research/publications/publication/?seqNo115=166699) (B) — lu. Droits « inspiration seule ».
+- [Mateus, Observations de Coenosia en serre au Portugal](https://archive.bulletinofinsectology.org/pdfarticles/vol65-2012-257-263mateus.pdf#page=4) (A) — lu. Droits « inspiration seule ».
+- [UMass Extension, Auxiliaires sous abri](https://www.umass.edu/agriculture-food-environment/ht/greenhouse-floriculture/fact-sheets/biological-control-greenhouse-pests-their-natural-enemies) (B) — lu. Droits « inspiration seule ».
+- [DRAAF PACA, Cécidomyies prédatrices en cultures protégées](https://draaf.paca.agriculture.gouv.fr/IMG/pdf/BSVHorti_137_31082017_cle41f624.pdf#page=7) (B) — lu. Droits « inspiration seule ».
+- [UC IPM, Cochenilles farineuses et Cryptolaemus](https://ipm.ucanr.edu/agriculture/citrus/mealybugs/) (B) — lu. Droits « inspiration seule ».
+- [UC IPM, Coccinelle vedalia et Icerya](https://ipm.ucanr.edu/natural-enemies/vedalia/) (B) — lu. Droits « inspiration seule ».
+- [University of Florida, Parasitoïdes de Planococcus citri](https://ask.ifas.ufl.edu/publication/IN947/pdf#page=3) (B) — lu. Droits « inspiration seule ».
+- [Colorado State University, Harvestmen](https://agsci.colostate.edu/agbio/ipm-pests/32632-2/) (B) — lu. Droits « inspiration seule ».
+- [Penn State Extension, Pseudoscorpions](https://extension.psu.edu/pseudoscorpions) (B) — lu. Droits « inspiration seule ».
+- [UC IPM, Galerie des ennemis naturels](https://ipm.ucanr.edu/natural-enemies/) (B) — lu. Droits « inspiration seule ».
+- [Utah State University, Trombidiidae, Guide des auxiliaires](https://extension.usu.edu/planthealth/files/pubs/Beneficial-Insects-of-Utah-ID-Guide.pdf#page=36) (B) — lu. Droits « inspiration seule ».
+- [UC IPM, Reconnaître les thrips et les thrips prédateurs](https://ipm.ucanr.edu/home-and-landscape/thrips/) (B) — lu. Droits « inspiration seule ».
+- [UC IPM, Thrips des cultures ornementales](https://ipm.ucanr.edu/agriculture/floriculture-and-ornamental-nurseries/thrips/) (B) — lu. Droits « inspiration seule ».
+- [Verachtert et coll., Franklinothrips contre Echinothrips sous serre de poivron](https://onlinelibrary.wiley.com/doi/full/10.1111/jen.13377) (A) — lu. Droits « inspiration seule ».
+- [OEPP, Protocole de diagnostic Thrips palmi](https://gd.eppo.int/download/standard/127/pm7-003-3-en.pdf#page=1) (B) — lu. Droits « inspiration seule ».
+- [OEPP, Protocole de diagnostic Frankliniella occidentalis](https://onlinelibrary.wiley.com/doi/10.1111/epp.13087?af=R) (B) — lu. Droits « inspiration seule ».
+- [Cornell IPM, Les syrphes et leurs larves](https://cals.cornell.edu/integrated-pest-management/outreach-education/fact-sheets/hover-fly-biocontrol-fact-sheet) (B) — lu. Droits « inspiration seule ».
+- [Cornell, Invertebrates of the Compost Pile](https://css.cornell.edu/cwmi/compost/invertebrates.html) (B) — lu. Droits « inspiration seule ».
+- [UConn, Auxiliaires contre les sciarides](https://ipm-cahnr.media.uconn.edu/wp-content/uploads/sites/3216/2024/08/biologicalcontrol-of-fungus-gnats.pdf#page=2) (B) — lu. Droits « inspiration seule ».
+- [University of Minnesota Extension, Nitidules au jardin](https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-insects/sap-beetles) (B) — lu. Droits « inspiration seule ».
+- [INRAE, Beauveria bassiana](https://ephytia.inrae.fr/fr/C/11520/Hypp-encyclopedie-en-protection-des-plantes-Beauveria-bassiana) (B) — lu. Droits « inspiration seule ».
+- [UMass Extension, Thrips occidental sous serre](https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/western-flower-thrips-management-tospoviruses) (B) — lu. Droits « inspiration seule ».
+- [PLOS ONE, Essai sur les dégâts de chenilles en vergers avec des mésanges](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0000202) (A) — lu. Droits « inspiration seule ».
+- [Penn State Extension, Bats in the Garden](https://extension.psu.edu/bats-in-the-garden) (B) — lu. Droits « inspiration seule ».
+- [Penn State Extension, Toads: A Welcome Garden Partner](https://extension.psu.edu/programs/master-gardener/counties/allegheny/news/toads-a-welcome-garden-partner) (B) — lu. Droits « inspiration seule ».
+- [UC IPM, Traces de vertébrés et dégâts](https://ipm.ucanr.edu/PMG/C107/m107bpvertdmg.html) (B) — lu. Droits « inspiration seule ».
+- [UC IPM, Lapins et protections physiques](https://ipm.ucanr.edu/home-and-landscape/rabbits/) (B) — lu. Droits « inspiration seule ».
+- [Photo de Katja Schulz](https://commons.wikimedia.org/wiki/File:Coenosia_attenuata_1524388.jpg) — consultée. Licence CC-BY-4.0. Conversion en WebP et recadrage lorsqu’indiqué dans le guide.
+- [Photo de Gilles San Martin](https://commons.wikimedia.org/wiki/File:Novius_cardinalis_384958920.jpg) — consultée. Licence CC-BY-SA-4.0. Conversion en WebP et recadrage lorsqu’indiqué dans le guide.
+- [Photo de Juan Carlos Fonseca Mata](https://commons.wikimedia.org/wiki/File:Cryptolaemus_montrouzieri_(Coccinellidae)_larva.jpg) — consultée. Licence CC-BY-SA-4.0. Conversion en WebP et recadrage lorsqu’indiqué dans le guide.
+- [Photo de Luc Viatour / Lucnix.be](https://commons.wikimedia.org/wiki/File:Trombidium_holosericeum_2_Luc_Viatour.jpg) — consultée. Licence CC-BY-SA-3.0. Conversion en WebP et recadrage lorsqu’indiqué dans le guide.

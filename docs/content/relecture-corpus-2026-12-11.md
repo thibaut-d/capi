@@ -76,10 +76,10 @@ La quatrième passe documente les 1 012 lignes restées à relire. Le registre
 
 | État | Notions |
 | --- | ---: |
-| Couvertes par un guide existant | 1 480 |
-| Complétées dans les guides | 250 |
-| Partiellement couvertes | 158 |
-| À instruire | 65 |
+| Couvertes par un guide existant | 1 481 |
+| Complétées dans les guides | 290 |
+| Partiellement couvertes | 137 |
+| À instruire | 45 |
 | Ressources, catalogue variétal ou autres chantiers en cours | 36 |
 | Autres cultures | 36 |
 
@@ -89,7 +89,7 @@ Trois compléments issus des fiches de diagnostic sont intégrés aux guides.
 - [Tige noire ou molle](../../packages/content/pages/tige-noire-ou-molle.json) précise quoi observer au collet. La base gonflée et fissurée du poivron cultivé hors sol est distinguée de la lésion humide qui s’étend. Le guide indique quand faire vérifier les racines.
 - [Botrytis](../../packages/content/pages/botrytis.json) ajoute une entrée sur l’attache du fruit. Le pédoncule brun et humide oriente l’observation vers la collerette, la texture et le duvet éventuel. Le guide [Fruits déformés](../../packages/content/pages/fruits-deformes.json) y renvoie.
 
-Les rapprochements partiels et les sujets à instruire totalisent 223 lignes. Les principaux ensembles portent sur la faune et les auxiliaires du jardin, la nutrition et les matières d’amendement, le sol vivant et la pleine terre (27), ainsi que les recettes et la conservation (24). Le registre précise les lacunes, dont des fiches d’espèces encore absentes, des chiffres de protocole propres à un matériel et des recettes dont la conservation demande une procédure testée.
+Les rapprochements partiels et les sujets à instruire totalisent 182 lignes. Les principaux ensembles portent sur la faune et les auxiliaires du jardin, la nutrition et les matières d’amendement, le sol vivant et la pleine terre (27), ainsi que les recettes et la conservation (24). Le registre précise les lacunes, dont des fiches d’espèces encore absentes, des chiffres de protocole propres à un matériel et des recettes dont la conservation demande une procédure testée.
 
 ## Compléments après le premier rapprochement
 
@@ -189,6 +189,12 @@ Les rapprochements partiels et les sujets à instruire totalisent 223 lignes. Le
 - Le [guide des virus](../../packages/content/pages/virus-tmv-tswv.json) présente deux photos publiées de marbrures du PMMoV, sur feuille et sur fruit. Les mosaïques du concombre, de la luzerne et du piment sont rapprochées des noms utilisés par les laboratoires. Le guide des [aleurodes](../../packages/content/pages/aleurodes-mouches-blanches.json) ajoute les signes du PeWBVYV.
 - [Taches sur les feuilles](../../packages/content/pages/taches-sur-les-feuilles.json) réutilise des photos pour comparer une trace de thrips et un oïdium. Le guide distingue les signes d’Alternaria, de la stemphyliose et de Phytophthora. Les [atteintes bactériennes](../../packages/content/pages/maladies-bacteriennes.json) donnent des repères dès les cotylédons et sur la tige.
 - [Reconnaître une maladie](../../packages/content/pages/reconnaitre-une-maladie.json) ajoute les signes associés aux phytoplasmes et situe les limites de l’imagerie hyperspectrale. L’[hygiène du matériel](../../packages/content/pages/hygiene-du-materiel.json) explique l’usage de la vapeur contrôlée en pépinière.
+
+## Auxiliaires sous abri et autour du jardin
+
+- Le [guide des acariens et des parasitoïdes](../../packages/content/pages/auxiliaires-acariens-predateurs-et-parasitoides.json) compare leurs proies et l’endroit où ils les rencontrent. Il distingue le pollen qui nourrit un acarien et l’efficacité constatée contre un thrips. Une photo du trombidion rend le tri visuel plus précis.
+- Le [guide des cochenilles](../../packages/content/pages/cochenilles.json) montre la larve blanche de Cryptolaemus et la coccinelle Novius adulte. Les [thrips](../../packages/content/pages/thrips.json) sont comparés selon l’espèce et les stades, puis selon les auxiliaires. Le guide de la [biodiversité](../../packages/content/pages/biodiversite-et-auxiliaires-au-jardin.json) montre Coenosia en photo et précise où des mouches et d’autres animaux chassent.
+- Le [diagnostic des animaux du terreau](../../packages/content/pages/est-ce-vraiment-un-ravageur.json) indique quand laisser les décomposeurs. L’absence de tête noire ne suffit pas à reconnaître un décomposeur.
 
 ## Fiches en dehors du référentiel des guides
 
