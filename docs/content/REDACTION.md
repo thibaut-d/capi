@@ -567,11 +567,17 @@ Ouvre le parcours (`packages/content/paths/<id>.json`) et ajoute l'id de ta page
 place dans l'ordre de lecture. La page gagne alors « Revenir au parcours », « ‹ Précédent » et
 « Suivant › ».
 
-Une page publiée **hors** parcours reste atteignable : `/fr/guide/` la liste sous « Pages hors
-parcours ». Ce n'est pas une faute, c'est juste moins bien.
+Chaque article publié reste accessible par chapitre depuis Explorer. Un parcours
+peut aussi être cité dans un chapitre et y rendre toutes ses étapes accessibles.
 
-Ne mets pas la même page dans deux parcours : elle n'aurait qu'un seul précédent / suivant (le
-validateur t'avertit).
+Un même article peut figurer dans plusieurs parcours. Son identifiant ne doit apparaître
+qu’une fois par parcours. Renseigne `group` (start, place, medium, care, harvest ou learn),
+`order` (ordre croissant dans la rubrique) et `image` (couverture active du manifeste).
+Pour une page longue, ajoute dans `excerpts` une entrée dont la clé est l’identifiant de
+la page et la valeur une liste de 3 à 8 identifiants d’écrans dans leur ordre d’origine.
+Garde les précautions nécessaires. L’étape comporte alors un lien vers la page complète.
+L’adresse de l’étape conserve le parcours et sa progression. Pour citer l’article libre,
+utilise toujours le lien court `/fr/guide/page/<id>/`.
 
 ### 4.5 Les liens internes autorisés
 
@@ -831,7 +837,6 @@ validateur t'avertit). Autant n'en déclarer qu'un.
 | `variété V : selectedAt.breederId X absent de refs/breeders-geography.json` | Retire le `breederId` ou corrige-le |
 | `… : « février » dans closing — le contenu ne nomme jamais un mois` | § 7 : dis l'étape ou la température |
 | `… : title sans anglais — la page anglaise servira le français` | Normal tant que tu n'écris qu'en français |
-| `parcours P : la page X appartient déjà au parcours Q` | Retire-la de l'un des deux |
 
 ---
 

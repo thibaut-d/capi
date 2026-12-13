@@ -13,6 +13,16 @@ async function createSetupWithCoco(page: Page) {
   await expect(page.getByRole('link', { name: 'Tente coco' })).toBeVisible();
 }
 
+test('les parcours indiquent le milieu du lieu sans cacher les autres choix', async ({ page }) => {
+  await page.goto('/fr/guide/parcours/');
+  await expect(page.locator('[data-path-match]:visible')).toHaveCount(0);
+  await createSetupWithCoco(page);
+  await page.goto('/fr/guide/parcours/');
+  await expect(page.locator('[data-path-match="en-coco"]')).toBeVisible();
+  await expect(page.locator('[data-path-match="en-terreau"]')).toBeHidden();
+  await expect(page.locator('a[href="/fr/guide/en-terreau/"]')).toBeVisible();
+});
+
 test('le formulaire du lieu pose la question du milieu, avec « Je ne sais pas » exclusif', async ({ page }) => {
   await page.goto('/app/setups/nouveau');
   const group = page.getByRole('group', { name: 'Dans quoi poussent tes plants ?' });

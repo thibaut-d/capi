@@ -37,7 +37,7 @@ const page = (id: string, status: Page['status'] = 'published', image?: string):
 const image = (path: string, over: Partial<ImageEntry> = {}): ImageEntry => ({ path, alt: { fr: 'x' }, license: 'generated', width: 120, height: 90, ...over } as ImageEntry);
 const thing = (id: string, status: 'draft' | 'published' = 'published'): Thing => ({ id, title: { fr: id }, status, image: `things/${id}.webp`, lead: { fr: `Lead ${id}` } } as unknown as Thing);
 const organism = (id: string): Organism => ({ id, title: { fr: id }, status: 'published', image: `organisms/${id}.webp`, roles: [{ verdict: 'watch', when: { fr: 'Larves.' } }] } as unknown as Organism);
-const path = (id: string, pages: string[]): Path => ({ id, title: { fr: `Parcours ${id}` }, intro: { fr: 'Intro.' }, kind: 'curated', pages });
+const path = (id: string, pages: string[]): Path => ({ id, title: { fr: `Parcours ${id}` }, intro: { fr: 'Intro.' }, group: 'start' as const, order: 0, image: 'guide/cover.webp', kind: 'curated', pages });
 const content: ChapterContent = {
   pages: [page('a', 'published', 'guide/a/1.webp'), page('b'), page('c', 'draft'), page('p1', 'draft')],
   paths: [path('commencer', ['a', 'b']), path('vide', ['p1'])],

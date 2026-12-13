@@ -18,6 +18,8 @@ const PAGES: { url: string; ready: 'heading' | 'button' | 'comparison' }[] = [
   { url: '/fr/guide/mon-plant-a-un-probleme/', ready: 'heading' },
   { url: '/fr/guide/parcours/', ready: 'heading' },
   { url: '/fr/guide/commencer/', ready: 'heading' },
+  { url: '/fr/guide/page/en-aquaponie/panne-de-pompe/', ready: 'heading' },
+  { url: '/en/guide/parcours/', ready: 'heading' },
   { url: '/fr/glossaire/', ready: 'heading' },
   { url: '/app', ready: 'heading' },
   { url: '/app/setups/nouveau', ready: 'button' },

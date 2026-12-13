@@ -1,0 +1,27 @@
+---
+import { pick, type Lang, type ImageEntry } from '@capi/content';
+import { t } from '../i18n/ui';
+import { imageCreditOf } from '../lib/fiche';
+import { imageSrc } from '../lib/page-screens';
+import ImageCredit from '../ui/astro/ImageCredit.astro';
+
+type Props = { image: ImageEntry; lang: Lang; small?: boolean };
+const { image, lang, small } = Astro.props;
+const credit = imageCreditOf(image, t(lang));
+---
+
+<figure class:list={['path-cover', { small }]}>
+  <img src={imageSrc(image.path)} alt={small ? '' : pick(image.alt, lang)} width={image.width} height={image.height}
+    loading={small ? 'lazy' : 'eager'} decoding="async" />
+  <figcaption><ImageCredit label={credit.label} href={credit.href} title={credit.title} /></figcaption>
+</figure>
+
+<style>
+  .path-cover { position: relative; margin: 0 0 var(--space-md); }
+  img { display: block; width: 100%; height: auto; max-height: 17rem; object-fit: cover; border-radius: var(--radius-md); }
+  .path-cover:not(.small) { width: fit-content; margin-inline: auto; }
+  .path-cover:not(.small) img { width: auto; max-width: 100%; }
+  .small { margin: 0; }
+  .small img { aspect-ratio: 1; }
+  .small :global(.image-credit) { background: var(--color-paper); right: 4px; bottom: 4px; }
+</style>

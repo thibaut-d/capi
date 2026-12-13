@@ -1036,6 +1036,55 @@ page = un sujet) ; le parcours « Superhots en sécurité » les enchaîne. Sour
 
 ## 3. Parcours
 
+### Navigation validée le 2026-12-13
+
+Le lecteur choisit son objectif, voit la photo et le nombre d’étapes, puis ouvre
+la liste et commence ou reprend. Les 8 parcours généralistes et les 16 parcours
+par situation ci-dessous sont accessibles sans configuration, ainsi que le diagnostic
+des moucherons. Garder les 7 étapes courtes de Commencer. Les intitulés ci-dessous
+sont des intentions éditoriales, les listes publiées dans `paths/` font foi pour
+les étapes regroupées. Aucun inventaire résiduel sous les parcours. Explorer donne
+accès aux articles par chapitre, y compris ceux des deux outils de diagnostic.
+
+Maquette mobile, sur papier ivoire, rubriques séparées par un filet :
+
+    ‹ Guide
+    Suivre un parcours
+    [Débuter] [Lieu] [Substrat] [Soins] [Récolte] [Comprendre]
+    Débuter
+    [photo] Commencer                  ›
+            De la graine à la récolte.
+            7 étapes
+    …
+    ‹ Suivre un parcours
+    [photo créditée] Derrière une fenêtre
+    [Commencer / Reprendre à l’étape 3]
+    1  [vignette] …
+    …
+    ‹ Derrière une fenêtre
+    Étape 3 sur 10
+    [article commun à plusieurs parcours]
+    [Étape suivante …]  [Précédent …]
+
+Au 13 décembre, les 25 parcours comptent 247 étapes pour 222 articles.
+Les 28 étapes en extrait renvoient à leur article intégral. Les 25 couvertures
+sont distinctes, dont 24 reprises du manifeste et le nouveau bonchi.
+Sur « Comprendre Brindilo », les pages sur les notes et les sources s’appuient sur
+la structure des fiches et les règles de provenance, celles du verdict sur
+`packages/domain/src/recommend/indoor.ts` et `verdict.ts`, les crédits sur
+`ImageCredit.astro`. Les gestes regroupés dans un article ne sont lus qu’une fois
+(par exemple les yeux et la cuisson dans « Manipuler un superhot »).
+
+Le repère « pour toi » s’appuie sur les lieux actifs, la lumière, le contenant
+et les milieux renseignés. Les champs absents du formulaire (fiabilité de
+l’arrosage, culture antérieure, nutrition, phase de culture) ne sont pas déduits.
+La pleine terre indique le mode de culture, sans verdict sur le climat du lieu.
+
+La même page peut servir plusieurs parcours. Son retour, ses voisines et sa
+progression suivent le parcours choisi, même après rechargement. La lecture
+libre depuis Explorer doit rester possible.
+
+
 Un parcours référence des pages de n'importe quel domaine, dans l'ordre de lecture.
 
 ### 3.1 Parcours curatés

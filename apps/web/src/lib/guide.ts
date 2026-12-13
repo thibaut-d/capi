@@ -6,27 +6,27 @@ import { pick, type GlossaryTerm, type Lang, type Organism, type Page, type Path
 /** Une page de guide se lit quand son `status` vaut `published` : `draft` n'est pas publié. */
 export const isPublished = (page: Pick<Page, 'status'>): boolean => page.status === 'published';
 
-/**
- * Les pages publiées qu'aucun parcours ne cite. `/[lang]/guide/` les liste sous les parcours :
- * sans cela, elles sont routées, indexées, au plan du site — et pourtant aucun lien du site n'y mène.
- */
-export function orphanPages<T extends Pick<Page, 'id' | 'status'>>(pages: T[], paths: Pick<Path, 'pages'>[]): T[] {
-  const cited = new Set(paths.flatMap((p) => p.pages));
-  return pages.filter((page) => isPublished(page) && !cited.has(page.id));
+// Les deux parcours historiques ont des liens directs déjà partagés et indexés.
+// Les autres gardent la lecture libre et une URL par contexte, même sans JavaScript.
+export const directPath = (id: string) => id === 'commencer' || id === 'des-moucherons-au-dessus-du-terreau';
+export const stepSlug = (pathId: string, pageId: string) => directPath(pathId) ? pageId : `${pathId}/${pageId}`;
+export const stepHref = (lang: Lang, pathId: string, pageId: string) => `/${lang}/guide/page/${stepSlug(pathId, pageId)}/`;
+
+export function stepPage(page: Page, path?: Path): Page {
+  const ids = path?.excerpts?.[page.id];
+  return ids ? { ...page, screens: page.screens.filter((s) => ids.includes(s.id)) } : page;
 }
 
 export type Neighbours = { path: Pick<Path, 'id' | 'title'>; previous?: { id: string }; next?: { id: string } };
 /**
- * Le parcours d'une page et ses voisines **publiées**, pour la navigation précédent / suivant. Une
- * page citée par deux parcours suit le premier (le validateur avertit de ce cas).
+ * Le parcours d'une page et ses voisines **publiées**, pour la navigation précédent / suivant. Le contexte vient de l’URL.
  *
  * On saute les pages non publiées au lieu de s'arrêter à la première : « Suivant » doit ouvrir
  * quelque chose à lire, jamais un badge « Bientôt » (même règle que la liste d'étapes du parcours,
  * qui les grise). Un parcours dont aucune voisine n'est publiée ne rend que le retour au parcours.
  */
-export function pathNeighbours(pageId: string, paths: Path[], pages: Pick<Page, 'id' | 'status'>[] = []): Neighbours | undefined {
-  const path = paths.find((p) => p.pages.includes(pageId));
-  if (!path) return undefined;
+export function pathNeighbours(pageId: string, path: Path | undefined, pages: Pick<Page, 'id' | 'status'>[] = []): Neighbours | undefined {
+  if (!path?.pages.includes(pageId)) return undefined;
   const published = new Set(pages.filter(isPublished).map((p) => p.id));
   const i = path.pages.indexOf(pageId);
   /** La première page publiée dans la direction donnée, ou rien. */

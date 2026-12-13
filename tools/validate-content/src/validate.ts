@@ -290,6 +290,16 @@ export function validateContent(c: Content, opts: ValidateOptions): ValidateResu
     }
   }
   for (const p of c.paths) {
+    const cover = manifest.get(p.image);
+    if (!cover || cover.retired) errors.push(`parcours ${p.id} : image ${p.image} absente ou retirée`);
+    if (new Set(p.pages).size !== p.pages.length) errors.push(`parcours ${p.id} : étape en double`);
+    for (const [pageId, ids] of Object.entries(p.excerpts ?? {})) {
+      const page = c.pages.find((x) => x.id === pageId);
+      const selected = page?.screens.filter((screen) => ids.includes(screen.id)).map((screen) => screen.id);
+      if (!p.pages.includes(pageId) || selected?.join('/') !== ids.join('/') || ids.length < 3 || ids.length > 8) {
+        errors.push(`parcours ${p.id} : extrait invalide pour ${pageId} — choisir 3 à 8 écrans existants dans leur ordre de lecture`);
+      }
+    }
     for (const id of p.pages) {
       if (!pageIds.has(id)) errors.push(`parcours ${p.id} : page ${id} introuvable — attendu le nom d'un fichier de packages/content/pages/ (sans .json)`);
     }
@@ -544,7 +554,7 @@ export function validateContent(c: Content, opts: ValidateOptions): ValidateResu
   }
 
   // — Pages de guide : un bloc rend quelque chose, une page publiée a un corps, `related` existe —
-  const pagesInPaths = new Set(c.paths.flatMap((x) => x.pages));
+  const pagesInPaths = new Set(c.paths.flatMap((x) => x.pages.filter((id) => !x.excerpts?.[id])));
   for (const p of c.pages) {
     const where = `page ${p.id}`;
     p.body.forEach((block, i) => {
@@ -632,15 +642,6 @@ export function validateContent(c: Content, opts: ValidateOptions): ValidateResu
   for (const i of c.images) {
     coverage.texts += 1;
     if (i.alt.en === undefined) coverage.withoutEnglish += 1;
-  }
-  // Un parcours ne cite pas deux fois la même page, et une page ne vit pas dans deux parcours.
-  const inPath = new Map<string, string>();
-  for (const p of c.paths) {
-    for (const id of p.pages) {
-      const already = inPath.get(id);
-      if (already) warnings.push(`parcours ${p.id} : la page ${id} appartient déjà au parcours ${already} — elle n'aura qu'un seul précédent/suivant`);
-      else inPath.set(id, p.id);
-    }
   }
   return { errors, warnings, coverage, provenance };
 }

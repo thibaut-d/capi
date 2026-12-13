@@ -1,57 +1,77 @@
 ---
-// Derrière « Suivre un parcours » : les parcours, **puis** les pages publiées qu'aucun parcours ne cite
-// (ancienne entrée du guide). Sans cette seconde liste, une page publiée hors parcours est routée et
-// indexée mais aucun lien du site n'y mène : le rédacteur croit publier, personne ne trouve la page
-// (audit du 2026-09-22, § 2.3).
 import { getCollection } from 'astro:content';
 import { getRelativeLocaleUrl } from 'astro:i18n';
-import { pick, type Lang } from '@capi/content';
+import { pick, type Lang, type Path } from '@capi/content';
+import { PathsForYou } from '../../../app/islands/PathsForYou';
 import Base from '../../../layouts/Base.astro';
+import PathCover from '../../../layouts/PathCover.astro';
+import PageHeader from '../../../ui/astro/PageHeader.astro';
 import BrushBanner from '../../../ui/astro/BrushBanner.astro';
-import Card from '../../../ui/astro/Card.astro';
-import LinkList from '../../../ui/astro/LinkList.astro';
-import Text from '../../../ui/astro/Text.astro';
-import { t } from '../../../i18n/ui';
-import { orphanPages } from '../../../lib/guide';
+import { t, type UiKey } from '../../../i18n/ui';
 
 export function getStaticPaths() {
-  return [{ params: { lang: 'fr' } }, { params: { lang: 'en' } }];
+  return ['fr', 'en'].map((lang) => ({ params: { lang } }));
 }
 const { lang } = Astro.params as { lang: Lang };
 const T = t(lang);
-const p = (x: Parameters<typeof pick>[0]) => pick(x, lang);
-const paths = (await getCollection('paths')).map((entry) => entry.data);
-const pages = (await getCollection('pages')).map((entry) => entry.data);
-
-const pathItems = paths.map((path) => ({
-  href: getRelativeLocaleUrl(lang, `guide/${path.id}`),
-  icon: 'book',
-  label: p(path.title),
-  lead: p(path.intro),
-}));
-const loneItems = orphanPages(pages, paths).map((page) => ({
-  href: getRelativeLocaleUrl(lang, `guide/page/${page.id}`),
-  icon: 'book',
-  label: p(page.title),
-  lead: p(page.summary),
-}));
+const images = new Map((await getCollection('images')).map(({ data }) => [data.path, data]));
+const paths = (await getCollection('paths')).map(({ data }) => data).sort((a, b) => a.order - b.order);
+const labels = {
+  start: 'pathsStart', place: 'pathsPlace', medium: 'pathsMedium',
+  care: 'pathsCare', harvest: 'pathsHarvest', learn: 'pathsLearn',
+} satisfies Record<Path['group'], UiKey>;
+const groups = Object.entries(labels).map(([id, key]) => ({
+  id, label: T(key), items: paths.filter((path) => path.group === id),
+})).filter(({ items }) => items.length);
 ---
 
 <Base lang={lang} title={T('guidePathsTitle')} description={T('guidePathsLead')} indexable back={{ href: getRelativeLocaleUrl(lang, 'guide'), label: T('guide') }}>
-  <header class="page-header">
-    <Text variant="display" as="h1">{T('guidePathsTitle')}</Text>
-    <Text variant="body">{T('guidePathsLead')}</Text>
-  </header>
-
-  <section class="section">
-    <BrushBanner tone="red">{T('paths')}</BrushBanner>
-    <Card><LinkList items={pathItems} /></Card>
-  </section>
-
-  {loneItems.length > 0 && (
-    <section class="section">
-      <BrushBanner tone="red">{T('otherPages')}</BrushBanner>
-      <Card><LinkList items={loneItems} /></Card>
+  <PageHeader kicker={T('guide')} title={T('guidePathsTitle')} subtitle={T('guidePathsLead')} />
+  <nav class="goals" aria-label={T('paths')}>
+    {groups.map(({ id, label }) => <a href={`#${id}`}>{label}</a>)}
+  </nav>
+  {groups.map(({ id, label, items }) => (
+    <section class="section" id={id}>
+      <BrushBanner tone="red">{label}</BrushBanner>
+      <ul>
+        {items.map((path) => (
+          <li>
+            <PathCover image={images.get(path.image)!} lang={lang} small />
+            <div>
+              <a href={getRelativeLocaleUrl(lang, `guide/${path.id}`)}>{pick(path.title, lang)}</a>
+              <p>{pick(path.intro, lang)}</p>
+              <strong>{T('pathCount').replace('{n}', String(path.pages.length))}</strong> <strong data-path-match={path.id} hidden>· {T('forYou')}</strong>
+            </div>
+            <span aria-hidden="true">›</span>
+          </li>
+        ))}
+      </ul>
     </section>
-  )}
+  ))}
+  <p><a href={getRelativeLocaleUrl(lang, 'guide/explorer')}>{T('guideActionExplore')}</a></p>
+  <PathsForYou client:only="react" />
 </Base>
+
+<style>
+  .goals {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--space-sm);
+    margin-bottom: var(--space-lg);
+    font-size: var(--font-size-sm);
+  }
+  @media (min-width: 31rem) { .goals { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .goals a { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 700; text-underline-offset: 0.18em; }
+  section { scroll-margin-top: var(--space-md); }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li { position: relative; display: grid; grid-template-columns: clamp(5.5rem, 26vw, 9rem) minmax(0, 1fr) auto; align-items: center; gap: var(--space-sm); padding: var(--space-md) 0; }
+  li + li { border-top: 1px solid var(--color-rule); }
+  li a { font: 800 var(--font-size-md)/1.25 var(--font-display); color: var(--color-ink); text-decoration: none; }
+  li a::after { content: ''; position: absolute; inset: 0; border-radius: var(--radius-sm); }
+  li a:focus-visible::after { outline: 3px solid var(--color-accent-sun); }
+  li a:hover { text-decoration: underline; }
+  li p { margin: var(--space-xs) 0; font-size: var(--font-size-sm); }
+  strong { font-size: var(--font-size-sm); color: var(--color-leaf-green); }
+  span { font-size: 1.6rem; }
+  @media (min-width: 32rem) { li { gap: var(--space-md); } }
+</style>

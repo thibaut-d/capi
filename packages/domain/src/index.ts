@@ -72,3 +72,5 @@ export { guideSuggestion } from './guide/suggest';
 export { CHAPTER_FOR_MEDIUM, chaptersForMedia, orderChaptersForMedia, setupsMedia } from './guide/media';
 export type { OrderedChapter } from './guide/media';
 export type { GuideSuggestion } from './guide/suggest';
+
+export { suggestedPaths } from './guide/paths';

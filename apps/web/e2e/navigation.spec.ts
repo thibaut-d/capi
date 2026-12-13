@@ -132,7 +132,7 @@ test('le lien de retour mène au niveau au-dessus, sans ajouter de ligne au tél
     ['/fr/varietes/classements/', 'Retour : Catalogue', /\/fr\/varietes\/$/],
     ['/fr/varietes/classements/meilleurs-gouts/', 'Retour : Classements', /\/fr\/varietes\/classements\/$/],
     ['/fr/varietes/comparer/?ids=quickfire,rawit', 'Retour : Catalogue', /\/fr\/varietes\/$/],
-    ['/fr/guide/commencer/', 'Retour : Guide', /\/fr\/guide\/$/],
+    ['/fr/guide/commencer/', 'Retour : Suivre un parcours', /\/fr\/guide\/parcours\/$/],
     ['/fr/guide/page/semer-une-graine-de-piment/', 'Retour : Commencer', /\/fr\/guide\/commencer\/$/],
   ] as const) {
     await page.goto(url);

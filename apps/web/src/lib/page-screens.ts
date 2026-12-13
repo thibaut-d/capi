@@ -26,7 +26,7 @@ export type ScreenView = {
 /** Le guide peut réutiliser les photos du catalogue, servies sous /images/varieties/.
  * Une photo de tiers porte son attribution ; une image générée (`license: generated`) est signalée comme telle
  * (charte graphique § 2). Une image `retired` n'est pas affichée : l'écran garde son chiffre ou son pictogramme. */
-const imageSrc = (path: string) => /^(guide|organisms|things)\//.test(path)
+export const imageSrc = (path: string) => /^(guide|organisms|things)\//.test(path)
   ? `/images/${path}`
   : `/images/varieties/${path}`;
 

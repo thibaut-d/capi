@@ -52,7 +52,13 @@ const families = exploreFamilies(lang, open).map((family) => {
       <ul class="chapter-list" data-chapter-list>
         {family.chapters.map((chapter, rank) => (
           chapter.href ? (
-            <li class="chapter" data-chapter={chapter.id} data-rank={rank}><a href={chapter.href}>{T(chapter.titleKey)}</a></li>
+            <li class="chapter" data-chapter={chapter.id} data-rank={rank}><a href={chapter.href}>{T(chapter.titleKey)}</a>
+              {(chapter.id === 'probleme' || chapter.id === 'betes') && (
+                <a class="chapter-articles" href={getRelativeLocaleUrl(lang, `guide/chapitre/${chapter.id}`)}>
+                  {T(chapter.id === 'probleme' ? 'allProblems' : 'allBugs')}
+                </a>
+              )}
+            </li>
           ) : (
             <li class="chapter chapter--soon" data-chapter={chapter.id} data-rank={rank}><span>{T(chapter.titleKey)}</span><span class="chapter__soon">{T('inPreparation')}</span></li>
           )
@@ -65,3 +71,7 @@ const families = exploreFamilies(lang, open).map((family) => {
   <p class="explore-foot"><a href={getRelativeLocaleUrl(lang, 'glossaire')}>{T('methodAndGlossary')}</a></p>
   <p class="guide-note">{T('guideImagesGenerated')}</p>
 </Base>
+
+<style>
+  .chapter .chapter-articles { font-size: var(--font-size-sm); font-weight: 400; }
+</style>

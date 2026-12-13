@@ -35,6 +35,7 @@ export default defineConfig({
               && !/^\/(fr|en)\/varietes\/comparer\/?$/.test(new URL(page).pathname)
               // Réservoir de cartes du catalogue léger (spec du 2026-11-20), noindex : pas une page à référencer.
               && !/^\/(fr|en)\/varietes\/toutes(\/\d+)?\/?$/.test(new URL(page).pathname)
+              && !/\/guide\/page\/[^/]+\/[^/]+/.test(new URL(page).pathname)
               && !isGuidePageUrl(page, unpublished),
             i18n: { defaultLocale: 'fr', locales: { fr: 'fr-FR', en: 'en-GB' } },
           }),

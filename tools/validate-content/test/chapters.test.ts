@@ -51,8 +51,8 @@ describe('chapitres', () => {
   });
 
   it('un parcours cité place ses pages', () => {
-    const path = { id: 'p', title: { fr: 'P' }, intro: { fr: 'Intro.' }, kind: 'curated' as const, pages: ['a'] };
-    const r = report(content({ pages: [page('a')], paths: [path], chapters: [chapter(['p'])] }));
+    const path = { id: 'p', title: { fr: 'P' }, intro: { fr: 'Intro.' }, group: 'start' as const, order: 0, image: 'guide/cover.webp', kind: 'curated' as const, pages: ['a'] };
+    const r = report(content({ pages: [page('a')], images: [{ path: 'guide/cover.webp', alt: { fr: 'Photo' }, author: 'Essai', license: 'CC0', sourceUrl: 'https://exemple.org/cover', width: 100, height: 100 }], paths: [path], chapters: [chapter(['p'])] }));
     expect(r.warnings.join('\n')).not.toMatch(/dans aucun chapitre/);
   });
 

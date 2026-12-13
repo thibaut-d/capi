@@ -61,11 +61,14 @@ export const ui = {
     rankingBestMild: 'Les meilleurs piments doux', rankingBestMildLead: 'Du goût parmi les forces douces.',
     rankingBestSuperhot: 'Les meilleurs superhots', rankingBestSuperhotLead: 'Du goût même au sommet de l’échelle de force.',
 
-    // — Guide : corps de page, parcours, pages hors parcours —
+    // — Guide : corps de page et parcours —
     doTitle: 'À faire', dontTitle: 'À éviter', seeAlso: 'À lire aussi',
     verdictWatch: 'À surveiller', verdictHarmless: 'Sans danger', verdictUseful: 'Utile', lookalikesOpen: 'Voir la fiche',
     sizeMmRange: '{min} à {max} mm', sizeMmOne: '{min} mm',
-    otherPages: 'Pages hors parcours', inThisPath: 'Dans ce parcours',
+    fullArticle: 'Lire l’article complet', pathCount: '{n} étapes',
+    pathsStart: 'Débuter', pathsPlace: 'Lieu de culture', pathsMedium: 'Substrat', pathsCare: 'Soins', pathsHarvest: 'Récolte et graines', pathsLearn: 'Comprendre',
+    allProblems: 'Tous les articles de diagnostic', allBugs: 'Tous les articles sur les bêtes',
+    inThisPath: 'Dans ce parcours',
     previousPage: '‹ Précédent', nextPage: 'Suivant ›', backToPath: 'Revenir au parcours',
     stepOf: 'Étape {n} sur {m}', stepDone: 'Étape {n} terminée', nextStep: 'Étape suivante : {title}', nextStepSoon: 'Étape suivante, bientôt : {title}', pathDone: 'Parcours terminé !', learnMore: 'En savoir plus', goFurther: 'Pour aller plus loin', readingTime: '{n} min de lecture', startPath: 'Commencer', resumePath: "Reprendre à l'étape {n}", stepRead: 'déjà lue',
 
@@ -199,7 +202,7 @@ export const ui = {
     // — Guide visuel : accueil à cinq boutons et « Explorer » —
     guideActionPath: 'Suivre un parcours', guideActionProblem: 'Mon plant a un problème', guideActionSearch: 'Chercher',
     guideActionExplore: 'Explorer', guideActionChoose: 'Quel piment choisir ?',
-    guidePathsTitle: 'Suivre un parcours', guidePathsLead: 'Une suite de pages courtes, dans l’ordre.',
+    guidePathsTitle: 'Suivre un parcours', guidePathsLead: 'Choisis ton objectif et avance à ton rythme.',
     exploreTitle: 'Explorer', exploreLead: 'Cinq familles, chacune avec ses chapitres.',
     doctorTitle: "Qu'est-ce que tu vois ?", doctorLead: 'Choisis ce qui ressemble le plus à ton plant.',
     familyStart: 'Bien démarrer', familyGrow: 'Faire pousser', familyCare: 'Soigner', familyHarvest: 'Récolter', familyUnderstand: 'Comprendre',
@@ -278,7 +281,10 @@ export const ui = {
     doTitle: 'Do', dontTitle: 'Avoid', seeAlso: 'Read next',
     verdictWatch: 'To watch', verdictHarmless: 'Harmless', verdictUseful: 'Useful', lookalikesOpen: 'See the card',
     sizeMmRange: '{min} to {max} mm', sizeMmOne: '{min} mm',
-    otherPages: 'Pages outside a path', inThisPath: 'In this path',
+    fullArticle: 'Read the full article', pathCount: '{n} steps',
+    pathsStart: 'First steps', pathsPlace: 'Growing space', pathsMedium: 'Growing medium', pathsCare: 'Care', pathsHarvest: 'Harvest and seeds', pathsLearn: 'Learn more',
+    allProblems: 'All diagnostic articles', allBugs: 'All articles on garden creatures',
+    inThisPath: 'In this path',
     previousPage: '‹ Previous', nextPage: 'Next ›', backToPath: 'Back to the path',
     stepOf: 'Step {n} of {m}', stepDone: 'Step {n} done', nextStep: 'Next step: {title}', nextStepSoon: 'Next step, coming soon: {title}', pathDone: 'Path complete!', learnMore: 'Learn more', goFurther: 'Go further', readingTime: '{n} min read', startPath: 'Start', resumePath: 'Resume at step {n}', stepRead: 'already read',
 
@@ -397,7 +403,7 @@ export const ui = {
     // — Visual guide: five-button home and "Explore" —
     guideActionPath: 'Follow a path', guideActionProblem: 'My plant has a problem', guideActionSearch: 'Search',
     guideActionExplore: 'Explore', guideActionChoose: 'Which pepper to choose?',
-    guidePathsTitle: 'Follow a path', guidePathsLead: 'A series of short pages, in order.',
+    guidePathsTitle: 'Follow a path', guidePathsLead: 'Choose a goal and go at your own pace.',
     exploreTitle: 'Explore', exploreLead: 'Five families, each with its chapters.',
     doctorTitle: 'What do you see?', doctorLead: 'Pick what looks most like your plant.',
     familyStart: 'Getting started', familyGrow: 'Growing', familyCare: 'Caring', familyHarvest: 'Harvesting', familyUnderstand: 'Understanding',

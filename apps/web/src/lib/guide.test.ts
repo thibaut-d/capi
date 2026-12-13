@@ -1,20 +1,17 @@
 import { describe, expect, it } from 'vitest';
 import type { GlossaryTerm, Organism, Page, Path, Thing, Variety } from '@capi/content';
-import { isPublished, orphanPages, pathNeighbours, relatedLinks } from './guide';
+import { isPublished, stepHref, pathNeighbours, relatedLinks } from './guide';
 
 // Atteignabilité : une page publiée hors parcours doit apparaître quelque part, une page d'un
 // parcours sait d'où elle vient, et un `related` ne devient jamais un lien mort.
 const page = (id: string, status: Page['status']) => ({ id, status, title: { fr: id } });
-const path = (id: string, pages: string[]) => ({ id, pages, title: { fr: id }, intro: { fr: id }, kind: 'curated' as const });
+const path = (id: string, pages: string[]) => ({ id, pages, title: { fr: id }, intro: { fr: id }, group: 'start' as const, order: 0, image: 'guide/cover.webp', kind: 'curated' as const });
 
-describe('pages hors parcours', () => {
-  const pages = [page('a', 'published'), page('b', 'published'), page('c', 'planned'), page('d', 'draft')];
-  const paths = [path('commencer', ['a'])];
-  it('ne liste que les pages publiées qu’aucun parcours ne cite', () => {
-    expect(orphanPages(pages, paths).map((p) => p.id)).toEqual(['b']);
-  });
-  it('ne liste rien quand tout est rangé dans un parcours', () => {
-    expect(orphanPages([page('a', 'published')], paths)).toEqual([]);
+describe('lecture libre et étapes', () => {
+  it('distingue deux itinéraires et conserve les adresses historiques', () => {
+    expect(stepHref('fr', 'commencer', 'semer')).toBe('/fr/guide/page/semer/');
+    expect(stepHref('fr', 'serre', 'eau')).toBe('/fr/guide/page/serre/eau/');
+    expect(stepHref('en', 'pot', 'eau')).toBe('/en/guide/page/pot/eau/');
   });
   it('« draft » n’est pas publié', () => {
     expect(isPublished(page('d', 'draft'))).toBe(false);
@@ -26,24 +23,24 @@ describe('précédent / suivant dans un parcours', () => {
   const paths = [path('commencer', ['un', 'deux', 'trois'])] as Path[];
   const all = ['un', 'deux', 'trois'].map((id) => page(id, 'published'));
   it('donne le parcours et les deux voisines', () => {
-    expect(pathNeighbours('deux', paths, all)).toMatchObject({ path: { id: 'commencer' }, previous: { id: 'un' }, next: { id: 'trois' } });
+    expect(pathNeighbours('deux', paths[0], all)).toMatchObject({ path: { id: 'commencer' }, previous: { id: 'un' }, next: { id: 'trois' } });
   });
   it('n’invente pas de voisine aux extrémités', () => {
-    expect(pathNeighbours('un', paths, all)?.previous).toBeUndefined();
-    expect(pathNeighbours('trois', paths, all)?.next).toBeUndefined();
+    expect(pathNeighbours('un', paths[0], all)?.previous).toBeUndefined();
+    expect(pathNeighbours('trois', paths[0], all)?.next).toBeUndefined();
   });
   it('rend undefined pour une page hors parcours', () => {
-    expect(pathNeighbours('seule', paths, all)).toBeUndefined();
+    expect(pathNeighbours('seule', paths[0], all)).toBeUndefined();
   });
   // Revue de M1 : « Suivant » menait à des pages « Bientôt ». Un lien de navigation doit ouvrir
   // quelque chose à lire — sinon il n'existe pas.
   it('saute les pages qui ne sont pas publiées', () => {
     const mixed = [page('un', 'published'), page('deux', 'planned'), page('trois', 'draft'), page('quatre', 'published')];
     const wide = [path('commencer', ['un', 'deux', 'trois', 'quatre'])] as Path[];
-    expect(pathNeighbours('un', wide, mixed)?.next).toEqual({ id: 'quatre' });
-    expect(pathNeighbours('quatre', wide, mixed)?.previous).toEqual({ id: 'un' });
+    expect(pathNeighbours('un', wide[0], mixed)?.next).toEqual({ id: 'quatre' });
+    expect(pathNeighbours('quatre', wide[0], mixed)?.previous).toEqual({ id: 'un' });
     // Aucune voisine publiée : le retour au parcours reste, les deux liens disparaissent.
-    const lonely = pathNeighbours('deux', wide, [page('un', 'planned'), page('deux', 'published'), page('trois', 'planned'), page('quatre', 'draft')]);
+    const lonely = pathNeighbours('deux', wide[0], [page('un', 'planned'), page('deux', 'published'), page('trois', 'planned'), page('quatre', 'draft')]);
     expect(lonely?.path.id).toBe('commencer');
     expect(lonely?.previous).toBeUndefined();
     expect(lonely?.next).toBeUndefined();

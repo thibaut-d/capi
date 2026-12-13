@@ -23,19 +23,33 @@ import TintedPanel from '../../../../ui/astro/TintedPanel.astro';
 import { PathProgress } from '../../../../app/islands/PathProgress';
 import { LocalClimateCalendar } from '../../../../app/islands/LocalClimateCalendar';
 import { t } from '../../../../i18n/ui';
-import { isPublished, pathNeighbours, relatedLinks } from '../../../../lib/guide';
+import { directPath, isPublished, pathNeighbours, relatedLinks, stepHref, stepPage, stepSlug } from '../../../../lib/guide';
 import { pageBlockViews } from '../../../../lib/page-body';
 import { pageScreenViews } from '../../../../lib/page-screens';
 import { frenchSpacing } from '../../../../lib/typography';
 
 export async function getStaticPaths() {
-  const pages = await getCollection('pages');
-  return ['fr', 'en'].flatMap((lang) => pages.map((entry) => ({ params: { lang, id: entry.id }, props: { page: entry.data } })));
+  const pages = (await getCollection('pages')).map((entry) => entry.data);
+  const paths = (await getCollection('paths')).map((entry) => entry.data);
+  const byId = new Map(pages.map((page) => [page.id, page]));
+  return ['fr', 'en'].flatMap((lang) => [
+    ...pages.map((page) => ({
+      params: { lang, id: page.id },
+      props: { page, path: paths.find((p) => directPath(p.id) && p.pages.includes(page.id)) },
+    })),
+    ...paths.filter((path) => !directPath(path.id)).flatMap((path) => path.pages.map((id) => ({
+      params: { lang, id: stepSlug(path.id, id) },
+      props: { page: byId.get(id)!, path },
+    }))),
+  ]);
 }
 type Props = Awaited<ReturnType<typeof getStaticPaths>>[number]['props'];
 
 const { lang } = Astro.params as { lang: Lang };
-const { page } = Astro.props as Props;
+const { page: article, path } = Astro.props as Props;
+const page = stepPage(article, path);
+const guided = !!path && !directPath(path.id);
+const href = (id: string) => stepHref(lang, path!.id, id);
 const T = t(lang);
 const p = (x: Parameters<typeof pick>[0]) => pick(x, lang);
 const fill = (s: string, vars: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k: string) => String(vars[k] ?? ''));
@@ -46,13 +60,12 @@ const organisms = (await getCollection('organisms')).map((i) => i.data);
 const screens = pageScreenViews(page, lang, T, images, organisms);
 const blocks = pageBlockViews(page.body, lang, T, organisms);
 
-const paths = (await getCollection('paths')).map((entry) => entry.data);
 const pages = (await getCollection('pages')).map((entry) => entry.data);
 // Les voisines sont filtrées sur leur statut : « Suivant » n'ouvre jamais un badge « Bientôt ».
-const neighbours = pathNeighbours(page.id, paths, pages);
+const neighbours = pathNeighbours(page.id, path, pages);
 const titleOf = (id: string) => { const found = pages.find((x) => x.id === id); return found ? frenchSpacing(p(found.title), lang) : id; };
 // La liste complète des pages du parcours (le voisinage ne porte que l'id et le titre du parcours).
-const pathPages = neighbours ? paths.find((x) => x.id === neighbours.path.id)?.pages ?? [] : [];
+const pathPages = path?.pages ?? [];
 const stepIndex = pathPages.indexOf(page.id) + 1;
 const stepCount = pathPages.length;
 // Libellés composés dans le script, jamais un bout de phrase écrit dans le gabarit (AGENTS.md § 7).
@@ -74,7 +87,7 @@ const related = relatedLinks(page.related, { pages, varieties, glossary, things,
 const asScreens = !unpublished && screens.length > 0;
 ---
 
-<Base lang={lang} title={p(page.title)} description={p(page.summary)} indexable={!unpublished} noindex={unpublished} back={neighbours ? { href: getRelativeLocaleUrl(lang, `guide/${neighbours.path.id}`), label: p(neighbours.path.title) } : { href: getRelativeLocaleUrl(lang, 'guide'), label: T('guide') }}>
+<Base lang={lang} title={p(page.title)} description={p(page.summary)} indexable={!unpublished && !guided} noindex={unpublished || guided} back={neighbours ? { href: getRelativeLocaleUrl(lang, `guide/${neighbours.path.id}`), label: p(neighbours.path.title) } : { href: getRelativeLocaleUrl(lang, 'guide'), label: T('guide') }}>
   {asScreens && neighbours ? (
     <div class="path-progress" aria-label={stepLabel}>
       <p class="path-progress__label">{stepLabel}</p>
@@ -118,7 +131,7 @@ const asScreens = !unpublished && screens.length > 0;
     <section class="path-end" data-path-end>
       <p class="path-end__done"><span aria-hidden="true">✓ </span>{doneLabel}</p>
       {neighbours.next ? (
-        <a class="button path-end__next" href={`/${lang}/guide/page/${neighbours.next.id}/`}>{nextStepLabel}</a>
+        <a class="button path-end__next" href={href(neighbours.next.id)}>{nextStepLabel}</a>
       ) : isLastStep ? (
         <>
           <p class="path-end__done">{T('pathDone')}</p>
@@ -133,6 +146,8 @@ const asScreens = !unpublished && screens.length > 0;
     </section>
   )}
 
+  {page !== article && <p><a href={`/${lang}/guide/page/${page.id}/`}>{T('fullArticle')}</a></p>}
+
   {related.length > 0 && (
     <section class="section">
       <Text variant="kicker" as="h2">{asScreens ? T('goFurther') : T('seeAlso')}</Text>
@@ -142,7 +157,7 @@ const asScreens = !unpublished && screens.length > 0;
 
   {asScreens && neighbours?.previous && (
     <nav class="page-nav" aria-label={T('inThisPath')}>
-      <a href={`/${lang}/guide/page/${neighbours.previous.id}/`}>{previousLabel}</a>
+      <a href={href(neighbours.previous.id)}>{previousLabel}</a>
     </nav>
   )}
 
@@ -150,8 +165,8 @@ const asScreens = !unpublished && screens.length > 0;
     <nav class="page-nav" aria-label={T('inThisPath')}>
       <a class="page-nav__path" href={`/${lang}/guide/${neighbours.path.id}/`}>{backLabel}</a>
       <span class="page-nav__steps">
-        {neighbours.previous && <a href={`/${lang}/guide/page/${neighbours.previous.id}/`}>{previousLabel}</a>}
-        {neighbours.next && <a href={`/${lang}/guide/page/${neighbours.next.id}/`}>{nextLabel}</a>}
+        {neighbours.previous && <a href={href(neighbours.previous.id)}>{previousLabel}</a>}
+        {neighbours.next && <a href={href(neighbours.next.id)}>{nextLabel}</a>}
       </span>
     </nav>
   )}

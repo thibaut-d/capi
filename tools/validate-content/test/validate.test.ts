@@ -73,7 +73,7 @@ describe('validateContent', () => {
     expect(errors(withVarieties(fixture('variety-specialty'), fixture('variety-info-only')))).toBe('');
   });
   it('signale une page de parcours inexistante', () => {
-    const c = content({ paths: [{ id: 'essai-parcours', title: { fr: 'Essai' }, intro: { fr: 'Essai.' }, kind: 'curated', pages: ['page-qui-n-existe-pas'] }] });
+    const c = content({ paths: [{ id: 'essai-parcours', title: { fr: 'Essai' }, intro: { fr: 'Essai.' }, group: 'start' as const, order: 0, image: 'guide/cover.webp', kind: 'curated', pages: ['page-qui-n-existe-pas'] }] });
     expect(errors(c)).toMatch(/essai-parcours.*page-qui-n-existe-pas/);
   });
   it('signale une image sans entrée de manifeste, sans fichier ou sans auteur', () => {
@@ -539,11 +539,23 @@ describe('validateContent', () => {
       id: 'essai', domain: 'essai', title: { fr: 'Essai' }, level: 1, status: 'published',
       summary: { fr: 'Tu sauras semer une graine.' }, screens: [screen(1), screen(2), screen(3)], ...over,
     });
-    const inPath = (p: Page): Content => content({ pages: [p], paths: [{ id: 'parcours', title: { fr: 'P' }, intro: { fr: 'P.' }, kind: 'curated', pages: [p.id] }] });
+    const inPath = (p: Page): Content => content({ pages: [p], images: [{ path: 'guide/cover.webp', alt: { fr: 'Photo' }, author: 'Essai', license: 'CC0', sourceUrl: 'https://exemple.org/cover', width: 100, height: 100 }], paths: [{ id: 'parcours', title: { fr: 'P' }, intro: { fr: 'P.' }, group: 'start' as const, order: 0, image: 'guide/cover.webp', kind: 'curated', pages: [p.id] }] });
 
     it('accepte une page de parcours en écrans bien formée, et une page sans écrans', () => {
       expect(errors(inPath(page()))).toBe('');
       expect(errors(withPages(page({ screens: [], body: [{ kind: 'text', text: { fr: 'Un paragraphe.' } }] })))).toBe('');
+    });
+    it('accepte les étapes communes et valide chaque sélection dans son ordre', () => {
+      const c = inPath(page({ screens: Array.from({ length: 10 }, (_, n) => screen(n)) }));
+      const path = c.paths[0]!;
+      path.excerpts = { essai: ['ecran-0', 'ecran-3', 'ecran-9'] };
+      c.paths.push({ ...path, id: 'autre' });
+      expect(errors(c)).toBe('');
+      expect(warnings(c)).not.toContain('appartient déjà');
+      path.excerpts = { essai: ['ecran-3', 'ecran-0', 'ecran-9'] };
+      expect(errors(c)).toContain('extrait invalide');
+      path.pages.push('essai');
+      expect(errors(c)).toContain('étape en double');
     });
     it('refuse un summary qui est une consigne de rédaction', () => {
       expect(errors(withPages(page({ summary: { fr: 'Explique comment semer. Forme attendue : étapes.' } })))).toMatch(/summary.*consigne.*brief/);

@@ -5,11 +5,12 @@ import { getRelativeLocaleUrl } from 'astro:i18n';
 import { getCollection } from 'astro:content';
 import { pick, type Lang } from '@capi/content';
 import Base from '../../../layouts/Base.astro';
+import PathCover from '../../../layouts/PathCover.astro';
 import PageHeader from '../../../ui/astro/PageHeader.astro';
 import StepList from '../../../ui/astro/StepList.astro';
 import { PathProgress } from '../../../app/islands/PathProgress';
 import { t } from '../../../i18n/ui';
-import { isPublished } from '../../../lib/guide';
+import { isPublished, stepHref, stepPage } from '../../../lib/guide';
 import { pageScreenViews, readingMinutes } from '../../../lib/page-screens';
 
 export async function getStaticPaths() {
@@ -27,15 +28,17 @@ const images = (await getCollection('images')).map((i) => i.data);
 const organisms = (await getCollection('organisms')).map((i) => i.data);
 const steps = path.pages
   .map((id) => pages.find((entry) => entry.id === id)!.data)
-  .map((page) => {
-    const first = pageScreenViews(page, lang, T, images, organisms)[0];
+  .map((article) => {
+    const page = stepPage(article, path);
+    const views = pageScreenViews(page, lang, T, images, organisms);
+    const first = views.find((s) => s.image) ?? views[0];
     const planned = !isPublished(page);
     return {
       id: page.id,
       title: p(page.title),
       summary: p(page.summary),
       planned,
-      href: `/${lang}/guide/page/${page.id}/`,
+      href: stepHref(lang, path.id, page.id),
       ...(planned || page.screens.length === 0 ? {} : { minutes: T('readingTime').replace('{n}', String(readingMinutes(page))) }),
       ...(first?.image ? { thumb: { src: first.image.src, alt: first.image.alt } } : {}),
       ...(first?.icon ? { icon: first.icon } : {}),
@@ -44,10 +47,11 @@ const steps = path.pages
 const firstPublished = steps.find((s) => !s.planned);
 ---
 
-<Base lang={lang} title={p(path.title)} description={p(path.intro)} indexable back={{ href: getRelativeLocaleUrl(lang, 'guide'), label: T('guide') }}>
-  <PageHeader kicker={T('guide')} title={p(path.title)} subtitle={p(path.intro)} />
+<Base lang={lang} title={p(path.title)} description={p(path.intro)} indexable back={{ href: getRelativeLocaleUrl(lang, 'guide/parcours'), label: T('guidePathsTitle') }}>
+  <PathCover image={images.find((entry) => entry.path === path.image)!} lang={lang} />
+  <PageHeader kicker={T('paths')} title={p(path.title)} subtitle={p(path.intro)} />
   {firstPublished && (
-    <a class="button path-cta" href={firstPublished.href} data-path-cta data-href-template={`/${lang}/guide/page/{id}/`} data-resume-label={T('resumePath')}>{T('startPath')}</a>
+    <a class="button path-cta" href={firstPublished.href} data-path-cta data-href-template={stepHref(lang, path.id, '{id}')} data-resume-label={T('resumePath')}>{T('startPath')}</a>
   )}
   <StepList steps={steps} soonLabel={T('soon')} readLabel={T('stepRead')} />
   <PathProgress client:idle pathId={path.id} />

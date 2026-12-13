@@ -1,9 +1,7 @@
 ---
 // L'accueil du guide (spec « guide visuel », § 2.1) : cinq grands boutons à image, rien d'autre au-dessus
 // de la ligne de flottaison, puis, si les setups de l'utilisateur le justifient, une ligne discrète
-// (îlot `GuideSuggestion`). Les parcours et les pages publiées qu'aucun parcours ne cite sont derrière
-// « Suivre un parcours » (`/guide/parcours/`) : la garantie d'atteignabilité reste celle de l'audit du
-// 2026-09-22 (§ 2.3), elle a seulement changé de page.
+// (îlot `GuideSuggestion`). Les articles sont accessibles par chapitre dans Explorer.
 import { getCollection } from 'astro:content';
 import type { Lang } from '@capi/content';
 import { GROWING_MEDIA, filterThings, type GrowingMedium } from '@capi/domain';
