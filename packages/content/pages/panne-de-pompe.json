@@ -286,6 +286,59 @@
       }
     },
     {
+      "id": "controler-le-circuit-a-l-eau",
+      "image": "guide/sub-irrigation-a-vanne/reservoir-vanne-plateau.webp",
+      "icon": "drop",
+      "title": {
+        "fr": "Essai du circuit à l’eau",
+        "en": "Water-only circuit test"
+      },
+      "text": {
+        "fr": "Avant d’ajouter de l’engrais, fais un essai à l’eau. Vérifie ce qui coule au démarrage et ce qui continue après l’arrêt.",
+        "en": "Before adding fertilizer, run a test with water. Check what flows at startup and what continues after shutdown."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Cuve · sur un support stable, vérifie que le fond porte bien et que la cuve pleine n’est pas à déplacer.",
+            "en": "Reservoir · check that the base is fully supported on a stable surface and that there is no need to move the full tank."
+          },
+          {
+            "fr": "Pompe et tuyaux · vérifie le débit au dernier point. Surveille les raccords et les retours d’eau quand la pompe s’arrête.",
+            "en": "Pump and tubing · check flow at the last outlet. Watch fittings and returning water when the pump stops."
+          },
+          {
+            "fr": "Sondes · compare à un appareil étalonné et vérifie le rangement prévu par la notice.",
+            "en": "Probes · compare to a calibrated meter and check the storage method in the instructions."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Si le débit baisse au fil de la ligne, vérifie le filtre et les sorties. Le test à l’eau aide à repérer une fuite ou un écoulement persistant avant d’ajouter de l’engrais.",
+          "en": "If flow weakens along the line, check the filter and outlets. A water-only test helps identify a leak or persistent flow before adding fertilizer."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Small-scale Hydroponics",
+            "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/small-scale-hydroponics",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Mesurer l’uniformité de l’irrigation",
+            "url": "https://horticulture.oregonstate.edu/sites/agscid7/files/horticulture/osu-nursery-greenhouse-and-christmas-trees/measure_uniformity.pdf#page=2",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Chemigation Safety Measures",
+            "url": "https://extension.umn.edu/natural-resources/conservation/agricultural-soil-and-water/irrigation/chemigation-safety-measures",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "si-le-courant-saute",
       "icon": "flag",
       "title": {

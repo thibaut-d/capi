@@ -244,6 +244,49 @@
       }
     },
     {
+      "id": "ruban-poreux-en-surface",
+      "icon": "drop",
+      "title": {
+        "fr": "Un ruban poreux en surface",
+        "en": "A porous surface tape"
+      },
+      "text": {
+        "fr": "Le ruban BluSoak 2.0 laisse sortir de l’eau le long de sa paroi. Il peut être associé à un capteur qui commande l’arrivée d’eau.",
+        "en": "BluSoak 2.0 tape releases water along its wall. It can be paired with a sensor that controls water supply."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Avant le réglage · regarde si le sol près du capteur ressemble au reste du bac.",
+            "en": "Before adjustment · check that soil near the sensor resembles the rest of the bed."
+          },
+          {
+            "fr": "Après un cycle · observe le début, le bout et les côtés du ruban. Compare aussi la profondeur mouillée.",
+            "en": "After one cycle · check both ends and the sides of the tape. Compare how deep the moisture goes."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "La notice décrit un ruban posé sur le support et des montages avec capteurs Blumat. Le montage et la pression d’entrée dépendent de la version et de l’alimentation. Les réglages du fabricant concernent le matériel décrit et ne mesurent pas le gain de rendement chez le piment.",
+          "en": "The instructions describe tape laid on the growing medium and setups with Blumat sensors. Setup and inlet pressure depend on the version and supply. The manufacturer's settings apply to that equipment and do not measure yield gains in peppers."
+        },
+        "sources": [
+          {
+            "label": "Sustainable Village, Notice BluSoak 2.0",
+            "url": "https://img.sustainablevillage.com/sv_pdfs/BluSoak2Instructions.pdf#page=1",
+            "grade": "D"
+          },
+          {
+            "label": "Oregon State University Extension, Mesurer l’uniformité de l’irrigation",
+            "url": "https://horticulture.oregonstate.edu/sites/agscid7/files/horticulture/osu-nursery-greenhouse-and-christmas-trees/measure_uniformity.pdf#page=2",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "verifier-les-jets",
       "icon": "drop",
       "title": {
@@ -281,6 +324,48 @@
           {
             "label": "Colorado State University Extension, Irrigating the Vegetable Garden",
             "url": "https://extension.colostate.edu/resource/irrigating-the-vegetable-garden/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "micro-aspersion-et-vent",
+      "icon": "drop",
+      "title": {
+        "fr": "Micro-aspersion, regarde le vent",
+        "en": "Micro-sprinklers and wind"
+      },
+      "text": {
+        "fr": "Un micro-asperseur mouille un petit secteur en jet. Observe où tombent les gouttes quand il y a du vent.",
+        "en": "A micro-sprinkler sprays a small area. Watch where drops land when there is wind."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Sur le secteur · place des récipients identiques au centre et vers les bords. Compare ce qu’ils recueillent pendant la même durée.",
+            "en": "In the spray area · place identical cups at the centre and edges. Compare what they collect over the same time."
+          },
+          {
+            "fr": "Au sol · vérifie aussi la profondeur mouillée. Un jet visible peut laisser une partie des racines au sec.",
+            "en": "In the soil · also check how deep the water goes. A visible spray can still leave part of the root zone dry."
+          },
+          {
+            "fr": "Sous abri · regarde si les feuilles restent mouillées. Un goutteur au pied limite en général ce mouillage.",
+            "en": "Under cover · check whether leaves stay wet. A dripper near the stem generally reduces this wetting."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Vent, pression et type de buse modifient la répartition. Mesurer ce qui sort d’un émetteur et mesurer où l’eau tombe répondent à deux questions différentes. Les récipients donnent un contrôle local du motif d’arrosage.",
+          "en": "Wind, pressure and nozzle type affect distribution. Measuring discharge from an emitter and measuring where water lands answer different questions. Cups give a local check of the irrigation pattern."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, Mesurer l’uniformité de l’irrigation",
+            "url": "https://horticulture.oregonstate.edu/sites/agscid7/files/horticulture/osu-nursery-greenhouse-and-christmas-trees/measure_uniformity.pdf#page=2",
             "grade": "B"
           }
         ]

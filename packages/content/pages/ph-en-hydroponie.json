@@ -211,6 +211,58 @@
       }
     },
     {
+      "id": "surveiller-le-dosage-automatique",
+      "icon": "drop",
+      "title": {
+        "fr": "Que surveille un doseur ?",
+        "en": "What does a doser monitor?"
+      },
+      "text": {
+        "fr": "Un doseur commande des ajouts à partir de mesures. Vérifie d’abord que la cuve contient de l’eau, que la mesure est stable et que la solution circule.",
+        "en": "A doser controls additions based on measurements. First check there is water in the reservoir, the reading is stable and solution is moving."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Mesure · compare les sondes à un appareil étalonné. Une sonde sale, sèche ou mal rangée peut fausser le résultat.",
+            "en": "Measure · compare probes against a calibrated meter. A dirty, dry or poorly stored probe can distort a reading."
+          },
+          {
+            "fr": "Cuve · avant un autre ajout, laisse le mélange se répartir et vérifie le niveau. Une EC basse ne nomme pas l’élément qui manque.",
+            "en": "Reservoir · before another addition, let the solution mix and check the level. Low EC does not name a missing nutrient."
+          },
+          {
+            "fr": "Arrêt · un appareil doit cesser d’ajouter si la circulation manque. Vérifie avec de l’eau que l’écoulement ne continue pas à l’arrêt.",
+            "en": "Shutoff · additions must stop when circulation fails. Test with water that flow ceases after shutoff."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les essais d’automatisation vérifient le volume, le mélange et l’état des capteurs. Pour une fertigation répartie en zones, filtration et débit aux derniers points restent à vérifier séparément. Un système raccordé à une arrivée d’eau doit protéger cette arrivée contre le retour de solution.",
+          "en": "Automation studies check volume, mixing and probe function. For fertigation across zones, filtration and flow at the last outlets require separate checks. Equipment connected to a water supply must protect it from solution flowing back."
+        },
+        "sources": [
+          {
+            "label": "Missouri Extension, Hydroponic Nutrient Solutions",
+            "url": "https://extension.missouri.edu/publications/g6984",
+            "grade": "B"
+          },
+          {
+            "label": "Étude de suivi et dosage d’une solution hydroponique recirculée",
+            "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1301490/full",
+            "grade": "A"
+          },
+          {
+            "label": "University of Minnesota Extension, Chemigation Safety Measures",
+            "url": "https://extension.umn.edu/natural-resources/conservation/agricultural-soil-and-water/irrigation/chemigation-safety-measures",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "plus-bas-n-est-pas-mieux",
       "icon": "magnifier",
       "title": {

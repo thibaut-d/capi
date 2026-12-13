@@ -265,6 +265,48 @@
       }
     },
     {
+      "id": "ec-et-eau-au-fil-des-stades",
+      "icon": "drop",
+      "title": {
+        "fr": "EC et eau selon le stade",
+        "en": "EC and water by stage"
+      },
+      "text": {
+        "fr": "Mesure l’EC avec le niveau d’eau. Ces deux chiffres aident à suivre la solution du jeune plant jusqu’aux fruits.",
+        "en": "Measure EC along with water level. Those two readings help track the solution from seedling to fruiting."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Jeune plant · note l’EC de l’eau de départ et celle de la solution. Suis les premières feuilles et les racines.",
+            "en": "Young plant · note both source-water EC and solution EC. Follow the first leaves and roots."
+          },
+          {
+            "fr": "Croissance · compare des mesures au même niveau de cuve quand tu changes de solution, de lumière ou de taille de plant.",
+            "en": "Growth · compare measurements at the same reservoir level when solution, light or plant size changes."
+          },
+          {
+            "fr": "Fruits · si l’EC monte tandis que le niveau baisse, la solution peut se concentrer. Vérifie les deux avant d’ajouter de l’engrais.",
+            "en": "Fruiting · if EC rises as water level falls, the solution may be concentrating. Check both before adding fertilizer."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’EC additionne les contributions des ions dissous et n’identifie pas un nutriment. L’eau de départ compte dans la mesure. L’ensoleillement, la température et le système peuvent modifier le rythme de consommation au même stade.",
+          "en": "EC reflects the combined contribution of dissolved ions and does not identify a nutrient. Source water contributes to the reading. Sunlight, temperature and system design can change consumption rates at the same stage."
+        },
+        "sources": [
+          {
+            "label": "Missouri Extension, Hydroponic Nutrient Solutions",
+            "url": "https://extension.missouri.edu/publications/g6984",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "ce-qu-on-ne-sait-pas",
       "icon": "search",
       "title": {

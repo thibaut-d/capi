@@ -184,6 +184,54 @@
       }
     },
     {
+      "id": "paroi-poreuse-et-reserve",
+      "image": "guide/cones-d-arrosage-en-ceramique/cone-en-terre.webp",
+      "icon": "drop",
+      "title": {
+        "fr": "Paroi poreuse, trois montages",
+        "en": "Porous walls, three setups"
+      },
+      "text": {
+        "fr": "Repère où sort l’eau. La forme de la réserve et la hauteur d’eau changent la façon dont le sol se mouille.",
+        "en": "Check where water leaves. Reservoir shape and water height affect where the soil gets wet."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Cône · une bouteille alimente un cône par pot. Vérifie que le cône touche le substrat tout autour.",
+            "en": "Cone · a bottle feeds a cone in each pot. Check that the growing mix contacts the whole cone."
+          },
+          {
+            "fr": "Ollas reliées · une réserve peut alimenter plusieurs jarres poreuses. Observe la zone humide près de chaque jarre.",
+            "en": "Linked ollas · one supply can fill several porous pots. Check the moist area around each pot."
+          },
+          {
+            "fr": "Tuyau poreux · l’eau sort le long d’une ligne. Vérifie le début et le bout du tuyau après l’arrosage.",
+            "en": "Porous hose · water seeps out along a line. Check both ends of the hose after watering."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Dans une olla, l’eau passe par la terre cuite non vernissée. La pression de l’eau et l’humidité du sol influencent le transfert. Une réserve commune ne garantit pas la même humidité autour de chaque diffuseur.",
+          "en": "In an olla, water moves through unglazed clay. Water pressure and soil moisture affect transfer. A common reservoir does not guarantee equal soil moisture around each outlet."
+        },
+        "sources": [
+          {
+            "label": "University of Arizona Extension, Irrigating with Ollas",
+            "url": "https://extension.arizona.edu/publication/irrigating-ollas",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Mesurer l’uniformité de l’irrigation",
+            "url": "https://horticulture.oregonstate.edu/sites/agscid7/files/horticulture/osu-nursery-greenhouse-and-christmas-trees/measure_uniformity.pdf#page=2",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "choisir",
       "icon": "scales",
       "title": {
@@ -283,6 +331,49 @@
           {
             "label": "Washington State University Extension, Vacation time and watering containers (2019)",
             "url": "https://wpcdn.web.wsu.edu/extension/uploads/sites/57/2019/09/Vacation-Time-Watering-Containers.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tester-un-ecoulement-lent",
+      "icon": "drop",
+      "title": {
+        "fr": "Tester une réserve à gouttes",
+        "en": "Test a slow-release reservoir"
+      },
+      "text": {
+        "fr": "Une bouteille percée ou un petit tuyau peut verser de l’eau lentement. Vérifie le débit au début et quand le niveau est bas.",
+        "en": "A bottle with small holes or a narrow tube can release water slowly. Check flow at the start and again when the water level is low."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Sortie · teste dans un récipient avant de la placer près du plant. Avec un goutteur réglable, compare deux réglages dans les mêmes conditions.",
+            "en": "Outlet · test into a cup before moving it near the plant. For an adjustable dripper, compare two settings under the same conditions."
+          },
+          {
+            "fr": "Dans le pot · contrôle l’humidité près de la sortie et plus loin. La réserve peut se vider sur une zone minuscule.",
+            "en": "In the pot · check moisture near the outlet and further away. The reservoir can empty into a tiny area."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le guide de jardin décrit les bouteilles et conduites alimentées par gravité. La hauteur d’eau, le diamètre de l’orifice et les dépôts peuvent modifier le débit. Les sacs d’arrosage pour arbres visent une autre échelle et ne donnent pas un dimensionnement pour un pot de piment.",
+          "en": "The garden guide describes bottles and gravity-fed lines. Water height, outlet size and deposits can change flow. Tree watering bags work at a different scale and give no usable design size for a pepper pot."
+        },
+        "sources": [
+          {
+            "label": "Catholic Relief Services, Garden Resource Guide, irrigation par bouteille",
+            "url": "https://www.crs.org/sites/default/files/2025-03/crs_garden_resource_guide_en_2021_01.pdf#page=162",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Mesurer l’uniformité de l’irrigation",
+            "url": "https://horticulture.oregonstate.edu/sites/agscid7/files/horticulture/osu-nursery-greenhouse-and-christmas-trees/measure_uniformity.pdf#page=2",
             "grade": "B"
           }
         ]

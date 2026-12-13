@@ -76,11 +76,11 @@ La quatrième passe documente les 1 012 lignes restées à relire. Le registre
 
 | État | Notions |
 | --- | ---: |
-| Couvertes par un guide existant | 1 481 |
-| Complétées dans les guides | 418 |
-| Partiellement couvertes | 48 |
-| À instruire | 5 |
-| Ressources, catalogue variétal ou autres chantiers en cours | 37 |
+| Couvertes par un guide existant | 1 482 |
+| Complétées dans les guides | 438 |
+| Partiellement couvertes | 29 |
+| À instruire | 2 |
+| Ressources, catalogue variétal ou autres chantiers en cours | 38 |
 | Autres cultures | 36 |
 
 Trois compléments issus des fiches de diagnostic sont intégrés aux guides.
@@ -89,7 +89,7 @@ Trois compléments issus des fiches de diagnostic sont intégrés aux guides.
 - [Tige noire ou molle](../../packages/content/pages/tige-noire-ou-molle.json) précise quoi observer au collet. La base gonflée et fissurée du poivron cultivé hors sol est distinguée de la lésion humide qui s’étend. Le guide indique quand faire vérifier les racines.
 - [Botrytis](../../packages/content/pages/botrytis.json) ajoute une entrée sur l’attache du fruit. Le pédoncule brun et humide oriente l’observation vers la collerette, la texture et le duvet éventuel. Le guide [Fruits déformés](../../packages/content/pages/fruits-deformes.json) y renvoie.
 
-Les rapprochements partiels et les sujets à instruire totalisent 53 lignes. Les principaux ensembles portent sur l’eau, l’hydroponie, la conduite et la biologie de la plante. Les amendements et la fertilisation ont été rapprochés par fonction, par matière et par contexte d’essai. Les recettes, la science du piquant et les notions de germination ont été rapprochées des guides et de leurs sources.
+Les rapprochements partiels et les sujets à instruire totalisent 31 lignes. Les principaux ensembles portent sur la conduite du plant, la récolte, sa biologie et la lecture des chiffres. Les amendements et la fertilisation ont été rapprochés par fonction, par matière et par contexte d’essai. Les recettes, la science du piquant et les notions de germination ont été rapprochées des guides et de leurs sources.
 
 ## Compléments après le premier rapprochement
 
@@ -235,3 +235,8 @@ Les rapprochements partiels et les sujets à instruire totalisent 53 lignes. Les
 L’inventaire contient aussi 886 notices en annexe. Pour les variétés, 715 notices se répartissent en 233 groupes. Le rapprochement avec les identifiants et alias du catalogue donne 190 groupes associés à une fiche en ligne, 42 associés à un identifiant sans fiche et un groupe à identifier. Ce contrôle vérifie la destination possible de la matière. Le contenu de chaque fiche de variété reste à comparer avec ses propres sources.
 
 Les autres annexes rassemblent 161 notices de collections, six planches d’illustrations et quatre documents historiques. Elles relèvent des collections du catalogue ou de la bibliothèque de sources.
+
+### Eau, pH et hydroponie
+
+- [Réserves d’eau](../../packages/content/pages/reserve-d-eau-meches-et-ollas.json) et [ollas](../../packages/content/pages/olla.json) distinguent la sortie d’eau, le remplissage et l’humidité autour des racines. Le [guide d’arrosage en terre](../../packages/content/pages/arroser-en-pleine-terre.json) ajoute le contrôle d’un ruban poreux et des micro-asperseurs.
+- [Mesurer le pH](../../packages/content/pages/mesurer-le-ph.json), [correction](../../packages/content/pages/corriger-le-ph-vers-le-bas.json) et [EC](../../packages/content/pages/ec-en-hydroponie.json) expliquent les mesures après brassage, l’alcalinité et les variations du niveau d’eau. Les guides [DWC](../../packages/content/pages/dwc.json), [systèmes hydroponiques](../../packages/content/pages/les-systemes-hydroponiques.json) et [panne de pompe](../../packages/content/pages/panne-de-pompe.json) expliquent le volume utile, la position des racines et l’essai du matériel à l’eau.

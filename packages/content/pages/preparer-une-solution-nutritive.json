@@ -136,6 +136,63 @@
       }
     },
     {
+      "id": "base-hydro-ou-complement",
+      "icon": "drop",
+      "title": {
+        "fr": "Engrais de base ou complément ?",
+        "en": "Base fertilizer or supplement?"
+      },
+      "text": {
+        "fr": "Compte les bouteilles prévues pour la base. Un complément calcium-magnésium remplit un rôle différent.",
+        "en": "Check which bottles make up the base. A calcium-magnesium supplement serves a different purpose."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "TriPart · le fabricant distingue Grow, Micro et Bloom. Vérifie la version de Micro selon ton eau.",
+            "en": "TriPart · the manufacturer lists Grow, Micro and Bloom. Check which Micro version suits your water."
+          },
+          {
+            "fr": "Hydro A & B · Plagron les présente comme deux parties d’une base pour hydro. Cocos A & B est une autre gamme.",
+            "en": "Hydro A & B · Plagron presents them as two parts of a hydroponic base. Cocos A & B is a separate line."
+          },
+          {
+            "fr": "Cal-Mag · compare le calcium et le magnésium déjà dans ton eau et ta base. Des compléments contiennent aussi de l’azote.",
+            "en": "Cal-Mag · check calcium and magnesium already in your water and base. Some supplements also contain nitrogen."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Ces marques illustrent la lecture d’une étiquette. Les composants concentrés s’ajoutent séparément à l’eau selon leur notice. Si l’eau, la base ou la version changent, vérifie les étiquettes avant de reprendre une ancienne dose.",
+          "en": "These brands are examples of how to read a label. Add concentrated components separately to water according to their instructions. If the water, base or version changes, check labels before reusing a previous amount."
+        },
+        "sources": [
+          {
+            "label": "Missouri Extension, Hydroponic Nutrient Solutions",
+            "url": "https://extension.missouri.edu/publications/g6984",
+            "grade": "B"
+          },
+          {
+            "label": "Terra Aquatica, TriPart",
+            "url": "https://www.terraaquatica.com/mineral-fertiliser-solutions/tripart/",
+            "grade": "D"
+          },
+          {
+            "label": "Plagron, Hydro A & Hydro B",
+            "url": "https://plagron.com/en/hobby/products/hydro-a-hydro-b",
+            "grade": "D"
+          },
+          {
+            "label": "Plagron, CalMag Pro dans le catalogue Universal",
+            "url": "https://plagron.com/en/en/download/downloads/eyJpdiI6Ik1NTjFUWGlpaWl3TXJ3TC80aGFhanc9PSIsInZhbHVlIjoic2ZHWkoxNlMzWkMwOTV2RWY4R0lZVDRZdUtNN1puME13cEhIUHk3Y0g3TT0iLCJtYWMiOiIxOWZmMWUwZGVhZDg4NWJlZDQzOGZiNjA1NTU4OWM1ZjUxZjg4MmJjMTQ1ZTY0YzQ5MDQxZDY4MzJjZTQzMDRjIiwidGFnIjoiIn0%3D#page=18",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
       "id": "brasser",
       "icon": "timer",
       "title": {

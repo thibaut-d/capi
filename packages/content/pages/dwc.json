@@ -161,6 +161,53 @@
       }
     },
     {
+      "id": "mesurer-le-volume-utile",
+      "icon": "drop",
+      "title": {
+        "fr": "Quel volume sert vraiment ?",
+        "en": "How much volume is usable?"
+      },
+      "text": {
+        "fr": "Mesure l’eau au niveau de fonctionnement de la cuve. Le couvercle, le panier et l’espace au-dessus de l’eau réduisent le volume disponible.",
+        "en": "Measure water at the operating level. The lid, net pot and headspace reduce usable capacity."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Niveau haut · garde le collet hors de l’eau et respecte le niveau propre à ton montage.",
+            "en": "High mark · keep the stem base out of water and observe the level intended for your system."
+          },
+          {
+            "fr": "Niveau bas · vérifie que les racines ont encore accès à la solution et que la pompe éventuelle reste dans ses limites de fonctionnement.",
+            "en": "Low mark · check that roots can still reach solution and any pump stays within its operating limits."
+          },
+          {
+            "fr": "Exemple · entre un repère de 12 L et un repère de 9 L, il y a 3 L utilisables avant de compléter.",
+            "en": "Example · between 12 L and 9 L marks, there are 3 L of usable water before topping up."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Un volume plus important peut ralentir la variation de concentration ou de température, toutes choses égales par ailleurs. Observe la vitesse de baisse sur plusieurs jours avec le plant en place. En DWC l’air est fourni à la solution, alors qu’en Kratky la poche d’air au-dessus de l’eau doit rester disponible.",
+          "en": "A larger volume can slow changes in concentration or temperature, all else being equal. Observe how quickly the level drops over several days with the plant in place. In DWC the solution is aerated, while in Kratky the air gap above the water must remain available."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Small-scale Hydroponics",
+            "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/small-scale-hydroponics",
+            "grade": "B"
+          },
+          {
+            "label": "Revue des systèmes hors sol, section aéroponie",
+            "url": "https://www.mdpi.com/2311-7524/11/6/568",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
       "id": "si-l-air-s-arrete",
       "icon": "timer",
       "title": {

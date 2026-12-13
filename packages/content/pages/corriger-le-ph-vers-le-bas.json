@@ -332,6 +332,48 @@
       }
     },
     {
+      "id": "lire-l-alcalinite-et-l-etiquette",
+      "icon": "drop",
+      "title": {
+        "fr": "Lis l’alcalinité et l’étiquette",
+        "en": "Check alkalinity and the label"
+      },
+      "text": {
+        "fr": "Un pH peut remonter après correction si l’eau est très alcaline. Vérifie l’alcalinité de l’eau et lis la composition du correcteur.",
+        "en": "pH can rise again after adjustment if the water is very alkaline. Check water alkalinity and read the adjuster ingredients."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Eau · l’alcalinité indique sa résistance à une baisse de pH. Le pH seul ne dit pas combien elle résistera.",
+            "en": "Water · alkalinity tells you how strongly water resists a pH drop. pH alone does not measure that resistance."
+          },
+          {
+            "fr": "Étiquette · les correcteurs à base d’acides phosphorique, nitrique ou sulfurique laissent respectivement du phosphate, du nitrate ou du sulfate dans l’eau.",
+            "en": "Label · phosphoric, nitric and sulfuric acid-based adjusters leave phosphate, nitrate or sulfate in the water, respectively."
+          },
+          {
+            "fr": "Avant de corriger · vérifie la mesure avec un appareil étalonné. Suis l’étiquette du correcteur prévu pour cet usage.",
+            "en": "Before adjusting · verify the reading with a calibrated meter. Follow the label of an adjuster intended for this use."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les bicarbonates font partie des éléments qui tamponnent l’eau. Le choix du produit dépend de ce que contient déjà l’eau et de l’engrais utilisé. Les volumes imprimés sur une fiche pour une autre eau ou un autre produit ne s’appliquent pas à ta solution.",
+          "en": "Bicarbonates are among the substances that buffer water. Product choice depends on what the water already contains and on the fertilizer. Volumes printed for another water source or product do not apply to your solution."
+        },
+        "sources": [
+          {
+            "label": "Missouri Extension, Hydroponic Nutrient Solutions",
+            "url": "https://extension.missouri.edu/publications/g6984",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "doucement",
       "image": "guide/corriger-le-ph-vers-le-bas/gobelet-et-ph-metre.webp",
       "icon": "timer",

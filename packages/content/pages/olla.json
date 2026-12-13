@@ -143,6 +143,48 @@
       }
     },
     {
+      "id": "remplissage-commun",
+      "icon": "drop",
+      "title": {
+        "fr": "Une réserve, plusieurs ollas",
+        "en": "One reservoir, several ollas"
+      },
+      "text": {
+        "fr": "Une réserve commune peut remplir plusieurs ollas. Regarde ensuite si l’eau atteint les racines de chaque plant.",
+        "en": "A shared reservoir can fill several ollas. Then check whether water reaches the roots of every plant."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Entrée · prends une jarre prévue pour le raccord. Si tu réemploies un pot, le fond doit retenir l’eau pendant qu’elle diffuse par les parois.",
+            "en": "Inlet · use a jar made for a fitting. If you reuse a pot, its base should hold water while it seeps through the walls."
+          },
+          {
+            "fr": "Flotteur · s’il est présent, il règle un niveau d’eau. L’état du sol autour de chaque olla se vérifie séparément.",
+            "en": "Float valve · if fitted, it controls water level. Check the soil around each olla separately."
+          },
+          {
+            "fr": "Avant une absence · vérifie aussi le niveau dans la jarre la plus éloignée. Un jeune plant peut avoir besoin d’eau près de sa motte.",
+            "en": "Before going away · check the water level in the furthest jar as well. A young plant may need water near its root ball."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’extension de l’Arizona décrit les jarres en série alimentées par gravité et les limites liées à l’enracinement et aux sels. Percer le fond peut faire fuir l’eau par le trou et changer le mode d’arrosage. La conduite commune facilite le remplissage et l’argile reste le diffuseur.",
+          "en": "Arizona Extension describes jars connected in series and gravity-fed, with limits related to rooting and salts. A hole in the bottom can leak water and change how the system irrigates. The shared line fills the jars, and clay remains the outlet."
+        },
+        "sources": [
+          {
+            "label": "University of Arizona Extension, Irrigating with Ollas",
+            "url": "https://extension.arizona.edu/publication/irrigating-ollas",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "les-sels",
       "icon": "flask",
       "title": {

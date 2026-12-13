@@ -207,7 +207,7 @@ lecture et d'ergonomie ; faisons-le correctement avec Opus ».
      restent suivis par le chantier distinct déjà en cours ;
    - relecture du corpus du 2026-12-11 : [matrice et décisions](docs/content/relecture-corpus-2026-12-11.md).
      Les 2 025 lignes ont reçu un rapprochement éditorial, dont 36 pour les autres cultures.
-     Après les compléments apportés aux guides, les 53 lignes partiellement
+     Après les compléments apportés aux guides, les 31 lignes partiellement
      couvertes ou à instruire conservent leurs cibles et les points à vérifier dans le registre.
    - le calendrier réutilise les normales du référentiel et les zones déjà attribuées aux villes.
      Une saisie de dates de gel reste disponible sans ville. La classification Köppen-Geiger
