@@ -4092,3 +4092,73 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Écran : temperature-du-sol / mesure
 - Taille : 960 × 1200
 - Sujet : La sonde du thermomètre est enfoncée dans la terre près du jeune piment.
+
+## Gestes, comparaisons et stades · 2026-12-14
+
+88 écrans enrichis dans 57 cours, dont 54 sans illustration auparavant. Prompts et crédits au manifeste. [Inventaire et prochaines priorités](docs/content/illustrations-guide-2026-12-14.md).
+
+### guide/connaitre-son-sol-le-test-du-boudin/terre-friable.webp
+- Statut : done — generated · Brindilo
+- Écran : connaitre-son-sol-le-test-du-boudin / la-boule, sol-sableux / c-est-quoi
+- Taille : 960 × 1200
+- Sujet : Une petite boule de terre sableuse s’effrite dans la paume.
+
+### guide/connaitre-son-sol-le-test-du-boudin/ruban.webp
+- Statut : done — generated · Brindilo
+- Écran : connaitre-son-sol-le-test-du-boudin / le-ruban, sol-argileux / c-est-quoi
+- Taille : 960 × 1200
+- Sujet : La terre humide pressée entre le pouce et l’index forme un ruban plat.
+
+### guide/arroser-en-pleine-terre/recipients.webp
+- Statut : done — generated · Brindilo
+- Écran : arroser-en-pleine-terre / verifier-les-jets
+- Taille : 960 × 1200
+- Sujet : Des récipients identiques sont répartis entre les plants sous le jet de l’arroseur.
+
+### guide/arroser-en-pleine-terre/niveaux.webp
+- Statut : done — generated · Brindilo
+- Écran : arroser-en-pleine-terre / verifier-les-jets
+- Taille : 960 × 1200
+- Sujet : Le verre du milieu a recueilli plus d’eau que les deux autres.
+
+### guide/un-lombricomposteur-a-la-maison/deposer.webp
+- Statut : done — generated · Brindilo
+- Écran : un-lombricomposteur-a-la-maison / s-donner
+- Taille : 960 × 1200
+- Sujet : Des épluchures de carotte et des feuilles de salade reposent dans un creux de la litière.
+
+### guide/sauce-pimentee-simple/epepiner.webp
+- Statut : done — generated · Brindilo
+- Écran : sauce-pimentee-simple / adulte, utiliser-des-gants / quand
+- Taille : 960 × 1200
+- Sujet : Une main gantée tient le piment vert ouvert pendant que l’autre retire les graines à la cuillère.
+
+### guide/un-lombricomposteur-a-la-maison/recouvrir.webp
+- Statut : done — generated · Brindilo
+- Écran : un-lombricomposteur-a-la-maison / s-donner
+- Taille : 960 × 1200
+- Sujet : Les morceaux de carton recouvrent entièrement les épluchures dans le même bac.
+
+### guide/condiments/harissa.webp
+- Statut : done — CC-BY-SA-4.0 · User: (WT-shared) Shoestring at wts wikivoyage
+- Écran : condiments / harissa-tunisienne
+- Taille : 640 × 480
+- Sujet : De la harissa rouge servie avec des olives.
+
+### guide/condiments/sambal.webp
+- Statut : done — CC-BY-3.0 · Sakurai Midori
+- Écran : condiments / sambal-shito-et-muhammara
+- Taille : 1200 × 900
+- Sujet : Des piments rouges sont écrasés au pilon dans un mortier en pierre.
+
+### guide/condiments/shito.webp
+- Statut : done — CC-BY-SA-4.0 · Kwameghana
+- Écran : condiments / sambal-shito-et-muhammara
+- Taille : 1200 × 900
+- Sujet : Une cuillère dans un bol de shito brun foncé.
+
+### guide/condiments/muhammara.webp
+- Statut : done — CC-BY-2.0 · T.Tseng
+- Écran : condiments / sambal-shito-et-muhammara
+- Taille : 1200 × 900
+- Sujet : Un bol de muhammara à la texture granuleuse.
