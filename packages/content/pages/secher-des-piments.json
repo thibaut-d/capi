@@ -38,6 +38,49 @@
       }
     },
     {
+      "id": "piquant-et-poids",
+      "icon": "scales",
+      "title": {
+        "fr": "Poudre et fruit à poids égal",
+        "en": "Powder and fresh pepper at equal weights"
+      },
+      "text": {
+        "fr": "Un piment sec pèse moins parce qu’il a perdu de l’eau. À poids égal, la poudre apporte plus de matière sèche que le fruit frais.",
+        "en": "A dried pepper weighs less because it has lost water. At the same weight, powder contains more pepper solids than fresh fruit."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "En cuisine · commence avec moins de poudre, puis goûte.",
+            "en": "In the kitchen · start with less powder, then taste."
+          },
+          {
+            "fr": "Dans une étude · regarde si la mesure est donnée par gramme de fruit ou par gramme de matière sèche.",
+            "en": "In a study · check whether the measurement is per gram of fruit or per gram of dry matter."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "La perte d’eau peut concentrer les composés par gramme de fruit. En même temps, la chaleur et le stockage peuvent modifier la quantité de capsaïcinoïdes retrouvée à l’analyse. Sur matière sèche, une étude sur des piments très forts a mesuré des résultats différents selon la durée et la température. Une autre étude sur un piment jaune a relevé une baisse pendant le stockage. Il n’y a pas de conversion fixe entre fruit frais et poudre.",
+          "en": "Water loss can concentrate compounds per gram of fruit. Heat and storage can also change the amount of capsaicinoids measured. On a dry-weight basis, a study of very hot peppers found that results differed with time and temperature. Another study of yellow peppers measured a decline during storage. There is no fixed conversion from fresh fruit to powder."
+        },
+        "sources": [
+          {
+            "label": "Étude de séchage des piments très forts, Foods",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9147319/",
+            "grade": "A"
+          },
+          {
+            "label": "Étude du séchage et du stockage d’un piment jaune, Scientific Reports",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11405392/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
       "id": "quatre-facons",
       "icon": "usage",
       "title": { "fr": "Quatre façons de sécher" },

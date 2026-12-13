@@ -138,3 +138,11 @@ Tentés sans succès :
 - Scoville 1912, Note on Capsicum, J. Am. Pharm. Assoc. : article ni lu ni trouvé, cité seulement comme référence de Bosland 2012. La page donne seulement la date et le nom, d'après Bosland 2012 (A) et Guinness 2013 (B, « conçue par Wilbur Scoville en 1912 »).
 - Les fiches brouillon de l'ancien dossier Échelle de Scoville (« 10 000 SHU n'est pas deux fois plus douloureux que 5 000 SHU », « petit piment plus fort qu'un gros ») : aucune source lue, non reprises.
 - Mode de lecture des résumés PubMed : par l'outil PubMed (API), car la page pubmed.ncbi.nlm.nih.gov renvoie « cookies must be enabled » aux robots.
+
+## Séchage, dégustation et santé (2026-12-13)
+
+- [Étude de séchage des piments très forts, Foods](https://pmc.ncbi.nlm.nih.gov/articles/PMC9147319/) (A) — lu. Droits « inspiration seule ».
+- [Étude du séchage et du stockage d’un piment jaune, Scientific Reports](https://pmc.ncbi.nlm.nih.gov/articles/PMC11405392/) (A) — lu. Droits « inspiration seule ».
+- [Cliff et Heymann, Évolution de la sensation de brûlure](https://onlinelibrary.wiley.com/doi/10.1111/j.1745-459X.1993.tb00214.x) (A) — lu. Droits « inspiration seule ».
+- [Nasrawi et Pangborn, Réponses au fil de stimulations répétées](https://pubmed.ncbi.nlm.nih.gov/2385628/) (A) — lu. Droits « inspiration seule ».
+- [Lv et coll., Aliments épicés et mortalité, BMJ](https://pubmed.ncbi.nlm.nih.gov/26242395/?dopt=Abstract) (A) — lu. Droits « inspiration seule ».

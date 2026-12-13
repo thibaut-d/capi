@@ -59,31 +59,17 @@
       "id": "pas-de-recette",
       "icon": "search",
       "title": {
-        "fr": "Pas de recette à te donner"
+        "fr": "Pour conserver, une recette testée",
+        "en": "Use a tested recipe to store a sauce"
       },
       "text": {
-        "fr": "Il n'existe pas de recette éprouvée de sauce fermentée de piments. Sans elle, n'en fais pas : ni recette inventée, ni recette de blog."
-      },
-      "block": {
-        "kind": "infoRow",
-        "items": [
-          {
-            "fr": "Pas de quantité de sel ici."
-          },
-          {
-            "fr": "Pas de durée de fermentation ici."
-          },
-          {
-            "fr": "Pas de chaleur à viser ici."
-          },
-          {
-            "fr": "Pas de durée de frigo non plus."
-          }
-        ]
+        "fr": "Choisis une procédure testée pour la sauce précise que tu veux garder. Deux solutions du guide ont une recette testée, la sauce pimentée simple et les pickles.",
+        "en": "Choose a tested process for the particular sauce you want to store. This guide includes two tested options, a simple hot sauce and pickled peppers."
       },
       "details": {
         "text": {
-          "fr": "Recherche menée lors de la rédaction de la page. NCHFP : les recettes de fermentation publiées sont les cornichons à l'aneth, la choucroute et le kombucha. UMN Extension recommande de suivre une recette éprouvée, dont celles du NCHFP, et décrit une méthode générale pour les légumes. Cette fiche range « peppers for sauce » parmi les produits en saumure liquide, mais elle ne donne aucune recette de sauce de piments. UMN donne pour les légumes en général 3 à 4 semaines de fermentation, 5 à 6 sous 68 °F (20 °C), et jusqu'à 9 mois au frigo. Son sel ne concorde pas : 1 à 3 cuillères à soupe par quart d'eau font environ 2 à 5,5 % (calcul de la page, 18 g par cuillère de sel de conserve), alors que la saumure d'appoint est dite à 1 à 2 %. Une méthode générale aux chiffres incohérents n'est pas une recette testée : la page n'en reprend aucun. Les blogs trouvés donnent 2 à 4 % de sel et 3 à 4 semaines : rang C ou D. « N'en fais pas » et ne pas copier une recette de blog sont des prudences de la page : aucune source lue ne les teste."
+          "fr": "Les sources consultées décrivent le principe de la fermentation. La fiche du Minnesota cite les piments parmi les légumes en saumure, sans donner de recette de sauce directement testée pour la garde. Le NCHFP publie des procédés pour d’autres produits fermentés. Les proportions, la durée de fermentation et celle de conservation dépendent de la procédure éprouvée pour le produit choisi.",
+          "en": "The sources describe how fermentation works. The Minnesota guide lists peppers among vegetables used in brine and gives general guidance. NCHFP publishes processes for other fermented products. Proportions, fermentation time and storage life depend on a tested method for the chosen product."
         },
         "sources": [
           {
@@ -137,6 +123,48 @@
           {
             "label": "University of Minnesota Extension, Chili oil and oil-based products (2026)",
             "url": "https://extension.umn.edu/about/our-stories/news/cottage-food-connection/chili-oil-and-oil-based-products",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sel-eau-ou-legumes",
+      "icon": "scales",
+      "title": {
+        "fr": "Quel poids pour le sel ?",
+        "en": "The salt percentage depends on the recipe"
+      },
+      "text": {
+        "fr": "Lis ce que le pourcentage prend comme référence. Une saumure préparée avec de l’eau et un salage direct de légumes se calculent différemment.",
+        "en": "Check what the percentage is based on. A brine made with water and direct salting of vegetables use different calculations."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Saumure liquide · la recette précise l’eau, le sel et son mode de calcul. Elle peut aussi exprimer le sel par rapport à tout le mélange.",
+            "en": "Liquid brine · the recipe specifies the water, salt and calculation. It may also state the salt relative to the whole mixture."
+          },
+          {
+            "fr": "Salage direct · dans l’exemple de la choucroute, le sel est rapporté aux légumes, qui rendent leur propre jus.",
+            "en": "Direct salting · in the sauerkraut example, salt is measured against the vegetables, which release their own liquid."
+          },
+          {
+            "fr": "Dans le bocal · la saumure couvre les légumes. Le dispositif prévu par la recette permet au gaz de sortir tout en limitant l’entrée d’air.",
+            "en": "In the jar · brine covers the vegetables. The device specified by the recipe lets gas escape while limiting incoming air."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "La fiche de l’Université du Minnesota explique les deux méthodes, l’immersion et les dispositifs permettant d’évacuer le gaz. Elle cite les piments destinés aux sauces parmi les exemples de saumure liquide. Pour une sauce à conserver, il faut une procédure testée propre à cette sauce. Les chiffres d’une recette de chou ou de cornichons ne se transposent pas.",
+          "en": "The University of Minnesota guide explains both methods, keeping vegetables submerged and devices for releasing gas. It lists peppers for sauce as an example of a liquid brine. A sauce you plan to store needs a tested process for that sauce. Sauerkraut and pickle figures cannot simply be transferred."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Fermentation des légumes",
+            "url": "https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/fermentation",
             "grade": "B"
           }
         ]

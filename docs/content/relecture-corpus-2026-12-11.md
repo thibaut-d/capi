@@ -77,9 +77,9 @@ La quatrième passe documente les 1 012 lignes restées à relire. Le registre
 | État | Notions |
 | --- | ---: |
 | Couvertes par un guide existant | 1 481 |
-| Complétées dans les guides | 290 |
-| Partiellement couvertes | 137 |
-| À instruire | 45 |
+| Complétées dans les guides | 317 |
+| Partiellement couvertes | 120 |
+| À instruire | 35 |
 | Ressources, catalogue variétal ou autres chantiers en cours | 36 |
 | Autres cultures | 36 |
 
@@ -89,7 +89,7 @@ Trois compléments issus des fiches de diagnostic sont intégrés aux guides.
 - [Tige noire ou molle](../../packages/content/pages/tige-noire-ou-molle.json) précise quoi observer au collet. La base gonflée et fissurée du poivron cultivé hors sol est distinguée de la lésion humide qui s’étend. Le guide indique quand faire vérifier les racines.
 - [Botrytis](../../packages/content/pages/botrytis.json) ajoute une entrée sur l’attache du fruit. Le pédoncule brun et humide oriente l’observation vers la collerette, la texture et le duvet éventuel. Le guide [Fruits déformés](../../packages/content/pages/fruits-deformes.json) y renvoie.
 
-Les rapprochements partiels et les sujets à instruire totalisent 182 lignes. Les principaux ensembles portent sur la faune et les auxiliaires du jardin, la nutrition et les matières d’amendement, le sol vivant et la pleine terre (27), ainsi que les recettes et la conservation (24). Le registre précise les lacunes, dont des fiches d’espèces encore absentes, des chiffres de protocole propres à un matériel et des recettes dont la conservation demande une procédure testée.
+Les rapprochements partiels et les sujets à instruire totalisent 155 lignes. Les principaux ensembles portent sur le sol vivant, les amendements et la biologie des racines, puis sur l’eau, le climat et la germination. Les recettes et la science du piquant ont été rapprochées des guides et de leurs sources.
 
 ## Compléments après le premier rapprochement
 
@@ -195,6 +195,12 @@ Les rapprochements partiels et les sujets à instruire totalisent 182 lignes. Le
 - Le [guide des acariens et des parasitoïdes](../../packages/content/pages/auxiliaires-acariens-predateurs-et-parasitoides.json) compare leurs proies et l’endroit où ils les rencontrent. Il distingue le pollen qui nourrit un acarien et l’efficacité constatée contre un thrips. Une photo du trombidion rend le tri visuel plus précis.
 - Le [guide des cochenilles](../../packages/content/pages/cochenilles.json) montre la larve blanche de Cryptolaemus et la coccinelle Novius adulte. Les [thrips](../../packages/content/pages/thrips.json) sont comparés selon l’espèce et les stades, puis selon les auxiliaires. Le guide de la [biodiversité](../../packages/content/pages/biodiversite-et-auxiliaires-au-jardin.json) montre Coenosia en photo et précise où des mouches et d’autres animaux chassent.
 - Le [diagnostic des animaux du terreau](../../packages/content/pages/est-ce-vraiment-un-ravageur.json) indique quand laisser les décomposeurs. L’absence de tête noire ne suffit pas à reconnaître un décomposeur.
+
+## Cuisines du monde, condiments et conservation
+
+- Les [accords culinaires](../../packages/content/pages/accords-culinaires.json) couvrent les préparations régionales relevées dans le corpus. Quatre photos documentent le jerk en Jamaïque, l’ezme, le tom yum kung et l’ema datshi. Le guide [Quel piment pour quel usage ?](../../packages/content/pages/quel-piment-pour-quel-usage.json) rapproche les variétés de leurs usages frais, cuits et séchés.
+- [Condiments](../../packages/content/pages/condiments.json) renvoie aux procédés publiés pour les jalapeños confits et le miel pimenté. [Sauce fermentée](../../packages/content/pages/sauce-fermentee.json) distingue saumure liquide et salage direct, et explique ce que le pourcentage compare. Les idées de service et la conservation des [pâtes de piment](../../packages/content/pages/pate-et-puree-de-piment.json) sont expliquées séparément.
+- [Séchage](../../packages/content/pages/secher-des-piments.json) distingue le poids sec et le poids du fruit. [Goût et force](../../packages/content/pages/associer-gout-et-force.json) propose de noter l’apparition et la durée du piquant. [Pourquoi un piment pique](../../packages/content/pages/pourquoi-un-piment-pique.json) précise la portée d’une étude d’observation en santé.
 
 ## Fiches en dehors du référentiel des guides
 

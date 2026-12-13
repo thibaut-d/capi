@@ -368,3 +368,55 @@ Lectures par WebFetch le 2026-12-08, sauf mention. Les pages de sécurité (Pois
 - [Li et al., Alterations in physico-chemical properties of red pepper during thermal drying](https://pmc.ncbi.nlm.nih.gov/articles/PMC11245976/pdf/#page=1) et [Kádár et al., Dynamics of Bioactive Compounds during Spontaneous Fermentation of Capsicum Paste](https://www.mdpi.com/2223-7747/11/8/1080) — A, lus. Variations mesurées de capsaïcinoïdes selon les traitements étudiés. Les unités incohérentes du texte sur le séchage ne sont pas reprises. Aucune durée de fermentation ni méthode de garde n’est tirée de ces essais. Droits « inspiration seule ».
 - Rapprochements existants relus. [New Mexico State University Extension, Processing Fresh Chile Peppers](https://pubs.nmsu.edu/_e/E324/index.html) décrit le retrait de la peau, et [National Center for Home Food Preservation, Pickled Hot Peppers](https://nchfp.uga.edu/how/pickle/vegetable-pickles/pickled-hot-peppers/) confirme les modalités pour les petits fruits entiers. Droits « inspiration seule ».
 - Photos consultées et licences contrôlées par fichier. [Pico de gallo, Jakeddy, CC0](https://commons.wikimedia.org/wiki/File:PicoDeGalloDeJacobo.jpg), [ají de gallina, Feralbt, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Aj%C3%AD_de_gallina.jpg) et [poivron farci, darwin Bell, CC BY 2.0](https://commons.wikimedia.org/wiki/File:Stuffed_pepper.jpg). Images redimensionnées et converties en WebP.
+
+## Cuisines du monde, condiments et conservation (2026-12-13)
+
+- [Jamaica Tourist Board, Assaisonnement jerk](https://www.visitjamaica.com/blog/post/the-secret-to-true-jamaican-jerk/) (B) — lu. Droits « inspiration seule ».
+- [Smithsonian, Jamaican Jerk Chicken](https://nmaahc.si.edu/sites/default/files/downloads/resources/sweet_home_cafe_jerk.pdf#page=1) (B) — lu. Droits « inspiration seule ».
+- [Visit Mozambique, Culture et gastronomie](https://www.visitmozambique.gov.mz/wp-content/uploads/2025/04/BROCHURA-Cultura_Gastronomia_Print.pdf#page=20) (B) — lu. Droits « inspiration seule ».
+- [Visit Portugal, Frango da Guia](https://www.visitportugal.com/en/content/the-portuguese-menu-fish-coriander-and-fantasy) (B) — lu. Droits « inspiration seule ».
+- [USDA, Marinades et cuisson des volailles](https://www.govinfo.gov/content/pkg/GOVPUB-A101-PURL-gpo127667/pdf/GOVPUB-A101-PURL-gpo127667.pdf#page=2) (B) — lu. Droits « inspiration seule ».
+- [Incredible India, Cuisine de Goa et vindaloo](https://www.incredibleindia.gov.in/en/goa/goa/unveiling-goas-culinary-treasures) (B) — lu. Droits « inspiration seule ».
+- [ItsGoa, Vindaloo au poulet](https://itsgoa.com/food/chicken-vindaloo-1698) (C) — lu. Droits « inspiration seule ».
+- [Les îles de Guadeloupe, Le colombo](https://www.lesilesdeguadeloupe.com/decouvrir/gastronomie-et-spiritueux/specialites-locales/le-colombo/) (B) — lu. Droits « inspiration seule ».
+- [RCI et la cheffe Ketty Narayanan, Colombo guadeloupéen](https://rci.fm/guadeloupe/infos/Informations-pratiques/La-recette-du-colombo-du-restaurant-Le-Colombo) (C) — lu. Droits « inspiration seule ».
+- [Île de la Réunion Tourisme, Les caris et les massalés](https://www.reunion.fr/decouvrez/gastronomie/recettes-creoles-reunionnaises/) (B) — lu. Droits « inspiration seule ».
+- [Île de la Réunion Tourisme, Coq massalé](https://www.reunion.fr/app/uploads/crt-reunion/2020/11/irt-mon-prochain-voyage-2019-fr.pdf#page=27) (B) — lu. Droits « inspiration seule ».
+- [Le Monde, Poulet mafé et cuisine du Sénégal avec Binta Wade](https://www.lemonde.fr/m-styles/article/2025/03/13/mafe-de-poulet-jus-de-bissap-et-beignets-keumeukh-la-cuisine-du-partage-du-senegal_6580349_4497319.html) (C) — lu. Droits « inspiration seule ».
+- [Directo al Paladar, Adobo de poulet péruvien](https://www.directoalpaladar.com/recetas-de-carnes-y-aves/adobo-pollo-peruano-receta-tradicional-facil/amp) (C) — lu. Droits « inspiration seule ».
+- [La Cucina Italiana, Pollo alla diavola et friggitelli](https://www.lacucinaitaliana.it/ricetta/pollo-alla-diavola-e-friggitelli/) (C) — lu. Droits « inspiration seule ».
+- [Portail culturel de Türkiye, Acılı ezme d’Adana](https://kulturportali.gov.tr/turkiye/adana/neyenir/acili-ezme) (B) — lu. Droits « inspiration seule ».
+- [MIGA, Patrimoine culinaire de Tiwanaku et llajwa](https://miga.org.bo/wp-content/uploads/2020/10/miga_tiwanaku.pdf#page=115) (B) — lu. Droits « inspiration seule ».
+- [FDA, Précautions pour les aliments frais](https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling?sf214482469=1) (B) — lu. Droits « inspiration seule ».
+- [Syndicat du piment d’Espelette, Gorria et poudre](https://www.pimentdespelette.com/le-piment-despelette/) (C) — lu. Droits « inspiration seule ».
+- [PromPerú, Ají de gallina](https://www.peru.travel/gastronomia/pe/recetas/platos-de-fondo/aji-de-gallina.html) (B) — lu. Droits « inspiration seule ».
+- [PromPerú, Rocoto relleno d’Arequipa](https://www.peru.travel/es/inspirate/rocoto-relleno-simbolo-de-la-gastronomia-arequipena-que-conquista-al-mundo) (B) — lu. Droits « inspiration seule ».
+- [Texas State Library, Chili queens et chili con carne](https://www.tsl.texas.gov/lobbyexhibits/lonestarmenu/surfandturfbeef) (B) — lu. Droits « inspiration seule ».
+- [Texas Parks and Wildlife, Texas Red](https://tpwd.texas.gov/huntwild/hunt/wildgame-recipes/game_chili.phtml) (B) — lu. Droits « inspiration seule ».
+- [Texas Health and Human Services, Recette de chili aux haricots](https://www.hhs.texas.gov/sites/default/files/documents/doing-business-with-hhs/provider-portal/wic/nutrition/gn00026.pdf#page=9) (B) — lu. Droits « inspiration seule ».
+- [Turismo Roma, Penne all’arrabbiata](https://www.turismoroma.it/en/page/penne-allarrabbiata) (B) — lu. Droits « inspiration seule ».
+- [UNESCO, Patrimoine culturel immatériel, Le tomyum kung](https://ich.unesco.org/fr/01370?call=slideshow&id=01879&include=slideshow_inc.php&mode=scroll&width=620) (B) — lu. Droits « inspiration seule ».
+- [Gouvernement thaïlandais, Som tam et pad ka prao](https://thailand.go.th/public/issue-focus-detail/som-tam--pad-ka-prao-listed-among-worlds-top-spicy-foods-in-cnns-worlds-best-spicy-foods-20-dishes-to-try) (B) — lu. Droits « inspiration seule ».
+- [Gouvernement thaïlandais, Curry vert](https://www.thailand.go.th/public/issue-focus-detail/001_10_013) (B) — lu. Droits « inspiration seule ».
+- [Visit Korea, Tteokbokki et gochujang](https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=916&page=1&sContsTtl=&vcontsId=1593297) (B) — lu. Droits « inspiration seule ».
+- [SBS Food et Fuchsia Dunlop, Mapo tofu](https://www.sbs.com.au/food/recipe/fuchsia-dunlops-mapo-tofu/fwvcw6ya9) (C) — lu. Droits « inspiration seule ».
+- [Bhutan Tourism, Ema datshi](https://bhutan.travel/experiences-foodanddrink) (B) — lu. Droits « inspiration seule ».
+- [Indonesia Travel, Rendang de Sumatra](https://www.indonesia.travel/gb/en/travel-ideas/gastronomy/rendang-the-legendary-dish-from-west-sumatra) (B) — lu. Droits « inspiration seule ».
+- [Rajasthan Tourism, Laal maas](https://www.tourism.rajasthan.gov.in/content/rajasthan-tourism/en/rajasthani-cuisine.html) (B) — lu. Droits « inspiration seule ».
+- [Smithsonian, Pikliz du chef Jouvens Jean](https://americanhistory.si.edu/sites/default/files/file-uploader/CUH%20Feb%2010%202018%20Pikliz_0.pdf#page=1) (B) — lu. Droits « inspiration seule ».
+- [UNESCO REF, Suya et yaji](https://unescoref.org/flavour-and-voices/recipes/suya/) (B) — lu. Droits « inspiration seule ».
+- [Ministère brésilien de la Santé, Moqueca baiana](https://bvsms.saude.gov.br/bvs/publicacoes/partes/aliment_reg5.pdf#page=8) (B) — lu. Droits « inspiration seule ».
+- [Ministère de la Santé du Guyana, Beef Pepperpot](https://health.gov.gy/wp-content/uploads/2025/11/Recipe-Book-compressed.pdf#page=70) (B) — lu. Droits « inspiration seule ».
+- [La República, Pollo a la olla péruvien](https://larepublica.pe/amp/recetas/709120-pollo-a-la-olla-receta-completa-y-video) (C) — lu. Droits « inspiration seule ».
+- [PromPerú, Le cebiche](https://www.peru.travel/es/inspirate/8-comidas-tipicas-que-debes-probar-cuando-estes-en-peru) (B) — lu. Droits « inspiration seule ».
+- [National Center for Home Food Preservation, Golden Pepper Jelly](https://nchfp.uga.edu/how/make-jam-jelly/jelly-with-added-pectin/golden-pepper-jelly/) (B) — lu. Droits « inspiration seule ».
+- [Michigan State University Extension, Conservation des piments](https://msu-prod.dotcdn.io/resources/michigan-fresh-hot-peppers?language_id=1) (B) — lu. Droits « inspiration seule ».
+- [Oregon State University Extension, Réfrigération des aliments](https://extension.oregonstate.edu/food/preservation/guidelines-refrigeration-foods) (B) — lu. Droits « inspiration seule ».
+- [UC Master Food Preservers, Pickled Jalapenos](https://ucanr.edu/sites/default/files/2025-05/Pickled%20Jalapenos_Fair_Checked.pdf#page=1) (B) — lu. Droits « inspiration seule ».
+- [Oregon State University Extension, Miel infusé au habanero](https://extension.oregonstate.edu/catalog/pub/em9885) (B) — lu. Droits « inspiration seule ».
+- [University of Minnesota Extension, Fermentation des légumes](https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/fermentation) (B) — lu. Droits « inspiration seule ».
+- [Oregon State University Extension, Conservation des piments](https://extension.oregonstate.edu/catalog/sp-50-454-preserving-peppers) (B) — lu. Droits « inspiration seule ».
+- [Photo de Grahampurse](https://commons.wikimedia.org/wiki/File:Jerk_chicken-1001.jpg) — consultée. Licence CC-BY-SA-4.0. Conversion en WebP et recadrage lorsqu’indiqué dans le guide.
+- [Photo de Benreis](https://commons.wikimedia.org/wiki/File:Ezme_Lido_Restaurant_Adalar.JPG) — consultée. Licence CC-BY-3.0. Conversion en WebP et recadrage lorsqu’indiqué dans le guide.
+- [Photo de lazy fri13th](https://commons.wikimedia.org/wiki/File:Tom_yam_kung.jpg) — consultée. Licence CC-BY-2.0. Conversion en WebP et recadrage lorsqu’indiqué dans le guide.
+- [Photo de Shashi Bellamkonda](https://commons.wikimedia.org/wiki/File:Bhutanese_hemadatsi_and_rice.JPG) — consultée. Licence CC-BY-2.0. Conversion en WebP et recadrage lorsqu’indiqué dans le guide.
