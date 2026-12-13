@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { checkLight, checkRootVolume, judgeSetup, setupLightLevel } from '../src/recommend/indoor';
+import { setupForSlot, checkLight, checkRootVolume, judgeSetup, setupLightLevel } from '../src/recommend/indoor';
 import { cfg } from './fixtures';
 
 const pot = (volumeL?: number, count?: number) => ({ schemaVersion: 1 as const, container: { kind: 'pot', ...(volumeL ? { volumeL } : {}), ...(count ? { count } : {}) } });
@@ -13,6 +13,12 @@ describe('checkRootVolume', () => {
   });
   it('bac partagé : volume par plant', () => {
     expect(checkRootVolume(needs, pot(12, 4)).status).toBe('no');
+  });
+  it('conserve le partage du bac sauf si la place a son propre volume', () => {
+    const setup = pot(12, 4);
+    expect(checkRootVolume(needs, setupForSlot(setup)).status).toBe('no');
+    expect(checkRootVolume(needs, setupForSlot(setup, 10)).status).toBe('ok');
+    expect(setup.container.count).toBe(4);
   });
   it('pleine terre : ok', () => {
     expect(checkRootVolume(needs, { schemaVersion: 1, container: { kind: 'ground' } }).status).toBe('ok');

@@ -1,3 +1,4 @@
+import { BackupPanel } from './BackupPanel';
 import { useId } from 'react';
 import { useTranslation } from 'react-i18next';
 import { LANGS, useLangStore } from '../store/lang';
@@ -20,6 +21,7 @@ export function SettingsScreen() {
           </div>
         ))}
       </fieldset>
+      <BackupPanel />
     </section>
   );
 }

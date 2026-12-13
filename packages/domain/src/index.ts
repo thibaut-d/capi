@@ -74,3 +74,5 @@ export type { OrderedChapter } from './guide/media';
 export type { GuideSuggestion } from './guide/suggest';
 
 export { suggestedPaths } from './guide/paths';
+
+export { setupForSlot } from './recommend/indoor';

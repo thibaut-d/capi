@@ -53,6 +53,7 @@ export function SeedsScreen({
   return (
     <section className="stack" aria-labelledby="seeds-title">
       <h1 id="seeds-title" className="text-display">{t('seeds.title')}</h1>
+      <a className="button" href="/app/semer">{t('sow.title')}</a>
       <section className="stack" aria-labelledby="interested-title">
         <h2 id="interested-title">{t('seeds.interested')}</h2>
         {list(interested, 'interested')}

@@ -23,6 +23,12 @@ export function setupLightLevel(setup: Setup, cfg: EngineConfig): { level: Light
   return null;
 }
 
+// Un volume propre à la place est déjà individuel. Sinon, conserver le partage du bac.
+export function setupForSlot(setup: Setup, volumeL?: number): Setup {
+  if (!volumeL || !setup.container || setup.container.kind === 'ground') return setup;
+  return { ...setup, container: { ...setup.container, volumeL, count: 1 } };
+}
+
 export function checkRootVolume(needs: Needs, setup: Setup): Check {
   const c = setup.container;
   if (c?.kind === 'ground') return { criterion: 'rootVolume', status: 'ok', reason: 'pot.ground', strong: true };

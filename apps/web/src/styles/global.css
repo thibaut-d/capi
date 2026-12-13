@@ -1105,3 +1105,10 @@ a.step-card__title:focus-visible::after { outline: 3px solid var(--color-accent-
 .doctor-symptom__link:focus-visible { outline: 3px solid var(--color-accent-sun); outline-offset: 2px; }
 .doctor-symptom--soon { display: flex; flex-direction: column; justify-content: center; gap: var(--space-xs); min-height: 3.5rem; padding: var(--space-xs) 0; color: var(--color-ink-muted); }
 .doctor-symptom__soon { font-size: var(--font-size-sm); font-weight: 700; color: var(--color-ink-muted); }
+
+.backup, .backup label, .backup input { min-width: 0; max-width: 100%; }
+.backup input { width: 100%; font: inherit; }
+.backup button, .backup input::file-selector-button { min-height: 2.75rem; white-space: normal; }
+.backup button:disabled { opacity: .6; cursor: default; }
+.backup [role=status]:empty { margin: 0; }
+.backup__warning { border-block: 2px solid var(--color-brush-red); padding-block: var(--space-md); }
