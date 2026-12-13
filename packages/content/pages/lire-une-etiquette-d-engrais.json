@@ -153,6 +153,53 @@
       }
     },
     {
+      "id": "comparer-les-doses-de-deux-sacs",
+      "icon": "scales",
+      "title": {
+        "fr": "Choisis puis calcule ta dose",
+        "en": "Choose first, then calculate the amount"
+      },
+      "text": {
+        "fr": "Lis d’abord la culture, le support et le volume indiqué. Compare ensuite les chiffres de deux produits sur la même base.",
+        "en": "First read the crop, growing medium and stated volume. Then compare two products on the same basis."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Milieu · terreau, pleine terre et solution minérale n’utilisent pas les mêmes repères.",
+            "en": "Medium · potting mix, garden soil and mineral solution use different benchmarks."
+          },
+          {
+            "fr": "Étiquette · distingue la teneur en nutriments du nombre de grammes ou de millilitres prévu par litre ou par surface.",
+            "en": "Label · distinguish nutrient concentration from grams or millilitres per litre or per unit of area."
+          },
+          {
+            "fr": "Avant d’ajouter · regarde les apports du terreau ou du précédent engrais et le stade de tes plants.",
+            "en": "Before adding more · check what the mix or previous feed already contains and the plants’ stage."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’université d’État de l’Utah part d’une analyse du besoin, de la teneur du produit et de la surface. Les exemples de produits formulés du guide sont liés à leur support et à leur notice. Un nom de gamme ne suffit pas pour transférer une dose, qu’elle provienne d’un engrais en pot ou d’une recette en hydroponie.",
+          "en": "Utah State uses the nutrient requirement, product concentration and area. The guide’s examples of formulated products are tied to their specific medium and label. A range name does not let you transfer a dose between a pot fertilizer and a hydroponic recipe."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Choisir des engrais organiques",
+            "url": "https://extension.usu.edu/yardandgarden/research/selecting-and-using-organic-fertilizers",
+            "grade": "B"
+          },
+          {
+            "label": "University of Missouri Extension, Sol et nutrition minérale",
+            "url": "https://extension.missouri.edu/publications/mg4",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "la-dose",
       "icon": "drop",
       "title": {

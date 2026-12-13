@@ -291,6 +291,53 @@
           }
         ]
       }
+    },
+    {
+      "id": "cuvette-infiltration-ou-butte",
+      "icon": "drop",
+      "title": {
+        "fr": "Butte ou cuvette d’infiltration ?",
+        "en": "Raised bed or infiltration basin?"
+      },
+      "text": {
+        "fr": "Une butte surélève les racines. Une cuvette arrête une partie du ruissellement pour laisser l’eau s’infiltrer.",
+        "en": "A raised bed lifts the roots. A shallow basin catches some runoff so water can soak in."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Cuvette · utile à étudier là où le sol manque d’eau et où celle-ci peut s’infiltrer.",
+            "en": "Basin · consider where soil is short of water and that water can soak in."
+          },
+          {
+            "fr": "Sol qui reste mouillé · surveille les flaques après la pluie. Une zone surélevée peut mieux convenir qu’un creux supplémentaire.",
+            "en": "Soil that stays wet · watch for puddles after rain. A raised area may fit better than another dip."
+          },
+          {
+            "fr": "Lasagne · le mot décrit des couches de matières. Une couche de compost sous un paillis en surface se gère autrement qu’une butte de bois.",
+            "en": "Lasagna bed · the name describes layers of materials. Compost under surface mulch is managed differently from a woody mound."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "La Convention des Nations unies décrit des cuvettes de collecte en zones sèches. WSU distingue les pratiques éprouvées en planches surélevées et les effets encore peu documentés des buttes à bois. Le choix dépend de l’infiltration, de l’excès ou du manque d’eau, et de la place où les racines vont pousser.",
+          "en": "The UN convention describes runoff-catching basins in drylands. WSU distinguishes tested raised-bed practices from the less documented effects of woody mounds. The choice depends on infiltration, excess or lack of water and where roots will grow."
+        },
+        "sources": [
+          {
+            "label": "Convention des Nations unies sur la lutte contre la désertification, Cuvettes de récupération d’eau",
+            "url": "https://www.unccd.int/land-and-life/sds/toolbox/microcatchment-rainwater-harvesting",
+            "grade": "B"
+          },
+          {
+            "label": "Washington State University Extension, Buttes de type Hügelkultur",
+            "url": "https://wpcdn.web.wsu.edu/wp-ecommerce/uploads/sites/2/product-3750-sku-FS283E.pdf#page=3",
+            "grade": "B"
+          }
+        ]
+      }
     }
   ]
 }

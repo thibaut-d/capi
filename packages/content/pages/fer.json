@@ -272,6 +272,49 @@
       }
     },
     {
+      "id": "fer-air-et-etat-du-sol",
+      "icon": "science",
+      "title": {
+        "fr": "Le fer change avec l’air",
+        "en": "Iron changes with aeration"
+      },
+      "text": {
+        "fr": "Un sol gorgé d’eau peut manquer d’oxygène. La forme du fer peut alors changer et les racines peuvent aussi avoir du mal à fonctionner.",
+        "en": "Waterlogged soil can run short of oxygen. The form of iron can change and roots may also struggle to function."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Sol saturé · regarde l’humidité en profondeur et si l’eau peut sortir du contenant.",
+            "en": "Saturated soil · check moisture deeper down and whether water can leave the container."
+          },
+          {
+            "fr": "Taches rousses et zones grises · certains sols alternent des phases plus aérées et d’autres saturées. La couleur seule ne donne pas une dose de fer.",
+            "en": "Rusty patches and grey areas · some soils alternate between aerated and saturated periods. Colour alone does not determine an iron dose."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le potentiel redox décrit la tendance du milieu à oxyder ou à réduire certains éléments. Le manuel de description des sols du USDA montre comment le fer et le manganèse se déplacent si le sol manque d’oxygène puis s’oxydent au retour de l’air. Le pH et l’état des racines continuent à compter pour l’absorption par le piment.",
+          "en": "Redox potential describes how readily the medium oxidizes or reduces certain elements. The USDA soil survey manual shows how iron and manganese move under low oxygen and oxidize when air returns. pH and root condition still affect uptake by pepper plants."
+        },
+        "sources": [
+          {
+            "label": "USDA NRCS, Manuel de description des sols, caractères redox",
+            "url": "https://www.nrcs.usda.gov/sites/default/files/2022-09/SSM-ch3.pdf#page=95",
+            "grade": "B"
+          },
+          {
+            "label": "University of Missouri Extension, Sol et nutrition minérale",
+            "url": "https://extension.missouri.edu/publications/mg4",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "lire-le-chelate",
       "icon": "flask",
       "title": {

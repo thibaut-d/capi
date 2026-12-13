@@ -143,6 +143,53 @@
       }
     },
     {
+      "id": "pierres-et-structure",
+      "icon": "eye",
+      "title": {
+        "fr": "Pierres et structure du sol",
+        "en": "Stones and soil structure"
+      },
+      "text": {
+        "fr": "Creuse un petit trou là où tu veux planter. Regarde quelle part les pierres occupent et comment l’eau arrive ou s’évacue.",
+        "en": "Dig a small hole where you plan to plant. Check how much space stones occupy and how water enters or drains away."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Cailloux isolés · écarte ceux qui gênent le trou. Observe surtout la terre fine autour et sous les pierres.",
+            "en": "Scattered stones · move the ones that block the planting hole. Look mainly at the fine soil around and beneath them."
+          },
+          {
+            "fr": "Sol très pierreux ou mince · vérifie la profondeur où des racines peuvent passer. Un bac surélevé peut donner plus de volume exploitable.",
+            "en": "Very stony or shallow soil · check how deep roots can grow. A raised bed may provide more usable volume."
+          },
+          {
+            "fr": "Sol humide · laisse ressuyer avant de travailler. Du compost mûr se décide selon l’état de la terre, son drainage et l’analyse.",
+            "en": "Wet soil · let it drain before working. Decide on mature compost based on condition, drainage and any soil test."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le manuel des sols du USDA distingue les fractions fines et grossières. Les guides d’amendement distinguent compaction, texture et apport organique. Un essai en bocal décrit la part fine de l’échantillon après retrait des gros éléments. Il ne suffit pas pour calculer le volume exploitable par les racines sur place.",
+          "en": "The USDA soil manual distinguishes fine and coarse fractions. Amendment guides distinguish compaction, texture and organic inputs. A jar test describes the fine part of a sample after coarse pieces are removed. It cannot determine the usable rooting volume on site."
+        },
+        "sources": [
+          {
+            "label": "USDA NRCS, Manuel de description des sols",
+            "url": "https://www.nrcs.usda.gov/sites/default/files/2022-09/SSM-ch3.pdf#page=95",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, Choisir un amendement",
+            "url": "https://extension.colostate.edu/resource/choosing-a-soil-amendment/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "compost-mur",
       "icon": "recycle",
       "title": {

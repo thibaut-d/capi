@@ -410,6 +410,101 @@
       }
     },
     {
+      "id": "tourteaux-presses-et-farines",
+      "icon": "leaf",
+      "title": {
+        "fr": "Tourteau pressé ou farine ?",
+        "en": "Press cake or seed meal?"
+      },
+      "text": {
+        "fr": "Vérifie quelle plante a été utilisée et ce que le fabricant a retiré ou mélangé. Deux poudres brunes peuvent contenir des quantités d’azote différentes.",
+        "en": "Check which plant was used and what the maker removed or added. Two brown powders can contain different amounts of nitrogen."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Tournesol, carthame et arachide · l’extraction de l’huile laisse un tourteau. Lis l’azote, le phosphore et le potassium réellement déclarés.",
+            "en": "Sunflower, safflower and peanut · oil extraction leaves a press cake. Read the actual declared nitrogen, phosphorus and potassium values."
+          },
+          {
+            "fr": "Coprah et pépins de raisin · même lecture. Le coprah vient de la noix de coco. Pour le raisin, demande si le produit contient des pépins seuls ou d’autres résidus pressés.",
+            "en": "Copra and grape seeds · use the same checks. Copra comes from coconuts. For grapes, check whether the material is just seeds or a mix of press residues."
+          },
+          {
+            "fr": "Farine · la mouture indique la forme. Regarde aussi la matière, le procédé et l’analyse du sac.",
+            "en": "Meal · milling tells you the form. Also check the material, processing and analysis on the bag."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les données de l’Extension du Nebraska et l’essai sur les tourteaux de colza et de coton montrent pourquoi le nom de la matière et la libération mesurée comptent. Le nom commercial seul ne donne pas une teneur, ni une vitesse utilisable pour tous les produits. Sur un jeune plant, commence par vérifier l’engrais déjà présent dans le terreau.",
+          "en": "Nebraska Extension and an incubation study on canola and cotton meals show why raw material and measured release matter. A trade name alone cannot establish nutrient content or a release rate for every product. For seedlings, first check fertilizer already in their mix."
+        },
+        "sources": [
+          {
+            "label": "University of Nebraska–Lincoln Extension, Fertilisation organique",
+            "url": "https://extensionpubs.unl.edu/publication/g2295/na/html/view",
+            "grade": "B"
+          },
+          {
+            "label": "HortScience, Minéralisation de l’azote des tourteaux de colza et de coton",
+            "url": "https://journals.ashs.org/downloadpdf/journals/hortsci/48/7/article-p891.pdf#page=1",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "moutarde-neem-et-karanja",
+      "icon": "leaf",
+      "title": {
+        "fr": "Moutarde, neem et karanja",
+        "en": "Mustard, neem and karanja"
+      },
+      "text": {
+        "fr": "Ces tourteaux viennent de plantes différentes. Un essai sur un type et une culture ne donne pas le même résultat pour tous les semis.",
+        "en": "These press cakes come from different plants. A trial on one type and crop cannot predict results for every seedling."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Moutarde · certains essais ont observé un effet défavorable près de jeunes plants. Vérifie la culture, le moment et le produit étudiés.",
+            "en": "Mustard · some trials found adverse effects near young plants. Check the crop, timing and product that were tested."
+          },
+          {
+            "fr": "Neem et karanja · les distinguer d’une huile ou d’un extrait. Pour un apport au sol, compare leur analyse et l’usage indiqué sur le sac.",
+            "en": "Neem and karanja · distinguish the press cakes from oils or extracts. For a soil amendment, compare their analysis and the use stated on the bag."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’essai USDA sur tourteaux de moutarde et tomate relève des résultats liés au type de tourteau et au délai entre apport et transplantation. Le bulletin de l’ICAR décrit des usages du tourteau de neem dans des systèmes de production précis. Des essais distincts ont étudié le tourteau de pongamia, aussi appelé karanja, sur d’autres cultures. Aucun de ces textes n’établit une dose universelle pour piment en pot.",
+          "en": "The USDA mustard meal and tomato trial reports effects tied to meal type and time between application and transplanting. ICAR describes neem meal under specific growing systems. Other trials examined pongamia meal, also called karanja, on different crops. These sources do not establish a universal rate for peppers in pots."
+        },
+        "sources": [
+          {
+            "label": "USDA ARS, Tourteaux de moutarde et tomate",
+            "url": "https://www.ars.usda.gov/ARSUserFiles/3830/16I%20Meyer%20et%20al2c%20Mustard%20seed%20meal%20and%20tomato2c%20HortTechnology%202015.pdf#page=2",
+            "grade": "A"
+          },
+          {
+            "label": "ICAR, Culture du poivron sous abri",
+            "url": "https://www.iihr.res.in/sites/default/files/capsicum%20technical%20bulletin%20to%20iihr%20web%20site_0.pdf#page=15",
+            "grade": "B"
+          },
+          {
+            "label": "ICRISAT, Tourteau de pongamia et éléments nutritifs",
+            "url": "https://oar.icrisat.org/424/1/IndJourFer5_2_25-26_29-32_2009.pdf#page=1",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
       "id": "s-phosphore",
       "icon": "flask",
       "title": {
@@ -1000,6 +1095,205 @@
       }
     },
     {
+      "id": "leonardite-et-wollastonite",
+      "icon": "scales",
+      "title": {
+        "fr": "Léonardite, wollastonite et pH",
+        "en": "Leonardite, wollastonite and pH"
+      },
+      "text": {
+        "fr": "Lis le rôle annoncé et mesure ton sol. Une source de substances humiques et un produit qui relève le pH répondent à des besoins différents.",
+        "en": "Check the stated role and test your soil. A source of humic substances and a material that raises pH address different needs."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Léonardite · matière riche en substances humiques. Compare la forme de l’extrait et les résultats d’essais sur le milieu voulu.",
+            "en": "Leonardite · material rich in humic substances. Compare the extract type and trials in the relevant growing medium."
+          },
+          {
+            "fr": "Wollastonite · silicate de calcium. Elle peut aussi relever le pH, comme l’a montré un essai sur citrouille.",
+            "en": "Wollastonite · a calcium silicate. It can also raise pH, as shown in a pumpkin trial."
+          },
+          {
+            "fr": "Calcaire et coquilles · regarde la finesse et l’effet annoncé sur le pH. Pour une zéolithe, vérifie aussi son rôle dans le mélange.",
+            "en": "Lime and shells · check particle size and the stated effect on pH. For zeolite, also check its role in the mix."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "La revue sur les humates décrit des matières d’origine et des produits variés. L’essai repris par l’université du New Hampshire compare wollastonite et calcaire sur citrouille. La dissolution de la wollastonite fournit du calcium et du silicium, avec des effets dépendant du sol et du produit. Ces données ne fixent pas une dose en pot de piment.",
+          "en": "The humates review describes different source materials and products. The study summarized by the University of New Hampshire compared wollastonite and lime on pumpkins. As wollastonite dissolves it supplies calcium and silicon, with effects depending on the soil and product. These data do not establish a pepper-pot dose."
+        },
+        "sources": [
+          {
+            "label": "Revue sur les humates commerciaux, Agronomy",
+            "url": "https://www.mdpi.com/2073-4395/6/4/50",
+            "grade": "C"
+          },
+          {
+            "label": "University of New Hampshire Extension, Essai sur la wollastonite",
+            "url": "https://extension.unh.edu/blog/2020/05/spotlight-research-wollastonite-silicon-pumpkins-powdery-mildew",
+            "grade": "B"
+          },
+          {
+            "label": "University of Missouri Extension, Sol et nutrition minérale",
+            "url": "https://extension.missouri.edu/publications/mg4",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "azomite-et-lithothamne",
+      "icon": "scales",
+      "title": {
+        "fr": "Poudre de roche ou calcaire ?",
+        "en": "Rock dust or liming material?"
+      },
+      "text": {
+        "fr": "Les poudres se ressemblent à l’œil. Pour les comparer, lis leur composition et l’effet qu’elles peuvent avoir sur le pH.",
+        "en": "Powders can look alike. Compare their composition and what they can do to pH."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Azomite · c’est un nom commercial de poudre minérale. Cherche l’analyse du lot et un besoin identifié dans ton sol.",
+            "en": "Azomite · a brand name for a mineral powder. Look for an analysis of the batch and a demonstrated need in your soil."
+          },
+          {
+            "fr": "Lithothamne · les matières dites maërl sont riches en carbonates. L’usage amendement relève du chaulage des sols qui en ont besoin.",
+            "en": "Lithothamnium · materials called maerl are rich in carbonates. As soil amendments, they lime soils that need it."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’Extension du Maine recommande de décider d’un apport de poudre minérale à partir d’une analyse du sol. Le rapport français sur le maërl décrit son usage historique d’amendement calcaire et les enjeux des gisements. L’origine et la valeur neutralisante indiquées sur le produit éclairent le choix. Une liste d’éléments présents ne mesure pas leur disponibilité pour la plante.",
+          "en": "Maine Extension recommends using a soil test to decide whether to add mineral dust. France’s maerl report describes its historical use as a liming material and issues around deposits. The product’s stated origin and neutralizing value guide the choice. A list of elements present does not measure their availability to the plant."
+        },
+        "sources": [
+          {
+            "label": "University of Maine Extension, Poudres de roche au jardin",
+            "url": "https://extension.umaine.edu/gardening/2020/05/19/adding-rock-dust-to-organic-home-gardens/",
+            "grade": "B"
+          },
+          {
+            "label": "Inspection générale française, Maërl et sables coquilliers",
+            "url": "https://igedd.documentation.developpement-durable.gouv.fr/documents/Affaires-0009620/010801-01_rapport.pdf#page=13",
+            "grade": "B"
+          },
+          {
+            "label": "University of Missouri Extension, Sol et nutrition minérale",
+            "url": "https://extension.missouri.edu/publications/mg4",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sucres-sons-et-malt",
+      "icon": "eye",
+      "title": {
+        "fr": "Mélasse, son et orge maltée",
+        "en": "Molasses, bran and malted barley"
+      },
+      "text": {
+        "fr": "Ces matières apportent du carbone sous des formes différentes. Leur présence dans un essai ne fixe pas une dose à verser dans un pot.",
+        "en": "These materials supply carbon in different forms. Their use in a study does not establish how much to add to a pot."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Mélasse de canne · source de sucres utilisée dans certains essais sur le sol.",
+            "en": "Cane molasses · a source of sugars used in some soil trials."
+          },
+          {
+            "fr": "Son de riz · matière solide étudiée, entre autres, dans des procédés agricoles de désinfestation en sol pauvre en oxygène.",
+            "en": "Rice bran · a solid material studied in agricultural soil disinfestation processes that use low oxygen."
+          },
+          {
+            "fr": "Orge maltée · grain germé puis séché. L’orge maltée et le son de riz ne sont pas la même matière.",
+            "en": "Malted barley · grain that has sprouted and then been dried. Malted barley and rice bran are different materials."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Virginia Tech distingue mélasse, sons et autres sources de carbone utilisées dans un procédé de désinfestation. Ce procédé cherche volontairement à réduire l’oxygène avant une culture. Il ne valide pas l’usage régulier de ces matières autour des racines d’un piment en croissance, ni un gain de l’orge maltée.",
+          "en": "Virginia Tech distinguishes molasses, brans and other carbon sources used in soil disinfestation. That process deliberately lowers oxygen before planting. It does not validate regular use of those materials around a growing pepper’s roots or establish a benefit from malted barley."
+        },
+        "sources": [
+          {
+            "label": "Virginia Tech Extension, Sources de carbone en désinfestation anaérobie",
+            "url": "https://www.pubs.ext.vt.edu/SPES/SPES-326/SPES-326.html",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell Composting, Carbone, azote et oxygène",
+            "url": "https://www.css.cornell.edu/cwmi/compost/chemistry.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "feuilles-extraits-et-algues",
+      "icon": "leaf",
+      "title": {
+        "fr": "Feuilles, purins et algues",
+        "en": "Leaves, plant feeds and seaweed"
+      },
+      "text": {
+        "fr": "Regarde la forme avant de comparer deux apports. Une plante coupée, un liquide maison et un extrait vendu ont des usages différents.",
+        "en": "Check the form before comparing two inputs. Cut plants, homemade liquid and a commercial extract have different uses."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Consoude et ortie · coupe ou liquide sont deux options documentées. La composition des liquides varie suivant la plante et la préparation.",
+            "en": "Comfrey and nettle · cut plants and liquids are both documented options. Liquid composition varies with the plant and preparation."
+          },
+          {
+            "fr": "Luzerne et kelp · identifie s’il s’agit de farine ou d’extrait. La page sur les algues précise les différences.",
+            "en": "Alfalfa and kelp · check whether the product is a meal or extract. The seaweed guide explains the differences."
+          },
+          {
+            "fr": "Prêle · certains usages relèvent de la protection des plantes. Vérifie la culture concernée avant de la considérer comme un apport nutritif.",
+            "en": "Horsetail · some uses concern crop protection. Check the relevant crop before treating it as a nutrient input."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "La RHS illustre les voies d’usage de la consoude. Les analyses de liquides à base de consoude et d’ortie montrent une variabilité des préparations. Les textes de l’UE sur la prêle concernent des usages phytosanitaires liés à des préparations précises. Aucun rapport fixe de nutriments ne se déduit d’un nom de plante.",
+          "en": "The RHS illustrates ways to use comfrey. Analyses of comfrey and nettle liquids show that preparations vary. EU horsetail documents concern plant protection uses tied to specified preparations. A plant name does not give a fixed nutrient ratio."
+        },
+        "sources": [
+          {
+            "label": "RHS, Usages de la consoude",
+            "url": "https://www.rhs.org.uk/advice/grow-your-own/features/making-comfrey-feed",
+            "grade": "B"
+          },
+          {
+            "label": "Garden Organic, Comparaison de liquides de consoude et d’ortie",
+            "url": "https://garden-organic.files.svdcdn.com/production/documents/Comfrey-and-Nettle-liquid-feeds-Report.pdf%3Fdm%3D1747125829#page=1",
+            "grade": "C"
+          },
+          {
+            "label": "Union européenne, Equisetum arvense et protection des plantes",
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02021R1165-20260101",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "s-choisir",
       "icon": "search",
       "title": {
@@ -1042,6 +1336,106 @@
             "label": "Iowa State University Extension, The use of gypsum and lime on lawns and gardens",
             "url": "https://yardandgarden.extension.iastate.edu/article/2000/7-21-2000/limelawn.html",
             "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cendres-et-materiaux-brules",
+      "icon": "shield",
+      "title": {
+        "fr": "Cendres et résidus brûlés",
+        "en": "Ash and burnt residues"
+      },
+      "text": {
+        "fr": "Les cendres de bois peuvent relever le pH. Vérifie d’abord le besoin du sol et l’origine exacte de la matière.",
+        "en": "Wood ash can raise soil pH. First check whether the soil needs it and exactly where the ash came from."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Bois brut · une cendre de provenance connue peut entrer dans une recommandation d’analyse du sol.",
+            "en": "Untreated wood · ash of known origin can be considered if a soil test calls for it."
+          },
+          {
+            "fr": "Bois traité et déchets · écarte leurs cendres du potager.",
+            "en": "Treated wood and waste · keep their ashes out of the vegetable garden."
+          },
+          {
+            "fr": "Au bac ou au pot · évite d’ajouter des cendres pour corriger au hasard une feuille pâle. Regarde le pH, l’eau et l’état des racines.",
+            "en": "In a bed or pot · avoid guessing with ash if leaves turn pale. Check pH, water and roots."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les cendres de bois contiennent des matières minérales et leur effet de chaulage dépend de la source. UW Extension privilégie une recommandation issue d’une analyse et écarte les cendres de matériaux traités ou de déchets. La présence de cendres utilisables est une question distincte de l’autorisation d’un brûlage.",
+          "en": "Wood ash contains minerals and its liming effect varies with the source. UW Extension recommends using a soil test and excluding ash from treated materials or waste. Whether ash can be used is a separate question from whether burning is allowed."
+        },
+        "sources": [
+          {
+            "label": "University of Wisconsin Extension, Cendres de bois au jardin",
+            "url": "https://hort.extension.wisc.edu/articles/using-wood-ash-in-the-home-garden/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Missouri Extension, Sol et nutrition minérale",
+            "url": "https://extension.missouri.edu/publications/mg4",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fumier-composte-et-animaux",
+      "icon": "shield",
+      "title": {
+        "fr": "Fumier et accès des animaux",
+        "en": "Composted manure and animal access"
+      },
+      "text": {
+        "fr": "Pour comparer des fumiers compostés, vérifie le lot, les sels et le procédé. Range les amendements hors d’accès des enfants et des animaux.",
+        "en": "To compare composted manures, check the batch, salts and processing. Keep amendments away from children and animals."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Mouton ou chèvre · le mélange de litière et le compostage changent les caractéristiques. Cherche une analyse du lot.",
+            "en": "Sheep or goat · bedding and composting change the properties. Look for an analysis of the batch."
+          },
+          {
+            "fr": "Ricin · écarte cet amendement des endroits accessibles aux animaux. Si tu soupçonnes une ingestion, contacte rapidement un vétérinaire avec le nom du produit.",
+            "en": "Castor-based amendment · keep it away from animal-accessible areas. If you suspect ingestion, contact a vet promptly with the product name."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Colorado State distingue le fumier frais et composté et recommande de contrôler les sels de la matière. La concentration varie selon l’origine et le lot. Des organismes vétérinaires documentent le danger d’ingérer des engrais et la toxicité du ricin pour les animaux. Pour un pot accessible, privilégie un amendement dont l’usage et les précautions sont indiqués.",
+          "en": "Colorado State distinguishes fresh from composted manure and recommends checking salts. Concentrations vary by source and batch. Veterinary organizations document ingestion hazards from fertilizers and the toxicity of castor to animals. In an accessible pot, use an amendment with clear use and handling information."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, Choisir un amendement",
+            "url": "https://extension.colostate.edu/resource/choosing-a-soil-amendment/",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Fumiers de mouton et de chèvre",
+            "url": "https://extension.usu.edu/yardandgarden/research/sustainable-manure-and-compost-application",
+            "grade": "B"
+          },
+          {
+            "label": "ASPCA, Toxicité du ricin pour les animaux",
+            "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/castor-bean-plant",
+            "grade": "C"
+          },
+          {
+            "label": "Pet Poison Helpline, Ingestion d’engrais",
+            "url": "https://www.petpoisonhelpline.com/poison/fertilizers/",
+            "grade": "C"
           }
         ]
       }

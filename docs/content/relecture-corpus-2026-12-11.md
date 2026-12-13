@@ -77,9 +77,9 @@ La quatrième passe documente les 1 012 lignes restées à relire. Le registre
 | État | Notions |
 | --- | ---: |
 | Couvertes par un guide existant | 1 481 |
-| Complétées dans les guides | 346 |
-| Partiellement couvertes | 106 |
-| À instruire | 20 |
+| Complétées dans les guides | 380 |
+| Partiellement couvertes | 82 |
+| À instruire | 10 |
 | Ressources, catalogue variétal ou autres chantiers en cours | 36 |
 | Autres cultures | 36 |
 
@@ -89,7 +89,7 @@ Trois compléments issus des fiches de diagnostic sont intégrés aux guides.
 - [Tige noire ou molle](../../packages/content/pages/tige-noire-ou-molle.json) précise quoi observer au collet. La base gonflée et fissurée du poivron cultivé hors sol est distinguée de la lésion humide qui s’étend. Le guide indique quand faire vérifier les racines.
 - [Botrytis](../../packages/content/pages/botrytis.json) ajoute une entrée sur l’attache du fruit. Le pédoncule brun et humide oriente l’observation vers la collerette, la texture et le duvet éventuel. Le guide [Fruits déformés](../../packages/content/pages/fruits-deformes.json) y renvoie.
 
-Les rapprochements partiels et les sujets à instruire totalisent 126 lignes. Les principaux ensembles portent sur le sol vivant, les amendements et la biologie des racines, puis sur l’eau et le climat. Les recettes, la science du piquant et les notions de germination ont été rapprochées des guides et de leurs sources.
+Les rapprochements partiels et les sujets à instruire totalisent 92 lignes. Les principaux ensembles portent sur la biologie des racines, l’eau, le climat et la conduite. Les amendements et la fertilisation ont été rapprochés par fonction, par matière et par contexte d’essai. Les recettes, la science du piquant et les notions de germination ont été rapprochées des guides et de leurs sources.
 
 ## Compléments après le premier rapprochement
 
@@ -213,6 +213,12 @@ Les rapprochements partiels et les sujets à instruire totalisent 126 lignes. Le
 - [Trous dans les feuilles](../../packages/content/pages/trous-dans-les-feuilles.json) montre les antennes d’un criquet et d’une sauterelle, puis le dos d’un doryphore. Les plantes hôtes aident à distinguer doryphore et criocères. [Fruits déformés](../../packages/content/pages/fruits-deformes.json) donne des indices à vérifier dès la fleur puis sur le fruit jeune.
 - [Quel ravageur ?](../../packages/content/pages/quel-ravageur-reconnaitre-en-un-coup-d-oeil.json) rapproche les pattes fouisseuses de la courtilière et la larve de tipule. Le [guide des chenilles](../../packages/content/pages/chenilles.json) identifie le nom de la noctuelle orientale et indique où confirmer une suspicion.
 - [Prévenir](../../packages/content/pages/prevenir-plutot-que-guerir.json) rythme les observations selon le stade du piment. Le [diagnostic des nématodes](../../packages/content/pages/nematodes.json) relie le choix de rotation à l’espèce et situe Pasteuria. Le guide du [Bt](../../packages/content/pages/bacillus-thuringiensis.json) explique ce que l’ingestion change par rapport à une action par contact.
+
+## Amendements, couverts et lecture des produits
+
+- Le [catalogue des amendements](../../packages/content/pages/catalogue-des-amendements-ce-que-chaque-matiere-apporte.json) distingue poudres minérales, substances humiques et matières calcaires. Il précise ce que les sources permettent de comparer pour les tourteaux, les extraits, les fumiers et les cendres. La [lecture d’étiquette](../../packages/content/pages/lire-une-etiquette-d-engrais.json) relie le choix du produit au milieu et à la dose inscrite.
+- [Construire un sol vivant](../../packages/content/pages/construire-un-living-soil.json) donne une liste courte avant achat. Le [guide des kits](../../packages/content/pages/sol-vivant-premium-kits-melanges-et-ce-qu-ils-apportent-vraiment.json) distingue deux versions déclarées de BioTabs. [Couverts](../../packages/content/pages/couverts-vegetaux.json) situe la concurrence observée avec du trèfle sur poivron, et [Butte ou cuvette](../../packages/content/pages/butte-et-hugelkultur.json) distingue leurs fonctions face à la pluie.
+- Les guides du [compost](../../packages/content/pages/compost.json), du [fer](../../packages/content/pages/fer.json) et de la [bioponie](../../packages/content/pages/bioponie-hydroponie-organique.json) expliquent les effets de l’air, de l’eau et des matières organiques dans leurs milieux respectifs. [Piment et piquant](../../packages/content/pages/pourquoi-un-piment-pique.json) précise la différence entre composition nutritionnelle et étude de santé.
 
 ## Fiches en dehors du référentiel des guides
 

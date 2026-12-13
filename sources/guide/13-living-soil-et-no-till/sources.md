@@ -1716,3 +1716,39 @@ Le sujet est déjà couvert : moucherons (Pourquoi des moucherons, Moucherons du
 - [Photo de gailhampshire](https://commons.wikimedia.org/wiki/File:Glomeris_marginata_._Pill_Millipede_-_Flickr_-_gailhampshire.jpg) — consultée. Licence CC-BY-2.0. Conversion en WebP et recadrage lorsqu’indiqué dans le guide.
 - [Photo de Adrian Tync](https://commons.wikimedia.org/wiki/File:Rat-tailed_maggot_Bytom.jpg) — consultée. Licence CC-BY-SA-4.0. Conversion en WebP et recadrage lorsqu’indiqué dans le guide.
 - [Photo de Pierre Gros, Justine et coll.](https://commons.wikimedia.org/wiki/File:Obama_nungara_Justine_et_al_PeerJ_2020_fig-01-full.png) — consultée. Licence CC-BY-SA-4.0. Conversion en WebP et recadrage lorsqu’indiqué dans le guide.
+
+## Amendements, couverts et lecture des produits (2026-12-13)
+
+- [Revue sur les humates commerciaux, Agronomy](https://www.mdpi.com/2073-4395/6/4/50) (C) — lu. Droits « inspiration seule ».
+- [University of New Hampshire Extension, Essai sur la wollastonite](https://extension.unh.edu/blog/2020/05/spotlight-research-wollastonite-silicon-pumpkins-powdery-mildew) (B) — lu. Droits « inspiration seule ».
+- [University of Missouri Extension, Sol et nutrition minérale](https://extension.missouri.edu/publications/mg4) (B) — lu. Droits « inspiration seule ».
+- [University of Maine Extension, Poudres de roche au jardin](https://extension.umaine.edu/gardening/2020/05/19/adding-rock-dust-to-organic-home-gardens/) (B) — lu. Droits « inspiration seule ».
+- [Inspection générale française, Maërl et sables coquilliers](https://igedd.documentation.developpement-durable.gouv.fr/documents/Affaires-0009620/010801-01_rapport.pdf#page=13) (B) — lu. Droits « inspiration seule ».
+- [University of Nebraska–Lincoln Extension, Fertilisation organique](https://extensionpubs.unl.edu/publication/g2295/na/html/view) (B) — lu. Droits « inspiration seule ».
+- [HortScience, Minéralisation de l’azote des tourteaux de colza et de coton](https://journals.ashs.org/downloadpdf/journals/hortsci/48/7/article-p891.pdf#page=1) (A) — lu. Droits « inspiration seule ».
+- [USDA ARS, Tourteaux de moutarde et tomate](https://www.ars.usda.gov/ARSUserFiles/3830/16I%20Meyer%20et%20al2c%20Mustard%20seed%20meal%20and%20tomato2c%20HortTechnology%202015.pdf#page=2) (A) — lu. Droits « inspiration seule ».
+- [ICAR, Culture du poivron sous abri](https://www.iihr.res.in/sites/default/files/capsicum%20technical%20bulletin%20to%20iihr%20web%20site_0.pdf#page=15) (B) — lu. Droits « inspiration seule ».
+- [ICRISAT, Tourteau de pongamia et éléments nutritifs](https://oar.icrisat.org/424/1/IndJourFer5_2_25-26_29-32_2009.pdf#page=1) (A) — lu. Droits « inspiration seule ».
+- [University of Wisconsin Extension, Cendres de bois au jardin](https://hort.extension.wisc.edu/articles/using-wood-ash-in-the-home-garden/) (B) — lu. Droits « inspiration seule ».
+- [Colorado State University Extension, Choisir un amendement](https://extension.colostate.edu/resource/choosing-a-soil-amendment/) (B) — lu. Droits « inspiration seule ».
+- [Utah State University Extension, Fumiers de mouton et de chèvre](https://extension.usu.edu/yardandgarden/research/sustainable-manure-and-compost-application) (B) — lu. Droits « inspiration seule ».
+- [ASPCA, Toxicité du ricin pour les animaux](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/castor-bean-plant) (C) — lu. Droits « inspiration seule ».
+- [Pet Poison Helpline, Ingestion d’engrais](https://www.petpoisonhelpline.com/poison/fertilizers/) (C) — lu. Droits « inspiration seule ».
+- [Virginia Tech Extension, Sources de carbone en désinfestation anaérobie](https://www.pubs.ext.vt.edu/SPES/SPES-326/SPES-326.html) (B) — lu. Droits « inspiration seule ».
+- [Cornell Composting, Carbone, azote et oxygène](https://www.css.cornell.edu/cwmi/compost/chemistry.html) (B) — lu. Droits « inspiration seule ».
+- [Gartmann et coll., Bioponie en circuit fermé](https://doi.org/10.3390/agronomy13061436) (A) — lu. Droits « inspiration seule ».
+- [Roosta, Oxygène dissous et formes d’azote sur poivron](https://pmc.ncbi.nlm.nih.gov/articles/PMC11015634/) (A) — lu. Droits « inspiration seule ».
+- [BioTabs, Comparaison des stratégies](https://biotabs.nl/en/faq/) (D) — lu. Droits « inspiration seule ».
+- [BioTabs, Just Add Water Starter Pack](https://biotabs.nl/en/product/starter-pack-just-add-water/?clang=en-us) (D) — lu. Droits « inspiration seule ».
+- [Utah State University Extension, Choisir des engrais organiques](https://extension.usu.edu/yardandgarden/research/selecting-and-using-organic-fertilizers) (B) — lu. Droits « inspiration seule ».
+- [Cornell Composting, Comprendre les odeurs du compost](https://compost.css.cornell.edu/monitor/monitorodor.html) (B) — lu. Droits « inspiration seule ».
+- [University of Maine Extension, Comment se forme le compost](https://extension.umaine.edu/publications/1159e/) (B) — lu. Droits « inspiration seule ».
+- [Convention des Nations unies sur la lutte contre la désertification, Cuvettes de récupération d’eau](https://www.unccd.int/land-and-life/sds/toolbox/microcatchment-rainwater-harvesting) (B) — lu. Droits « inspiration seule ».
+- [Washington State University Extension, Buttes de type Hügelkultur](https://wpcdn.web.wsu.edu/wp-ecommerce/uploads/sites/2/product-3750-sku-FS283E.pdf#page=3) (B) — lu. Droits « inspiration seule ».
+- [South Dakota State University Extension, Trèfles vivants et poivron](https://extension.sdstate.edu/clover-cover-crops-living-mulch-pepper-production-eastern-south-dakota-2022-preliminary-results) (A) — lu. Droits « inspiration seule ».
+- [SARE, Ray-grass annuel en couvert](https://www.sare.org/publications/managing-cover-crops-profitably/nonlegume-cover-crops/annual-ryegrass/) (B) — lu. Droits « inspiration seule ».
+- [RHS, Usages de la consoude](https://www.rhs.org.uk/advice/grow-your-own/features/making-comfrey-feed) (B) — lu. Droits « inspiration seule ».
+- [Garden Organic, Comparaison de liquides de consoude et d’ortie](https://garden-organic.files.svdcdn.com/production/documents/Comfrey-and-Nettle-liquid-feeds-Report.pdf%3Fdm%3D1747125829#page=1) (C) — lu. Droits « inspiration seule ».
+- [Union européenne, Equisetum arvense et protection des plantes](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02021R1165-20260101) (B) — lu. Droits « inspiration seule ».
+- [USDA NRCS, Manuel de description des sols](https://www.nrcs.usda.gov/sites/default/files/2022-09/SSM-ch3.pdf#page=95) (B) — lu. Droits « inspiration seule ».
+- [USDA FoodData Central, Composition des piments et poivrons](https://fdc.nal.usda.gov/docs/Peppers_Fact_Sheet_12-18-2025.pdf#page=1) (B) — lu. Droits « inspiration seule ».

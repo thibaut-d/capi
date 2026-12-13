@@ -183,6 +183,58 @@
       }
     },
     {
+      "id": "carbone-et-oxygene-dans-la-cuve",
+      "icon": "science",
+      "title": {
+        "fr": "Carbone et oxygène dans la cuve",
+        "en": "Carbon and oxygen in the tank"
+      },
+      "text": {
+        "fr": "Dans une cuve, les microbes transforment l’engrais organique. Regarde aussi l’oxygène dissous et la forme de l’azote quand la transformation devient irrégulière.",
+        "en": "In a tank, microbes transform organic fertilizer. If that becomes irregular, also check dissolved oxygen and the form of nitrogen."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Carbone · la matière facilement dégradable peut nourrir des microbes qui consomment de l’oxygène.",
+            "en": "Carbon · readily decomposed material can feed microbes that consume oxygen."
+          },
+          {
+            "fr": "Azote · une mesure de conductivité n’indique pas à elle seule combien d’ammonium ou de nitrate est présent.",
+            "en": "Nitrogen · conductivity alone cannot tell you how much ammonium or nitrate is present."
+          },
+          {
+            "fr": "Rapport carbone-azote · le repère d’un compost ne donne pas une cible de réglage pour cette cuve.",
+            "en": "Carbon-to-nitrogen ratio · a compost benchmark does not give a target for this tank."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Dans l’essai sur laitue de Gartmann et coll., les équilibres de la solution dépendent de la transformation organique et du système. Une étude séparée sur poivron en solution minérale montre des réponses à l’oxygène et à la forme de l’azote. Elle ne déduit pas de rapport carbone-azote pour une cuve organique de piments.",
+          "en": "In Gartmann and colleagues’ lettuce trial, solution balance depended on organic transformation and system design. A separate sweet pepper study in mineral solution found responses to oxygen and nitrogen form. It does not establish a carbon-to-nitrogen ratio for an organic pepper tank."
+        },
+        "sources": [
+          {
+            "label": "Gartmann et coll., Bioponie en circuit fermé",
+            "url": "https://doi.org/10.3390/agronomy13061436",
+            "grade": "A"
+          },
+          {
+            "label": "Roosta, Oxygène dissous et formes d’azote sur poivron",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11015634/",
+            "grade": "A"
+          },
+          {
+            "label": "Virginia Tech Extension, Sources de carbone en désinfestation anaérobie",
+            "url": "https://www.pubs.ext.vt.edu/SPES/SPES-326/SPES-326.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "mesurer",
       "icon": "ruler",
       "title": {

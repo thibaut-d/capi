@@ -198,6 +198,53 @@
       }
     },
     {
+      "id": "odeur-bac-ou-pot",
+      "icon": "nose",
+      "title": {
+        "fr": "D’où vient l’odeur ?",
+        "en": "Where is the smell coming from?"
+      },
+      "text": {
+        "fr": "Compare le pied du piment, la soucoupe et le bac à compost. L’endroit où l’odeur est la plus forte aide à décider quoi vérifier.",
+        "en": "Compare the pepper’s stem base, saucer and compost bin. Where the smell is strongest helps you decide what to check."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Bac et odeur de pourri · regarde si le tas est tassé ou détrempé. Remets de l’air et ajoute de la matière sèche si besoin.",
+            "en": "Bin with a rotten smell · check for a compacted or soaked pile. Restore air and add dry material if needed."
+          },
+          {
+            "fr": "Bac et odeur d’ammoniac · un excès de matières riches en azote est une piste. Laisse mûrir le compost avant usage.",
+            "en": "Bin with an ammonia smell · too much nitrogen-rich material is one possibility. Let compost mature before use."
+          },
+          {
+            "fr": "Pot · vide l’eau stagnante de la soucoupe et regarde les racines si le plant flétrit.",
+            "en": "Pot · empty any standing water in the saucer and check roots if the plant wilts."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell distingue les odeurs liées à la décomposition avec peu d’air et celles qui peuvent signaler un excès d’azote. Un compost en transformation peut sentir, mais une odeur persistante de pourri conduit à vérifier aération et humidité. Pour un plant qui dépérit, suis les indices des guides Racines brunes et Terreau qui reste mouillé.",
+          "en": "Cornell distinguishes smells from low-oxygen decomposition and those that may indicate excess nitrogen. A compost pile can have an odour as it changes, but a persistent rotten smell is a reason to check air and moisture. For a declining plant, follow the clues in the brown root and persistently wet mix guides."
+        },
+        "sources": [
+          {
+            "label": "Cornell Composting, Comprendre les odeurs du compost",
+            "url": "https://compost.css.cornell.edu/monitor/monitorodor.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maine Extension, Comment se forme le compost",
+            "url": "https://extension.umaine.edu/publications/1159e/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "c-chaud-mur",
       "icon": "thermometer",
       "title": {
