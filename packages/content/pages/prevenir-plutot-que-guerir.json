@@ -66,6 +66,58 @@
       }
     },
     {
+      "id": "surveiller-selon-le-stade",
+      "icon": "calendar",
+      "title": {
+        "fr": "Surveille selon le stade",
+        "en": "Check by growth stage"
+      },
+      "text": {
+        "fr": "Regarde les organes que le plant vient de former. Un calendrier local peut compléter ce repère.",
+        "en": "Check the parts the plant has just produced. Local monitoring reports can supplement this guide."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Jeune plant · retourne une jeune feuille pour les pucerons et les aleurodes. Vérifie le pied si le plant se couche.",
+            "en": "Seedling · turn over a young leaf for aphids and whiteflies. Check the stem base if the plant falls over."
+          },
+          {
+            "fr": "Boutons et fleurs · cherche les thrips dans les fleurs. Secoue doucement au-dessus d’une feuille blanche pour mieux les voir.",
+            "en": "Buds and flowers · look for thrips in the flowers. Tap gently over a white sheet to see them more clearly."
+          },
+          {
+            "fr": "Fruits · inspecte le calice et la peau pour les cicatrices ou les trous de chenilles. Sous abri, continue de regarder les feuilles même hors saison.",
+            "en": "Fruit · check the calyx and skin for scars or caterpillar holes. Under cover, keep checking leaves out of season as well."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les guides de surveillance du piment distinguent les stades des plants et décrivent les organes à regarder. La pression des ravageurs varie avec l’année, le lieu et l’abri. En été chaud et sec, regarde aussi le revers des feuilles pour les acariens. Un rythme de surveillance s’adapte aux observations sur place.",
+          "en": "Pepper monitoring guides distinguish crop stages and explain which parts to inspect. Pest pressure varies with year, location and growing environment. In hot, dry weather, also check leaf undersides for spider mites. Adjust monitoring to what you observe."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Ravageurs du semis à la floraison",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/general-pests-seedling-through-bloom/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Thrips sur poivron",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/thrips/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Ravageurs du piment",
+            "url": "https://extension.umd.edu/iaa.umd.edu/sites/extension.umd.edu/files/2021-03/Insect%20Pest%20Management%20in%20Peppers.pdf#page=8",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "si-les-ravageurs-reviennent",
       "icon": "magnifier",
       "title": { "fr": "Si les ravageurs reviennent", "en": "If pests come back" },

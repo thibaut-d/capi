@@ -77,9 +77,9 @@ La quatrième passe documente les 1 012 lignes restées à relire. Le registre
 | État | Notions |
 | --- | ---: |
 | Couvertes par un guide existant | 1 481 |
-| Complétées dans les guides | 317 |
-| Partiellement couvertes | 120 |
-| À instruire | 35 |
+| Complétées dans les guides | 346 |
+| Partiellement couvertes | 106 |
+| À instruire | 20 |
 | Ressources, catalogue variétal ou autres chantiers en cours | 36 |
 | Autres cultures | 36 |
 
@@ -89,7 +89,7 @@ Trois compléments issus des fiches de diagnostic sont intégrés aux guides.
 - [Tige noire ou molle](../../packages/content/pages/tige-noire-ou-molle.json) précise quoi observer au collet. La base gonflée et fissurée du poivron cultivé hors sol est distinguée de la lésion humide qui s’étend. Le guide indique quand faire vérifier les racines.
 - [Botrytis](../../packages/content/pages/botrytis.json) ajoute une entrée sur l’attache du fruit. Le pédoncule brun et humide oriente l’observation vers la collerette, la texture et le duvet éventuel. Le guide [Fruits déformés](../../packages/content/pages/fruits-deformes.json) y renvoie.
 
-Les rapprochements partiels et les sujets à instruire totalisent 155 lignes. Les principaux ensembles portent sur le sol vivant, les amendements et la biologie des racines, puis sur l’eau, le climat et la germination. Les recettes et la science du piquant ont été rapprochées des guides et de leurs sources.
+Les rapprochements partiels et les sujets à instruire totalisent 126 lignes. Les principaux ensembles portent sur le sol vivant, les amendements et la biologie des racines, puis sur l’eau et le climat. Les recettes, la science du piquant et les notions de germination ont été rapprochées des guides et de leurs sources.
 
 ## Compléments après le premier rapprochement
 
@@ -201,6 +201,18 @@ Les rapprochements partiels et les sujets à instruire totalisent 155 lignes. Le
 - Les [accords culinaires](../../packages/content/pages/accords-culinaires.json) couvrent les préparations régionales relevées dans le corpus. Quatre photos documentent le jerk en Jamaïque, l’ezme, le tom yum kung et l’ema datshi. Le guide [Quel piment pour quel usage ?](../../packages/content/pages/quel-piment-pour-quel-usage.json) rapproche les variétés de leurs usages frais, cuits et séchés.
 - [Condiments](../../packages/content/pages/condiments.json) renvoie aux procédés publiés pour les jalapeños confits et le miel pimenté. [Sauce fermentée](../../packages/content/pages/sauce-fermentee.json) distingue saumure liquide et salage direct, et explique ce que le pourcentage compare. Les idées de service et la conservation des [pâtes de piment](../../packages/content/pages/pate-et-puree-de-piment.json) sont expliquées séparément.
 - [Séchage](../../packages/content/pages/secher-des-piments.json) distingue le poids sec et le poids du fruit. [Goût et force](../../packages/content/pages/associer-gout-et-force.json) propose de noter l’apparition et la durée du piquant. [Pourquoi un piment pique](../../packages/content/pages/pourquoi-un-piment-pique.json) précise la portée d’une étude d’observation en santé.
+
+## Germination, essais d’amorçage et calendrier
+
+- [Hydroamorçage](../../packages/content/pages/hydropriming.json) distingue les premières racines, la levée et le taux final. Les essais sur l’aloès, l’eau de coco, le moringa et les algues précisent le lot et le témoin lorsqu’il y en a un.
+- Les guides de la [gibbérelline](../../packages/content/pages/ga-et-germination.json) et du [nitrate de potassium](../../packages/content/pages/kno-et-germination.json) situent les essais individuels et combinés, ainsi que les conditions de froid et de salinité. Les dosages des fiches générées ne servent pas de réglages de semis.
+- La [levée](../../packages/content/pages/combien-de-temps-pour-germer.json) reprend l’illustration des graines sombres du rocoto. Le [calendrier](../../packages/content/pages/planifier-sa-saison.json) explique comment échelonner les semis pour une même période de sortie.
+
+## Diagnostic des dégâts sur feuilles, fruits et racines
+
+- [Trous dans les feuilles](../../packages/content/pages/trous-dans-les-feuilles.json) montre les antennes d’un criquet et d’une sauterelle, puis le dos d’un doryphore. Les plantes hôtes aident à distinguer doryphore et criocères. [Fruits déformés](../../packages/content/pages/fruits-deformes.json) donne des indices à vérifier dès la fleur puis sur le fruit jeune.
+- [Quel ravageur ?](../../packages/content/pages/quel-ravageur-reconnaitre-en-un-coup-d-oeil.json) rapproche les pattes fouisseuses de la courtilière et la larve de tipule. Le [guide des chenilles](../../packages/content/pages/chenilles.json) identifie le nom de la noctuelle orientale et indique où confirmer une suspicion.
+- [Prévenir](../../packages/content/pages/prevenir-plutot-que-guerir.json) rythme les observations selon le stade du piment. Le [diagnostic des nématodes](../../packages/content/pages/nematodes.json) relie le choix de rotation à l’espèce et situe Pasteuria. Le guide du [Bt](../../packages/content/pages/bacillus-thuringiensis.json) explique ce que l’ingestion change par rapport à une action par contact.
 
 ## Fiches en dehors du référentiel des guides
 

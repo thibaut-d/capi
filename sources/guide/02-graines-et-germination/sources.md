@@ -411,3 +411,20 @@ Droits : **inspiration seule** (texte réécrit). Aucune marque. Lecture : texte
 - [7 CFR 201.31a](https://www.law.cornell.edu/cfr/text/7/201.31a) — B. Étiquetage d'une graine traitée, mention « Do not use for food ».
 - Tu et coll. 2022 (A, résumé), déjà lu pour « Hydropriming » ; Crossref : aucun retrait pour ce DOI ni pour le chapitre IntechOpen.
 - Tentés sans succès : aucune source lue ne dit si l'étiquette d'une graine amorcée doit l'indiquer, ni comment la reconnaître ; aucun essai lu sur une graine de piment amorcée du commerce semée en pot. Page de la forme « Demande au vendeur » : prudence dite comme telle.
+
+## Germination, essais d’amorçage et calendrier (2026-12-13)
+
+- [Jäkel et Witzler, Comparaison des aides entre quatre Capsicum](https://journaljeai.com/index.php/JEAI/article/view/165) (A) — lu. Droits « inspiration seule ».
+- [Étude de l’amorçage du piment Piquín, Cogent Food & Agriculture](https://www.tandfonline.com/doi/pdf/10.1080/23311932.2018.1550275#page=10) (A) — lu. Droits « inspiration seule ».
+- [Étude de l’amorçage sous stress salin chez deux poivrons](https://www.mdpi.com/2571-8789/8/1/35) (A) — lu. Droits « inspiration seule ».
+- [Biotecnia, Gel d’aloès et levée du habanero Mayapan](https://scielo.org.mx/pdf/biotecnia/v24n1/1665-1456-biotecnia-24-01-116.pdf#page=1) (A) — lu. Droits « inspiration seule ».
+- [Essai de germination à l’eau de coco, Jurnal Ilmu Pertanian dan Perikanan](https://sihojurnal.com/index.php/penarik/article/view/605) (A) — lu. Droits « inspiration seule ».
+- [Essai sur graines âgées de Capsicum frutescens, Jurnal Agrotropika](https://jurnal.fp.unila.ac.id/index.php/JAT/article/view/10496) (A) — lu. Droits « inspiration seule ».
+- [Agronomy Research, Extrait de feuilles de moringa et semis de piment](https://agronomy.emu.ee/wp-content/uploads/2023/05/2023_Agronomy-Research-21S1.pdf#page=158) (A) — lu. Droits « inspiration seule ».
+- [Demirkaya, Extrait d’Ascophyllum sur graines de poivron et d’oignon](https://dergipark.org.tr/en/pub/erciyesfen/article/269758) (A) — lu. Droits « inspiration seule ».
+- [Essai d’acide salicylique sur des semences de poivron, Investigación Agraria](https://scielo.iics.una.py/scielo.php?lng=en&nrm=iso&pid=S2305-06832023000100001&script=sci_arttext) (A) — lu. Droits « inspiration seule ».
+- [Arya et coll., Mélatonine, sérotonine et jeunes piments](https://pubmed.ncbi.nlm.nih.gov/42217426/) (A) — lu. Droits « inspiration seule ».
+- [García-Díaz et coll., Extraction des graines et levée du rocoto](https://revistas.unal.edu.co/index.php/acta_agronomica/article/view/59057) (A) — lu. Droits « inspiration seule ».
+- [University of Maryland Extension, Semis de légumes en intérieur](https://extension.umd.edu/resource/starting-vegetable-seeds-indoors) (B) — lu. Droits « inspiration seule ».
+- [Samarah et coll., Chitosane et levée en essai froid, résumé indexé](https://eurekamag.com/research/071/001/071001696.php) (A) — lu. Droits « inspiration seule ».
+- [Welbaum et Samarah, Comparaison des traitements de semences, ASA-CSSA-SSSA](https://scisoc.confex.com/scisoc/2016am/webprogram/Paper101384.html) (A) — lu. Droits « inspiration seule ».

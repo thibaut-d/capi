@@ -493,3 +493,35 @@ Limites connues : espèces et chiffres américains (coccinelle convergente) ; au
 - [Photo de Gilles San Martin](https://commons.wikimedia.org/wiki/File:Novius_cardinalis_384958920.jpg) — consultée. Licence CC-BY-SA-4.0. Conversion en WebP et recadrage lorsqu’indiqué dans le guide.
 - [Photo de Juan Carlos Fonseca Mata](https://commons.wikimedia.org/wiki/File:Cryptolaemus_montrouzieri_(Coccinellidae)_larva.jpg) — consultée. Licence CC-BY-SA-4.0. Conversion en WebP et recadrage lorsqu’indiqué dans le guide.
 - [Photo de Luc Viatour / Lucnix.be](https://commons.wikimedia.org/wiki/File:Trombidium_holosericeum_2_Luc_Viatour.jpg) — consultée. Licence CC-BY-SA-3.0. Conversion en WebP et recadrage lorsqu’indiqué dans le guide.
+
+## Diagnostic des dégâts sur feuilles, fruits et racines (2026-12-13)
+
+- [UC IPM, Ravageurs du semis à la floraison](https://ipm.ucanr.edu/agriculture/peppers/general-pests-seedling-through-bloom/) (B) — lu. Droits « inspiration seule ».
+- [UC IPM, Thrips sur poivron](https://ipm.ucanr.edu/agriculture/peppers/thrips/) (B) — lu. Droits « inspiration seule ».
+- [University of Maryland Extension, Ravageurs du piment](https://extension.umd.edu/iaa.umd.edu/sites/extension.umd.edu/files/2021-03/Insect%20Pest%20Management%20in%20Peppers.pdf#page=8) (B) — lu. Droits « inspiration seule ».
+- [UC IPM, Criquets au jardin](https://ipm.ucanr.edu/home-and-landscape/grasshoppers/) (B) — lu. Droits « inspiration seule ».
+- [Colorado State University, Criquets en cultures légumières](https://agsci.colostate.edu/agbio/ipm-pests/grasshoppers-in-vegetables/) (B) — lu. Droits « inspiration seule ».
+- [Agriculture et Agroalimentaire Canada, Thrips occidental](https://publications.gc.ca/collections/collection_2013/aac-aafc/A118-10-21-2013-eng.pdf#page=39) (B) — lu. Droits « inspiration seule ».
+- [OEPP, Doryphore et plantes hôtes](https://gd.eppo.int/taxon/LPTNDE/hosts) (B) — lu. Droits « inspiration seule ».
+- [RHS, Criocère du lis](https://www.rhs.org.uk/biodiversity/lily-beetle) (B) — lu. Droits « inspiration seule ».
+- [RHS, Criocère de l’asperge](https://www.rhs.org.uk/biodiversity/asparagus-beetle) (B) — lu. Droits « inspiration seule ».
+- [INRAE, Courtilière commune](https://ephytia.inrae.fr/fr/C/11791/Hypp-encyclopedie-en-protection-des-plantes-Gryllotalpa-gryllotalpa) (B) — lu. Droits « inspiration seule ».
+- [INRAE, Courtilière et galeries en culture légumière](https://ephytia.inrae.fr/fr/C/24969/Tropileg-Courtilliere) (B) — lu. Droits « inspiration seule ».
+- [Colombie-Britannique, Tipules et ravageurs des légumes](https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/agriculture-and-seafood/animal-and-crops/plant-health/gardenguide-15-vegetables.pdf#page=8) (B) — lu. Droits « inspiration seule ».
+- [INRAE, Pucerons et fourmis](https://encyclopedie-pucerons.hub.inrae.fr/pucerons-et-milieu/pucerons-et-fourmis-mutualisme) (B) — lu. Droits « inspiration seule ».
+- [UC IPM, Fourmis](https://ipm.ucanr.edu/home-and-landscape/ants/) (B) — lu. Droits « inspiration seule ».
+- [OEPP, Plantes hôtes de Spodoptera litura](https://gd.eppo.int/taxon/PRODLI/hosts) (B) — lu. Droits « inspiration seule ».
+- [DRIAAF, Noctuelle orientale, fiche d’organisme réglementé](https://driaaf.ile-de-france.agriculture.gouv.fr/IMG/pdf/fiche_litura.pdf#page=1) (B) — lu. Droits « inspiration seule ».
+- [NPIC, Bacillus thuringiensis](https://npic.orst.edu/factsheets/btgen.html) (B) — lu. Droits « inspiration seule ».
+- [University of Connecticut Extension, Beauveria et insectes](https://ipm.cahnr.uconn.edu/using-beauveria-bassiana-for-insect-management/) (B) — lu. Droits « inspiration seule ».
+- [Cornell IPM, Biopesticides](https://cals.cornell.edu/integrated-pest-management/eco-resilience/biocontrol/biocontrol-biology/biopesticides) (B) — lu. Droits « inspiration seule ».
+- [UC IPM, Nématodes du piment](https://ipm.ucanr.edu/agriculture/peppers/nematodes/) (B) — lu. Droits « inspiration seule ».
+- [American Phytopathological Society, Nématodes du piment](https://www.apsnet.org/edcenter/resources/commonnames/Pages/Pepper.aspx) (B) — lu. Droits « inspiration seule ».
+- [University of Florida Extension, Pasteuria penetrans](https://ask.ifas.ufl.edu/publication/IN1228/pdf) (B) — lu. Droits « inspiration seule ».
+- [Mani et coll., Gamme d’hôtes de Pasteuria penetrans](https://masujournal.org/view_journal.php?id=459) (A) — lu. Droits « inspiration seule ».
+- [Shapiro-Ilan et Gaugler, Production de nématodes entomopathogènes](https://academic.oup.com/jimb/article/28/3/137/5989507) (C) — lu. Droits « inspiration seule ».
+- [Photo de Anton Vakulenko](https://commons.wikimedia.org/wiki/File:Colorado_potato_beetle_(Leptinotarsa_decemlineata)2.jpg) — consultée. Licence CC-BY-SA-2.0. Conversion en WebP et recadrage lorsqu’indiqué dans le guide.
+- [Photo de H. Zell](https://commons.wikimedia.org/wiki/File:Gryllotalpa_gryllotalpa_01.JPG) — consultée. Licence CC-BY-SA-3.0. Conversion en WebP et recadrage lorsqu’indiqué dans le guide.
+- [Photo de Katja Schulz](https://commons.wikimedia.org/wiki/File:Crane_Fly_Larva_(29146020524).jpg) — consultée. Licence CC-BY-2.0. Conversion en WebP et recadrage lorsqu’indiqué dans le guide.
+- [Photo de Ryan Hodnett](https://commons.wikimedia.org/wiki/File:Common_Field_Grasshopper_(Chorthippus_brunneus)_-_Kristiansand,_Norway_2021-08-12.jpg) — consultée. Licence CC-BY-SA-4.0. Conversion en WebP et recadrage lorsqu’indiqué dans le guide.
+- [Photo de Friedrich Haag](https://commons.wikimedia.org/wiki/File:001_2010_07_06_Insekten.jpg) — consultée. Licence CC-BY-SA-4.0. Conversion en WebP et recadrage lorsqu’indiqué dans le guide.

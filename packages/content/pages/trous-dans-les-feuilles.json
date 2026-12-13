@@ -135,6 +135,118 @@
       }
     },
     {
+      "id": "criquet-ou-sauterelle",
+      "comparison": [
+        {
+          "image": "guide/trous-dans-les-feuilles/criquet-antenne-courte.webp",
+          "label": {
+            "fr": "Criquet",
+            "en": "Grasshopper"
+          }
+        },
+        {
+          "image": "guide/trous-dans-les-feuilles/sauterelle-antenne-longue.webp",
+          "label": {
+            "fr": "Sauterelle",
+            "en": "Bush-cricket"
+          }
+        }
+      ],
+      "icon": "eye",
+      "title": {
+        "fr": "Criquet ou sauterelle ?",
+        "en": "Grasshopper or bush-cricket?"
+      },
+      "text": {
+        "fr": "De grandes morsures sont possibles. Cherche l’insecte sur le plant avant d’agir.",
+        "en": "These insects can leave large bites. Look for the insect on the plant before acting."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Criquet · antennes plutôt courtes et fortes pattes arrière.",
+            "en": "Grasshopper · relatively short antennae and strong hind legs."
+          },
+          {
+            "fr": "Sauterelle · de longues antennes fines, parfois plus longues que le corps.",
+            "en": "Bush-cricket · long, thin antennae, sometimes longer than its body."
+          },
+          {
+            "fr": "Trou irrégulier · regarde aussi s’il y a une chenille ou des crottes sous la feuille.",
+            "en": "Irregular hole · also look for a caterpillar or droppings beneath the leaf."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM distingue les criquets des sauterelles et des grillons par la longueur des antennes, et décrit des morceaux de feuilles et de fleurs mangés. Beaucoup de plantes sont consommées lors de pullulations. Les feuilles trouées seules ne permettent pas de conclure. Photo de Ryan Hodnett convertie en WebP, photo de Friedrich Haag recadrée.",
+          "en": "UC IPM distinguishes grasshoppers from bush-crickets and crickets by antenna length and describes feeding damage to leaves and flowers. Many plants can be eaten during outbreaks. Holes alone do not identify their cause. Ryan Hodnett photograph converted to WebP and Friedrich Haag photograph cropped."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Criquets au jardin",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/grasshoppers/",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University, Criquets en cultures légumières",
+            "url": "https://agsci.colostate.edu/agbio/ipm-pests/grasshoppers-in-vegetables/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "doryphore-ou-criocere",
+      "image": "guide/trous-dans-les-feuilles/doryphore-adulte.webp",
+      "icon": "eye",
+      "title": {
+        "fr": "Doryphore ou criocère ?",
+        "en": "Potato beetle or lily beetle?"
+      },
+      "text": {
+        "fr": "Regarde la plante et le dos du coléoptère. Les rayures et la plante sur laquelle il mange aident au tri.",
+        "en": "Check the plant and the beetle’s back. The stripes and the plant it is feeding on help with identification."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Doryphore · corps bombé et bandes noires. Regarde aussi les pommes de terre ou les aubergines proches.",
+            "en": "Colorado potato beetle · rounded body and black stripes. Check nearby potatoes or eggplants too."
+          },
+          {
+            "fr": "Criocère du lis · dos rouge vif. Le lis et la fritillaire sont ses hôtes principaux. Le criocère de l’asperge vit sur l’asperge.",
+            "en": "Lily beetle · bright red back. Lilies and fritillaries are its main hosts. The asparagus beetle lives on asparagus."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le doryphore est surtout un ravageur de la pomme de terre. La liste de l’OEPP cite notamment les pommes de terre, les aubergines et des solanacées sauvages. Le piment troué peut aussi porter une altise ou une chenille. Confirme par un insecte qui mange la feuille, ou par plusieurs indices. Photo d’Anton Vakulenko convertie en WebP.",
+          "en": "The Colorado potato beetle is primarily a potato pest. The EPPO list includes potatoes, eggplants and wild nightshades. A pepper with holes may also have flea beetles or caterpillars. Look for an insect feeding on the leaf or several matching signs. Anton Vakulenko photograph converted to WebP."
+        },
+        "sources": [
+          {
+            "label": "OEPP, Doryphore et plantes hôtes",
+            "url": "https://gd.eppo.int/taxon/LPTNDE/hosts",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, Criocère du lis",
+            "url": "https://www.rhs.org.uk/biodiversity/lily-beetle",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, Criocère de l’asperge",
+            "url": "https://www.rhs.org.uk/biodiversity/asparagus-beetle",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "regle-la-grele",
       "icon": "snowflake",
       "title": { "fr": "Si c'est la grêle" },

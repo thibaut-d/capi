@@ -142,6 +142,44 @@
       }
     },
     {
+      "id": "viabilite-des-auxiliaires",
+      "icon": "science",
+      "title": {
+        "fr": "Des nématodes vivants et identifiés",
+        "en": "Live, identified nematodes"
+      },
+      "text": {
+        "fr": "Pour protéger tes plants, commence par identifier le ravageur. Un produit vivant se conserve et s’utilise selon sa notice.",
+        "en": "To protect your plants, first identify the pest. Store and use a living product according to its label."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Identification · lis l’espèce sur l’emballage et vérifie le ravageur visé.",
+            "en": "Identification · read the species on the pack and check the target pest."
+          },
+          {
+            "fr": "Avant usage · vérifie la date, les conditions de transport et de conservation.",
+            "en": "Before use · check the date, transport conditions and storage instructions."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Des élevages de recherche produisent des nématodes dans des insectes hôtes ou en milieu de culture. Les publications distinguent les espèces et la qualité du lot. Une larve trouvée au jardin ne permet pas de confirmer l’espèce ni le nombre de nématodes récoltés.",
+          "en": "Research cultures grow nematodes in insect hosts or in culture media. Papers distinguish species and batch quality. A larva found in the garden cannot establish the identity or number of nematodes it contains."
+        },
+        "sources": [
+          {
+            "label": "Shapiro-Ilan et Gaugler, Production de nématodes entomopathogènes",
+            "url": "https://academic.oup.com/jimb/article/28/3/137/5989507",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
       "id": "duree",
       "icon": "timer",
       "title": { "fr": "Combien de temps ça agit ?" },

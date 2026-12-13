@@ -59,6 +59,48 @@
       }
     },
     {
+      "id": "deux-dates-de-semis",
+      "icon": "calendar",
+      "title": {
+        "fr": "Deux semis, une même sortie",
+        "en": "Two sowings, one move outdoors"
+      },
+      "text": {
+        "fr": "Si un lot est connu pour sa levée lente, sème-le plus tôt. Les autres peuvent démarrer plus tard pour être prêts à la même période.",
+        "en": "If a batch is known to emerge slowly, sow it earlier. Other batches can start later so they are ready around the same time."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Jour de sortie · garde le repère du calendrier et la météo comme point de départ.",
+            "en": "Outdoor date · start from the calendar and actual weather."
+          },
+          {
+            "fr": "Dates de semis · remonte séparément pour chaque lot. Note la variété et la date sur les godets.",
+            "en": "Sowing dates · work backwards separately for each batch. Label the pots with the variety and date."
+          },
+          {
+            "fr": "Si la sortie est repoussée · garde les plants à la lumière et rempote si les racines manquent de place.",
+            "en": "If planting out is delayed · keep seedlings in light and pot on if roots run short of room."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les repères universitaires de production de plants tiennent compte de la date de plantation, de la vitesse de germination et de la croissance des plantules. Un semis trop tôt peut donner des racines à l’étroit. Les repères du sachet et tes observations de levée permettent de corriger les dates les saisons suivantes.",
+          "en": "Extension guidance accounts for planting date, germination speed and seedling growth. Sowing too early can lead to crowded roots. Seed packet guidance and your own records of emergence can refine timing in later seasons."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Semis de légumes en intérieur",
+            "url": "https://extension.umd.edu/resource/starting-vegetable-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "rempoter",
       "icon": "pot",
       "title": { "fr": "Rempote en route" },

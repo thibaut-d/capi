@@ -613,6 +613,74 @@
       }
     },
     {
+      "id": "galeries-ou-larve-grise",
+      "comparison": [
+        {
+          "image": "guide/quel-ravageur-reconnaitre-en-un-coup-d-oeil/courtiliere-de-face.webp",
+          "label": {
+            "fr": "Courtilière",
+            "en": "Mole cricket"
+          }
+        },
+        {
+          "image": "guide/quel-ravageur-reconnaitre-en-un-coup-d-oeil/larve-de-tipule.webp",
+          "label": {
+            "fr": "Larve de tipule",
+            "en": "Crane fly larva"
+          }
+        }
+      ],
+      "icon": "eye",
+      "title": {
+        "fr": "Galeries ou larve grise ?",
+        "en": "Tunnels or a grey larva?"
+      },
+      "text": {
+        "fr": "Si un jeune plant se couche, regarde le collet et les racines. Cherche un animal ou une galerie près des dégâts.",
+        "en": "If a young plant falls over, check the stem base and roots. Look for an animal or tunnel near the damage."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Courtilière · pattes avant larges comme de petites pelles. Son passage dans les galeries peut couper ou déplacer les racines.",
+            "en": "Mole cricket · broad front legs like small spades. Digging can cut or displace roots."
+          },
+          {
+            "fr": "Larve de tipule · corps gris brun, sans pattes apparentes. Les dégâts sont surtout documentés dans l’herbe.",
+            "en": "Crane fly larva · grey-brown body with no visible legs. Damage is documented mainly in grass."
+          },
+          {
+            "fr": "Collet mou et humide · vérifie aussi la fonte ou la pourriture. Un animal trouvé plus loin n’explique pas le plant couché.",
+            "en": "Soft, wet stem base · also check for damping off or rot. An animal found farther away does not explain the collapse."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’INRAE décrit les galeries de la courtilière et les dégâts sur des racines de légumes. Le guide de Colombie-Britannique décrit les larves de tipule et leur préférence pour les graminées, avec des dégâts possibles sur d’autres végétaux. Les signes au pied servent à choisir la suite du diagnostic. Photo de H. Zell convertie en WebP et photo de Katja Schulz recadrée.",
+          "en": "INRAE describes mole cricket tunnels and damage to vegetable roots. British Columbia’s guide describes crane fly larvae, which favour grasses but can damage other plants. Signs at the stem base guide the next checks. H. Zell photograph converted to WebP and Katja Schulz photograph cropped."
+        },
+        "sources": [
+          {
+            "label": "INRAE, Courtilière commune",
+            "url": "https://ephytia.inrae.fr/fr/C/11791/Hypp-encyclopedie-en-protection-des-plantes-Gryllotalpa-gryllotalpa",
+            "grade": "B"
+          },
+          {
+            "label": "INRAE, Courtilière et galeries en culture légumière",
+            "url": "https://ephytia.inrae.fr/fr/C/24969/Tropileg-Courtilliere",
+            "grade": "B"
+          },
+          {
+            "label": "Colombie-Britannique, Tipules et ravageurs des légumes",
+            "url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/agriculture-and-seafood/animal-and-crops/plant-health/gardenguide-15-vegetables.pdf#page=8",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "doute",
       "icon": "shield",
       "title": {

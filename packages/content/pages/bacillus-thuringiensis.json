@@ -143,6 +143,58 @@
       }
     },
     {
+      "id": "ingestion-ou-contact",
+      "icon": "science",
+      "title": {
+        "fr": "Agir par ingestion ou contact",
+        "en": "Action by feeding or contact"
+      },
+      "text": {
+        "fr": "Deux produits biologiques peuvent avoir des cibles et des modes d’action différents. Vérifie le nom, l’insecte visé et l’usage sur l’étiquette.",
+        "en": "Two biological products can have different targets and work in different ways. Check the name, target insect and use on the label."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Bt · l’insecte sensible doit l’avaler. Les variantes n’agissent pas sur les mêmes larves.",
+            "en": "Bt · the susceptible insect must ingest it. Different types act on different larvae."
+          },
+          {
+            "fr": "Beauveria · c’est un champignon. Ses spores commencent par toucher le corps de l’insecte sensible.",
+            "en": "Beauveria · this is a fungus. Its spores first contact the body of a susceptible insect."
+          },
+          {
+            "fr": "Trichoderma et certains Bacillus · d’autres produits servent à gérer des maladies des plantes. Regarde l’usage autorisé du produit précis.",
+            "en": "Trichoderma and some Bacillus · other products address plant diseases. Check the permitted use of the particular product."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le NPIC distingue les types de Bt selon les insectes visés. L’université du Connecticut décrit l’action par contact de Beauveria bassiana. Cornell présente d’autres modes d’action en protection des plantes. Le nom d’un organisme ne suffit pas pour déduire qu’une formulation convient à un ravageur ou à un piment.",
+          "en": "NPIC distinguishes types of Bt by target insect. The University of Connecticut describes how Beauveria bassiana acts by contact. Cornell describes other ways biological products protect crops. An organism’s name alone cannot tell you whether a formulation suits a pest or pepper crop."
+        },
+        "sources": [
+          {
+            "label": "NPIC, Bacillus thuringiensis",
+            "url": "https://npic.orst.edu/factsheets/btgen.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Connecticut Extension, Beauveria et insectes",
+            "url": "https://ipm.cahnr.uconn.edu/using-beauveria-bassiana-for-insect-management/",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell IPM, Biopesticides",
+            "url": "https://cals.cornell.edu/integrated-pest-management/eco-resilience/biocontrol/biocontrol-biology/biopesticides",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "limites",
       "icon": "hourglass",
       "title": {

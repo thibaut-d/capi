@@ -334,6 +334,96 @@
       }
     },
     {
+      "id": "espece-et-rotation",
+      "icon": "science",
+      "title": {
+        "fr": "Quelle espèce dans les racines ?",
+        "en": "Which species is in the roots?"
+      },
+      "text": {
+        "fr": "Des galles indiquent une piste commune à plusieurs nématodes. L’espèce compte pour choisir une rotation ou une variété résistante.",
+        "en": "Galls are a clue shared by several nematodes. The species matters when choosing a rotation or resistant variety."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Meloidogyne · M. incognita, M. hapla et d’autres espèces forment des galles. Leur aspect seul ne donne pas le nom.",
+            "en": "Meloidogyne · M. incognita, M. hapla and other species cause galls. Appearance alone does not give the species."
+          },
+          {
+            "fr": "Autres noms · Pratylenchus peut laisser des lésions. Le laboratoire peut demander du sol en plus des racines.",
+            "en": "Other names · Pratylenchus can leave lesions. The lab may ask for soil as well as roots."
+          },
+          {
+            "fr": "Prévention · pars de plants sains et évite de déplacer la terre d’un secteur atteint. Choisis ensuite la rotation selon les hôtes du nématode confirmé.",
+            "en": "Prevention · start with healthy plants and avoid moving soil from an affected area. Then choose a rotation based on the confirmed nematode’s hosts."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’American Phytopathological Society distingue plusieurs Meloidogyne du piment, les Pratylenchus et d’autres genres. UC IPM rappelle que de nombreuses plantes de rotation sont aussi des hôtes. Une résistance annoncée se rapporte à un nématode donné. Vérifie le nom fourni par le diagnostic et la portée de la résistance avant de choisir la culture suivante.",
+          "en": "The American Phytopathological Society distinguishes several Meloidogyne affecting pepper, Pratylenchus and other genera. UC IPM notes that many rotation crops are also hosts. A listed resistance refers to a particular nematode. Check the diagnosed name and the scope of resistance before choosing the next crop."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Nématodes du piment",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/nematodes/",
+            "grade": "B"
+          },
+          {
+            "label": "American Phytopathological Society, Nématodes du piment",
+            "url": "https://www.apsnet.org/edcenter/resources/commonnames/Pages/Pepper.aspx",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pasteuria-et-cible",
+      "icon": "science",
+      "title": {
+        "fr": "Pasteuria vise certains nématodes",
+        "en": "Pasteuria targets certain nematodes"
+      },
+      "text": {
+        "fr": "Pasteuria penetrans est une bactérie étudiée contre certains nématodes à galles. La souche et le nématode comptent.",
+        "en": "Pasteuria penetrans is a bacterium studied against certain root-knot nematodes. Both the strain and the nematode matter."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Dans les études · les spores adhèrent à des nématodes sensibles. Les résultats varient selon les populations testées.",
+            "en": "In studies · spores attach to susceptible nematodes. Results vary among the populations tested."
+          },
+          {
+            "fr": "Au jardin · commence par identifier les galles et le nématode. Les nématodes auxiliaires de la page voisine visent des insectes.",
+            "en": "In the garden · start with the galls and nematode diagnosis. Beneficial nematodes on the related page target insects."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le profil de l’université de Floride décrit la bactérie et sa relation avec les Meloidogyne. Une étude de gamme d’hôtes montre que l’efficacité ne se déduit pas d’un nom de genre seul. Ce résultat porte sur les populations étudiées et ne constitue pas un traitement de pot universel.",
+          "en": "The University of Florida profile describes the bacterium and its relationship with Meloidogyne. A host range study shows that effectiveness cannot be inferred from the genus name alone. It applies to the populations studied and does not establish a general pot treatment."
+        },
+        "sources": [
+          {
+            "label": "University of Florida Extension, Pasteuria penetrans",
+            "url": "https://ask.ifas.ufl.edu/publication/IN1228/pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Mani et coll., Gamme d’hôtes de Pasteuria penetrans",
+            "url": "https://masujournal.org/view_journal.php?id=459",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
       "id": "apres",
       "icon": "shield",
       "title": {
