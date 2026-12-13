@@ -1,5 +1,17 @@
 # TODO — Chantiers ouverts
 
+## Feuille de route validée le 2026-12-13
+
+Le propriétaire a validé [le bilan et l’ordre de travail](docs/product/bilan-2026-12-13.md).
+Cette liste prime sur les anciennes files d’exécution. Le site est en production
+depuis le 13 décembre (version dcfb09cd, indexation publique activée).
+
+1. Auditer le parcours mobile du premier choix à la récolte et lever les blocages.
+2. Protéger le jardin par export et restauration gratuits, photos comprises.
+3. Reprendre le catalogue, les notices en annexe, les familles et les images.
+4. Consolider les recommandations puis approfondir l’accompagnement et la diffusion.
+
+
 Chantiers de contenu et de modèle, distincts des images ([TODO-IMAGES.md](TODO-IMAGES.md)). Chaque
 chantier a un but, les décisions déjà prises (on ne les rediscute pas), les étapes, les livrables
 et les questions encore ouvertes. Décisions du propriétaire du 2026-09-19, reprises dans
