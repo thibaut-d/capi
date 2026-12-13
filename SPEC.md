@@ -1,6 +1,6 @@
 # SPEC.md — le produit
 
-État au 2026-10-06, après livraison du parcours du jardinier. Ce fichier résume ; l'autorité reste dans les
+État initial du 6 octobre 2026. Mise à jour du 13 décembre 2026 pour le jardin, la sauvegarde et les guides. Ce fichier résume ; l'autorité reste dans les
 documents qu'il cite (AGENTS.md § 2). Une feature non spécifiée ne se construit pas par inférence :
 brainstorming → spec dans `docs/superpowers/specs/` → plan → réalisation, pour chacune.
 
@@ -33,9 +33,9 @@ Numéros et noms de la [spec socle](docs/superpowers/specs/2026-09-16-capi-found
 | 6 | Recommandations quoi / où / quand, expliquées | **socle** : moteur v1, portes A et B (2026-09-28 ; écrans écrits, non vérifiés) — [spec](docs/superpowers/specs/2026-09-27-recommendation-engine-design.md) | `packages/domain/src/recommend` : besoins (`deriveNeeds`), climat et repère nord, saison et chaleur dehors, pot et lumière dedans, verdict, combinaison de moyens, calendrier en quinzaines, classement ; seuils dans `crops/chili.json` (bloc `engine`) ; `refs/climate/engine.json` (669 villes) ; écran `/app/chez-moi` et îlot `FicheChezToi` sur la fiche |
 | 7 | Fiches variétés (dix sections, mode expert) | **socle** | la fiche Carolina Reaper, `/fr/varietes/carolina-reaper` et `/en/…`, depuis `packages/content/varieties/` |
 | 8 | Plants, phases, suivi photo, timeline | **socle** — [parcours](docs/superpowers/specs/2026-09-27-grower-journey-design.md) | semis groupé puis plants individuels, mur « Mes plantes », page d'un plant, phases et moments, déplacement, fin de culture, timeline héritée et photos réduites sans questionnaire |
-| 9 | Sauvegarde fiable : export/import, jamais derrière le paywall | awaiting specification | `navigator.storage.persist()` demandé |
-| 10 | Plant doctor | awaiting specification (secondaire) | — |
-| 11 | Guides : mini-guides visuels, puis le livre | **socle partiel** | parcours « Commencer » et ses pages `planned` (`/fr/guide`, `/fr/guide/commencer`), plan complet dans [guide-plan.md](docs/content/guide-plan.md) |
+| 9 | Sauvegarde gratuite du jardin | **socle** — [sauvegarde](docs/superpowers/specs/2026-12-13-sauvegarde-design.md) | Réglages, export et restauration ZIP v1 jusqu’à 128 Mio, photos et préférences comprises, aperçu avant remplacement |
+| 10 | Plant doctor | **socle** | « Mon plant a un problème » propose 26 entrées illustrées, accessibles depuis le guide et la fiche plant |
+| 11 | Guides visuels et livre | **socle partiel** | 704 articles, 16 chapitres, 25 parcours et 247 étapes. Le livre reste à concevoir. Voir le [bilan](docs/product/bilan-2026-12-13.md). |
 | 12 | Partage externe | awaiting specification (secondaire) | — (images OG non livrées par le socle) |
 | 13 | Accès gratuit / payant | awaiting specification | champ `access` sur le contenu ; tout est gratuit |
 | 14 | Sauvegarde directe Google Drive / iCloud | awaiting specification (ultérieure) | — |

@@ -6,10 +6,16 @@ Le propriétaire a validé [le bilan et l’ordre de travail](docs/product/bilan
 Cette liste prime sur les anciennes files d’exécution. Le site est en production
 depuis le 13 décembre (version dcfb09cd, indexation publique activée).
 
-1. Auditer le parcours mobile du premier choix à la récolte et lever les blocages.
-2. Protéger le jardin par export et restauration gratuits, photos comprises.
-3. Reprendre le catalogue, les notices en annexe, les familles et les images.
-4. Consolider les recommandations puis approfondir l’accompagnement et la diffusion.
+1. Parcours mobile relu à 320 px du premier choix à la récolte. Semis accessible
+   dès le départ, lieu et diagnostic sur la fiche plant, historique du semis conservé.
+2. [Sauvegarde locale gratuite](docs/superpowers/specs/2026-12-13-sauvegarde-design.md)
+   dans les réglages, avec les photos et la progression. ZIP v1 limité à 128 Mio.
+3. [Annexes](docs/content/annexes-catalogue.tsv) et [collections](docs/content/tri-collections.tsv)
+   triées. Poursuivre la confrontation aux sources, en commençant par les cinq
+   dossiers à deux références du bilan. Reprendre ensuite les familles et portraits.
+4. Le choix d’un candidat et le suivi du plant utilisent le même volume individuel.
+   Restent les hypothèses de saison, d’abri et d’éclairage, puis l’accompagnement
+   et la diffusion. Voir le bilan pour les limites et les priorités.
 
 
 Chantiers de contenu et de modèle, distincts des images ([TODO-IMAGES.md](TODO-IMAGES.md)). Chaque
