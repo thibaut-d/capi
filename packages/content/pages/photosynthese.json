@@ -104,6 +104,54 @@
       }
     },
     {
+      "id": "regarder-une-cellule-vegetale",
+      "image": "guide/photosynthese/chloroplastes-elodee.webp",
+      "icon": "science",
+      "title": {
+        "fr": "Regarder une cellule végétale",
+        "en": "Look inside a plant cell"
+      },
+      "text": {
+        "fr": "Au microscope, chaque cellule est bordée par une paroi. Dans une feuille verte, les petits grains verts sont des chloroplastes.",
+        "en": "Under the microscope, each cell has an outer wall. In a green leaf, the small green bodies are chloroplasts."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Paroi et membrane · la paroi donne sa forme à la cellule. À l’intérieur, la membrane règle les échanges.",
+            "en": "Wall and membrane · the wall gives the cell shape. Inside it, the membrane regulates exchanges."
+          },
+          {
+            "fr": "Chloroplastes · ils captent l’énergie de la lumière. La photo montre une feuille d’élodée, une plante aquatique.",
+            "en": "Chloroplasts · they capture light energy. The photo shows a leaf from waterweed, an aquatic plant."
+          },
+          {
+            "fr": "Noyau et vacuole · le noyau contient l’essentiel de l’ADN. La vacuole stocke de l’eau et d’autres substances.",
+            "en": "Nucleus and vacuole · the nucleus contains most of the DNA. The vacuole stores water and other substances."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Des cellules spécialisées forment des tissus. Une feuille réunit entre autres un épiderme, des tissus verts et des nervures. Certaines cellules, comme la plupart de celles des racines, font leur travail sans chloroplastes.",
+          "en": "Specialized cells form tissues. A leaf includes an epidermis, green tissue and veins. Some cells, such as most in roots, do their work without chloroplasts."
+        },
+        "sources": [
+          {
+            "label": "OpenStax Biology 2e, Les cellules eucaryotes",
+            "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells",
+            "grade": "C"
+          },
+          {
+            "label": "OpenStax Biology 2e, Les feuilles",
+            "url": "https://openstax.org/books/biology-2e/pages/30-4-leaves",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
       "id": "quelles-couleurs",
       "image": "guide/photosynthese/spectre-de-la-chlorophylle.webp",
       "icon": "rainbow",
@@ -139,6 +187,53 @@
             "label": "OpenStax, Biology 2e, 8.2 The Light-Dependent Reactions of Photosynthesis",
             "url": "https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis",
             "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-plante-respire-aussi",
+      "icon": "science",
+      "title": {
+        "fr": "La plante respire jour et nuit",
+        "en": "The plant respires day and night"
+      },
+      "text": {
+        "fr": "Les cellules utilisent des sucres pour obtenir de l’énergie. Les feuilles, la tige et les racines respirent aussi quand la lumière s’éteint.",
+        "en": "Cells use sugars to obtain energy. Leaves, stems and roots keep respiring when the light goes out."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "À la lumière · les parties vertes peuvent à la fois produire des sucres par photosynthèse et respirer.",
+            "en": "In light · green parts can make sugars through photosynthesis and respire at the same time."
+          },
+          {
+            "fr": "Dans le noir · la photosynthèse s’arrête faute de lumière. Les cellules continuent de respirer.",
+            "en": "In darkness · photosynthesis stops for lack of light. Cells keep respiring."
+          },
+          {
+            "fr": "Dans le pot · une motte saturée d’eau peut laisser trop peu d’oxygène aux racines.",
+            "en": "In the pot · a waterlogged root ball can leave roots with too little oxygen."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "La respiration aérobie utilise de l’oxygène et rejette du dioxyde de carbone. Les échanges que l’on observe le jour dépendent du solde entre respiration et photosynthèse. La pièce, la cuve et le substrat présentent des conditions différentes.",
+          "en": "Aerobic respiration uses oxygen and releases carbon dioxide. Gas exchange observed during the day depends on the balance between respiration and photosynthesis. A room, a reservoir and a growing mix provide different conditions."
+        },
+        "sources": [
+          {
+            "label": "OpenStax Biology 2e, Énergie des êtres vivants",
+            "url": "https://openstax.org/books/biology-2e/pages/7-1-energy-in-living-systems",
+            "grade": "C"
+          },
+          {
+            "label": "OpenStax Biology 2e, Les feuilles",
+            "url": "https://openstax.org/books/biology-2e/pages/30-4-leaves",
+            "grade": "C"
           }
         ]
       }

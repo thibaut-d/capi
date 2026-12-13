@@ -156,6 +156,53 @@
       }
     },
     {
+      "id": "jours-depuis-semis-ou-repiquage",
+      "icon": "calendar",
+      "title": {
+        "fr": "Des jours depuis quelle date ?",
+        "en": "Days counted from which date?"
+      },
+      "text": {
+        "fr": "Un délai annoncé pour un jalapeño peut commencer au repiquage. Compte séparément les semaines où le jeune plant pousse avant sa sortie.",
+        "en": "A stated time for a jalapeño may start at transplanting. Count the weeks it spends growing before transplant separately."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Départ · cherche si le nombre part du semis, de la levée ou du repiquage.",
+            "en": "Start · check whether days are counted from sowing, emergence or transplant."
+          },
+          {
+            "fr": "Arrivée · vérifie si le premier fruit est vert et à taille de récolte ou mûr dans sa couleur finale.",
+            "en": "Finish · check whether the first fruit is full-sized and green or ripe in its final colour."
+          },
+          {
+            "fr": "Contexte · garde le nom de la variété et les conditions du chiffre. Le froid et le manque de lumière peuvent retarder la récolte.",
+            "en": "Context · keep the variety name and conditions with the number. Cool weather and low light can delay harvest."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’Université du Maryland donne un repère général depuis le repiquage pour des piments doux et forts. Ce repère ne mesure pas le nombre de jours depuis la graine pour un jalapeño précis. Deux chiffres peuvent tous deux être cohérents s’ils ne comptent ni la même phase ni la même récolte.",
+          "en": "The University of Maryland gives a general time from transplanting for sweet and hot peppers. This does not measure days from seed for a specific jalapeño. Two values can make sense if they refer to different stages or harvests."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Cultiver des piments au jardin",
+            "url": "https://extension.umd.edu/resource/growing-peppers-home-garden",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing Peppers",
+            "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "saison-assez-longue",
       "icon": "hourglass",
       "figure": { "value": "3 à 4", "unit": "mois", "label": { "fr": "sans gel" } },

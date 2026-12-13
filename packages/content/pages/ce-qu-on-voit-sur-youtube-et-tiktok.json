@@ -104,6 +104,48 @@
       }
     },
     {
+      "id": "compter-les-origines-independantes",
+      "icon": "search",
+      "title": {
+        "fr": "D’où vient vraiment le chiffre ?",
+        "en": "Where did the number come from?"
+      },
+      "text": {
+        "fr": "Suis la trace d’un chiffre jusqu’à sa mesure. Trois pages qui reprennent le même catalogue renvoient à une seule origine.",
+        "en": "Trace a number back to its measurement. Three pages repeating a catalogue point to a single origin."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Première origine · cherche qui a produit le chiffre, pour quelle variété et dans quelles conditions.",
+            "en": "First origin · check who produced the number, for which variety and in what conditions."
+          },
+          {
+            "fr": "Autre mesure · vérifie si elle vient d’un autre essai ou du même tableau réutilisé.",
+            "en": "Another measurement · see whether it comes from a different trial or repeats the same table."
+          },
+          {
+            "fr": "Autre angle · un semencier peut identifier la lignée, un essai peut mesurer la récolte et un retour de culture peut montrer les conditions.",
+            "en": "Another perspective · a breeder can identify the line, a trial can measure yield and a grower's account can describe conditions."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Un essai publié sur le volume racinaire donne le montage, la plante et la durée. Une fiche qui reprend son résultat peut aider à retrouver l’essai. Les sources complémentaires éclairent différents aspects, tandis qu’une mesure indépendante permet de vérifier un résultat comparable.",
+          "en": "A published root-volume trial identifies the setup, plant and duration. An article repeating its result may help locate the trial. Complementary sources explain different aspects, while independent measurements can verify a comparable result."
+        },
+        "sources": [
+          {
+            "label": "Zakaria et al., Essai de restriction des racines en culture hors sol",
+            "url": "https://onlinelibrary.wiley.com/doi/10.1155/2020/2706937",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
       "id": "un-seul-fruit",
       "icon": "fruit",
       "title": {
@@ -131,6 +173,53 @@
           {
             "label": "Bosland, Coon et Reeves 2012, HortTechnology 22(4)",
             "url": "https://journals.ashs.org/horttech/view/journals/horttech/22/4/article-p534.xml",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "comparer-le-meme-critere",
+      "icon": "search",
+      "title": {
+        "fr": "Comparer le même critère",
+        "en": "Compare the same criterion"
+      },
+      "text": {
+        "fr": "Avant de comparer deux fiches, regarde ce que leurs chiffres mesurent. Le même mot peut recouvrir un point de départ, une unité ou des conditions différentes.",
+        "en": "Before comparing two profiles, check what their numbers measure. The same label can cover different starting points, units or growing conditions."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Durée · compare des jours depuis la même étape jusqu’au même stade du fruit.",
+            "en": "Time · compare days from the same starting point to the same fruit stage."
+          },
+          {
+            "fr": "Récolte · compare un poids par plant au même stade et sur la même durée. La récolte d’une saison peut donner une fourchette plutôt qu’une valeur fixe.",
+            "en": "Yield · compare weight per plant over the same period and at the same stage. A season’s harvest may be better expressed as a range."
+          },
+          {
+            "fr": "Conditions · lumière, température, volume des pots et charge en fruits peuvent modifier le résultat d’une même variété.",
+            "en": "Conditions · light, temperature, pot volume and fruit load can change the outcome for the same variety."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Garde avec le chiffre ce qui a été mesuré, l’échelle et les conditions. Si la fiche donne une estimation, conserve ce statut. Si les méthodes diffèrent trop, les deux chiffres restent lisibles avec leur contexte sans produire de classement.",
+          "en": "Keep the measurement, scale and conditions with the number. If the profile gives an estimate, keep that label. If methods differ too much, both numbers can be read in context without ranking them."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Cultiver des piments au jardin",
+            "url": "https://extension.umd.edu/resource/growing-peppers-home-garden",
+            "grade": "B"
+          },
+          {
+            "label": "Zakaria et al., Essai de restriction des racines en culture hors sol",
+            "url": "https://onlinelibrary.wiley.com/doi/10.1155/2020/2706937",
             "grade": "A"
           }
         ]

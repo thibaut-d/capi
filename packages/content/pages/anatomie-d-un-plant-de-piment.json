@@ -200,6 +200,53 @@
       }
     },
     {
+      "id": "suivre-une-branche",
+      "icon": "leaf",
+      "title": {
+        "fr": "Suivre une branche qui pousse",
+        "en": "Follow a growing branch"
+      },
+      "text": {
+        "fr": "Suis une tige du bas vers le haut. Les feuilles, bourgeons et fleurs s’attachent à des endroits que tu peux repérer.",
+        "en": "Follow a stem upwards. Leaves, buds and flowers attach at points you can pick out."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Nœud · regarde la base d’une feuille. Un bourgeon à cet endroit peut produire une pousse latérale.",
+            "en": "Node · look at the base of a leaf. A bud there can make a side shoot."
+          },
+          {
+            "fr": "Sommet · les jeunes feuilles se forment près de la zone de croissance. Un rameau latéral fait ensuite ses propres nœuds.",
+            "en": "Tip · young leaves form near the growth point. A side shoot then makes nodes of its own."
+          },
+          {
+            "fr": "Fourche · cherche la fleur et compare la suite des deux rameaux. Leur longueur et leur orientation peuvent différer.",
+            "en": "Fork · look for the flower and compare how the two branches continue. Their lengths and directions can differ."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le nœud et le bourgeon axillaire sont des repères communs aux tiges. Les flores décrivent des ramifications et des fleurs axillaires pour le piment cultivé. La forme du pied dépend aussi de la lignée, de la lumière et de la conduite.",
+          "en": "Nodes and axillary buds are common landmarks on stems. Floras describe branching and axillary flowers in cultivated peppers. The plant's shape also depends on the line, light and training."
+        },
+        "sources": [
+          {
+            "label": "OpenStax Biology 2e, Les tiges",
+            "url": "https://openstax.org/books/biology-2e/pages/30-2-stems",
+            "grade": "C"
+          },
+          {
+            "label": "Kew Plants of the World Online, Morphologie de Capsicum annuum",
+            "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:316944-2/general-information",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "la-feuille",
       "icon": "leaf",
       "title": {
@@ -238,6 +285,54 @@
       }
     },
     {
+      "id": "lire-une-feuille-de-pres",
+      "image": "guide/anatomie-d-un-plant-de-piment/feuille-rocoto.webp",
+      "icon": "leaf",
+      "title": {
+        "fr": "Lire une feuille de près",
+        "en": "Read a leaf closely"
+      },
+      "text": {
+        "fr": "Suis la feuille de la tige jusqu’à sa pointe. Tu peux repérer son attache, sa partie plate et le réseau de nervures.",
+        "en": "Follow a leaf from the stem to its tip. You can identify its stalk, flat blade and vein network."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pétiole · il relie le limbe à la tige.",
+            "en": "Petiole · it connects the blade to the stem."
+          },
+          {
+            "fr": "Limbe · c’est la partie plate qui capte la lumière. Regarde dessus et dessous quand une tache apparaît.",
+            "en": "Blade · the flat part catches light. Check above and below when a spot appears."
+          },
+          {
+            "fr": "Nervures · suis la ligne centrale puis les ramifications. Note si le changement de couleur touche les nervures ou seulement les zones entre elles.",
+            "en": "Veins · follow the midrib and branches. Note whether the colour change affects the veins or just the areas between them."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les nervures relient les tissus de transport du plant au limbe. L’épiderme protège la feuille et contient des stomates. Les cellules vertes sous la surface assurent l’essentiel de la photosynthèse.",
+          "en": "Veins connect the plant's transport tissues to the blade. The epidermis protects the leaf and contains stomata. Green cells beneath the surface carry out most photosynthesis."
+        },
+        "sources": [
+          {
+            "label": "OpenStax Biology 2e, Les feuilles",
+            "url": "https://openstax.org/books/biology-2e/pages/30-4-leaves",
+            "grade": "C"
+          },
+          {
+            "label": "Kew Plants of the World Online, Morphologie de Capsicum annuum",
+            "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:316944-2/general-information",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "la-racine",
       "icon": "drop",
       "title": {
@@ -263,6 +358,53 @@
             "label": "University of Minnesota, The Science of Plants (manuel ouvert), 3.3 Roots",
             "url": "https://open.lib.umn.edu/horticulture/chapter/3-3-roots/",
             "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lumiere-gravite-eau-contact",
+      "icon": "leaf",
+      "title": {
+        "fr": "Qu’est-ce qui oriente la pousse ?",
+        "en": "What directs plant growth?"
+      },
+      "text": {
+        "fr": "Observe la tige près d’une fenêtre et une racine dans son support. La lumière, la gravité et l’eau peuvent modifier leur direction de croissance.",
+        "en": "Look at a stem by a window and roots in their growing medium. Light, gravity and water can affect the direction they grow."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Lumière · une tige peut se courber vers la source. Regarde de quel côté s’ouvrent les nouvelles feuilles.",
+            "en": "Light · stems can bend towards the source. Watch where new leaves open."
+          },
+          {
+            "fr": "Gravité et eau · une racine tend à descendre et peut aussi répondre à un écart d’humidité. Les deux signaux peuvent agir ensemble.",
+            "en": "Gravity and water · roots tend to grow downwards and can respond to moisture differences. Both signals can act together."
+          },
+          {
+            "fr": "Contact · toucher ou vent peuvent modifier la croissance sur la durée. L’orientation seule ne suffit pas à reconnaître un problème.",
+            "en": "Touch · contact or wind can alter growth over time. Direction alone cannot identify a problem."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Un tropisme est une croissance orientée par un signal du milieu. La fermeture des stomates sous stress hydrique change les échanges de la feuille, sans être un tropisme. La réponse au contact peut affecter la forme sans réorienter un organe vers le contact.",
+          "en": "A tropism is growth directed by an environmental cue. Stomata closing under water stress changes leaf exchange without being a tropism. A response to touch can affect plant shape without redirecting an organ towards contact."
+        },
+        "sources": [
+          {
+            "label": "OpenStax Biology 2e, Signaux et réponses des plantes",
+            "url": "https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses",
+            "grade": "C"
+          },
+          {
+            "label": "OpenStax Biology 2e, Les feuilles",
+            "url": "https://openstax.org/books/biology-2e/pages/30-4-leaves",
+            "grade": "C"
           }
         ]
       }

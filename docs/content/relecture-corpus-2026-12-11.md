@@ -10,7 +10,7 @@ Le premier rapprochement parcourt les 2 025 lignes. Il utilise les identifiant
 | --- | --- | --- |
 | Démarrer | Cycle de la plante, choix de l’installation et du milieu | [Cycle complet](../../packages/content/pages/le-cycle-complet-du-piment.json), [quel setup pour moi](../../packages/content/pages/quel-setup-pour-moi.json), [choisir son mode de culture](../../packages/content/pages/choisir-son-mode-de-culture.json). |
 | Semer | Étiolation, lumière, levée et gibbérellines | [Plantules qui filent](../../packages/content/pages/eviter-les-plantules-qui-filent.json) pour le geste et la lumière, [lumière et germination](../../packages/content/pages/lumiere-et-germination.json) pour la graine, [GA₃](../../packages/content/pages/ga-et-germination.json) avec ses limites. |
-| Installer | Trous et gravier au fond des pots, fenêtre, piment et animaux | [Choisir son pot](../../packages/content/pages/choisir-son-pot.json), [orientation d’une fenêtre](../../packages/content/pages/orientation-d-une-fenetre.json), [piments forts et animaux](../../packages/content/pages/piments-forts-et-animaux.json). La dernière traite l’exposition au piment. Le cas plus vaste du potager avec des animaux demande une vérification distincte. |
+| Installer | Trous et gravier au fond des pots, fenêtre, piment et animaux | [Choisir son pot](../../packages/content/pages/choisir-son-pot.json), [orientation d’une fenêtre](../../packages/content/pages/orientation-d-une-fenetre.json), [piments forts et animaux](../../packages/content/pages/piments-forts-et-animaux.json). Le guide de sécurité couvre également le compost, les engrais et la protection du bac. |
 | Climat | VPD, zones et calendrier | [VPD](../../packages/content/pages/vpd.json) donne la mesure et ses limites, [quatorze climats](../../packages/content/pages/les-zones-de-culture-du-piment-dans-le-monde-quatorze-climats.json) et [calendrier local](../../packages/content/pages/ma-region-mois-par-mois-le-calendrier-climatique.json) donnent les repères géographiques. |
 | Arroser | Alcalinité et bacs à réserve | [Alcalinité](../../packages/content/pages/alcalinite.json) distingue pH et pouvoir tampon. [Bac auto-irrigant](../../packages/content/pages/bac-auto-irrigant-sip-earthbox.json) couvre la capillarité, la mèche en substrat et le trop-plein. Les variantes de construction de lits surélevés restent à distinguer du principe commun. |
 | Nourrir | Carence ou blocage, signes de manque et d’excès | [Vérifier avant d’agir](../../packages/content/pages/corriger-une-carence-verifier-avant-d-agir.json), [azote](../../packages/content/pages/azote.json) et [phosphore](../../packages/content/pages/phosphore.json). Les références de produits restent une série séparée. |
@@ -76,11 +76,11 @@ La quatrième passe documente les 1 012 lignes restées à relire. Le registre
 
 | État | Notions |
 | --- | ---: |
-| Couvertes par un guide existant | 1 482 |
-| Complétées dans les guides | 438 |
-| Partiellement couvertes | 29 |
-| À instruire | 2 |
-| Ressources, catalogue variétal ou autres chantiers en cours | 38 |
+| Couvertes par un guide existant | 1 485 |
+| Complétées dans les guides | 465 |
+| Partiellement couvertes | 0 |
+| À instruire | 0 |
+| Ressources, catalogue variétal ou autres chantiers en cours | 39 |
 | Autres cultures | 36 |
 
 Trois compléments issus des fiches de diagnostic sont intégrés aux guides.
@@ -89,7 +89,7 @@ Trois compléments issus des fiches de diagnostic sont intégrés aux guides.
 - [Tige noire ou molle](../../packages/content/pages/tige-noire-ou-molle.json) précise quoi observer au collet. La base gonflée et fissurée du poivron cultivé hors sol est distinguée de la lésion humide qui s’étend. Le guide indique quand faire vérifier les racines.
 - [Botrytis](../../packages/content/pages/botrytis.json) ajoute une entrée sur l’attache du fruit. Le pédoncule brun et humide oriente l’observation vers la collerette, la texture et le duvet éventuel. Le guide [Fruits déformés](../../packages/content/pages/fruits-deformes.json) y renvoie.
 
-Les rapprochements partiels et les sujets à instruire totalisent 31 lignes. Les principaux ensembles portent sur la conduite du plant, la récolte, sa biologie et la lecture des chiffres. Les amendements et la fertilisation ont été rapprochés par fonction, par matière et par contexte d’essai. Les recettes, la science du piquant et les notions de germination ont été rapprochées des guides et de leurs sources.
+Au 13 décembre 2026, chaque ligne du référentiel des guides a reçu une décision finale. Les 39 orientations hors intégration au guide comprennent 27 ressources documentaires, 7 sujets suivis dans des chantiers en cours et 5 sujets orientés vers le catalogue variétal. Les 36 lignes d’autres cultures conservent leur affectation. Les amendements et la fertilisation ont été rapprochés par fonction, par matière et par contexte d’essai. Les recettes, la science du piquant et les notions de germination ont été rapprochées des guides et de leurs sources.
 
 ## Compléments après le premier rapprochement
 
@@ -230,13 +230,19 @@ Les rapprochements partiels et les sujets à instruire totalisent 31 lignes. Les
 - [Lumière en croissance](../../packages/content/pages/lumiere-en-croissance.json) explique quoi mesurer selon le stade. [Fructification](../../packages/content/pages/lumiere-en-fructification.json) précise comment comparer les bandes et la plage de mesure. Le [guide de serre](../../packages/content/pages/cultiver-sous-serre.json) rapproche les stades, les écarts jour-nuit et les choix selon les saisons.
 - [VPD](../../packages/content/pages/vpd.json) distingue transpiration et ouverture des stomates. Les guides de [stress chaud](../../packages/content/pages/stress-du-a-la-chaleur.json) et de [stress froid](../../packages/content/pages/stress-du-au-froid.json) expliquent les signes sur les feuilles et les tissus. L’[hivernage](../../packages/content/pages/hiverner-un-piment.json) traite le rocoto à part. Le nom « piment ani » reste dans le registre documentaire, faute d’identité vérifiée.
 
+## Eau, pH et hydroponie
+
+- [Réserves d’eau](../../packages/content/pages/reserve-d-eau-meches-et-ollas.json) et [ollas](../../packages/content/pages/olla.json) distinguent la sortie d’eau, le remplissage et l’humidité autour des racines. Le [guide d’arrosage en terre](../../packages/content/pages/arroser-en-pleine-terre.json) ajoute le contrôle d’un ruban poreux et des micro-asperseurs.
+- [Mesurer le pH](../../packages/content/pages/mesurer-le-ph.json), [correction](../../packages/content/pages/corriger-le-ph-vers-le-bas.json) et [EC](../../packages/content/pages/ec-en-hydroponie.json) expliquent les mesures après brassage, l’alcalinité et les variations du niveau d’eau. Les guides [DWC](../../packages/content/pages/dwc.json), [systèmes hydroponiques](../../packages/content/pages/les-systemes-hydroponiques.json) et [panne de pompe](../../packages/content/pages/panne-de-pompe.json) expliquent le volume utile, la position des racines et l’essai du matériel à l’eau.
+
+## Conduite, biologie, récolte et lecture des fiches
+
+- Le [portrait du jeune plant](../../packages/content/pages/eviter-les-plantules-qui-filent.json) rapproche la tige, les nouvelles feuilles et la motte. Le [guide du rocoto](../../packages/content/pages/le-rocoto-lent-frileux-de-la-chaleur-increvable-en-automne.json) montre un plant fruité et palissé. [Choisir son pot](../../packages/content/pages/choisir-son-pot.json) explique l’effet de sa hauteur sur l’eau qui reste après drainage.
+- L’[anatomie du piment](../../packages/content/pages/anatomie-d-un-plant-de-piment.json) suit la ramification et la feuille. La [photosynthèse](../../packages/content/pages/photosynthese.json) ajoute une micrographie authentique d’élodée et précise la respiration de jour comme de nuit. Le [glossaire](../../packages/content/glossary/) reçoit 28 entrées en français et en anglais, avec des liens vers les guides concernés.
+- La [récolte](../../packages/content/pages/recolter.json) donne un aperçu des essais de machines au champ. Le [calendrier](../../packages/content/pages/planifier-sa-saison.json) distingue délai depuis le semis ou le repiquage, et fruit vert ou mûr. La [lecture des sources](../../packages/content/pages/ce-qu-on-voit-sur-youtube-et-tiktok.json) montre comment vérifier l’origine et comparer à unité et conditions égales.
+
 ## Fiches en dehors du référentiel des guides
 
 L’inventaire contient aussi 886 notices en annexe. Pour les variétés, 715 notices se répartissent en 233 groupes. Le rapprochement avec les identifiants et alias du catalogue donne 190 groupes associés à une fiche en ligne, 42 associés à un identifiant sans fiche et un groupe à identifier. Ce contrôle vérifie la destination possible de la matière. Le contenu de chaque fiche de variété reste à comparer avec ses propres sources.
 
 Les autres annexes rassemblent 161 notices de collections, six planches d’illustrations et quatre documents historiques. Elles relèvent des collections du catalogue ou de la bibliothèque de sources.
-
-### Eau, pH et hydroponie
-
-- [Réserves d’eau](../../packages/content/pages/reserve-d-eau-meches-et-ollas.json) et [ollas](../../packages/content/pages/olla.json) distinguent la sortie d’eau, le remplissage et l’humidité autour des racines. Le [guide d’arrosage en terre](../../packages/content/pages/arroser-en-pleine-terre.json) ajoute le contrôle d’un ruban poreux et des micro-asperseurs.
-- [Mesurer le pH](../../packages/content/pages/mesurer-le-ph.json), [correction](../../packages/content/pages/corriger-le-ph-vers-le-bas.json) et [EC](../../packages/content/pages/ec-en-hydroponie.json) expliquent les mesures après brassage, l’alcalinité et les variations du niveau d’eau. Les guides [DWC](../../packages/content/pages/dwc.json), [systèmes hydroponiques](../../packages/content/pages/les-systemes-hydroponiques.json) et [panne de pompe](../../packages/content/pages/panne-de-pompe.json) expliquent le volume utile, la position des racines et l’essai du matériel à l’eau.

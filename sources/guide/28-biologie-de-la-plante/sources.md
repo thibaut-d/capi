@@ -94,3 +94,38 @@ Réécriture en écrans. Copies de lecture dans `tmp/bio/` et `tmp/co/` (hors gi
 - NMSU H-230, relu pour la nouaison : pas de nouaison sous 55 °F ou au-dessus de 95 °F de moyenne. Page : de-la-fleur-au-fruit.
 
 Tentés sans succès : PMC3652521 (hormones et stomates en sécheresse), page bloquée par un contrôle reCAPTCHA, non citée ; pages OpenStax devinées pour les hormones (31.x, 30.3) : 404 ; Wikipedia Xylem, Phloem et Stoma citées dans la section de départ du domaine, non relues ici. Aucune source lue sur le trajet de la sève ou la croissance du fruit d'un piment fort en pot.
+
+## Lecture du plant, récolte et lexique (2026-12-13)
+
+- [University of Maryland Extension, Choisir des plants à repiquer](https://extension.umd.edu/resource/planting-vegetable-transplants) (B) — lu. Droits « inspiration seule ».
+- [University of Minnesota Extension, Growing Peppers](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peppers) (B) — lu. Droits « inspiration seule ».
+- [ASPCA Animal Poison Control, Sécurité au potager](https://www.aspca.org/news/pets-and-produce-top-tips-vegetable-garden-safety) (B) — lu. Droits « inspiration seule ».
+- [ASPCA Animal Poison Control, Compost et engrais](https://www.aspca.org/news/can-you-dig-it-compost-and-fertilizer-pet-safety-tips) (B) — lu. Droits « inspiration seule ».
+- [Purdue Extension, Hauteur du pot et pores d’un substrat](https://www.extension.purdue.edu/extmedia/HO/HO-287-W.pdf#page=3) (B) — lu. Droits « inspiration seule ».
+- [John Samuels, Le rocoto en culture, The Organic Grower](https://www.eutopiagardens.org/latest/eutopia_biota/images/MD/80982/Capsicum_pubescens-the_Rocoto_Pepper_a_N.pdf#page=3) (C) — lu. Droits « inspiration seule ».
+- [FAO Ecocrop, Capsicum pubescens](https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=4183) (B) — lu. Droits « inspiration seule ».
+- [OpenStax Biology 2e, La méiose](https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis) (C) — lu. Droits « inspiration seule ».
+- [OpenStax Biology 2e, Pollinisation et fécondation](https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization) (C) — lu. Droits « inspiration seule ».
+- [Zakaria et al., Essai de restriction des racines en culture hors sol](https://onlinelibrary.wiley.com/doi/10.1155/2020/2706937) (A) — lu. Droits « inspiration seule ».
+- [New Mexico State University, Essais de récolte mécanique des piments](https://pubs.nmsu.edu/research/horticulture/CTF28/index.html) (A) — lu. Droits « inspiration seule ».
+- [NMSU, rendement commercialisable en essai de récolte mécanique](https://loslunassc.nmsu.edu/documents/2024-Los-Lunas-Annual-Report---Final.pdf#page=21) (A) — lu. Droits « inspiration seule ».
+- [University of Maryland Extension, Cultiver des piments au jardin](https://extension.umd.edu/resource/growing-peppers-home-garden) (B) — lu. Droits « inspiration seule ».
+- [OpenStax Biology 2e, Les tiges](https://openstax.org/books/biology-2e/pages/30-2-stems) (C) — lu. Droits « inspiration seule ».
+- [Kew Plants of the World Online, Morphologie de Capsicum annuum](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:316944-2/general-information) (B) — lu. Droits « inspiration seule ».
+- [OpenStax Biology 2e, Les feuilles](https://openstax.org/books/biology-2e/pages/30-4-leaves) (C) — lu. Droits « inspiration seule ».
+- [OpenStax Biology 2e, Signaux et réponses des plantes](https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses) (C) — lu. Droits « inspiration seule ».
+- [OpenStax Biology 2e, Les cellules eucaryotes](https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells) (C) — lu. Droits « inspiration seule ».
+- [OpenStax Biology 2e, Énergie des êtres vivants](https://openstax.org/books/biology-2e/pages/7-1-energy-in-living-systems) (C) — lu. Droits « inspiration seule ».
+- [European Biochar Certificate, Méthodes d’analyse du biochar](https://www.european-biochar.org/en/ct/8) (C) — lu. Droits « inspiration seule ».
+- [International Biochar Initiative, paramètres des biochars pour le sol](https://biochar-international.org/wp-content/uploads/2023/01/IBI_Biochar_Standards_V2.1_Final.pdf#page=12) (C) — lu. Droits « inspiration seule ».
+- [OpenStax Biology 2e, Les racines](https://openstax.org/books/biology-2e/pages/30-3-roots) (C) — lu. Droits « inspiration seule ».
+- [OpenStax Biology 2e, Reproduction végétative](https://openstax.org/books/biology-2e/pages/32-3-asexual-reproduction) (C) — lu. Droits « inspiration seule ».
+- [NC State Extension, Sols et nutrition des plantes](https://content.ces.ncsu.edu/extension-gardener-handbook/1-soils-and-plant-nutrients) (B) — lu. Droits « inspiration seule ».
+- [University of Illinois Extension, Chlorose](https://extension.illinois.edu/plant-problems/chlorosis) (B) — lu. Droits « inspiration seule ».
+- [Purdue Extension, Cuvette d’arrosage en plantation](https://www.wnit.org/outdoorelements/pdf/1109-tree-planting-tips-from-purdue.pdf#page=4) (B) — lu. Droits « inspiration seule ».
+- [RHS, Ventilation et ombrage des serres](https://www.rhs.org.uk/garden-features/ventilation-and-shading-greenhouses) (C) — lu. Droits « inspiration seule ».
+- [University of Missouri Extension, Solutions nutritives en hydroponie](https://extension.missouri.edu/publications/g6984) (B) — lu. Droits « inspiration seule ».
+- [OpenStax Biology 2e, Nutrition des plantes](https://openstax.org/books/biology-2e/pages/31-1-nutritional-requirements-of-plants) (C) — lu. Droits « inspiration seule ».
+- [rocoto-fruits-palisse](https://commons.wikimedia.org/wiki/File:Ripe-manzanos.jpg) — Adam mckenna, CC-BY-SA-3.0. Photo redimensionnée et convertie en WebP.
+- [feuille-rocoto](https://commons.wikimedia.org/wiki/File:Rocoto_Pepper_Plant.jpg) — Horticulturalist RJ, CC-BY-SA-4.0. Photo recadrée et convertie en WebP.
+- [chloroplastes-elodee](https://commons.wikimedia.org/wiki/File:Chloroplasts_-_Microscopic_view_of_Elodea_canadensis.jpg) — Juan Carlos Fonseca Mata, CC-BY-SA-4.0. Photo redimensionnée et convertie en WebP.

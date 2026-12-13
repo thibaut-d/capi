@@ -92,6 +92,53 @@
       }
     },
     {
+      "id": "comparer-deux-biochars",
+      "icon": "search",
+      "title": {
+        "fr": "Comparer deux sacs de biochar",
+        "en": "Compare two bags of biochar"
+      },
+      "text": {
+        "fr": "Lis ce qui a été analysé sur chaque produit. Deux sacs de biochar peuvent avoir un pH, des sels et des tailles de grains différents.",
+        "en": "Check what has been tested for each product. Two biochars can differ in pH, salts and particle size."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Origine · cherche la matière utilisée, le lot et l’usage prévu au jardin.",
+            "en": "Origin · check the source material, batch and stated gardening use."
+          },
+          {
+            "fr": "Analyse · compare le pH, la teneur en sels et les contaminants recherchés, avec leurs unités.",
+            "en": "Analysis · compare pH, salt content and contaminants tested, with their units."
+          },
+          {
+            "fr": "Essai · vérifie la dose, le milieu et si le biochar était mélangé à du compost ou apporté seul.",
+            "en": "Trial · check the amendment rate, growing medium and whether the biochar was mixed with compost or applied alone."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les méthodes EBC et le référentiel IBI distinguent les caractéristiques du produit et la recherche de contaminants. Une fiche d’analyse aide à choisir une matière, tandis qu’un essai décrit son effet dans un contexte précis. Un résultat sur un biochar ne donne pas une dose pour chaque sac.",
+          "en": "EBC methods and the IBI standard distinguish product characteristics from testing for contaminants. A report helps identify a material, while a trial records its effect in a particular setting. A result for one biochar does not establish a dose for every bag."
+        },
+        "sources": [
+          {
+            "label": "European Biochar Certificate, Méthodes d’analyse du biochar",
+            "url": "https://www.european-biochar.org/en/ct/8",
+            "grade": "C"
+          },
+          {
+            "label": "International Biochar Initiative, paramètres des biochars pour le sol",
+            "url": "https://biochar-international.org/wp-content/uploads/2023/01/IBI_Biochar_Standards_V2.1_Final.pdf#page=12",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
       "id": "charger",
       "icon": "search",
       "title": { "fr": "Faut-il le « charger » ?" },

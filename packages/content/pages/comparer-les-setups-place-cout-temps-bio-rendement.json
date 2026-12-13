@@ -381,6 +381,48 @@
       }
     },
     {
+      "id": "rendement-par-plant-ou-par-surface",
+      "icon": "science",
+      "title": {
+        "fr": "Récolte par plant ou surface ?",
+        "en": "Yield per plant or area?"
+      },
+      "text": {
+        "fr": "Un plant compact laisse de la place pour d’autres pots. Pour comparer deux installations, compare aussi le poids des fruits récoltés sur toute la surface.",
+        "en": "A compact plant leaves room for more pots. To compare two setups, also compare fruit weight across the whole growing area."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Par plant · relève le nombre de plants et le poids moyen de fruits.",
+            "en": "Per plant · track plant count and mean fruit weight per plant."
+          },
+          {
+            "fr": "Par surface · vérifie quelle surface est comptée, feuilles comprises, puis compare sur la même durée et au même stade de récolte.",
+            "en": "Per area · check which space is counted, including canopy spread, then compare over the same period and harvest stage."
+          },
+          {
+            "fr": "Pots · plus de plants changent aussi le volume de racines disponible et la lumière que chacun reçoit.",
+            "en": "Pots · more plants also change the root volume and light each plant can access."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L’essai de Zakaria compare deux volumes racinaires avec un plant par colonne. Il indique une baisse du rendement par plant dans la colonne étroite. Il ne mesure pas ce que rapporterait un plus grand nombre de plants serrés, ni le gain d’un bac partagé.",
+          "en": "Zakaria's trial compares two rooting volumes with one plant per column. It reports lower yield per plant in the narrow column. It does not measure what more plants packed together would yield or the gain from a shared bed."
+        },
+        "sources": [
+          {
+            "label": "Zakaria et al., Essai de restriction des racines en culture hors sol",
+            "url": "https://onlinelibrary.wiley.com/doi/10.1155/2020/2706937",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
       "id": "securite",
       "icon": "shield",
       "title": {
