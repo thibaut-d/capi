@@ -4262,3 +4262,73 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Écran : choisir-son-support-de-germination / fibre-de-coco
 - Taille : 900 × 1200
 - Sujet : Les alvéoles d’une plaque de semis sont remplies de fibre de coco brune.
+
+## Ravageurs, auxiliaires et pollinisation · 2026-12-14
+
+33 écrans enrichis dans 23 cours, dont 15 sans illustration auparavant. Crédits et licences au manifeste.
+
+### guide/chenilles/dejection-fraiche.webp
+- Statut : done — CC-BY-2.0 · Katja Schulz
+- Écran : chenilles / chercher
+- Taille : 1200 × 900
+- Sujet : Une déjection de chenille vert sombre et brillante, vue de très près sur un fond brun.
+
+### guide/chenilles/dejection-seche.webp
+- Statut : done — CC-BY-2.0 · Katja Schulz
+- Écran : chenilles / chercher
+- Taille : 1200 × 900
+- Sujet : Gros plan d’une déjection sèche de chenille, brune et striée, sur une feuille verte.
+
+### guide/mineuses/asclepiade.webp
+- Statut : done — CC-BY-SA-4.0 · Beatriz Moisset
+- Écran : mineuses / la-bete
+- Taille : 1200 × 900
+- Sujet : Plusieurs galeries pâles et sinueuses de Liriomyza asclepiadis sur une feuille d’asclépiade.
+
+### guide/mineuses/larve.webp
+- Statut : done — CC-BY-SA-4.0 · Beatriz Moisset
+- Écran : mineuses / la-bete
+- Taille : 1107 × 1001
+- Sujet : Larve jaune translucide de Liriomyza asclepiadis sur une feuille d’asclépiade, en très gros plan.
+
+### guide/sphinx-et-grosses-chenilles/repas.webp
+- Statut : done — CC-BY-SA-4.0 · Adam Bishop
+- Écran : sphinx-et-grosses-chenilles / ce-qu-elle-mange
+- Taille : 900 × 1200
+- Sujet : Une grande chenille verte de sphinx du tabac mange le feuillage d’un piment. Une tige dénudée passe devant elle.
+
+### guide/biodiversite-et-auxiliaires-au-jardin/fourmis.webp
+- Statut : done — CC-BY-SA-3.0 · Mlogic
+- Écran : biodiversite-et-auxiliaires-au-jardin / fourmis-et-miellat, auxiliaires-coccinelles-chrysopes / les-garder
+- Taille : 800 × 1200
+- Sujet : Des fourmis noires circulent parmi les pucerons serrés le long d’une tige.
+
+### guide/biodiversite-et-auxiliaires-au-jardin/larve-syrphe.webp
+- Statut : done — CC-BY-SA-4.0 · Beatriz Moisset
+- Écran : biodiversite-et-auxiliaires-au-jardin / syrphes-sur-fleurs-et-pucerons, pucerons / allies
+- Taille : 1200 × 900
+- Sujet : Gros plan d’une larve de syrphe américain, Eupeodes americanus, qui mange un puceron jaune sur une feuille.
+
+### guide/biodiversite-et-auxiliaires-au-jardin/syrphe.webp
+- Statut : done — CC-BY-SA-3.0 · ArtMechanic
+- Écran : biodiversite-et-auxiliaires-au-jardin / syrphes-sur-fleurs-et-pucerons
+- Taille : 750 × 575
+- Sujet : Un syrphe ceinturé adulte, Episyrphus balteatus, posé sur une fleur orange, ailes écartées.
+
+### guide/auxiliaires-coccinelles-chrysopes/oeufs-coccinelle.webp
+- Statut : done — CC-BY-SA-2.0 · Gilles San Martin
+- Écran : auxiliaires-coccinelles-chrysopes / oeufs-et-cocons
+- Taille : 1200 × 803
+- Sujet : Gros plan d’un groupe d’œufs jaune orangé de coccinelle à sept points, dressés côte à côte.
+
+### guide/auxiliaires-coccinelles-chrysopes/oeufs-chrysope.webp
+- Statut : done — CC-BY-SA-4.0 · Antonios Tsolis
+- Écran : auxiliaires-coccinelles-chrysopes / oeufs-et-cocons
+- Taille : 1200 × 900
+- Sujet : De petits œufs blancs de chrysope pendent sous une feuille étroite, chacun au bout d’un fil fin.
+
+### guide/limaces-et-escargots/escargot.webp
+- Statut : done — CC-BY-4.0 · Holger Krisp
+- Écran : limaces-et-escargots / la-bete
+- Taille : 960 × 640
+- Sujet : Un escargot petit-gris de profil, avec une coquille brune en spirale et des tentacules déployés.

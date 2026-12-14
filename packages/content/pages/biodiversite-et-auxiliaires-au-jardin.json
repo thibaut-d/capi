@@ -38,6 +38,22 @@
   "screens": [
     {
       "id": "les-allies",
+      "comparison": [
+        {
+          "image": "organisms/coccinelle/hero.webp",
+          "label": {
+            "fr": "Larve de coccinelle",
+            "en": "Ladybird larva"
+          }
+        },
+        {
+          "image": "organisms/chrysope/hero.webp",
+          "label": {
+            "fr": "Larve de chrysope",
+            "en": "Lacewing larva"
+          }
+        }
+      ],
       "icon": "ornamental",
       "title": {
         "fr": "Des alliés dans le jardin"
@@ -240,6 +256,22 @@
     },
     {
       "id": "syrphes-sur-fleurs-et-pucerons",
+      "comparison": [
+        {
+          "image": "guide/biodiversite-et-auxiliaires-au-jardin/syrphe.webp",
+          "label": {
+            "fr": "Syrphe ceinturé adulte",
+            "en": "Adult marmalade hoverfly"
+          }
+        },
+        {
+          "image": "guide/biodiversite-et-auxiliaires-au-jardin/larve-syrphe.webp",
+          "label": {
+            "fr": "Larve de syrphe américain",
+            "en": "American hoverfly larva"
+          }
+        }
+      ],
       "icon": "eye",
       "title": {
         "fr": "Syrphes près des fleurs",
@@ -365,6 +397,7 @@
     },
     {
       "id": "fourmis-et-miellat",
+      "image": "guide/biodiversite-et-auxiliaires-au-jardin/fourmis.webp",
       "icon": "eye",
       "title": {
         "fr": "Où vont les fourmis ?",

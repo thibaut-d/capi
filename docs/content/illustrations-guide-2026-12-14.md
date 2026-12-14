@@ -1,6 +1,6 @@
 # Illustrations des cours du guide · 14 décembre 2026
 
-Sur 704 cours publiés, **481 ont au moins un écran illustré** et 223 n’ont ni image ni comparaison. Un comparatif compte pour un seul écran. Le décompte exclut les pictogrammes, les chiffres clés et les fiches liées. Les 912 fichiers du manifeste ont été recherchés dans le paquet de contenu et les répertoires publics. Fichiers absents au moment du relevé : 0.
+Sur 704 cours publiés, **496 ont au moins un écran illustré** et 208 n’ont ni image ni comparaison. Un comparatif compte pour un seul écran. Le décompte exclut les pictogrammes, les chiffres clés et les fiches liées. Les 923 fichiers du manifeste ont été recherchés dans le paquet de contenu et les répertoires publics. Fichiers absents au moment du relevé : 0.
 
 ## Depuis le [relevé du 13 décembre](illustrations-guide-2026-12-13.md)
 
@@ -15,12 +15,18 @@ Sur 704 cours publiés, **481 ont au moins un écran illustré** et 223 n’ont 
 
 Le cadrage est illustré par un exemple généré. La feuille échancrée sert à montrer le geste photographique, sans suggérer de diagnostic. Les vues de l’adulte et de la larve d’aleurode sont des photos libres de la même espèce, Trialeurodes vaporariorum, à des grossissements différents.
 
+### Troisième passage du 14 décembre
+
+33 écrans enrichis dans 23 cours dont 15 jusque-là sans illustration. Les dix comparaisons incluent les déjections fraîches et sèches de chenilles, les galeries et les trous, les œufs de deux auxiliaires, les larves prédatrices et les stades de la fleur. Onze photos libres ajoutées, vingt images réutilisées.
+
+Les galeries et la larve de mineuse montrent Liriomyza asclepiadis sur asclépiade à des grossissements différents. Les photos ne permettent pas de suivre une même larve. Le syrphe adulte et la larve sont de deux espèces différentes, indiquées dans les légendes.
+
 ## Prochaines priorités
 
 | Cours | Question à résoudre | Illustration utile |
 | --- | --- | --- |
 | Mineuses | Comment suivre le trajet de la larve ? | Feuille entière puis gros plan du bout de la galerie sur la même feuille. |
-| Chenilles | Quels indices chercher avant de les voir ? | Deux photos réelles, bord rongé et déjections. |
+| Limaces et escargots | Comment reconnaître une trace après leur passage ? | Traînée de mucus en lumière rasante et vue du même support sec. |
 | Reconnaître une maladie | Comment montrer la taille et la position du problème ? | Vraies photos du même plant, d’une feuille retournée et du détail avec une règle. |
 | Photographier ses plantes | Comment donner une échelle ? | Une pièce ou une règle photographiée dans le plan de la feuille. |
 | Nettoyer un système | Que reste-t-il dans les recoins ? | Même coude de tuyau avant puis après nettoyage. |
@@ -29,18 +35,15 @@ Le cadrage est illustré par un exemple généré. La feuille échancrée sert �
 
 ## Cours longs avec un seul écran illustré
 
-19 cours de neuf écrans ou plus. Chercher un deuxième geste ou un état à comparer.
+16 cours de neuf écrans ou plus. Chercher un deuxième geste ou un état à comparer.
 
-- [Biodiversité et auxiliaires au jardin](../../packages/content/pages/biodiversite-et-auxiliaires-au-jardin.json) · 13 écrans
 - [Bioponie : hydroponie organique](../../packages/content/pages/bioponie-hydroponie-organique.json) · 9 écrans
-- [Chenilles](../../packages/content/pages/chenilles.json) · 9 écrans
 - [Cultiver sous serre](../../packages/content/pages/cultiver-sous-serre.json) · 9 écrans
 - [Drain-to-waste : la solution n'est servie qu'une fois](../../packages/content/pages/drain-to-waste.json) · 10 écrans
 - [Acide gibbérellique (GA₃) et germination](../../packages/content/pages/ga-et-germination.json) · 9 écrans
 - [Nitrate de potassium (KNO₃) et germination](../../packages/content/pages/kno-et-germination.json) · 9 écrans
 - [La lumière quand le piment grandit](../../packages/content/pages/lumiere-en-croissance.json) · 9 écrans
 - [Maladies bactériennes](../../packages/content/pages/maladies-bacteriennes.json) · 9 écrans
-- [Mineuses](../../packages/content/pages/mineuses.json) · 9 écrans
 - [Nématodes auxiliaires](../../packages/content/pages/nematodes-auxiliaires.json) · 9 écrans
 - [Nettoyer un système](../../packages/content/pages/nettoyer-un-systeme.json) · 9 écrans
 - [Olla](../../packages/content/pages/olla.json) · 9 écrans
@@ -55,14 +58,13 @@ Le cadrage est illustré par un exemple généré. La feuille échancrée sert �
 
 Les cours les plus longs ouvrent chaque rubrique.
 
-### 01 bases (11)
+### 01 bases (10)
 
 - [Planifier sa saison](../../packages/content/pages/planifier-sa-saison.json) · 9 écrans
 - [Combien ça coûte de cultiver un piment ?](../../packages/content/pages/combien-ca-coute-de-cultiver-un-piment.json) · 8 écrans
 - [Comparer les setups : place, coût, temps, bio, rendement](../../packages/content/pages/comparer-les-setups-place-cout-temps-bio-rendement.json) · 8 écrans
 - [Copier une technique d'un autre substrat : les pièges](../../packages/content/pages/copier-une-technique-d-un-autre-substrat-les-pieges.json) · 8 écrans
 - [Cultiver avec un enfant](../../packages/content/pages/cultiver-avec-un-enfant.json) · 8 écrans
-- [Du cannabis au piment : même tente, autre plante](../../packages/content/pages/du-cannabis-au-piment-meme-tente-autre-plante.json) · 8 écrans
 - [Les piments increvables : qui résiste à quoi ?](../../packages/content/pages/les-piments-increvables-qui-resiste-a-quoi.json) · 8 écrans
 - [Quand semer ?](../../packages/content/pages/quand-semer.json) · 8 écrans
 - [Déguster et noter un piment](../../packages/content/pages/deguster-et-noter-un-piment.json) · 7 écrans
@@ -99,7 +101,7 @@ Les cours les plus longs ouvrent chaque rubrique.
 - [Écart jour-nuit et étirement (DIF)](../../packages/content/pages/ecart-jour-nuit-et-etirement-dif.json) · 6 écrans
 - [PPF et efficacité d'une lampe : de la puce aux µmol/J](../../packages/content/pages/ppf-et-efficacite-d-une-lampe-mol-j.json) · 4 écrans
 
-### 07 temperature humidite et climat (22)
+### 07 temperature humidite et climat (21)
 
 - [Les zones de culture du piment dans le monde : quatorze climats](../../packages/content/pages/les-zones-de-culture-du-piment-dans-le-monde-quatorze-climats.json) · 9 écrans
 - [Rustique, ça veut dire quoi ?](../../packages/content/pages/resister-a-un-gel-leger-ce-que-rustique-veut-dire-pour-un-piment.json) · 9 écrans
@@ -116,7 +118,6 @@ Les cours les plus longs ouvrent chaque rubrique.
 - [Cultiver en climat subtropical humide et méditerranéen intérieur (Marseille, Rome, Madrid, plaine du Pô, New York)](../../packages/content/pages/cultiver-en-climat-subtropical-humide-et-mediterraneen-interieur-marseille-rome-madrid-plaine-du-po-new-york.json) · 8 écrans
 - [Cultiver en climat tempéré de plaine (Paris, Lyon, Alsace, Allemagne, Suisse, Autriche)](../../packages/content/pages/cultiver-en-climat-tempere-de-plaine-paris-lyon-alsace-allemagne-suisse-autriche.json) · 8 écrans
 - [Cultiver en climat tropical d’altitude (Mexico, Bogotá, Nairobi, São Paulo)](../../packages/content/pages/cultiver-en-climat-tropical-d-altitude-mexico-bogota-nairobi-sao-paulo.json) · 8 écrans
-- [Cultiver en climat tropical de plaine (Bangkok, Lagos, Manaus, La Havane)](../../packages/content/pages/cultiver-en-climat-tropical-de-plaine-bangkok-lagos-manaus-la-havane.json) · 8 écrans
 - [Cultiver en moyenne montagne (Massif central, Vosges, Jura, Préalpes)](../../packages/content/pages/cultiver-en-moyenne-montagne-massif-central-vosges-jura-prealpes.json) · 8 écrans
 - [Réussir le piment en climat frais : les règles d’or](../../packages/content/pages/reussir-le-piment-en-climat-frais-les-regles-d-or.json) · 8 écrans
 - [Saison courte](../../packages/content/pages/saison-courte.json) · 8 écrans
@@ -140,7 +141,7 @@ Les cours les plus longs ouvrent chaque rubrique.
 - [mS/cm, ppm 500, ppm 700 : les unités de l'EC](../../packages/content/pages/ms-cm-ppm-500-ppm-700-les-unites-de-l-ec.json) · 6 écrans
 - [pH trop bas](../../packages/content/pages/ph-trop-bas.json) · 6 écrans
 
-### 10 nutrition (24)
+### 10 nutrition (23)
 
 - [Phosphore](../../packages/content/pages/phosphore.json) · 10 écrans
 - [Calcium](../../packages/content/pages/calcium.json) · 9 écrans
@@ -152,7 +153,6 @@ Les cours les plus longs ouvrent chaque rubrique.
 - [Manganèse](../../packages/content/pages/manganese.json) · 8 écrans
 - [Nickel, silicium et autres éléments discrets](../../packages/content/pages/nickel-silicium-et-autres-elements-discrets.json) · 8 écrans
 - [Potassium](../../packages/content/pages/potassium.json) · 8 écrans
-- [Soufre](../../packages/content/pages/soufre.json) · 8 écrans
 - [Zinc](../../packages/content/pages/zinc.json) · 8 écrans
 - [Azote](../../packages/content/pages/azote.json) · 7 écrans
 - [Chlore](../../packages/content/pages/chlore.json) · 7 écrans
@@ -176,19 +176,17 @@ Les cours les plus longs ouvrent chaque rubrique.
 - [Fréquence d'arrosage en coco](../../packages/content/pages/frequence-d-arrosage-en-coco.json) · 6 écrans
 - [Concevoir une alimentation par mèches sous une étagère basse](../../packages/content/pages/concevoir-une-alimentation-par-meches-sous-une-etagere-basse.json) · 5 écrans
 
-### 13 living soil et no till (26)
+### 13 living soil et no till (24)
 
 - [Trichoderma et bactéries utiles](../../packages/content/pages/trichoderma-et-bacteries-utiles.json) · 10 écrans
 - [Les bactéries du sol](../../packages/content/pages/les-bacteries-du-sol.json) · 9 écrans
 - [Les erreurs du débutant en sol vivant](../../packages/content/pages/les-erreurs-du-debutant-en-sol-vivant.json) · 9 écrans
 - [Couverts végétaux](../../packages/content/pages/couverts-vegetaux.json) · 8 écrans
-- [Jaunissement en sol vivant](../../packages/content/pages/jaunissement-en-sol-vivant-eau-biologie-ou-azote.json) · 8 écrans
 - [Le calendrier d’un sol vivant](../../packages/content/pages/le-calendrier-d-un-sol-vivant-top-dressing-chop-and-drop-reamendement-analyse.json) · 8 écrans
 - [Le sol vivant, méthode paresseuse : ce qu’on ne fait plus](../../packages/content/pages/le-sol-vivant-methode-paresseuse-ce-qu-on-ne-fait-plus.json) · 8 écrans
 - [Ramasser ses amendements dehors sans ramener de parasites](../../packages/content/pages/ramasser-ses-amendements-dehors-sans-ramener-de-parasites.json) · 8 écrans
 - [Rapport carbone / azote](../../packages/content/pages/rapport-carbone-azote.json) · 8 écrans
 - [Sol vivant à petit budget : luzerne, ortie, vers et paillage](../../packages/content/pages/sol-vivant-a-petit-budget-luzerne-ortie-vers-et-paillage.json) · 8 écrans
-- [Sol vivant et hivernage](../../packages/content/pages/sol-vivant-et-hivernage-garder-le-meme-sol-et-la-meme-plante.json) · 8 écrans
 - [Plantes amendantes](../../packages/content/pages/plantes-amendantes.json) · 7 écrans
 - [Quand ne pas réamender ?](../../packages/content/pages/quand-ne-pas-reamender.json) · 7 écrans
 - [Sol vivant et cannabis : ce qui change](../../packages/content/pages/sol-vivant-pour-piments-ce-qui-change-par-rapport-au-cannabis.json) · 7 écrans
@@ -205,16 +203,13 @@ Les cours les plus longs ouvrent chaque rubrique.
 - [Pourquoi choisir un sol vivant ?](../../packages/content/pages/pourquoi-le-sol-vivant-trois-motivations-le-bio-et-le-gout-la-tranquillite-le-cout.json) · 6 écrans
 - [Un sol qui produit depuis cinq ans : que faire ? Rien, ou presque](../../packages/content/pages/un-sol-qui-produit-depuis-cinq-ans-que-faire-rien-ou-presque.json) · 5 écrans
 
-### 14 hydroponie (9)
+### 14 hydroponie (6)
 
-- [Ce que l’amateur peut copier de la serre industrielle](../../packages/content/pages/ce-que-l-amateur-peut-copier-de-la-serre-industrielle.json) · 8 écrans
 - [EC en hydroponie](../../packages/content/pages/ec-en-hydroponie.json) · 8 écrans
 - [Hydroponie dans une bouteille recyclée](../../packages/content/pages/hydroponie-dans-une-bouteille-recyclee.json) · 8 écrans
 - [Rendements par système : ce que disent les études](../../packages/content/pages/rendements-par-systeme-ce-que-disent-les-etudes.json) · 8 écrans
 - [Sacs de coco et laine de roche en serre : la fertigation à grande échelle](../../packages/content/pages/sacs-de-coco-et-laine-de-roche-en-serre-la-fertigation-a-grande-echelle.json) · 8 écrans
-- [Serre high-tech : climat, CO₂, lumière d’appoint, pollinisation par bourdons](../../packages/content/pages/serre-high-tech-climat-co2-lumiere-d-appoint-pollinisation-par-bourdons.json) · 8 écrans
 - [Comment on cultive le piment en serre industrielle](../../packages/content/pages/comment-on-cultive-le-piment-en-serre-industrielle.json) · 7 écrans
-- [Mini-hydroponie de comptoir](../../packages/content/pages/mini-hydroponie-de-comptoir.json) · 7 écrans
 - [Vermiponie](../../packages/content/pages/vermiponie.json) · 7 écrans
 
 ### 15 pleine terre et sol (10)
@@ -252,11 +247,6 @@ Les cours les plus longs ouvrent chaque rubrique.
 - [LST : plier plutôt que couper](../../packages/content/pages/lst-plier-plutot-que-couper.json) · 7 écrans
 - [Taille et précocité](../../packages/content/pages/taille-et-precocite.json) · 7 écrans
 - [Supercropping](../../packages/content/pages/supercropping.json) · 5 écrans
-
-### 18 fleurs et pollinisation (2)
-
-- [Température et pollen](../../packages/content/pages/temperature-et-pollen.json) · 8 écrans
-- [Autofertilité, allogamie, auto-incompatibilité](../../packages/content/pages/autofertilite-allogamie-auto-incompatibilite.json) · 6 écrans
 
 ### 19 fructification et maturation (3)
 
@@ -309,14 +299,10 @@ Les cours les plus longs ouvrent chaque rubrique.
 - [Brûlure de vent](../../packages/content/pages/brulure-de-vent.json) · 6 écrans
 - [Feuilles qui tombent](../../packages/content/pages/feuilles-qui-tombent.json) · 6 écrans
 
-### 24 maladies ravageurs lutte (6)
+### 24 maladies ravageurs lutte (2)
 
-- [Huile de neem](../../packages/content/pages/huile-de-neem.json) · 8 écrans
-- [Savon noir et savons insecticides](../../packages/content/pages/savon-noir-et-savons-insecticides.json) · 7 écrans
 - [Hygiène du matériel](../../packages/content/pages/hygiene-du-materiel.json) · 6 écrans
-- [Mettre un nouveau plant en quarantaine](../../packages/content/pages/mettre-un-nouveau-plant-en-quarantaine.json) · 6 écrans
 - [Rotation des traitements](../../packages/content/pages/rotation-des-traitements.json) · 6 écrans
-- [Si ça continue](../../packages/content/pages/si-les-moucherons-continuent.json) · 4 écrans
 
 ### 25 materiel et equipement (3)
 
@@ -324,14 +310,13 @@ Les cours les plus longs ouvrent chaque rubrique.
 - [LED blanche, horticole ou HPS](../../packages/content/pages/led-blanche-led-horticole-hps-les-differences.json) · 7 écrans
 - [Minuterie et programmateur](../../packages/content/pages/minuterie-et-programmateur.json) · 7 écrans
 
-### 26 reproduction bouturage hybridation (7)
+### 26 reproduction bouturage hybridation (6)
 
 - [Sélectionner un caractère](../../packages/content/pages/selectionner-un-caractere.json) · 9 écrans
 - [Greffe par épissure : le protocole et la chambre](../../packages/content/pages/greffe-par-epissure-le-protocole-et-la-chambre-de-cicatrisation.json) · 8 écrans
 - [Greffer un piment : pourquoi et quand](../../packages/content/pages/greffer-un-piment-pourquoi-et-quand.json) · 7 écrans
 - [Génération F1](../../packages/content/pages/generation-f1.json) · 6 écrans
 - [Génération F2](../../packages/content/pages/generation-f2.json) · 6 écrans
-- [Plante mère et plante père](../../packages/content/pages/plante-mere-et-plante-pere.json) · 6 écrans
 - [Un pied, plusieurs variétés ?](../../packages/content/pages/un-pied-plusieurs-varietes.json) · 5 écrans
 
 ### 27 science du piquant (6)
