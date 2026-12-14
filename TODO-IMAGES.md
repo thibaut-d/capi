@@ -4200,7 +4200,7 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 ### guide/photographier-ses-plantes/plant-entier.webp
 - Statut : done — generated · Brindilo
 - Écran : photographier-ses-plantes / plusieurs-vues, tenir-un-journal-de-culture / photos
-- Taille : 960 × 1200
+- Taille : 1200 × 1200
 - Sujet : On voit le pot, les trois piments rouges à gauche et une feuille échancrée à droite.
 
 ### guide/le-kit-de-depart/godets.webp
