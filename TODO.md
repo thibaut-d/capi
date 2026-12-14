@@ -13,8 +13,11 @@ depuis le 13 décembre (version dcfb09cd, indexation publique activée).
 3. [Annexes](docs/content/annexes-catalogue.tsv) et [collections](docs/content/tri-collections.tsv)
    triées. Le 14 décembre, 31 fiches ajoutées sur 42 groupes examinés et onze
    réserves motivées. Poursuivre la confrontation des notices aux fiches existantes.
-   Avant de nouveaux lots, alléger les justifications répétées de l’index hors ligne
-   (3 269 octets de marge). Reprendre les familles et les portraits.
+   [Dix exceptions de classement](docs/content/exceptions-annexes.tsv) dont
+   Antohi Romanian, ajouté et illustré. [60 affiches à délais](docs/content/tri-delais-annexes.tsv)
+   confrontées au registre de précocité. Les justifications identiques sont
+   regroupées par fiche dans l’index (737 292 octets de marge). Reprendre
+   les autres caractéristiques, les familles et les portraits.
 4. Le choix d’un candidat et le suivi du plant utilisent le même volume individuel.
    Restent les hypothèses de saison, d’abri et d’éclairage, puis l’accompagnement
    et la diffusion. Voir le bilan pour les limites et les priorités.

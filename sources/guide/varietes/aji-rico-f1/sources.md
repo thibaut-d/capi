@@ -33,3 +33,8 @@ Fiches produit reportées :
   · Droits : **inspiration seule** (© Fatalii Seeds)
   · Pages : « Identité », « Où trouver des graines »
   · Ce qu'on y prend : prix 89.00 EUR · espèce annoncée *C. baccatum* (lu par script le 2026-09-20).
+
+## Délais des annexes, 14 décembre 2026
+
+[Fatalii Seeds](https://fataliiseeds.net/product/aji-rico/)
+(D, anglais, inspiration seule). Le semencier annonce 50 à 55 jours après repiquage pour le vert et 70 à 75 pour le rouge. Conserver les deux stades. Le délai plus long suggéré par une affiche n’est pas confirmé.

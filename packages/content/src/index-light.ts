@@ -98,3 +98,43 @@ export function buildVarietyIndex(varieties: Variety[], crops: Crop[], families:
     })),
   ];
 }
+
+/** Dans le JSON de transport, @heat reprend le texte du besoin heat de cette même fiche.
+ * Un texte littéral qui commence par @ est échappé par un deuxième @.
+ * Les références visent toujours le premier texte, jamais une autre référence. */
+export function packVarietyIndex(entries: VarietyIndexEntry[]): VarietyIndexEntry[] {
+  return entries.map((entry) => {
+    const first = new Map<string, string>();
+    const needs = structuredClone(entry.needs);
+    for (const [field, need] of Object.entries(needs)) {
+      if (typeof need !== 'object') continue;
+      const text = need.reason;
+      const previous = first.get(text);
+      if (previous && text.length > previous.length + 1) {
+        need.reason = '@' + previous;
+      } else {
+        first.set(text, field);
+        if (text.startsWith('@')) need.reason = '@' + text;
+      }
+    }
+    return { ...entry, needs };
+  });
+}
+
+/** Lecture des index récents et des anciennes fiches sans renvois. */
+export function unpackVarietyIndex(entries: VarietyIndexEntry[]): VarietyIndexEntry[] {
+  return entries.map((entry) => {
+    const needs = { ...entry.needs };
+    for (const [field, need] of Object.entries(entry.needs)) {
+      if (typeof need !== 'object' || !need.reason.startsWith('@')) continue;
+      const key = need.reason.slice(1);
+      const source = entry.needs[key as keyof Needs];
+      if (!key.startsWith('@') && typeof source !== 'object') {
+        throw new Error(`${entry.id}: ${field} → ${key}`);
+      }
+      const text = typeof source === 'object' ? source.reason : need.reason;
+      Object.assign(needs, { [field]: { ...need, reason: text.startsWith('@@') ? text.slice(1) : text } });
+    }
+    return { ...entry, needs };
+  });
+}

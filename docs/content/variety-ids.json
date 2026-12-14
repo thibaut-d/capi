@@ -3,7 +3,7 @@
     "fr": "Référentiel unique des identifiants de fiches variété"
   },
   "version": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-13",
   "rules": [
     "Un identifiant = le slug du dossier sources/guide/varietes/<slug>/ ; c'est la clé de toutes les preuves, de tous les scores et, demain, des fichiers content/varieties/<id>.json.",
     "Toute autre écriture rencontrée (autre session, autre axe) est un alias déclaré ici ; les moteurs d'axes canonicalisent les alias à la lecture ; un identifiant absent du référentiel fait échouer scripts/check-variety-ids.mjs.",
@@ -10387,6 +10387,11 @@
       "aliases": [
         "piment-maamouri"
       ],
+      "folder": true
+    },
+    "antohi-romanian": {
+      "name": "Antohi Romanian",
+      "aliases": [],
       "folder": true
     }
   }

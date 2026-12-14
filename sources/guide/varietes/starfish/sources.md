@@ -75,3 +75,8 @@ Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiff
 **Limite conservée :** Ne pas rédiger une identité stable depuis cette seule observation.
 
 <!-- source-reinforcement-2026-10-16:end -->
+
+## Délais des annexes, 14 décembre 2026
+
+[Tummelsta Chili](https://tummelstachili.com/capsicum-baccatum/brazilian-starfish/)
+(D, anglais, inspiration seule). Le vendeur compte les 90 à 100 jours depuis le semis jusqu’aux fruits mûrs. Garder cette base même si une affiche annonce les mêmes chiffres après repiquage.

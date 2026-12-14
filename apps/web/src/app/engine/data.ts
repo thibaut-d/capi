@@ -1,5 +1,5 @@
 import type { ClimateCity, EngineConfig } from '@capi/domain';
-import type { VarietyIndexEntry } from '@capi/content';
+import { unpackVarietyIndex, type VarietyIndexEntry } from '@capi/content';
 
 export type EngineData = { varieties: VarietyIndexEntry[]; cities: ClimateCity[]; engine: EngineConfig };
 let cache: Promise<EngineData> | undefined;
@@ -13,7 +13,7 @@ const get = async <T,>(url: string): Promise<T> => {
 export function loadEngineData(): Promise<EngineData> {
   cache ??= Promise.all([get<VarietyIndexEntry[]>('/varieties.index.json'), get<ClimateCity[]>('/climate.index.json'), get<EngineConfig>('/engine.config.json')])
     // Les entrées `family` ne sont que des portes de recherche : jamais des candidates du moteur.
-    .then(([varieties, cities, engine]) => ({ varieties: varieties.filter((entry) => entry.kind !== 'family'), cities, engine }))
+    .then(([varieties, cities, engine]) => ({ varieties: unpackVarietyIndex(varieties.filter((entry) => entry.kind !== 'family')), cities, engine }))
     .catch((e: unknown) => { cache = undefined; throw e; });
   return cache;
 }

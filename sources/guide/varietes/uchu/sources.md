@@ -32,3 +32,11 @@ Espèce annoncée : *C. annuum* (2) — à confirmer. SHU annoncés : 25.000 SHU
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Homonyme, 14 décembre 2026
+
+L’affiche Asna Uchu porte le code 374-PER 17687. Le [catalogue INIA, p. 26](https://repositorio.inia.gob.pe/server/api/core/bitstreams/006b5660-0020-4134-a262-5062fb361f3f/content#page=26)
+(B, espagnol, inspiration seule) documente cette accession de Huaral sous
+*C. frutescens*. Les 183 cm et les 440 fruits par plant concernent cette
+accession. Ne rien reporter sur Uchu Cream. Aucune offre de cette accession
+établie par le catalogue technique.

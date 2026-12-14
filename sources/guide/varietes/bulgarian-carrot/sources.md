@@ -36,3 +36,10 @@ aux nuits fraîches » non documenté.
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [Your favorite chili to grow & eat?](https://www.reddit.com/r/HotPeppers/comments/1s0ygb3/your_favorite_chili_to_grow_eat/) — Reddit r/HotPeppers, ChoppedGoat, 2026 ; **inspiration seule**, lu le 2026-10-02. Cultive un Bulgarian Carrot qu'il dit un peu mutant et apprécie son goût et son odeur marquée ; aucun arôme nommé.
 - [2019: Welche Sorten waren Top und welche ein Flop?](https://chili-pepper.de/threads/2019-welche-sorten-waren-top-und-welche-ein-flop.1237/) — Chili-Pepper.de, allemand, fil de forum (inspiration seule) : TDD3 (top) « Lecker, knackig, mittlere Schärfe ».
+
+## Relecture du 14 décembre 2026
+
+[Renee’s Garden](https://www.reneesgarden.com/products/bulgarian-carrot)
+(D, anglais, inspiration seule) donne environ 66 jours du repiquage à la
+récolte et recommande la cueillette au stade orange soutenu. La justification
+de précocité conserve ce repère commercial, sans garantie de date.

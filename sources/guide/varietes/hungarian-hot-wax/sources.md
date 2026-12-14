@@ -119,3 +119,8 @@ Espèce annoncée : *C. annuum* (2) — à confirmer. SHU annoncés : aucun (chi
 ### À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Délais des annexes, 14 décembre 2026
+
+[Johnny’s Selected Seeds](https://www.johnnyseeds.com/vegetables/peppers/hot-peppers/hungarian-hot-wax-organic-pepper-seed-3092G.html)
+(D, anglais, inspiration seule). Le semencier distingue 58 jours en jaune pâle et 83 en rouge mûr. La première récolte évoquée sur une affiche n’est pas une date de maturité rouge.

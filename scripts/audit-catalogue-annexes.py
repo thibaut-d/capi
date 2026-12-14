@@ -88,6 +88,51 @@ for title, domain in [("Variétés de piment", "varietes"), ("Collections et com
         rows.append((domain, subject, count, key if key in ids else "", status,
                      len(card.get("sources", [])) if card else "",
                      ("oui" if card.get("images", {}).get("hero") else "non") if card else "", source, action(key, status, card)))
+# Le répertoire est un classement initial. Chaque exception porte sur une seule image.
+with (DOC / "exceptions-annexes.tsv").open(encoding="utf-8") as file:
+    cases = list(csv.reader(file, delimiter="\t"))[1:]
+exceptions = {path: target for path, target, _ in cases}
+assert len(exceptions) == len(cases)
+posters = [Path(item["fichier"]).relative_to("sources/guide/varietes").as_posix()
+           for item in load(ROOT / "sources/inventaires/novembre-2026/varietes.json")["fichiers"]]
+posters += [(path.parent / load(path)["source_file"]).relative_to(GUIDE).as_posix()
+            for path in GUIDE.glob("*/*.json")]
+assert Counter(path.split("/")[0] for path in posters) == {
+    row[1]: int(row[2]) for row in rows if row[0] == "varietes"}
+assert all(posters.count(path) == 1 and (GUIDE / path).is_file() and reason.strip()
+           for path, target, reason in cases)
+assert all(target in cards or target in {"à identifier", "sans fiche", "cuisine"}
+           for target in exceptions.values())
+by_folder = {}
+for path, target, _ in cases:
+    by_folder.setdefault(path.split("/")[0], []).append(target)
+for pos, row in enumerate(rows):
+    if row[0] != "varietes" or row[1] not in by_folder:
+        continue
+    targets = by_folder[row[1]]
+    note = f"{len(targets)} sur {row[2]} à part dans exceptions-annexes.tsv"
+    if len(targets) < int(row[2]):
+        rows[pos] = (*row[:-1], note + ". " + row[-1])
+    else:
+        assert len(set(targets)) == 1
+        target = targets[0]
+        if target in cards:
+            card = cards[target]
+            rows[pos] = (*row[:3], target, "réorientée", len(card.get("sources", [])),
+                         "oui" if card.get("images", {}).get("hero") else "non", row[7], note)
+        else:
+            rows[pos] = (*row[:3], "", target, "", "", row[7], note)
+
+# Les durées relevées sur affiche restent à part des chiffres justifiés.
+with (DOC / "tri-delais-annexes.tsv").open(encoding="utf-8") as file:
+    delays = list(csv.reader(file, delimiter="\t"))[1:]
+assert len({(key, name) for key, name, _, _ in delays}) == len(delays)
+observations = load(DOC / "earliness-evidence.json")["observations"]
+for key, name, refs, note in delays:
+    assert key in cards and f"{key}/{name}" in posters and note.strip()
+    assert set(filter(None, refs.split(", "))) == {
+        obs["id"] for obs in observations if obs["cultivarId"] == key}
+
 # Les groupes déjà constitués restent ensemble. Les notices sans groupe sont triées une à une.
 collection = {r[1]: int(r[2]) for r in rows if r[0] == "collections"}
 loose = sorted((GUIDE.parent / "collections").glob("*.json"))

@@ -8,7 +8,8 @@
     "en": "Lipstick"
   },
   "subtitle": {
-    "fr": "Un piment doux pointu, ultra-précoce, sélectionné pour les maraîchers de climat frais, qui mûrit au rouge rouge à lèvres"
+    "fr": "Un piment doux et précoce pour les étés frais",
+    "en": "An early sweet pepper for cool summers"
   },
   "highlights": [
     {
@@ -86,7 +87,7 @@
     "fr": "Des fruits verts, pointus, un favori de longue date."
   },
   "sourcesNote": {
-    "fr": "Red Dragon vend un « Sweet Lipstick » sans description, qu'aucune page ne relie à celui-ci. La fiche s'appuie sur la page de Real Seeds, qui dit les fruits « 4\" pointy green fruit » et la variété « a long standing favourite of ours », sans nommer l'espèce."
+    "fr": "Diane’s Flower Seeds et Trade Winds Fruit identifient Lipstick comme Capsicum annuum. Rien ne confirme que Sweet Lipstick de Red Dragon soit la même variété."
   },
   "market": {
     "stability": "unknown",
@@ -101,7 +102,7 @@
     "tier": "specialty"
   },
   "chili": {
-    "species": "other",
+    "species": "annuum",
     "bellPepper": false
   },
   "fieldDetails": [
@@ -129,7 +130,26 @@
         "identity",
         "closing",
         "chili",
-        "market"
+        "market",
+        "subtitle"
+      ]
+    },
+    {
+      "title": "Lipstick — Diane’s Flower Seeds",
+      "url": "https://dianeseeds.com/products/pepper-lipstick",
+      "supports": [
+        "chili.species",
+        "fruit",
+        "subtitle"
+      ]
+    },
+    {
+      "title": "Lipstick — Trade Winds Fruit",
+      "url": "https://www.tradewindsfruit.com/lipstick-pepper-seeds",
+      "supports": [
+        "chili.species",
+        "fruit",
+        "subtitle"
       ]
     }
   ]

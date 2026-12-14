@@ -1,0 +1,127 @@
+{
+  "id": "antohi-romanian",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Antohi Romanian",
+    "en": "Antohi Romanian"
+  },
+  "subtitle": {
+    "fr": "Un poivron roumain à poêler",
+    "en": "A Romanian frying pepper"
+  },
+  "aliases": [],
+  "related": [],
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Jaune pâle puis rouge",
+        "en": "Pale yellow to red"
+      },
+      "tags": [
+        "yellow",
+        "red"
+      ],
+      "sequence": [
+        "yellow",
+        "orange",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Conique",
+        "en": "Conical"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Doux et sucré",
+        "en": "Sweet"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "À la poêle",
+        "en": "For frying"
+      },
+      "tags": [
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Roumanie",
+      "en": "Romania"
+    }
+  },
+  "market": {
+    "stability": "stable",
+    "suppliers": [
+      {
+        "id": "kokopelli",
+        "role": "reseller",
+        "url": "https://kokopelli-semences.com/en/p/antohi-romanian-sweet-bell-pepper-early-pepper",
+        "seen": "2026-12-14"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": true
+  },
+  "sourcesNote": {
+    "fr": "Le fruit se récolte déjà jaune pâle. Il passe à l’orange puis au rouge. Pepperseeds annonce 55 jours après rempotage pour le jaune et 75 pour le rouge. Le point de départ diffère d’un calendrier depuis le semis.",
+    "en": "Pick it pale yellow or let it turn orange and then red. Pepperseeds lists 55 days to yellow and 75 to red, counted from repotting."
+  },
+  "sources": [
+    {
+      "title": "Antohi Romanian P5027 — Kokopelli",
+      "url": "https://kokopelli-semences.com/en/p/antohi-romanian-sweet-bell-pepper-early-pepper",
+      "supports": [
+        "market.suppliers",
+        "chili",
+        "identity",
+        "fruit",
+        "subtitle"
+      ]
+    },
+    {
+      "title": "Antohi Romanian — Pepperseeds",
+      "url": "https://pepperseeds.eu/antohi-romanian/",
+      "supports": [
+        "chili",
+        "fruit",
+        "taste",
+        "subtitle",
+        "market.stability"
+      ]
+    },
+    {
+      "title": "Vegetable Cultivar Descriptions for North America — Antohi Romanian",
+      "url": "https://cucurbit.info/2016/06/pepper-a-l/",
+      "supports": [
+        "identity",
+        "chili",
+        "market.stability",
+        "fruit"
+      ]
+    }
+  ],
+  "images": {
+    "hero": "antohi-romanian/hero.webp"
+  }
+}

@@ -33,3 +33,8 @@ Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé
 - [Sugar Rush Peach](https://chiliforum.hot-pain.de/threads/sugar-rush-peach.34460/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : Oswin « fruchtiger leicht an chinensen erinnernder Geschmack ».
 - [Sugar Rush Peach](https://chili-pepper.de/threads/sugar-rush-peach.2283/) — Chili-Pepper.de, allemand, fil de forum (inspiration seule) : D.B. « Super Aroma, erinnert wirklich an Pfirsich! » ; mph « fruchtig-süßer Geschmack bei mittlerer Schärfe ».
 - [Suche Hilfe bei baccatum Sortenauswahl](https://chiliforum.hot-pain.de/threads/suche-hilfe-bei-baccatum-sortenauswahl.39594/) — Hot-Pain.de, allemand, fil de forum (inspiration seule) : CubaLibero « Geschmacklich der Hammer, trägt gut und viel ».
+
+## Délais des annexes, 14 décembre 2026
+
+[Tummelsta Chili](https://tummelstachili.com/capsicum-baccatum/sugar-rush-peach/)
+(D, anglais, inspiration seule). Les 120 à 180 jours sont bien annoncés, sans point de départ explicite. Le repiquage reste une hypothèse indiquée dans la fiche. Les deux affiches plus optimistes ne justifient pas de raccourcir ce délai.

@@ -10,3 +10,14 @@ Ce qu'on retient : Piment doux pointu de 10 cm, ultra-précoce, sélectionné po
   · Droits : **inspiration seule (© Real Seeds)**
   · Pages : fiche « Lipstick », « Piments doux à rôtir et à farcir »
   · Ce qu'on y prend : page relue le 2026-09-19 : descriptif, usage et absence de piquant de la variété (voir la note ci-dessus), avec Napia, Semaroh et Sweet Spirals dans la même liste des doux allongés.
+
+## Espèce, 14 décembre 2026
+
+Real Seeds décrit le fruit sans préciser l’espèce. Deux catalogues identifient
+Lipstick comme *Capsicum annuum*, doux, conique à chair épaisse et rouge à
+maturité. L’identité de Sweet Lipstick reste ouverte.
+
+- [Diane’s Flower Seeds](https://dianeseeds.com/products/pepper-lipstick), anglais, D, inspiration seule. Annonce 70 jours.
+- [Trade Winds Fruit](https://www.tradewindsfruit.com/lipstick-pepper-seeds), anglais, D, inspiration seule. Annonce 75 jours et une pollinisation libre.
+
+Pas de délai général retenu sans point de départ commun.
