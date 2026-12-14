@@ -6,7 +6,7 @@
   "scope": "universel",
   "status": "published",
   "summary": { "fr": "Tu sauras lire les watts, le PPFD et les µmol/J d'une étiquette de lampe pour plantes." },
-  "brief": { "fr": "Lire l'étiquette d'une lampe pour plantes, jamais une marque. Lumens et kelvins ne disent pas la lumière utile (OSU, UNH, Kusuma : lumens pondérés par l'œil humain). Watts = courant consommé ; µmol/J = photons par joule (Kusuma, Westmoreland : HPS 1,7 ; LED mesurées 2,1-2,5 ; récentes 2,5-2,8, ce sont des mesures, pas une règle d'achat) ; PPFD = lumière reçue à une distance (OSU, UMN : baisse avec la distance) ; zone couverte (OSU). OSU donne 25 W/ft2 plantes à forte lumière et PPFD 400-800 pour les cultures en général : non repris, pas pour un piment. Un chiffre d'étiquette est un chiffre de vendeur. Aucune source lue ne donne de PPFD, de puissance ni de distance pour un piment adulte : dit tel quel, cohérent avec « Pas assez de lumière ». Sources : sources/guide/25-materiel-et-equipement/sources.md, section Pages du chapitre Installer (2026-12-04). Pas d'image : picto." },
+  "brief": { "fr": "Lire l'étiquette d'une lampe pour plantes, jamais une marque. Lumens et kelvins ne disent pas la lumière utile (OSU, UNH, Kusuma : lumens pondérés par l'œil humain). Watts = courant consommé ; µmol/J = photons par joule (Kusuma, Westmoreland : HPS 1,7 ; LED mesurées 2,1-2,5 ; récentes 2,5-2,8, ce sont des mesures, pas une règle d'achat) ; PPFD = lumière reçue à une distance (OSU, UMN : baisse avec la distance) ; zone couverte (OSU). OSU donne 25 W/ft2 plantes à forte lumière et PPFD 400-800 pour les cultures en général : non repris, pas pour un piment. Un chiffre d'étiquette est un chiffre de vendeur. Aucune source lue ne donne de PPFD, de puissance ni de distance pour un piment adulte : dit tel quel, cohérent avec « Pas assez de lumière ». Sources : sources/guide/25-materiel-et-equipement/sources.md, section Pages du chapitre Installer (2026-12-04)." },
   "body": [],
   "related": ["cultiver-sous-led", "pas-assez-de-lumiere", "cultiver-en-tente", "securite-electrique-et-eau", "combien-ca-coute-de-cultiver-un-piment", "lux-ou-ppfd", "mesurer-le-ppfd-avec-son-telephone"],
   "tags": ["lampe", "LED", "PPFD", "watts", "achat"],
@@ -41,6 +41,7 @@
     },
     {
       "id": "le-ppfd",
+      "image": "guide/ppfd/pluie-de-grains-de-lumiere.webp",
       "icon": "sun",
       "title": { "fr": "PPFD : la lumière qui arrive" },
       "text": { "fr": "Le PPFD mesure les grains de lumière qui tombent sur les feuilles, à une distance donnée. Plus la lampe s'éloigne, plus il baisse." },
@@ -69,6 +70,7 @@
     },
     {
       "id": "la-zone",
+      "image": "guide/lire-une-carte-ppfd/carte-vue-de-dessus.webp",
       "icon": "width",
       "title": { "fr": "Une lampe, une zone" },
       "text": { "fr": "Une lampe éclaire une zone limitée. Compare la taille de ta zone de culture à celle que le fabricant annonce." },

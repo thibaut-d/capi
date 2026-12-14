@@ -4162,3 +4162,103 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Écran : condiments / sambal-shito-et-muhammara
 - Taille : 1200 × 900
 - Sujet : Un bol de muhammara à la texture granuleuse.
+
+## Semis, mesures et observation · 2026-12-14
+
+80 écrans enrichis dans 51 cours, dont 50 sans illustration auparavant. Prompts et crédits au manifeste.
+
+### guide/choisir-son-support-de-germination/pastilles.webp
+- Statut : done — generated · Brindilo
+- Écran : choisir-son-support-de-germination / pastilles-et-cubes
+- Taille : 960 × 1200
+- Sujet : À gauche, une pastille sèche et plate. À droite, une pastille gonflée d’eau dans son filet.
+
+### guide/laine-de-roche-et-cubes/deux-cubes.webp
+- Statut : done — generated · Brindilo
+- Écran : choisir-son-support-de-germination / laine-de-roche, laine-de-roche-et-cubes / ce-que-c-est
+- Taille : 960 × 1200
+- Sujet : Deux cubes de laine de roche. Une plantule sort du trou central du cube de droite.
+
+### guide/mesurer-le-ppfd-avec-son-telephone/telephone-a-hauteur.webp
+- Statut : done — generated · Brindilo
+- Écran : mesurer-le-ppfd-avec-son-telephone / si-tu-mesures
+- Taille : 960 × 1200
+- Sujet : Le téléphone est tenu à plat au niveau des feuilles, écran tourné vers la lampe.
+
+### guide/calibrer-un-ec-metre/etalon.webp
+- Statut : done — generated · Brindilo
+- Écran : calibrer-un-ec-metre / gestes, ec-metre-choisir / regler, comprendre-l-ec / ce-que-c-est
+- Taille : 960 × 1200
+- Sujet : Une main gantée plonge le bout du conductimètre dans un verre de solution étalon.
+
+### guide/calibrer-un-ec-metre/rincer.webp
+- Statut : done — generated · Brindilo
+- Écran : calibrer-un-ec-metre / gestes, entretenir-ses-sondes / apres-mesure, ec-metre-choisir / entretien
+- Taille : 960 × 1200
+- Sujet : Un filet d’eau rince la sonde au-dessus d’une coupelle.
+
+### guide/photographier-ses-plantes/plant-entier.webp
+- Statut : done — generated · Brindilo
+- Écran : photographier-ses-plantes / plusieurs-vues, tenir-un-journal-de-culture / photos
+- Taille : 960 × 1200
+- Sujet : On voit le pot, les trois piments rouges à gauche et une feuille échancrée à droite.
+
+### guide/le-kit-de-depart/godets.webp
+- Statut : done — generated · Brindilo
+- Écran : choisir-son-support-de-germination / terreau-de-semis, le-kit-de-depart / godets-terreau-eau, graines-qui-pourrissent / prochains-semis, moisissure-sur-les-graines / prochains-semis
+- Taille : 960 × 1200
+- Sujet : Des graines, du terreau, un brumisateur et trois godets, dont un couché pour montrer les trous du fond.
+
+### guide/photographier-ses-plantes/detail-feuille.webp
+- Statut : done — generated · Brindilo
+- Écran : photographier-ses-plantes / plusieurs-vues
+- Taille : 1200 × 1200
+- Sujet : Le gros plan montre une encoche en V sur le bord droit de la feuille.
+
+### guide/balance-de-precision/recipient.webp
+- Statut : done — generated · Brindilo
+- Écran : balance-de-precision / peser-proprement
+- Taille : 960 × 1200
+- Sujet : Une main gantée verse des granulés dans un récipient posé sur la balance.
+
+### guide/thermo-hygrometre/air.webp
+- Statut : done — generated · Brindilo
+- Écran : thermo-hygrometre / l-air-et-le-terreau
+- Taille : 960 × 1200
+- Sujet : Un thermo-hygromètre fixé sur un piquet est placé à hauteur du feuillage.
+
+### guide/temperature-de-germination/sonde-godet.webp
+- Statut : done — generated · Brindilo
+- Écran : thermo-hygrometre / l-air-et-le-terreau, tapis-chauffant / quelle-chaleur, germination-trop-lente / terreau-frais, temperature-de-germination / mesurer
+- Taille : 960 × 1200
+- Sujet : La sonde du thermomètre est enfoncée dans le terreau du godet de semis.
+
+### guide/ventilateur-oscillant/pres-des-plants.webp
+- Statut : done — generated · Brindilo
+- Écran : ventilateur-oscillant / a-quoi-il-sert
+- Taille : 960 × 1200
+- Sujet : Un petit ventilateur est installé sur une étagère à côté des jeunes plants.
+
+### guide/etiqueter-ses-plants/godets-etiquetes.webp
+- Statut : done — generated · Brindilo
+- Écran : etiqueter-ses-plants / pourquoi
+- Taille : 960 × 1200
+- Sujet : Chaque godet a son étiquette. Un crayon et une étiquette de rechange sont posés près du plateau.
+
+### guide/aleurodes-mouches-blanches/adulte.webp
+- Statut : done — CC-BY-SA-4.0 · Tashkoskim
+- Écran : aleurodes-mouches-blanches / ce-que-tu-vois
+- Taille : 1200 × 800
+- Sujet : Un aleurode adulte vu de près sur une feuille verte, avec deux ailes blanches.
+
+### guide/aleurodes-mouches-blanches/larve.webp
+- Statut : done — CC-BY-SA-4.0 · Tashkoskip
+- Écran : aleurodes-mouches-blanches / ce-que-tu-vois
+- Taille : 1200 × 900
+- Sujet : Une larve d’aleurode repérée sur la feuille, puis observée au microscope à plusieurs grossissements.
+
+### guide/choisir-son-support-de-germination/plaque-coco.webp
+- Statut : done — CC-BY-SA-4.0 · Suyash Dwivedi
+- Écran : choisir-son-support-de-germination / fibre-de-coco
+- Taille : 900 × 1200
+- Sujet : Les alvéoles d’une plaque de semis sont remplies de fibre de coco brune.

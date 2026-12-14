@@ -12,7 +12,7 @@
     "fr": "Tu sauras reconnaître les aleurodes, les chercher sous les feuilles et commencer par les gestes les plus doux."
   },
   "brief": {
-    "fr": "Page du plan § 2.24, niveau 1. Sources lues : UC IPM Whiteflies (B, jardins et paysages), Colorado State Greenhouse whitefly (B, serre, cite le piment parmi les plantes d'été). Aucune source lue ne porte sur un piment en pot ; aucune ne donne de seuil. Pièges, savon et neem ont leurs pages : renvois seulement. Heure de traitement commune. Plantes compagnes (œillet d'Inde, romarin) non reprises : articles non relus ici. Photos libres Wikimedia en réserve dans le sources.md ; non posées (licences non relues dans ce lot) : picto et entrée dans tmp/todo-images-betes3.md."
+    "fr": "Page du plan § 2.24, niveau 1. Sources lues : UC IPM Whiteflies (B, jardins et paysages), Colorado State Greenhouse whitefly (B, serre, cite le piment parmi les plantes d'été). Aucune source lue ne porte sur un piment en pot ; aucune ne donne de seuil. Pièges, savon et neem ont leurs pages : renvois seulement. Heure de traitement commune. Plantes compagnes (œillet d'Inde, romarin) non reprises : articles non relus ici."
   },
   "related": [
     "aleurode",
@@ -45,6 +45,22 @@
   "screens": [
     {
       "id": "ce-que-tu-vois",
+      "comparison": [
+        {
+          "image": "guide/aleurodes-mouches-blanches/adulte.webp",
+          "label": {
+            "fr": "Adulte à la loupe",
+            "en": "Adult up close"
+          }
+        },
+        {
+          "image": "guide/aleurodes-mouches-blanches/larve.webp",
+          "label": {
+            "fr": "Larve au microscope",
+            "en": "Larva under the microscope"
+          }
+        }
+      ],
       "icon": "eye",
       "title": {
         "fr": "Un nuage blanc"
@@ -117,6 +133,7 @@
     },
     {
       "id": "les-degats",
+      "image": "guide/plant-doctor/feuilles-collantes/miellat-sur-une-feuille.webp",
       "icon": "drop",
       "title": {
         "fr": "Ce qu'ils font au plant"
@@ -317,6 +334,7 @@
     },
     {
       "id": "allies",
+      "image": "organisms/chrysope/hero.webp",
       "icon": "heart",
       "title": {
         "fr": "Des alliés qui les mangent"

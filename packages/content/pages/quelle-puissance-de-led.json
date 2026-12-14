@@ -6,7 +6,7 @@
   "scope": "piment",
   "status": "published",
   "summary": { "fr": "Tu sauras pourquoi les watts d'une boîte ne disent pas la lumière reçue, et quels nombres regarder à la place." },
-  "brief": { "fr": "Page de chapitre Lumière, niveau 1. Message : les watts (électricité) et les watts « équivalents » ne disent pas la lumière utile ; ce qui compte : PPF (lumière émise, µmol/s), efficacité (µmol/J), surface éclairée, PPFD à la hauteur voulue. Ordres de grandeur sourcés : efficacité LED testées en laboratoire environ 2,1 à 3 µmol/J, sodium 1 000 W 1,72 (Kusuma 2020, A) ; PPF de LED de 13 à 2 000 µmol/s selon l'appareil (OSU, B). Exemple de calcul PPFD × surface, marqué notre calcul, avec PPFD d'exemple de Virginia Tech. Règle de 25 W/pied carré d'OSU non reprise (pas pour le piment). Aucune source lue ne donne la puissance qu'il faut à un piment : le texte le dit, et trop de lumière brûle. Chiffres de fabricant = grade D, jamais seuls. Sécurité : adulte, électricité, chaleur, ne pas regarder la LED. Aucune marque. Pas de photo libre : picto." },
+  "brief": { "fr": "Page de chapitre Lumière, niveau 1. Message : les watts (électricité) et les watts « équivalents » ne disent pas la lumière utile ; ce qui compte : PPF (lumière émise, µmol/s), efficacité (µmol/J), surface éclairée, PPFD à la hauteur voulue. Ordres de grandeur sourcés : efficacité LED testées en laboratoire environ 2,1 à 3 µmol/J, sodium 1 000 W 1,72 (Kusuma 2020, A) ; PPF de LED de 13 à 2 000 µmol/s selon l'appareil (OSU, B). Exemple de calcul PPFD × surface, marqué notre calcul, avec PPFD d'exemple de Virginia Tech. Règle de 25 W/pied carré d'OSU non reprise (pas pour le piment). Aucune source lue ne donne la puissance qu'il faut à un piment : le texte le dit, et trop de lumière brûle. Chiffres de fabricant = grade D, jamais seuls. Sécurité : adulte, électricité, chaleur, ne pas regarder la LED. Aucune marque." },
   "body": [],
   "related": ["choisir-une-led-horticole", "lire-une-carte-ppfd", "lux-ou-ppfd", "dli", "distance-entre-lampe-et-plante", "cultiver-sous-led", "trop-de-lumiere", "pas-assez-de-lumiere", "securite-electrique-et-eau", "combien-ca-coute-de-cultiver-un-piment", "unites-et-conversions"],
   "tags": ["lumière", "LED", "watts", "puissance", "PPF", "efficacité", "lampe"],
@@ -68,6 +68,7 @@
     },
     {
       "id": "la-surface",
+      "image": "guide/lire-une-carte-ppfd/carte-vue-de-dessus.webp",
       "icon": "width",
       "title": { "fr": "La surface éclairée change tout" },
       "text": { "fr": "Pour éclairer plus de place avec la même force, il faut plus de lumière au total. Le PPF nécessaire est le PPFD voulu multiplié par la surface." },

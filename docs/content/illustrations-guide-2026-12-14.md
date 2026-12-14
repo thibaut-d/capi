@@ -1,31 +1,36 @@
 # Illustrations des cours du guide · 14 décembre 2026
 
-Sur 704 cours publiés, **431 ont au moins un écran illustré** et 273 n’ont ni image ni comparaison. Un comparatif compte pour un seul écran. Le décompte exclut les pictogrammes, les chiffres clés et les fiches liées. Les 895 fichiers du manifeste ont été recherchés dans le paquet de contenu et les répertoires publics. Fichiers absents au moment du relevé : 0.
+Sur 704 cours publiés, **481 ont au moins un écran illustré** et 223 n’ont ni image ni comparaison. Un comparatif compte pour un seul écran. Le décompte exclut les pictogrammes, les chiffres clés et les fiches liées. Les 912 fichiers du manifeste ont été recherchés dans le paquet de contenu et les répertoires publics. Fichiers absents au moment du relevé : 0.
 
 ## Depuis le [relevé du 13 décembre](illustrations-guide-2026-12-13.md)
 
-- 88 écrans enrichis dans 57 cours, dont 54 sans image auparavant.
+- Premier passage. 88 écrans enrichis dans 57 cours, dont 54 sans image auparavant.
 - Quatre comparaisons montrent comment répartir les récipients puis lire les niveaux, recouvrir les restes du lombricomposteur, distinguer un signe d’un symptôme et reconnaître trois condiments.
 - Le test de texture montre la terre friable puis le ruban. Le cours de cuisine montre l’épépinage. La hauteur de remplissage reste donnée en texte, sans la faire estimer sur une image générée.
 - Les filaments de champignon illustrent la vie du sol. Le réseau alimentaire reste à représenter. Le comparatif de santé montre deux exemples distincts. La série de vues d’un seul plant reste à trouver.
+
+### Second passage du 14 décembre
+
+80 écrans enrichis dans 51 cours supplémentaires, dont 50 sans image auparavant. Les cinq comparaisons portent sur le cadrage d’une photo, le rinçage et le réglage du conductimètre, la température de l’air et du terreau, les stades de l’aleurode et les deux milieux de culture, hydroponie et sol vivant.
+
+Le cadrage est illustré par un exemple généré. La feuille échancrée sert à montrer le geste photographique, sans suggérer de diagnostic. Les vues de l’adulte et de la larve d’aleurode sont des photos libres de la même espèce, Trialeurodes vaporariorum, à des grossissements différents.
 
 ## Prochaines priorités
 
 | Cours | Question à résoudre | Illustration utile |
 | --- | --- | --- |
-| Photographier ses plantes | Comment montrer la taille et la position du problème ? | Le même plant entier, une feuille retournée et un gros plan avec une règle. Réemploi possible dans « Reconnaître une maladie ». |
-| Choisir son support de germination | À quoi ressemble chaque support une fois humidifié ? | Gros plans à la même échelle dans les mêmes godets. |
-| Mesurer le PPFD avec son téléphone | Où placer le capteur ? | Vue latérale à hauteur des feuilles, puis vue du dessus avec les points de mesure. |
-| Calibrer un EC-mètre | Quel récipient sert au rinçage et lequel contient la solution étalon ? | Séquence de photos du même appareil, légendes sous les vues. |
-| Aleurodes | Que chercher au revers de la feuille ? | Vraies macros d’un adulte et de stades immatures, grossissement indiqué. |
+| Mineuses | Comment suivre le trajet de la larve ? | Feuille entière puis gros plan du bout de la galerie sur la même feuille. |
+| Chenilles | Quels indices chercher avant de les voir ? | Deux photos réelles, bord rongé et déjections. |
+| Reconnaître une maladie | Comment montrer la taille et la position du problème ? | Vraies photos du même plant, d’une feuille retournée et du détail avec une règle. |
+| Photographier ses plantes | Comment donner une échelle ? | Une pièce ou une règle photographiée dans le plan de la feuille. |
+| Nettoyer un système | Que reste-t-il dans les recoins ? | Même coude de tuyau avant puis après nettoyage. |
 | Sauce pimentée simple | Où mesurer la hauteur libre du bocal ? | Photo documentée de cette étape de la recette, échelle lisible et vérifiée. |
 | Qui vit dans le sol ? | Qui mange quoi ? | Schéma légendé des relations citées dans le cours, avec sens des flèches explicite. |
 
 ## Cours longs avec un seul écran illustré
 
-20 cours de neuf écrans ou plus. Chercher un deuxième geste ou un état à comparer.
+19 cours de neuf écrans ou plus. Chercher un deuxième geste ou un état à comparer.
 
-- [Aleurodes (mouches blanches)](../../packages/content/pages/aleurodes-mouches-blanches.json) · 9 écrans
 - [Biodiversité et auxiliaires au jardin](../../packages/content/pages/biodiversite-et-auxiliaires-au-jardin.json) · 13 écrans
 - [Bioponie : hydroponie organique](../../packages/content/pages/bioponie-hydroponie-organique.json) · 9 écrans
 - [Chenilles](../../packages/content/pages/chenilles.json) · 9 écrans
@@ -50,67 +55,51 @@ Sur 704 cours publiés, **431 ont au moins un écran illustré** et 273 n’ont 
 
 Les cours les plus longs ouvrent chaque rubrique.
 
-### 01 bases (16)
+### 01 bases (11)
 
 - [Planifier sa saison](../../packages/content/pages/planifier-sa-saison.json) · 9 écrans
-- [Choisir son mode de culture](../../packages/content/pages/choisir-son-mode-de-culture.json) · 8 écrans
 - [Combien ça coûte de cultiver un piment ?](../../packages/content/pages/combien-ca-coute-de-cultiver-un-piment.json) · 8 écrans
 - [Comparer les setups : place, coût, temps, bio, rendement](../../packages/content/pages/comparer-les-setups-place-cout-temps-bio-rendement.json) · 8 écrans
 - [Copier une technique d'un autre substrat : les pièges](../../packages/content/pages/copier-une-technique-d-un-autre-substrat-les-pieges.json) · 8 écrans
 - [Cultiver avec un enfant](../../packages/content/pages/cultiver-avec-un-enfant.json) · 8 écrans
 - [Du cannabis au piment : même tente, autre plante](../../packages/content/pages/du-cannabis-au-piment-meme-tente-autre-plante.json) · 8 écrans
-- [Les erreurs classiques de setup](../../packages/content/pages/les-erreurs-classiques-de-setup.json) · 8 écrans
 - [Les piments increvables : qui résiste à quoi ?](../../packages/content/pages/les-piments-increvables-qui-resiste-a-quoi.json) · 8 écrans
 - [Quand semer ?](../../packages/content/pages/quand-semer.json) · 8 écrans
-- [Quel setup pour moi ?](../../packages/content/pages/quel-setup-pour-moi.json) · 8 écrans
 - [Déguster et noter un piment](../../packages/content/pages/deguster-et-noter-un-piment.json) · 7 écrans
-- [Photographier ses plantes](../../packages/content/pages/photographier-ses-plantes.json) · 7 écrans
-- [Tenir un journal de culture](../../packages/content/pages/tenir-un-journal-de-culture.json) · 7 écrans
 - [Chez les passionnés, comment ils cultivent](../../packages/content/pages/chez-les-passionnes-comment-ils-cultivent-pepper-geek-chillichump-fatalii-buildasoil-dowding-le-potager-du-paresseux.json) · 6 écrans
 - [Les besoins essentiels d'une plante](../../packages/content/pages/les-besoins-essentiels-d-une-plante.json) · 5 écrans
 
-### 02 graines et germination (11)
+### 02 graines et germination (5)
 
 - [F1, lignée stable, population : ce que dit le sachet](../../packages/content/pages/f1-lignee-stable-variete-population-ce-que-dit-le-sachet.json) · 8 écrans
 - [Lire les codes de résistance d'un sachet : HR, IR, Tm, TSWV, Xcv](../../packages/content/pages/lire-les-codes-de-resistance-d-un-sachet-hr-ir-tm-tswv-xcv.json) · 8 écrans
 - [Préparer une solution de GA₃](../../packages/content/pages/preparer-une-solution-de-ga.json) · 8 écrans
 - [KNO₃ : du bain au semis](../../packages/content/pages/protocole-kno-bain-et-cubes.json) · 8 écrans
-- [Choisir son support de germination](../../packages/content/pages/choisir-son-support-de-germination.json) · 7 écrans
-- [Germination trop lente](../../packages/content/pages/germination-trop-lente.json) · 7 écrans
-- [Température de germination](../../packages/content/pages/temperature-de-germination.json) · 7 écrans
 - [Désinfecter les graines](../../packages/content/pages/desinfecter-les-graines.json) · 6 écrans
-- [Graines qui pourrissent](../../packages/content/pages/graines-qui-pourrissent.json) · 6 écrans
-- [Moisissure sur les graines](../../packages/content/pages/moisissure-sur-les-graines.json) · 6 écrans
-- [Lumière et germination](../../packages/content/pages/lumiere-et-germination.json) · 5 écrans
 
 ### 03 jeunes plants (1)
 
 - [Un ventilateur pour renforcer les tiges](../../packages/content/pages/un-ventilateur-pour-renforcer-les-tiges.json) · 5 écrans
 
-### 04 racines (2)
+### 04 racines (1)
 
-- [Comprendre les racines](../../packages/content/pages/comprendre-les-racines.json) · 6 écrans
 - [Comment les racines absorbent les nutriments](../../packages/content/pages/comment-les-racines-absorbent-les-nutriments.json) · 5 écrans
 
 ### 05 contenants et rempotage (1)
 
 - [Volume partagé : plusieurs plants dans un bac](../../packages/content/pages/volume-partage-plusieurs-plants-dans-un-bac.json) · 5 écrans
 
-### 06 lumiere (11)
+### 06 lumiere (7)
 
 - [Comment la plante utilise la lumière](../../packages/content/pages/comment-la-plante-utilise-la-lumiere.json) · 8 écrans
 - [Photopériode : le jour long ou court change-t-il le piment ?](../../packages/content/pages/photoperiode.json) · 8 écrans
-- [La lumière quand le piment fait des fruits](../../packages/content/pages/lumiere-en-fructification.json) · 7 écrans
-- [Quelle puissance de LED ?](../../packages/content/pages/quelle-puissance-de-led.json) · 7 écrans
 - [Rouge lointain et étirement des tiges](../../packages/content/pages/rouge-lointain-et-etirement.json) · 7 écrans
 - [Survivre ou produire : ce que la lumière permet](../../packages/content/pages/survivre-ou-produire-ce-que-la-lumiere-permet.json) · 7 écrans
 - [Durée d'éclairage](../../packages/content/pages/duree-d-eclairage.json) · 6 écrans
 - [Écart jour-nuit et étirement (DIF)](../../packages/content/pages/ecart-jour-nuit-et-etirement-dif.json) · 6 écrans
-- [La lumière quand le piment fleurit](../../packages/content/pages/lumiere-en-floraison.json) · 6 écrans
-- [Mesurer le PPFD avec son téléphone](../../packages/content/pages/mesurer-le-ppfd-avec-son-telephone.json) · 6 écrans
 - [PPF et efficacité d'une lampe : de la puce aux µmol/J](../../packages/content/pages/ppf-et-efficacite-d-une-lampe-mol-j.json) · 4 écrans
 
-### 07 temperature humidite et climat (25)
+### 07 temperature humidite et climat (22)
 
 - [Les zones de culture du piment dans le monde : quatorze climats](../../packages/content/pages/les-zones-de-culture-du-piment-dans-le-monde-quatorze-climats.json) · 9 écrans
 - [Rustique, ça veut dire quoi ?](../../packages/content/pages/resister-a-un-gel-leger-ce-que-rustique-veut-dire-pour-un-piment.json) · 9 écrans
@@ -131,11 +120,8 @@ Les cours les plus longs ouvrent chaque rubrique.
 - [Cultiver en moyenne montagne (Massif central, Vosges, Jura, Préalpes)](../../packages/content/pages/cultiver-en-moyenne-montagne-massif-central-vosges-jura-prealpes.json) · 8 écrans
 - [Réussir le piment en climat frais : les règles d’or](../../packages/content/pages/reussir-le-piment-en-climat-frais-les-regles-d-or.json) · 8 écrans
 - [Saison courte](../../packages/content/pages/saison-courte.json) · 8 écrans
-- [Humidité et floraison](../../packages/content/pages/humidite-et-floraison.json) · 7 écrans
 - [Après un gel : la plante est-elle perdue ?](../../packages/content/pages/apres-un-gel-la-plante-est-elle-perdue.json) · 6 écrans
-- [Humidité de l'air](../../packages/content/pages/humidite-de-l-air.json) · 6 écrans
 - [Température idéale du piment](../../packages/content/pages/temperature-ideale-du-piment.json) · 6 écrans
-- [Température minimale](../../packages/content/pages/temperature-minimale.json) · 6 écrans
 - [Ma région mois par mois](../../packages/content/pages/ma-region-mois-par-mois-le-calendrier-climatique.json) · 2 écrans
 
 ### 08 eau et arrosage (6)
@@ -147,14 +133,10 @@ Les cours les plus longs ouvrent chaque rubrique.
 - [Chlore et chloramine](../../packages/content/pages/chlore-et-chloramine.json) · 6 écrans
 - [Température de l’eau](../../packages/content/pages/temperature-de-l-eau.json) · 5 écrans
 
-### 09 ph et ec (8)
+### 09 ph et ec (4)
 
-- [Comprendre le pH](../../packages/content/pages/comprendre-le-ph.json) · 7 écrans
 - [Corriger le pH vers le haut](../../packages/content/pages/corriger-le-ph-vers-le-haut.json) · 7 écrans
 - [EC trop basse](../../packages/content/pages/ec-trop-basse.json) · 7 écrans
-- [Entretenir ses sondes](../../packages/content/pages/entretenir-ses-sondes.json) · 7 écrans
-- [Calibrer un EC-mètre](../../packages/content/pages/calibrer-un-ec-metre.json) · 6 écrans
-- [Comprendre l'EC](../../packages/content/pages/comprendre-l-ec.json) · 6 écrans
 - [mS/cm, ppm 500, ppm 700 : les unités de l'EC](../../packages/content/pages/ms-cm-ppm-500-ppm-700-les-unites-de-l-ec.json) · 6 écrans
 - [pH trop bas](../../packages/content/pages/ph-trop-bas.json) · 6 écrans
 
@@ -185,31 +167,27 @@ Les cours les plus longs ouvrent chaque rubrique.
 - [Oligoéléments](../../packages/content/pages/oligoelements.json) · 6 écrans
 - [Plagron Cocos A+B](../../packages/content/pages/fiches-produit-et-dosages-plagron-cocos-a-b.json) · 5 écrans
 
-### 12 coco (7)
+### 12 coco (6)
 
 - [Table à marée : la coco, et la terre ?](../../packages/content/pages/table-a-maree-pour-la-coco-pas-pour-la-terre.json) · 8 écrans
 - [Tamponner la coco](../../packages/content/pages/tamponner-la-coco.json) · 7 écrans
 - [Coco trop sèche](../../packages/content/pages/coco-trop-seche.json) · 6 écrans
 - [Fertiliser en coco](../../packages/content/pages/fertiliser-en-coco.json) · 6 écrans
 - [Fréquence d'arrosage en coco](../../packages/content/pages/frequence-d-arrosage-en-coco.json) · 6 écrans
-- [pH en coco](../../packages/content/pages/ph-en-coco.json) · 6 écrans
 - [Concevoir une alimentation par mèches sous une étagère basse](../../packages/content/pages/concevoir-une-alimentation-par-meches-sous-une-etagere-basse.json) · 5 écrans
 
-### 13 living soil et no till (29)
+### 13 living soil et no till (26)
 
 - [Trichoderma et bactéries utiles](../../packages/content/pages/trichoderma-et-bacteries-utiles.json) · 10 écrans
 - [Les bactéries du sol](../../packages/content/pages/les-bacteries-du-sol.json) · 9 écrans
 - [Les erreurs du débutant en sol vivant](../../packages/content/pages/les-erreurs-du-debutant-en-sol-vivant.json) · 9 écrans
 - [Couverts végétaux](../../packages/content/pages/couverts-vegetaux.json) · 8 écrans
-- [Démarrer un sol vivant](../../packages/content/pages/demarrer-un-living-soil.json) · 8 écrans
 - [Jaunissement en sol vivant](../../packages/content/pages/jaunissement-en-sol-vivant-eau-biologie-ou-azote.json) · 8 écrans
 - [Le calendrier d’un sol vivant](../../packages/content/pages/le-calendrier-d-un-sol-vivant-top-dressing-chop-and-drop-reamendement-analyse.json) · 8 écrans
 - [Le sol vivant, méthode paresseuse : ce qu’on ne fait plus](../../packages/content/pages/le-sol-vivant-methode-paresseuse-ce-qu-on-ne-fait-plus.json) · 8 écrans
 - [Ramasser ses amendements dehors sans ramener de parasites](../../packages/content/pages/ramasser-ses-amendements-dehors-sans-ramener-de-parasites.json) · 8 écrans
 - [Rapport carbone / azote](../../packages/content/pages/rapport-carbone-azote.json) · 8 écrans
-- [Réamender un sol vivant](../../packages/content/pages/reamender-un-living-soil.json) · 8 écrans
 - [Sol vivant à petit budget : luzerne, ortie, vers et paillage](../../packages/content/pages/sol-vivant-a-petit-budget-luzerne-ortie-vers-et-paillage.json) · 8 écrans
-- [Sol vivant en petit pot : possible ?](../../packages/content/pages/sol-vivant-en-petit-pot-possible.json) · 8 écrans
 - [Sol vivant et hivernage](../../packages/content/pages/sol-vivant-et-hivernage-garder-le-meme-sol-et-la-meme-plante.json) · 8 écrans
 - [Plantes amendantes](../../packages/content/pages/plantes-amendantes.json) · 7 écrans
 - [Quand ne pas réamender ?](../../packages/content/pages/quand-ne-pas-reamender.json) · 7 écrans
@@ -227,26 +205,21 @@ Les cours les plus longs ouvrent chaque rubrique.
 - [Pourquoi choisir un sol vivant ?](../../packages/content/pages/pourquoi-le-sol-vivant-trois-motivations-le-bio-et-le-gout-la-tranquillite-le-cout.json) · 6 écrans
 - [Un sol qui produit depuis cinq ans : que faire ? Rien, ou presque](../../packages/content/pages/un-sol-qui-produit-depuis-cinq-ans-que-faire-rien-ou-presque.json) · 5 écrans
 
-### 14 hydroponie (13)
+### 14 hydroponie (9)
 
 - [Ce que l’amateur peut copier de la serre industrielle](../../packages/content/pages/ce-que-l-amateur-peut-copier-de-la-serre-industrielle.json) · 8 écrans
 - [EC en hydroponie](../../packages/content/pages/ec-en-hydroponie.json) · 8 écrans
 - [Hydroponie dans une bouteille recyclée](../../packages/content/pages/hydroponie-dans-une-bouteille-recyclee.json) · 8 écrans
-- [Hydroponie ou living soil ?](../../packages/content/pages/hydroponie-ou-living-soil.json) · 8 écrans
 - [Rendements par système : ce que disent les études](../../packages/content/pages/rendements-par-systeme-ce-que-disent-les-etudes.json) · 8 écrans
 - [Sacs de coco et laine de roche en serre : la fertigation à grande échelle](../../packages/content/pages/sacs-de-coco-et-laine-de-roche-en-serre-la-fertigation-a-grande-echelle.json) · 8 écrans
 - [Serre high-tech : climat, CO₂, lumière d’appoint, pollinisation par bourdons](../../packages/content/pages/serre-high-tech-climat-co2-lumiere-d-appoint-pollinisation-par-bourdons.json) · 8 écrans
 - [Comment on cultive le piment en serre industrielle](../../packages/content/pages/comment-on-cultive-le-piment-en-serre-industrielle.json) · 7 écrans
-- [Laine de roche et cubes](../../packages/content/pages/laine-de-roche-et-cubes.json) · 7 écrans
 - [Mini-hydroponie de comptoir](../../packages/content/pages/mini-hydroponie-de-comptoir.json) · 7 écrans
 - [Vermiponie](../../packages/content/pages/vermiponie.json) · 7 écrans
-- [Compléter un réservoir](../../packages/content/pages/completer-un-reservoir.json) · 6 écrans
-- [Température de la solution](../../packages/content/pages/temperature-de-la-solution.json) · 6 écrans
 
-### 15 pleine terre et sol (11)
+### 15 pleine terre et sol (10)
 
 - [Fertilité du sol](../../packages/content/pages/fertilite-du-sol.json) · 10 écrans
-- [Amender un sol](../../packages/content/pages/amender-un-sol.json) · 8 écrans
 - [Cultiver dans un emplacement très sec](../../packages/content/pages/cultiver-dans-un-emplacement-tres-sec.json) · 8 écrans
 - [Lasagne de jardin](../../packages/content/pages/lasagne-de-jardin.json) · 8 écrans
 - [Le coin négligé : cultiver sans s'en occuper](../../packages/content/pages/le-coin-neglige-cultiver-sans-s-en-occuper.json) · 8 écrans
@@ -268,7 +241,7 @@ Les cours les plus longs ouvrent chaque rubrique.
 - [Serre non chauffée](../../packages/content/pages/serre-non-chauffee.json) · 7 écrans
 - [Balcon peu ensoleillé](../../packages/content/pages/balcon-peu-ensoleille.json) · 6 écrans
 
-### 17 taille et conduite (10)
+### 17 taille et conduite (9)
 
 - [Garder un pied mère](../../packages/content/pages/garder-un-pied-mere.json) · 8 écrans
 - [Pourquoi tailler ?](../../packages/content/pages/pourquoi-tailler.json) · 8 écrans
@@ -277,7 +250,6 @@ Les cours les plus longs ouvrent chaque rubrique.
 - [Conduire un piment sous LED](../../packages/content/pages/conduire-un-piment-sous-led.json) · 7 écrans
 - [Cultiver un piment plusieurs années](../../packages/content/pages/cultiver-un-piment-plusieurs-annees.json) · 7 écrans
 - [LST : plier plutôt que couper](../../packages/content/pages/lst-plier-plutot-que-couper.json) · 7 écrans
-- [Ravageurs d'hiver](../../packages/content/pages/ravageurs-d-hiver.json) · 7 écrans
 - [Taille et précocité](../../packages/content/pages/taille-et-precocite.json) · 7 écrans
 - [Supercropping](../../packages/content/pages/supercropping.json) · 5 écrans
 
@@ -328,46 +300,29 @@ Les cours les plus longs ouvrent chaque rubrique.
 - [Piments forts et enfants](../../packages/content/pages/piments-forts-et-enfants.json) · 7 écrans
 - [Que faire en cas de contact avec les yeux ?](../../packages/content/pages/que-faire-en-cas-de-contact-avec-les-yeux.json) · 7 écrans
 
-### 23 diagnostic lire la plante (12)
+### 23 diagnostic lire la plante (6)
 
 - [Carence en molybdène](../../packages/content/pages/carence-en-molybdene.json) · 8 écrans
-- [Carence ou excès d'engrais ?](../../packages/content/pages/carence-ou-exces-d-engrais.json) · 8 écrans
 - [Corriger une carence : vérifier avant d'agir](../../packages/content/pages/corriger-une-carence-verifier-avant-d-agir.json) · 8 écrans
 - [Jeunes feuilles jaunes](../../packages/content/pages/jeunes-feuilles-jaunes.json) · 8 écrans
-- [Carence ou manque d'eau ?](../../packages/content/pages/carence-ou-manque-d-eau.json) · 7 écrans
-- [Carence ou stress thermique ?](../../packages/content/pages/carence-ou-stress-thermique.json) · 7 écrans
 - [Feuilles violettes](../../packages/content/pages/feuilles-violettes.json) · 7 écrans
 - [Brûlure de vent](../../packages/content/pages/brulure-de-vent.json) · 6 écrans
-- [Carence ou problème de pH ?](../../packages/content/pages/carence-ou-probleme-de-ph.json) · 6 écrans
-- [Carence ou stress lumineux ?](../../packages/content/pages/carence-ou-stress-lumineux.json) · 6 écrans
 - [Feuilles qui tombent](../../packages/content/pages/feuilles-qui-tombent.json) · 6 écrans
-- [Pointes brûlées](../../packages/content/pages/pointes-brulees.json) · 6 écrans
 
-### 24 maladies ravageurs lutte (8)
+### 24 maladies ravageurs lutte (6)
 
 - [Huile de neem](../../packages/content/pages/huile-de-neem.json) · 8 écrans
-- [Prévenir plutôt que guérir](../../packages/content/pages/prevenir-plutot-que-guerir.json) · 8 écrans
 - [Savon noir et savons insecticides](../../packages/content/pages/savon-noir-et-savons-insecticides.json) · 7 écrans
 - [Hygiène du matériel](../../packages/content/pages/hygiene-du-materiel.json) · 6 écrans
 - [Mettre un nouveau plant en quarantaine](../../packages/content/pages/mettre-un-nouveau-plant-en-quarantaine.json) · 6 écrans
 - [Rotation des traitements](../../packages/content/pages/rotation-des-traitements.json) · 6 écrans
-- [Un calendrier IPM hebdomadaire](../../packages/content/pages/un-calendrier-ipm-hebdomadaire.json) · 6 écrans
 - [Si ça continue](../../packages/content/pages/si-les-moucherons-continuent.json) · 4 écrans
 
-### 25 materiel et equipement (12)
+### 25 materiel et equipement (3)
 
-- [Balance de précision](../../packages/content/pages/balance-de-precision.json) · 8 écrans
-- [EC-mètre : choisir](../../packages/content/pages/ec-metre-choisir.json) · 8 écrans
 - [Lire la fiche technique d'une lampe](../../packages/content/pages/lire-la-fiche-technique-d-une-lampe.json) · 8 écrans
-- [pH-mètre : choisir](../../packages/content/pages/ph-metre-choisir.json) · 8 écrans
-- [Choisir une LED horticole](../../packages/content/pages/choisir-une-led-horticole.json) · 7 écrans
-- [Le kit de départ](../../packages/content/pages/le-kit-de-depart.json) · 7 écrans
 - [LED blanche, horticole ou HPS](../../packages/content/pages/led-blanche-led-horticole-hps-les-differences.json) · 7 écrans
 - [Minuterie et programmateur](../../packages/content/pages/minuterie-et-programmateur.json) · 7 écrans
-- [Tapis chauffant](../../packages/content/pages/tapis-chauffant.json) · 7 écrans
-- [Ventilateur oscillant](../../packages/content/pages/ventilateur-oscillant.json) · 7 écrans
-- [Étiqueter ses plants](../../packages/content/pages/etiqueter-ses-plants.json) · 6 écrans
-- [Thermo-hygromètre](../../packages/content/pages/thermo-hygrometre.json) · 6 écrans
 
 ### 26 reproduction bouturage hybridation (7)
 
