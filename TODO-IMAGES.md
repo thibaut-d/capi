@@ -4444,3 +4444,101 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Écran : pate-et-puree-de-piment / peu-acide
 - Taille : 960 × 1200
 - Sujet : Une pâte rouge épaisse avec des fragments de peau et des graines de piment dans un bol.
+
+## Installations, greffe et observation · 2026-12-15
+
+### guide/chassis-froid/ferme.webp
+- Statut : done — generated · Brindilo
+- Écran : chassis-froid / aerer
+- Taille : 1200 × 900
+- Sujet : Le couvercle vitré du châssis vert repose sur le bord de la caisse.
+
+### guide/chassis-froid/entrouvert.webp
+- Statut : done — public-domain · Moormand
+- Écran : chassis-froid / c-est-quoi, chassis-froid / aerer, reussir-le-piment-en-climat-frais-les-regles-d-or / un-abri, cultiver-en-moyenne-montagne-massif-central-vosges-jura-prealpes / un-abri
+- Taille : 640 × 480
+- Sujet : Une cale maintient le couvercle vitré entrouvert au-dessus des jeunes plants.
+
+### guide/minuterie-et-programmateur/prise-minuterie.webp
+- Statut : done — CC-BY-SA-4.0 · VSchagow · photo recadrée
+- Écran : minuterie-et-programmateur / le-premier-soir, duree-d-eclairage / la-minuterie
+- Taille : 1123 × 1200
+- Sujet : Une minuterie mécanique avec une prise et, en dessous, un cadran à segments jaunes.
+
+### guide/minuterie-et-programmateur/segments.webp
+- Statut : done — CC-BY-SA-4.0 · VSchagow · photo recadrée
+- Écran : minuterie-et-programmateur / le-premier-soir
+- Taille : 1152 × 1200
+- Sujet : Gros plan du cadran gradué et de la couronne de segments jaunes.
+
+### guide/greffe-par-epissure-le-protocole-et-la-chambre-de-cicatrisation/deux-biseaux.webp
+- Statut : done — generated · Brindilo
+- Écran : greffe-par-epissure-le-protocole-et-la-chambre-de-cicatrisation / la-coupe
+- Taille : 960 × 1200
+- Sujet : Deux tiges de piment de même diamètre présentent des coupes obliques qui se rejoignent bout à bout.
+
+### guide/greffe-par-epissure-le-protocole-et-la-chambre-de-cicatrisation/jonction.webp
+- Statut : done — generated · Brindilo
+- Écran : greffe-par-epissure-le-protocole-et-la-chambre-de-cicatrisation / joindre
+- Taille : 960 × 1200
+- Sujet : Une petite pince transparente maintient les deux tiges de piment bout à bout. La jonction oblique est visible.
+
+### guide/greffe-par-epissure-le-protocole-et-la-chambre-de-cicatrisation/poser-le-clip.webp
+- Statut : done — CC-BY-SA-3.0 · Caryrivard · photo recadrée
+- Écran : greffe-par-epissure-le-protocole-et-la-chambre-de-cicatrisation / joindre
+- Taille : 500 × 737
+- Sujet : Des mains gantées placent le greffon de tomate dans le clip transparent déjà monté sur le porte-greffe.
+
+### guide/conserver-des-piments-frais/peau-tendue.webp
+- Statut : done — generated · Brindilo
+- Écran : conserver-des-piments-frais / chaleur
+- Taille : 960 × 1200
+- Sujet : Un poivron rouge à la peau tendue et brillante.
+
+### guide/conserver-des-piments-frais/fruit-fletri.webp
+- Statut : done — generated · Brindilo
+- Écran : conserver-des-piments-frais / chaleur
+- Taille : 960 × 1200
+- Sujet : Le même poivron devenu mat et ridé après avoir perdu de l’eau.
+
+### guide/nettoyer-un-systeme/coude-avec-depot.webp
+- Statut : done — generated · Brindilo
+- Écran : nettoyer-un-systeme / rincer
+- Taille : 960 × 1200
+- Sujet : Un dépôt blanc et poudreux adhère à la paroi interne d’un raccord coudé.
+
+### guide/nettoyer-un-systeme/coude-rince.webp
+- Statut : done — generated · Brindilo
+- Écran : nettoyer-un-systeme / rincer
+- Taille : 960 × 1200
+- Sujet : La paroi du même raccord après le nettoyage est lisse et grise.
+
+### guide/photographier-ses-plantes/feuille-et-piece.webp
+- Statut : done — generated · Brindilo
+- Écran : photographier-ses-plantes / echelle
+- Taille : 1200 × 1200
+- Sujet : Une pièce de monnaie placée à côté d’une feuille de piment donne l’échelle de l’encoche.
+
+### guide/hydroponie-dans-une-bouteille-recyclee/bouteille-a-meche.webp
+- Statut : done — generated · Brindilo
+- Écran : hydroponie-dans-une-bouteille-recyclee / le-principe
+- Taille : 960 × 1200
+- Sujet : Le haut retourné de la bouteille contient le plant et la fibre de coco. La mèche descend dans la réserve, sous le goulot.
+
+### guide/sacs-de-coco-et-laine-de-roche-en-serre-la-fertigation-a-grande-echelle/rang-et-goutteurs.webp
+- Statut : done — generated · Brindilo
+- Écran : sacs-de-coco-et-laine-de-roche-en-serre-la-fertigation-a-grande-echelle / un-sac-par-plante, comment-on-cultive-le-piment-en-serre-industrielle / sur-une-plaque
+- Taille : 960 × 1200
+- Sujet : En serre, des plants de poivron poussent sur des sacs de culture blancs. Au premier plan, un goutteur noir rejoint le pied du plant.
+
+### guide/mineuses/larve-dans-galerie.webp
+- Statut : done — CC-BY-4.0 · giantcicada
+- Écran : mineuses / regarder
+- Taille : 1200 × 1199
+- Sujet : Vue très agrandie de la larve d’Aulagromyza cornigera dans une galerie claire de feuille de chèvrefeuille.
+
+### guide/limaces-et-escargots/traces-argentees.webp
+- Statut : done — CC0 · Jidanni
+- Écran : limaces-et-escargots / verifier
+- Taille : 1200 × 900
+- Sujet : Des traînées argentées de limaces et d’escargots se détachent sur un mur gris en lumière rasante.

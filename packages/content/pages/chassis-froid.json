@@ -58,7 +58,8 @@
             "grade": "B"
           }
         ]
-      }
+      },
+      "image": "guide/chassis-froid/entrouvert.webp"
     },
     {
       "id": "le-soleil",
@@ -145,7 +146,21 @@
             "grade": "B"
           }
         ]
-      }
+      },
+      "comparison": [
+        {
+          "image": "guide/chassis-froid/ferme.webp",
+          "label": {
+            "fr": "Couvercle fermé"
+          }
+        },
+        {
+          "image": "guide/chassis-froid/entrouvert.webp",
+          "label": {
+            "fr": "Couvercle entrouvert"
+          }
+        }
+      ]
     },
     {
       "id": "endurcir",
