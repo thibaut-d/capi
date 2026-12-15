@@ -11,7 +11,7 @@
     "fr": "Tu sauras pourquoi un piment cueilli doit vite être mis au frais, et comment le ranger."
   },
   "brief": {
-    "fr": "Page du plan § 2.20 (◆, niveau 2). Source B principale : NMSU H-235 (Postharvest handling of fresh chiles, piments verts néo-mexicains, bell et jalapeño cités, contexte commercial). Reprises : récolte tôt le matin et à l'ombre, refroidir en 1 à 2 heures, perte de poids 3,5 % par jour à 24 °C contre 0,5 % à 8 °C (piment vert néo-mexicain en caisses), 45-50 °F et 90-95 % d'humidité, dégâts du froid en dessous, sacs perforés, éthylène (jamais avec tomates, pommes, melons), tri des fruits abîmés. Les refroidisseurs commerciaux (air pulsé, évaporation à environ 16 °C) n'existent pas à la maison : aucune source lue ne décrit un refroidissement domestique, la page propose « frais puis frigo, partie la moins froide » comme prudence cohérente avec « Conserver des piments frais ». Pas de durée de stockage chiffrée ici (renvoi à « Conserver des piments frais »). Pas de photo libre : picto."
+    "fr": "Page du plan § 2.20 (◆, niveau 2). Source B principale : NMSU H-235 (Postharvest handling of fresh chiles, piments verts néo-mexicains, bell et jalapeño cités, contexte commercial). Reprises : récolte tôt le matin et à l'ombre, refroidir en 1 à 2 heures, perte de poids 3,5 % par jour à 24 °C contre 0,5 % à 8 °C (piment vert néo-mexicain en caisses), 45-50 °F et 90-95 % d'humidité, dégâts du froid en dessous, sacs perforés, éthylène (jamais avec tomates, pommes, melons), tri des fruits abîmés. Les refroidisseurs commerciaux (air pulsé, évaporation à environ 16 °C) n'existent pas à la maison : aucune source lue ne décrit un refroidissement domestique, la page propose « frais puis frigo, partie la moins froide » comme prudence cohérente avec « Conserver des piments frais ». Pas de durée de stockage chiffrée ici (renvoi à « Conserver des piments frais »)."
   },
   "body": [],
   "related": [
@@ -83,6 +83,22 @@
     },
     {
       "id": "trier",
+      "comparison": [
+        {
+          "image": "guide/plant-doctor/fruit-perce-ou-pique/fruit-troue.webp",
+          "label": {
+            "fr": "Trou près de la queue",
+            "en": "Hole near the stem"
+          }
+        },
+        {
+          "image": "guide/botrytis/moisissure-grise-sur-fruit.webp",
+          "label": {
+            "fr": "Duvet gris",
+            "en": "Grey mould"
+          }
+        }
+      ],
       "icon": "magnifier",
       "title": {
         "fr": "Écarte les piments abîmés"
@@ -133,6 +149,7 @@
     },
     {
       "id": "sac",
+      "image": "guide/conserver-des-piments-frais/sac-perfore.webp",
       "icon": "package",
       "title": {
         "fr": "Un sac percé de trous"

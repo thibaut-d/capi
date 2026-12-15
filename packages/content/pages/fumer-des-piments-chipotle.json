@@ -11,7 +11,7 @@
     "fr": "Tu sauras ce qu'est un chipotle, pourquoi un adulte seul le fume, et comment finir le séchage."
   },
   "brief": {
-    "fr": "Page du plan § 2.20 (◆, niveau 2). Recherche menée à la rédaction : aucune source B lue ne donne durée, chaleur ni bois pour fumer un piment à la maison (NCHFP : curing and smoking = porc seulement, FSIS : fumage de viande à 225-300 °F, non transposable). Les recettes de blogs (Pepper Geek, 180-220 °F pendant 2 à 3 h) sont de rang C/D : non reprises. La page donne donc ce que les B couvrent : définition (CSU : chipotle = jalapeño mûr fumé pour sécher et garder), sécurité du feu (NFPA), du monoxyde de carbone (CDC), puis séchage complet (CSU, piments forts, 140 °F, dur ou cassant, 8-12 h) et moisissure (FSIS). Renvoi à « Déshydrateur », « Reconnaître un piment parfaitement sec », « Huile pimentée ». Pas de photo libre : picto."
+    "fr": "Page du plan § 2.20 (◆, niveau 2). Recherche menée à la rédaction : aucune source B lue ne donne durée, chaleur ni bois pour fumer un piment à la maison (NCHFP : curing and smoking = porc seulement, FSIS : fumage de viande à 225-300 °F, non transposable). Les recettes de blogs (Pepper Geek, 180-220 °F pendant 2 à 3 h) sont de rang C/D : non reprises. La page donne donc ce que les B couvrent : définition (CSU : chipotle = jalapeño mûr fumé pour sécher et garder), sécurité du feu (NFPA), du monoxyde de carbone (CDC), puis séchage complet (CSU, piments forts, 140 °F, dur ou cassant, 8-12 h) et moisissure (FSIS). Renvoi à « Déshydrateur », « Reconnaître un piment parfaitement sec », « Huile pimentée »."
   },
   "body": [],
   "related": [
@@ -35,6 +35,22 @@
   "screens": [
     {
       "id": "quoi",
+      "comparison": [
+        {
+          "image": "guide/fumer-des-piments-chipotle/jalapenos.webp",
+          "label": {
+            "fr": "Jalapeño mûr",
+            "en": "Ripe jalapeño"
+          }
+        },
+        {
+          "image": "guide/fumer-des-piments-chipotle/chipotle.webp",
+          "label": {
+            "fr": "Chipotle fumé et séché",
+            "en": "Smoked, dried chipotle"
+          }
+        }
+      ],
       "icon": "fire",
       "title": {
         "fr": "Qu'est-ce qu'un chipotle ?"
@@ -226,6 +242,7 @@
     },
     {
       "id": "secher",
+      "image": "guide/secher-des-piments/sec-ou-mou.webp",
       "icon": "thermometer",
       "title": {
         "fr": "Finis par un séchage complet"

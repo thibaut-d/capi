@@ -4332,3 +4332,115 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Écran : limaces-et-escargots / la-bete
 - Taille : 960 × 640
 - Sujet : Un escargot petit-gris de profil, avec une coquille brune en spirale et des tentacules déployés.
+
+## Récolte, conservation et cuisine · 2026-12-15
+
+67 écrans enrichis dans 38 cours, dont 33 sans illustration auparavant. Crédits et licences au manifeste.
+
+### guide/deshydrateur/anneaux.webp
+- Statut : done — generated · Brindilo
+- Écran : deshydrateur / plateaux, que-faire-de-ma-recolte-vue-d-ensemble / du-temps-seche
+- Taille : 960 × 1200
+- Sujet : Des anneaux de piment rouge espacés en une seule couche sur le plateau grillagé du déshydrateur.
+
+### guide/congeler-des-piments/chasser-l-air.webp
+- Statut : done — generated · Brindilo
+- Écran : congeler-des-piments / sans-air, conserver-des-piments-frais / plus-longtemps, pate-et-puree-de-piment / congeler
+- Taille : 960 × 1200
+- Sujet : Une main gantée presse le sachet autour des piments rouges équeutés pour en chasser l’air.
+
+### guide/stocker-les-piments-seches/bocal.webp
+- Statut : done — generated · Brindilo
+- Écran : stocker-les-piments-seches / bocal, conserver-des-piments-frais / plus-longtemps, que-faire-de-ma-recolte-vue-d-ensemble / du-temps-seche
+- Taille : 960 × 1200
+- Sujet : Des piments secs entiers dans un bocal en verre fermé. Trois fruits ridés reposent devant.
+
+### guide/conserver-des-piments-frais/sac-perfore.webp
+- Statut : done — generated · Brindilo
+- Écran : conserver-des-piments-frais / frigo, apres-la-recolte-refroidir-et-stocker / sac, que-faire-de-ma-recolte-vue-d-ensemble / quelques-fruits-frais
+- Taille : 960 × 1200
+- Sujet : Des piments frais dans un sac transparent percé de petits trous, dans le bac du réfrigérateur.
+
+### guide/fumer-des-piments-chipotle/chipotle.webp
+- Statut : done — CC-BY-SA-3.0 · Diógenes el Filósofo
+- Écran : fumer-des-piments-chipotle / quoi
+- Taille : 960 × 720
+- Sujet : Piments chipotles brun foncé, plissés après le fumage et le séchage.
+
+### guide/fumer-des-piments-chipotle/jalapenos.webp
+- Statut : done — CC-BY-2.0 · jeffreyw
+- Écran : fumer-des-piments-chipotle / quoi
+- Taille : 1200 × 795
+- Sujet : Des jalapeños mûrs à la peau rouge et brillante dans une assiette.
+
+### guide/piments-doux-a-secher-et-a-moudre-paprika-nora-ancho-senise-espelette/poblano.webp
+- Statut : done — CC-BY-2.0 · stef yau
+- Écran : piments-doux-a-secher-et-a-moudre-paprika-nora-ancho-senise-espelette / mexique
+- Taille : 960 × 720
+- Sujet : Un piment poblano vert, large aux épaules, encore sur le plant.
+
+### guide/piments-doux-a-secher-et-a-moudre-paprika-nora-ancho-senise-espelette/ancho.webp
+- Statut : done — CC-BY-SA-3.0 · Diógenes el Filósofo
+- Écran : piments-doux-a-secher-et-a-moudre-paprika-nora-ancho-senise-espelette / mexique
+- Taille : 1200 × 900
+- Sujet : Des piments ancho séchés aux larges fruits fripés, presque noirs.
+
+### guide/sauce-sweet-chili/coupelle.webp
+- Statut : done — CC-BY-SA-4.0 · Susan Slater
+- Écran : sauce-sweet-chili / quoi
+- Taille : 1200 × 658
+- Sujet : Sauce thaïlandaise sweet chili orangée et translucide dans une coupelle avec une cuillère.
+
+### guide/sauce-vinaigree/pikliz.webp
+- Statut : done — CC-BY-SA-4.0 · LittleT889
+- Écran : sauce-vinaigree / pikliz-a-table
+- Taille : 1200 × 1172
+- Sujet : Gros plan d’un bol de pikliz haïtien, avec de fines lanières de légumes.
+
+### guide/piments-a-frire-padron-shishito-friggitello-fushimi/padron.webp
+- Statut : done — CC-BY-2.0 · Furya
+- Écran : piments-a-frire-padron-shishito-friggitello-fushimi / cuisson, que-faire-des-fruits-verts-en-fin-de-saison / manger-verts
+- Taille : 1200 × 747
+- Sujet : Piments de Padrón verts frits, avec des cloques sur la peau et quelques grains de sel.
+
+### guide/faire-des-flocons/mouture.webp
+- Statut : done — CC-BY-SA-4.0 · Takeaway
+- Écran : faire-des-flocons / quoi, cuisson-et-piquant / piquant-apres-sechage-ou-fermentation
+- Taille : 1200 × 901
+- Sujet : Un bol de flocons de piment rouge où l’on distingue des fragments de peau et des graines.
+
+### guide/faire-de-la-poudre/mouture.webp
+- Statut : done — CC-BY-SA-3.0 · Badagnani at English Wikipedia
+- Écran : faire-des-flocons / quoi, faire-de-la-poudre / poussiere, sel-pimente / quoi, manipuler-de-la-poudre-de-piment / irrite
+- Taille : 1200 × 900
+- Sujet : Petit tas de poudre fine obtenue en broyant des piments rouges séchés.
+
+### guide/sel-pimente/cristaux.webp
+- Statut : done — CC-BY-SA-3.0 · Edal Anton Lefterov
+- Écran : sel-pimente / quoi
+- Taille : 960 × 640
+- Sujet : Cristaux blancs de sel de table vus à la loupe sur un fond sombre.
+
+### guide/capsaicine/gants.webp
+- Statut : done — generated · Brindilo
+- Écran : capsaicine / gants, piments-forts-et-enfants / gants, que-faire-en-cas-de-contact-avec-les-yeux / eviter, une-graine-de-superhot-pique-deja / les-gants
+- Taille : 960 × 1200
+- Sujet : Deux mains gantées tiennent un petit piment orange devant un évier et un distributeur de savon.
+
+### guide/deguster-et-noter-un-piment/couleurs.webp
+- Statut : done — generated · Brindilo
+- Écran : deguster-et-noter-un-piment / regarder-sentir, le-piquant-n-est-pas-tout / couleur, selectionner-un-caractere / voir-ou-mesurer
+- Taille : 960 × 1200
+- Sujet : Cinq piments de formes différentes, rouges, jaune, orange et brun, vus du dessus.
+
+### guide/conserver-des-piments-frais/intact.webp
+- Statut : done — generated · Brindilo
+- Écran : conserver-des-piments-frais / trier
+- Taille : 960 × 1200
+- Sujet : Un poivron rouge à la peau lisse et intacte sur le plant.
+
+### guide/pate-et-puree-de-piment/pate.webp
+- Statut : done — generated · Brindilo
+- Écran : pate-et-puree-de-piment / peu-acide
+- Taille : 960 × 1200
+- Sujet : Une pâte rouge épaisse avec des fragments de peau et des graines de piment dans un bol.

@@ -11,12 +11,28 @@
     "fr": "Tu sauras faire des flocons de piment avec des piments bien secs, sans te brûler."
   },
   "brief": {
-    "fr": "Flocons de piment : piments secs émiettés. Sources B : University of Illinois Extension 2025 (queues retirées, mixeur ou robot par petits coups, graines au choix, bocal étiqueté, température ambiante, six mois pour le meilleur goût), NMSU H-236 (les flocons gardent mieux la couleur que la poudre, lumière et oxygène blanchissent, chaleur accélère la perte ; contexte commercial), CSU et NCHFP (séchage cassant, rangement sec), NIOSH et Poison Control (poussière au broyage). Tamisage : Pepper Geek (C) seul, donc seulement dans les détails. Aucune source B lue sur le tamis, le temps d'attente, ni la durée en bocal au-delà d'Illinois : prudences dites. Pas de photo libre : picto."
+    "fr": "Flocons de piment : piments secs émiettés. Sources B : University of Illinois Extension 2025 (queues retirées, mixeur ou robot par petits coups, graines au choix, bocal étiqueté, température ambiante, six mois pour le meilleur goût), NMSU H-236 (les flocons gardent mieux la couleur que la poudre, lumière et oxygène blanchissent, chaleur accélère la perte ; contexte commercial), CSU et NCHFP (séchage cassant, rangement sec), NIOSH et Poison Control (poussière au broyage). Tamisage : Pepper Geek (C) seul, donc seulement dans les détails. Aucune source B lue sur le tamis, le temps d'attente, ni la durée en bocal au-delà d'Illinois : prudences dites."
   },
   "body": [],
   "screens": [
     {
       "id": "quoi",
+      "comparison": [
+        {
+          "image": "guide/faire-des-flocons/mouture.webp",
+          "label": {
+            "fr": "Flocons",
+            "en": "Flakes"
+          }
+        },
+        {
+          "image": "guide/faire-de-la-poudre/mouture.webp",
+          "label": {
+            "fr": "Poudre de piment",
+            "en": "Chilli powder"
+          }
+        }
+      ],
       "icon": "texture",
       "title": {
         "fr": "Des piments secs, émiettés"
@@ -100,6 +116,7 @@
     },
     {
       "id": "sec",
+      "image": "guide/secher-des-piments/sec-ou-mou.webp",
       "icon": "check",
       "title": {
         "fr": "D'abord, bien secs"

@@ -11,7 +11,7 @@
     "fr": "Tu sauras garder tes piments frais au frigo quelques semaines, et repérer ce qui les abîme."
   },
   "brief": {
-    "fr": "Page d'action courte. Sources B : USU (piment frais au frigo, 2 à 3 semaines), UMN (une semaine ou plus ; froid : peau creusée), OSU EC 1227 (1 à 2 semaines, 45-50 °F), NMSU H-235 (commercial : 45-50 °F, 2 à 3 semaines, dégâts du froid, soleil, perte d'eau), Kentucky (poivron : 2 semaines). WSU brouillon (C) seul pour « non lavés » : dit comme prudence ; « partie la moins froide » appuyé par NMSU H-235 (dégâts du froid sous 45-50 °F) ; « 1 à 2 semaines » au frigo, 3 semaines = borne haute de fiches à 7-10 °C. Moisissure : jeter (FSIS : fruit couvert de moisissure, ne pas sentir) ; FSIS permet de couper les légumes fermes comme le poivron mais ne nomme pas le piment fort : pas de « couper ». Pas de durée de congélation ici (page Congeler). Pas de photo libre : picto."
+    "fr": "Page d'action courte. Sources B : USU (piment frais au frigo, 2 à 3 semaines), UMN (une semaine ou plus ; froid : peau creusée), OSU EC 1227 (1 à 2 semaines, 45-50 °F), NMSU H-235 (commercial : 45-50 °F, 2 à 3 semaines, dégâts du froid, soleil, perte d'eau), Kentucky (poivron : 2 semaines). WSU brouillon (C) seul pour « non lavés » : dit comme prudence ; « partie la moins froide » appuyé par NMSU H-235 (dégâts du froid sous 45-50 °F) ; « 1 à 2 semaines » au frigo, 3 semaines = borne haute de fiches à 7-10 °C. Moisissure : jeter (FSIS : fruit couvert de moisissure, ne pas sentir) ; FSIS permet de couper les légumes fermes comme le poivron mais ne nomme pas le piment fort : pas de « couper ». Pas de durée de congélation ici (page Congeler)."
   },
   "body": [],
   "related": [
@@ -32,6 +32,22 @@
   "screens": [
     {
       "id": "trier",
+      "comparison": [
+        {
+          "image": "guide/conserver-des-piments-frais/intact.webp",
+          "label": {
+            "fr": "Peau intacte",
+            "en": "Intact skin"
+          }
+        },
+        {
+          "image": "guide/plant-doctor/fruits-fendus/fruit-fendu.webp",
+          "label": {
+            "fr": "Fruit fendu",
+            "en": "Split fruit"
+          }
+        }
+      ],
       "icon": "check",
       "title": {
         "fr": "Range des piments sains"
@@ -64,6 +80,7 @@
     },
     {
       "id": "frigo",
+      "image": "guide/conserver-des-piments-frais/sac-perfore.webp",
       "icon": "ice",
       "title": {
         "fr": "Au frigo, non lavés"
@@ -209,6 +226,22 @@
     },
     {
       "id": "plus-longtemps",
+      "comparison": [
+        {
+          "image": "guide/congeler-des-piments/chasser-l-air.webp",
+          "label": {
+            "fr": "Au congélateur",
+            "en": "In the freezer"
+          }
+        },
+        {
+          "image": "guide/stocker-les-piments-seches/bocal.webp",
+          "label": {
+            "fr": "Au sec en bocal",
+            "en": "Dry in a jar"
+          }
+        }
+      ],
       "icon": "snowflake",
       "title": {
         "fr": "Pour garder plus longtemps"
