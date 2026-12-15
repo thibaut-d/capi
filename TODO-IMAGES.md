@@ -4542,3 +4542,223 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Écran : limaces-et-escargots / verifier
 - Taille : 1200 × 900
 - Sujet : Des traînées argentées de limaces et d’escargots se détachent sur un mur gris en lumière rasante.
+
+## Derniers cours sans visuel · 2026-12-15
+
+181 écrans illustrés dans les 156 cours qui n’avaient encore aucun visuel. Le lot ajoute 36 visuels, dont 13 sous licence libre et 23 générés.
+
+### guide/lasagne-de-jardin/couches-sur-carton.webp
+- Statut : done — generated · Brindilo
+- Écran : lasagne-de-jardin / s-couches
+- Taille : 960 × 1200
+- Sujet : En coupe, des couches de matières vertes et de feuilles mortes se superposent au-dessus du carton brun.
+
+### guide/fiches-produit-et-dosages-plagron-cocos-a-b/deux-flacons.webp
+- Statut : done — generated · Brindilo
+- Écran : fiches-produit-et-dosages-plagron-cocos-a-b / deux-flacons
+- Taille : 960 × 1200
+- Sujet : Deux flacons génériques fermés représentent les deux parties de l’engrais, à côté d’un pot de coco.
+
+### guide/chop-and-drop/trefle-en-paillis.webp
+- Statut : done — generated · Brindilo
+- Écran : couverts-vegetaux / s-couper, le-calendrier-d-un-sol-vivant-top-dressing-chop-and-drop-reamendement-analyse / s-couvert, rapport-carbone-azote / n-surface, chop-and-drop / s-geste
+- Taille : 960 × 1200
+- Sujet : Une main gantée laisse tomber du trèfle coupé sur la terre, près du couvert encore en place.
+
+### guide/lst-plier-plutot-que-couper/tige-penchee.webp
+- Statut : done — generated · Brindilo
+- Écran : conduire-un-piment-sous-led / plier, lst-plier-plutot-que-couper / c-est-quoi, supercropping / si-tu-veux-essayer
+- Taille : 960 × 1200
+- Sujet : Un lien souple maintient la tige courbée d’un piment près du bord de son pot.
+
+### guide/ec-en-hydroponie/mesurer-la-solution.webp
+- Statut : done — generated · Brindilo
+- Écran : ms-cm-ppm-500-ppm-700-les-unites-de-l-ec / meme-liquide, ec-en-hydroponie / un-repere
+- Taille : 960 × 1200
+- Sujet : Une main gantée plonge la sonde d’un conductimètre dans un verre de solution prélevée près du bac.
+
+### guide/concevoir-une-alimentation-par-meches-sous-une-etagere-basse/reservoir-plat.webp
+- Statut : done — generated · Brindilo
+- Écran : concevoir-une-alimentation-par-meches-sous-une-etagere-basse / reservoir-plat
+- Taille : 960 × 1200
+- Sujet : Un piment sous une réglette repose sur un réservoir plat, en coupe au niveau de la mèche et du trop-plein.
+
+### guide/temperature-de-l-eau/sonde-dans-le-pichet.webp
+- Statut : done — generated · Brindilo
+- Écran : temperature-de-l-eau / la-question
+- Taille : 960 × 1200
+- Sujet : Une sonde de thermomètre trempe dans l’eau du pichet d’arrosage.
+
+### guide/consommation-electrique-d-une-culture/wattmetre.webp
+- Statut : done — generated · Brindilo
+- Écran : combien-ca-coute-de-cultiver-un-piment / watts-et-lumiere, consommation-electrique-d-une-culture / la-formule, lire-la-fiche-technique-d-une-lampe / watts-du-mur
+- Taille : 960 × 1200
+- Sujet : Le cordon d’une lampe se branche sur un wattmètre placé entre la fiche et la prise murale.
+
+### guide/cultiver-directement-dans-le-sac-de-terreau/sac-couche.webp
+- Statut : done — generated · Brindilo
+- Écran : cultiver-directement-dans-le-sac-de-terreau / l-idee
+- Taille : 960 × 1200
+- Sujet : Un jeune piment pousse dans une ouverture sur le dessus d’un sac de terreau couché.
+
+### guide/serre-non-chauffee/thermometre-au-matin.webp
+- Statut : done — generated · Brindilo
+- Écran : serre-non-chauffee / la-nuit
+- Taille : 960 × 1200
+- Sujet : Un thermomètre pend près d’un piment en pot, derrière la vitre embuée d’une serre.
+
+### guide/coco-trop-seche/fibres-seches.webp
+- Statut : done — generated · Brindilo
+- Écran : coco-trop-seche / ce-que-tu-vois, frequence-d-arrosage-en-coco / pour-ton-pot
+- Taille : 960 × 1200
+- Sujet : Gros plan sur la fibre de coco sèche et claire autour d’un piment.
+
+### guide/feuilles-qui-tombent/feuilles-detachees.webp
+- Statut : done — generated · Brindilo
+- Écran : feuilles-qui-tombent / ce-que-tu-vois
+- Taille : 960 × 1200
+- Sujet : Une feuille verte et deux feuilles jaunes détachées reposent sur le terreau, au pied du piment.
+
+### guide/balcon-peu-ensoleille/coin-lumineux.webp
+- Statut : done — generated · Brindilo
+- Écran : balcon-peu-ensoleille / le-bon-coin
+- Taille : 960 × 1200
+- Sujet : Un piment en pot profite de la zone éclairée au bord d’un balcon couvert.
+
+### guide/fertilite-du-sol/prelever-un-echantillon.webp
+- Statut : done — generated · Brindilo
+- Écran : fertilite-du-sol / prelever
+- Taille : 960 × 1200
+- Sujet : Une personne gantée recueille une pelletée de terre du potager dans un seau.
+
+### guide/rouge-lointain-et-etirement/sous-le-feuillage.webp
+- Statut : done — generated · Brindilo
+- Écran : rouge-lointain-et-etirement / l-ombre
+- Taille : 960 × 1200
+- Sujet : Sous le feuillage d’un voisin, un piment présente des étages de feuilles plus espacés que le plant éclairé.
+
+### guide/chlore-et-chloramine/eau-du-robinet.webp
+- Statut : done — generated · Brindilo
+- Écran : chlore-et-chloramine / sur-les-plantes
+- Taille : 960 × 1200
+- Sujet : Un robinet remplit une carafe de verre d’eau claire.
+
+### guide/ppf-et-efficacite-d-une-lampe-mol-j/diodes-et-reglette.webp
+- Statut : done — generated · Brindilo
+- Écran : led-blanche-led-horticole-hps-les-differences / led-blanche-ou-horticole, ppf-et-efficacite-d-une-lampe-mol-j / la-puce
+- Taille : 960 × 1200
+- Sujet : De petites diodes jaunes sont alignées sur le circuit d’une réglette à LED éteinte.
+
+### guide/cultiver-avec-un-enfant/deposer-une-graine.webp
+- Statut : done — generated · Brindilo
+- Écran : cultiver-avec-un-enfant / un-role
+- Taille : 960 × 1200
+- Sujet : Des mains d’adulte déposent une graine de piment dans un godet.
+
+### guide/cultiver-avec-un-enfant/laver-les-mains.webp
+- Statut : done — generated · Brindilo
+- Écran : cultiver-avec-un-enfant / les-mains
+- Taille : 960 × 1200
+- Sujet : Des mains sont savonnées au-dessus d’un évier.
+
+### guide/ramasser-ses-amendements-dehors-sans-ramener-de-parasites/gants-et-feuilles.webp
+- Statut : done — generated · Brindilo
+- Écran : ramasser-ses-amendements-dehors-sans-ramener-de-parasites / s-adulte
+- Taille : 960 × 1200
+- Sujet : Des gants de jardin protègent les mains qui ramassent des feuilles mortes.
+
+### guide/le-defi-du-piment-pourquoi-on-dit-non/un-adulte-appelle.webp
+- Statut : done — generated · Brindilo
+- Écran : le-defi-du-piment-pourquoi-on-dit-non / si-ca-va-mal
+- Taille : 960 × 1200
+- Sujet : Une personne adulte tient un téléphone contre son oreille.
+
+### guide/sol-vivant-premium-kits-melanges-et-ce-qu-ils-apportent-vraiment/melange-en-sac.webp
+- Statut : done — generated · Brindilo
+- Écran : acheter-ses-amendements-terralba-jardinerie-grow-shop-tout-fait / s-kit, sol-vivant-premium-kits-melanges-et-ce-qu-ils-apportent-vraiment / s-contenu
+- Taille : 960 × 1200
+- Sujet : Un petit sac ouvert contient un mélange générique d’amendements, en poudre et en granulés.
+
+### guide/desinfecter-les-graines/mesurer-l-eau.webp
+- Statut : done — generated · Brindilo
+- Écran : desinfecter-les-graines / eau-chaude
+- Taille : 960 × 1200
+- Sujet : Une sonde mesure la température de l’eau. Les graines sont encore à part dans une coupelle.
+
+### guide/les-zones-de-culture-du-piment-dans-le-monde-quatorze-climats/carte-climatique-mondiale.webp
+- Statut : done — CC-BY-4.0 · H. E. Beck, T. R. McVicar, N. Vergopolan, B. Alexis, N. J. Lutsko, A. Dufour, Z. Zeng, X. Jian, A. I. J. M. van Dijk, D. G. Miralles
+- Écran : les-zones-de-culture-du-piment-dans-le-monde-quatorze-climats / hemisphere-sud
+- Taille : 1200 × 795
+- Sujet : Carte mondiale des climats de Köppen-Geiger sur la période 1991–2020. Elle montre les deux hémisphères.
+
+### guide/eau-douce-eau-dure/tartre-au-fond.webp
+- Statut : done — public-domain · Julo
+- Écran : alcalinite / effet-chaux, eau-douce-eau-dure / le-calcaire, eau-du-robinet / calcaire
+- Taille : 1200 × 900
+- Sujet : Des plaques claires de tartre se détachent sur le fond sombre d’une bouilloire.
+
+### guide/keyhole-garden/allee-et-panier.webp
+- Statut : done — CC-BY-SA-4.0 · Popolon
+- Écran : keyhole-garden / s-forme
+- Taille : 1200 × 675
+- Sujet : Au jardin du parc de Bercy, une ouverture dans le lit surélevé mène à la tour centrale de compostage.
+
+### guide/comment-mesure-t-on-le-piquant/chromatographe.webp
+- Statut : done — public-domain · Kjaergaard
+- Écran : comment-mesure-t-on-le-piquant / un-appareil, pourquoi-le-chiffre-shu-d-un-superhot-est-toujours-flou / l-hplc
+- Taille : 960 × 720
+- Sujet : Un appareil de chromatographie liquide à haute performance avec ses pompes, ses tuyaux et ses flacons.
+
+### guide/trichoderma-et-bacteries-utiles/spores-au-microscope.webp
+- Statut : done — CC0 · Arpitoon · recadrage signalé
+- Écran : trichoderma-et-bacteries-utiles / qui-sont-ils
+- Taille : 392 × 391
+- Sujet : Vue très agrandie de spores verdâtres regroupées dans le champ du microscope.
+
+### guide/comment-les-racines-absorbent-les-nutriments/poils-de-tomate.webp
+- Statut : done — CC-BY-4.0 · G Lens Microscopist, Megan Gerber
+- Écran : comment-les-racines-absorbent-les-nutriments / les-poils
+- Taille : 1200 × 963
+- Sujet : Vue très agrandie d’une jeune racine de tomate, en fluorescence, avec les poils visibles sur le bord.
+
+### guide/led-blanche-led-horticole-hps-les-differences/lampe-sodium.webp
+- Statut : done — CC-BY-SA-4.0 · Plantlady223
+- Écran : led-blanche-led-horticole-hps-les-differences / hps-chaud
+- Taille : 960 × 720
+- Sujet : Une lampe horticole au sodium haute pression allumée dans son réflecteur émet une lumière jaune orangé.
+
+### guide/les-bacteries-du-sol/bacille-au-microscope.webp
+- Statut : done — CC0 · Peter Highton
+- Écran : les-bacteries-du-sol / petites-cellules
+- Taille : 900 × 1200
+- Sujet : Vue très agrandie d’une coupe d’une cellule de Bacillus subtilis en forme de bâtonnet.
+
+### guide/plantes-amendantes/touffe-d-orties.webp
+- Statut : done — CC-BY-SA-2.0 · Andrew Dunn
+- Écran : plantes-amendantes / s-ortie, sol-vivant-a-petit-budget-luzerne-ortie-vers-et-paillage / s-ortie
+- Taille : 1024 × 768
+- Sujet : Une touffe d’orties aux feuilles vertes nettement dentées.
+
+### guide/plantes-compagnes/rameaux-de-romarin.webp
+- Statut : done — CC-BY-SA-2.0 · Ole Husby
+- Écran : plantes-compagnes / le-romarin
+- Taille : 960 × 720
+- Sujet : Les rameaux verts d’un romarin portent des feuilles étroites en forme d’aiguilles.
+
+### guide/sol-calcaire/profil-sur-craie.webp
+- Statut : done — CC-BY-SA-2.0 · Nigel Chadwick
+- Écran : sol-calcaire / c-est-quoi
+- Taille : 330 × 222
+- Sujet : Une coupe de terrain montre la couche sombre du sol au-dessus de la craie claire.
+
+### guide/sauce-fermentee/sauce-en-bouteille.webp
+- Statut : done — CC-BY-SA-2.0 · Veganbaking.net
+- Écran : sauce-fermentee / quoi
+- Taille : 800 × 1200
+- Sujet : Une bouteille de sauce pimentée fermentée, à côté d’une soucoupe où l’on voit la sauce rouge.
+
+### guide/lire-une-etiquette-d-engrais/trois-nombres-npk.webp
+- Statut : done — CC-BY-SA-4.0 · Suyash Dwivedi · recadrage signalé
+- Écran : comprendre-npk / trois-nombres, lire-une-etiquette-d-engrais / trois-chiffres
+- Taille : 544 × 289
+- Sujet : Le détail d’un emballage montre N, P et K, suivis du même nombre pour les trois.
