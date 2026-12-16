@@ -304,3 +304,25 @@ Parmi les 765 fiches de variétés sans portrait direct, 216 renseignent les tro
 - [Bradley's Bahamian](../../packages/content/varieties/bradleys-bahamian.json) · [description du fruit](https://www.gorolchilli.cz/eshop/bradleys-bahamian).
 - [Brazil 2](../../packages/content/varieties/brazil-2.json) · [description du fruit](https://www.gorolchilli.cz/eshop/brazil-2).
 - [C0 0948](../../packages/content/varieties/c0-0948.json) · [description du fruit](https://www.gorolchilli.cz/eshop/c0-0948-iso).
+
+## Huitième lot · 17 décembre 2026
+
+15 portraits ajoutés. Les images sont des reconstitutions signalées sur les fiches. 667 variétés sur 1417 disposent directement d’un portrait.
+
+Parmi les 750 fiches de variétés sans portrait direct, 201 renseignent les trois repères du fruit et 545 en laissent au moins un à documenter. Trois doivent être rapprochées de leur accession de banque. Une fiche renvoie au portrait existant de la même lignée.
+
+- [Ontara](../../packages/content/varieties/ontara.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/sweet-pepper-seeds/ontara-sweet-pepper-seed/).
+- [Pettie Belle](../../packages/content/varieties/pettie-belle.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/pettie-belle-habanero-chilli-seed/).
+- [Pixie Lights](../../packages/content/varieties/pixie-lights.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/pixie-lights/).
+- [Raindrop](../../packages/content/varieties/raindrop.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/raindrop-habanero-chilli-seed/).
+- [Rocky Road](../../packages/content/varieties/rocky-road.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/rocky-road/).
+- [Semorah](../../packages/content/varieties/semorah.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/sweet-pepper-seeds/semorah-sweet-pepper-seed/).
+- [Sparkler](../../packages/content/varieties/sparkler.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/sparkler-chilli-seed/).
+- [Spike](../../packages/content/varieties/spike.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/spike-chilli-seed/).
+- [Stryama](../../packages/content/varieties/stryama.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/sweet-pepper-seeds/stryama-sweet-pepper-seed/).
+- [Stumpy](../../packages/content/varieties/stumpy.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/stumpy-chilli-seed/).
+- [Thai Green Curry](../../packages/content/varieties/thai-green-curry.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/thai-green-curry-chilli-seed/).
+- [Thai Pumpkin](../../packages/content/varieties/thai-pumpkin.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/thai-pumpkin-chilli-seed/).
+- [Turkish Dolma](../../packages/content/varieties/turkish-dolma.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/sweet-pepper-seeds/turkish-dolma-sweet-pepper-seed/).
+- [Umbrella](../../packages/content/varieties/umbrella.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/umbrella-chilli-seed/).
+- [Wraith](../../packages/content/varieties/wraith.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/wraith-habanero-chilli-seed/).

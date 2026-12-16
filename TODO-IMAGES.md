@@ -5930,3 +5930,80 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Piments C0 0948 ovales sur le plant, blanc rosé et rouge.
+
+## Huitième lot de portraits du catalogue · 17 décembre 2026
+
+### ontara/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux poivrons Ontara ronds, un blanc crème et un rouge profond.
+
+### pettie-belle/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Pettie Belle en bloc, un vert et un rouge, sur le plant.
+
+### pixie-lights/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Fins piments Pixie Lights violets, jaunes, orange et rouges, au-dessus des feuilles.
+
+### raindrop/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux petits piments Raindrop en forme de goutte, vert et rouge, suspendus au rameau.
+
+### rocky-road/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Rocotos Rocky Road rouges, un fruit entier et une coupe laissant voir les graines noires.
+
+### semorah/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux poivrons Semorah longs et recourbés, un rouge et un vert clair.
+
+### sparkler/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Sparkler pointus, jaune pastel, orange et rouges, au-dessus des feuilles.
+
+### spike/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Spike très fins et pointus, rouges et vert.
+
+### stryama/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux poivrons Stryama coniques, un rouge et un vert jaune.
+
+### stumpy/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Stumpy coniques, dressés en bouquet, crème, orange et rouges.
+
+### thai-green-curry/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Thai Green Curry longs et pointus, un vert foncé et un rouge.
+
+### thai-pumpkin/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Thai Pumpkin aplatis et très côtelés, un vert et un rouge.
+
+### turkish-dolma/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux petits poivrons Turkish Dolma en bloc, un vert clair et un rouge.
+
+### umbrella/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Umbrella allongés, verts et rouges, suspendus à un rameau.
+
+### wraith/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Trois piments Wraith coniques et sillonnés, vert clair, jaune pâle et ivoire.
