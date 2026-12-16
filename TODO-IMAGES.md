@@ -4762,3 +4762,77 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Écran : comprendre-npk / trois-nombres, lire-une-etiquette-d-engrais / trois-chiffres
 - Taille : 544 × 289
 - Sujet : Le détail d’un emballage montre N, P et K, suivis du même nombre pour les trois.
+
+## Comparatifs et seconds repères des cours longs · 2026-12-16
+
+### guide/mineuses/feuille-vue-du-dessus.webp
+- Statut : done — CC-BY-4.0 · giantcicada
+- Écran : mineuses / regarder
+- Taille : 1024 × 1024
+- Sujet : La face supérieure d’une feuille de chèvrefeuille montre une galerie claire qui longe son bord puis s’élargit.
+
+### guide/mineuses/feuille-vue-du-dessous.webp
+- Statut : done — CC-BY-4.0 · giantcicada
+- Écran : mineuses / regarder
+- Taille : 1024 × 1024
+- Sujet : La même feuille de chèvrefeuille vue du dessous. La galerie se devine sur le bord gauche.
+
+### guide/limaces-et-escargots/mur-sans-trace.webp
+- Statut : done — CC0 · Jidanni · recadrage signalé
+- Écran : limaces-et-escargots / verifier
+- Taille : 707 × 708
+- Sujet : Un cadrage du même mur gris, sans traînée visible.
+
+### guide/limaces-et-escargots/mur-avec-trainees.webp
+- Statut : done — CC0 · Jidanni · recadrage signalé
+- Écran : limaces-et-escargots / verifier
+- Taille : 707 × 707
+- Sujet : Des traînées argentées de limaces et d’escargots se croisent sur le mur gris.
+
+### guide/reconnaitre-une-maladie/plant-atteint.webp
+- Statut : done — CC-BY-SA-4.0 · Dr. Gerhard Bedlan
+- Écran : reconnaitre-une-maladie / pas-sur
+- Taille : 900 × 1200
+- Sujet : Un cadrage large du poivron montre des fruits jaunes et plusieurs feuilles à taches brunes.
+
+### guide/reconnaitre-une-maladie/dessus-tache.webp
+- Statut : done — CC-BY-SA-4.0 · Dr. Gerhard Bedlan
+- Écran : reconnaitre-une-maladie / pas-sur
+- Taille : 1200 × 900
+- Sujet : Le dessus d’une feuille de poivron présente des taches vert clair, parfois légèrement brunes.
+
+### guide/reconnaitre-une-maladie/duvet-sous-la-feuille.webp
+- Statut : done — CC-BY-SA-4.0 · Dr. Gerhard Bedlan
+- Écran : reconnaitre-une-maladie / pas-sur, maladies-bacteriennes / regarde-les-taches
+- Taille : 1200 × 900
+- Sujet : Sous une feuille de poivron, des taches couvertes d’un duvet brun longent les nervures.
+
+### guide/sauce-pimentee-simple/bocal-ouvert.webp
+- Statut : done — generated · Brindilo
+- Écran : sauce-pimentee-simple / remplir
+- Taille : 960 × 1200
+- Sujet : Un bocal de conserve ouvert, rempli de sauce rouge jusqu’un peu sous son bord supérieur.
+
+### guide/sauce-pimentee-simple/mesurer-le-vide.webp
+- Statut : done — generated · Brindilo
+- Écran : sauce-pimentee-simple / remplir
+- Taille : 960 × 960
+- Sujet : Coupe du haut d’un bocal. Une double flèche va du bord supérieur à la surface de la sauce, soit 6,35 mm dans la recette testée.
+
+### guide/qui-vit-dans-le-sol/reseau-alimentaire.webp
+- Statut : done — generated · Brindilo
+- Écran : qui-vit-dans-le-sol / qui-mange-qui
+- Taille : 960 × 840
+- Sujet : Les flèches vont de la feuille morte aux bactéries et champignons, des bactéries aux protozoaires et nématodes, des champignons à certains nématodes puis des protozoaires et nématodes à de petits prédateurs.
+
+### guide/piments-forts-et-animaux/bocaux-en-hauteur.webp
+- Statut : done — generated · Brindilo
+- Écran : piments-forts-et-animaux / hors-de-portee
+- Taille : 960 × 1200
+- Sujet : Un bocal de piments séchés fermé est rangé dans un placard mural, au-dessus du plan de travail.
+
+### guide/vpd/thermometre-infrarouge.webp
+- Statut : done — generated · Brindilo
+- Écran : vpd / deux-mesures-pres-des-feuilles
+- Taille : 960 × 1200
+- Sujet : Un adulte vise une feuille de piment avec un thermomètre infrarouge, sans la toucher.

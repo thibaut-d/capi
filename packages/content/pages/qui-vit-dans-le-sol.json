@@ -139,24 +139,52 @@
     {
       "id": "qui-mange-qui",
       "icon": "recycle",
-      "title": { "fr": "Qui mange qui ?" },
-      "text": { "fr": "Si on dessine qui mange qui, on obtient un réseau : le réseau alimentaire du sol. Rien ne se perd, tout se mange." },
+      "title": {
+        "fr": "Qui mange qui ?"
+      },
+      "text": {
+        "fr": "Suis les flèches du réseau alimentaire du sol. Chaque flèche va de l’aliment vers celui qui le mange.",
+        "en": "Follow the arrows in the soil food web. Each arrow points from the food to the organism that eats it."
+      },
       "block": {
         "kind": "stepFlow",
         "items": [
-          { "fr": "Une feuille morte tombe dans la terre." },
-          { "fr": "Bactéries et champignons la mangent." },
-          { "fr": "Protozoaires et nématodes mangent les bactéries." },
-          { "fr": "Insectes minuscules et araignées mangent ceux-là, et ainsi de suite." }
+          {
+            "fr": "Une feuille morte tombe sur le sol.",
+            "en": "A dead leaf falls onto the soil."
+          },
+          {
+            "fr": "Les bactéries et les champignons décomposent la feuille.",
+            "en": "Bacteria and fungi break down the leaf."
+          },
+          {
+            "fr": "Les protozoaires et certains nématodes mangent les bactéries. D’autres nématodes mangent des champignons.",
+            "en": "Protozoa and some nematodes eat bacteria. Other nematodes eat fungi."
+          },
+          {
+            "fr": "De petits prédateurs mangent des protozoaires et des nématodes.",
+            "en": "Small predators eat protozoa and nematodes."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "WSU Extension Master Gardeners : un diagramme de qui mange qui donne un réseau alimentaire du sol ; les bactéries sont mangées par les nématodes et les protozoaires, ceux-ci par les arthropodes (insectes et araignées), qui se mangent entre eux et sont mangés par des serpents, oiseaux, taupes ; « rien ne se perd ». UF/IFAS Leon : les nématodes peuvent aussi manger des champignons, des protozoaires ou d'autres nématodes. La chaîne en quatre temps est une simplification : les sources décrivent un réseau, pas une file. Fiche du guide : collembole, un petit habitant du terreau." },
+        "text": {
+          "fr": "WSU Extension Master Gardeners : un diagramme de qui mange qui donne un réseau alimentaire du sol ; les bactéries sont mangées par les nématodes et les protozoaires, ceux-ci par les arthropodes (insectes et araignées), qui se mangent entre eux et sont mangés par des serpents, oiseaux, taupes ; « rien ne se perd ». UF/IFAS Leon : les nématodes peuvent aussi manger des champignons, des protozoaires ou d'autres nématodes. Le schéma montre quelques relations : les sources décrivent aussi des liens entre prédateurs. Fiche du guide : collembole, un petit habitant du terreau."
+        },
         "sources": [
-          { "label": "WSU Extension Master Gardeners, What's in your Soil? (Earnst, 2021)", "url": "https://wpcdn.web.wsu.edu/extension/uploads/sites/57/2021/09/What-Is-in-Your-Soil-1.pdf", "grade": "B" },
-          { "label": "UF/IFAS Extension Leon County, Meet the Crew Beneath Your Crops (Jameson)", "url": "https://blogs.ifas.ufl.edu/leonco/?p=28675", "grade": "B" }
+          {
+            "label": "WSU Extension Master Gardeners, What's in your Soil? (Earnst, 2021)",
+            "url": "https://wpcdn.web.wsu.edu/extension/uploads/sites/57/2021/09/What-Is-in-Your-Soil-1.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UF/IFAS Extension Leon County, Meet the Crew Beneath Your Crops (Jameson)",
+            "url": "https://blogs.ifas.ufl.edu/leonco/?p=28675",
+            "grade": "B"
+          }
         ]
-      }
+      },
+      "image": "guide/qui-vit-dans-le-sol/reseau-alimentaire.webp"
     },
     {
       "id": "ils-nourrissent",

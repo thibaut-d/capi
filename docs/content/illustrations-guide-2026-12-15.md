@@ -1,6 +1,6 @@
 # Illustrations des cours du guide · 15 décembre 2026
 
-Les **704 cours publiés** ont au moins un écran illustré. Un comparatif compte pour un seul écran. Le décompte exclut les pictogrammes, les chiffres clés et les fiches liées. Les 993 fichiers du manifeste sont présents.
+Les **704 cours publiés** ont au moins un écran illustré. Un comparatif compte pour un seul écran. Le décompte exclut les pictogrammes, les chiffres clés et les fiches liées. Les 1005 fichiers du manifeste sont présents après les ajouts du 16 décembre.
 
 ## Depuis le [relevé du 14 décembre](illustrations-guide-2026-12-14.md)
 
@@ -16,19 +16,21 @@ Les huit comparaisons montrent la peau intacte ou fendue, les deux défauts à r
 
 181 écrans illustrés dans les 156 cours qui n’avaient encore aucun visuel. Le lot ajoute 36 visuels, dont 13 sous licence libre et 23 générés. Les deux sources recadrées restent sous leur licence d’origine. Les gestes qui se retrouvent dans plusieurs cours réemploient le même visuel et son crédit.
 
-## Comparaisons à compléter
+## Comparatifs terminés le 16 décembre
 
-| Cours | Question à résoudre | Illustration utile |
-| --- | --- | --- |
-| Mineuses | Comment suivre le trajet de la larve ? | Le gros plan de la larve est en place. Il reste à trouver une vue de la même feuille entière. |
-| Limaces et escargots | Comment reconnaître une trace après leur passage ? | La photo en lumière rasante est en place. Il reste à trouver une vue du même support sans trace. |
-| Reconnaître une maladie | Comment montrer la taille et la position du problème ? | Vraies photos du même plant, d’une feuille retournée et du détail avec une règle. |
-| Sauce pimentée simple | Où mesurer la hauteur libre du bocal ? | Photo documentée de cette étape de la recette, échelle lisible et vérifiée. |
-| Qui vit dans le sol ? | Qui mange quoi ? | Schéma légendé des relations citées dans le cours, avec sens des flèches explicite. |
+Les cinq comparatifs de la liste sont en place. 27 cours ont été enrichis sur 28 écrans. Les 24 cours de neuf écrans ou plus qui n’avaient qu’un écran illustré en ont désormais au moins deux.
 
-## Cours longs avec un seul écran illustré
+| Cours | Repère ajouté |
+| --- | --- |
+| [Mineuses](../../packages/content/pages/mineuses.json) | Les deux faces d’une même feuille de chèvrefeuille et le gros plan de la larve, dans la même observation de giantcicada. |
+| [Limaces et escargots](../../packages/content/pages/limaces-et-escargots.json) | Deux cadrages au même grossissement du mur photographié par Jidanni, avec et sans traînée visible. |
+| [Reconnaître une maladie](../../packages/content/pages/reconnaitre-une-maladie.json) | Trois photos de Dr Gerhard Bedlan situent les taches sur le plant et sur les deux faces de la feuille. Le dessous vient d’une autre prise de vue. Une paire d’images générées montre séparément le cadrage avec une pièce et le détail. |
+| [Sauce pimentée simple](../../packages/content/pages/sauce-pimentee-simple.json) | Un bocal reconstitué et une coupe originale montrent le vide entre le bord et la sauce. Les instructions reprennent le quart de pouce et la demi-pinte américaine de la recette testée du NCHFP. |
+| [Qui vit dans le sol ?](../../packages/content/pages/qui-vit-dans-le-sol.json) | Un réseau numéroté avec une légende indique qui mange quoi. Chaque flèche part de l’aliment. |
 
-24 cours de neuf écrans ou plus. Chercher un deuxième geste ou un état à comparer.
+## Cours longs complétés
+
+Les 24 cours de neuf écrans ou plus qui n’avaient qu’un écran illustré au 15 décembre.
 
 - [Bioponie : hydroponie organique](../../packages/content/pages/bioponie-hydroponie-organique.json) · 9 écrans
 - [Calcium](../../packages/content/pages/calcium.json) · 9 écrans

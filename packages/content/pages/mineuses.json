@@ -243,7 +243,8 @@
         "fr": "Où regarder ?"
       },
       "text": {
-        "fr": "Regarde d'abord les vieilles feuilles du bas, dessus et dessous. Cherche aussi les petits points blancs laissés par la mouche."
+        "fr": "Observe les feuilles du bas, dessus et dessous. Sur ce chèvrefeuille, suis la galerie claire sur le bord de la feuille jusqu’à la larve.",
+        "en": "Look at both sides of the lower leaves. On this honeysuckle leaf, follow the pale mine along the edge to the larva."
       },
       "block": {
         "kind": "stepFlow",
@@ -287,7 +288,29 @@
           }
         ]
       },
-      "image": "guide/mineuses/larve-dans-galerie.webp"
+      "comparison": [
+        {
+          "image": "guide/mineuses/feuille-vue-du-dessus.webp",
+          "label": {
+            "fr": "Dessus · galerie",
+            "en": "Top · mine"
+          }
+        },
+        {
+          "image": "guide/mineuses/feuille-vue-du-dessous.webp",
+          "label": {
+            "fr": "Dessous",
+            "en": "Underside"
+          }
+        },
+        {
+          "image": "guide/mineuses/larve-dans-galerie.webp",
+          "label": {
+            "fr": "Larve en gros plan",
+            "en": "Larva close-up"
+          }
+        }
+      ]
     },
     {
       "id": "sans-produit",

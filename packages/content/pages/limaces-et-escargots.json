@@ -132,7 +132,8 @@
         "fr": "Comment vérifier ?"
       },
       "text": {
-        "fr": "La traînée argentée prouve que c'est une limace ou un escargot. Le plus sûr est d'aller voir la nuit, avec un adulte et une lampe."
+        "fr": "Une lumière rasante fait ressortir les traînées argentées sur ce mur. Le soir, un adulte et une lampe t’aident à repérer les limaces et les escargots.",
+        "en": "Light from the side makes the silvery trails on this wall stand out. At night, ask an adult to help you spot slugs and snails with a torch."
       },
       "block": {
         "kind": "stepFlow",
@@ -153,7 +154,7 @@
       },
       "details": {
         "text": {
-          "fr": "UC IPM : chercher les traînées de mucus argentées pour confirmer, parce que les perce-oreilles et les chenilles font des trous semblables ; ramasser à la main de nuit sur les plantes. University of Maryland Extension : ramasser les limaces la nuit ou les attirer vers des pièges. « Soucoupes » comme cachette est du bon sens : les sources citent pots, planches, pierres et débris. L'adulte qui accompagne la recherche de nuit et le lavage des mains sont des prudences de la page. Voir « Trous dans les feuilles » et « Chenilles »."
+          "fr": "UC IPM : chercher les traînées de mucus argentées pour confirmer, parce que les perce-oreilles et les chenilles font des trous semblables ; ramasser à la main de nuit sur les plantes. University of Maryland Extension : ramasser les limaces la nuit ou les attirer vers des pièges. « Soucoupes » comme cachette est du bon sens : les sources citent pots, planches, pierres et débris. L'adulte qui accompagne la recherche de nuit et le lavage des mains sont des prudences de la page. Voir « Trous dans les feuilles » et « Chenilles ». Les deux images sont des recadrages au même grossissement de la même photo de Jidanni."
         },
         "sources": [
           {
@@ -168,7 +169,22 @@
           }
         ]
       },
-      "image": "guide/limaces-et-escargots/traces-argentees.webp"
+      "comparison": [
+        {
+          "image": "guide/limaces-et-escargots/mur-sans-trace.webp",
+          "label": {
+            "fr": "Sans trace visible",
+            "en": "No visible trail"
+          }
+        },
+        {
+          "image": "guide/limaces-et-escargots/mur-avec-trainees.webp",
+          "label": {
+            "fr": "Traînées argentées",
+            "en": "Silvery trails"
+          }
+        }
+      ]
     },
     {
       "id": "sans-produit",

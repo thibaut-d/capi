@@ -253,7 +253,8 @@
             "fr": "Note combien de plants sont touchés, et à quel endroit du plant."
           },
           {
-            "fr": "Regarde si le dégât grandit d'un jour à l'autre."
+            "fr": "Place une pièce ou une règle près du dégât. Compare sa taille d’un jour à l’autre.",
+            "en": "Place a coin or a ruler beside the damage. Compare its size from one day to the next."
           }
         ]
       },
@@ -268,7 +269,23 @@
             "grade": "B"
           }
         ]
-      }
+      },
+      "comparison": [
+        {
+          "image": "guide/photographier-ses-plantes/feuille-et-piece.webp",
+          "label": {
+            "fr": "La taille, avec une pièce",
+            "en": "Scale, with a coin"
+          }
+        },
+        {
+          "image": "guide/photographier-ses-plantes/detail-feuille.webp",
+          "label": {
+            "fr": "Le dégât, en gros plan",
+            "en": "Damage close-up"
+          }
+        }
+      ]
     },
     {
       "id": "pas-sur",
@@ -295,7 +312,7 @@
       },
       "details": {
         "text": {
-          "fr": "Penn State : certaines maladies se reconnaissent facilement, d'autres demandent l'envoi d'un échantillon à un laboratoire. Sa clinique des maladies des plantes (gratuite pour les habitants de Pennsylvanie) accepte aussi des photos de plants malades et sains, et demande des plants entiers, racines comprises, quand on envoie un échantillon. Pour le virus de la maladie bronzée, UC IPM cite des tests de laboratoire (ELISA, PCR) et des bandelettes rapides. Ces services sont locaux : cherche le service de conseil agricole de ton pays, ou une pépinière. Les trois photos proposées sont une prudence de la page, tirée de ces demandes d'échantillon."
+          "fr": "Penn State : certaines maladies se reconnaissent facilement, d'autres demandent l'envoi d'un échantillon à un laboratoire. Sa clinique des maladies des plantes (gratuite pour les habitants de Pennsylvanie) accepte aussi des photos de plants malades et sains, et demande des plants entiers, racines comprises, quand on envoie un échantillon. Pour le virus de la maladie bronzée, UC IPM cite des tests de laboratoire (ELISA, PCR) et des bandelettes rapides. Ces services sont locaux : cherche le service de conseil agricole de ton pays, ou une pépinière. Les trois photos proposées sont une prudence de la page, tirée de ces demandes d'échantillon. Les photos de Dr Gerhard Bedlan montrent Passalora capsicicola sur poivron. Le dessous de la feuille vient d’une prise de vue distincte."
         },
         "sources": [
           {
@@ -314,7 +331,30 @@
             "grade": "B"
           }
         ]
-      }
+      },
+      "comparison": [
+        {
+          "image": "guide/reconnaitre-une-maladie/plant-atteint.webp",
+          "label": {
+            "fr": "Vue du plant",
+            "en": "Plant view"
+          }
+        },
+        {
+          "image": "guide/reconnaitre-une-maladie/dessus-tache.webp",
+          "label": {
+            "fr": "Dessus de la feuille",
+            "en": "Top of the leaf"
+          }
+        },
+        {
+          "image": "guide/reconnaitre-une-maladie/duvet-sous-la-feuille.webp",
+          "label": {
+            "fr": "Dessous de la feuille",
+            "en": "Underside of the leaf"
+          }
+        }
+      ]
     },
     {
       "id": "petites-feuilles-et-fleurs-deformees",
