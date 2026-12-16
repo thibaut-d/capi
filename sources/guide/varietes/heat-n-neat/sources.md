@@ -11,3 +11,7 @@ Candidat **secondaire** de l'axe `WINDOW_NATURAL_LIGHT_PRODUCTION` ([window-prod
 Aucune observation derrière une fenêtre dans le corpus : la variété est ici comme **candidate** (grade D : plausibilité horticole — compacte, précoce, petits fruits), pas comme variété documentée. Pas de bloc `evidence.windowProduction` tant qu'aucune observation A-C n'existe ; le moteur dérive la plausibilité des traits et l'écran affiche « estimé ».
 
 <!-- window-production:end -->
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Description morphologique lue](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/heat-neat-habanero-chilli-seed/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.

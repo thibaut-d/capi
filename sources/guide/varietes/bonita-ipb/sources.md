@@ -10,3 +10,8 @@
 - [IPB University — Essai sur quatre variétés de Capsicum frutescens](https://repository.ipb.ac.id/handle/123456789/110604) — D. Droits **inspiration seule**.
 
 Botani Seed Indonesia décrit Bonita IPB, fruits allongés brillants de 5 à 7 cm sur environ 1 cm, verts puis rouges. Récolte annoncée 70 à 80 jours après plantation. L’essai de l’IPB University identifie Bonita IPB comme frutescens.
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Portrait de Abdul Hakim, Indra Permana et Anita Dwy Fitria](https://journal.ugm.ac.id/jbp/article/view/113975) · Droits **CC-BY-SA-4.0**. La vue est recadrée.
+- La figure 1 montre trois fruits de Bonita IPB à gauche. Le panneau est recadré autour des fruits.

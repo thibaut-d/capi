@@ -20,3 +20,7 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : aucun (c
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Vérification de l’identité du 17 décembre 2026
+
+- [USDA GRIN — PI 543181 (Bido)](https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1438117) · Droits **inspiration seule** pour la description. Le passeport de la banque décrit des fruits d’environ 5 cm, irréguliers et un peu côtelés, qui mûrissent du vert au rouge. Bjarne’s décrit des fruits jaune doré à maturité. Le rapprochement commercial reste à confirmer.

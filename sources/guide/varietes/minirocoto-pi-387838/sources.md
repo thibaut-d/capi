@@ -20,3 +20,8 @@ Espèce annoncée : *C. pubescens* (1) — à confirmer. SHU annoncés : aucun (
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Portrait de Robert L. Jarret, USDA Agricultural Research Service](https://npgsweb.ars-grin.gov/gringlobal/ImgDisplay?id=1291359) · Droits **public-domain**. La vue est recadrée.
+- Photographie USDA recadrée de l’accession W-931, également appelée Locato. Le passeport décrit un fruit jaune atteignant 3 cm et des graines noires.

@@ -5671,3 +5671,155 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Deux piments XXL Longhorn très longs, rouges, charnus et recourbés.
+
+## Sixième lot de portraits du catalogue · 17 décembre 2026
+
+### bonita-ipb/hero.webp
+- Statut : done — CC-BY-SA-4.0 · Abdul Hakim, Indra Permana et Anita Dwy Fitria
+- Taille : 184 × 154
+- Sujet : Trois piments Bonita IPB, jaune clair et rouge, après récolte.
+
+### bulgarian-fish/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Bulgarian Fish allongés, un rouge et un vert.
+
+### calico/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Calico violets et rouges, suspendus sous le feuillage panaché.
+
+### cardiff-queen/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Cardiff Queen coniques, un vert clair et un rouge orangé.
+
+### cardinal/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux poivrons Cardinal lobés, un violet foncé et un rouge.
+
+### cheeky/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Trois petits piments Cheeky aplatis, rouges, orange et verts, sur le plant.
+
+### chimayo/hero.webp
+- Statut : done — public-domain · USDA NRCS New Mexico
+- Taille : 800 × 1200
+- Sujet : Une guirlande de piments Chimayó rouges et séchés.
+
+### chorbadhijski/hero.webp
+- Statut : done — public-domain · Vassia Atanassova (Spiritia)
+- Taille : 777 × 588
+- Sujet : Piments Chorbadhijski frais, longs et sinueux, verts et jaune orangé.
+
+### coffee-bean/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Coffee Bean rouges et verts, presque ronds et très petits, sur le plant.
+
+### crispy/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux poivrons Crispy allongés et lobés, verts et rouges.
+
+### damian/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Damian minces et pointus, un rouge et un vert.
+
+### dawn/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Dawn fins et dressés, jaune clair, orange et rouge, au-dessus des feuilles.
+
+### dorset-zinger/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Dorset Zinger allongés, rouges et vert clair, à la peau légèrement granuleuse.
+
+### dusk/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Dusk pointus, violet sombre et rouges, dressés au-dessus des feuilles.
+
+### fairy-lights/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Fairy Lights coniques et dressés, violets, jaunes, orange et rouges.
+
+### fruity-volcano/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux longs piments Fruity Volcano à la peau ridée, un rouge et un orange.
+
+### heat-n-neat/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Heat & Neat ovales, vert pâle, jaune crème et blanc ivoire.
+
+### holy-peak/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux longs piments Holy Peak effilés, un rouge et un vert.
+
+### hot-juan/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Bouquet de longs piments Hot Juan jaunes et rouges, dressés au-dessus des feuilles.
+
+### hot-juanita/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Longs piments Hot Juanita dressés en bouquet, verts et rouges.
+
+### hot-scotch/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Hot Scotch aplatis et profondément lobés, rouge et vert.
+
+### jamaican-jerk/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Jamaican Jerk jaune orangé, aux sillons profonds.
+
+### kristian/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Kristian longs et minces, un jaune citron et un vert.
+
+### kumasi/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux petits piments Kumasi de forme trapue, un rouge et un vert.
+
+### lemonella/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Lemonella coniques et allongés, jaune et vert.
+
+### magic-mick/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux petits piments Magic Mick dorés, trapus et profondément sillonnés.
+
+### midas/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux poivrons Midas coniques aux épaules larges, jaune doré et vert.
+
+### minirocoto-pi-387838/hero.webp
+- Statut : done — public-domain · Robert L. Jarret, USDA Agricultural Research Service
+- Taille : 600 × 296
+- Sujet : Petits rocotos PI 387838 récoltés, dont des fruits jaunes ouverts aux graines noires.
+
+### motley-crew/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux poivrons Motley Crew miniatures et lobés, un rouge et un vert.
+
+### rabenii-pi-441654/hero.webp
+- Statut : done — public-domain · Robert L. Jarret, USDA Agricultural Research Service
+- Taille : 404 × 450
+- Sujet : Petits fruits de l’accession PI 441654 conservée par l’USDA, sur le plant, dont deux rouges.

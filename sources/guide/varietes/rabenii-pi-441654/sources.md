@@ -28,3 +28,8 @@ Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : aucun (c
 ## Vérification de l’accession du 16 décembre 2026
 
 - [USDA GRIN-Global, PI 441654 / BGH 460](https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1336590) · B, droits **inspiration seule**. La banque classe l’accession comme Capsicum baccatum var. baccatum et décrit un petit fruit rouge et rond. Elle indique Itaberaí pour la collecte et situe le don d’Erickson en 1978. La concordance avec le lot commercial nommé Capsicum rabenii reste à établir.
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Portrait de Robert L. Jarret, USDA Agricultural Research Service](https://npgsweb.ars-grin.gov/gringlobal/ImgDisplay?id=1336590) · Droits **public-domain**. La vue est recadrée.
+- Photographie USDA recadrée de l’accession BGH 460. La correspondance avec le lot commercial reste à confirmer.

@@ -31,3 +31,8 @@ Ce que disait la fiche `peber-chorbadiiski` : **Faux identifiant** (« Chili Peb
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Portrait de Vassia Atanassova (Spiritia)](https://commons.wikimedia.org/wiki/File:Chorbadjiiski-chushki.jpg) · Droits **public-domain**.
+- La photographie porte le nom de la variété en bulgare. La documentation technique bulgare décrit des fruits jaune-vert à maturité commerciale, puis rouges à maturité botanique.

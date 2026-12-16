@@ -233,3 +233,46 @@ Les descriptions de Mini Belle Chocolate et Mini Chocolate Bell renvoient à la 
 - [Turtle Claw](../../packages/content/varieties/turtle-claw.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/turtle-claw-habanero-chilli-seed/).
 - [Ukranian Sweet Red](../../packages/content/varieties/ukranian-sweet.json) · [description du fruit](https://tummelstachili.com/capsicum-annuum/ukranian-sweet-red/).
 - [XXL Longhorn](../../packages/content/varieties/xxl-longhorn.json) · [description du fruit](https://www.graines-baumaux.fr/306494-piment-xxl-longhorn-slp-hot-chili-c-annuum.html).
+
+## Sixième lot · 17 décembre 2026
+
+30 portraits ajoutés, dont 5 photos libres. Le lot comprend 30 variétés et 0 fiche d’information. 631 variétés sur 1417 disposent directement d’un portrait.
+
+Parmi les 786 fiches de variétés sans portrait direct, 237 renseignent les trois repères du fruit et 545 en laissent au moins un à documenter. Trois doivent être rapprochées de leur accession de banque. Une fiche renvoie au portrait existant de la même lignée.
+
+La photographie de PI 441654 représente l’accession de banque, BGH 460. Les deux descriptions restent attribuées.
+
+- [USDA GRIN — PI 260560 (279)](https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1198443) · Le registre de la banque décrit un fruit jaune étroit, d’environ 9 cm. Ses photographies montrent des fruits allongés, notamment rouges sur le plant. Le semencier décrit de petits fruits ronds et rouges. Le rapprochement commercial reste à confirmer.
+- [USDA GRIN — PI 260567 (300)](https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1198450) · Le registre de la banque décrit un fruit jaune d’environ 10 cm. Le semencier décrit un petit fruit qui rougit, long de 1 à 1,2 cm. La photographie de la banque présente un fruit jaune allongé sur le plant. Le rapprochement commercial reste à confirmer.
+- [USDA GRIN — PI 543181 (Bido)](https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1438117) · Le passeport de la banque décrit des fruits d’environ 5 cm, irréguliers et un peu côtelés, qui mûrissent du vert au rouge. Bjarne’s décrit des fruits jaune doré à maturité. Le rapprochement commercial reste à confirmer.
+
+- [Bonita IPB](../../packages/content/varieties/bonita-ipb.json) · [photo et licence](https://journal.ugm.ac.id/jbp/article/view/113975).
+- [Bulgarian Fish](../../packages/content/varieties/bulgarian-fish.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/bulgarian-fish-chilli-seed/).
+- [Calico](../../packages/content/varieties/calico.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/calico-chilli-seed/).
+- [Cardiff Queen](../../packages/content/varieties/cardiff-queen.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/cardiff-queeen/).
+- [Cardinal](../../packages/content/varieties/cardinal.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/sweet-pepper-seeds/cardinal/).
+- [Cheeky](../../packages/content/varieties/cheeky.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/cheeky-habanero-chilli-seed/).
+- [Chimayo](../../packages/content/varieties/chimayo.json) · [photo et licence](https://commons.wikimedia.org/wiki/File:Ristra-of-chimay-chile_9666155982_o.jpg).
+- [Chorbadhijski](../../packages/content/varieties/chorbadhijski.json) · [photo et licence](https://commons.wikimedia.org/wiki/File:Chorbadjiiski-chushki.jpg).
+- [Coffee Bean](../../packages/content/varieties/coffee-bean.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/coffee-bean-habanero-chilli-seed/).
+- [Crispy](../../packages/content/varieties/crispy.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/sweet-pepper-seeds/crispy/).
+- [Damian](../../packages/content/varieties/damian.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/damian-chilli-seed/).
+- [Dawn](../../packages/content/varieties/dawn.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/dawn-chilli-seed/).
+- [Dorset Zinger](../../packages/content/varieties/dorset-zinger.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/superhot-chilli-seeds/dorset-zinger-superhot-chilli-seed/).
+- [Dusk](../../packages/content/varieties/dusk.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/dusk-chilli-seed/).
+- [Fairy Lights](../../packages/content/varieties/fairy-lights.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/fairy-lights-chilli-seed/).
+- [Fruity Volcano](../../packages/content/varieties/fruity-volcano.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/fruity-volcano/).
+- [Heat n' Neat](../../packages/content/varieties/heat-n-neat.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/heat-neat-habanero-chilli-seed/).
+- [Holy Peak](../../packages/content/varieties/holy-peak.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/holy-peak-chilli-seed/).
+- [Hot Juan](../../packages/content/varieties/hot-juan.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/hot-juan-chilli-seed/).
+- [Hot Juanita](../../packages/content/varieties/hot-juanita.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/hot-juanita-chilli-seed/).
+- [Hot Scotch](../../packages/content/varieties/hot-scotch.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/hot-scotch-habanero-chilli-seed/).
+- [Jamaican Jerk](../../packages/content/varieties/jamaican-jerk.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/jamaican-jerk-habanero-chilli-seed/).
+- [Kristian](../../packages/content/varieties/kristian.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/kristian-cayenne-chilli-seed/).
+- [Kumasi](../../packages/content/varieties/kumasi.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/kumasi-chilli-seed/).
+- [Lemonella](../../packages/content/varieties/lemonella.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/lemonella-habanero-chilli-seed/).
+- [Magic Mick](../../packages/content/varieties/magic-mick.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/magic-mick/).
+- [Midas](../../packages/content/varieties/midas.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/sweet-pepper-seeds/midas-pepper/).
+- [Minirocoto (PI 387838)](../../packages/content/varieties/minirocoto-pi-387838.json) · [photo et licence](https://npgsweb.ars-grin.gov/gringlobal/ImgDisplay?id=1291359).
+- [Motley Crew](../../packages/content/varieties/motley-crew.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/sweet-pepper-seeds/motley-crew-sweet-pepper-seed/).
+- [PI 441654 (BGH 460)](../../packages/content/varieties/rabenii-pi-441654.json) · [photo et licence](https://npgsweb.ars-grin.gov/gringlobal/ImgDisplay?id=1336590).

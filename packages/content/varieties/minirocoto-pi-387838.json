@@ -66,7 +66,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "2,5 à 4 cm de long pour 2 à 3,5 cm de large (Gorol : « asi 2,5-4 cm dlouhé a 2-3,5 cm široké »)"
+        "fr": "2,5 à 4 cm de long pour 2 à 3,5 cm de large selon Gorol. La banque USDA indique jusqu’à 3 cm de long."
       },
       "range": [
         2.5,
@@ -80,7 +80,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Des fruits plutôt petits (Gorol : « Spíše drobné »)"
+        "fr": "Petits fruits arrondis à ovales sur la photographie de l’USDA. Les fruits coupés montrent des graines noires."
       },
       "tags": []
     }
@@ -166,6 +166,19 @@
         "chili",
         "market"
       ]
+    },
+    {
+      "title": "USDA GRIN — PI 387838 (W-931, Locato)",
+      "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1291359",
+      "supports": [
+        "identity",
+        "fruit.color",
+        "fruit.shape",
+        "fruit.sizeCm"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "minirocoto-pi-387838/hero.webp"
+  }
 }

@@ -75,7 +75,7 @@
     "fr": "Une plante qui noue beaucoup de fruits."
   },
   "sourcesNote": {
-    "fr": "La page de Bjarne's est la seule qui décrit la plante, sous le nom « Bido Tacana (PI543181) » ; elle dit qu'elle donne beaucoup de fruits (« sætter mange »)."
+    "fr": "La page de Bjarne's est la seule qui décrit la plante, sous le nom « Bido Tacana (PI543181) » ; elle dit qu'elle donne beaucoup de fruits (« sætter mange »). Le passeport de la banque décrit des fruits d’environ 5 cm, irréguliers et un peu côtelés, qui mûrissent du vert au rouge. Bjarne’s décrit des fruits jaune doré à maturité. Le rapprochement commercial reste à confirmer."
   },
   "market": {
     "stability": "unknown",
@@ -105,6 +105,16 @@
         "closing",
         "chili.species",
         "market"
+      ]
+    },
+    {
+      "title": "USDA GRIN — PI 543181 (Bido)",
+      "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1438117",
+      "supports": [
+        "identity",
+        "fruit.color",
+        "fruit.shape",
+        "fruit.sizeCm"
       ]
     }
   ]

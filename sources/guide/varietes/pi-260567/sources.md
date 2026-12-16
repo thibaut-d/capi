@@ -20,3 +20,7 @@ Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : aucun (c
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Vérification de l’identité du 17 décembre 2026
+
+- [USDA GRIN — PI 260567 (300)](https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1198450) · Droits **inspiration seule** pour la description. Le registre de la banque décrit un fruit jaune d’environ 10 cm. Le semencier décrit un petit fruit qui rougit, long de 1 à 1,2 cm. La photographie de la banque présente un fruit jaune allongé sur le plant. Le rapprochement commercial reste à confirmer.

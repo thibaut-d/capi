@@ -24,3 +24,8 @@ Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiff
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Portrait de USDA NRCS New Mexico](https://commons.wikimedia.org/wiki/File:Ristra-of-chimay-chile_9666155982_o.jpg) · Droits **public-domain**.
+- Le portrait de l’USDA montre les fruits séchés en guirlande. L’accession de référence PI 645493 est conservée à la banque USDA. New Mexico State University décrit Chimayó comme une population paysanne du nord du Nouveau-Mexique.
