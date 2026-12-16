@@ -153,3 +153,40 @@ La fiche PI 441654 porte désormais le numéro d’accession et le code BGH 460 
 Le catalogue compte 1 417 variétés et 5 fiches d’information. 540 variétés ont un portrait, dont 103 ajoutés aujourd’hui. Les nouveaux portraits comprennent 33 photos sous licence libre et 70 reconstitutions signalées.
 
 Parmi les 877 variétés sans portrait, 324 ont déjà une description de la couleur, de la forme et de la taille du fruit. Il manque au moins un de ces repères sur 552 fiches. PI 441654 a trois repères décrits et reste en attente d’une confirmation de l’identité commerciale. Le relevé par fiche distingue ces situations. Aucun résultat de recherche par titre ne suffit à confirmer l’identité du fruit ou la licence de la photo.
+
+## Quatrième lot · 16 décembre 2026
+
+30 portraits ajoutés, dont une photo libre. 570 variétés sont illustrées et 847 restent à traiter. Parmi les fiches sans portrait, 299 renseignent les trois repères du fruit et 547 en laissent au moins un à documenter. Une accession reste en attente d’une confirmation de son identité commerciale.
+
+La photo de King of the North montre plusieurs stades de maturation. Les reconstitutions des NuMex suivent les descriptions de leur obtenteur, l’université d’État du Nouveau-Mexique. Les tailles annoncées par les vendeurs et les mesures en essai restent attribuées à leur source.
+
+- [7 Pot Madballz](../../packages/content/varieties/7-pot-madballz.json) · [description du fruit](https://chilligrowingguide.co.uk/products/madballz-chocolate-5-chilli-seeds.html).
+- [Adorno](../../packages/content/varieties/adorno.json) · [description du fruit](https://professionale.saissementi.it/wp-content/uploads/sites/2/2021/01/Peperoncini-piccanti-Hot-peppers_SAIS-Vivaismo.pdf#page=4).
+- [Aji Chicotillo](../../packages/content/varieties/aji-chicotillo.json) · [description du fruit](https://fataliiseeds.net/product/aji-chicotillo/).
+- [Aji Lemon Horn](../../packages/content/varieties/aji-lemon-horn.json) · [description du fruit](https://tummelstachili.com/capsicum-baccatum/aji-lemon-horn/).
+- [Alberto's Locoto](../../packages/content/varieties/albertos-locoto.json) · [description du fruit](https://www.realseeds.co.uk/hotpeppers.html).
+- [Amish Finger](../../packages/content/varieties/amish-finger.json) · [description du fruit](https://tummelstachili.com/capsicum-annuum/amish-finger/).
+- [Caviar Calabrais](../../packages/content/varieties/caviar-calabrais.json) · [description du fruit](https://kokopelli-semences.fr/fr/p/L0848-Caviar-Calabrais).
+- [Clavo X Chocolate Reaper](../../packages/content/varieties/clavo-chocolate-reaper.json) · [description du fruit](https://tummelstachili.com/capsicum-chinense/clavo-x-chocolate-reaper/).
+- [Comstock Purple](../../packages/content/varieties/comstock.json) · [description du fruit](https://sowdiverse.ie/products/comstock-purple-chilli-pepper).
+- [Dame Blanche](../../packages/content/varieties/dame-blanche.json) · [description du fruit](https://www.ferme-du-bois-taillis.fr/product/20556740/piment-dame-blanche).
+- [Diomar](../../packages/content/varieties/diomar.json) · [description du fruit](https://tummelstachili.com/capsicum-chinense/diomar/).
+- [Dulce Estrella](../../packages/content/varieties/dulce-estrella.json) · [description du fruit](https://deaflora.de/Shop/Chili/Chili-Dulce-Estrella.html?language=de).
+- [Elefant](../../packages/content/varieties/elefant.json) · [description du fruit](https://www.graines-baumaux.fr/302911-piment-elefant-c-annuum.html).
+- [Kala Morich](../../packages/content/varieties/kala-morich.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/kala-morich-chilli-seed/).
+- [Kapia](../../packages/content/varieties/kapia.json) · [description du fruit](https://sowdiverse.ie/products/kapya-biber-pepper).
+- [Kilian](../../packages/content/varieties/kilian.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/kilian/).
+- [King of the North](../../packages/content/varieties/king-of-the-north.json) · [photo et licence](https://commons.wikimedia.org/wiki/File:Heirloom_King_of_the_North_Peppers.jpg).
+- [Leutschauer Paprika](../../packages/content/varieties/leutschauer.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/leutschauer-paprika-chilli-seeds/).
+- [Maule's Red Mols Stribet](../../packages/content/varieties/maules-red-mols-stribet.json) · [description du fruit](https://www.gorolchilli.cz/eshop/maules-red-mols-stribet-iso).
+- [Moruga Blackjack](../../packages/content/varieties/moruga-blackjack.json) · [description du fruit](https://www.gorolchilli.cz/eshop/moruga-blackjack-iso).
+- [NuMex Cinco de Mayo](../../packages/content/varieties/numex-cinco-de-mayo.json) · [description du fruit](https://pubs.nmsu.edu/_circulars/CR706/index.html).
+- [NuMex Easter](../../packages/content/varieties/numex-easter.json) · [description du fruit](https://pubs.nmsu.edu/_circulars/CR706/index.html).
+- [NuMex Garnet](../../packages/content/varieties/numex-garnet.json) · [description du fruit](https://cpi.nmsu.edu/_assets/documents/Garnet.pdf).
+- [NuMex Jalmundo](../../packages/content/varieties/numex-jalmundo.json) · [description du fruit](https://pubs.nmsu.edu/_circulars/CR706/index.html).
+- [NuMex NoBasco](../../packages/content/varieties/numex-nobasco.json) · [description du fruit](https://www.gorolchilli.cz/eshop/numex-nobasco).
+- [NuMex Sweet](../../packages/content/varieties/numex-sweet.json) · [description du fruit](https://pubs.nmsu.edu/_circulars/CR706/index.html).
+- [NuMex Trick-or-Treat](../../packages/content/varieties/numex-trick-or-treat.json) · [description du fruit](https://pubs.nmsu.edu/_circulars/CR706/index.html).
+- [NuMex Christmas](../../packages/content/varieties/numex-xmas.json) · [description du fruit](https://pubs.nmsu.edu/_circulars/CR706/index.html).
+- [Peach Lisa](../../packages/content/varieties/peach-lisa.json) · [description du fruit](https://tummelstachili.com/capsicum-chinense/peach-lisa/).
+- [Pérola Laranja](../../packages/content/varieties/perola-laranja.json) · [description du fruit](https://tummelstachili.com/capsicum-chinense/perola-laranja/).

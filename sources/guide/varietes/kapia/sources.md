@@ -22,3 +22,7 @@ Fiches produit reportées :
   · Droits : **inspiration seule** (© Sow Diverse)
   · Pages : « Identité », « Où trouver des graines »
   · Ce qu'on y prend : prix 2.75 · espèce annoncée *C. annuum* · type traditionnel / heirloom (lu par script le 2026-09-20).
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Description morphologique lue](https://sowdiverse.ie/products/kapya-biber-pepper) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.

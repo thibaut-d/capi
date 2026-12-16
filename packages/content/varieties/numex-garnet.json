@@ -67,16 +67,16 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "15 à 20 cm de long"
+        "fr": "11,8 cm en moyenne dans l’essai réalisé à Las Cruces en 2001 et environ 15,7 cm dans la circulaire de l’université. Victoriana Nursery annonce 15 à 20 cm."
       },
       "range": [
         15,
         20
       ],
       "estimated": true,
-      "basis": "derived",
+      "basis": "vendor",
       "why": {
-        "fr": "Victoriana Nursery : 15 à 20 cm ; NMSU : 6,2 pouces de long, soit environ 15,7 cm, dans cette plage ; longueur"
+        "fr": "La plage chiffrée reprend les longueurs annoncées par Victoriana Nursery."
       }
     },
     "shape": {
@@ -208,6 +208,17 @@
         "identity",
         "closing"
       ]
+    },
+    {
+      "title": "Walker et al. — NuMex Garnet paprika, HortScience",
+      "url": "https://cpi.nmsu.edu/_assets/documents/Garnet.pdf",
+      "supports": [
+        "fruit.shape",
+        "fruit.sizeCm"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "numex-garnet/hero.webp"
+  }
 }

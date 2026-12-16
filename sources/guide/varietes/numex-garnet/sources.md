@@ -24,3 +24,8 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chi
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Description morphologique lue](https://cpi.nmsu.edu/_assets/documents/Garnet.pdf) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- L’essai de l’obtenteur mesure 11,8 cm de longueur et 2,87 cm de largeur en moyenne en 2001 à Las Cruces. La circulaire 706 donne environ 15,7 cm en moyenne. La fiche conserve ces deux chiffres et les distingue des longueurs annoncées dans le commerce.

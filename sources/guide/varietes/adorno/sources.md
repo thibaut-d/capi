@@ -24,3 +24,8 @@ Espèce annoncée : *C. frutescens* (1), *C. annuum* (1) — à confirmer. SHU a
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Description morphologique lue](https://professionale.saissementi.it/wp-content/uploads/sites/2/2021/01/Peperoncini-piccanti-Hot-peppers_SAIS-Vivaismo.pdf#page=4) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait suit le catalogue de SAIS, qui décrit des fruits dressés de 10 à 20 mm. La fiche signale les divergences de classement botanique.

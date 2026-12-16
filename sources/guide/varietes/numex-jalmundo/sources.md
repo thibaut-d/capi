@@ -24,3 +24,7 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : 17,000 SHU
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Description morphologique lue](https://pubs.nmsu.edu/_circulars/CR706/index.html) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.

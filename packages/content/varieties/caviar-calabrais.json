@@ -72,16 +72,16 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "5 – 7 cm (CoqHot : « 5 à 7 cm »)"
+        "fr": "5 à 7 cm chez CoqHot, 7 à 9 cm chez Kokopelli."
       },
       "range": [
         5,
-        7
+        9
       ],
       "estimated": true,
-      "basis": "vendor",
+      "basis": "derived",
       "why": {
-        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+        "fr": "Plages des deux semenciers réunies."
       }
     },
     "shape": {
@@ -229,6 +229,18 @@
         "closing",
         "market"
       ]
+    },
+    {
+      "title": "Kokopelli — Caviar Calabrais",
+      "url": "https://kokopelli-semences.fr/fr/p/L0848-Caviar-Calabrais",
+      "supports": [
+        "fruit.sizeCm",
+        "fruit.shape",
+        "fruit.color"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "caviar-calabrais/hero.webp"
+  }
 }

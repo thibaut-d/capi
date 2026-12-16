@@ -52,29 +52,34 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Jaunes"
+        "fr": "Vert avant maturité puis jaune pâle selon Deaflora."
       },
       "tags": [
+        "green",
+        "yellow"
+      ],
+      "sequence": [
+        "green",
         "yellow"
       ]
     },
     "sizeCm": {
       "text": {
-        "fr": "5 – 7 cm"
+        "fr": "Environ 4 cm chez La Sauce Piquante, 5 à 7 cm chez la Ferme du Bois Taillis."
       },
       "range": [
-        5,
+        4,
         7
       ],
       "estimated": true,
-      "basis": "vendor",
+      "basis": "derived",
       "why": {
-        "fr": "Ferme du Bois Taillis : « 5–7 cm » ; chiffre de vendeur, aucune mesure indépendante"
+        "fr": "Valeurs annoncées par les deux semenciers."
       }
     },
     "shape": {
       "text": {
-        "fr": "En forme de clochette, lobés"
+        "fr": "Un fruit en clochette lobée, avec une extrémité pincée comme des lèvres selon Deaflora."
       },
       "tags": [
         "bell"
@@ -100,7 +105,7 @@
   "traits": {},
   "identity": {},
   "sourcesNote": {
-    "fr": "La page de Pepperworld n'a pas pu être lue (accès refusé). Capsicum baccatum selon le descriptif de Ferme du Bois Taillis ; Capsicum annuum selon la fiche technique de la même page."
+    "fr": "La page de Pepperworld n'a pas pu être lue (accès refusé). Capsicum baccatum selon le descriptif de Ferme du Bois Taillis ; Capsicum annuum selon la fiche technique de la même page. Deaflora présente Dulce Estrella comme sa propre sélection et la classe dans Capsicum baccatum."
   },
   "market": {
     "stability": "unknown",
@@ -193,6 +198,27 @@
         "scores.heat",
         "market.suppliers"
       ]
+    },
+    {
+      "title": "Deaflora — Dulce Estrella",
+      "url": "https://deaflora.de/Shop/Chili/Chili-Dulce-Estrella.html?language=de",
+      "supports": [
+        "chili.species",
+        "fruit.shape",
+        "fruit.color",
+        "identity"
+      ]
+    },
+    {
+      "title": "La Sauce Piquante — Dulce Estrella",
+      "url": "https://www.sauce-piquante.fr/graines-de-piments/1848-graines-de-dulce-estrella.html",
+      "supports": [
+        "fruit.sizeCm",
+        "fruit.color"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "dulce-estrella/hero.webp"
+  }
 }

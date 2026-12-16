@@ -5357,3 +5357,155 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — CC-BY-SA-4.0 · Rajaramraok
 - Taille : 1200 × 900
 - Sujet : Des piments Byadgi séchés du Karnataka, longs, ridés et rouge foncé.
+
+## Quatrième lot de portraits du catalogue · 16 décembre 2026
+
+### 7-pot-madballz/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments 7 Pot Madballz Chocolate brun foncé, plissés et effilés.
+
+### adorno/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Trois petits piments Adorno dressés sur un rameau, vert sombre, violet et rouge.
+
+### aji-chicotillo/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux longs piments Ají Chicotillo rouges et effilés.
+
+### aji-lemon-horn/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Des piments Ají Lemon Horn jaunes, fins et courbés, suspendus à leur rameau.
+
+### albertos-locoto/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux fruits ronds d’Alberto’s Locoto parmi des feuilles duveteuses.
+
+### amish-finger/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Un groupe de piments Amish Finger longs et minces, suspendus au rameau.
+
+### caviar-calabrais/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux petits poivrons Caviar Calabrais coniques, rouges et brillants.
+
+### clavo-chocolate-reaper/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Clavo × Chocolate Reaper brun chocolat, effilés et recourbés.
+
+### comstock/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Des piments Comstock Purple dressés à la peau rouge et violette.
+
+### dame-blanche/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux longs piments Dame Blanche à la peau lisse et blanc ivoire.
+
+### diomar/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux petits piments Diomar rouges et dressés, larges et aplatis avec une pointe.
+
+### dulce-estrella/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Dulce Estrella jaune pâle, en clochette et pincés à l’extrémité.
+
+### elefant/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux longs piments Elefant rouges, à la peau parcourue de fines marques claires.
+
+### kala-morich/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Kala Morich petits et coniques, un violet presque noir et un rouge.
+
+### kapia/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux poivrons Kapia rouges, charnus et allongés en corne.
+
+### kilian/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Kilian orange, fins et pointus.
+
+### king-of-the-north/hero.webp
+- Statut : done — CC-BY-SA-3.0 · Mattwj2002
+- Taille : 1200 × 1002
+- Sujet : Cinq poivrons King of the North lobés, verts ou en train de rougir.
+
+### leutschauer/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Leutschauer rouges, longs et effilés.
+
+### maules-red-mols-stribet/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux longs piments Maule’s Red Mols Stribet rouges, torsadés et effilés.
+
+### moruga-blackjack/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Moruga Blackjack arrondis, brun très foncé et fortement bosselés.
+
+### numex-cinco-de-mayo/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : De petits piments NuMex Cinco de Mayo jaunes, orange et rouges, dressés sur leur rameau.
+
+### numex-easter/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Un groupe de petits piments NuMex Easter dressés, violet pastel, jaune pâle et orange.
+
+### numex-garnet/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux longs piments paprika NuMex Garnet rouge profond.
+
+### numex-jalmundo/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux gros jalapeños NuMex Jalmundo, un vert et un rouge mûr.
+
+### numex-nobasco/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : De fins piments NuMex NoBasco dressés, crème, orange et rouges.
+
+### numex-sweet/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments paprika NuMex Sweet rouges, longs et lisses.
+
+### numex-trick-or-treat/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments NuMex Trick-or-Treat orange, en forme de petite lanterne.
+
+### numex-xmas/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : De petits piments NuMex Christmas verts et rouges, courts et dressés.
+
+### peach-lisa/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Peach Lisa ronds et ridés, de couleur pêche, suspendus à leur rameau.
+
+### perola-laranja/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : De minuscules fruits orange et verts de Pérola Laranja, dressés comme des perles sur leur pédoncule.
