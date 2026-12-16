@@ -20,3 +20,8 @@ Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : aucun (c
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Description morphologique lue](https://www.gorolchilli.cz/eshop/aji-verdion-f3) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait s’appuie sur la description de la génération F3. La forme peut encore varier d’un plant à l’autre.

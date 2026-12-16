@@ -5823,3 +5823,110 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — public-domain · Robert L. Jarret, USDA Agricultural Research Service
 - Taille : 404 × 450
 - Sujet : Petits fruits de l’accession PI 441654 conservée par l’USDA, sur le plant, dont deux rouges.
+
+## Septième lot de portraits du catalogue · 17 décembre 2026
+
+### 7-pot-cinder/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments 7 Pot Cinder brun caramel à la peau très bosselée.
+
+### 7-pot-elizabeth/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments 7 Pot Elizabeth pêche rosé, en petits tonnelets côtelés.
+
+### a7nx/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments A7NX rouges, robustes et terminés par une pointe nette.
+
+### aji-boliviano/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Un grand piment Aji Boliviano rouge sombre aux plages vertes.
+
+### aji-chinchi/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Trois piments Aji Chinchi étroits et fins, blanc verdâtre, orange et rouge.
+
+### aji-limonero/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Aji Limonero Blanco longs et légèrement tordus, crème et vert pâle.
+
+### aji-verdion/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Aji Verdion allongés et irréguliers, aux longs pédoncules.
+
+### andys-unreaper/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Andy’s UnReaper Chocolate, longs, bruns et très ridés.
+
+### atarado/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Atarado étroits et allongés, un rouge sombre et un vert.
+
+### barzakh/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Barzakh ovales et panachés, rouge orangé et violet, puis vert et crème.
+
+### bbg7-jobito/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments BBG7 Jobito Chocolate, allongés et brun très foncé.
+
+### bbg7-moruga/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments BBG7 x Moruga Peach, bosselés, couleur pêche jusque sur le calice.
+
+### bbg7-red-ghost-jami/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments BBG7 Red Ghost Jami, allongés, rouge soutenu jusque sur le calice.
+
+### big-bang-caramel-naga/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Big Bang Caramel Naga, ronds, très ridés et couleur caramel.
+
+### bih-jolokia-sugar-rush/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux longs piments Bih Jolokia x Sugar Rush Peach, orange pâle et pointus.
+
+### black-tiger/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Black Tiger longs et bosselés, l’un violet, l’autre violet, vert et jaune.
+
+### bode-roxa/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Bode Roxa arrondis, violets et brun rouge, sur le plant.
+
+### boia/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Boia Chocolate en tonnelet, bruns et très ridés.
+
+### bradleys-bahamian/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Trois piments Bradley’s Bahamian fins et lisses, vert clair, orange et rouge.
+
+### brazil-2/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Brazil 2 coniques, rouges et sombres, sur le plant.
+
+### c0-0948/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments C0 0948 ovales sur le plant, blanc rosé et rouge.

@@ -276,3 +276,31 @@ La photographie de PI 441654 représente l’accession de banque, BGH 460. Les d
 - [Minirocoto (PI 387838)](../../packages/content/varieties/minirocoto-pi-387838.json) · [photo et licence](https://npgsweb.ars-grin.gov/gringlobal/ImgDisplay?id=1291359).
 - [Motley Crew](../../packages/content/varieties/motley-crew.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/sweet-pepper-seeds/motley-crew-sweet-pepper-seed/).
 - [PI 441654 (BGH 460)](../../packages/content/varieties/rabenii-pi-441654.json) · [photo et licence](https://npgsweb.ars-grin.gov/gringlobal/ImgDisplay?id=1336590).
+
+## Septième lot · 17 décembre 2026
+
+21 portraits ajoutés. Les images sont des reconstitutions signalées sur les fiches. 652 variétés sur 1417 disposent directement d’un portrait.
+
+Parmi les 765 fiches de variétés sans portrait direct, 216 renseignent les trois repères du fruit et 545 en laissent au moins un à documenter. Trois doivent être rapprochées de leur accession de banque. Une fiche renvoie au portrait existant de la même lignée.
+
+- [7 Pot Cinder](../../packages/content/varieties/7-pot-cinder.json) · [description du fruit](https://www.gorolchilli.cz/eshop/7-pot-cinder).
+- [7 Pot Elizabeth](../../packages/content/varieties/7-pot-elizabeth.json) · [description du fruit](https://www.gorolchilli.cz/eshop/7-pot-elizabeth).
+- [A7NX](../../packages/content/varieties/a7nx.json) · [description du fruit](https://www.gorolchilli.cz/eshop/a7nx).
+- [Aji Boliviano](../../packages/content/varieties/aji-boliviano.json) · [description du fruit](https://www.gorolchilli.cz/eshop/aji-boliviano).
+- [Aji Chinchi](../../packages/content/varieties/aji-chinchi.json) · [description du fruit](https://www.gorolchilli.cz/eshop/aji-chinchi-red).
+- [Aji Limonero](../../packages/content/varieties/aji-limonero.json) · [description du fruit](https://www.gorolchilli.cz/eshop/aji-limonero-blanco).
+- [Aji Verdion](../../packages/content/varieties/aji-verdion.json) · [description du fruit](https://www.gorolchilli.cz/eshop/aji-verdion-f3).
+- [Andy's UnReaper](../../packages/content/varieties/andys-unreaper.json) · [description du fruit](https://www.gorolchilli.cz/eshop/andys-unreaper-chocolate).
+- [Atarado](../../packages/content/varieties/atarado.json) · [description du fruit](https://www.gorolchilli.cz/eshop/atarado).
+- [Barzakh](../../packages/content/varieties/barzakh.json) · [description du fruit](https://www.gorolchilli.cz/eshop/barzakh).
+- [BBG7 Jobito](../../packages/content/varieties/bbg7-jobito.json) · [description du fruit](https://www.gorolchilli.cz/eshop/7-pot-bbg7-jobito).
+- [BBG7 x Moruga Peach](../../packages/content/varieties/bbg7-moruga.json) · [description du fruit](https://www.gorolchilli.cz/eshop/bbg7-x-moruga-peach).
+- [BBG7 Red Ghost Jami](../../packages/content/varieties/bbg7-red-ghost-jami.json) · [description du fruit](https://www.gorolchilli.cz/eshop/bbg7-red-ghost-jami).
+- [Big Bang Caramel Naga](../../packages/content/varieties/big-bang-caramel-naga.json) · [description du fruit](https://www.gorolchilli.cz/eshop/big-bang-naga-caramel).
+- [Bih Jolokia x Sugar Rush Peach](../../packages/content/varieties/bih-jolokia-sugar-rush.json) · [description du fruit](https://www.gorolchilli.cz/eshop/bih-jolokia-x-sugar-rush-peach).
+- [Black Tiger](../../packages/content/varieties/black-tiger.json) · [description du fruit](https://www.gorolchilli.cz/eshop/black-tiger).
+- [Bode Roxa](../../packages/content/varieties/bode-roxa.json) · [description du fruit](https://www.gorolchilli.cz/eshop/bode-roxa).
+- [Boia](../../packages/content/varieties/boia.json) · [description du fruit](https://www.gorolchilli.cz/eshop/boia-chocolate).
+- [Bradley's Bahamian](../../packages/content/varieties/bradleys-bahamian.json) · [description du fruit](https://www.gorolchilli.cz/eshop/bradleys-bahamian).
+- [Brazil 2](../../packages/content/varieties/brazil-2.json) · [description du fruit](https://www.gorolchilli.cz/eshop/brazil-2).
+- [C0 0948](../../packages/content/varieties/c0-0948.json) · [description du fruit](https://www.gorolchilli.cz/eshop/c0-0948-iso).
