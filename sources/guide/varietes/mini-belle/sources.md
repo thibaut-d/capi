@@ -24,3 +24,7 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chi
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Vérification de l’identité du 17 décembre 2026
+
+- [Seed Savers Exchange — Miniature Chocolate Bell](https://shop.seedsavers.org/miniature-chocolate-bell-pepper) · Droits **inspiration seule**. Seed Savers Exchange documente le Miniature Chocolate Bell comme la sélection de Lucina Cress, dans l’Ohio, dans les années 1980. Les deux fiches du catalogue reprennent cette origine sous des noms commerciaux différents. Le portrait existant est sur la fiche Mini Chocolate Bell.

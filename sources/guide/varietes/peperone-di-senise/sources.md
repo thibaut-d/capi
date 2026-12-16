@@ -40,3 +40,8 @@ Ce qu'on retient : IGP de Basilicate : corne fine séchée en corde puis frite e
   · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
   · Pages : fiche « Peperone di Senise (crusco) », « Piments doux à sécher et à moudre »
   · Ce qu'on y prend : résumé lu : « The peperone crusco, also known as crusco pepper outside Italy, is a typical product of the Basilicata region of Italy. »
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Portrait de Francesco Cirigliano](https://commons.wikimedia.org/wiki/File:Peperoni_di_Senise.jpg) · Droits **CC-BY-2.0**.
+- Le cahier des charges du consortium décrit trois types, pointu, tronqué et crochu, de 9 à 17 cm selon le type. Le portrait montre le produit frais.

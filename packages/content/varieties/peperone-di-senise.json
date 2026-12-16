@@ -8,7 +8,7 @@
     "en": "Peperone di Senise"
   },
   "subtitle": {
-    "fr": "Le piment sucré de Senise, en Basilicate, d'indication géographique protégée, séché pour le peperone crusco, selon Wikipédia"
+    "fr": "Le piment doux de Basilicate, vendu frais ou séché en guirlande"
   },
   "highlights": [
     {
@@ -26,7 +26,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Du vert au rouge pourpre (Wikipédia : « green to purple red »)"
+        "fr": "Vert ou rouge pourpre à la récolte, selon le cahier des charges."
       },
       "tags": [
         "red",
@@ -37,9 +37,19 @@
     },
     "shape": {
       "text": {
-        "fr": "Une forme pointue, crochue ou tronquée selon le type (Wikipédia : « pointed, hooked or truncated shape »)"
+        "fr": "Pointu, tronqué ou crochu selon le type décrit dans le cahier des charges de l’IGP."
       },
       "tags": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "10 à 17 cm pour le type pointu, 11 à 16 cm pour le type tronqué et 9 à 14 cm pour le type crochu."
+      },
+      "range": [
+        9,
+        17
+      ],
+      "estimated": false
     }
   },
   "taste": {
@@ -121,6 +131,16 @@
         "chili.species",
         "unavailable"
       ]
+    },
+    {
+      "title": "Consorzio del Peperone di Senise — Cahier des charges",
+      "url": "https://peperonediseniseigp.it/disciplinare-di-produzione/",
+      "supports": [
+        "fruit.color",
+        "fruit.shape",
+        "fruit.sizeCm",
+        "identity"
+      ]
     }
   ],
   "unavailable": {
@@ -128,5 +148,8 @@
     "text": {
       "fr": "Aucun semencier relevé ne la propose : ni le relevé des catalogues du 2026-09-22, ni les pages de Real Seeds, Pepper Joe's, Pepperseeds.eu et Simpson's ouvertes le 2026-11-21 ; seule une annonce d'un particulier sur eBay, non ouverte, propose des graines de « Peperone Crusco di Senise »."
     }
+  },
+  "images": {
+    "hero": "peperone-di-senise/hero.webp"
   }
 }

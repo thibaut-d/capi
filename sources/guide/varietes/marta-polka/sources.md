@@ -24,3 +24,8 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chi
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Portrait de Piotr Salachna et al.](https://www.mdpi.com/1420-3049/30/24/4768) · Droits **CC-BY-4.0**. La vue est recadrée.
+- Recadrage de la moitié A de la figure 4 de Salachna et al. (2025). La photographie montre la récolte de l’un des traitements de l’essai. Le poids mesuré dépend du traitement.

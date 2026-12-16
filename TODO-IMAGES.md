@@ -5509,3 +5509,165 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : De minuscules fruits orange et verts de Pérola Laranja, dressés comme des perles sur leur pédoncule.
+
+## Cinquième lot de portraits du catalogue · 17 décembre 2026
+
+### kandy-sri-lanka/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : De fins piments Kandy Sri Lanka rouges et verts, dressés sur le plant.
+
+### knights-arch-angel/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Knights Arch Angel allongés et dressés.
+
+### ks-starrracha-hornet/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : De petits piments KS StarrRacha Hornet dressés, aux pointes rouges effilées.
+
+### large-ship-of-the-desert/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Un très long piment Large Ship of the Desert mûr, rouge foncé et pendant.
+
+### madre-vieja/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Madre Vieja allongés et sinueux, dont un jaune mûr.
+
+### marta-polka/hero.webp
+- Statut : done — CC-BY-4.0 · Piotr Salachna et al.
+- Taille : 431 × 290
+- Sujet : Cinq poivrons Marta Polka jaune doré, photographiés après récolte dans un essai.
+
+### mira/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux gros poivrons Mira coniques, jaunes et rouges, dressés en bouquet.
+
+### nadapeno/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux jalapeños Nadapeño à peau lisse, l’un vert et l’autre mûr et rouge.
+
+### navajo/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux longs piments Navajo coniques, verts et rouges.
+
+### odinosaur/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Des piments Odinosaur brun chocolat, arrondis et dressés sur le plant.
+
+### orange-locoto/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux rocotos Orange Locoto mûrs, orange vif et arrondis.
+
+### orange-sun/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux poivrons Orange Sun gros et lobés, l’un orange et l’autre vert.
+
+### orozco/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : De petits piments Orozco pointus, dont des fruits violets et rouges.
+
+### peperone-di-senise/hero.webp
+- Statut : done — CC-BY-2.0 · Francesco Cirigliano
+- Taille : 1024 × 679
+- Sujet : Des piments de Senise frais et allongés, allant de l’orangé au rouge vif.
+
+### pikito/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Une grappe de piments Pikito fins, dressés et pointus.
+
+### portuguese-goat-heart/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Des piments Portuguese Goat Heart rouges et pendants en forme de cœur allongé.
+
+### purple-bell/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux petits poivrons Purple Bell violet foncé, dressés au-dessus des feuilles.
+
+### purple-haze/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Purple Haze étroits et pointus, violet lilas et rouge violacé.
+
+### roxi/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : De petits piments Roxi coniques à plusieurs stades de maturation.
+
+### scotch-brains-xcp/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Scotchbrains XCP Yellow jaune vif, à épaules larges et bout effilé.
+
+### sili-a-top/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux longs piments Sili-A-Top orange et légèrement courbés.
+
+### sipka-zitronen/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Sipka Zitronen jaune citron, minces et pointus.
+
+### spetspaprika/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux longs piments Spetspaprika rouges, pointus et dressés.
+
+### spinning-tops/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : De petits piments Spinning Tops rouges en forme de toupie.
+
+### starrscream/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux petits piments KS StarrScream chocolat, coniques et effilés.
+
+### stromboli/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : De petits piments Stromboli coniques, verts et orange, dressés sur le plant.
+
+### sweet-pickle/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Des piments Sweet Pickle courts et dressés, jaunes, violets, orange et rouges.
+
+### tollis-sweet/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux poivrons Tolli’s Sweet Italian rouges et charnus, légèrement courbés.
+
+### trinidad-purple-coffee/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Des piments Trinidad Purple Coffee courts et dressés à différents stades de maturité.
+
+### turtle-claw/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Turtle Claw jaune pastel, minces et noueux.
+
+### ukranian-sweet/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Ukranian Sweet Red rouges, charnus et en forme de cœur.
+
+### xxl-longhorn/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments XXL Longhorn très longs, rouges, charnus et recourbés.

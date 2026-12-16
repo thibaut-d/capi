@@ -8,3 +8,8 @@
 
 ## Images
 - Aucune image réutilisable trouvée (pas de photo Wikimedia Commons identifiée dans le budget de recherche imparti ; les photos de la fiche Fatalii sont © Fataliiseeds.net, inspiration seule).
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Description morphologique lue](https://www.chilepeppar.com/chilepepparsorter/1504-madre-vieja-c-baccatum) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- L’association suédoise du piment décrit des fruits étroits, irréguliers et parfois incurvés, de 5 à 8 cm. La fiche conserve aussi la longueur commerciale d’environ 5 cm.

@@ -18,3 +18,7 @@ Ce qu'on retient : Les jalapeños sans piquant : Nadapeño (0 SHU, CoqHot), TAM 
   · Droits : **inspiration seule (© 2026 TummelstaChili)**
   · Pages : fiche « Nadapeño · TAM Mild Jalapeño · Jalapeño Sweet », « Piments doux à rôtir et à farcir »
   · Ce qu'on y prend : Sweet jalapeno variety with minimal heat – perfect for stuffed peppers and chipotles! ; 750 SHU annoncés ; Capsicum annuum ; extrait : « Jalapeno Sweet is a mild variant of the classic Mexican jalapeno. While traditional jalapenos range from 2,500 to 8,000 Scoville, this sweet hybrid measures only 500-1,000 SHU – making it perfect for those who love the jalapeno flavor but want less heat. »
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Description morphologique lue](https://www.sandiaseed.com/products/nadapeno-seeds) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.

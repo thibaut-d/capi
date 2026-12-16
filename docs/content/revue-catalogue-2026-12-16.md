@@ -190,3 +190,46 @@ La photo de King of the North montre plusieurs stades de maturation. Les reconst
 - [NuMex Christmas](../../packages/content/varieties/numex-xmas.json) · [description du fruit](https://pubs.nmsu.edu/_circulars/CR706/index.html).
 - [Peach Lisa](../../packages/content/varieties/peach-lisa.json) · [description du fruit](https://tummelstachili.com/capsicum-chinense/peach-lisa/).
 - [Pérola Laranja](../../packages/content/varieties/perola-laranja.json) · [description du fruit](https://tummelstachili.com/capsicum-chinense/perola-laranja/).
+
+## Cinquième lot · 17 décembre 2026
+
+32 portraits ajoutés, dont 2 photos libres. Le lot comprend 31 variétés et 1 fiche d’information. 601 variétés sur 1417 disposent directement d’un portrait.
+
+Parmi les 816 fiches de variétés sans portrait direct, 267 renseignent les trois repères du fruit et 547 en laissent au moins un à documenter. Une accession reste en attente d’une confirmation de son identité commerciale. Une autre fiche renvoie au portrait existant de la même lignée.
+
+La photo de Marta Polka provient de la figure 4 de Salachna et al. La photo du Peperone di Senise montre les fruits frais décrits par le cahier des charges du consortium.
+
+Les descriptions de Mini Belle Chocolate et Mini Chocolate Bell renvoient à la même sélection de Lucina Cress. Les deux fiches se renvoient l’une à l’autre, et le portrait est disponible sur Mini Chocolate Bell. [Seed Savers Exchange](https://shop.seedsavers.org/miniature-chocolate-bell-pepper).
+
+- [Kandy Sri Lanka](../../packages/content/varieties/kandy-sri-lanka.json) · [description du fruit](https://tummelstachili.com/fr/capsicum-annuum/kandy-sri-lanka/).
+- [Knights Arch Angel](../../packages/content/varieties/knights-arch-angel.json) · [description du fruit](https://tummelstachili.com/capsicum-annuum/knights-arch-angel/).
+- [KS StarrRacha Hornet](../../packages/content/varieties/ks-starrracha-hornet.json) · [description du fruit](https://tummelstachili.com/capsicum-chinense/ks-starrracha-hornet/).
+- [Large Ship Of The Desert](../../packages/content/varieties/large-ship-of-the-desert.json) · [description du fruit](https://tummelstachili.com/no/capsicum-annuum/large-ship-of-the-desert/).
+- [Madre Vieja](../../packages/content/varieties/madre-vieja.json) · [description du fruit](https://www.chilepeppar.com/chilepepparsorter/1504-madre-vieja-c-baccatum).
+- [Marta Polka](../../packages/content/varieties/marta-polka.json) · [photo et licence](https://www.mdpi.com/1420-3049/30/24/4768).
+- [Mira](../../packages/content/varieties/mira.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/sweet-pepper-seeds/mira-sweet-pepper-seed/).
+- [Nadapeno](../../packages/content/varieties/nadapeno.json) · [description du fruit](https://www.sandiaseed.com/products/nadapeno-seeds).
+- [Navajo](../../packages/content/varieties/navajo.json) · [description du fruit](https://www.inferno-peppers.fr/produits/graines/10-graines-de-navajo).
+- [Odinosaur](../../packages/content/varieties/odinosaur.json) · [description du fruit](https://tummelstachili.com/capsicum-chinense/odinosaur/).
+- [Orange Locoto](../../packages/content/varieties/orange-locoto.json) · [description du fruit](https://chililovers.nu/produkt/orange-locoto/).
+- [Orange Sun](../../packages/content/varieties/orange-sun.json) · [description du fruit](https://www.willhiteseed.com/0617).
+- [Orozco](../../packages/content/varieties/orozco.json) · [description du fruit](https://www.barney.dk/products/orozco-chilli).
+- [Peperone di Senise](../../packages/content/varieties/peperone-di-senise.json) · [photo et licence](https://commons.wikimedia.org/wiki/File:Peperoni_di_Senise.jpg).
+- [Pikito](../../packages/content/varieties/pikito.json) · [description du fruit](https://tummelstachili.com/capsicum-frutescens/pikito/).
+- [Portuguese Goat Heart](../../packages/content/varieties/portuguese-goat-heart.json) · [description du fruit](https://tummelstachili.com/capsicum-annuum/portuguese-goat-heart/).
+- [Purple Bell](../../packages/content/varieties/purple-bell.json) · [description du fruit](https://tummelstachili.com/capsicum-annuum/purple-bell/).
+- [Purple Haze](../../packages/content/varieties/purple-haze.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/purple-haze-chilli-seed/).
+- [Roxi](../../packages/content/varieties/roxi.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/roxi/).
+- [Scotch Brains XCP](../../packages/content/varieties/scotch-brains-xcp.json) · [description du fruit](https://www.gorolchilli.cz/eshop/scotchbrains-xcp-yellow).
+- [Sili-A-Top](../../packages/content/varieties/sili-a-top.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/sili-a-top-chilli-seeds/).
+- [Sipka Zitronen](../../packages/content/varieties/sipka-zitronen.json) · [description du fruit](https://www.ferme-du-bois-taillis.fr/product/16497204/piment-sipka-zitronen-graines).
+- [Spetspaprika](../../packages/content/varieties/spetspaprika.json) · [description du fruit](https://tummelstachili.com/capsicum-annuum/spetspaprika/).
+- [Spinning Tops](../../packages/content/varieties/spinning-tops.json) · [description du fruit](https://www.barney.dk/products/spinning-tops-c-chinense).
+- [Starrscream Chocolate](../../packages/content/varieties/starrscream.json) · [description du fruit](https://www.gardenhoard.com/hot-pepper-ks-starrscream-chocolate-seeds-certified-organic.html).
+- [Stromboli](../../packages/content/varieties/stromboli.json) · [description du fruit](https://www.inferno-peppers.fr/produits/graines/10-graines-de-piment-stromboli).
+- [Sweet Pickle](../../packages/content/varieties/sweet-pickle.json) · [description du fruit](https://fataliiseeds.net/product/sweet-pickle/).
+- [Tolli's Sweet](../../packages/content/varieties/tollis-sweet.json) · [description du fruit](https://www.pepiniere.ca/en/products/poivron-doux-italien-tollis-bio-bv).
+- [Trinidad Purple Coffee](../../packages/content/varieties/trinidad-purple-coffee.json) · [description du fruit](https://www.tomatofifou.com/en/produit/trinidad-purple-coffee/).
+- [Turtle Claw](../../packages/content/varieties/turtle-claw.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/turtle-claw-habanero-chilli-seed/).
+- [Ukranian Sweet Red](../../packages/content/varieties/ukranian-sweet.json) · [description du fruit](https://tummelstachili.com/capsicum-annuum/ukranian-sweet-red/).
+- [XXL Longhorn](../../packages/content/varieties/xxl-longhorn.json) · [description du fruit](https://www.graines-baumaux.fr/306494-piment-xxl-longhorn-slp-hot-chili-c-annuum.html).
