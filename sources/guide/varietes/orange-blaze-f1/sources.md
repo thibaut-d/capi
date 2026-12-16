@@ -10,3 +10,7 @@
 - [All-America Selections — Orange Blaze F1](https://all-americaselections.org/product/pepper-orange-blaze/) — C. Droits **inspiration seule**.
 
 All-America Selections, lauréat 2011 obtenu par Seminis. Annuum dressé de 2 pieds en hauteur et largeur, fruits de 3 à 4 pouces à 2 ou 3 lobes, très doux à maturité orange, 65 à 70 jours depuis le repiquage. Holmes décrit le passage du vert à l’orange.
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Description morphologique lue](https://all-americaselections.org/product/pepper-orange-blaze/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.

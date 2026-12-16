@@ -53,3 +53,8 @@ de gel. Observation `obs-tovarii-habitat`.
 
 - [Barboza et al. 2022 — *C. tovarii* (Plazi)](https://tb.plazi.org/GgServer/html/EC1823953BBADA7B5156B910F23479FD) — PhytoKeys 200, CC BY 4.0 ★★★ · endémique du centre du Pérou (Junín, Huancavelica), bassin du río Mantaro ; habitats xérophytes à mésophytes avec cactus colonnaires, *Bombax ruizii*, *Prosopis* ; plein soleil ou sous arbres ; **850-2 500 m** ; « mucuru », « ají silvestre » ; fruits très piquants.
 - Michalina Hunter (île de Vancouver) a tenté des croisements flexuosum × tovarii ([OSPB](https://opensourceplantbreeding.org/forum/index.php?topic=451.0)) — sans résultat publié.
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Portrait de Gloria E. Barboza](https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/#F118) · Droits **CC-BY-4.0**. Le portrait recadre le panneau photographique indiqué.
+- [Barboza et coll. — Monographie des piments sauvages et cultivés (PhytoKeys, 2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/) · Droits **CC BY 4.0**. La référence précise la description du fruit.

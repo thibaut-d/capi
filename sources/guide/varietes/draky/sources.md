@@ -27,3 +27,7 @@ Ce que disait la fiche `draky-h` : **Draky H** = **Draky F1** (hybride kapia d'E
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Description morphologique lue](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/draky-chilli-seed/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.

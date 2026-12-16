@@ -11,3 +11,7 @@
 - [New Mexico State University — Circular 706, NuMex Suave Red et Orange](https://pubs.nmsu.edu/_circulars/CR706/index.html) — B. Droits **inspiration seule**.
 
 La NMSU distingue deux cultivars chinense diffusés en 2004. Essais de 2002, 774 SHU pour Red et 335 pour Orange. Kokopelli indique 90 cm, port buissonnant et fruit vert puis rouge. Baumaux décrit le fruit plissé de 5 à 6 cm, tropical et légèrement sucré, à 850 SHU.
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Description morphologique lue](https://kokopelli-semences.com/en/p/numex-suave-red-soft-pepper) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.

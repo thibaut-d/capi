@@ -59,3 +59,8 @@ survécu** (grade D seul). Observation `obs-cardenasii-habitat`.
 - [C. cardenasii / C. eximium](https://fatalii.net/chile_peppers-species-c_cardenasii_c_eximium/) — Fatalii ★ · Droits : **inspiration seule** · La Paz, 2 450 m ; rien sur le froid ni l'hivernage.
 - [Pepperfriends — Capsicum cardenasii](https://www.pepperfriends.org/dbpf/capsicum-cardenasii_001.asp) — association Pepperfriends, italien ★★ · Droits : **inspiration seule** · accessions USDA PI 260425, PI 590507, PI 501529, PI 573336 ; ~1 m en pot ; fleurs campanulées violettes à marques blanches et taches jaune-vert ; graines petites, difficiles ; maturation très lente, nouaison difficile, faible productivité, « pour collectionneurs » ; TMV : résistance naturelle citée par d'autres sources, à vérifier.
 - [Capsicum cardenasii](https://en.wikipedia.org/wiki/Capsicum_cardenasii) — Wikipédia, CC BY-SA 4.0 ★ · non relue en détail ; proche de *C. eximium*.
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Portrait de Gloria E. Barboza](https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/#F43) · Droits **CC-BY-4.0**. Le portrait recadre le panneau photographique indiqué.
+- [Barboza et coll. — Monographie des piments sauvages et cultivés (PhytoKeys, 2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/) · Droits **CC BY 4.0**. La référence précise la description du fruit.

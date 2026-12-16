@@ -4836,3 +4836,325 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Écran : vpd / deux-mesures-pres-des-feuilles
 - Taille : 960 × 1200
 - Sujet : Un adulte vise une feuille de piment avec un thermomètre infrarouge, sans la toucher.
+
+## Portraits relus dans le catalogue · 2026-12-16
+
+### 7-pot-nebru/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un fruit jaune vif de 7 Pot Nebru sur le plant, en tonneau et bosselé.
+
+### ace-f1/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un poivron Ace F1 rouge et lobé, près d’un fruit vert.
+
+### aci-kil/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un piment Aci Kil rouge, très long et étroit, encore attaché au plant.
+
+### aci-sivri/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Deux longs piments rouges Aci Sivri, effilés et ondulés, pendent d’un rameau.
+
+### aji-jobita/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : De petits fruits ronds et orange d’Aji Jobita encore sur le plant.
+
+### aji-rainforest/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Des fruits rouges et trapus d’Aji Rainforest pendent du plant, en forme de cloche.
+
+### aji-white-wax/hero.webp
+- Statut : done — CC-BY-2.0 · Maja Dumat from Deutschland (Germany)
+- Taille : 800 × 1200
+- Sujet : Un fruit crème et allongé d’Aji White Wax pend sur son plant.
+
+### ajvarski/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un fruit rouge foncé d’Ajvarski, long et large à l’épaule, sur le plant.
+
+### alegria-riojana/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un piment Alegría riojana rouge vif et allongé, sur la plante.
+
+### ancho-san-luis/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un fruit rouge d’Ancho San Luis, large à l’épaule et effilé vers la pointe.
+
+### bbg-black-jess/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un fruit BBG Black Jess rouge sombre à zones noir violacé, en petit tonnelet.
+
+### brown-berber/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : De petits fruits bruns et coniques de Brown Berber se dressent sur la plante.
+
+### butterscotch-gs/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un fruit allongé de Butterscotch GS, couleur moutarde et à pointe aiguë.
+
+### caatingae/hero.webp
+- Statut : done — CC-BY-4.0 · C. dal Zovo (Associazione PepperFriends) · recadrage de la figure
+- Taille : 716 × 568
+- Sujet : Une branche de Capsicum caatingae porte des baies vertes encore jeunes.
+
+### cabacinha-laranja/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : De petits piments orange Cabacinha Laranja à silhouette de calebasse.
+
+### cabai-tree/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Des fruits rouges et étroits de Cabai Chilli Tree portés à la verticale.
+
+### cajun-belle/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un mini-poivron Cajun Belle rouge et lobé dans le feuillage.
+
+### capezzoli-di-scimmia/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Grappe de petits fruits orangés de Capezzoli di Scimmia, terminés par une courte pointe.
+
+### capscium-rhomboideum/hero.webp
+- Statut : done — CC-BY-4.0 · Gloria E. Barboza · recadrage de la figure
+- Taille : 303 × 365
+- Sujet : Des baies rondes de Capsicum rhomboideum, rouges à bordeaux, sur de longs pédicelles.
+
+### capsicum-cardenasii/hero.webp
+- Statut : done — CC-BY-4.0 · Gloria E. Barboza · recadrage de la figure
+- Taille : 605 × 679
+- Sujet : Une baie rouge et ronde de Capsicum cardenasii mûrit sur un pédicelle pendant.
+
+### capsicum-flexuosum/hero.webp
+- Statut : done — CC-BY-4.0 · Carolina Carrizo García · recadrage de la figure
+- Taille : 842 × 431
+- Sujet : Un rameau de Capsicum flexuosum porte de petites baies rouges et vertes pendantes.
+
+### capsicum-tovarii/hero.webp
+- Statut : done — CC-BY-4.0 · Gloria E. Barboza · recadrage de la figure
+- Taille : 414 × 419
+- Sujet : Une baie mûre et rouge de Capsicum tovarii, presque ronde, près d’un rameau.
+
+### charleston-hot/hero.webp
+- Statut : done — public-domain · Scott Bauer (USDA Agricultural Research Service)
+- Taille : 1177 × 1200
+- Sujet : Piments Charleston Hot allongés et légèrement courbes, disposés du vert pâle au rouge mûr.
+
+### cornaletto-da-appendere/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Deux piments Cornaletto da Appendere rouges et légèrement courbés, en petite corne.
+
+### cubanelle/hero.webp
+- Statut : done — CC-BY-SA-3.0 · Downtowngal
+- Taille : 1200 × 938
+- Sujet : Une fleur blanche et de jeunes fruits verts de Cubanelle, encore en formation, sur le plant.
+
+### de-agua/hero.webp
+- Statut : done — CC-BY-4.0 · Jair Sanjuan-Martínez
+- Taille : 353 × 96
+- Sujet : Un fruit rouge de chile de Agua, aux épaules larges et à la pointe effilée, sous un fruit vert partiellement visible.
+
+### demon-red/hero.webp
+- Statut : done — CC-BY-2.0 · Maja Dumat from Deutschland (Germany)
+- Taille : 1200 × 800
+- Sujet : Sur le plant de Demon Red, des petits fruits rouges et verts, fins et dressés, entourent des fleurs blanches.
+
+### draky/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un fruit Draky rouge foncé, large près du pédoncule et pointu au bout.
+
+### dundicut/hero.webp
+- Statut : done — CC-BY-SA-4.0 · Persium
+- Taille : 901 × 1200
+- Sujet : Deux fruits rouges en goutte, légendés Dundicut par le photographe, sur un plant cultivé en Iran.
+
+### el-incendio/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : De petits piments El Incendio rouges et allongés se dressent sur la plante.
+
+### eshbaughii/hero.webp
+- Statut : done — CC-BY-4.0 · Gloria E. Barboza et Carolina Carrizo García · recadrage de la figure
+- Taille : 427 × 467
+- Sujet : Des baies mûres rouges de Capsicum eshbaughii portées par des pédicelles dressés.
+
+### faddas-poison-tail/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un fruit rouge ridé de Faddas Poison Tail à la queue longue et recourbée.
+
+### geminifolium/hero.webp
+- Statut : done — CC-BY-4.0 · A. Orejuela · recadrage de la figure
+- Taille : 245 × 503
+- Sujet : Une baie mûre de Capsicum geminifolium au bout d’un long pédicelle.
+
+### giant-marconi-f1/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un long poivron rouge Giant Marconi F1, à la pointe émoussée, encore sur le plant.
+
+### green-trinidad/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un piment Green Trinidad vert olive, à silhouette ovale et légèrement plissée.
+
+### grenada-seasoning/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un fruit de Grenada Seasoning jaune vif et plissé sur le plant.
+
+### guindilla-de-ibarra/hero.webp
+- Statut : done — CC-BY-SA-4.0 · Crazypepperfan1
+- Taille : 900 × 1200
+- Sujet : Un fruit vert, allongé et effilé de Guindilla d’Ibarra encore sur le plant.
+
+### himo-togarashi/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Deux fruits verts très fins de Himo Togarashi pendent entre les feuilles.
+
+### holy-mole/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : De longs fruits bruns de Holy Mole pendent sur la plante.
+
+### king-of-bishops/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un fruit rouge de King of Bishops à pointes arrondies en forme de mitre.
+
+### mad-hatter-f1/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un fruit rouge de Mad Hatter F1 porte un rebord aplati qui évoque un chapeau.
+
+### madre-de-rios/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : De petits fruits rouges de Madre de Rios, en forme de goutte, se dressent sur le plant.
+
+### mako-akokosrade/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Fruits étroits et côtelés de Mako Akokosrade, jaune doré à maturité, sur le plant.
+
+### manganji/hero.webp
+- Statut : done — CC-BY-4.0 · RuinDig/Yuki Uchida
+- Taille : 1200 × 900
+- Sujet : Un piment Manganji vert et brillant, avec son pédoncule.
+
+### mini-chocolate-bell/hero.webp
+- Statut : done — CC-BY-3.0 · Léna
+- Taille : 1200 × 936
+- Sujet : Un Miniature Chocolate Bell vert avant maturité, à lobes arrondis, encore sur le plant.
+
+### mountaineer/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un poivron Mountaineer rouge, large à l’épaule puis effilé, sur son pédoncule.
+
+### numex-halloween/hero.webp
+- Statut : done — CC-BY-SA-4.0 · Fiachna
+- Taille : 451 × 322
+- Sujet : Un plant de NuMex Halloween avec des fruits noirs et orange et des fleurs violettes.
+
+### numex-suave-red/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : piment rouge plissé NuMex Suave Red sur le plant.
+
+### numex-sunrise/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un piment NuMex Sunrise long et jaune vif, à la pointe courbée.
+
+### numex-sunset/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un piment NuMex Sunset orange vif, lisse et effilé.
+
+### orange-blaze-f1/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un poivron Orange Blaze F1 orange vif à lobes arrondis.
+
+### pimienta-palmera/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Deux piments Pimienta Palmera rouges, minces et pendants.
+
+### pockmark/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un fruit de Pockmark de la forme orange, robuste et légèrement arrondi.
+
+### purple-beauty/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un poivron Purple Beauty violet foncé et lobé sur le plant, avec un fruit rouge à l’arrière.
+
+### recurvatum/hero.webp
+- Statut : done — CC-BY-4.0 · Gloria E. Barboza · recadrage de la figure
+- Taille : 388 × 558
+- Sujet : Une baie mûre jaune verdâtre de Capsicum recurvatum pend au bout d’un long pédicelle courbé.
+
+### rocotillo/hero.webp
+- Statut : done — CC-BY-2.0 · orchidgalore
+- Taille : 1200 × 900
+- Sujet : Fruits Rocotillo rouges et orangés, aplatis et à lobes arrondis.
+
+### santa-lucia-yellow-seasoning/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un fruit jaune doré de Santa Lucia Yellow Seasoning, en lanterne à pointe fine.
+
+### sarit-gat/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Des piments Sarit Gat longs, fins et jaune vif, sur la branche.
+
+### schottianum/hero.webp
+- Statut : done — CC-BY-4.0 · Gloria E. Barboza et R. Deanna · recadrage de la figure
+- Taille : 292 × 411
+- Sujet : Une baie mûre de Capsicum schottianum, jaune verdâtre, se détache devant une feuille.
+
+### siling-labuyo/hero.webp
+- Statut : done — CC0 · Obsidian Soul
+- Taille : 675 × 1200
+- Sujet : Des fruits fins de Siling Labuyo sont dressés sur le plant, dont un en train de rougir.
+
+### sugar-rush-stripey/hero.webp
+- Statut : done — CC-BY-SA-4.0 · LlewellynTheLast
+- Taille : 604 × 1093
+- Sujet : Un fruit orange de Sugar Rush Stripey avec des stries rouges.
+
+### sweet-chocolate/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un poivron Sweet Chocolate brun et allongé, encore sur le plant.
+
+### vallero/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Des piments Vallero bruns, longs et effilés, pendent ensemble.
+
+### westlandse-lange-rode/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : De longues gousses rouges et brillantes de Westlandse Lange Rode pendent du plant.

@@ -120,7 +120,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "1 – 2 cm (The Chilli King : « 1-2cm » ; Rocket Gardens : « small (1-2cm) ») ; environ 2 cm de long sur 3 mm de large (Victoriana : « (2 cm) long », « 3 mm ») ; environ 4 cm (South Devon Chilli Farm : « around 4cm long »)"
+        "fr": "1 à 2 cm dans les descriptions commerciales, jusqu’à environ 4 cm selon la Royal Horticultural Society."
       },
       "range": [
         1,
@@ -129,7 +129,7 @@
       "estimated": true,
       "basis": "derived",
       "why": {
-        "fr": "Chiffres de vendeurs réunis, aucune mesure indépendante"
+        "fr": "Longueurs commerciales rapprochées de la description de la Royal Horticultural Society."
       }
     },
     "shape": {
@@ -354,6 +354,15 @@
         "strengths",
         "evidence"
       ]
+    },
+    {
+      "title": "Royal Horticultural Society — profil de Demon Red",
+      "url": "https://www.rhs.org.uk/plants/294160/capsicum-annuum-demon-red/details",
+      "supports": [
+        "fruit.sizeCm",
+        "fruit.shape",
+        "plant.habit"
+      ]
     }
   ],
   "evidence": {
@@ -369,5 +378,8 @@
         "fr": "Un avis de producteur (The Chilli King : fenêtre sud à partir d'avril, pot de 15-18 cm) et une allégation de vendeur (Rocket Gardens : récolte « until mid-winter »), qui n'est pas une preuve ; aucun événement daté."
       }
     }
+  },
+  "images": {
+    "hero": "demon-red/hero.webp"
   }
 }

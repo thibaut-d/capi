@@ -24,3 +24,7 @@ Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiff
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Portrait de Obsidian Soul](https://commons.wikimedia.org/wiki/File:Capsicum_frutescens_(Siling_labuyo).jpg) · Droits **CC0**.

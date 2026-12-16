@@ -51,3 +51,8 @@ Espèce annoncée : *C. rhomboideum* (1) — à confirmer. SHU annoncés : aucun
 ### À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Portrait de Gloria E. Barboza](https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/#F113) · Droits **CC-BY-4.0**. Le portrait recadre le panneau photographique indiqué.
+- [Barboza et coll. — Monographie des piments sauvages et cultivés (PhytoKeys, 2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/) · Droits **CC BY 4.0**. La référence précise la description du fruit.

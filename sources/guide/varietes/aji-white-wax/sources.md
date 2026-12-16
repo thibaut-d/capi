@@ -20,3 +20,7 @@ Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : 5.000-15
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Portrait de Maja Dumat from Deutschland (Germany)](https://commons.wikimedia.org/wiki/File:Aji_White_Wax_Chili_(45917561314).jpg) · Droits **CC-BY-2.0**.

@@ -10,3 +10,7 @@
 - [All-America Selections — Giant Marconi F1](https://all-americaselections.org/product/pepper-giant-marconi/) — C. Droits **inspiration seule**.
 
 All-America Selections, lauréat 2001 obtenu par Seminis. Annuum dressé et ramifié, 30 pouces de haut sur 2 pieds de large. Fruits de 6 à 8 pouces, 3 ou 4 lobes, sucrés et fumés, crus ou grillés. Les 72 jours concernent la récolte verte seulement. Holmes confirme le lot F1 et les couleurs.
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Description morphologique lue](https://all-americaselections.org/product/pepper-giant-marconi/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.

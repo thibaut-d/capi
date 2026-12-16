@@ -14,3 +14,7 @@ Ce qu'on retient : L'autre piment doux de Kyoto (Maizuru) : fruits de 15 cm à p
   · Droits : **inspiration seule (© Baker Creek Heirloom Seed Company)**
   · Pages : fiche « Manganji », « Piments à frire »
   · Ce qu'on y prend : Capsicum annuum, légume culturel traditionnel de Kyoto, « parmi les meilleurs piments au goût » du catalogue, peu ou pas de piquant (parfois une pointe), 80-90 jours ; à rôtir, griller, salsas douces.
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Portrait de RuinDig/Yuki Uchida](https://commons.wikimedia.org/wiki/File:Manganji-Togarashi---2024-08-05_006.jpg) · Droits **CC-BY-4.0**.

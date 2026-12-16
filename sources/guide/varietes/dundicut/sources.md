@@ -35,3 +35,7 @@ Ce que disait la fiche `pakistani-dundicut-chilliseeds` : **Pakistani Dundicut**
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Portrait de Persium](https://commons.wikimedia.org/wiki/File:Dundicut_Pepper_in_Behbahan,_Iran_I.jpg) · Droits **CC-BY-SA-4.0**.

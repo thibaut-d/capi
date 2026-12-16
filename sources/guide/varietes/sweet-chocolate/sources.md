@@ -9,3 +9,7 @@
 - [Sweet Chocolate — Baker Creek Heirloom Seeds](https://www.rareseeds.com/products/sweet-pepper-seeds-sweet-chocolate) — D. Droits **inspiration seule**.
 
 Baker Creek indique Capsicum annuum, forme oblongue, douceur, passage du vert au brun, 60 à 75 jours (base non dite). Sélection d’Elwyn Meader diffusée par la station universitaire du New Hampshire en 1965.
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Description morphologique lue](https://www.rareseeds.com/products/sweet-pepper-seeds-sweet-chocolate) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.

@@ -31,3 +31,9 @@ Bloc `evidence.windowProduction` de la fiche ([structure v2 § 4.5](../../../../
 Règles : jamais « produit en hiver » à partir d'une recommandation de vendeur ; « fruits mûrs en décembre » ≠ nouaison hivernale ; une fenêtre est un budget lumineux (orientation, heures de soleil direct, latitude, saison) — le verdict est celui du moteur pour le setup de l'utilisateur, la preuve ci-dessus est ce qu'il a le droit d'afficher comme « observé ».
 
 <!-- window-production:end -->
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Portrait de Maja Dumat from Deutschland (Germany)](https://commons.wikimedia.org/wiki/File:Chili_%27Demon_Red%27_(7)_(20523274328).jpg) · Droits **CC-BY-2.0**.
+- La fiche distingue les longueurs commerciales de la description de la RHS.
+- [Royal Horticultural Society — profil de Demon Red](https://www.rhs.org.uk/plants/294160/capsicum-annuum-demon-red/details) · Droits **inspiration seule**. La référence précise la description du fruit.

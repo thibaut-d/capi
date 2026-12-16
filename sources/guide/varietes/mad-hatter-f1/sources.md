@@ -13,3 +13,7 @@ baccatum*. Lieu de sélection non public.
 
 ## À chercher
 Photo libre ; comparaison avec Bishop's Crown (dossier `bishops-crown`).
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Description morphologique lue](https://all-americaselections.org/product/pepper-mad-hatter/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.

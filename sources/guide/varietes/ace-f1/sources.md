@@ -9,3 +9,7 @@
 - [Ace F1 — Johnny’s Selected Seeds](https://www.johnnyseeds.com/vegetables/peppers/sweet-bell-peppers/ace-f1-bell-pepper-seed-574.html) — D. Droits **inspiration seule**.
 
 Référence 574, hybride F1 annuum, poivron moyen à 3 ou 4 lobes. Le semencier donne 50 jours en vert et 70 en rouge, depuis le repiquage selon sa convention pour les plants repiqués. Tolérance apparente à la chute des fleurs. New Ace reste distinct.
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Description morphologique lue](https://www.johnnyseeds.com/vegetables/peppers/sweet-bell-peppers/ace-f1-bell-pepper-seed-574.html) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.

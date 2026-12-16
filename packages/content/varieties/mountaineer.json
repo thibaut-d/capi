@@ -44,6 +44,20 @@
       "tags": [
         "elongated"
       ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 10 cm de long sur 6 cm de large d’après Miss Penn’s Mountain Seeds."
+      },
+      "range": [
+        10,
+        10
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Quatre pouces de long par deux pouces et quart selon ce vendeur."
+      }
     }
   },
   "taste": {
@@ -130,6 +144,17 @@
         "traits.maturationDays",
         "aliases"
       ]
+    },
+    {
+      "title": "Miss Penn’s Mountain Seeds — Mountaineer Sweet Pepper",
+      "url": "https://www.pennandcordsgarden.com/miss-penns-mountain-seeds.html",
+      "supports": [
+        "fruit.sizeCm",
+        "fruit.shape"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "mountaineer/hero.webp"
+  }
 }

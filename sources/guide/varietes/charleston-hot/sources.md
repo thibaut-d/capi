@@ -28,3 +28,7 @@ Espèce annoncée : *C. annuum* (2) — à confirmer. SHU annoncés : 60,000 SHU
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Portrait de Scott Bauer (USDA Agricultural Research Service)](https://commons.wikimedia.org/wiki/File:Charleston_Hot_peppers.jpg) · Droits **public-domain**.

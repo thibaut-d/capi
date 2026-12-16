@@ -37,7 +37,42 @@
     }
   },
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Verte au départ, puis jaune doré à nuance verte à maturité."
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "7 à 9 mm de diamètre."
+      },
+      "range": [
+        0.7,
+        0.9
+      ],
+      "estimated": false,
+      "basis": "species",
+      "why": {
+        "fr": "Description botanique de l’espèce par Barboza et ses collègues."
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Baie ronde ou presque, sur un pédicelle pendant."
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
   "taste": {},
   "traits": {},
   "strengths": [],
@@ -118,6 +153,16 @@
         "identity",
         "closing"
       ]
+    },
+    {
+      "title": "Barboza et coll. — Monographie des piments sauvages et cultivés (PhytoKeys, 2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/",
+      "supports": [
+        "fruit"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "schottianum/hero.webp"
+  }
 }

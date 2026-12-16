@@ -67,3 +67,7 @@ Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé
 - [Tasty peppers without being too spicy](https://www.reddit.com/r/HotPeppers/comments/j1jb96/) — Reddit r/HotPeppers, anglais, cultivateur `L_Flay`, lu le 2026-10-02
   · Droits : **inspiration seule** (© auteur Reddit)
   · Ce qu'on y prend : Aji Jobito cultivé et goûté cru ; jugé très bon, avec une odeur rappelant les piments très forts. La sauce prévue n'avait pas été faite et ne constitue pas une dégustation.
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Description morphologique lue](https://tummelstachili.com/capsicum-chinense/aji-jobita/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.

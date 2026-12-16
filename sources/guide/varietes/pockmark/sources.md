@@ -40,3 +40,7 @@ Espèce annoncée : *C. chinense* (2), *C. annuum* (1), *C. frutescens* (1) — 
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Description morphologique lue](https://www.reddragonseeds.co.uk/shop/pockmark-orange-chilli-seeds/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.

@@ -22,3 +22,7 @@ Observations entrées dans les axes goût, productivité, facilité, précocité
 - [Sugar Rush Stripey — Provenance Nursery](https://provenancenurseryco.com/products/sugar-rush-stripey-pepper) — D. Droits **inspiration seule**.
 
 Provenance Nursery multiplie son lot à Cumming dans l’Iowa. Baccatum rayé issu de Sugar Rush Peach, stabilisé selon le vendeur. Fruit allongé et plissé, orange strié de rouge, chair mince sucrée et fruitée, séchage. 80 à 100 jours après repiquage. Les cinq notes sont recopiées des référentiels.
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Portrait de LlewellynTheLast](https://commons.wikimedia.org/wiki/File:Sugar_Rush_Stripey_pepper_(Capsicum_baccatum).jpg) · Droits **CC-BY-SA-4.0**. Le portrait recadre un fruit afin d’écarter le texte visible sur la photo.

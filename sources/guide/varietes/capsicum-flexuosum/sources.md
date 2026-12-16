@@ -95,3 +95,8 @@ sol trempé, sol pauvre : *non documentés*. Ne pas la présenter comme « incre
 
 ## Images (complément)
 - [Capsicum flexuosum, 6 weeks old, prior to flowering](https://commons.wikimedia.org/wiki/File:Capsicum_flexuosum.jpg) — Horticulturalist RJ · **Licence : CC BY-SA 4.0** · jeune plant ; complète la photo en fleur déjà citée.
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Portrait de Carolina Carrizo García](https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/#F63) · Droits **CC-BY-4.0**. Le portrait recadre le panneau photographique indiqué.
+- [Barboza et coll. — Monographie des piments sauvages et cultivés (PhytoKeys, 2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/) · Droits **CC BY 4.0**. La référence précise la description du fruit.

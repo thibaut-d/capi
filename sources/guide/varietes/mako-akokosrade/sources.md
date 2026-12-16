@@ -67,3 +67,7 @@ Règles : jamais « produit en hiver » à partir d'une recommandation de vendeu
 **Limite conservée :** Historique de collecte et espèce restent de grade communautaire ; aucun SHU précis.
 
 <!-- source-reinforcement-2026-10-16:end -->
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Description morphologique lue](https://www.spicemad.com/p/mako-akokosrade.html) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.

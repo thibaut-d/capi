@@ -20,3 +20,7 @@ Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiff
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Portrait de Jair Sanjuan-Martínez](https://www.scielo.br/j/cr/a/Z6JTgcd85nVSCX3jHS4ws5B/?lang=en) · Droits **CC-BY-4.0**. Le portrait recadre le panneau photographique indiqué.
