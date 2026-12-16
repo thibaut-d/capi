@@ -24,3 +24,7 @@ Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : aucun (c
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Vérification de l’accession du 16 décembre 2026
+
+- [USDA GRIN-Global, PI 441654 / BGH 460](https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1336590) · B, droits **inspiration seule**. La banque classe l’accession comme Capsicum baccatum var. baccatum et décrit un petit fruit rouge et rond. Elle indique Itaberaí pour la collecte et situe le don d’Erickson en 1978. La concordance avec le lot commercial nommé Capsicum rabenii reste à établir.

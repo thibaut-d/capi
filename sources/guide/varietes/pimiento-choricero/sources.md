@@ -24,3 +24,8 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : 2000-4000 
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Portrait de María Jesús Tomé](https://commons.wikimedia.org/wiki/File:Pimientos_choriceros.jpg) · Droits **CC-BY-2.0**.
+- [Mantala — Pimiento choricero](https://mantala.eus/producto/pimiento-choricero/) · Droits **inspiration seule**. Dans le Pays basque, le pimiento choricero se prépare notamment avec des piments de Gernika récoltés rouges, puis séchés en guirlandes.

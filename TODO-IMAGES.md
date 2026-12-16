@@ -5290,3 +5290,70 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 960 × 1200
 - Sujet : Un piment Tasmanian Black violet-noir sur le plant, près d’un fruit rouge sombre.
+
+## Troisième lot de portraits du catalogue · 2026-12-16
+
+### aji-rico-f1/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Des fruits coniques et allongés d’Aji Rico, rouges à maturité et verts plus jeunes.
+
+### c-galapagoense/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Des petits fruits presque ronds, rouges et verts, sur le piment sauvage des Galápagos.
+
+### ks-misery-sweet/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux fruits dressés de KS Misery Sweet, rouge à maturité et noir avant maturité.
+
+### lemon-stripe/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Des piments Lemon Stripe jaune citron, coniques et fins, dressés sur leur pédoncule.
+
+### lipstick/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux poivrons Lipstick mûrs, pointus et rouge vif.
+
+### parvifolium/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : De petites baies vert olive et jaune doré d’un Capsicum parvifolium d’Araripe.
+
+### primo-butch-t/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 800
+- Sujet : Deux fruits mûrs et rouges de Primo × Butch T, à peau très ridée et à pointe effilée.
+
+### scarlett/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux petits fruits dressés de Scarlett, rouge et violet, au-dessus du feuillage panaché.
+
+### shabu-shabu/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Des fruits pendants de Shabu Shabu, pointus, rouge et orange, à peau rugueuse et brillante.
+
+### yellow-fever/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux fruits jaunes de Yellow Fever, à peau marquée de rides et de bosses.
+
+### akabare-khursani/hero.webp
+- Statut : done — CC-BY-SA-4.0 · Gaurav Dhwaj Khadka
+- Taille : 1092 × 1200
+- Sujet : Des fruits ronds verts, orange et rouges vendus comme Dalle Khursani au Népal.
+
+### pimiento-choricero/hero.webp
+- Statut : done — CC-BY-2.0 · María Jesús Tomé
+- Taille : 683 × 1024
+- Sujet : Des guirlandes de piments choriceros rouges mises à sécher sur une façade en Rioja Alavesa.
+
+### byadgi/hero.webp
+- Statut : done — CC-BY-SA-4.0 · Rajaramraok
+- Taille : 1200 × 900
+- Sujet : Des piments Byadgi séchés du Karnataka, longs, ridés et rouge foncé.

@@ -31,3 +31,8 @@ Ce que disait la fiche `galapagoense-vild` : **Capsicum galapagoense (« vild ch
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Description morphologique lue](https://www.darwinfoundation.org/en/documents/348/Guia_semillas_2021_ENG.pdf#page=15) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- [Charles Darwin Foundation](https://www.darwinfoundation.org/en/documents/348/Guia_semillas_2021_ENG.pdf#page=15) · Droits **inspiration seule**. La planche documente le fruit rouge de cette espèce endémique.

@@ -126,3 +126,30 @@ Le contrôle des titres de Commons couvre les 980 variétés qui n’avaient pas
 - [Sea Buckthorn](../../packages/content/varieties/sea-buckthorn.json) · [source du portrait](https://tummelstachili.com/capsicum-annuum/sea-buckthorn/).
 - [Tap de Corti](../../packages/content/varieties/tap-de-corti.json) · [source du portrait](https://commons.wikimedia.org/wiki/File:Tap_de_cort%C3%AD.tif).
 - [Tasmanian Black](../../packages/content/varieties/tasmanian-black.json) · [source du portrait](https://chililovers.nu/produkt/tazmanian-black-2/).
+
+## Troisième lot · portraits et identité botanique
+
+13 portraits ajoutés, dont trois photos libres. Il reste 877 variétés à illustrer.
+
+La fiche PI 441654 porte désormais le numéro d’accession et le code BGH 460 en titre. La banque de graines américaine la classe dans Capsicum baccatum. Le semencier emploie Capsicum rabenii pour sa lignée commerciale. Le portrait reste en attente tant que le lien entre les plants décrits demeure incertain. [Fiche USDA GRIN-Global](https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1336590).
+
+- [Aji Rico](../../packages/content/varieties/aji-rico-f1.json) · [source du portrait](https://www.panamseed.com/PdfAssets/pdfpage.aspx?pdfid=321).
+- [Capsicum galapagoense](../../packages/content/varieties/c-galapagoense.json) · [source du portrait](https://www.darwinfoundation.org/en/documents/348/Guia_semillas_2021_ENG.pdf#page=15).
+- [KS Misery Sweet](../../packages/content/varieties/ks-misery-sweet.json) · [source du portrait](https://tummelstachili.com/capsicum-chinense/ks-misery-sweet/).
+- [Lemon Stripe](../../packages/content/varieties/lemon-stripe.json) · [source du portrait](https://xn--tomatfrn-t4a.se/chilifron/lemon-stripe/).
+- [Lipstick](../../packages/content/varieties/lipstick.json) · [source du portrait](https://www.realseeds.co.uk/sweetpeppers.html).
+- [Capsicum parvifolium (Araripe)](../../packages/content/varieties/parvifolium.json) · [source du portrait](https://www.gorolchilli.cz/eshop/parvifolium-araripe).
+- [Primo x Butch T](../../packages/content/varieties/primo-butch-t.json) · [source du portrait](https://chilibaron.ch/produkt/primo-x-butch-t-chilisamen-2/).
+- [Scarlett Variegated](../../packages/content/varieties/scarlett.json) · [source du portrait](https://www.coqhot.com/en/shop/scarlett-variegated/).
+- [Shabu Shabu](../../packages/content/varieties/shabu-shabu.json) · [source du portrait](https://www.pepperfriends.org/dbpf/shabu-shabu_001.asp).
+- [Yellow Fever](../../packages/content/varieties/yellow-fever.json) · [source du portrait](https://spicequestlabs.com/pages/yellow-fever-chili-pepper-an-in-depth-profile).
+
+- [Akabare Khursani](../../packages/content/varieties/akabare-khursani.json) · [photo et licence](https://commons.wikimedia.org/wiki/File:Dalle_Khursani_1.jpg).
+- [Pimiento choricero](../../packages/content/varieties/pimiento-choricero.json) · [photo et licence](https://commons.wikimedia.org/wiki/File:Pimientos_choriceros.jpg).
+- [Byadgi](../../packages/content/varieties/byadgi.json) · [photo et licence](https://commons.wikimedia.org/wiki/File:Byadgi_Chilli.jpg).
+
+## Couverture après les trois lots
+
+Le catalogue compte 1 417 variétés et 5 fiches d’information. 540 variétés ont un portrait, dont 103 ajoutés aujourd’hui. Les nouveaux portraits comprennent 33 photos sous licence libre et 70 reconstitutions signalées.
+
+Parmi les 877 variétés sans portrait, 324 ont déjà une description de la couleur, de la forme et de la taille du fruit. Il manque au moins un de ces repères sur 552 fiches. PI 441654 a trois repères décrits et reste en attente d’une confirmation de l’identité commerciale. Le relevé par fiche distingue ces situations. Aucun résultat de recherche par titre ne suffit à confirmer l’identité du fruit ou la licence de la photo.

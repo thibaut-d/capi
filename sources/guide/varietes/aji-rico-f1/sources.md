@@ -38,3 +38,8 @@ Fiches produit reportées :
 
 [Fatalii Seeds](https://fataliiseeds.net/product/aji-rico/)
 (D, anglais, inspiration seule). Le semencier annonce 50 à 55 jours après repiquage pour le vert et 70 à 75 pour le rouge. Conserver les deux stades. Le délai plus long suggéré par une affiche n’est pas confirmé.
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Description morphologique lue](https://www.panamseed.com/PdfAssets/pdfpage.aspx?pdfid=321) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- [PanAmerican Seed, obtenteur](https://www.panamseed.com/PdfAssets/pdfpage.aspx?pdfid=321) · Droits **inspiration seule**. La fiche donne un fruit conique de 8 à 10 cm sur 3 à 4 cm.

@@ -24,3 +24,8 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chi
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Portrait de Gaurav Dhwaj Khadka](https://commons.wikimedia.org/wiki/File:Dalle_Khursani_1.jpg) · Droits **CC-BY-SA-4.0**. La vue est recadrée.
+- [Enquête NARO — ressources potagères de l’est du Népal](https://repository.naro.go.jp/record/1172/files/B10%28215-227%29.pdf#page=5) · Droits **inspiration seule**. L’enquête NARO relève Dalle Khursani et Akbare Khursani comme noms locaux. Elle signale que le nom de marché Akbare est aussi appliqué à certains piments classés Capsicum annuum. Le portrait montre les fruits ronds vendus sous le nom Dalle Khursani au Népal.

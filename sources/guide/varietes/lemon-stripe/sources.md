@@ -24,3 +24,8 @@ Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : 15,000-3
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Description morphologique lue](https://xn--tomatfrn-t4a.se/chilifron/lemon-stripe/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Tomatfrön décrit un fruit jaune à rayures longitudinales parfois visibles, de 4 à 6 cm. TummelstaChili annonce 6 à 8 cm et des fruits dressés.

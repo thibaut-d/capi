@@ -31,16 +31,16 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "6 – 8 cm de long"
+        "fr": "4 à 6 cm chez Tomatfrön, 6 à 8 cm chez TummelstaChili."
       },
       "range": [
-        6,
+        4,
         8
       ],
       "estimated": true,
-      "basis": "vendor",
+      "basis": "derived",
       "why": {
-        "fr": "Tummelsta Chili : « 6-8 cm long » ; chiffre de vendeur, Svenskafrön ne donne pas de taille ; aucune mesure indépendante"
+        "fr": "Plages des deux semenciers réunies, sans mesure indépendante."
       }
     },
     "shape": {
@@ -265,6 +265,18 @@
         "scores.heat",
         "market.suppliers"
       ]
+    },
+    {
+      "title": "Tomatfrön — Lemon Stripe",
+      "url": "https://xn--tomatfrn-t4a.se/chilifron/lemon-stripe/",
+      "supports": [
+        "fruit.sizeCm",
+        "fruit.shape",
+        "fruit.color"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "lemon-stripe/hero.webp"
+  }
 }

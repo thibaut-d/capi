@@ -4,21 +4,24 @@
   "kind": "variety",
   "access": "free",
   "name": {
-    "fr": "Capsicum rabenii PI 441654",
-    "en": "Capsicum rabenii PI 441654"
+    "fr": "PI 441654 (BGH 460)",
+    "en": "PI 441654 (BGH 460)"
   },
   "subtitle": {
-    "fr": "Un cultivar brésilien de Vicosa (Minas Gerais), classée C. rabenii, que Gorol juge probablement hybride, aux petits fruits en boule"
+    "fr": "Un piment brésilien à petits fruits ronds, dont le classement diffère selon les sources"
   },
   "highlights": [
     {
       "icon": "origin",
       "text": {
-        "fr": "Prélevé dans la nature en 1980 à Vicosa ; probablement une population hybride"
+        "fr": "Banque de graines américaine · Capsicum baccatum"
       }
     }
   ],
-  "aliases": [],
+  "aliases": [
+    "Capsicum rabenii PI 441654",
+    "BGH 460"
+  ],
   "related": [],
   "scores": {
     "heat": {
@@ -58,7 +61,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "D'abord verts et par endroits noirs, puis orange à rouge foncé (Gorol : « Zprvu jsou zelené a místy černé, později zrají přes oranžovou do tmavě červené barvy »)"
+        "fr": "Rouge à maturité dans les deux sources. Gorol décrit aussi des stades verts, parfois tachés de noir, puis orange."
       },
       "tags": [
         "red",
@@ -70,7 +73,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "De petites boules d'environ 1,2 à 1,5 cm de diamètre (Gorol : « Drobné kuličky dorůstající v průměru okolo 1,2-1,5 cm »)"
+        "fr": "Moins de 1 cm selon la banque de graines, 1,2 à 1,5 cm chez Gorol."
       },
       "range": [
         1.2,
@@ -79,12 +82,12 @@
       "estimated": true,
       "basis": "vendor",
       "why": {
-        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; diamètre"
+        "fr": "La plage chiffrée correspond au lot vendu par Gorol. La banque indique une taille inférieure à 1 cm pour sa propre accession."
       }
     },
     "shape": {
       "text": {
-        "fr": "Petites boules, plus grosses que chez les autres cultivars, non caduques, calice développé"
+        "fr": "Les deux sources décrivent un fruit rond. La banque indique moins de 1 cm de diamètre et Gorol 1,2 à 1,5 cm."
       },
       "tags": [
         "round"
@@ -106,11 +109,11 @@
   "weaknesses": [],
   "identity": {
     "origin": {
-      "fr": "Vicosa (Minas Gerais), Brésil, où H. T. Erickson prit les graines dans la nature en 1980 (Gorol : « pochází z města Vicosa (Minas Gerais) v Brazílii kde semena v roce 1980 z přírody získal H. T. Erickson »)"
+      "fr": "Brésil. La banque de graines américaine indique le Minas Gerais dans le passeport et Itaberaí, dans le Goiás, comme lieu de collecte. Gorol cite Viçosa, dans le Minas Gerais."
     }
   },
   "sourcesNote": {
-    "fr": "Gorol dit que l'accession est classée C. rabenii dans les banques de gènes mais que, selon toute probabilité, c'est une population hybride (« s největší pravděpodobností se jedná o hybridní populaci »), et conclut de ses gros fruits non caducs à un hybride avec une espèce domestiquée, probablement C. baccatum (« Z toho důvodu usuzujeme »,  « pravděpodobně C. baccatum ») : une déduction de Gorol, non un fait établi. Il dit aussi que C. rabenii a été désigné à tort comme C. praetermissum jusqu'à récemment. L'en-tête porte « DRUH: Capsicum rabenii », « VÝNOS: vysoký »."
+    "fr": "Le USDA conserve PI 441654 sous le code BGH 460 et le classe comme Capsicum baccatum var. baccatum. H. T. Erickson a donné les graines en 1978. Le numéro PI a été attribué en 1980. Gorol vend une lignée sous le même numéro et la nomme Capsicum rabenii. Le semencier suppose un croisement avec C. baccatum. Nous ne savons pas si les plants décrits par Gorol correspondent à ceux de la banque."
   },
   "market": {
     "stability": "unknown",
@@ -148,13 +151,13 @@
     {
       "field": "highlights.0",
       "text": {
-        "fr": "Un cultivar venu de Vicosa (Minas Gerais), au Brésil, dont les graines furent prises dans la nature en 1980 par H. T. Erickson, classée C. rabenii dans les banques de gènes mais que Gorol juge, selon toute probabilité, de population hybride (Gorol : « pochází z města Vicosa (Minas Gerais) v Brazílii », « v roce 1980 z přírody získal H. T. Erickson », « s největší pravděpodobností se jedná o hybridní populaci »)"
+        "fr": "Le code BGH 460 identifie PI 441654 dans la banque de graines américaine. La lignée commercialisée par Gorol porte le même numéro avec une autre identification botanique."
       }
     },
     {
       "field": "fruit.shape",
       "text": {
-        "fr": "De petites boules ; plusieurs fois plus gros que ceux des autres cultivars de l'espèce, mais non caducs, au calice très développé : même mûrs depuis plusieurs semaines, ils se détachent difficilement du pédoncule (Gorol : « Drobné kuličky », « několikanásobně většími plody, které však nejsou opadavé », « velmi výrazně vyvinutý kalich »)"
+        "fr": "Gorol décrit un calice développé et des fruits qui tiennent longtemps sur le pédoncule."
       }
     }
   ],
@@ -172,6 +175,17 @@
         "closing",
         "chili",
         "market"
+      ]
+    },
+    {
+      "title": "USDA GRIN-Global — PI 441654 / BGH 460",
+      "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1336590",
+      "supports": [
+        "identity",
+        "aliases",
+        "fruit",
+        "chili.species",
+        "highlights"
       ]
     }
   ]

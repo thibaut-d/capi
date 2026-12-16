@@ -21,3 +21,7 @@ maturité. L’identité de Sweet Lipstick reste ouverte.
 - [Trade Winds Fruit](https://www.tradewindsfruit.com/lipstick-pepper-seeds), anglais, D, inspiration seule. Annonce 75 jours et une pollinisation libre.
 
 Pas de délai général retenu sans point de départ commun.
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Description morphologique lue](https://www.realseeds.co.uk/sweetpeppers.html) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.

@@ -24,3 +24,8 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : 5,000-15,0
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Portrait de Rajaramraok](https://commons.wikimedia.org/wiki/File:Byadgi_Chilli.jpg) · Droits **CC-BY-SA-4.0**.
+- [NIFTEM — Processing of Byadgi Chilli](https://niftem.ac.in/newsite/pmfme/wp-content/uploads/2022/08/byadagichilliwriteup.pdf#page=6) · Droits **inspiration seule**. Le NIFTEM distingue le Kaddi, fin et long, du Dabbi, un peu plus court et renflé près du calice. La photo montre des fruits séchés, sans identification du sous-type.
