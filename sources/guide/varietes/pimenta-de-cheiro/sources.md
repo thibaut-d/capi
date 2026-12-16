@@ -24,3 +24,7 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 10 000 S
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Portrait de CostaPPPR](https://commons.wikimedia.org/wiki/File:PimentadeCheiroDSC1984.jpg) · Droits **CC-BY-SA-3.0**. La vue est recadrée.

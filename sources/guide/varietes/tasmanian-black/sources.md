@@ -27,3 +27,8 @@ Ce que disait la fiche `tazmanian` : **Tazmanian Black** (= **Tasmanian Black**,
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Description morphologique lue](https://chililovers.nu/produkt/tazmanian-black-2/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- [Tasmanian Red / Habanero Tasmanian — Vreeken](https://www.vreeken.nl/en-eu/products/209448) · D, droits **inspiration seule**. Vreeken décrit un Capsicum chinense. Le portrait correspond au Tasmanian Black annuum décrit par Bjarne’s et ChiliLovers.

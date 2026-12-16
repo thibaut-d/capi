@@ -96,3 +96,7 @@ Fiches produit reportées :
   · Droits : **inspiration seule** (© Gorol Chilli)
   · Pages : « Identité », « Où trouver des graines »
   · Ce qu'on y prend : prix 79 Kč · espèce annoncée *C. annuum* · « 2 000 – 10 000 SHU » (lu par script le 2026-09-20).
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Description morphologique lue](https://tummelstachili.com/no/capsicum-annuum/korean-kimchi/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.

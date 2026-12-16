@@ -89,3 +89,40 @@ La photo de l’Akabare Khursani ne tranche pas l’espèce. Plusieurs fichiers 
 ## Travail restant
 
 356 variétés sans portrait ont déjà une couleur, une forme et une taille décrites. 560 autres ont au moins un de ces repères absent de la fiche. Une photo libre de la bonne variété peut compléter une fiche même si des mesures manquent. Un résultat par titre sur Commons demande un contrôle de l’identité, du stade et des droits.
+
+## Deuxième lot · portraits et variantes
+
+26 portraits ajoutés, dont 8 photos libres et 18 images générées. Le catalogue comptait alors 916 variétés sans portrait. Il en compte désormais 890.
+
+Bjarne’s et ChiliLovers décrivent le Tasmanian Black comme un annuum, violet-noir en cours de maturation et rouge à maturité. La fiche distingue désormais le Tasmanian Habanero vendu sous un nom voisin. Le portrait est une reconstitution de l’annuum.
+
+Le catalogue des variétés locales des Baléares confirme l’espèce et les caractéristiques du Tap de Cortí. Le fruit d’Hidalgo apparaît rouge sur le plant photographié au jardin botanique de Karlsruhe. Le second portrait de Hurt Berry montre la courte pointe décrite par le semencier.
+
+Le contrôle des titres de Commons couvre les 980 variétés qui n’avaient pas de portrait au départ. Après une nouvelle tentative, deux requêtes sur Commons restent en échec. Les fiches correspondantes ont aussi fait l’objet de recherches manuelles.
+
+- [7 Pot Congo](../../packages/content/varieties/7-pot-congo.json) · [source du portrait](https://chililovers.nu/produkt/7-pot-congo-chocolate/).
+- [Bellaforma](../../packages/content/varieties/bellaforma.json) · [source du portrait](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/bellaforma-habanero-chilli-seed/).
+- [Cheongyang](../../packages/content/varieties/cheongyang.json) · [source du portrait](https://commons.wikimedia.org/wiki/File:Cheongyang_chillies.jpg).
+- [Demre](../../packages/content/varieties/demre.json) · [source du portrait](https://tummelstachili.com/capsicum-annuum/demre/).
+- [Florida Wild Bird](../../packages/content/varieties/florida-wild-bird.json) · [source du portrait](https://www.inaturalist.org/observations/155244379).
+- [Gernika](../../packages/content/varieties/gernika.json) · [source du portrait](https://commons.wikimedia.org/wiki/File:Gernikako_piperrak.jpg).
+- [Ghost Yaki](../../packages/content/varieties/ghost-yaki.json) · [source du portrait](https://www.reddragonseeds.co.uk/shop/ghost-yaki-orange-chilli-seeds/).
+- [Hangijaio Yellow Space](../../packages/content/varieties/hangijaio-yellow-space.json) · [source du portrait](https://tummelstachili.com/capsicum-annuum/hangijaio-yellow-space/).
+- [Hidalgo](../../packages/content/varieties/hidalgo.json) · [source du portrait](https://commons.wikimedia.org/wiki/File:Capsicum_frutescens_%27Hidalgo%27_003.JPG).
+- [Hurt Berry](../../packages/content/varieties/hurt-berry.json) · [source du portrait](https://www.gorolchilli.cz/eshop/hurtberry).
+- [King Arthur](../../packages/content/varieties/king-arthur.json) · [source du portrait](https://commons.wikimedia.org/wiki/File:Kingarthur4.jpg).
+- [Kopay Cubai](../../packages/content/varieties/kopay-cubai.json) · [source du portrait](https://tummelstachili.com/capsicum-annuum/kopay-cubai/).
+- [Korean (Kimchi)](../../packages/content/varieties/korean-kimchi.json) · [source du portrait](https://tummelstachili.com/no/capsicum-annuum/korean-kimchi/).
+- [Lemon Dream](../../packages/content/varieties/lemon-dream.json) · [source du portrait](https://tummelstachili.com/capsicum-annuum/lemon-dream/).
+- [MOAB Mustard Ghost](../../packages/content/varieties/moab-mustard-ghost.json) · [source du portrait](https://tummelstachili.com/capsicum-chinense/moab-mustard-ghost/).
+- [Ñora](../../packages/content/varieties/nora.json) · [source du portrait](https://commons.wikimedia.org/wiki/File:C.annuum-7.jpg).
+- [Ora Long](../../packages/content/varieties/ora-long.json) · [source du portrait](https://www.graines-semences.com/legumes/3437-poivron-ora-long-jaune-capsicum-semer-conseils-5420000003255.html).
+- [Chili Panachel](../../packages/content/varieties/panachel.json) · [source du portrait](https://tummelstachili.com/capsicum-annuum/chili-panachel/).
+- [Peach Tiger](../../packages/content/varieties/peach-tiger.json) · [source du portrait](https://tummelstachili.com/capsicum-chinense/peach-tiger/).
+- [Peruvian Pointer](../../packages/content/varieties/peruvian-pointer.json) · [source du portrait](https://tummelstachili.com/capsicum-baccatum/peruvian-pointer/).
+- [Pimenta de Cheiro Roja](../../packages/content/varieties/pimenta-de-cheiro.json) · [source du portrait](https://commons.wikimedia.org/wiki/File:PimentadeCheiroDSC1984.jpg).
+- [Pinguita de Mono](../../packages/content/varieties/pinguita-de-mono.json) · [source du portrait](https://chilibaron.ch/produkt/pinguita-de-mono-chilisamen-2/).
+- [Ramiro Bell Red](../../packages/content/varieties/ramiro-bell.json) · [source du portrait](https://tummelstachili.com/capsicum-annuum/ramiro-bell-red/).
+- [Sea Buckthorn](../../packages/content/varieties/sea-buckthorn.json) · [source du portrait](https://tummelstachili.com/capsicum-annuum/sea-buckthorn/).
+- [Tap de Corti](../../packages/content/varieties/tap-de-corti.json) · [source du portrait](https://commons.wikimedia.org/wiki/File:Tap_de_cort%C3%AD.tif).
+- [Tasmanian Black](../../packages/content/varieties/tasmanian-black.json) · [source du portrait](https://chililovers.nu/produkt/tazmanian-black-2/).

@@ -22,3 +22,7 @@ Fiches produit reportées :
   · Droits : **inspiration seule** (© Bjarne's frø og planter)
   · Pages : « Identité », « Où trouver des graines »
   · Ce qu'on y prend : prix 20.00 · espèce annoncée *C. annuum* (lu par script le 2026-09-20).
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Portrait de Philmarin](https://commons.wikimedia.org/wiki/File:C.annuum-7.jpg) · Droits **CC-BY-SA-3.0**.

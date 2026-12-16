@@ -24,3 +24,7 @@ Espèce annoncée : *C. chinense* (2) — à confirmer. SHU annoncés : 1.200.00
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Description morphologique lue](https://chililovers.nu/produkt/7-pot-congo-chocolate/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.

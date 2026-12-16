@@ -15,3 +15,7 @@ d'obtention vendus ensuite à Monsanto. *Capsicum annuum*. Climat de naissance :
 
 ## À chercher
 Année exacte de l'obtention (1983 d'après le catalogue des sélectionneurs, à confirmer sur une source coréenne) ; photo libre.
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Portrait de Herbeater](https://commons.wikimedia.org/wiki/File:Cheongyang_chillies.jpg) · Droits **CC-BY-SA-4.0**.

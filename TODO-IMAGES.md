@@ -5158,3 +5158,135 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 960 × 1200
 - Sujet : De longues gousses rouges et brillantes de Westlandse Lange Rode pendent du plant.
+
+## Deuxième lot de portraits du catalogue · 2026-12-16
+
+### 7-pot-congo/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un piment 7 Pot Congo de la forme Chocolate, brun et bosselé, sur pied.
+
+### bellaforma/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un piment Bellaforma rouge, trapu et charnu, encore sur la plante.
+
+### cheongyang/hero.webp
+- Statut : done — CC-BY-SA-4.0 · Herbeater
+- Taille : 1065 × 1200
+- Sujet : Des piments Cheongyang verts, allongés et légèrement courbés, tenus dans une main.
+
+### demre/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un piment rouge Demre, fin et légèrement sinueux, attaché au plant.
+
+### florida-wild-bird/hero.webp
+- Statut : done — CC-BY-4.0 · Ben Machado
+- Taille : 652 × 472
+- Sujet : Petits fruits rouges, orange et verts d’un piment sauvage observé à Coral Gables, en Floride.
+
+### gernika/hero.webp
+- Statut : done — CC-BY-SA-4.0 · Gaztarrotz
+- Taille : 388 × 410
+- Sujet : Des piments de Gernika verts et brillants, récoltés et présentés dans une caisse.
+
+### ghost-yaki/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un fruit fripé de Ghost Yaki orange à maturité, près d’un fruit encore violet.
+
+### hangijaio-yellow-space/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Des fruits jaunes d’Hangijaio Yellow Space, allongés, tortueux et dressés sur la plante.
+
+### hidalgo/hero.webp
+- Statut : done — CC-BY-SA-3.0 · H. Zell
+- Taille : 901 × 1200
+- Sujet : Des piments Hidalgo rouges et charnus, photographiés sur le plant au jardin botanique de Karlsruhe.
+
+### hurt-berry/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un fruit rouge de Hurt Berry, à peau très ridée et à pointe courte.
+
+### king-arthur/hero.webp
+- Statut : done — CC-BY-SA-3.0 · Rob Duval
+- Taille : 800 × 600
+- Sujet : Deux poivrons King Arthur carrés et lobés, l’un vert et l’autre en train de rougir.
+
+### kopay-cubai/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Des fruits rouges étroits et dressés de Kopay Cubai, sur le feuillage du plant.
+
+### korean-kimchi/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Des piments Korean Kimchi rouges, étroits et allongés, sur le plant.
+
+### lemon-dream/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Des piments Lemon Dream coniques et jaune clair se dressent au-dessus des feuilles.
+
+### moab-mustard-ghost/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un fruit allongé et bosselé de MOAB Mustard Ghost, de couleur moutarde.
+
+### nora/hero.webp
+- Statut : done — CC-BY-SA-3.0 · Philmarin
+- Taille : 768 × 1024
+- Sujet : Une ñora verte et ronde encore sur son plant, avant la maturation rouge.
+
+### ora-long/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un long poivron jaune Ora Long, effilé et encore attaché au plant.
+
+### panachel/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : De petits fruits coniques de Panachel, verts, orange et rouges, dressés sur le plant.
+
+### peach-tiger/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un fruit allongé de Peach Tiger, pêche et taché de violet, sur son pédoncule.
+
+### peruvian-pointer/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Deux fruits Peruvian Pointer orange-rouge, allongés et pointus, pendent du plant.
+
+### pimenta-de-cheiro/hero.webp
+- Statut : done — CC-BY-SA-3.0 · CostaPPPR
+- Taille : 1200 × 628
+- Sujet : Quatre fruits frais de Pimenta de Cheiro de formes et de couleurs légèrement différentes.
+
+### pinguita-de-mono/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : De petits fruits rouges et pointus de Pinguita de Mono se dressent sur la plante.
+
+### ramiro-bell/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un poivron Ramiro Bell Red long, rouge et pointu, sur le plant.
+
+### sea-buckthorn/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Une grappe dressée de petits fruits ronds et orange de Sea Buckthorn.
+
+### tap-de-corti/hero.webp
+- Statut : done — CC-BY-SA-3.0 · Marcosgarrido88
+- Taille : 1200 × 603
+- Sujet : Un fruit mûr de Tap de Cortí, rouge, conique et légèrement recourbé.
+
+### tasmanian-black/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 960 × 1200
+- Sujet : Un piment Tasmanian Black violet-noir sur le plant, près d’un fruit rouge sombre.

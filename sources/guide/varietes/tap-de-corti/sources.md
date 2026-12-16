@@ -20,3 +20,8 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 2.200.00
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Portrait de Marcosgarrido88](https://commons.wikimedia.org/wiki/File:Tap_de_cort%C3%AD.tif) · Droits **CC-BY-SA-3.0**. La vue est recadrée.
+- [Catalogue des variétés locales des Baléares](https://varietatslocalsib.com/ca/pdf/286/tap-de-corti) · Droits **inspiration seule**. Le catalogue décrit un Capsicum annuum au fruit de profil triangulaire, vert puis rouge foncé.

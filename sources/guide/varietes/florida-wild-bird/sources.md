@@ -28,3 +28,8 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : 30,000-100
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 16 décembre 2026
+
+- [Portrait de Ben Machado](https://www.inaturalist.org/observations/155244379) · Droits **CC-BY-4.0**. La vue est recadrée.
+- Le portrait montre une observation de la variété botanique Capsicum annuum var. glabriusculum en Floride. Elle documente la forme locale sauvage.

@@ -18,23 +18,29 @@
       }
     }
   ],
-  "aliases": [],
+  "aliases": [
+    "Tap de Cortí"
+  ],
   "related": [],
   "scores": {},
   "plant": {},
   "fruit": {
     "color": {
       "text": {
-        "fr": "Un joli fruit rouge à maturité (Graines Baumaux : « joli fruit rouge à maturité »)"
+        "fr": "Vert avant maturité, puis rouge foncé selon le catalogue des variétés locales des Baléares."
       },
       "tags": [
+        "green",
         "red"
       ],
-      "sequence": []
+      "sequence": [
+        "green",
+        "red"
+      ]
     },
     "shape": {
       "text": {
-        "fr": "Un fruit pointu (Graines Baumaux : « pointu »)"
+        "fr": "Un fruit court et étroit, de profil triangulaire, légèrement pointu et à la peau un peu rugueuse selon le catalogue des variétés locales des Baléares."
       },
       "tags": []
     }
@@ -73,7 +79,7 @@
     "fr": "Une saveur douce et sucrée, cultivable en pot comme au jardin."
   },
   "sourcesNote": {
-    "fr": "Graines Baumaux dit la variété cultivable en pot comme au jardin, aux semences reproductibles et cultivable sous abri (« culture en pot et au jardin, semences reproductibles », « Variété cultivable sous abri »). L'en-tête de page est un texte général sur les piments très forts (« PIMENT TRÈS FORT (capsicum chinense, frutescens et certains annuum) , variété d'Asie et des Caraïbes ») qui contredit la fiche propre à la variété (« saveur douce et sucrée ») : seule la fiche propre est retenue ; l'espèce n'est pas nommée pour cette variété ; aucun SHU. Le « 2.200.000 SHU » de l'en-tête est la borne de l'échelle du gabarit, non une force de la variété. 25 semences non traitées (« 25 semences NT »)."
+    "fr": "Graines Baumaux dit la variété cultivable en pot comme au jardin, aux semences reproductibles et cultivable sous abri (« culture en pot et au jardin, semences reproductibles », « Variété cultivable sous abri »). L'en-tête de page est un texte général sur les piments très forts (« PIMENT TRÈS FORT (capsicum chinense, frutescens et certains annuum) , variété d'Asie et des Caraïbes ») qui contredit la fiche propre à la variété (« saveur douce et sucrée ») : seule la fiche propre est retenue ; l'espèce n'est pas nommée pour cette variété ; aucun SHU. Le « 2.200.000 SHU » de l'en-tête est la borne de l'échelle du gabarit, non une force de la variété. 25 semences non traitées (« 25 semences NT »). Le catalogue des variétés locales des Baléares l’identifie comme Capsicum annuum."
   },
   "market": {
     "stability": "unknown",
@@ -88,7 +94,7 @@
     "tier": "specialty"
   },
   "chili": {
-    "species": "other",
+    "species": "annuum",
     "bellPepper": false
   },
   "fieldDetails": [
@@ -124,6 +130,19 @@
         "chili.species",
         "market"
       ]
+    },
+    {
+      "title": "Catalogue des variétés locales des Baléares — Tap de Cortí",
+      "url": "https://varietatslocalsib.com/ca/pdf/286/tap-de-corti",
+      "supports": [
+        "chili.species",
+        "fruit.color",
+        "fruit.shape",
+        "aliases"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "tap-de-corti/hero.webp"
+  }
 }
