@@ -6836,3 +6836,35 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Piments Reaper Purple Peach Pheno 2, plissés, pêche pâle et violet.
+
+## Seizième lot de portraits du catalogue · 17 décembre 2026
+
+### reaper-srtsl/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Reaper × SRTSL rouges, fripés, à très longue queue fine.
+
+### reaper-srtsl-purple-reaper/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Reaper × SRTSL × Purple Reaper, carmin, à longues pointes.
+
+### red-bullet-bbg/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Red Bullet BBG dressés, aux calices rouges.
+
+### rhino-dd/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Rhino DD trapus et jaune orangé pâle, à pointe fine.
+
+### rocoto-ambato-longo/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Rocoto Ambato Longo rouge, ovoïde, entier et fendu à graines noires.
+
+### rocoto-grande/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Grand rocoto Grande Rojo F2 rouge clair, entier et en coupe à graines noires.

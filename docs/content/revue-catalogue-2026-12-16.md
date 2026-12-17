@@ -538,3 +538,16 @@ Parmi les 587 fiches de variétés sans portrait direct, 64 renseignent les troi
 - [Raja Mirchi](../../packages/content/varieties/raja-mirchi.json) · [description du fruit](https://www.gorolchilli.cz/eshop/raja-mirch).
 - [Reaper Naga](../../packages/content/varieties/reaper-naga.json) · [description du fruit](https://www.gorolchilli.cz/eshop/reaper-naga).
 - [Reaper Purple Peach (pheno 2)](../../packages/content/varieties/reaper-purple-peach-pheno-2.json) · [description du fruit](https://www.gorolchilli.cz/eshop/reaper-purple-peach).
+
+## Seizième lot · 17 décembre 2026
+
+6 portraits ajoutés. Les images sont des reconstitutions signalées sur les fiches. 836 variétés sur 1417 disposent directement d’un portrait.
+
+Parmi les 581 fiches de variétés sans portrait direct, 58 renseignent les trois repères du fruit et 519 en laissent au moins un à documenter. Trois doivent être rapprochées de leur accession de banque. Une fiche renvoie au portrait existant de la même lignée.
+
+- [Reaper x SRTSL](../../packages/content/varieties/reaper-srtsl.json) · [description du fruit](https://www.gorolchilli.cz/eshop/reaper-x-srtsl).
+- [Reaper x SRTSL x Purple Reaper](../../packages/content/varieties/reaper-srtsl-purple-reaper.json) · [description du fruit](https://www.gorolchilli.cz/eshop/reaper-x-srtsl-x-purple-reaper-180a).
+- [Red Bullet BBG](../../packages/content/varieties/red-bullet-bbg.json) · [description du fruit](https://www.gorolchilli.cz/eshop/red-bullet-bbg).
+- [Rhino DD F5](../../packages/content/varieties/rhino-dd.json) · [description du fruit](https://www.gorolchilli.cz/eshop/rhino-dd).
+- [Rocoto Ambato Longo](../../packages/content/varieties/rocoto-ambato-longo.json) · [description du fruit](https://www.gorolchilli.cz/eshop/rocoto-ambato-longo).
+- [Rocoto Grande Rojo F2](../../packages/content/varieties/rocoto-grande.json) · [description du fruit](https://www.gorolchilli.cz/eshop/rocoto-grande-rojo-f2).
