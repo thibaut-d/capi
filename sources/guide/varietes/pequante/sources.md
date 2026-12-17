@@ -10,3 +10,8 @@ Ce qu'on retient : Petit piment cerise creux de 3 cm, très doux, celui des anti
   · Droits : **inspiration seule (© Fataliiseeds.net)**
   · Pages : fiche « Pequante », « Chinense et baccatum sans piquant »
   · Ce qu'on y prend : classé « Mild » par Fatalii ; C. baccatum ; extrait : « Small, round, and hollow almost by design — these are the little cherry-shaped peppers that turn up stuffed on antipasto boards, and growing your own is the only way to get them fresh. The pods are roughly 3 cm across , thick-skinned and juicy, ripening green through orange to a bright red, and the natural cavity means they are ready to fill without any… »
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Description morphologique lue](https://fataliiseeds.net/product/pequante/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le [fichier Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Peppadew%C2%AE_Piquant%C3%A9_Peppers.png) montre des fruits Peppadew préparés. Le portrait représente les fruits frais décrits par Fatalii Seeds.

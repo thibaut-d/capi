@@ -7016,3 +7016,30 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Petit rocoto Mini-Red rouge en forme de cœur, entier et en coupe à graines noires.
+
+## Vingt et unième lot de portraits du catalogue · 17 décembre 2026
+
+### banjarmasin/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux longs piments Banjarmasin étroits et légèrement courbés, un rouge carmin et un vert foncé.
+
+### besslers-cherry/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Trois petits piments Bessler’s Cherry ronds et rouge brillant, à côté d’une feuille.
+
+### pequante/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux petits piments Pequante rouges et ronds, avec une moitié en coupe.
+
+### red-ghost-jami/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Red Ghost Jami rouge vif, allongés, ridés et pointus.
+
+### sumher-f1/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Sumher F1 très longs et fins, légèrement tortueux, un rouge et un vert.

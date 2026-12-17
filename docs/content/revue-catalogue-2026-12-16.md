@@ -621,3 +621,17 @@ La [photo libre d’Inferno par F. D. Richards](https://www.flickr.com/photos/50
 - [Inferno F1](../../packages/content/varieties/inferno.json) · [description du fruit](https://vegvariety.cce.cornell.edu/main/detail.php?filterBy=0&variety_id=2259).
 - [Peppacream](../../packages/content/varieties/peppacream.json) · [description du fruit](https://www.gorolchilli.cz/eshop/peppacream-not-stripey-iso).
 - [Rocoto Mini Red](../../packages/content/varieties/rocoto-mini-red.json) · [description du fruit](https://www.alsagarden.com/boutique/piment-rocoto-mini-red-variete-rare-graines/).
+
+## Vingt et unième lot · 17 décembre 2026
+
+5 portraits ajoutés. Les cinq portraits sont des reconstitutions signalées sur les fiches. La recherche par nom de lignée n’a pas donné de photo libre confirmée pour ces cinq variétés. 869 variétés sur 1417 disposent directement d’un portrait.
+
+Parmi les 548 fiches de variétés sans portrait direct, 30 renseignent les trois repères du fruit et 518 en laissent au moins un à documenter.
+
+La [photo Peppadew repérée sur Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Peppadew%C2%AE_Piquant%C3%A9_Peppers.png) montre des fruits préparés sous cette marque. Le portrait de Pequante suit la description du fruit frais par Fatalii Seeds. Le piment cerise de Besler est également connu par une [gravure publiée en 1613](https://www.motherearthnews.com/organic-gardening/heirloom-pepper-varieties-zewz1309zpit/), distincte d’une photographie.
+
+- [Banjarmasin](../../packages/content/varieties/banjarmasin.json) · [description du fruit](https://www.gorolchilli.cz/eshop/banjarmasin).
+- [Besler's Cherry](../../packages/content/varieties/besslers-cherry.json) · [description du fruit](https://www.motherearthnews.com/organic-gardening/heirloom-pepper-varieties-zewz1309zpit/).
+- [Pequante](../../packages/content/varieties/pequante.json) · [description du fruit](https://fataliiseeds.net/product/pequante/).
+- [Red Ghost Jami](../../packages/content/varieties/red-ghost-jami.json) · [description du fruit](https://peperhof.be/product/zaden-red-ghost-jami/).
+- [Sumher F1](../../packages/content/varieties/sumher-f1.json) · [description du fruit](https://en.ie-shop.voltz-maraichage.com/conventional-seeds/pepper-sumher-f1).
