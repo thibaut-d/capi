@@ -7043,3 +7043,30 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Deux piments Sumher F1 très longs et fins, légèrement tortueux, un rouge et un vert.
+
+## Vingt-deuxième lot de portraits du catalogue · 17 décembre 2026
+
+### sweet-jemison/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivron Sweet Jemison jaune, allongé et côtelé.
+
+### t-e-trixter-polychrome/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petit piment T-E Trixter Polychrome orange strié de violet, sur le plant.
+
+### tendre-de-chateaurenard/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivron Tendre de Châteaurenard rouge vif, semi-long et carré.
+
+### trippaul-thread-bhuter/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Trippaul Thread Bhuter jaune crème, en forme de tonnelet allongé.
+
+### yellow-reaper/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Yellow Reaper jaune vif, trapu et plissé, avec une petite pointe.

@@ -635,3 +635,15 @@ La [photo Peppadew repérée sur Wikimedia Commons](https://commons.wikimedia.or
 - [Pequante](../../packages/content/varieties/pequante.json) · [description du fruit](https://fataliiseeds.net/product/pequante/).
 - [Red Ghost Jami](../../packages/content/varieties/red-ghost-jami.json) · [description du fruit](https://peperhof.be/product/zaden-red-ghost-jami/).
 - [Sumher F1](../../packages/content/varieties/sumher-f1.json) · [description du fruit](https://en.ie-shop.voltz-maraichage.com/conventional-seeds/pepper-sumher-f1).
+
+## Vingt-deuxième lot · 17 décembre 2026
+
+5 portraits ajoutés. Les cinq portraits sont des reconstitutions signalées sur les fiches. La recherche par nom de lignée n’a pas donné de photo libre confirmée pour ces cinq variétés. 874 variétés sur 1417 disposent directement d’un portrait.
+
+Parmi les 543 fiches de variétés sans portrait direct, 25 renseignent les trois repères du fruit et 518 en laissent au moins un à documenter.
+
+- [Sweet Jemison](../../packages/content/varieties/sweet-jemison.json) · [description du fruit](https://www.graines-et-bio.fr/graines-de-poivron-et-piment/poivron-jaune-sweet-jemison).
+- [T-E Trixter Polychrome](../../packages/content/varieties/t-e-trixter-polychrome.json) · [description du fruit](https://www.gorolchilli.cz/eshop/t-e-trixter-polychrome).
+- [Tendre de Chateaurenard](../../packages/content/varieties/tendre-de-chateaurenard.json) · [description du fruit](https://www.graines-et-bio.fr/graines-de-poivron-et-piment/poivron-rouge-tendre-chateaurenard).
+- [Trippaul Thread Bhuter](../../packages/content/varieties/trippaul-thread-bhuter.json) · [description du fruit](https://www.gorolchilli.cz/eshop/trippaul-thread-bhuter-white).
+- [Yellow Reaper](../../packages/content/varieties/yellow-reaper.json) · [description du fruit](https://www.gorolchilli.cz/eshop/yellow-reaper).
