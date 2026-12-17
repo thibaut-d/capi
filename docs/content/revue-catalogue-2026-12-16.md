@@ -576,3 +576,18 @@ Recherche de photos libres effectuée par nom de lignée. Les photos générique
 La recherche a aussi repéré un [portrait du domaine public de NASA/Mark Vande Hei](https://commons.wikimedia.org/wiki/File:Fresh_chile_peppers_grown_on_the_International_Space_Station_(ISS066-E-083265)_(cropped).jpg). La [NASA identifie les fruits de l’expérience PH-04](https://www.nasa.gov/image-article/astronauts-have-first-taste-of-peppers-grown-space/) comme NuMex Española Improved. La fiche Brindilo reprend le nom Española du semencier. Le rapprochement des deux noms reste à confirmer avant d’attribuer cette photo à la fiche.
 
 La [photo de l’accession Chocolate Bell PI 659103](https://npgsweb.ars-grin.gov/gringlobal/ImgDisplay.aspx?id=1573212) montre un fruit en cloche brun foncé, un fruit vert et une coupe, sur quadrillage centimétrique. Elle est créditée à Christopher W. Tatum, de l’Université de Géorgie. La page ne précise pas les droits de réutilisation. La photo sert de repère pour une reconstitution.
+
+## Dix-huitième lot · 17 décembre 2026
+
+6 portraits ajoutés. Le lot comprend 2 photos libres et 4 reconstitutions signalées sur les fiches. 854 variétés sur 1417 disposent directement d’un portrait.
+
+Parmi les 563 fiches de variétés sans portrait direct, 45 renseignent les trois repères du fruit et 518 en laissent au moins un à documenter.
+
+Wikimedia Commons a fourni deux photos identifiées : Mini Belle Chocolate, photographié par Léna au Muséum de Toulouse, et NuMex Española Improved, photographié par Megan McArthur lors de l’expérience PH-04. Pour Chocolate Bell de taille standard, le crédit de la photo de l’accession PI 659103 est renseigné, mais les droits de réutilisation restent inconnus. Le portrait reprend les caractères attestés du fruit en reconstitution originale.
+
+- [Chocolate Bell](../../packages/content/varieties/chocolate-bell.json) · [description du fruit](https://tummelstachili.com/capsicum-annuum/chocolate-bell/).
+- [Doe Hill Golden Bell](../../packages/content/varieties/doe-hill-golden-bell.json) · [description du fruit](https://kokopelli-semences.com/en/p/doe-hill-golden-bell-sweet-bell-pepper-early-pepper).
+- [Española](../../packages/content/varieties/espanola.json) · [photo et licence](https://commons.wikimedia.org/wiki/File:Plant_Habitat-04_experiment_(ISS066-E-006170)_(cropped).jpg).
+- [Mini Belle Chocolate](../../packages/content/varieties/mini-belle.json) · [photo et licence](https://commons.wikimedia.org/wiki/File:Miniature_chocolate_bell_3.JPG).
+- [Peach Reaper DS](../../packages/content/varieties/peach-reaper-ds.json) · [description du fruit](https://www.gorolchilli.cz/eshop/peach-reaper-ds).
+- [Salvatico](../../packages/content/varieties/salvatico.json) · [description du fruit](https://www.gorolchilli.cz/eshop/salvatico).

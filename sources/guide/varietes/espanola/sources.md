@@ -24,3 +24,8 @@ Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiff
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Portrait de NASA/Megan McArthur](https://commons.wikimedia.org/wiki/File:Plant_Habitat-04_experiment_(ISS066-E-006170)_(cropped).jpg) · Droits **public-domain**.
+- La sélection photographiée est le NuMex Española Improved, identifié par la [NASA pour l’expérience PH-04](https://www.nasa.gov/image-article/astronauts-have-first-taste-of-peppers-grown-space/). La [circulaire de l’obtenteur](https://pubs.nmsu.edu/_circulars/CR706/index.html) décrit un croisement de Sandia et d’une lignée locale du Nouveau-Mexique, ce qui recoupe le croisement Sandia décrit par [Bjarne’s sous le nom Española](https://www.barney.dk/products/espanola-chilli). La photo montre le fruit encore vert. Le recadrage est celui publié sur Commons.

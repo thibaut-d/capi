@@ -28,3 +28,8 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chi
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Description morphologique lue](https://tummelstachili.com/capsicum-annuum/chocolate-bell/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- La [vue de l’accession PI 659103](https://npgsweb.ars-grin.gov/gringlobal/ImgDisplay.aspx?id=1573212), créditée à Christopher W. Tatum, University of Georgia, confirme le gros fruit en cloche brun foncé. Droits **inspiration seule**, aucune licence de réutilisation indiquée sur la page du fichier. La photo n’a pas été reprise.

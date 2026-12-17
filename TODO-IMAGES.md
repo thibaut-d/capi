@@ -6930,3 +6930,35 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Deux très longs poivrons XL Long Brown Sweet, brun et vert foncé.
+
+## Dix-huitième lot de portraits du catalogue · 17 décembre 2026
+
+### chocolate-bell/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Un gros poivron Chocolate Bell brun et lobé, entier et en coupe à chair épaisse.
+
+### doe-hill-golden-bell/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux poivrons Doe Hill Golden Bell jaune orangé, aplatis et lobés.
+
+### espanola/hero.webp
+- Statut : done — public-domain · NASA/Megan McArthur
+- Taille : 1200 × 800
+- Sujet : Un piment vert allongé NuMex Española Improved pousse parmi les feuilles et les fleurs blanches à bord de l’ISS.
+
+### mini-belle/hero.webp
+- Statut : done — CC-BY-3.0 · Léna
+- Taille : 1200 × 900
+- Sujet : Un Mini Belle Chocolate brun rouge, petit et lobé, photographié sur le plant.
+
+### peach-reaper-ds/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux Peach Reaper DS fripés à longue pointe, l’un pêche et violet, l’autre violet sombre.
+
+### salvatico/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Trois petits piments Salvatico ovoïdes et dressés sur le plant, un vert, un orange et un rouge.
