@@ -6204,3 +6204,140 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Deux longs piments doux Yeşil Tatlı légèrement arqués, vert clair et rouge.
+
+## Dixième lot de portraits du catalogue · 17 décembre 2026
+
+### aji-chirel/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Aji Chirel fins et lisses, vert clair, orange et rouge vif.
+
+### aji-lucento/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux rocotos Aji Lucento rouges et allongés, légèrement coudés.
+
+### carrot-bomb/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Carrot Bomb orange soutenu, presque sphériques.
+
+### chernobyl-reaper/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Chernobyl Reaper robustes et bosselés, brun caramel.
+
+### crazy-boy-pink-peach-cream-f8/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Crazy Boy Pink Peach Cream F8 rose crème, plissés et pointus.
+
+### cuencano/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Rocoto Cuencano rouge et allongé, entier et en coupe avec ses graines noires.
+
+### faddas-white-f7/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux longs piments Fadda’s White F7, ondulés et blanc ivoire.
+
+### fairy-light-hot-pallet/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Fairy Light x Hot Pallet allongés, violets, orange et rouges.
+
+### farmers-long-cross/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Farmer’s Long Cross en corne, rouge et vert, peau striée.
+
+### fox-dark-naga/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux longs piments Fox Dark Naga Red ridés et rouge profond.
+
+### giallo/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Giallo Arancio longs et jaune orangé.
+
+### giant-red-peruvian-rocoto/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Un grand rocoto Giant Red Peruvian rouge foncé, entier et en coupe.
+
+### gorol-gnarly/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Des piments Gorol Gnarly Peach allongés à la peau bosselée, couleur pêche.
+
+### hells-bent/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Hells Bent Chocolate robustes et tordus, brun foncé.
+
+### hj10-after-glow-space/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Hangjiao 10 After Glow longs et effilés, rouge vif et vert vif.
+
+### hot-fajita/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Hot Fajita effilés, un vert clair et un rouge vif.
+
+### hrabe-dracula-joes-long-f2-hrabenka/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Hraběnka très longs et fins, violet profond et rouge sombre.
+
+### invidia/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Invidia Red rouges, allongés et très bosselés.
+
+### magma-pimenta-tiger-aispes-smooth/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Magma Smooth allongés, un jeune noir violacé et un mûr pêche et violet clair.
+
+### messe-noire-f7/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Messe Noire F7 fins et plissés, noirs, verts, orange et rouge violacé.
+
+### minirocoto-olive/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux petits rocotos Minirocoto Olive ovales, vert foncé et vert clair.
+
+### mirabile-serra-da-cantareira/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Minuscules baies pendantes de Capsicum mirabile, vert olive et jaune translucide.
+
+### moranguinho-brazil/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Moranguinho dodus et pointus, blanc violacé, orange et rouge.
+
+### morangum-xlp/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Morangum XLP en grappe, rouge vif et vert, aux calices rougis.
+
+### purple-bleeder/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux petits piments Purple Bleeder allongés, d’un violet intense.
+
+### pusa-jwala/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Pusa Jwala fins et courbés à la peau un peu plissée, vert et rouge.
+
+### violet-sparkle/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Violet Sparkle pendants et pointus, crème, striés de violet et orange, et rouges.

@@ -372,3 +372,37 @@ Parmi les 711 fiches de variétés sans portrait direct, 163 renseignent les tro
 - [Volcán de Teneguía](../../packages/content/varieties/volcan-de-teneguia.json) · [description du fruit](https://chilibaron.ch/produkt/volcan-de-teneguia-chilisamen-2/).
 - [Wiener Wachs](../../packages/content/varieties/wiener-wachs.json) · [description du fruit](https://chilibaron.ch/produkt/wiener-wachs-chilisamen/).
 - [Yesil Tatli](../../packages/content/varieties/yesil-tatli.json) · [description du fruit](https://chilibaron.ch/produkt/yesil-tatli-chilisamen/).
+
+## Dixième lot · 17 décembre 2026
+
+27 portraits ajoutés. Les images sont des reconstitutions signalées sur les fiches. 733 variétés sur 1417 disposent directement d’un portrait.
+
+Parmi les 684 fiches de variétés sans portrait direct, 136 renseignent les trois repères du fruit et 544 en laissent au moins un à documenter. Trois doivent être rapprochées de leur accession de banque. Une fiche renvoie au portrait existant de la même lignée.
+
+- [Aji Chirel](../../packages/content/varieties/aji-chirel.json) · [description du fruit](https://www.gorolchilli.cz/eshop/aji-chirel).
+- [Aji Lucento](../../packages/content/varieties/aji-lucento.json) · [description du fruit](https://www.gorolchilli.cz/eshop/aji-lucento).
+- [Carrot Bomb](../../packages/content/varieties/carrot-bomb.json) · [description du fruit](https://www.gorolchilli.cz/eshop/carrot-bomb).
+- [Chernobyl Reaper](../../packages/content/varieties/chernobyl-reaper.json) · [description du fruit](https://www.gorolchilli.cz/eshop/chernobyl-reaper).
+- [Crazy Boy Pink Peach Cream F8](../../packages/content/varieties/crazy-boy-pink-peach-cream-f8.json) · [description du fruit](https://www.gorolchilli.cz/eshop/crazy-boy-pink-peach-cream-f8).
+- [Cuencano](../../packages/content/varieties/cuencano.json) · [description du fruit](https://www.gorolchilli.cz/eshop/cuencano-ecuador).
+- [Fadda's White F7](../../packages/content/varieties/faddas-white-f7.json) · [description du fruit](https://www.gorolchilli.cz/eshop/faddas-white-f7).
+- [Fairy Light x Hot Pallet](../../packages/content/varieties/fairy-light-hot-pallet.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/fairy-light-x-hot-pallet-chilli-seeds/).
+- [Farmer's Long Cross](../../packages/content/varieties/farmers-long-cross.json) · [description du fruit](https://www.gorolchilli.cz/eshop/farmer-s-long-cross).
+- [Fox Dark Naga](../../packages/content/varieties/fox-dark-naga.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/fox-dark-naga-red-chilli-seeds/).
+- [Giallo Arancio](../../packages/content/varieties/giallo.json) · [description du fruit](https://www.gorolchilli.cz/eshop/giallo-arancio).
+- [Giant Red Peruvian Rocoto](../../packages/content/varieties/giant-red-peruvian-rocoto.json) · [description du fruit](https://www.gorolchilli.cz/eshop/giant-red-peruvian).
+- [Gorol Gnarly Peach](../../packages/content/varieties/gorol-gnarly.json) · [description du fruit](https://www.gorolchilli.cz/eshop/gorol-gnarly-peach).
+- [Hell's Bent](../../packages/content/varieties/hells-bent.json) · [description du fruit](https://www.gorolchilli.cz/eshop/hell-s-bent-chocolate).
+- [HJ10 After Glow Space](../../packages/content/varieties/hj10-after-glow-space.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/hj10-after-glow-space-chilli-seeds/).
+- [Hot Fajita](../../packages/content/varieties/hot-fajita.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/hot-fajita-chilli-seeds/).
+- [Hrabě Dracula x Joes Long F2 (Hraběnka)](../../packages/content/varieties/hrabe-dracula-joes-long-f2-hrabenka.json) · [description du fruit](https://www.gorolchilli.cz/eshop/dracula-joes-f2).
+- [Invidia Red F3](../../packages/content/varieties/invidia.json) · [description du fruit](https://www.gorolchilli.cz/eshop/invidia-red).
+- [Magma (Pimenta Tiger AISPES) Smooth](../../packages/content/varieties/magma-pimenta-tiger-aispes-smooth.json) · [description du fruit](https://www.gorolchilli.cz/eshop/magma-smooth).
+- [Messe Noire F7](../../packages/content/varieties/messe-noire-f7.json) · [description du fruit](https://www.gorolchilli.cz/eshop/messe-noire-f7).
+- [Minirocoto Olive](../../packages/content/varieties/minirocoto-olive.json) · [description du fruit](https://www.gorolchilli.cz/eshop/minirocoto-olive).
+- [Capsicum mirabile Serra da Cantareira](../../packages/content/varieties/mirabile-serra-da-cantareira.json) · [description du fruit](https://www.gorolchilli.cz/eshop/mirabile-serra-da-cantareira).
+- [Moranguinho Brazil](../../packages/content/varieties/moranguinho-brazil.json) · [description du fruit](https://www.gorolchilli.cz/eshop/moranguinho).
+- [Morangum XLP](../../packages/content/varieties/morangum-xlp.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/morangum-xlp-chilli-seeds/).
+- [Purple Bleeder](../../packages/content/varieties/purple-bleeder.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/purple-bleeder-chilli-seeds/).
+- [Pusa Jwala](../../packages/content/varieties/pusa-jwala.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/pusa-jwala-chilli-seeds/).
+- [Violet Sparkle](../../packages/content/varieties/violet-sparkle.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/violet-sparkle-sweet-pepper-seeds/).
