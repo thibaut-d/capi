@@ -24,3 +24,7 @@ Espèce annoncée : *C. pubescens* (1) — à confirmer. SHU annoncés : aucun (
 ## Identification des fiches de novembre (2026-12-01)
 
 - [Référence d'identité](https://plantingjustice.org/products/gelbe-riesen-giant-yellow-rocoto) — D, semencier. Droits **inspiration seule**. Le producteur atteste Gelbe Riesen et Giant Yellow comme deux appellations de son même produit.
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Description morphologique lue](https://chilibaron.ch/produkt/rocoto-gelbe-riesen-chilisamen/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.

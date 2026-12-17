@@ -20,3 +20,7 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 1 200 00
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Description morphologique lue](https://chililovers.nu/produkt/trinidad-scorpion-yellow-cardi/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.

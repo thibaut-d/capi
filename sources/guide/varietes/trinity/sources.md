@@ -20,3 +20,8 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 40,000 S
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Description morphologique lue](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/trinity-habanero-chilli-seed/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Sea Spring Seeds observe des fruits variables, atteignant jusqu’à 6,5 cm de long sur 3 cm de large.

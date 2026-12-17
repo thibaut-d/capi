@@ -43,6 +43,20 @@
       "tags": [
         "cone"
       ]
+    },
+    "sizeCm": {
+      "range": [
+        11.5,
+        11.5
+      ],
+      "text": {
+        "fr": "11,5 cm de long sur 6,5 cm de large selon Sea Spring Seeds."
+      },
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Mesure annoncée par Sea Spring Seeds"
+      }
     }
   },
   "taste": {
@@ -101,8 +115,12 @@
         "identity",
         "closing",
         "chili.species",
-        "market"
+        "market",
+        "fruit.sizeCm"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "ostry/hero.webp"
+  }
 }

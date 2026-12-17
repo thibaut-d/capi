@@ -445,3 +445,32 @@ Parmi les 652 fiches de variétés sans portrait direct, 104 renseignent les tro
 - [Red Cherry Sweet](../../packages/content/varieties/sweet-cherry.json) · [description du fruit](https://chililovers.nu/produkt/red-cherry-sweet/).
 - [Thor F1](../../packages/content/varieties/thor-f1.json) · [description du fruit](https://www.barney.dk/products/peber-soed-thor-f1).
 - [White Lightning Bolt](../../packages/content/varieties/white-lightning-bolt.json) · [description du fruit](https://www.coqhot.com/shop/white-lightning-bolt/).
+
+## Douzième lot · 17 décembre 2026
+
+22 portraits ajoutés, dont 1 photo libre. Les autres images sont des reconstitutions signalées sur les fiches. 787 variétés sur 1417 disposent directement d’un portrait.
+
+Parmi les 630 fiches de variétés sans portrait direct, 104 renseignent les trois repères du fruit et 522 en laissent au moins un à documenter. Trois doivent être rapprochées de leur accession de banque. Une fiche renvoie au portrait existant de la même lignée.
+
+- [Azores Wild](../../packages/content/varieties/azores-wild.json) · [description du fruit](https://chilibaron.ch/produkt/azores-wild-chilisamen/).
+- [Baccato de Orto](../../packages/content/varieties/baccato-de-orto.json) · [description du fruit](https://chilibaron.ch/produkt/baccato-de-orto-chilisamen-2/).
+- [Bell Boy](../../packages/content/varieties/bell-boy.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/sweet-pepper-seeds/bell-boy-sweet-pepper-seed/).
+- [BTR Scorpion](../../packages/content/varieties/btr-scorpion.json) · [description du fruit](https://chilibaron.ch/produkt/btr-scorpion-chilisamen/).
+- [Cabe Besar](../../packages/content/varieties/cabe-besar.json) · [description du fruit](https://chilibaron.ch/produkt/cabe-besar-chilisamen-2/).
+- [Dulce de Espana](../../packages/content/varieties/dulce-de-espana.json) · [description du fruit](https://chililovers.nu/produkt/dulce-de-espana/).
+- [Hegyes Erős](../../packages/content/varieties/hegyes-eros.json) · [description du fruit](https://chilibaron.ch/produkt/hegyes-eroes-chilisamen/).
+- [Hontaka](../../packages/content/varieties/hontaka.json) · [photo et licence](https://commons.wikimedia.org/wiki/File:Kagawa_Hontaka.jpg).
+- [Ingrid](../../packages/content/varieties/ingrid.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/sweet-pepper-seeds/ingrid-sweet-pepper/).
+- [Ostry](../../packages/content/varieties/ostry.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/ostry-chilli-seed/).
+- [Rocoto Cristobal Colon](../../packages/content/varieties/rocoto-cristobal-colon.json) · [description du fruit](https://chililovers.nu/produkt/rocoto-cristobal-columbo/).
+- [Rocoto Gelbe Riesen](../../packages/content/varieties/rocoto-gelbe-riesen.json) · [description du fruit](https://chilibaron.ch/produkt/rocoto-gelbe-riesen-chilisamen/).
+- [Rocoto San Isidro](../../packages/content/varieties/rocoto-san-isidro.json) · [description du fruit](https://chilibaron.ch/produkt/rocoto-san-isidro-chilisamen-2/).
+- [Serpent Noir](../../packages/content/varieties/serpent-noir.json) · [description du fruit](https://chilibaron.ch/produkt/serpent-noire-chilisamen/).
+- [Submarine](../../packages/content/varieties/submarine.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/submarine-habanero-chilli-seed/).
+- [Tinkerbell](../../packages/content/varieties/tinkerbell.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/tinkerbell-chilli-seed/).
+- [Trinidad Scorpion Long SR](../../packages/content/varieties/trinidad-scorpion-long-sr.json) · [description du fruit](https://chililovers.nu/produkt/trinidad-scorpion-long-sr/).
+- [Trinidad Scorpion Yellow Cardi](../../packages/content/varieties/trinidad-scorpion-yellow-cardi.json) · [description du fruit](https://chililovers.nu/produkt/trinidad-scorpion-yellow-cardi/).
+- [Trinity](../../packages/content/varieties/trinity.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/trinity-habanero-chilli-seed/).
+- [Turkish Delight](../../packages/content/varieties/turkish-delight.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/sweet-pepper-seeds/turkish-delight-sweet-pepper-seed/).
+- [Zorza](../../packages/content/varieties/zorza.json) · [description du fruit](https://chililovers.nu/produkt/zorza/).
+- [Zulu](../../packages/content/varieties/zulu.json) · [description du fruit](https://chililovers.nu/produkt/zulu/).

@@ -6503,3 +6503,115 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Piments White Lightning Bolt minces et légèrement torsadés, blanc crème.
+
+## Douzième lot de portraits du catalogue · 17 décembre 2026
+
+### azores-wild/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Azores Wild effilés, vert et rouge vif.
+
+### baccato-de-orto/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Baccato de Orto dressés, coniques et allongés, vert et rouge.
+
+### bell-boy/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux gros poivrons Bell Boy de forme cubique, vert et rouge.
+
+### btr-scorpion/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments BTR Scorpion rouge profond, très ridés avec une pointe fine.
+
+### cabe-besar/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Cabe Besar charnus et allongés, vert et rouge vif.
+
+### dulce-de-espana/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux longs poivrons Dulce de España, vert et rouge profond.
+
+### hegyes-eros/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux poivrons Hegyes Erős longs, lisses et pointus, vert clair et rouge.
+
+### hontaka/hero.webp
+- Statut : done — CC-BY-SA-4.0 · LT sfm
+- Taille : 1152 × 864
+- Sujet : Fruits rouges et dressés du Kagawa Hontaka, photographiés sur leurs plants à Teshima.
+
+### ingrid/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux poivrons Ingrid brun foncé, l’un trapu et l’autre conique.
+
+### ostry/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivrons Ostry coniques et larges, jaune et rouge.
+
+### rocoto-cristobal-colon/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Rocoto Cristóbal Colón orange, en forme de cœur, entier et en coupe.
+
+### rocoto-gelbe-riesen/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Grand rocoto Gelbe Riesen jaune, arrondi, entier et en coupe à graines noires.
+
+### rocoto-san-isidro/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Gros rocoto San Isidro rouge, entier et en coupe avec ses graines noires.
+
+### serpent-noir/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Serpent Noir longs et étroits, du violet noir au rouge.
+
+### submarine/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Submarine allongés et bosselés, vert brillant et jaune vif.
+
+### tinkerbell/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Tinkerbell en cloche, aux ailes évasées, rouge vif et vert.
+
+### trinidad-scorpion-long-sr/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Trois piments Trinidad Scorpion Long SR rouges, longs et ridés, à pointe fine.
+
+### trinidad-scorpion-yellow-cardi/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Trinidad Scorpion Yellow CARDI jaunes et bosselés, à petite queue.
+
+### trinity/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Trinity rouges et vert citron, profondément cannelés.
+
+### turkish-delight/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux longs poivrons Turkish Delight très fins, jaune et rouge.
+
+### zorza/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivrons Zorza coniques à bout émoussé, crème, orange et rouge.
+
+### zulu/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux poivrons Zulu en bloc, violet presque noir et rouge foncé.
