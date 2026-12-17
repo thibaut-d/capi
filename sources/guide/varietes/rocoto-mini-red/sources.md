@@ -51,3 +51,7 @@ Observations entrées dans les axes goût, productivité, facilité, précocité
 **Limite conservée :** Ne pas dériver les caractères d’une espèce, d’une couleur ou d’un homonyme commercial.
 
 <!-- source-reinforcement-2026-10-16:end -->
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Description morphologique lue](https://www.alsagarden.com/boutique/piment-rocoto-mini-red-variete-rare-graines/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.

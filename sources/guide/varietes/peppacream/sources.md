@@ -31,3 +31,8 @@ Ce que disait la fiche `peppacream-not` : **Peppacream NOT Stripey (ISO)** = **P
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Description morphologique lue](https://www.gorolchilli.cz/eshop/peppacream-not-stripey-iso) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait montre la sélection NOT Stripey. La description du fruit par Gorol indique une teinte crème blanchâtre à maturité, tandis que le champ de couleur en tête de la même page indique pêche.

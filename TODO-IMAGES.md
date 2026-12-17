@@ -6989,3 +6989,30 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Rocoto Picante San Camilo jaune, allongé et charnu, entier et en coupe à graines noires.
+
+## Vingtième lot de portraits du catalogue · 17 décembre 2026
+
+### bangalore-torpedo/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux Bangalore Torpedo longs, minces et légèrement courbés, un rouge et un vert.
+
+### fiorentino/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Trois petits piments Fiorentino allongés, deux rouges et un vert.
+
+### inferno/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux longs piments banane Inferno, un jaune pâle et un rouge mûr.
+
+### peppacream/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Peppacream crème, trapus et coniques, à pointe arrondie.
+
+### rocoto-mini-red/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petit rocoto Mini-Red rouge en forme de cœur, entier et en coupe à graines noires.
