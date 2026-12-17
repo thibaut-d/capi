@@ -20,3 +20,8 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : aucun (c
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Description morphologique lue](https://www.gorolchilli.cz/eshop/7-pot-prigo) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait représente le phénotype rouge de la génération F3 décrit par Gorol. Les descendants peuvent varier en forme et en couleur.

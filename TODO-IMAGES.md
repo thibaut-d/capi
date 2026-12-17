@@ -6737,3 +6737,65 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Petits piments Wild Growe vert pâle, jaunes et rouges en grappes dressées.
+
+## Quatorzième lot de portraits du catalogue · 17 décembre 2026
+
+### 7-pot-prigo/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments 7 Pot Prigo F3 rouge soutenu, légèrement bosselés, à longue pointe.
+
+### aji-de-boton/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Aji de Boton de l’accession PI 593933, pendants, jaunes et orange.
+
+### c-chacoense-cgn-22084/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Minuscules piments CGN 22084 effilés, tachetés de violet puis rouges.
+
+### camelot/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Camelot ovales, violet noir et jaune orangé, sur un rameau panaché.
+
+### diamante-branco/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Diamante Branco coniques et dressés, vert foncé et rouge.
+
+### locopica-group-a-pheno-d3/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Fruits ronds du Locopica D3-2, rouges, aux pédoncules longs et aux calices dentés.
+
+### midwest-midnight/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Midwest Midnight violets, roses et pêche, sur un rameau sombre.
+
+### mr-hankey-cgn-23209/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Long piment Mr. Hankey brun chocolat, courbé et pendant sous la tige.
+
+### mythical-places/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Mythical Places courts et anguleux, noir violacé et orange foncé.
+
+### nazgul-off-pheno/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Nazgul Off Pheno rouges, allongés et très plissés.
+
+### peach-bhut-golden-bhut/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Peach Bhut × Golden Bhut, violet noir puis doré à plages violettes.
+
+### rabenii-cgn-22795/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux petites baies rouges du piment sauvage CGN 22795, dressées sur de fins pédoncules.

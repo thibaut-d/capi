@@ -35,3 +35,8 @@ Ce que disait la fiche `camelot-vsrp-poblano` : **Camelot VSRP Poblano** = `came
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Description morphologique lue](https://www.gorolchilli.cz/eshop/camelot) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait suit le phénotype Camelot du croisement Variegated Sugar Rush Peach × Poblano. Gorol décrit Mythical Places et Barzakh comme d’autres phénotypes de ce croisement.

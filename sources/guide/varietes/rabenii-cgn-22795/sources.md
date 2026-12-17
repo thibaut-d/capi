@@ -24,3 +24,8 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chi
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Description morphologique lue](https://cgngenis.wur.nl/accessiondetails/CGN22795) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- La banque de Wageningen conserve cette accession sous le nom SA 216 et le taxon C. baccatum var. praetermissum. Kew traite ce nom comme synonyme de C. rabenii. Le portrait suit la morphologie du fruit de l’accession CGN 22795.

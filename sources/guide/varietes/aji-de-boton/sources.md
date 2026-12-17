@@ -24,3 +24,8 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : aucun (c
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Description morphologique lue](https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1518584) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- La banque USDA classe l’accession équatorienne PI 593933 comme C. annuum. Elle mesure en 2001 des fruits pendants en cloche de 3 cm sur 2 cm en moyenne et observe une couleur orange à maturité en 2002. Le semencier Bjarne l’annonce C. chinense pour son lot commercial. Le portrait suit l’accession de banque.

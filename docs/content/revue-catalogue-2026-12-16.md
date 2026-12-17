@@ -505,3 +505,22 @@ Parmi les 606 fiches de variétés sans portrait direct, 80 renseignent les troi
 - [Trinidad Cherry](../../packages/content/varieties/trinidad-cherry.json) · [description du fruit](https://southdevonchillifarm.co.uk/products/trinidad-cherry-pepper-chilli-seeds).
 - [White UFO](../../packages/content/varieties/white-ufo.json) · [description du fruit](https://tummelstachili.com/capsicum-annuum/white-ufo/).
 - [Wild Growe](../../packages/content/varieties/wild-growe.json) · [description du fruit](https://fataliiseeds.net/product/wild-growe/).
+
+## Quatorzième lot · 17 décembre 2026
+
+12 portraits ajoutés. Les images sont des reconstitutions signalées sur les fiches. 823 variétés sur 1417 disposent directement d’un portrait.
+
+Parmi les 594 fiches de variétés sans portrait direct, 71 renseignent les trois repères du fruit et 519 en laissent au moins un à documenter. Trois doivent être rapprochées de leur accession de banque. Une fiche renvoie au portrait existant de la même lignée.
+
+- [7 Pot Prigo](../../packages/content/varieties/7-pot-prigo.json) · [description du fruit](https://www.gorolchilli.cz/eshop/7-pot-prigo).
+- [Aji de Boton](../../packages/content/varieties/aji-de-boton.json) · [description du fruit](https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1518584).
+- [C. chacoense CGN 22084](../../packages/content/varieties/c-chacoense-cgn-22084.json) · [description du fruit](https://www.gorolchilli.cz/eshop/c-chacoense-cgn-22084).
+- [Camelot](../../packages/content/varieties/camelot.json) · [description du fruit](https://www.gorolchilli.cz/eshop/camelot).
+- [Diamante Branco](../../packages/content/varieties/diamante-branco.json) · [description du fruit](https://www.gorolchilli.cz/eshop/diamante-branco-1).
+- [Locopica Group A Pheno D3](../../packages/content/varieties/locopica-group-a-pheno-d3.json) · [description du fruit](https://www.gorolchilli.cz/eshop/locopica-group-a-pheno-d3-2).
+- [Midwest Midnight](../../packages/content/varieties/midwest-midnight.json) · [description du fruit](https://www.gorolchilli.cz/eshop/midnight-sunset).
+- [Mr. Hankey (CGN 23209)](../../packages/content/varieties/mr-hankey-cgn-23209.json) · [description du fruit](https://cgngenis.wur.nl/accessiondetails/CGN23209).
+- [Mythical Places](../../packages/content/varieties/mythical-places.json) · [description du fruit](https://www.gorolchilli.cz/eshop/mythical-places).
+- [Nazgul off pheno](../../packages/content/varieties/nazgul-off-pheno.json) · [description du fruit](https://www.gorolchilli.cz/eshop/nazgul-off-pheno).
+- [Peach Bhut x Golden Bhut](../../packages/content/varieties/peach-bhut-golden-bhut.json) · [description du fruit](https://www.gorolchilli.cz/eshop/peach-bhut-golden-bhut).
+- [Capsicum rabenii CGN 22795](../../packages/content/varieties/rabenii-cgn-22795.json) · [description du fruit](https://cgngenis.wur.nl/accessiondetails/CGN22795).

@@ -8,7 +8,7 @@
     "en": "Aji de Boton"
   },
   "subtitle": {
-    "fr": "Un chinense de l'Équateur, vendu avec la mention USDA « PI 593933 »"
+    "fr": "Piment équatorien à petits fruits en cloche pour l’accession PI 593933"
   },
   "highlights": [
     {
@@ -37,6 +37,23 @@
         "yellow",
         "orange"
       ]
+    },
+    "shape": {
+      "text": {
+        "fr": "En cloche, pendant sous la tige pour l’accession PI 593933"
+      },
+      "tags": [
+        "bell"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        3,
+        3
+      ],
+      "text": {
+        "fr": "3 cm de long sur 2 cm de large en moyenne pour l’accession PI 593933 (USDA, 2001)."
+      }
     }
   },
   "taste": {
@@ -55,7 +72,7 @@
     }
   },
   "sourcesNote": {
-    "fr": "Bjarne's donne la mention USDA « PI 593933 » sans dire ce qu'elle désigne ni si c'est un cultivar."
+    "fr": "La banque USDA identifie PI 593933 comme Capsicum annuum. Bjarne’s commercialise son lot comme Capsicum chinense. Le portrait et les dimensions suivent l’accession de banque."
   },
   "market": {
     "stability": "unknown",
@@ -86,6 +103,20 @@
         "chili.species",
         "market"
       ]
+    },
+    {
+      "title": "USDA GRIN — Aji de Boton, PI 593933",
+      "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1518584",
+      "supports": [
+        "identity",
+        "chili.species",
+        "fruit.color",
+        "fruit.shape",
+        "fruit.sizeCm"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "aji-de-boton/hero.webp"
+  }
 }

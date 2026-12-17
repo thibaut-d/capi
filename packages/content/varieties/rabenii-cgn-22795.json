@@ -8,13 +8,13 @@
     "en": "Capsicum rabenii CGN 22795"
   },
   "subtitle": {
-    "fr": "Capsicum rabenii CGN 22795, que Gorol range rouge, à rendement standard, et ne décrit que par un tableau de caractéristiques"
+    "fr": "Piment sauvage à petites baies rouges dressées"
   },
   "highlights": [
     {
       "icon": "species",
       "text": {
-        "fr": "Capsicum rabenii CGN 22795, que Gorol range rouge, à rendement standard (Gorol : « DRUH: Capsicum rabenii », « BARVA: červená », « VÝNOS: standardní »)"
+        "fr": "Petites baies rouges dressées sur de fins pédoncules"
       }
     }
   ],
@@ -37,7 +37,28 @@
     }
   },
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert puis rouge à maturité"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Petites baies ovales dressées, sur des pédoncules fins"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
   "taste": {},
   "traits": {},
   "strengths": [],
@@ -48,7 +69,7 @@
     }
   },
   "sourcesNote": {
-    "fr": "La page de Gorol se réduit à un tableau : « DRUH: Capsicum rabenii », « POČET SEMEN: 10ks », « SHU: 10.000 - 30.000 », « BARVA: červená », « VÝNOS: standardní ». Le code CGN 22795 n'est pas expliqué ; la page ne donne aucun texte."
+    "fr": "La banque conserve l’accession SA 216 sous le nom Capsicum baccatum var. praetermissum. Kew reconnaît ce nom comme synonyme de Capsicum rabenii."
   },
   "market": {
     "stability": "unknown",
@@ -94,6 +115,26 @@
         "chili",
         "market"
       ]
+    },
+    {
+      "title": "CGN Wageningen — CGN 22795 (SA 216)",
+      "url": "https://cgngenis.wur.nl/accessiondetails/CGN22795",
+      "supports": [
+        "identity",
+        "fruit.color",
+        "fruit.shape"
+      ]
+    },
+    {
+      "title": "Kew — Capsicum rabenii et synonymes",
+      "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:814847-1",
+      "supports": [
+        "identity",
+        "chili.species"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "rabenii-cgn-22795/hero.webp"
+  }
 }
