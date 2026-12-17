@@ -8,7 +8,7 @@
     "en": "Martin (Bird Pepper)"
   },
   "subtitle": {
-    "fr": "Le piment oiseau de La Réunion sous sa forme la plus pure, frutescens, de graines isolées"
+    "fr": "Le petit piment oiseau de La Réunion, récolté vert ou rouge"
   },
   "highlights": [
     {
@@ -42,7 +42,28 @@
     }
   },
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Petits fruits fins et coniques, parfois légèrement courbés."
+      },
+      "tags": [
+        "cone"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Verts avant maturité, puis rouges."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    }
+  },
   "taste": {
     "sensation": {
       "text": {
@@ -55,7 +76,7 @@
   "weaknesses": [],
   "identity": {
     "origin": {
-      "fr": "Amérique du Sud, répandue en Afrique et en Asie par les colons ; ou Afrique"
+      "fr": "La Réunion pour ce piment de marché. Passion Piment décrit une diffusion antérieure depuis l’Amérique du Sud et indique aussi l’Afrique dans sa fiche technique."
     }
   },
   "sourcesNote": {
@@ -121,6 +142,27 @@
         "chili",
         "market"
       ]
+    },
+    {
+      "title": "Pépinière horticole AMC — Piment Martin",
+      "url": "https://www.pepinierehorticole-amc.bzh/piment-oiseau/p-60",
+      "supports": [
+        "identity",
+        "fruit.color",
+        "fruit.shape"
+      ]
+    },
+    {
+      "title": "Anoha — Piments Martin sur le marché de Saint-Pierre, La Réunion",
+      "url": "https://commons.wikimedia.org/wiki/File:Piments_martin.JPG",
+      "supports": [
+        "identity",
+        "fruit.color",
+        "fruit.shape"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "martin-oiseau/hero.webp"
+  }
 }

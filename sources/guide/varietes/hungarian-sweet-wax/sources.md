@@ -43,3 +43,7 @@ Ce que disait la fiche `hungarian-yellow-wax-sweet` : **Hungarian Yellow Wax Swe
 **Limite conservée :** Ne pas dériver les caractères d’une espèce, d’une couleur ou d’un homonyme commercial.
 
 <!-- source-reinforcement-2026-10-16:end -->
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Description morphologique lue](https://chilibaron.ch/produkt/hungarian-sweet-wax-chilisamen-2/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.

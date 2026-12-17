@@ -4,8 +4,8 @@
   "kind": "variety",
   "access": "free",
   "name": {
-    "fr": "Santa Domingo Pueblo",
-    "en": "Santa Domingo Pueblo"
+    "fr": "Santo Domingo Pueblo",
+    "en": "Santo Domingo Pueblo"
   },
   "subtitle": {
     "fr": "Variété pueblo du Nouveau-Mexique, fruits rouges allongés"
@@ -18,7 +18,9 @@
       }
     }
   ],
-  "aliases": [],
+  "aliases": [
+    "Santa Domingo Pueblo"
+  ],
   "related": [],
   "scores": {
     "heat": {
@@ -111,7 +113,7 @@
   "weaknesses": [],
   "identity": {
     "origin": {
-      "fr": "Nouveau-Mexique, États-Unis, Santa Domingo Pueblo"
+      "fr": "Kewa Pueblo, Nouveau-Mexique, États-Unis"
     }
   },
   "closing": {
@@ -187,6 +189,25 @@
         "chili",
         "market"
       ]
+    },
+    {
+      "title": "USDA GRIN — Santo Domingo (PI 645492)",
+      "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1646994",
+      "supports": [
+        "identity"
+      ]
+    },
+    {
+      "title": "New Mexico State University — The Landrace Chiles of Northern New Mexico",
+      "url": "https://pubs.nmsu.edu/_circulars/CR679/index.html",
+      "supports": [
+        "identity",
+        "fruit.color",
+        "fruit.shape"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "santa-domingo-pueblo/hero.webp"
+  }
 }

@@ -326,3 +326,49 @@ Parmi les 750 fiches de variétés sans portrait direct, 201 renseignent les tro
 - [Turkish Dolma](../../packages/content/varieties/turkish-dolma.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/sweet-pepper-seeds/turkish-dolma-sweet-pepper-seed/).
 - [Umbrella](../../packages/content/varieties/umbrella.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/umbrella-chilli-seed/).
 - [Wraith](../../packages/content/varieties/wraith.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/wraith-habanero-chilli-seed/).
+
+## Neuvième lot · 17 décembre 2026
+
+39 portraits ajoutés, dont une photographie libre du piment Martin de La Réunion. Les reconstitutions sont signalées sur les fiches. 706 variétés sur 1417 disposent directement d’un portrait.
+
+Parmi les 711 fiches de variétés sans portrait direct, 163 renseignent les trois repères du fruit et 544 en laissent au moins un à documenter. Trois doivent être rapprochées de leur accession de banque. Une fiche renvoie au portrait existant de la même lignée.
+
+- [Ballito](../../packages/content/varieties/ballito.json) · [description du fruit](https://chilibaron.ch/produkt/ballito-chilisamen-2/).
+- [Chinesischer Runzelhaut](../../packages/content/varieties/chinesischer-runzelhaut.json) · [description du fruit](https://chilibaron.ch/produkt/chinesischer-runzelhaut-chili-chilisamen-2/).
+- [Chocolate Moruglah](../../packages/content/varieties/chocolate-moruglah.json) · [description du fruit](https://chilibaron.ch/produkt/chocolate-moruglah-chilisamen/).
+- [Cumari Pollux](../../packages/content/varieties/cumari-pollux.json) · [description du fruit](https://chilibaron.ch/produkt/cumari-pollux-chilisamen-2/).
+- [Ethiopian Peppertree](../../packages/content/varieties/ethiopian-peppertree.json) · [description du fruit](https://chilibaron.ch/produkt/ethiopian-peppertree-chilisamen-2/).
+- [Favignana Hot](../../packages/content/varieties/favignana-hot.json) · [description du fruit](https://chilibaron.ch/produkt/favignana-hot-chilisamen-2/).
+- [Garbanzo](../../packages/content/varieties/garbanzo.json) · [description du fruit](https://chilibaron.ch/produkt/garbanzo-chilisamen/).
+- [Gelbe Kirsche](../../packages/content/varieties/gelbe-kirsche.json) · [description du fruit](https://chilibaron.ch/produkt/gelbe-kirsche-chilisamen-2/).
+- [Guampinho de Veado](../../packages/content/varieties/guampinho-de-veado.json) · [description du fruit](https://chilibaron.ch/produkt/guampinho-de-veado-chilisamen/).
+- [Hijo Puta Madre](../../packages/content/varieties/hijo-puta-madre.json) · [description du fruit](https://chilibaron.ch/produkt/hijo-puta-madre-chilisamen-2/).
+- [Hungarian Sweet Wax](../../packages/content/varieties/hungarian-sweet-wax.json) · [description du fruit](https://chilibaron.ch/produkt/hungarian-sweet-wax-chilisamen-2/).
+- [Macapa Red](../../packages/content/varieties/macapa.json) · [description du fruit](https://chilibaron.ch/produkt/macapa-red-chilisamen/).
+- [Maor Asar](../../packages/content/varieties/maor-asar.json) · [description du fruit](https://chilibaron.ch/produkt/maor-asar-chilisamen-2/).
+- [Martin (Piment Oiseau)](../../packages/content/varieties/martin-oiseau.json) · [photo et licence](https://commons.wikimedia.org/wiki/File:Piments_oiseau_vert_de_La_R%C3%A9union.jpg).
+- [Mini Bonnet](../../packages/content/varieties/mini-bonnet.json) · [description du fruit](https://chilibaron.ch/produkt/mini-bonnet-chilisamen/).
+- [Minirocoto Brown](../../packages/content/varieties/minirocoto.json) · [description du fruit](https://chilibaron.ch/produkt/minirocoto-brown-chilisamen/).
+- [MOA Scotch Bonnet Yellow](../../packages/content/varieties/moa-scotch-bonnet-yellow.json) · [description du fruit](https://chilibaron.ch/produkt/scotch-bonnet-yellow-moa-chilisamen/).
+- [Ojos de Pescado](../../packages/content/varieties/ojos-de-pescado.json) · [description du fruit](https://chilibaron.ch/produkt/ojos-de-pescado-chilisamen/).
+- [Orange Drop](../../packages/content/varieties/orange-drop.json) · [description du fruit](https://chilibaron.ch/produkt/orange-drop-chilisamen/).
+- [Pico de Pájaro](../../packages/content/varieties/pico-de-pajaro.json) · [description du fruit](https://chilibaron.ch/produkt/pico-de-pajaro-chilisamen/).
+- [Pimenta Chris Fat](../../packages/content/varieties/pimenta-chris-fat.json) · [description du fruit](https://chilibaron.ch/produkt/pimenta-chris-fat-chilisamen/).
+- [Pis Bas Harari](../../packages/content/varieties/pis-bas-harari.json) · [description du fruit](https://chilibaron.ch/produkt/pis-bas-harari-chilisamen/).
+- [Purrira](../../packages/content/varieties/purrira.json) · [description du fruit](https://chilibaron.ch/produkt/purrira-chilisamen/).
+- [Quindilla Blanca](../../packages/content/varieties/quindilla-blanca.json) · [description du fruit](https://chilibaron.ch/produkt/quindilla-blanca-chilisamen/).
+- [Roter Augsburger](../../packages/content/varieties/roter-augsburger.json) · [description du fruit](https://chilibaron.ch/produkt/roter-augsburger-chilisamen/).
+- [Santo Domingo Pueblo](../../packages/content/varieties/santa-domingo-pueblo.json) · [description du fruit](https://chilibaron.ch/produkt/santa-domingo-pueblo-chilisamen/).
+- [Santaka](../../packages/content/varieties/santaka.json) · [description du fruit](https://chilibaron.ch/produkt/santaka-chilisamen/).
+- [Scotch Bonnet TFM](../../packages/content/varieties/scotch-tfm.json) · [description du fruit](https://chilibaron.ch/produkt/scotch-tfm-chilisamen/).
+- [Shata Baladi](../../packages/content/varieties/shata-baladi.json) · [description du fruit](https://chilibaron.ch/produkt/shata-baladi-chilisamen-2/).
+- [Sheepnose](../../packages/content/varieties/sheepnose.json) · [description du fruit](https://chilibaron.ch/produkt/sheepnose-chilisamen/).
+- [Sigaretta di Bergamo](../../packages/content/varieties/sigaretta-di-bergamo.json) · [description du fruit](https://chilibaron.ch/produkt/sigaretta-di-bergamo-chilisamen-2/).
+- [Sunrise Scorpion](../../packages/content/varieties/sunrise-scorpion.json) · [description du fruit](https://chilibaron.ch/produkt/sunrise-scorpion-chilisamen-2/).
+- [Taeyang Medium](../../packages/content/varieties/taeyang-medium.json) · [description du fruit](https://chilibaron.ch/produkt/taeyang-medium-chilisamen/).
+- [Targu Mureș](../../packages/content/varieties/targu-mures.json) · [description du fruit](https://chilibaron.ch/produkt/targu-mures-chilisamen/).
+- [Teufelskuss](../../packages/content/varieties/teufelskuss.json) · [description du fruit](https://chilibaron.ch/produkt/teufelskuss-chilisamen-2/).
+- [Thai Burapa](../../packages/content/varieties/thai-burapa.json) · [description du fruit](https://chilibaron.ch/produkt/thai-burapa-chilisamen-2/).
+- [Volcán de Teneguía](../../packages/content/varieties/volcan-de-teneguia.json) · [description du fruit](https://chilibaron.ch/produkt/volcan-de-teneguia-chilisamen-2/).
+- [Wiener Wachs](../../packages/content/varieties/wiener-wachs.json) · [description du fruit](https://chilibaron.ch/produkt/wiener-wachs-chilisamen/).
+- [Yesil Tatli](../../packages/content/varieties/yesil-tatli.json) · [description du fruit](https://chilibaron.ch/produkt/yesil-tatli-chilisamen/).

@@ -6007,3 +6007,200 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Trois piments Wraith coniques et sillonnés, vert clair, jaune pâle et ivoire.
+
+## Neuvième lot de portraits du catalogue · 17 décembre 2026
+
+### ballito/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Ballito sphériques, rouges et vert, sur le plant.
+
+### chinesischer-runzelhaut/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Chinesischer Runzelhaut rouges, fins et très plissés.
+
+### chocolate-moruglah/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Chocolate Moruglah brun foncé, très ridés.
+
+### cumari-pollux/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Minuscules piments Cumari Pollux dressés, verts et rouge orangé.
+
+### ethiopian-peppertree/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Ethiopian Peppertree arrondis et un peu aplatis, rouge et vert.
+
+### favignana-hot/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Favignana Hot allongés, un rouge vif et un vert.
+
+### garbanzo/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Trois petits piments Garbanzo en goutte, jaune pâle, orange et rouge.
+
+### gelbe-kirsche/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Gelbe Kirsche sphériques et jaune vif, sur la plante.
+
+### guampinho-de-veado/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Guampinho de Veado fins et courbés, rouge et orange.
+
+### hijo-puta-madre/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Hijo Puta Madre pointus et dressés, verts, orange et rouges.
+
+### hungarian-sweet-wax/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux poivrons Hungarian Sweet Wax longs et arqués, jaune pâle et rouge.
+
+### macapa/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Macapa Red arrondis, rouge brillant.
+
+### maor-asar/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux grands poivrons Maor Asar à quatre lobes, rouge et vert foncé.
+
+### martin-oiseau/hero.webp
+- Statut : done — CC-BY-SA-4.0 · Ex Machina 007
+- Taille : 1200 × 1165
+- Sujet : Petits piments Martin verts de La Réunion après récolte.
+
+### mini-bonnet/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux petits piments Mini Bonnet rouge vif, aplatis et plissés.
+
+### minirocoto/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits rocotos bruns, dont un fruit ouvert aux graines noires.
+
+### moa-scotch-bonnet-yellow/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Scotch Bonnet Yellow MOA à larges lobes, jaune doré.
+
+### ojos-de-pescado/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Ojos de Pescado brillants, rouge et orange, sur la plante.
+
+### orange-drop/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Orange Drop fins, orange vif et pointus.
+
+### pico-de-pajaro/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Pico de Pájaro allongés, verts et rouges, au bout pointu.
+
+### pimenta-chris-fat/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Pimenta Chris Fat rouges, charnus et légèrement ridés.
+
+### pis-bas-harari/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Pis Bas Harari dressés, verts, orange et rouges.
+
+### purrira/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Quatre petits piments Purrira dressés, violets, jaunes, orange et rouges.
+
+### quindilla-blanca/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Quindilla Blanca minces et arqués, vert clair et rouge.
+
+### roter-augsburger/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Roter Augsburger charnus et pointus, rouge et vert jaune, sur le plant.
+
+### santa-domingo-pueblo/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Santo Domingo Pueblo allongés et légèrement courbés, rouge et vert.
+
+### santaka/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Santaka pointus et légèrement courbés, rouges et vert, sur le plant.
+
+### scotch-tfm/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Scotch Bonnet TFM orange, aplatis et plissés.
+
+### shata-baladi/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Shata Baladi lisses en forme de poire, rouge et vert.
+
+### sheepnose/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux poivrons Sheepnose Pimento arrondis et aplatis, rouge et vert sombre.
+
+### sigaretta-di-bergamo/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Sigaretta di Bergamo pendants, longs et minces, verts et rouge orangé.
+
+### sunrise-scorpion/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Sunrise Scorpion jaunes, orange et rouges, à pointe de scorpion.
+
+### taeyang-medium/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Taeyang Medium fins et arqués, vert et rouge.
+
+### targu-mures/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Târgu Mureș allongés et effilés, vert et rouge.
+
+### teufelskuss/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Teufelskuss rouges et verts, ronds comme des cerises.
+
+### thai-burapa/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Thai Burapa fins et dressés, verts et rouges.
+
+### volcan-de-teneguia/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Volcán de Teneguía étroits et pointus, rouge et vert.
+
+### wiener-wachs/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivrons Wiener Wachs longs et charnus, rouge, orange et vert clair.
+
+### yesil-tatli/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux longs piments doux Yeşil Tatlı légèrement arqués, vert clair et rouge.

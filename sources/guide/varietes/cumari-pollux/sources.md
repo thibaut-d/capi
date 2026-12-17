@@ -20,3 +20,8 @@ Espèce annoncée : *C. praetermissum* (1) — à confirmer. SHU annoncés : auc
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Description morphologique lue](https://chilibaron.ch/produkt/cumari-pollux-chilisamen-2/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- L’association Pepperfriends décrit un fruit dressé de 1 cm de long sur environ 4 mm de large, vert puis rouge orangé.

@@ -20,3 +20,8 @@ Espèce annoncée : *C. frutescens* (1) — à confirmer. SHU annoncés : aucun 
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Portrait de Ex Machina 007](https://commons.wikimedia.org/wiki/File:Piments_oiseau_vert_de_La_R%C3%A9union.jpg) · Droits **CC-BY-SA-4.0**. La vue est recadrée.
+- La photographie recadrée montre le piment oiseau vert de La Réunion. Une autre photo libre identifie le piment Martin sur le marché de Saint-Pierre.
