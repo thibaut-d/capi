@@ -524,3 +524,17 @@ Parmi les 594 fiches de variétés sans portrait direct, 71 renseignent les troi
 - [Nazgul off pheno](../../packages/content/varieties/nazgul-off-pheno.json) · [description du fruit](https://www.gorolchilli.cz/eshop/nazgul-off-pheno).
 - [Peach Bhut x Golden Bhut](../../packages/content/varieties/peach-bhut-golden-bhut.json) · [description du fruit](https://www.gorolchilli.cz/eshop/peach-bhut-golden-bhut).
 - [Capsicum rabenii CGN 22795](../../packages/content/varieties/rabenii-cgn-22795.json) · [description du fruit](https://cgngenis.wur.nl/accessiondetails/CGN22795).
+
+## Quinzième lot · 17 décembre 2026
+
+7 portraits ajoutés. Les images sont des reconstitutions signalées sur les fiches. 830 variétés sur 1417 disposent directement d’un portrait.
+
+Parmi les 587 fiches de variétés sans portrait direct, 64 renseignent les trois repères du fruit et 519 en laissent au moins un à documenter. Trois doivent être rapprochées de leur accession de banque. Une fiche renvoie au portrait existant de la même lignée.
+
+- [Pimenta del Oro](../../packages/content/varieties/pimenta-del-oro.json) · [description du fruit](https://www.gorolchilli.cz/eshop/pimenta-del-oro).
+- [Pimenta Project NO5-3](../../packages/content/varieties/pimenta-project-no5-3.json) · [description du fruit](https://www.gorolchilli.cz/eshop/pimenta-project-no5-3).
+- [Pineapple Ghost](../../packages/content/varieties/pineapple-ghost.json) · [description du fruit](https://www.gorolchilli.cz/eshop/pineapple-ghost).
+- [Capsicum rabenii João city, Araguari](../../packages/content/varieties/rabenii-joao-city-araguari.json) · [description du fruit](https://www.gorolchilli.cz/eshop/rabenii-joao-city).
+- [Raja Mirchi](../../packages/content/varieties/raja-mirchi.json) · [description du fruit](https://www.gorolchilli.cz/eshop/raja-mirch).
+- [Reaper Naga](../../packages/content/varieties/reaper-naga.json) · [description du fruit](https://www.gorolchilli.cz/eshop/reaper-naga).
+- [Reaper Purple Peach (pheno 2)](../../packages/content/varieties/reaper-purple-peach-pheno-2.json) · [description du fruit](https://www.gorolchilli.cz/eshop/reaper-purple-peach).

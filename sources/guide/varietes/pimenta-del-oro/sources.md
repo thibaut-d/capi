@@ -28,3 +28,8 @@ Espèce annoncée : *C. frutescens* (1), *C. chinense* (1) — à confirmer. SHU
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Description morphologique lue](https://www.gorolchilli.cz/eshop/pimenta-del-oro) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait suit le phénotype doré à taches violettes sélectionné par Gorol dans le croisement Pimenta Project No. 5 Purple Orange.

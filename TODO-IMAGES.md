@@ -6799,3 +6799,40 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Deux petites baies rouges du piment sauvage CGN 22795, dressées sur de fins pédoncules.
+
+## Quinzième lot de portraits du catalogue · 17 décembre 2026
+
+### pimenta-del-oro/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Pimenta del Oro robustes, dorés et violets, à bout émoussé.
+
+### pimenta-project-no5-3/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Pimenta Project No. 5-3 effilés et bosselés, pêche orangé et violet.
+
+### pineapple-ghost/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Pineapple Ghost allongés et ridés, jaune vif.
+
+### rabenii-joao-city-araguari/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Minuscules baies de Capsicum rabenii d’Araguari, jaunes, orange et rouge clair.
+
+### raja-mirchi/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Raja Mirchi rouges et trapus, aux flancs côtelés.
+
+### reaper-naga/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Reaper Naga rouges, trapus et plissés, à longue pointe.
+
+### reaper-purple-peach-pheno-2/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Reaper Purple Peach Pheno 2, plissés, pêche pâle et violet.
