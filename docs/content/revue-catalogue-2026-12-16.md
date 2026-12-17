@@ -591,3 +591,19 @@ Wikimedia Commons a fourni deux photos identifiées : Mini Belle Chocolate, phot
 - [Mini Belle Chocolate](../../packages/content/varieties/mini-belle.json) · [photo et licence](https://commons.wikimedia.org/wiki/File:Miniature_chocolate_bell_3.JPG).
 - [Peach Reaper DS](../../packages/content/varieties/peach-reaper-ds.json) · [description du fruit](https://www.gorolchilli.cz/eshop/peach-reaper-ds).
 - [Salvatico](../../packages/content/varieties/salvatico.json) · [description du fruit](https://www.gorolchilli.cz/eshop/salvatico).
+
+## Dix-neuvième lot · 17 décembre 2026
+
+5 portraits ajoutés. Les cinq portraits sont des reconstitutions signalées sur les fiches. La recherche par nom de lignée n’a pas donné de photo libre confirmée pour ces cinq variétés. 859 variétés sur 1417 disposent directement d’un portrait.
+
+Parmi les 558 fiches de variétés sans portrait direct, 40 renseignent les trois repères du fruit et 518 en laissent au moins un à documenter.
+
+Les [photos de Robert L. Jarret, USDA ARS pour PI 260567](https://npgsweb.ars-grin.gov/gringlobal/ImgDisplay.aspx?id=1198450) montrent deux morphologies sur la planche de récolte. La vue sur pied porte la mention « Mixed ». La [fiche d’accession](https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1198450) rapporte un fruit jaune d’environ 10 cm, tandis que [Gorol](https://www.gorolchilli.cz/eshop/pi260567) décrit des fruits rouges d’environ 1 cm. Le rattachement doit être résolu avant de choisir un portrait.
+
+La [photo CC BY-SA 3.0 de Retama](https://commons.wikimedia.org/wiki/File:Pimiento_campanilla.jpg) est déjà utilisée sur Bishop’s Crown. Le rapprochement avec la fiche Campanilla reste à vérifier. Le texte alternatif de la photo existante a été corrigé pour décrire les fruits verts.
+
+- [Cayenne Gold](../../packages/content/varieties/cayenne-gold.json) · [description du fruit](https://www.vreeken.nl/en/products/208100).
+- [Chile de Arbor Velvet](../../packages/content/varieties/de-arbor-velvet.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/1082-semi-chile-de-arbor-velvet.html).
+- [Poivron Python](../../packages/content/varieties/python-poivron.json) · [description du fruit](https://www.laboiteagraines.com/boutique/legumes/piments/poivron-phyton-bio/?attribute_conditionnement=0,2+gramme).
+- [Reaper of Death](../../packages/content/varieties/reaper-of-death.json) · [description du fruit](https://www.gorolchilli.cz/eshop/reaper-of-death-orange-iso).
+- [Rocoto Picante San Camilo](../../packages/content/varieties/rocoto-picante-san-camilo.json) · [description du fruit](https://chili-pepper.de/threads/rocoto-picante-san-camilo.3048/).

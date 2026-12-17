@@ -30,3 +30,8 @@ Règles : jamais « produit en hiver » à partir d'une recommandation de vendeu
 - [Cayenne Gold — Vreeken's Zaden](https://www.vreeken.nl/en/products/208100) — D. Droits **inspiration seule**.
 
 Le catalogue de Vreeken identifie désormais un annuum sous le nom exact Cayenne Gold, référence 208100. Fruits jaune vif de 15 × 2 cm. Très fort sans valeur Scoville. Offre épuisée à la lecture.
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Description morphologique lue](https://www.vreeken.nl/en/products/208100) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait suit la sélection Cayenne Gold décrite par Vreeken, avec des fruits fins jaune vif de 15 × 2 cm.

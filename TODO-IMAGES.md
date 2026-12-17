@@ -6962,3 +6962,30 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Trois petits piments Salvatico ovoïdes et dressés sur le plant, un vert, un orange et un rouge.
+
+## Dix-neuvième lot de portraits du catalogue · 17 décembre 2026
+
+### cayenne-gold/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Cayenne Gold jaune vif, longs et fins, sur le plant.
+
+### de-arbor-velvet/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Chile de Arbor Velvet minces et pendants sur le plant, un rouge et un vert.
+
+### python-poivron/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux poivrons Python très longs et sinueux pendent du plant, un rouge brillant et un vert.
+
+### reaper-of-death/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux Reaper of Death Orange pâles et allongés, à peau bosselée et longue pointe.
+
+### rocoto-picante-san-camilo/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Rocoto Picante San Camilo jaune, allongé et charnu, entier et en coupe à graines noires.

@@ -24,3 +24,8 @@ Espèce annoncée : *C. pubescens* (1) — à confirmer. SHU annoncés : aucun (
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Description morphologique lue](https://chili-pepper.de/threads/rocoto-picante-san-camilo.3048/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- L’observation décrit le fruit jaune à bout émoussé. Les dimensions et le rétrécissement près du pédoncule reprennent la description de Gorol déjà documentée dans ce dossier. La page du forum ne donne pas de licence de réutilisation pour la photo.
