@@ -24,3 +24,9 @@ Espèce annoncée : *C. pubescens* (1) — à confirmer. SHU annoncés : 5 0 000
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Description morphologique lue](https://www.gorolchilli.cz/eshop/rocoto-san-pedro-orange) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait présente la forme Orange décrite par Gorol.
+- [Observation de moppeliwan sur Chili-Pepper.de](https://chili-pepper.de/threads/rocoto-san-pedro-orange.3403/) · Niveau E · Droits **inspiration seule**, aucune licence de réutilisation indiquée pour la photo. L’auteur décrit un fruit orange conique de 4,5 × 3,5 cm. Gorol décrit une silhouette arrondie, parfois piriforme, qui a servi de repère pour le portrait.

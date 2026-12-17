@@ -6868,3 +6868,65 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Grand rocoto Grande Rojo F2 rouge clair, entier et en coupe à graines noires.
+
+## Dix-septième lot de portraits du catalogue · 17 décembre 2026
+
+### 7-pot-guty/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments 7 Pot Guty F2 allongés et bosselés, rouge et vert foncé, sur le plant.
+
+### rocoto-puno-pica/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Rocoto Puno Pica rond et orange foncé, entier et en coupe à graines noires.
+
+### rocoto-san-pedro/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Rocoto San Pedro Orange rond et charnu, entier et en coupe à graines noires.
+
+### san-miguel-de-tucuman/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Rocoto San Miguel de Tucumán lisse, rouge et conique, entier et en coupe.
+
+### slp-improved-naga/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments SLP Improved Naga F3 rouges, très fripés, à longue queue.
+
+### sugar-drop/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Sugar Drop Orange longs et aplatis, orange soutenu.
+
+### sweet-neyde-gc/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Sweet Neyde GC allongés, violet foncé et noir.
+
+### testanera-green-sensation/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Testanera Green Sensation lisses, violet sombre et moutarde rougeoyante.
+
+### testanera-magma/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Testanera Magma très bosselés, noir violacé et bordeaux.
+
+### vietnamese-tears/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Trois petits piments Vietnamese Tears dressés sur le plant, deux rouges et un vert.
+
+### white-naga/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments White Naga allongés et lisses, jaune très pâle à ivoire.
+
+### xl-long-brown-sweet/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux très longs poivrons XL Long Brown Sweet, brun et vert foncé.

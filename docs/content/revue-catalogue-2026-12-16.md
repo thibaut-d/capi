@@ -551,3 +551,28 @@ Parmi les 581 fiches de variétés sans portrait direct, 58 renseignent les troi
 - [Rhino DD F5](../../packages/content/varieties/rhino-dd.json) · [description du fruit](https://www.gorolchilli.cz/eshop/rhino-dd).
 - [Rocoto Ambato Longo](../../packages/content/varieties/rocoto-ambato-longo.json) · [description du fruit](https://www.gorolchilli.cz/eshop/rocoto-ambato-longo).
 - [Rocoto Grande Rojo F2](../../packages/content/varieties/rocoto-grande.json) · [description du fruit](https://www.gorolchilli.cz/eshop/rocoto-grande-rojo-f2).
+
+## Dix-septième lot · 17 décembre 2026
+
+12 portraits ajoutés. Les images sont des reconstitutions signalées sur les fiches. 848 variétés sur 1417 disposent directement d’un portrait.
+
+Parmi les 569 fiches de variétés sans portrait direct, 49 renseignent la couleur, la forme et la taille du fruit. Il manque au moins un de ces repères dans les 520 autres fiches.
+
+Recherche de photos libres effectuée par nom de lignée. Les photos génériques de rocotos, les panneaux de collection et les images de semenciers sans licence de réutilisation sont écartés. Le portrait de Vietnamese Tears a été repris pour montrer les fruits dressés en bouquet. Pour 7 Pot Guty, le portrait représente la forme F2 décrite par Gorol, dont les fruits peuvent varier.
+
+- [7 Pot Guty](../../packages/content/varieties/7-pot-guty.json) · [description du fruit](https://www.gorolchilli.cz/eshop/7-pot-gutyf2).
+- [Rocoto Puno Pica Orange](../../packages/content/varieties/rocoto-puno-pica.json) · [description du fruit](https://www.gorolchilli.cz/eshop/puno-pica-orange).
+- [Rocoto San Pedro Orange](../../packages/content/varieties/rocoto-san-pedro.json) · [description du fruit](https://www.gorolchilli.cz/eshop/rocoto-san-pedro-orange).
+- [San Miguel de Tucuman](../../packages/content/varieties/san-miguel-de-tucuman.json) · [description du fruit](https://www.gorolchilli.cz/eshop/san-miguel-de-tucuman).
+- [SLP Improved Naga X F3](../../packages/content/varieties/slp-improved-naga.json) · [description du fruit](https://www.gorolchilli.cz/eshop/slp-improved-naga-f3).
+- [Sugar Drop Orange](../../packages/content/varieties/sugar-drop.json) · [description du fruit](https://www.gorolchilli.cz/eshop/sugar-drop-orange).
+- [Sweet Neyde GC](../../packages/content/varieties/sweet-neyde-gc.json) · [description du fruit](https://www.gorolchilli.cz/eshop/sweet-neyde-gc).
+- [Testanera Green Sensation](../../packages/content/varieties/testanera-green-sensation.json) · [description du fruit](https://www.gorolchilli.cz/eshop/testanera-green-sensation).
+- [Testanera Magma](../../packages/content/varieties/testanera-magma.json) · [description du fruit](https://www.gorolchilli.cz/eshop/testanera-magma).
+- [Vietnamese Tears](../../packages/content/varieties/vietnamese-tears.json) · [description du fruit](https://www.gorolchilli.cz/eshop/vietnamese-tears).
+- [White Naga](../../packages/content/varieties/white-naga.json) · [description du fruit](https://www.gorolchilli.cz/eshop/white-naga).
+- [XL Long Brown Sweet](../../packages/content/varieties/xl-long-brown-sweet.json) · [description du fruit](https://www.gorolchilli.cz/eshop/xl-long-brown-sweet).
+
+La recherche a aussi repéré un [portrait du domaine public de NASA/Mark Vande Hei](https://commons.wikimedia.org/wiki/File:Fresh_chile_peppers_grown_on_the_International_Space_Station_(ISS066-E-083265)_(cropped).jpg). La [NASA identifie les fruits de l’expérience PH-04](https://www.nasa.gov/image-article/astronauts-have-first-taste-of-peppers-grown-space/) comme NuMex Española Improved. La fiche Brindilo reprend le nom Española du semencier. Le rapprochement des deux noms reste à confirmer avant d’attribuer cette photo à la fiche.
+
+La [photo de l’accession Chocolate Bell PI 659103](https://npgsweb.ars-grin.gov/gringlobal/ImgDisplay.aspx?id=1573212) montre un fruit en cloche brun foncé, un fruit vert et une coupe, sur quadrillage centimétrique. Elle est créditée à Christopher W. Tatum, de l’Université de Géorgie. La page ne précise pas les droits de réutilisation. La photo sert de repère pour une reconstitution.
