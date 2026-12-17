@@ -22,3 +22,7 @@ Ce qu'on retient : Les piments cerise à farcir : Hungarian Round (500 SHU, papr
   · Droits : **réutilisable (CC BY-SA 4.0, attribution « Wikipedia contributors »)**
   · Pages : fiche « Cherry (sweet) · Hungarian Round · Cherry Bomb », « Piments doux à rôtir et à farcir »
   · Ce qu'on y prend : résumé lu : « The cherry pepper is type of a chili pepper of the species Capsicum annuum. They vary in spice level, with both sweet and spicy cultivars. Immature cherry pepper pods are green, turning red upon reaching maturity. »
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Description morphologique lue](https://chililovers.nu/produkt/red-cherry-sweet/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.

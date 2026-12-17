@@ -68,3 +68,7 @@ Règles : jamais « produit en hiver » à partir d'une recommandation de vendeu
 **Limite conservée :** Le nom reste un type local pouvant couvrir plusieurs lignées ; ne pas imposer une espèce ou un SHU unique.
 
 <!-- source-reinforcement-2026-10-16:end -->
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Description morphologique lue](https://chililovers.nu/produkt/malawi-birds-eye-2/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.

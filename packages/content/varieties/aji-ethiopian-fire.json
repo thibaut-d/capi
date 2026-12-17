@@ -58,13 +58,14 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert foncé, puis rouge éclatant (CoqHot : « du vert foncé au rouge éclatant »)"
+        "fr": "Rouge vif à maturité. Vert pâle puis jaune-orangé chez Pepperfriends, vert foncé chez CoqHot."
       },
       "tags": [
         "red"
       ],
       "sequence": [
         "green",
+        "orange",
         "red"
       ]
     },
@@ -84,7 +85,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Petits fruits allongés, au port dressé, à la peau lisse et fine (CoqHot : « petits fruits allongés », « au port dressé », « peau lisse et fine »)"
+        "fr": "Fruit allongé et lisse. Pepperfriends l’observe pendant sur un long pédoncule. CoqHot le décrit dressé."
       },
       "tags": [
         "elongated"
@@ -120,7 +121,7 @@
     }
   },
   "sourcesNote": {
-    "fr": "CoqHot se contredit sur l'espèce : annuum selon son texte ; baccatum selon son fil d'Ariane et l'étiquette au-dessus du titre. Il se contredit aussi sur le piquant (30 000 – 50 000 SHU contre « Modérément piquant »)."
+    "fr": "Pepperfriends documente les fleurs tachetées de Capsicum baccatum, espèce également indiquée par Seedhouse. CoqHot indique annuum dans le texte et baccatum dans la catégorie. Les descriptions de la taille et du port du fruit diffèrent. La force annoncée par CoqHot est une estimation de vendeur."
   },
   "market": {
     "stability": "unknown",
@@ -135,7 +136,7 @@
     "tier": "specialty"
   },
   "chili": {
-    "species": "annuum",
+    "species": "baccatum",
     "scovilleShu": {
       "range": [
         30000,
@@ -183,6 +184,27 @@
         "scores.heat",
         "market"
       ]
+    },
+    {
+      "title": "Pepperfriends — Aji Ethiopian Fire observé en 2014",
+      "url": "https://www.pepperfriends.org/dbpf/aji-ethiopian-fire_001.asp?param=1",
+      "supports": [
+        "identity",
+        "fruit.color",
+        "fruit.shape",
+        "fruit.sizeCm"
+      ]
+    },
+    {
+      "title": "Seedhouse — Aji Ethiopian Fire",
+      "url": "https://seedhouse.ie/product/chilli-aji-ethiopian-fire-irish-seed/",
+      "supports": [
+        "identity",
+        "fruit.sizeCm"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "aji-ethiopian-fire/hero.webp"
+  }
 }

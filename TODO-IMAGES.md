@@ -6341,3 +6341,165 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Piments Violet Sparkle pendants et pointus, crème, striés de violet et orange, et rouges.
+
+## Onzième lot de portraits du catalogue · 17 décembre 2026
+
+### acapulco-multicolor/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Acapulco Multicolor dressés, violets, crème, jaunes, orange et rouges.
+
+### aji-ethiopian-fire/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Aji Ethiopian Fire pendants, vert clair, orange et rouge vif, à peau lisse.
+
+### aji-orchid/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Aji Orchid rouges et vert clair, aplatis et lobés.
+
+### aji-tangerine/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Aji Tangerine lisses et allongés, jaune orangé.
+
+### anaconda-pandora/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Anaconda Pandora allongés et légèrement torsadés, vert et rouge.
+
+### bell-of-lebanon/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux poivrons Bell of Lebanon rouge profond, ronds en cloche.
+
+### brazilian-ghost/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Brazilian Ghost Red à la peau ridée, rouge profond.
+
+### bubba/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Bubba lisses et allongés, l’un vert et l’autre rouge.
+
+### butch-jonah/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Butch x Jonah bosselés, rouge feu, aux pointes effilées.
+
+### cheyenne/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Cheyenne F1 coniques et pendants, orange et vert.
+
+### devils-lambs-heart/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Devil’s Lamb’s Heart en forme de cœur, rouge sang.
+
+### dolce-di-bergamo-chilliseeds/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux poivrons Dolce di Bergamo minces et légèrement arqués, vert et rouge.
+
+### hinkelhatz-chickenheart/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Hinkelhatz rouges en forme de cœur, à pointe émoussée.
+
+### hot-apple/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Hot Apple ronds et lisses, vert et rouge vif.
+
+### inca-surprise/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Inca Surprise pointus, crème, orange et rouge.
+
+### intergalactic/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Intergalactic effilés, vert strié de crème et orange, sur un rameau panaché.
+
+### m-a-m-p-purple-berrygum/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments M.A.M.P. Purple BerryGum ronds, crème à plages violettes.
+
+### malawi-birds-eye/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Malawi Bird’s Eye dressés, vert et rouge.
+
+### mariachi/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Mariachi coniques et pendants, crème, rose et rouge.
+
+### mexibell/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux poivrons MexiBell F1 à trois ou quatre lobes, vert et rouge.
+
+### mojo-blackie/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Mojo Blackie à la peau un peu ridée, brun chocolat.
+
+### patio-fire/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Grappe de piments Patio Fire allongés et dressés, du vert au rouge.
+
+### peber-dracula-pg2/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux longs piments Dracula PG2, jaune-vert et rouge.
+
+### peber-iancu-f1-pg3/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Iancu F1 PG3 allongés et coniques, jaune et rouge.
+
+### pellegrino/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux longs piments Pellegrino minces et arqués, rouge vif.
+
+### purple-bhut-br/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Purple Bhut BR noueux, violet et rouge sombre.
+
+### red-onyx/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Red Onyx ronds, noirs et rouges, sur un feuillage pourpre sombre.
+
+### rocoto-costa-rican/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Rocoto Costa Rican Red rond et rouge sombre, entier et ouvert.
+
+### rocoto-guatemalan/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Rocoto Guatemalan Orange allongé, entier et en coupe avec ses graines noires.
+
+### sweet-cherry/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux petits poivrons Red Cherry Sweet ronds, rouge vif.
+
+### thor-f1/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux poivrons Thor F1 très longs et rouges.
+
+### white-lightning-bolt/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments White Lightning Bolt minces et légèrement torsadés, blanc crème.

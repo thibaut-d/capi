@@ -28,3 +28,8 @@ Espèce annoncée : *C. annuum* (1), *C. frutescens* (1) — à confirmer. SHU a
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Description morphologique lue](https://www.norseco.com/en/p/norseco-1en/vegetables-1169en/vegetables-4540en/pepper-hot-4542en/patio-collection-7677en/pepper-hot-19732en/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait présente la sélection orange de ChiliLovers et Norseco. La fiche de la sélection décrite par Burpee indique un fruit rouge à maturité et reste citée.

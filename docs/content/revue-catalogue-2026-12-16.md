@@ -406,3 +406,42 @@ Parmi les 684 fiches de variétés sans portrait direct, 136 renseignent les tro
 - [Purple Bleeder](../../packages/content/varieties/purple-bleeder.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/purple-bleeder-chilli-seeds/).
 - [Pusa Jwala](../../packages/content/varieties/pusa-jwala.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/pusa-jwala-chilli-seeds/).
 - [Violet Sparkle](../../packages/content/varieties/violet-sparkle.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/violet-sparkle-sweet-pepper-seeds/).
+
+## Onzième lot · 17 décembre 2026
+
+32 portraits ajoutés. Les images sont des reconstitutions signalées sur les fiches. 765 variétés sur 1417 disposent directement d’un portrait.
+
+Parmi les 652 fiches de variétés sans portrait direct, 104 renseignent les trois repères du fruit et 544 en laissent au moins un à documenter. Trois doivent être rapprochées de leur accession de banque. Une fiche renvoie au portrait existant de la même lignée.
+
+- [Acapulco Multicolor](../../packages/content/varieties/acapulco-multicolor.json) · [description du fruit](https://www.coqhot.com/shop/acapulco-multicolor/).
+- [Aji Ethiopian Fire](../../packages/content/varieties/aji-ethiopian-fire.json) · [description du fruit](https://www.pepperfriends.org/dbpf/aji-ethiopian-fire_001.asp?param=1).
+- [Aji Orchid](../../packages/content/varieties/aji-orchid.json) · [description du fruit](https://www.coqhot.com/shop/aji-orchid/).
+- [Aji Tangerine](../../packages/content/varieties/aji-tangerine.json) · [description du fruit](https://www.coqhot.com/shop/aji-tangerine/).
+- [Anaconda Pandora](../../packages/content/varieties/anaconda-pandora.json) · [description du fruit](https://www.coqhot.com/shop/anaconda-pandora/).
+- [Bell of Lebanon](../../packages/content/varieties/bell-of-lebanon.json) · [description du fruit](https://www.barney.dk/products/bell-of-lebanon-c-annuum).
+- [Brazilian Ghost](../../packages/content/varieties/brazilian-ghost.json) · [description du fruit](https://chililovers.nu/produkt/brazilian-ghost-pepper/).
+- [Bubba](../../packages/content/varieties/bubba.json) · [description du fruit](https://www.barney.dk/products/bubba-c-baccatum).
+- [Butch X Jonah](../../packages/content/varieties/butch-jonah.json) · [description du fruit](https://chililovers.nu/produkt/butch-x-jonah/).
+- [Cheyenne](../../packages/content/varieties/cheyenne.json) · [description du fruit](https://www.norseco.com/en/p/norseco-1en/vegetables-1169en/vegetables-4540en/pepper-hot-4542en/patio-collection-7677en/pepper-hot-19732en/).
+- [Devil's Lambs Heart](../../packages/content/varieties/devils-lambs-heart.json) · [description du fruit](https://www.barney.dk/products/devil-s-lambs-heart-c-annuum).
+- [Dolce di Bergamo](../../packages/content/varieties/dolce-di-bergamo-chilliseeds.json) · [description du fruit](https://www.barney.dk/products/peber-sod-dolce-di-bergamo).
+- [Hinkelhatz / Chickenheart](../../packages/content/varieties/hinkelhatz-chickenheart.json) · [description du fruit](https://www.barney.dk/products/hinkelhatz-chickenheart-chilli).
+- [Hot Apple](../../packages/content/varieties/hot-apple.json) · [description du fruit](https://chililovers.nu/produkt/hot-apple-4/).
+- [Inca Surprise](../../packages/content/varieties/inca-surprise.json) · [description du fruit](https://chililovers.nu/produkt/inca-surprice/).
+- [Intergalactic](../../packages/content/varieties/intergalactic.json) · [description du fruit](https://www.coqhot.com/shop/intergalactic/).
+- [M.A.M.P. Purple BerryGum](../../packages/content/varieties/m-a-m-p-purple-berrygum.json) · [description du fruit](https://www.coqhot.com/shop/m-a-m-p-purple-berrygum/).
+- [Malawi Bird's Eye](../../packages/content/varieties/malawi-birds-eye.json) · [description du fruit](https://chililovers.nu/produkt/malawi-birds-eye-2/).
+- [Mariachi](../../packages/content/varieties/mariachi.json) · [description du fruit](https://www.barney.dk/products/mariachi-c-annuum).
+- [Mexibell F1](../../packages/content/varieties/mexibell.json) · [description du fruit](https://all-americaselections.org/product/pepper-mexibell/).
+- [Mojo Blackie](../../packages/content/varieties/mojo-blackie.json) · [description du fruit](https://chililovers.nu/produkt/mojo-blackie/).
+- [Patio Fire](../../packages/content/varieties/patio-fire.json) · [description du fruit](https://chililovers.nu/produkt/patio-fire-2/).
+- [Dracula (PG2)](../../packages/content/varieties/peber-dracula-pg2.json) · [description du fruit](https://www.barney.dk/products/chili-peber-dracula-c-annuum).
+- [Iancu F1](../../packages/content/varieties/peber-iancu-f1-pg3.json) · [description du fruit](https://www.barney.dk/products/chili-peber-iancu-f1-c-annuum).
+- [Pellegrino](../../packages/content/varieties/pellegrino.json) · [description du fruit](https://chililovers.nu/produkt/pellegrino-2/).
+- [Purple Bhut BR](../../packages/content/varieties/purple-bhut-br.json) · [description du fruit](https://chililovers.nu/produkt/purple-bhut-br/).
+- [Red Onyx](../../packages/content/varieties/red-onyx.json) · [description du fruit](https://www.coqhot.com/shop/red-onyx/).
+- [Rocoto Costa Rican Red](../../packages/content/varieties/rocoto-costa-rican.json) · [description du fruit](https://chililovers.nu/produkt/rocoto-costa-rican-red/).
+- [Rocoto Guatemalan Orange](../../packages/content/varieties/rocoto-guatemalan.json) · [description du fruit](https://www.coqhot.com/shop/rocoto-guatemalan-orange/).
+- [Red Cherry Sweet](../../packages/content/varieties/sweet-cherry.json) · [description du fruit](https://chililovers.nu/produkt/red-cherry-sweet/).
+- [Thor F1](../../packages/content/varieties/thor-f1.json) · [description du fruit](https://www.barney.dk/products/peber-soed-thor-f1).
+- [White Lightning Bolt](../../packages/content/varieties/white-lightning-bolt.json) · [description du fruit](https://www.coqhot.com/shop/white-lightning-bolt/).
