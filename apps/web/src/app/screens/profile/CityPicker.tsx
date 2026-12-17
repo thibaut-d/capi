@@ -40,10 +40,6 @@ export function CityPicker({ cities, onPick }: { cities: ClimateCity[]; onPick: 
   return (
     <section className="stack" aria-labelledby={`${id}-title`}>
       <h1 id={`${id}-title`} className="text-display">{t('chezMoi.where')}</h1>
-      <button type="button" className="button" onClick={locate} disabled={locating}>
-        {locating ? t('chezMoi.locating') : t('chezMoi.locate')}
-      </button>
-      {failed ? <p role="status" className="text-muted">{t('chezMoi.locateFailed')}</p> : null}
       <div className="field">
         <label className="field__label" htmlFor={`${id}-q`}>{t('chezMoi.search')}</label>
         <input id={`${id}-q`} className="field__input" type="search" autoComplete="off" value={query} onChange={(e) => setQuery(e.target.value)} />
@@ -59,6 +55,10 @@ export function CityPicker({ cities, onPick }: { cities: ClimateCity[]; onPick: 
           ))}
         </ul>
       ) : null}
+      <button type="button" className="button" onClick={locate} disabled={locating}>
+        {locating ? t('chezMoi.locating') : t('chezMoi.locate')}
+      </button>
+      {failed ? <p role="status" className="text-muted">{t('chezMoi.locateFailed')}</p> : null}
     </section>
   );
 }

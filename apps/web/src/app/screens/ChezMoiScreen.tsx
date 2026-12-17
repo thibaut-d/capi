@@ -12,7 +12,7 @@ const emptyProfile = (): Profile => ({ schemaVersion: 1, means: {}, updatedAt: n
 
 /**
  * Porte B — « Quoi planter chez moi, et quand ? » (spec moteur § 7.1). Sans ville : la seule question
- * posée. Avec : les réglages en pastilles, ce qui est possible chez toi (le moins d'effort, puis le
+ * posée. Avec : les préférences, ce qui est possible chez toi (le moins d'effort, puis le
  * goût), ce qu'un moyen de plus ouvrirait, et, repliés, ce qu'on ne sait pas encore juger.
  */
 export function ChezMoiScreen() {
@@ -62,7 +62,7 @@ export function ChezMoiScreen() {
           <button type="button" className="link-button" onClick={changeCity}>{t('chezMoi.change')}</button>
         </p>
         <ProfileChips profile={profile} open={open} setOpen={setOpen} onChange={(p) => void save(p)} />
-        {untouched && open === null ? (
+        {untouched ? (
           <button type="button" className="callout chez-moi__tell" onClick={() => setOpen('heat')}>{t('chezMoi.tellUs')}</button>
         ) : null}
       </header>

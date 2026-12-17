@@ -46,3 +46,29 @@ test('Lyon, force doux → fort, goût à partir de « Bon » : la liste se rang
   await page.evaluate(() => window.scrollTo(0, 0));
   await expect(page).toHaveScreenshot('chez-moi-lyon.png', { maxDiffPixelRatio: 0.02 });
 });
+
+test('Mon jardin garde tous les choix visibles après défilement sur mobile', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 560 });
+  await page.goto('/app/');
+  await page.getByLabel('Ta ville').fill('Lyon');
+  await page.getByRole('button', { name: 'Lyon (FR)' }).click();
+  for (const [name, position, count] of [['Goût', 'start', 6], ['Force', 'center', 4]] as const) {
+    const trigger = page.getByRole('button', { name: new RegExp(name) });
+    await trigger.evaluate((el, block) => el.scrollIntoView({ block }), position);
+    const y = await page.evaluate(() => window.scrollY);
+    await trigger.click();
+    const dialog = page.getByRole('dialog', { name });
+    const choices = dialog.locator('input');
+    await expect(choices).toHaveCount(count);
+    for (const choice of await choices.all()) await expect(choice).toBeInViewport({ ratio: 1 });
+    await expect(dialog.getByRole('button', { name: 'Fermer' })).toBeInViewport({ ratio: 1 });
+    await page.keyboard.press('Escape');
+    await expect(trigger).toBeFocused();
+    expect(await page.evaluate(() => window.scrollY)).toBe(y);
+  }
+  await page.setViewportSize({ width: 560, height: 320 });
+  await page.getByRole('button', { name: /Goût/ }).click();
+  const dialog = page.getByRole('dialog');
+  await dialog.getByRole('radio', { name: 'Exceptionnel' }).check();
+  await expect(dialog.getByRole('button', { name: 'Fermer' })).toBeInViewport({ ratio: 1 });
+});

@@ -2,12 +2,21 @@ import 'fake-indexeddb/auto';
 import { render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { I18nextProvider } from 'react-i18next';
-import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 import { db } from '../db';
 import { resetEngineData } from '../engine/data';
 import { i18n } from '../i18n';
 import { profileRepo } from '../repos';
 import { ChezMoiScreen } from './ChezMoiScreen';
+
+// jsdom expose <dialog> sans ses méthodes. Playwright vérifie la fenêtre native et le focus.
+const dialogs = HTMLDialogElement.prototype;
+const original = { showModal: dialogs.showModal, close: dialogs.close };
+beforeAll(() => {
+  dialogs.showModal = function () { this.open = true; };
+  dialogs.close = function () { this.open = false; };
+});
+afterAll(() => { Object.assign(dialogs, original); });
 
 const r = { reason: 'raison de test assez longue' };
 const engine = {
@@ -65,12 +74,15 @@ describe('ChezMoiScreen', () => {
     expect(within(possible).getByText(/sème .*, dehors /)).toBeInTheDocument();
   });
 
-  it('la pastille goût puis « Très bon » enregistre le goût 4 à 5', async () => {
+  it('« Très bon » enregistre le goût 4 à 5 dès le choix dans la fenêtre', async () => {
     await profileRepo.put({ schemaVersion: 1, city: { name: 'Lyon', country: 'FR' }, means: {}, updatedAt: new Date().toISOString() });
     const put = vi.spyOn(profileRepo, 'put');
     show();
     await userEvent.click(await screen.findByRole('button', { name: /Goût/ }));
-    await userEvent.click(screen.getByRole('radio', { name: /Très bon/ }));
+    const dialog = screen.getByRole('dialog', { name: 'Goût' });
+    await userEvent.click(within(dialog).getByRole('radio', { name: /Très bon/ }));
     expect(put).toHaveBeenCalledWith(expect.objectContaining({ taste: [4, 5] }));
+    await userEvent.click(within(dialog).getByRole('button', { name: 'Fermer' }));
+    expect(dialog).not.toBeVisible();
   });
 });

@@ -76,6 +76,7 @@ export const ui = {
     glossary: 'Glossaire', glossaryLead: 'Les mots du piment, expliqués une fois pour toutes.',
 
     // — Accueil (vitrine) et catalogue —
+    homeHeadline: 'Cultive tes piments',
     homeTagline: 'Le compagnon du piment : des fiches de variétés documentées et un guide pour semer.',
     varietiesLead: 'Le goût, la force, la taille et le temps avant les premiers fruits, variété par variété.',
     guideLead: 'Des pages courtes pour commencer, une étape à la fois.',
@@ -290,6 +291,7 @@ export const ui = {
 
     glossary: 'Glossary', glossaryLead: 'Pepper words, explained once and for all.',
 
+    homeHeadline: 'Grow your own peppers',
     homeTagline: 'The pepper companion: documented variety cards and a guide to get sowing.',
     varietiesLead: 'Taste, heat, size and time to the first fruit, variety by variety.',
     guideLead: 'Short pages to get started, one step at a time.',

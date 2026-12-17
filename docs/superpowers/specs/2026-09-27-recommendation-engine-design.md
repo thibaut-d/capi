@@ -226,8 +226,12 @@ plus faciles. L'effort accepté est dans le profil ; dans cette limite, le goût
 
 ### 7.1 Porte B — écran « Chez moi » (`/app/chez-moi`)
 
-- **En-tête** : « D'après Lyon » + les réglages du profil en pastilles modifiables (🌶 doux → moyen ·
-  ❤️ 4-5 · 🔦 semis tôt) ; toucher une pastille change la liste aussitôt.
+- **En-tête** (ergonomie mobile du 2026-12-17, également sur `/app` sans plant actif).
+  Sous « D'après Lyon », chaque réglage occupe une ligne avec sa valeur. « Force » et « Goût »
+  ouvrent chacun une fenêtre centrée dans l'écran, quelle que soit la position de la page.
+  Les quatre niveaux de force gardent leurs exemples et les six choix de goût incluent « Peu importe ».
+  En paysage ou en gros caractères, seule la liste défile et « Fermer » reste visible.
+  Le décoratif et les moyens se cochent directement. Chaque choix actualise aussitôt les résultats.
 - **« Possible chez toi »** : les cartes de variété existantes (`packages/domain/src/card`) + une
   ligne verdict et effort (« ✅ sème en mars, dehors en mai »). Une ligne ⚠️ dit d'abord la raison
   du critère qui la retient (« ⚠️ possible avec réserves ~ — saison juste : récolte courte ; sème

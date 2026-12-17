@@ -10,6 +10,6 @@ export function HomeScreen({ repo = gardenRepo, empty }: { repo?: PlantRepo; emp
   const [plants, setPlants] = useState<Plant[]>();
   useEffect(() => { void repo.listPlants().then(setPlants); }, [repo]);
   if (!plants) return null;
-  if (!plants.some((plant) => plant.status !== 'ended')) return empty ?? <div className="stack"><a className="button" href="/app/semer">{t('sow.title')}</a><ChezMoiScreen /></div>;
+  if (!plants.some((plant) => plant.status !== 'ended')) return empty ?? <div className="stack"><a className="garden-sow" href="/app/semer">{t('sow.title')}</a><ChezMoiScreen /></div>;
   return <PlantsWall plants={plants} />;
 }
