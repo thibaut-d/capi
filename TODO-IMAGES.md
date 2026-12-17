@@ -6615,3 +6615,125 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Deux poivrons Zulu en bloc, violet presque noir et rouge foncé.
+
+## Treizième lot de portraits du catalogue · 17 décembre 2026
+
+### 7-pot-orange-sr-gigantic/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux très gros piments 7 Pot Orange SR Gigantic orange et profondément plissés.
+
+### aji-mojo/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Aji Mojo minces et arqués, rouge vif.
+
+### aji-rocoto-pi-355812/hero.webp
+- Statut : done — public-domain · Robert L. Jarret, USDA Agricultural Research Service
+- Taille : 444 × 415
+- Sujet : Fruits verts et rouges du rocoto PI 355812, avec une moitié ouverte aux graines noires.
+
+### barak/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Barak pointus et dressés, verts et rouges.
+
+### black-pepper-f1/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Black Pepper F1 noirs, allongés et coniques.
+
+### chaing-rai/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Chiang Rai longs et fins, vert et rouge.
+
+### demirbilek-f1/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux longs piments Demirbilek F1, vert clair et rouge, tordus près du pédoncule.
+
+### fenir/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Fenir allongés et pendants, vert noirâtre et rouge vin.
+
+### foradjido/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Foradjido F1 coniques et dressés, vert foncé et rouge profond.
+
+### giuzeppi/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux longs piments Giuzeppi aplatis, vert et rouge.
+
+### hot-dagger/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Hot Dagger longs et fins, vert et rouge.
+
+### jaydees-reaper/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Jaydee’s Reaper rouges et bosselés, pendants.
+
+### lemon-ball/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Lemon Ball ronds et jaune citron.
+
+### mauritz/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Mauritz allongés, verts, violet foncé et rouges.
+
+### nosferatu/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Nosferatu noir et rouge sang autour de feuilles sombres.
+
+### orange-ghost/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Orange Ghost pendants, allongés et ridés, orange vif.
+
+### pinocchios-nose/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Pinocchio’s Nose très longs, rouge foncé, aux pointes recourbées.
+
+### purple-serpent/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Purple Serpent minces et courbés, violet foncé.
+
+### red-missile/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Red Missile dressés, ivoire et rouge vif.
+
+### starfire-purple/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Starfire Purple effilés et dressés, verts, violets, orange et rouges.
+
+### syrian-haskorea/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Syrian Haskorea fins et allongés, vert et rouge vif.
+
+### trinidad-cherry/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Minuscules piments Trinidad Cherry rouge vif, presque sphériques.
+
+### white-ufo/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments White UFO blancs, en petits disques dressés.
+
+### wild-growe/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Wild Growe vert pâle, jaunes et rouges en grappes dressées.

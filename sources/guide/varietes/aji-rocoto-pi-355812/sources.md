@@ -24,3 +24,8 @@ Espèce annoncée : *C. pubescens* (2) — à confirmer. SHU annoncés : aucun (
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 17 décembre 2026
+
+- [Portrait de Robert L. Jarret, USDA Agricultural Research Service](https://npgsweb.ars-grin.gov/gringlobal/ImgDisplay?id=1265276) · Droits **public-domain**. La vue est recadrée.
+- La photo de Robert L. Jarret montre les fruits récoltés de l’accession PI 355812 en 2004 dans la collection USDA. La banque l’identifie comme un rocoto collecté en Équateur. Le recadrage supprime l’échelle et le numéro imprimés.

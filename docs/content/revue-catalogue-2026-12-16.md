@@ -474,3 +474,34 @@ Parmi les 630 fiches de variétés sans portrait direct, 104 renseignent les tro
 - [Turkish Delight](../../packages/content/varieties/turkish-delight.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/sweet-pepper-seeds/turkish-delight-sweet-pepper-seed/).
 - [Zorza](../../packages/content/varieties/zorza.json) · [description du fruit](https://chililovers.nu/produkt/zorza/).
 - [Zulu](../../packages/content/varieties/zulu.json) · [description du fruit](https://chililovers.nu/produkt/zulu/).
+
+## Treizième lot · 17 décembre 2026
+
+24 portraits ajoutés, dont 1 photo du domaine public. Les autres images sont des reconstitutions signalées sur les fiches. 811 variétés sur 1417 disposent directement d’un portrait.
+
+Parmi les 606 fiches de variétés sans portrait direct, 80 renseignent les trois repères du fruit et 522 en laissent au moins un à documenter. Trois doivent être rapprochées de leur accession de banque. Une fiche renvoie au portrait existant de la même lignée.
+
+- [7 Pot Orange SR Gigantic](../../packages/content/varieties/7-pot-orange-sr-gigantic.json) · [description du fruit](https://tummelstachili.com/capsicum-chinense/7-pot-orange-sr-gigantic/).
+- [Aji Mojo](../../packages/content/varieties/aji-mojo.json) · [description du fruit](https://fataliiseeds.net/product/aji-mojo/).
+- [Aji Rocoto (PI 355812)](../../packages/content/varieties/aji-rocoto-pi-355812.json) · [photo et licence](https://npgsweb.ars-grin.gov/gringlobal/ImgDisplay?id=1265276).
+- [Barak](../../packages/content/varieties/barak.json) · [description du fruit](https://tummelstachili.com/capsicum-frutescens/barak/).
+- [Black Pepper F1](../../packages/content/varieties/black-pepper-f1.json) · [description du fruit](https://www.graines-baumaux.fr/306675-piment-f1-black-pepper.html).
+- [Chiang Rai](../../packages/content/varieties/chaing-rai.json) · [description du fruit](https://victoriananursery.co.uk/Chilli-Pepper-Seed-Chiang-Rai/).
+- [Demirbilek F1](../../packages/content/varieties/demirbilek-f1.json) · [description du fruit](https://www.graines-baumaux.fr/306099-piment-f1-demirbilek.html).
+- [Fenir](../../packages/content/varieties/fenir.json) · [description du fruit](https://tummelstachili.com/capsicum-annuum/fenir/).
+- [Foradjido](../../packages/content/varieties/foradjido.json) · [description du fruit](https://tummelstachili.com/capsicum-annuum/foradjido/).
+- [Giuzeppi](../../packages/content/varieties/giuzeppi.json) · [description du fruit](https://www.graines-baumaux.fr/305881-piment-giuzeppi-c-annuum.html).
+- [Hot Dagger](../../packages/content/varieties/hot-dagger.json) · [description du fruit](https://southdevonchillifarm.co.uk/products/hot-dagger).
+- [Jaydee's Reaper](../../packages/content/varieties/jaydees-reaper.json) · [description du fruit](https://tummelstachili.com/capsicum-chinense/jaydees-reaper/).
+- [Lemon Ball](../../packages/content/varieties/lemon-ball.json) · [description du fruit](https://tummelstachili.com/capsicum-baccatum/lemon-ball/).
+- [Mauritz](../../packages/content/varieties/mauritz.json) · [description du fruit](https://www.graines-baumaux.fr/305425-piment-mauritz.html).
+- [Nosferatu](../../packages/content/varieties/nosferatu.json) · [description du fruit](https://victoriananursery.co.uk/Chilli-Pepper-Seed-Nosferatu/).
+- [Orange Ghost](../../packages/content/varieties/orange-ghost.json) · [description du fruit](https://tummelstachili.com/capsicum-chinense/orange-ghost/).
+- [Pinocchio's Nose](../../packages/content/varieties/pinocchios-nose.json) · [description du fruit](https://victoriananursery.co.uk/Chilli-Pepper-Seed-Pinocchios-Nose/).
+- [Purple Serpent](../../packages/content/varieties/purple-serpent.json) · [description du fruit](https://tummelstachili.com/capsicum-chinense/purple-serpent/).
+- [Red Missile](../../packages/content/varieties/red-missile.json) · [description du fruit](https://southdevonchillifarm.co.uk/products/red-missile).
+- [Starfire Purple](../../packages/content/varieties/starfire-purple.json) · [description du fruit](https://fataliiseeds.net/product/starfire-purple/).
+- [Syrian Haskorea](../../packages/content/varieties/syrian-haskorea.json) · [description du fruit](https://fataliiseeds.net/product/syrian-haskorea/).
+- [Trinidad Cherry](../../packages/content/varieties/trinidad-cherry.json) · [description du fruit](https://southdevonchillifarm.co.uk/products/trinidad-cherry-pepper-chilli-seeds).
+- [White UFO](../../packages/content/varieties/white-ufo.json) · [description du fruit](https://tummelstachili.com/capsicum-annuum/white-ufo/).
+- [Wild Growe](../../packages/content/varieties/wild-growe.json) · [description du fruit](https://fataliiseeds.net/product/wild-growe/).
