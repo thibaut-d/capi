@@ -24,34 +24,41 @@
         "value": "12 à 16",
         "unit": "h",
         "label": {
-          "fr": "de lumière par jour"
+          "fr": "de lumière par jour",
+          "en": "of light each day"
         }
       },
       "title": {
-        "fr": "Allume la lumière dès la levée"
+        "fr": "Allume la lumière dès la levée",
+        "en": "Give new shoots light straight away"
       },
       "text": {
-        "fr": "Dès que la pousse sort de terre, elle a besoin de beaucoup de lumière. Mets une lampe juste au-dessus, allumée 12 à 16 heures par jour."
+        "fr": "Dès que la pousse sort de terre, elle a besoin de beaucoup de lumière. Mets une lampe juste au-dessus, allumée 12 à 16 heures par jour.",
+        "en": "As soon as a shoot emerges, it needs plenty of light. Place a grow light directly above it for 12 to 16 hours a day."
       },
       "block": {
         "kind": "doDont",
         "do": [
           {
-            "fr": "Une lampe tout près, au-dessus des plants."
+            "fr": "Une lampe tout près, au-dessus des plants.",
+            "en": "Keep the light close above the seedlings."
           },
           {
-            "fr": "Un minuteur pour l'allumer et l'éteindre."
+            "fr": "Un minuteur pour l'allumer et l'éteindre.",
+            "en": "Use a timer to switch it on and off."
           }
         ],
         "dont": [
           {
-            "fr": "Ne laisse pas la lampe allumée toute la nuit."
+            "fr": "Ne laisse pas la lampe allumée toute la nuit.",
+            "en": "Don’t leave the light on all night."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "L'université du Minnesota conseille des tubes ou des LED à 10 cm au plus du haut des plants, 5 cm dans l'idéal, 12 à 16 heures par jour, avec une nuit noire. L'université du Maryland dit 14 à 16 heures, à 2,5-5 cm sous des tubes fluorescents. La lumière d'une fenêtre au printemps est faible à côté d'une lampe proche."
+          "fr": "L'université du Minnesota conseille des tubes ou des LED à 10 cm au plus du haut des plants, 5 cm dans l'idéal, 12 à 16 heures par jour, avec une nuit noire. L'université du Maryland dit 14 à 16 heures, à 2,5-5 cm sous des tubes fluorescents. La lumière d'une fenêtre au printemps est faible à côté d'une lampe proche.",
+          "en": "The University of Minnesota recommends fluorescent tubes or LEDs no more than 10 cm above the seedlings, ideally 5 cm, for 12 to 16 hours a day followed by a dark night. The University of Maryland recommends 14 to 16 hours with seedlings 2.5–5 cm below fluorescent tubes. Spring light through a window is weak compared with a nearby grow light."
         },
         "sources": [
           {
@@ -72,14 +79,17 @@
       "id": "le-plant-file",
       "icon": "ruler",
       "title": {
-        "fr": "Repère un plant qui file"
+        "fr": "Repère un plant qui file",
+        "en": "Spot a leggy seedling"
       },
       "text": {
-        "fr": "Une tige longue, fine, qui se couche : ton plant cherche la lumière. Rapproche la lampe tout de suite."
+        "fr": "Une tige longue, fine, qui se couche : ton plant cherche la lumière. Rapproche la lampe tout de suite.",
+        "en": "A long, thin stem that flops over means your seedling is reaching for light. Move the light closer straight away."
       },
       "details": {
         "text": {
-          "fr": "Le manque de lumière est la première cause des tiges longues et maigres, selon l'université du Minnesota. Sans lumière vive juste au-dessus, les tiges des jeunes piments s'allongent et penchent. L'université du Maine conseille de rapprocher la lampe dès qu'un plant file."
+          "fr": "Le manque de lumière est la première cause des tiges longues et maigres, selon l'université du Minnesota. Sans lumière vive juste au-dessus, les tiges des jeunes piments s'allongent et penchent. L'université du Maine conseille de rapprocher la lampe dès qu'un plant file.",
+          "en": "The University of Minnesota identifies low light as the main cause of long, thin stems. Without bright light overhead, young pepper stems stretch and lean. The University of Maine recommends moving the light closer as soon as a seedling starts stretching."
         },
         "sources": [
           {
@@ -108,18 +118,22 @@
         "value": "18 à 21",
         "unit": "°C",
         "label": {
-          "fr": "le jour"
+          "fr": "le jour",
+          "en": "during the day"
         }
       },
       "title": {
-        "fr": "Baisse un peu la chaleur"
+        "fr": "Baisse un peu la chaleur",
+        "en": "Turn the heat down slightly"
       },
       "text": {
-        "fr": "Le tapis chauffant sert jusqu'à la levée. Ensuite, garde les plantules un peu moins au chaud."
+        "fr": "Le tapis chauffant sert jusqu'à la levée. Ensuite, garde les plantules un peu moins au chaud.",
+        "en": "Use the heat mat until the seedlings emerge. Then keep them a little cooler."
       },
       "details": {
         "text": {
-          "fr": "Chaleur de fond jusqu'à la levée, puis environ 21 °C dans le terreau selon l'université du Minnesota. Maryland : 18-21 °C le jour et 13-16 °C la nuit après la germination. Johnny's : 21 °C le jour, 16 °C la nuit. La RHS garde les plantules à 16-18 °C, en pleine lumière."
+          "fr": "Chaleur de fond jusqu'à la levée, puis environ 21 °C dans le terreau selon l'université du Minnesota. Maryland : 18-21 °C le jour et 13-16 °C la nuit après la germination. Johnny's : 21 °C le jour, 16 °C la nuit. La RHS garde les plantules à 16-18 °C, en pleine lumière.",
+          "en": "The University of Minnesota recommends bottom heat until seedlings emerge, then compost at about 21 °C. After germination, Maryland recommends 18–21 °C by day and 13–16 °C at night. Johnny’s suggests 21 °C by day and 16 °C at night. The RHS keeps seedlings at 16–18 °C in bright light."
         },
         "sources": [
           {
@@ -150,28 +164,34 @@
       "id": "arrose-par-le-bas",
       "icon": "droplet",
       "title": {
-        "fr": "Arrose par le dessous"
+        "fr": "Arrose par le dessous",
+        "en": "Water from below"
       },
       "text": {
-        "fr": "Verse l'eau dans le plateau, sous les godets. Le terreau la boit par les trous du fond."
+        "fr": "Verse l'eau dans le plateau, sous les godets. Le terreau la boit par les trous du fond.",
+        "en": "Pour water into the tray under the pots. The compost draws it up through the drainage holes."
       },
       "block": {
         "kind": "stepFlow",
         "items": [
           {
-            "fr": "Verse un peu d'eau dans le plateau."
+            "fr": "Verse un peu d'eau dans le plateau.",
+            "en": "Pour a little water into the tray."
           },
           {
-            "fr": "Laisse le terreau la boire."
+            "fr": "Laisse le terreau la boire.",
+            "en": "Let the compost soak it up."
           },
           {
-            "fr": "Vide l'eau qui reste dans le plateau."
+            "fr": "Vide l'eau qui reste dans le plateau.",
+            "en": "Empty any water left in the tray."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "L'université du Minnesota propose deux façons : brumiser la surface, ou mettre l'eau dans le plateau pour qu'elle monte dans le terreau. Dans les deux cas, vide l'eau en trop pour garder des racines saines. Chaque godet doit avoir des trous au fond."
+          "fr": "L'université du Minnesota propose deux façons : brumiser la surface, ou mettre l'eau dans le plateau pour qu'elle monte dans le terreau. Dans les deux cas, vide l'eau en trop pour garder des racines saines. Chaque godet doit avoir des trous au fond.",
+          "en": "The University of Minnesota suggests misting the surface or pouring water into the tray so it soaks up into the compost. Either way, drain excess water to keep roots healthy. Each pot needs holes in the base."
         },
         "sources": [
           {
@@ -187,33 +207,40 @@
       "id": "pas-trop-d-eau",
       "icon": "magnifier",
       "title": {
-        "fr": "N'arrose pas trop"
+        "fr": "N'arrose pas trop",
+        "en": "Avoid overwatering"
       },
       "text": {
-        "fr": "Trop d'eau fait pourrir la tige au ras du terreau, et le plant tombe. C'est la fonte des semis, et le mieux est de l'éviter."
+        "fr": "Trop d'eau fait pourrir la tige au ras du terreau, et le plant tombe. C'est la fonte des semis, et le mieux est de l'éviter.",
+        "en": "Too much water can make the stem rot at soil level and the seedling fall over. This is called damping off, and prevention works best."
       },
       "block": {
         "kind": "doDont",
         "do": [
           {
-            "fr": "Attends que le dessus soit presque sec."
+            "fr": "Attends que le dessus soit presque sec.",
+            "en": "Wait until the surface is almost dry."
           },
           {
-            "fr": "Laisse de l'air entre les godets."
+            "fr": "Laisse de l'air entre les godets.",
+            "en": "Leave space between pots for air to circulate."
           },
           {
-            "fr": "Prends du terreau neuf et des godets propres."
+            "fr": "Prends du terreau neuf et des godets propres.",
+            "en": "Use fresh compost and clean pots."
           }
         ],
         "dont": [
           {
-            "fr": "Ne laisse jamais d'eau dans le plateau."
+            "fr": "Ne laisse jamais d'eau dans le plateau.",
+            "en": "Never leave water in the tray."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "La fonte des semis vient de champignons du sol, Pythium, Rhizoctonia, Fusarium, Phytophthora. Elle est pire quand le terreau est trop mouillé et l'air trop humide. Penn State conseille terreau stérile, pots désinfectés, plants espacés et pas d'excès d'eau ; Maryland, d'arroser quand le dessus est presque sec."
+          "fr": "La fonte des semis vient de champignons du sol, Pythium, Rhizoctonia, Fusarium, Phytophthora. Elle est pire quand le terreau est trop mouillé et l'air trop humide. Penn State conseille terreau stérile, pots désinfectés, plants espacés et pas d'excès d'eau ; Maryland, d'arroser quand le dessus est presque sec.",
+          "en": "Soil organisms including Pythium, Rhizoctonia, Fusarium and Phytophthora cause damping off. Wet compost and high humidity make it worse. Penn State recommends sterile compost, disinfected pots, space between plants and avoiding overwatering. Maryland advises watering when the surface is almost dry."
         },
         "sources": [
           {
@@ -237,18 +264,22 @@
         "value": "10 à 14",
         "unit": "jours",
         "label": {
-          "fr": "après la levée"
+          "fr": "après la levée",
+          "en": "after the seedlings emerge"
         }
       },
       "title": {
-        "fr": "Guette les vraies feuilles"
+        "fr": "Guette les vraies feuilles",
+        "en": "Watch for true leaves"
       },
       "text": {
-        "fr": "Après les deux premières feuilles, d'autres poussent au milieu. Elles ressemblent déjà aux feuilles d'un grand piment : ce sont les vraies feuilles."
+        "fr": "Après les deux premières feuilles, d'autres poussent au milieu. Elles ressemblent déjà aux feuilles d'un grand piment : ce sont les vraies feuilles.",
+        "en": "After the first two leaves, more grow between them. These are true leaves, and they already look like those of a mature pepper plant."
       },
       "details": {
         "text": {
-          "fr": "Les vraies feuilles apparaissent au-dessus ou entre les deux premières, et ont la forme des feuilles de la plante adulte. Sur la tomate, proche parente, elles arrivent 10 à 14 jours après la levée. C'est aussi le bon moment pour changer de pot."
+          "fr": "Les vraies feuilles apparaissent au-dessus ou entre les deux premières, et ont la forme des feuilles de la plante adulte. Sur la tomate, proche parente, elles arrivent 10 à 14 jours après la levée. C'est aussi le bon moment pour changer de pot.",
+          "en": "True leaves grow above or between the first two leaves and have the same shape as the adult plant’s leaves. In tomatoes, a close relative, they appear 10 to 14 days after seedlings emerge. This is also a good time to move to a bigger pot."
         },
         "sources": [
           {
@@ -274,34 +305,42 @@
       "id": "rempote",
       "icon": "pot",
       "title": {
-        "fr": "Donne-lui un pot plus grand"
+        "fr": "Donne-lui un pot plus grand",
+        "en": "Give it a bigger pot"
       },
       "text": {
-        "fr": "Quand les vraies feuilles sont là, change ton plant de pot. Prends un pot à peine plus large, troué au fond."
+        "fr": "Quand les vraies feuilles sont là, change ton plant de pot. Prends un pot à peine plus large, troué au fond.",
+        "en": "Move your seedling to a new pot when the true leaves appear. Choose a slightly wider pot with drainage holes."
       },
       "block": {
         "kind": "stepFlow",
         "items": [
           {
-            "fr": "Arrose le plant avant."
+            "fr": "Arrose le plant avant.",
+            "en": "Water the seedling first."
           },
           {
-            "fr": "Soulève la motte avec une cuillère."
+            "fr": "Soulève la motte avec une cuillère.",
+            "en": "Lift the root ball with a spoon."
           },
           {
-            "fr": "Tiens-le par une feuille, jamais par la tige."
+            "fr": "Tiens-le par une feuille, jamais par la tige.",
+            "en": "Hold it by a leaf, never the stem."
           },
           {
-            "fr": "Pose-le à la même hauteur qu'avant."
+            "fr": "Pose-le à la même hauteur qu'avant.",
+            "en": "Plant it at the same depth as before."
           },
           {
-            "fr": "Tasse doucement, puis arrose."
+            "fr": "Tasse doucement, puis arrose.",
+            "en": "Press gently, then water."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Le bon moment est l'arrivée des premières vraies feuilles : le plant est petit et reprend vite. Minnesota : un pot plus large de 2,5 à 5 cm. Johnny's : godet de 5 cm ou pot de 10 cm. RHS : pot de 13 cm quand les racines sortent par les trous. Un plant repousse une feuille perdue, pas son bourgeon."
+          "fr": "Le bon moment est l'arrivée des premières vraies feuilles : le plant est petit et reprend vite. Minnesota : un pot plus large de 2,5 à 5 cm. Johnny's : godet de 5 cm ou pot de 10 cm. RHS : pot de 13 cm quand les racines sortent par les trous. Un plant repousse une feuille perdue, pas son bourgeon.",
+          "en": "When the first true leaves appear, the seedling is still small and recovers quickly. Minnesota recommends a pot 2.5 to 5 cm wider. Johnny’s suggests a 5 cm cell or a 10 cm pot. The RHS recommends a 13 cm pot when roots emerge through the drainage holes. A seedling can replace a lost leaf but not its growing tip."
         },
         "sources": [
           {
@@ -334,7 +373,9 @@
       "image": "guide/les-premieres-semaines/rempote.webp"
     }
   ],
-  "related": ["que-faire-juste-apres-la-levee"],
+  "related": [
+    "que-faire-juste-apres-la-levee"
+  ],
   "tags": [
     "jeunes-plants",
     "rempotage",

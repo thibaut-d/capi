@@ -32,18 +32,22 @@
         "value": "5",
         "unit": "cm",
         "label": {
-          "fr": "de terre sèche : arrose"
+          "fr": "de terre sèche : arrose",
+          "en": "of dry soil means it’s time to water"
         }
       },
       "title": {
-        "fr": "Touche la terre chaque jour"
+        "fr": "Touche la terre chaque jour",
+        "en": "Feel the soil every day"
       },
       "text": {
-        "fr": "Chaque jour, enfonce ton doigt dans la terre du pot, jusqu'à la deuxième phalange. Si le bout du doigt ressort sec, c'est le moment d'arroser."
+        "fr": "Chaque jour, enfonce ton doigt dans la terre du pot, jusqu'à la deuxième phalange. Si le bout du doigt ressort sec, c'est le moment d'arroser.",
+        "en": "Each day, push a finger into the compost up to the second knuckle. If your fingertip comes out dry, it’s time to water."
       },
       "details": {
         "text": {
-          "fr": "L'extension de North Carolina A&T conseille de vérifier les légumes-fruits en pot chaque jour et d'arroser quand les 5 premiers centimètres sont secs au toucher ; elle donne ce test pour la tomate et l'aubergine. Pour le piment, elle demande une terre humide, jamais détrempée."
+          "fr": "L'extension de North Carolina A&T conseille de vérifier les légumes-fruits en pot chaque jour et d'arroser quand les 5 premiers centimètres sont secs au toucher ; elle donne ce test pour la tomate et l'aubergine. Pour le piment, elle demande une terre humide, jamais détrempée.",
+          "en": "North Carolina A&T Extension recommends checking fruiting vegetables in pots daily and watering when the top 5 cm feel dry. It gives this test for tomatoes and aubergines. For peppers, it recommends moist soil that never gets soggy."
         },
         "sources": [
           {
@@ -59,30 +63,36 @@
       "id": "arrose-au-pied",
       "icon": "pot",
       "title": {
-        "fr": "Arrose au pied, sans noyer"
+        "fr": "Arrose au pied, sans noyer",
+        "en": "Water at the base"
       },
       "text": {
-        "fr": "La terre doit rester humide, jamais détrempée. Arrose au pied de la plante, pas sur les feuilles."
+        "fr": "La terre doit rester humide, jamais détrempée. Arrose au pied de la plante, pas sur les feuilles.",
+        "en": "Keep the soil moist without soaking it. Water at the base of the plant and keep the leaves dry."
       },
       "block": {
         "kind": "doDont",
         "do": [
           {
-            "fr": "Arrose au pied, régulièrement."
+            "fr": "Arrose au pied, régulièrement.",
+            "en": "Water regularly at the base."
           }
         ],
         "dont": [
           {
-            "fr": "Ne mouille pas les feuilles."
+            "fr": "Ne mouille pas les feuilles.",
+            "en": "Keep water off the leaves."
           },
           {
-            "fr": "Ne laisse pas la terre détrempée."
+            "fr": "Ne laisse pas la terre détrempée.",
+            "en": "Don’t leave the soil soggy."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Une humidité régulière donne les meilleurs fruits ; un arrosage irrégulier favorise la pourriture du bout des fruits. Les feuilles mouillées tombent plus souvent malades, et la terre qui éclabousse peut porter des spores."
+          "fr": "Une humidité régulière donne les meilleurs fruits ; un arrosage irrégulier favorise la pourriture du bout des fruits. Les feuilles mouillées tombent plus souvent malades, et la terre qui éclabousse peut porter des spores.",
+          "en": "Steady moisture produces the best fruit. Irregular watering encourages blossom-end rot. Wet leaves are more prone to disease, and splashes of soil can carry spores."
         },
         "sources": [
           {
@@ -103,25 +113,30 @@
       "id": "feuilles-molles",
       "icon": "leaf",
       "title": {
-        "fr": "Feuilles molles ? Touche d'abord"
+        "fr": "Feuilles molles ? Touche d'abord",
+        "en": "Drooping leaves? Check the soil"
       },
       "text": {
-        "fr": "Des feuilles qui pendent peuvent venir d'un manque d'eau, ou d'un excès. Touche toujours la terre avant d'arroser."
+        "fr": "Des feuilles qui pendent peuvent venir d'un manque d'eau, ou d'un excès. Touche toujours la terre avant d'arroser.",
+        "en": "Leaves can droop from too little water or too much. Always feel the soil before watering."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Feuilles molles, terre sèche : arrose."
+            "fr": "Feuilles molles, terre sèche : arrose.",
+            "en": "If the leaves droop and the soil is dry, water the plant."
           },
           {
-            "fr": "Feuilles molles, terre mouillée : n'arrose pas, attends."
+            "fr": "Feuilles molles, terre mouillée : n'arrose pas, attends.",
+            "en": "If the leaves droop and the soil is wet, wait before watering."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Selon l'extension de Washington State, le signe de stress le plus courant est une plante qui flétrit, par manque ou par excès d'eau. Près des racines, la terre doit être humide et souple : ni sèche et friable, ni mouillée au point de goutter."
+          "fr": "Selon l'extension de Washington State, le signe de stress le plus courant est une plante qui flétrit, par manque ou par excès d'eau. Près des racines, la terre doit être humide et souple : ni sèche et friable, ni mouillée au point de goutter.",
+          "en": "Washington State Extension identifies wilting as the most common sign of stress from too much or too little water. Soil around the roots should feel moist and soft. It shouldn’t crumble from dryness or drip with water."
         },
         "sources": [
           {
@@ -139,29 +154,35 @@
       "figure": {
         "value": "2 à 3",
         "label": {
-          "fr": "fois par semaine"
+          "fr": "fois par semaine",
+          "en": "times a week"
         }
       },
       "title": {
-        "fr": "Retourne quelques feuilles"
+        "fr": "Retourne quelques feuilles",
+        "en": "Look under a few leaves"
       },
       "text": {
-        "fr": "Deux ou trois fois par semaine, regarde sous quelques feuilles. Les petites bêtes s'y cachent, et tu les arrêtes plus facilement quand elles sont encore peu nombreuses."
+        "fr": "Deux ou trois fois par semaine, regarde sous quelques feuilles. Les petites bêtes s'y cachent, et tu les arrêtes plus facilement quand elles sont encore peu nombreuses.",
+        "en": "Check the undersides of a few leaves two or three times a week. Pests hide there, and they’re easier to control while there are only a few."
       },
       "block": {
         "kind": "keyPoints",
         "items": [
           {
-            "fr": "Feuilles enroulées et collantes : des pucerons"
+            "fr": "Feuilles enroulées et collantes : des pucerons",
+            "en": "Curled, sticky leaves suggest aphids"
           },
           {
-            "fr": "Points pâles et fines toiles dessous : des acariens"
+            "fr": "Points pâles et fines toiles dessous : des acariens",
+            "en": "Pale spots and fine webs underneath suggest spider mites"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Washington State conseille d'inspecter les plants 2 à 3 fois par semaine. Les pucerons font enrouler les feuilles vers le bas et laissent un miellat collant ; les acariens piquent la feuille de points blanc-jaune le long de la nervure et tissent sous les feuilles, surtout par temps chaud et sec."
+          "fr": "Washington State conseille d'inspecter les plants 2 à 3 fois par semaine. Les pucerons font enrouler les feuilles vers le bas et laissent un miellat collant ; les acariens piquent la feuille de points blanc-jaune le long de la nervure et tissent sous les feuilles, surtout par temps chaud et sec.",
+          "en": "Washington State recommends checking plants 2 to 3 times a week. Aphids curl leaves downwards and leave sticky honeydew. Spider mites cause tiny whitish-yellow spots along the veins and spin webs underneath, especially in hot, dry weather."
         },
         "sources": [
           {
@@ -177,14 +198,17 @@
       "id": "jet-d-eau",
       "icon": "droplet",
       "title": {
-        "fr": "Chasse-les avec de l'eau"
+        "fr": "Chasse-les avec de l'eau",
+        "en": "Wash pests off with water"
       },
       "text": {
-        "fr": "Un jet d'eau fort fait tomber les pucerons et les acariens. Tu peux aussi écraser les pucerons entre tes doigts."
+        "fr": "Un jet d'eau fort fait tomber les pucerons et les acariens. Tu peux aussi écraser les pucerons entre tes doigts.",
+        "en": "A strong jet of water knocks off aphids and spider mites. You can also squash aphids between your fingers."
       },
       "details": {
         "text": {
-          "fr": "Washington State conseille le jet d'eau contre pucerons et acariens, et d'éviter les insecticides à large spectre, qui tuent aussi les coccinelles et les chrysopes. North Carolina A&T propose d'écraser les pucerons à la main ou d'utiliser un savon insecticide."
+          "fr": "Washington State conseille le jet d'eau contre pucerons et acariens, et d'éviter les insecticides à large spectre, qui tuent aussi les coccinelles et les chrysopes. North Carolina A&T propose d'écraser les pucerons à la main ou d'utiliser un savon insecticide.",
+          "en": "Washington State recommends a jet of water for aphids and spider mites. It advises avoiding broad-spectrum insecticides because they also kill ladybirds and lacewings. North Carolina A&T suggests squashing aphids by hand or using insecticidal soap."
         },
         "sources": [
           {
@@ -207,18 +231,22 @@
       "figure": {
         "value": "1",
         "label": {
-          "fr": "fois par semaine"
+          "fr": "fois par semaine",
+          "en": "time a week"
         }
       },
       "title": {
-        "fr": "Nourris une fois par semaine"
+        "fr": "Nourris une fois par semaine",
+        "en": "Feed once a week"
       },
       "text": {
-        "fr": "Un terreau neuf nourrit la plante environ deux semaines. Ensuite, mets un peu d'engrais liquide dans l'eau d'arrosage, une fois par semaine."
+        "fr": "Un terreau neuf nourrit la plante environ deux semaines. Ensuite, mets un peu d'engrais liquide dans l'eau d'arrosage, une fois par semaine.",
+        "en": "Fresh compost feeds the plant for about two weeks. After that, add a little liquid fertiliser to the water once a week."
       },
       "details": {
         "text": {
-          "fr": "Pour le piment en pot, North Carolina A&T donne un engrais soluble chaque semaine, équilibré avant la floraison, puis riche en potassium dès les premières fleurs. Trop d'azote donne une plante touffue et feuillue, lente à faire des fruits."
+          "fr": "Pour le piment en pot, North Carolina A&T donne un engrais soluble chaque semaine, équilibré avant la floraison, puis riche en potassium dès les premières fleurs. Trop d'azote donne une plante touffue et feuillue, lente à faire des fruits.",
+          "en": "For peppers in pots, North Carolina A&T recommends a soluble fertiliser each week. Use a balanced feed until flowering, then a potassium-rich feed as soon as the first flowers open. Too much nitrogen produces a bushy, leafy plant that is slow to fruit."
         },
         "sources": [
           {
@@ -239,25 +267,30 @@
       "id": "croissance",
       "icon": "ruler",
       "title": {
-        "fr": "Regarde comment il grandit"
+        "fr": "Regarde comment il grandit",
+        "en": "Watch how it grows"
       },
       "text": {
-        "fr": "Chaque semaine, compare ta plante à la semaine d'avant. Sa taille et la couleur de ses feuilles te disent si elle mange bien."
+        "fr": "Chaque semaine, compare ta plante à la semaine d'avant. Sa taille et la couleur de ses feuilles te disent si elle mange bien.",
+        "en": "Each week, compare your plant with the week before. Its size and leaf colour tell you how well it’s feeding."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Petite, feuilles pâles : pas assez d'engrais"
+            "fr": "Petite, feuilles pâles : pas assez d'engrais",
+            "en": "A small plant with pale leaves may need more feed"
           },
           {
-            "fr": "Grande, feuillue, sans fleurs : trop d'engrais"
+            "fr": "Grande, feuillue, sans fleurs : trop d'engrais",
+            "en": "A large, leafy plant without flowers may be getting too much feed"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Washington State lit un plant rabougri aux feuilles pâles comme un sol trop pauvre, et un plant vigoureux qui ne fleurit pas comme un excès d'engrais. L'université du Minnesota le confirme pour l'azote."
+          "fr": "Washington State lit un plant rabougri aux feuilles pâles comme un sol trop pauvre, et un plant vigoureux qui ne fleurit pas comme un excès d'engrais. L'université du Minnesota le confirme pour l'azote.",
+          "en": "Washington State links stunted growth and pale leaves to poor soil, and strong growth without flowers to excess fertiliser. The University of Minnesota reports the same pattern for nitrogen."
         },
         "sources": [
           {

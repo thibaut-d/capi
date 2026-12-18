@@ -32,25 +32,31 @@
       "id": "le-materiel",
       "icon": "pot",
       "title": {
-        "fr": "Prépare ton matériel"
+        "fr": "Prépare ton matériel",
+        "en": "Gather what you need"
       },
       "text": {
-        "fr": "Il te faut peu de choses, et un coin bien chaud."
+        "fr": "Il te faut peu de choses, et un coin bien chaud.",
+        "en": "You only need a few supplies and a warm spot."
       },
       "block": {
         "kind": "keyPoints",
         "items": [
           {
-            "fr": "Du terreau de semis, fin"
+            "fr": "Du terreau de semis, fin",
+            "en": "Fine seed compost"
           },
           {
-            "fr": "Un petit godet par graine"
+            "fr": "Un petit godet par graine",
+            "en": "One small pot per seed"
           },
           {
-            "fr": "Un tapis chauffant ou un coin chaud"
+            "fr": "Un tapis chauffant ou un coin chaud",
+            "en": "A heat mat or a warm spot"
           },
           {
-            "fr": "Un brumisateur"
+            "fr": "Un brumisateur",
+            "en": "A spray bottle"
           }
         ]
       },
@@ -60,14 +66,17 @@
       "id": "humidifie",
       "icon": "droplet",
       "title": {
-        "fr": "Humidifie le terreau"
+        "fr": "Humidifie le terreau",
+        "en": "Dampen the compost"
       },
       "text": {
-        "fr": "Mouille le terreau avant de semer. Il doit être comme une éponge essorée, jamais détrempé."
+        "fr": "Mouille le terreau avant de semer. Il doit être comme une éponge essorée, jamais détrempé.",
+        "en": "Moisten the compost before sowing. It should feel like a wrung-out sponge, never soggy."
       },
       "details": {
         "text": {
-          "fr": "Un terreau humide mais aéré : trop d'eau prive la graine d'air et la fait pourrir."
+          "fr": "Un terreau humide mais aéré : trop d'eau prive la graine d'air et la fait pourrir.",
+          "en": "Keep the compost moist and airy. Too much water cuts off the seed’s air supply and makes it rot."
         },
         "sources": [
           {
@@ -83,10 +92,12 @@
       "id": "une-graine",
       "icon": "leaf",
       "title": {
-        "fr": "Une graine par godet"
+        "fr": "Une graine par godet",
+        "en": "One seed per pot"
       },
       "text": {
-        "fr": "Pose une seule graine, à plat, au milieu du godet."
+        "fr": "Pose une seule graine, à plat, au milieu du godet.",
+        "en": "Lay one seed flat in the centre of each pot."
       },
       "image": "guide/semer-une-graine-de-piment/une-graine.webp"
     },
@@ -97,18 +108,22 @@
         "value": "6",
         "unit": "mm",
         "label": {
-          "fr": "de terreau par-dessus"
+          "fr": "de terreau par-dessus",
+          "en": "of compost on top"
         }
       },
       "title": {
-        "fr": "Recouvre d'environ 6 millimètres"
+        "fr": "Recouvre d'environ 6 millimètres",
+        "en": "Cover with about 6 millimetres"
       },
       "text": {
-        "fr": "Recouvre la graine d'une fine couche de terreau, puis tasse doucement du bout du doigt."
+        "fr": "Recouvre la graine d'une fine couche de terreau, puis tasse doucement du bout du doigt.",
+        "en": "Cover the seed with a thin layer of compost, then press gently with your fingertip."
       },
       "details": {
         "text": {
-          "fr": "L'université du Minnesota conseille de semer à un quart de pouce de profondeur, soit environ 6 mm. Le Chile Pepper Institute donne la même profondeur, un quart de pouce."
+          "fr": "L'université du Minnesota conseille de semer à un quart de pouce de profondeur, soit environ 6 mm. Le Chile Pepper Institute donne la même profondeur, un quart de pouce.",
+          "en": "The University of Minnesota recommends sowing a quarter of an inch deep, about 6 mm. The Chile Pepper Institute recommends the same depth."
         },
         "sources": [
           {
@@ -132,31 +147,37 @@
         "value": "25",
         "unit": "°C",
         "label": {
-          "fr": "dans le terreau"
+          "fr": "dans le terreau",
+          "en": "in the compost"
         }
       },
       "title": {
-        "fr": "Garde le godet au chaud"
+        "fr": "Garde le godet au chaud",
+        "en": "Keep the pot warm"
       },
       "text": {
-        "fr": "Brumise en pluie fine, puis pose le godet au chaud. Vise 25 °C dans le terreau."
+        "fr": "Brumise en pluie fine, puis pose le godet au chaud. Vise 25 °C dans le terreau.",
+        "en": "Mist gently, then put the pot somewhere warm. Aim for 25 °C in the compost."
       },
       "block": {
         "kind": "doDont",
         "do": [
           {
-            "fr": "Brumise en pluie fine."
+            "fr": "Brumise en pluie fine.",
+            "en": "Use a fine mist."
           }
         ],
         "dont": [
           {
-            "fr": "N'arrose pas à l'arrosoir : le jet déplace la graine."
+            "fr": "N'arrose pas à l'arrosoir : le jet déplace la graine.",
+            "en": "Avoid using a watering can. The flow can move the seed."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Une graine de piment germe en 8 jours environ entre 25 et 30 °C, en 13 jours à 20 °C et en 25 jours à 15 °C. ChilliChump vise 28 °C, un peu plus pour les habaneros."
+          "fr": "Une graine de piment germe en 8 jours environ entre 25 et 30 °C, en 13 jours à 20 °C et en 25 jours à 15 °C. ChilliChump vise 28 °C, un peu plus pour les habaneros.",
+          "en": "Pepper seeds take about 8 days to sprout at 25–30 °C, 13 days at 20 °C and 25 days at 15 °C. ChilliChump aims for 28 °C and a little warmer for habaneros."
         },
         "sources": [
           {
@@ -180,18 +201,22 @@
         "value": "1 à 4",
         "unit": "semaines",
         "label": {
-          "fr": "au chaud"
+          "fr": "au chaud",
+          "en": "in a warm spot"
         }
       },
       "title": {
-        "fr": "Patience, ça pousse"
+        "fr": "Patience, ça pousse",
+        "en": "Give it time"
       },
       "text": {
-        "fr": "Au chaud, compte une à quatre semaines. Plus le terreau est chaud, plus c'est rapide : garde-le chaud et humide, et attends."
+        "fr": "Au chaud, compte une à quatre semaines. Plus le terreau est chaud, plus c'est rapide : garde-le chaud et humide, et attends.",
+        "en": "In a warm spot, allow one to four weeks. Warmer compost speeds things up, so keep it warm and moist while you wait."
       },
       "details": {
         "text": {
-          "fr": "Chile Pepper Institute : 2 à 4 semaines selon la température du sol, jusqu'à 5 pour certains chinense. INRAE (poivron) : 8 jours à 25 ou 30 °C, 25 jours à 15 °C."
+          "fr": "Chile Pepper Institute : 2 à 4 semaines selon la température du sol, jusqu'à 5 pour certains chinense. INRAE (poivron) : 8 jours à 25 ou 30 °C, 25 jours à 15 °C.",
+          "en": "The Chile Pepper Institute suggests 2 to 4 weeks depending on soil temperature, and up to 5 for some chinense varieties. For sweet peppers, INRAE reports 8 days at 25 or 30 °C and 25 days at 15 °C."
         },
         "sources": [
           {

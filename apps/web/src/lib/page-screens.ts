@@ -30,6 +30,11 @@ export const imageSrc = (path: string) => /^(guide|organisms|things)\//.test(pat
   ? `/images/${path}`
   : `/images/varieties/${path}`;
 
+// Les anciennes fiches utilisent des unités françaises et des intervalles avec espaces insécables.
+const figureUnits = new Map<string, UiKey>([
+  ['jours', 'daysUnit'], ['semaines', 'weeksUnit'], ['mois', 'monthsUnit'], ['sur 5', 'outOfFive'],
+]);
+
 export function pageScreenViews(page: Page, lang: Lang, T: Translate, images: ImageEntry[], organisms: readonly Organism[] = []): ScreenView[] {
   const credit = (entry: ImageEntry) => {
     const source = imageCreditOf(entry, T as never);
@@ -44,6 +49,8 @@ export function pageScreenViews(page: Page, lang: Lang, T: Translate, images: Im
   };
   return page.screens.map((s): ScreenView => {
     const image = imageView(s.image);
+    const unit = s.figure?.unit;
+    const translatedUnit = lang === 'en' && unit ? figureUnits.get(unit) : undefined;
     const comparison = s.comparison?.flatMap((item) => {
       const photo = imageView(item.image);
       return photo ? [{ ...photo, label: frenchSpacing(p(item.label), lang) }] : [];
@@ -52,7 +59,11 @@ export function pageScreenViews(page: Page, lang: Lang, T: Translate, images: Im
       id: s.id,
       title: frenchSpacing(p(s.title), lang),
       text: p(s.text),
-      ...(s.figure ? { figure: { value: s.figure.value, ...(s.figure.unit ? { unit: s.figure.unit } : {}), label: p(s.figure.label) } } : {}),
+      ...(s.figure ? { figure: {
+        value: lang === 'en' ? s.figure.value.replace(/(\d)\s+à\s+(?=\d)/gu, '$1–') : s.figure.value,
+        ...(unit ? { unit: translatedUnit ? T(translatedUnit) : unit } : {}),
+        label: p(s.figure.label),
+      } } : {}),
       ...(image ? { image } : {}),
       ...(comparison?.length ? { comparison } : {}),
       ...(s.icon ? { icon: s.icon } : {}),

@@ -127,6 +127,7 @@ export const ui = {
     // — En chiffres —
     height: 'Hauteur', maturation: 'Maturation', potMin: 'Pot minimum', potRecommended: 'Pot recommandé',
     afterTransplant: 'après repiquage', afterSowing: 'après semis', forProducing: 'pour produire',
+    weeksUnit: 'semaines', monthsUnit: 'mois', outOfFive: 'sur 5',
     daysUnit: 'jours', daysShort: 'j',
 
     // — La plante —
@@ -336,6 +337,7 @@ export const ui = {
 
     height: 'Height', maturation: 'Time to fruit', potMin: 'Minimum pot', potRecommended: 'Recommended pot',
     afterTransplant: 'after transplanting', afterSowing: 'after sowing', forProducing: 'to bear fruit',
+    weeksUnit: 'weeks', monthsUnit: 'months', outOfFive: 'out of 5',
     daysUnit: 'days', daysShort: 'd',
 
     width: 'Width', habit: 'Habit', perennial: 'Lives several years', acceptsPruning: 'Takes pruning',

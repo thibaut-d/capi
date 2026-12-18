@@ -1,3 +1,4 @@
+import { t } from '../i18n/ui';
 import { describe, expect, it } from 'vitest';
 import type { ImageEntry } from '@capi/content';
 import { pageSchema } from '@capi/content/schemas';
@@ -70,4 +71,13 @@ describe('pageScreenViews', () => {
 
 describe('readingMinutes', () => {
   it('au moins une minute', () => expect(readingMinutes(page)).toBe(1));
+});
+
+it('traduit les chiffres de repli du parcours anglais et conserve le français', () => {
+  const example = pageSchema.parse({ ...page, screens: [
+    { ...page.screens[0], figure: { value: '1 à 4', unit: 'semaines', label: { fr: 'au chaud', en: 'in warmth' } } },
+    ...page.screens.slice(1),
+  ] });
+  expect(pageScreenViews(example, 'en', t('en'), [])[0]?.figure).toEqual({ value: '1–4', unit: 'weeks', label: 'in warmth' });
+  expect(pageScreenViews(example, 'fr', t('fr'), [])[0]?.figure).toEqual({ value: '1 à 4', unit: 'semaines', label: 'au chaud' });
 });
