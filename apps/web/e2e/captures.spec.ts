@@ -152,6 +152,7 @@ test('application : lieu et emplacements', async ({ page }) => {
   await expect(page.getByText('Libre')).toHaveCount(4);
   await page.getByRole('button', { name: 'Ouvrir l’emplacement 1' }).click();
   await page.getByRole('tab', { name: 'Catalogue' }).click();
+  await page.getByRole('searchbox').fill('QuickFire');
   await expect(page.getByRole('button', { name: 'QuickFire' })).toBeVisible();
   await shot(page, '20-app-lieu-emplacements');
 });

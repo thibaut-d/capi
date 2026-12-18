@@ -24,7 +24,9 @@ test('la fiche confirme le choix et mène à la liste conservée après navigati
   const envies = page.locator('section[aria-labelledby="interested-title"]');
   await expect(envies.getByRole('link', { name: 'Rawit', exact: true })).toBeVisible();
   const rawit = envies.getByRole('link', { name: 'Rawit', exact: true });
-  expect(await rawit.evaluate((element) => {
+  await expect(rawit.locator('img')).toHaveAttribute('src', /rawit/);
+  // Mesurer uniquement le nom, sans compter la vignette et son crédit.
+  expect(await rawit.getByText('Rawit', { exact: true }).evaluate((element) => {
     const text = document.createRange(); text.selectNodeContents(element);
     return text.getClientRects().length;
   })).toBe(1);

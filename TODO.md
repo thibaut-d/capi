@@ -7,17 +7,17 @@ quatre chantiers de fond. [Constats, maquette et critères](docs/product/parcour
 Cette liste précise la feuille de route du 13 décembre. Les anciennes cases ne
 remettent pas en cause les décisions déjà prises.
 
-- [ ] **Référencement** — restaurer l’indexation publique, contrôler le plan du site
+- [x] **Référencement** — restaurer l’indexation publique, contrôler le plan du site
   et refuser une préversion lors d’un envoi sur Brindilo. Garder le jardin hors index.
-- [ ] **Emplacements** — chercher, parcourir par lots, agir au niveau de la variété
+- [x] **Emplacements** — chercher, parcourir par lots, agir au niveau de la variété
   choisie. Annuler les choix invisibles après changement de liste ou de recherche,
   y compris au semis.
-- [ ] **Portraits** — reprendre les vignettes du catalogue, crédit et repli hors ligne
+- [x] **Portraits** — reprendre les vignettes du catalogue, crédit et repli hors ligne
   dans Mes graines, J’ai semé et les emplacements. Poursuivre les images manquantes
   dans [TODO-IMAGES](TODO-IMAGES.md).
-- [ ] **Plantes passées** — retrouver les cultures terminées, leurs événements et
+- [x] **Plantes passées** — retrouver les cultures terminées, leurs événements et
   leurs photos en lecture seule, y compris après la dernière culture.
-- [ ] **Photo** — afficher les noms localisés des plants, différencier deux plants
+- [x] **Photo** — afficher les noms localisés des plants, différencier deux plants
   d’une variété et écarter les cultures terminées.
 - [ ] **Familles** — reprendre le chantier 6 avec un inventaire des candidats et
   des homonymes, puis établir les liens dans les deux sens. [Douze pistes et un témoin](docs/product/familles-2026-12-18.tsv) relevés. Vérifier 7 Pot en premier.
