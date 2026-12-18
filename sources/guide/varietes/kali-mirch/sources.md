@@ -24,3 +24,8 @@ Espèce annoncée : non annoncée — à confirmer. SHU annoncés : 15,000 to 30
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://southdevonchillifarm.co.uk/products/kali-mirch) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Les deux fruits montrent le noir brillant avant maturité puis le rouge à maturité décrits par South Devon Chilli Farm.

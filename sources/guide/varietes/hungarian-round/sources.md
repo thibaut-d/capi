@@ -15,3 +15,7 @@ Origine hongroise revendiquée par le nom, mais la lignée commerciale vient d'u
 
 ## À chercher
 Une source hongroise (Szentesi cherry ?) ; photo libre.
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://tummelstachili.com/capsicum-annuum/hungarian-round/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.

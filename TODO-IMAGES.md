@@ -7841,3 +7841,85 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Piment Giant Yellow Scorpion jaune doré, froissé, en forme de lanterne
+
+## Trentième lot de portraits du catalogue · 19 décembre 2026
+
+### hj4-comets-tail-space/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment HJ4 Comets Tail Space rouge profond, long et torsadé
+
+### hj5-helix-nebula-space/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment HJ5 Helix Nebula Space rouge, très long et légèrement torsadé
+
+### hot-pops/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits fruits ronds du Hot Pops Purple, violets, jaunes et orange
+
+### hua-ruea/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Hua Ruea rouge vif, long, fin et arqué
+
+### hungarian-round/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Hungarian Round mûr, rouge et rond comme une petite pomme
+
+### icicle-istapp/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Icicle/Istapp blancs et effilés, dressés sur leur branche
+
+### iko-iko/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivron Iko Iko mûr, rouge orangé et lobé
+
+### jalape-ntilde-o-fooled-you/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Jalapeño Fooled You vert, allongé et charnu
+
+### jb-variegrande/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment JB Variegrande mûr, jaune orangé, rond comme une petite pomme
+
+### jinda-thai/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Jinda Thai rouge vif, mince et pointu
+
+### joes-round/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Joe’s Round mûrs, rouges et ronds
+
+### kali-mirch/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Kali Mirch longs et minces, l’un noir brillant et l’autre rouge mûr
+
+### keystone-resistant/hero.webp
+- Statut : done — public-domain · Robert L. Jarret (USDA, ARS)
+- Taille : 401 × 355
+- Sujet : Quatre poivrons Keystone Resistant Giant récoltés, rouges ou en cours de maturation
+
+### krakatoa/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Krakatoa rouge feu, coniques et pointus
+
+### large-orange-thai/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Large Orange Thai orange vif et allongé
+
+### lazzaretto-abruzzese/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Lazzaretto Abruzzese rouge mûr et allongé

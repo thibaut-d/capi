@@ -864,3 +864,28 @@ Le Campanilla est illustré par les fruits verts photographiés par Retama en Es
 - [Giant Orange Scorpion](../../packages/content/varieties/giant-orange-scorpion.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/giant-orange-scorpion-chilli-seeds/).
 - [Giant Yellow Cardi Scorpion](../../packages/content/varieties/giant-yellow-cardi.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/giant-yellow-cardi-chilli-seeds/).
 - [Giant Yellow Scorpion](../../packages/content/varieties/giant-yellow-scorpion.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/giant-yellow-scorpion-chilli/).
+
+## Trentième lot · 19 décembre 2026
+
+1 photo du domaine public et 15 portraits générés ajoutés sur les fiches. 1042 variétés sur 1417 disposent directement d’un portrait.
+
+Parmi les 375 fiches de variétés sans portrait direct, 11 renseignent les trois repères du fruit et 364 en laissent au moins un à documenter.
+
+Le Keystone Resistant est illustré par la photo de l’accession PI 617083, datée de 2006 et conservée par l’USDA. L’image est recadrée pour retirer l’étiquette et la règle. Pour le Kali Mirch, le portrait généré montre deux stades de maturation.
+
+- [HJ4 Comets Tail Space](../../packages/content/varieties/hj4-comets-tail-space.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/hj4-comets-tail-space-chilli-seeds/).
+- [HJ5 Helix Nebula Space](../../packages/content/varieties/hj5-helix-nebula-space.json) · [description du fruit](https://www.barney.dk/products/helix-nebula-space-c-annuum).
+- [Hot Pops Purple](../../packages/content/varieties/hot-pops.json) · [description du fruit](https://www.coqhot.com/shop/hot-pops-purple/).
+- [Hua Ruea](../../packages/content/varieties/hua-ruea.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/hua-ruea-chilli-seeds/).
+- [Hungarian Round](../../packages/content/varieties/hungarian-round.json) · [description du fruit](https://tummelstachili.com/capsicum-annuum/hungarian-round/).
+- [Icicle/Istapp](../../packages/content/varieties/icicle-istapp.json) · [description du fruit](https://tummelstachili.com/capsicum-baccatum/icicle-istapp/).
+- [Iko Iko](../../packages/content/varieties/iko-iko.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/iko-iko-sweet-pepper-seeds/).
+- [Jalapeño Fooled You](../../packages/content/varieties/jalape-ntilde-o-fooled-you.json) · [description du fruit](https://victoriananursery.co.uk/Chilli-Pepper-Seed-Jalapeo-Fooled-You/).
+- [JB Variegrande](../../packages/content/varieties/jb-variegrande.json) · [description du fruit](https://www.gorolchilli.cz/eshop/jb-variegrande-iso).
+- [Jinda Thai](../../packages/content/varieties/jinda-thai.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/jinda-thai-chilli-seeds/).
+- [Joe's Round](../../packages/content/varieties/joes-round.json) · [description du fruit](https://www.barney.dk/products/joes-round-c-annuum).
+- [Kali Mirch](../../packages/content/varieties/kali-mirch.json) · [description du fruit](https://southdevonchillifarm.co.uk/products/kali-mirch).
+- [Keystone Resistant](../../packages/content/varieties/keystone-resistant.json) · [photo et licence](https://npgsweb.ars-grin.gov/gringlobal/ImgDisplay?id=1034716).
+- [Krakatoa](../../packages/content/varieties/krakatoa.json) · [description du fruit](https://chililovers.nu/produkt/krakatoa-2/).
+- [Large Orange Thai](../../packages/content/varieties/large-orange-thai.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/large-orange-thai-chilli-seeds/).
+- [Lazzaretto Abruzzese](../../packages/content/varieties/lazzaretto-abruzzese.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/lazzaretto-abruzzese-chilli-seeds/).
