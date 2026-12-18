@@ -38,3 +38,8 @@ face au gel.
 ## Identification des fiches de novembre (2026-12-01)
 
 - [Référence d'identité](https://www.pepperfriends.org/dbpf/lista.asp) — C, collection de référence. Droits **inspiration seule**. Le titre imprimé donne la forme orange et le numéro CAP 867, déjà référencés. « Orange Andes » est un ancien nom de rangement de ce document.
+
+## Portrait et vérification du 18 décembre 2026
+
+- [Description morphologique lue](https://fataliiseeds.net/product/rocoto-orange-cap867/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait illustre la forme ronde, orange à maturité. [Packin Heat](https://www.packinheat.com.au/peppers/rocoto-orange-cap-867) décrit un fruit en forme de petite pomme. Droits **inspiration seule**.

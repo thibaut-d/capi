@@ -20,3 +20,8 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 100 000 
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 18 décembre 2026
+
+- [Description morphologique lue](https://www.coqhot.com/shop/pimenta-la-macarena/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- La description de la forme en goutte et de la couleur jaune orangé est corroborée par [Vreeken’s Zaden](https://www.vreeken.nl/en-eu/products/209251). Droits **inspiration seule**.

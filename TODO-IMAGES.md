@@ -7521,3 +7521,85 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Piment NuMex Heritage 6-4 vert, long et lisse, au stade de récolte.
+
+## Vingt-sixième lot de portraits du catalogue · 18 décembre 2026
+
+### okrasny-zvonek/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Okrasny Zvonek rouge vif, en forme de lampion.
+
+### orange-blob/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Orange Blob orange vif, trapu et couvert de plis profonds.
+
+### orange-dream/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Orange Dream orange vif, très rugueux, à pointe saillante.
+
+### peron/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Rocoto Peron rouge et rond.
+
+### pickles-blood/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Pickle’s Blood conique, cramoisi marbré de violet.
+
+### pimenta-de-cheiro-do-para/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petit piment Pimenta de Cheiro do Pará jaune vif, en forme de lanterne et pendant sur le plant.
+
+### pimenta-la-macarena/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Pimenta La Macarena jaune orangé, en forme de goutte.
+
+### pink-habanero/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Pink Habanero allongé, rose orangé doux.
+
+### pink-spiral-reaper/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Pink Spiral Reaper rouge carmin, allongé et bosselé.
+
+### pinot-noir-f1/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivron Pinot Noir F1 rouge violacé profond et de forme carrée.
+
+### piriz/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petit piment Piriz orange chaud, dodu et presque en cœur.
+
+### psypepper/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petit piment PsyPepper allongé, blanc nuancé de violet et de jaune, avec une petite pointe.
+
+### purple-smudge/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Gros poivron Purple Smudge Gold jaune doré, carré et marqué de violet foncé.
+
+### red-dd/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Red x DD rouge intense, allongé et dressé sur son pédoncule.
+
+### rocoto-mini-olive/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petit piment Rocoto Mini Olive rouge bordeaux et ovoïde comme une olive.
+
+### rocoto-orange-cap-867/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Rocoto Orange CAP 867 orange vif, rond comme une petite pomme.

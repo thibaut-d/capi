@@ -765,3 +765,28 @@ La photo de Miniature Chocolate Bell trouvée sur Wikimedia Commons correspond �
 - [Ninfadora](../../packages/content/varieties/ninfadora.json) · [description du fruit](https://www.coqhot.com/shop/ninfadora/).
 - [North Star F1](../../packages/content/varieties/north-star-f1.json) · [description du fruit](https://www.vreeken.nl/en/products/205970).
 - [NuMex Heritage 6-4](../../packages/content/varieties/numex-6-4-heritage.json) · [description du fruit](https://pubs.nmsu.edu/research/horticulture/RR792/index.html).
+
+## Vingt-sixième lot · 18 décembre 2026
+
+16 portraits générés ajoutés et signalés sur les fiches. La recherche par nom de variété n’a donné aucune photo libre dont l’identité soit confirmée pour ces 16 fiches. 979 variétés sur 1417 disposent directement d’un portrait.
+
+Parmi les 438 fiches de variétés sans portrait direct, 12 renseignent les trois repères du fruit et 426 en laissent au moins un à documenter.
+
+La photo Flickr de Pink Habanero est publiée avec tous droits réservés. La reconstitution suit la sélection douce décrite par Fatalii Seeds. Le portrait de Peruvian Creole est reporté. [Bjarne’s](https://www.barney.dk/products/peruvian-creole-c-baccatum) indique PI 393605. Le [catalogue de Vreeken](https://www.zaadgids.nl/upload/docs/01-Zaden-Groenten_en_Fruit.pdf#page=79) indique PI 593605. Droits **inspiration seule**.
+
+- [Okrasny Zvonek](../../packages/content/varieties/okrasny-zvonek.json) · [description du fruit](https://www.graines-baumaux.fr/306237-piment-okrasny-zvonek-c-baccatum.html).
+- [Orange Blob](../../packages/content/varieties/orange-blob.json) · [description du fruit](https://fataliiseeds.net/product/orange-blob/).
+- [Orange Dream](../../packages/content/varieties/orange-dream.json) · [description du fruit](https://www.passionpiment.com/product-page/orange-dream).
+- [Rocoto Peron](../../packages/content/varieties/peron.json) · [description du fruit](https://fataliiseeds.net/product/rocoto-peron/).
+- [Pickle's Blood](../../packages/content/varieties/pickles-blood.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/pickles-blood-chilli-seeds/).
+- [Pimenta de Cheiro do Pará](../../packages/content/varieties/pimenta-de-cheiro-do-para.json) · [description du fruit](https://fataliiseeds.net/product/pimenta-de-cheiro-do-para/).
+- [Pimenta La Macarena](../../packages/content/varieties/pimenta-la-macarena.json) · [description du fruit](https://www.coqhot.com/shop/pimenta-la-macarena/).
+- [Pink Habanero](../../packages/content/varieties/pink-habanero.json) · [description du fruit](https://fataliiseeds.net/product/pink-habanero/).
+- [Pink Spiral Reaper](../../packages/content/varieties/pink-spiral-reaper.json) · [description du fruit](https://www.gorolchilli.cz/eshop/pink-spiral-reaper).
+- [Pinot Noir F1](../../packages/content/varieties/pinot-noir-f1.json) · [description du fruit](https://chililovers.nu/produkt/pinot-noir-f1/).
+- [Piriz](../../packages/content/varieties/piriz.json) · [description du fruit](https://fataliiseeds.net/product/piriz/).
+- [PsyPepper](../../packages/content/varieties/psypepper.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/1044-semi-psypepper.html).
+- [Purple Smudge Gold](../../packages/content/varieties/purple-smudge.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/purple-smudge-gold-sweet-pepper-seeds/).
+- [Red x DD](../../packages/content/varieties/red-dd.json) · [description du fruit](https://tummelstachili.com/capsicum-chinense/red-x-dd/).
+- [Rocoto Mini Olive](../../packages/content/varieties/rocoto-mini-olive.json) · [description du fruit](https://southdevonchillifarm.co.uk/products/rocoto-mini-olive-chilli-seeds).
+- [Rocoto Orange (CAP 867)](../../packages/content/varieties/rocoto-orange-cap-867.json) · [description du fruit](https://fataliiseeds.net/product/rocoto-orange-cap867/).

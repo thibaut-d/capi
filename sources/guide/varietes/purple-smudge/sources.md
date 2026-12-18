@@ -31,3 +31,7 @@ Ce que disait la fiche `10-purple-smudge` : **Faux identifiant** : « 10 Purple 
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 18 décembre 2026
+
+- [Description morphologique lue](https://www.reddragonseeds.co.uk/shop/purple-smudge-gold-sweet-pepper-seeds/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.

@@ -10,3 +10,8 @@ Ce qu'on retient : Chinense effilé pêche-rose, « effectively heatless », par
   · Droits : **inspiration seule (© Fataliiseeds.net)**
   · Pages : fiche « Pink Habanero », « Chinense et baccatum sans piquant »
   · Ce qu'on y prend : classé « Mild » par Fatalii ; C. chinense ; extrait : « A habanero-family chinense with the aroma intact and the burn removed. The pods are elongated rather than lantern-shaped, ripening green through peach to a soft pink-orange, and they are effectively heatless — you can eat one whole and enjoy it. That is rarer than it sounds. The habanero perfume — floral, tropical, citrus, faintly sweet — normally arrives… »
+
+## Portrait et vérification du 18 décembre 2026
+
+- [Description morphologique lue](https://fataliiseeds.net/product/pink-habanero/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait suit la forme douce et allongée de Fatalii Seeds, corroborée par [Texas Hot Peppers](https://texashotpeppers.net/products/pink-habanero). La [photo homonyme de Peppermaid](https://www.flickr.com/photos/peppermaid/6135317175) est signalée « tous droits réservés ».
