@@ -2,7 +2,7 @@
 # Déploiement de main depuis le poste du propriétaire (Windows, Git Bash), sans la CI GitHub.
 #
 # Décision du propriétaire (2026-12-06) : pas d'abonnement payant aux minutes GitHub Actions.
-# Le gate se lance en local (AGENTS.md § 9) ; ce script construit origin/main en préversion dans
+# Le gate se lance en local (AGENTS.md § 9) ; ce script construit origin/main en production dans
 # une copie propre (git worktree sous tmp/, jamais le dossier de travail, où d'autres sessions ont
 # souvent des changements non commités) et l'envoie au VPS avec scripts/deploy-vps.sh, exécuté
 # dans un conteneur Alpine (rsync n'existe pas dans Git Bash). La clé reste sur le poste ; elle est
@@ -13,7 +13,7 @@
 # SKIP_BUILD=1 renvoie le dernier build de tmp/deploy-worktree sans reconstruire (envoi interrompu).
 # DEPLOY_SHA=<commit> construit ce commit (déjà poussé) au lieu de origin/main, par exemple le commit du dernier gate vert.
 # Variables facultatives : DEPLOY_HOST (brindilo.com), DEPLOY_KEY (~/.ssh/brindilo_deploy),
-# DEPLOY_KNOWN_HOSTS (~/.ssh/brindilo_known_hosts), SITE, STAGE (absente : préversion).
+# DEPLOY_KNOWN_HOSTS (~/.ssh/brindilo_known_hosts), SITE. Le site public exige STAGE=production.
 set -euo pipefail
 
 cd "$(dirname "$0")/.."
@@ -39,7 +39,12 @@ elif [ -z "${ROLLBACK_TO:-}" ]; then
     git worktree add -q --detach "$WT" "$SHA"
   fi
   echo "Construction de origin/main ($SHA) dans tmp/deploy-worktree"
-  (cd "$WT" && pnpm install --frozen-lockfile --silent && SITE="${SITE:-https://brindilo.com}" pnpm --filter web build)
+  (cd "$WT" && pnpm install --frozen-lockfile --silent && STAGE=production SITE="${SITE:-https://brindilo.com}" pnpm --filter web build)
+fi
+
+# Contrôler aussi les renvois SKIP_BUILD et les versions antérieures au garde-fou du serveur.
+if [ -z "${ROLLBACK_TO:-}" ]; then
+  bash scripts/check-public-build.sh "$WT/apps/web/dist"
 fi
 
 # Chemins Windows pour Docker Desktop ; MSYS_NO_PATHCONV empêche Git Bash de réécrire /repo, /keys…

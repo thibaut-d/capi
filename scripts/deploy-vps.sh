@@ -28,6 +28,9 @@ if [ -n "${ROLLBACK_TO:-}" ]; then
   RELEASE="$ROLLBACK_TO"
 else
   [ -f "$DIST/index.html" ] || { echo "Pas de $DIST/index.html : construire le site d'abord." >&2; exit 1; }
+  if [ "$DEPLOY_HOST" = brindilo.com ]; then
+    bash "$(dirname "$0")/check-public-build.sh" "$DIST"
+  fi
   RELEASE="$(date -u +%Y%m%dT%H%M%SZ)"
   # --link-dest : chemin ancré à la racine de /srv/brindilo, comme l’exige rrsync ; les fichiers identiques à la version en ligne deviennent des liens durs côté serveur.
   rsync -a --delete --rsh="$RSH" --link-dest=/current/ "$DIST/" "$REMOTE:releases/$RELEASE/"

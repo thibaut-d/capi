@@ -89,7 +89,7 @@ DevOps et les serveurs sont réservés à une session Opus (décision du propri�
 - **Déploiement depuis le poste (voie actuelle).** Décision du propriétaire, 2026-12-06 : pas
   d'abonnement payant aux minutes GitHub Actions ; les jobs de la CI ne démarrent plus (dépôt privé,
   quota gratuit épuisé). Après un gate local vert (AGENTS.md § 9) et un push sur `main` :
-  `bash scripts/deploy-local.sh`. Le script construit `origin/main` en préversion dans une copie
+  `bash scripts/deploy-local.sh`. Le script construit `origin/main` en production dans une copie
   propre (`tmp/deploy-worktree`, jamais le dossier de travail partagé par les sessions) puis lance
   `scripts/deploy-vps.sh` dans un conteneur Alpine (Docker Desktop requis : rsync n'existe pas dans
   Git Bash). Il lit la clé `~/.ssh/brindilo_deploy` et l'empreinte `~/.ssh/brindilo_known_hosts`
@@ -109,11 +109,10 @@ DevOps et les serveurs sont réservés à une session Opus (décision du propri�
 - URL publique : la variable de dépôt `SITE` vaut `https://brindilo.com` par défaut dans la CI ; en
   local, `SITE=https://brindilo.com pnpm --filter web build`. Sans elle, `astro.config.mjs` retombe
   sur `https://capi.example`.
-- **Préversion par défaut, mise en ligne explicite.** Tant que la variable de dépôt `STAGE` ne vaut
-  pas `production`, tout déploiement est une préversion invisible des moteurs : `noindex` sur chaque
-  page, `robots.txt` en `Disallow: /`, pas de plan du site. brindilo.com peut donc servir de préversion
-  pour tester sur téléphone sans rien exposer. Le gate de la CI construit toujours en `production`
-  (plan du site et budgets SEO vérifiés). La mise en ligne = poser `STAGE=production` le jour venu.
+- **Publication de Brindilo.** Depuis le 13 décembre 2026, le site public est indexable.
+  Le script local impose `STAGE=production` et vérifie avant transfert le plan du site,
+  les directives des robots et l’exclusion du jardin, même en cas de renvoi sans compilation.
+  Une compilation de développement sans cette variable reste une préversion locale.
 
 ## Licences
 
