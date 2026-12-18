@@ -19,15 +19,20 @@ remettent pas en cause les décisions déjà prises.
   leurs photos en lecture seule, y compris après la dernière culture.
 - [x] **Photo** — afficher les noms localisés des plants, différencier deux plants
   d’une variété et écarter les cultures terminées.
-- [ ] **Familles** — reprendre le chantier 6 avec un inventaire des candidats et
-  des homonymes, puis établir les liens dans les deux sens. [Douze pistes et un témoin](docs/product/familles-2026-12-18.tsv) relevés. Vérifier 7 Pot en premier.
-- [ ] **Assistant de culture** — confronter les cas de la [proposition](docs/superpowers/specs/2026-09-17-setup-advisor-design.md)
-  aux modèles disponibles. Trois cas décrits, un seul modèle disponible. Valider le parcours avant de construire l’écran.
-- [ ] **Précision des recommandations** — mesurer l’effet des hypothèses de saison,
-  semis anticipé, abri et lumière. [Premier test sur trois villes](scripts/audit-garden-verdicts.mjs) réalisé. Vérifier les sources sur l’abri en priorité.
-- [ ] **Traductions** — chiffrer les replis sur le français, commencer par le parcours
-  Commencer et les fiches les plus utiles, puis compléter le guide et les autres langues. Titres et résumés anglais des sept étapes livrés. Les corps restent à traduire.
-
+- [ ] **Familles** — [26 pistes et quatre témoins](docs/content/variety-families.json)
+  croisés avec les catalogues. [33 fiches 7 Pot triées](docs/content/variety-families-notes.md).
+  Rocoto recoupé par espèce, 52 candidats et un hybride à part. Vérifier les formes et les liens dans les deux sens.
+- [ ] **Assistant de culture** — [trois cas et parcours proposé](docs/product/parcours-2026-12-18.md).
+  Valider l’ordre des questions avant de construire l’écran.
+  - [ ] Corriger le seul modèle proposé. À 60 cm, il reste 14 cm au plant et aucune
+    variété de hauteur connue ne passe. Distinguer une étagère d’exemple d’une
+    installation compatible, sans inventer la puissance reçue ni l’autonomie.
+- [ ] **Précision des recommandations** — [abri, sources et tests séparés](docs/content/abri-notes.md).
+  Distinguer jour et nuit, printemps et automne avant tout changement des seuils.
+  Poursuivre les preuves sur le semis anticipé et les besoins en lumière.
+- [ ] **Traductions** — sept étapes de Commencer traduites, textes et descriptions
+  des images inclus. Continuer par les fiches citées, les renvois et les libellés de
+  sources, puis le reste du guide et les autres langues.
 
 ## Feuille de route validée le 2026-12-13
 
@@ -1262,10 +1267,10 @@ Starfish, Bode, Cheiro, Testanera, Jay's…).
 **Étapes.**
 1. [x] *(2026-09-27 : « famille »)* Trancher le nom avec le propriétaire, l'écrire dans `variety-card-structure.md` § 0.3 (à côté
    de la règle « une fiche par lignée », qui ne change pas).
-2. [ ] Lister les familles candidates par script (bases de nom de `variety-ids.json` croisées avec
+2. [x] *(18 décembre 2026, 26 pistes et quatre témoins)* Lister les familles candidates par script (bases de nom de `variety-ids.json` croisées avec
    `seed-catalogues-lineages.json` : nombre de fiches, de formes, de semenciers) →
    `docs/content/variety-families.json`.
-3. [ ] Trier à la main : vraie famille (le nom annonce quelque chose) vs homonymie ou couleur.
+3. [ ] Trier les vraies familles, les homonymes et les couleurs. [Premier tri de 7 Pot et Rocoto](docs/content/variety-families-notes.md).
 4. [ ] Écrire la structure de la fiche de famille (ce que le nom annonce · d'où ça vient · qui l'a
    travaillée · ce qui change entre les membres · fourchettes force et taille · membres · à ne pas
    confondre avec · sources), sur le même principe que la fiche variété : saisie une fois, carte et
