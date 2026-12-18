@@ -1,11 +1,11 @@
-import { useEffect, useId, useMemo, useState } from 'react';
+import { useId, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { judgeOutdoor, rankForProfile, type ClimateCity, type Mean, type Profile } from '@capi/domain';
 import type { VarietyIndexEntry } from '@capi/content';
 import { appLang, meansText, verdictLine } from '../engine/format';
 import { useEngine } from '../engine/useEngine';
 import { CityPicker } from './profile/CityPicker';
-import type { Portrait } from '../../lib/variety-card';
+import { usePortraits } from './GardenPortrait';
 import { EngineCard } from './profile/EngineCard';
 import { ProfileChips, type ChipPanel } from './profile/ProfileChips';
 
@@ -23,20 +23,7 @@ export function ChezMoiScreen() {
   const { status, data, profile, city, saveProfile } = useEngine();
   const [open, setOpen] = useState<ChipPanel | null>(null);
 
-  // L'absence du manifeste ne doit jamais bloquer les verdicts, même hors ligne.
-  const [portraits, setPortraits] = useState<Record<string, Portrait>>({});
-  const hasCity = !!city;
-  useEffect(() => {
-    if (!hasCity) return;
-    const controller = new AbortController();
-    fetch('/app/portraits.json', { signal: controller.signal })
-      .then(async (response) => {
-        if (response.ok) setPortraits(await response.json() as Record<string, Portrait>);
-      })
-      .catch(() => { /* Les cartes restent lisibles sans photo. */ });
-    return () => controller.abort();
-  }, [hasCity]);
-
+  const portraits = usePortraits(!!city);
   const byId = useMemo(() => new Map((data?.varieties ?? []).map((v) => [v.id, v])), [data]);
   const ranked = useMemo(() => {
     if (!data || !city || !profile) return undefined;

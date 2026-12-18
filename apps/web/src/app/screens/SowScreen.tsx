@@ -1,6 +1,8 @@
+import { searchEntries } from './gardenSearch';
+import { GardenPortrait, usePortraits } from './GardenPortrait';
 import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { searchVarieties, type Plant, type PlantRepo, type SearchEntry, type SeedRepo } from '@capi/domain';
+import { searchVarieties, type Plant, type PlantRepo, type SeedRepo } from '@capi/domain';
 import type { VarietyIndexEntry } from '@capi/content';
 import { gardenRepo } from '../repos';
 
@@ -11,17 +13,6 @@ const loadVarieties = async (): Promise<VarietyIndexEntry[]> => {
   if (!response.ok) throw new Error(String(response.status));
   return response.json() as Promise<VarietyIndexEntry[]>;
 };
-
-const searchEntries = (items: VarietyIndexEntry[]): SearchEntry[] => items
-  .filter((item) => item.kind === 'variety')
-  .map((item) => ({
-    id: item.id,
-    kind: 'variety',
-    names: Object.values(item.name).filter((name): name is string => Boolean(name)),
-    aliases: item.aliases ?? [],
-    forms: item.forms ?? [],
-    taste: item.scores.taste,
-  }));
 
 export function SowScreen({
   plantRepo = gardenRepo,
@@ -35,6 +26,7 @@ export function SowScreen({
   onSaved: (plant: Plant) => void;
 }) {
   const { t, i18n } = useTranslation();
+  const portraits = usePortraits();
   const [tab, setTab] = useState<Tab>('owned');
   const [seeds, setSeeds] = useState<Awaited<ReturnType<SeedRepo['list']>>>([]);
   const [varieties, setVarieties] = useState<VarietyIndexEntry[]>([]);
@@ -80,12 +72,15 @@ export function SowScreen({
       <h1 id="sow-title" className="text-display">{t('sow.title')}</h1>
       <div className="sow__tabs" role="tablist" aria-label={t('sow.chooseVariety')}>
         {(['owned', 'interested', 'catalogue'] as const).map((value) => (
-          <button key={value} type="button" role="tab" aria-selected={tab === value} onClick={() => setTab(value)}>{t(`sow.tabs.${value}`)}</button>
+          <button key={value} type="button" role="tab" aria-selected={tab === value} onClick={() => { setTab(value); setSelectedId(undefined); }}>{t(`sow.tabs.${value}`)}</button>
         ))}
       </div>
-      {tab === 'catalogue' ? <label>{t('sow.search')}<input value={query} onChange={(event) => setQuery(event.target.value)} /></label> : null}
+      {tab === 'catalogue' ? <label>{t('sow.search')}<input value={query} onChange={(event) => { setQuery(event.target.value); setSelectedId(undefined); }} /></label> : null}
       <div className="sow__varieties">
-        {visible.map((variety) => <button key={variety.id} type="button" aria-pressed={selectedId === variety.id} onClick={() => choose(variety.id)}>{pickName(variety)}</button>)}
+        {visible.map((variety) => <button key={variety.id} type="button" aria-pressed={selectedId === variety.id} onClick={() => choose(variety.id)} aria-label={pickName(variety)}>
+          {portraits[variety.id] && <GardenPortrait portrait={portraits[variety.id]!} />}
+          <span>{pickName(variety)}</span>
+        </button>)}
         {visible.length === 0 ? <p className="text-muted">{t('sow.empty')}</p> : null}
       </div>
       <label>{t('sow.other')}<input value={customVariety} maxLength={80} onChange={(event) => { setCustomVariety(event.target.value); setSelectedId(undefined); }} /></label>

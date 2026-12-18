@@ -899,7 +899,7 @@ a.step-card__title:focus-visible::after { outline: 3px solid var(--color-accent-
 .seed-controls__feedback:not(:empty) { margin-top: var(--space-xs); font-weight: 700; }
 .seed-controls__link { display: inline-flex; align-items: center; min-height: 2.75rem; font-size: var(--font-size-sm); font-weight: 700; }
 .seeds-list > li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-sm); }
-.seeds-list a { display: block; flex: 1 1 10rem; min-width: 0; }
+.seeds-list a { display: flex; align-items: center; flex: 1 1 11rem; min-width: 0; }
 .setups-list a { display: block; }
 .seeds-list button { min-height: 2.75rem; padding: var(--space-xs) var(--space-sm); border: 1px solid var(--color-control); border-radius: var(--radius-sm); background: transparent; color: var(--color-ink); font: inherit; font-size: var(--font-size-sm); font-weight: 700; cursor: pointer; max-width: 100%; }
 .sow, .split { max-width: 42rem; }
@@ -937,15 +937,29 @@ a.step-card__title:focus-visible::after { outline: 3px solid var(--color-accent-
 .plant-screen select { min-height: 2.75rem; padding: var(--space-xs); font: inherit; }
 .setup-screen { max-width: 54rem; }
 .slots-grid { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: var(--space-sm); margin: 0; padding: 0; }
-.slot-card button, .slot-sheet__varieties button { width: 100%; min-height: 5rem; display: grid; gap: var(--space-xs); text-align: left; border: 0; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.slot-card button, .slot-choice__select { width: 100%; min-height: 5rem; display: grid; gap: var(--space-xs); text-align: left; border: 0; background: transparent; color: inherit; font: inherit; cursor: pointer; }
 .slot-card strong { font-size: var(--font-size-md); }
 .slot-sheet__varieties strong { font-size: var(--font-size-lg); }
 .slot-sheet { padding: var(--space-md) 0; border-block: 2px solid var(--color-ink); }
 .slot-sheet__head, .slot-sheet__actions { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-xs); }
 .slot-sheet__head button, .slot-sheet__actions button, .slot-sheet > button { min-height: 2.75rem; padding: var(--space-xs) var(--space-sm); border: 1px solid var(--color-control); border-radius: var(--radius-sm); background: transparent; color: var(--color-ink); font: inherit; font-size: var(--font-size-sm); font-weight: 700; cursor: pointer; }
-.slot-sheet__varieties { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: var(--space-xs); }
-.slot-sheet__varieties button { padding: var(--space-sm); border: 1px solid var(--color-rule); border-radius: var(--radius-sm); }
-.slot-sheet__varieties button[aria-pressed='true'] { background: var(--color-ink); border-color: var(--color-ink); color: var(--color-surface); }
+.slot-sheet__varieties { display: grid; gap: var(--space-sm); }
+.slot-choice .slot-choice__select, .sow__varieties button {
+  display: flex; align-items: center; gap: var(--space-sm); width: 100%; text-align: left; overflow-wrap: anywhere;
+}
+.slot-choice { scroll-margin-block: .5rem 6rem; }
+.slot-choice__select > span:last-child { display: grid; gap: .25rem; }
+.slot-sheet__actions { padding-block: .5rem; gap: .5rem; justify-content: start; }
+.slot-sheet__actions a, .past-plants a { display: flex; align-items: center; min-height: 2.75rem; }
+.past-plants a { justify-content: space-between; gap: .5rem; flex-wrap: wrap; border-bottom: 1px solid var(--color-rule); }
+.past-plants time { font-size: 1rem; color: var(--color-ink-muted); }
+.sow__varieties .garden-portrait, .seeds-list .garden-portrait, .slot-choice .garden-portrait {
+  display: block; flex: 0 0 5.5rem; align-self: center;
+}
+.garden-portrait .vcard__thumb { aspect-ratio: 1; }
+.garden-portrait .image-credit { right: .2rem; bottom: .2rem; max-width: calc(100% - .4rem); line-height: 1.25; text-align: right; }
+.slot-choice__select { padding: var(--space-sm); border: 1px solid var(--color-rule); border-radius: var(--radius-sm); }
+.slot-choice__select[aria-pressed='true'] { background: var(--color-ink); border-color: var(--color-ink); color: var(--color-surface); }
 .compare-bar { position: fixed; z-index: 20; left: 50%; bottom: var(--dock-bottom); transform: translateX(-50%); width: min(22rem, calc(100% - 2 * var(--space-md))); padding: var(--space-sm) var(--space-md); border-radius: var(--radius-sm); background: var(--color-ink); text-align: center; }
 .compare-bar a { color: var(--color-surface); font-weight: 700; }
 .compare-cards { display: grid; grid-auto-flow: column; grid-auto-columns: min(62vw, 22rem); gap: var(--space-md); overflow-x: auto; scroll-snap-type: x mandatory; padding: var(--space-xs) var(--space-xs) var(--space-lg); }
@@ -1021,7 +1035,6 @@ html:has(.profile-dialog[open]) { overflow: hidden; }
 .chez-moi .vcard__top { gap: .75rem; align-items: center; }
 .chez-moi .vcard__link { max-width: 100%; overflow-wrap: anywhere; hyphens: auto; }
 .chez-moi .vcard__thumb { width: clamp(5.5rem, 29vw, 7.5rem); height: auto; aspect-ratio: 1; }
-.chez-moi .image-credit { right: .2rem; bottom: .2rem; max-width: calc(100% - .4rem); line-height: 1.25; text-align: right; }
 .chez-moi .vcard__scores { gap: .25rem; }
 .chez-moi .rating-row { column-gap: .25rem; }
 .chez-moi .rating-row__dot { width: 1rem; height: 1rem; margin-right: 2px; }

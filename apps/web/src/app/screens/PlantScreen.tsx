@@ -71,6 +71,7 @@ export function PlantScreen({
   const finish = async () => { await plants.end(plantId, endReason, new Date().toISOString()); onEnded(); };
 
   if (!plant) return <p>{t('plant.loading')}</p>;
+  const ended = plant.status === 'ended';
   const currentPhase = [...phases].reverse().find((phase) => !phase.endedAt);
   const currentSetup = setupRecords.find((setup) => setup.id === currentPhase?.setupId);
   const entry = engine.data?.varieties.find((variety) => variety.id === plant.varietyId);
@@ -83,11 +84,13 @@ export function PlantScreen({
 
   return (
     <section className="stack plant-screen" aria-labelledby="plant-title">
-      <header><h1 id="plant-title" className="text-display">{name}</h1><p>{t('plant.age', { count: plantAgeDays(plant, all, new Date()) ?? 0 })}</p>{judgement ? <p className="callout"><VerdictIcon verdict={judgement.verdict} /><span>{verdictText(t, judgement.verdict, judgement.estimated)} {reason}</span></p> : null}</header>
+      <header><h1 id="plant-title" className="text-display">{name}</h1><p>{t('plant.age', { count: plantAgeDays(plant, all, plant.endedAt ? new Date(plant.endedAt) : new Date()) ?? 0 })}</p>{!ended && judgement ? <p className="callout"><VerdictIcon verdict={judgement.verdict} /><span>{verdictText(t, judgement.verdict, judgement.estimated)} {reason}</span></p> : null}</header>
       {currentSetup && <p>{currentSetup.name}</p>}
+      {ended ? <p className="text-muted">{t('garden.ended')}</p> : <>
       <a href={`/${appLang(i18n.language)}/guide/mon-plant-a-un-probleme/`}>{t('journey.doctor')}</a>
       <a className="button" href={`/app/photo?plant=${plant.id}`}>{t('photo.take')}</a>
       <section className="stack" aria-labelledby="moments-title"><h2 id="moments-title">{t('plant.moments')}</h2><div className="plant-screen__moments">{MOMENTS.map((kind) => kind === 'harvest' ? <span className="plant-screen__harvest" key={kind}><button type="button" onClick={() => void moment(kind)}>{t(`plant.moment.${kind}`, { count: harvest })}</button><button type="button" aria-label={t('sow.less')} onClick={() => setHarvest((count) => Math.max(1, count - 1))}>{t('sow.minusIcon')}</button><button type="button" aria-label={t('sow.more')} onClick={() => setHarvest((count) => count + 1)}>{t('sow.plusIcon')}</button></span> : <button type="button" key={kind} onClick={() => void moment(kind)}>{t(`plant.moment.${kind}`)}</button>)}</div></section>
+      </>}
       <section className="stack" aria-labelledby="timeline-title"><h2 id="timeline-title">{t('plant.timeline')}</h2><ol className="plant-screen__timeline">{timeline.map((item) => <li key={`${item.type}-${item.item.id}`}>{item.type === 'photo' ? <img src={urls[item.item.id]} alt="" /> : <strong>{item.item.kind === 'harvest' && typeof item.item.data.count === 'number'
           ? t('plant.moment.harvest', { count: item.item.data.count })
           : t(`plant.event.${item.item.kind}`)}</strong>}<time dateTime={item.item.at}>{new Intl.DateTimeFormat(appLang(i18n.language), { dateStyle: 'medium' }).format(new Date(item.item.at))}</time></li>)}</ol></section>

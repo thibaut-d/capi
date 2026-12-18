@@ -1,3 +1,4 @@
+import { usePlantNames } from './usePlantNames';
 import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 // Le lien vers une plante passe par le routeur client : `/app/plantes/<id>` n'a pas de page sur le
@@ -35,21 +36,17 @@ export function PlantsWall({ plants, photos = photoRepo, seedsRepo = gardenRepo,
     });
   }, [engine.city, engine.data, engine.profile]);
   const reminder = reminderLine(seeds, active, calendars, now);
-  const nameOf = (plant: Plant) => {
-    if (plant.customVariety) return plant.customVariety;
-    const name = plant.varietyId ? varieties.get(plant.varietyId)?.name : undefined;
-    return i18n.resolvedLanguage === 'en' ? (name?.en ?? name?.fr ?? plant.varietyId) : (name?.fr ?? plant.varietyId);
-  };
+  const names = usePlantNames(active);
 
   return (
     <section className="stack wall" aria-labelledby="wall-title">
       <h1 id="wall-title" className="text-display">{t('wall.title')}</h1>
-      {reminder ? <p className="callout wall__reminder">{t(reminder.key, { name: varieties.get(reminder.params.varietyId)?.name.fr ?? reminder.params.varietyId })}</p> : null}
+      {reminder ? <p className="callout wall__reminder">{t(reminder.key, { name: varieties.get(reminder.params.varietyId)?.name[i18n.resolvedLanguage === 'en' ? 'en' : 'fr'] ?? varieties.get(reminder.params.varietyId)?.name.fr ?? t('plant.unknown') })}</p> : null}
       <div className="wall__actions"><a className="button" href="/app/photo">{t('wall.photo')}</a><a className="button" href="/app/semer">{t('sow.title')}</a></div>
       <ul className="wall__grid">
         {active.map((plant) => {
           const age = plantAgeDays(plant, plants, now);
-          return <li key={plant.id} className="card wall__plant"><Link to="/app/plantes/$plantId" params={{ plantId: plant.id }}>{thumbs[plant.id] ? <img src={thumbs[plant.id]} alt="" /> : <span className="wall__fallback" aria-hidden="true"><span className="icon" data-icon="leaf" /></span>}<strong>{nameOf(plant)}</strong>{age === null ? null : <span>{t('wall.age', { count: age })}</span>}</Link></li>;
+          return <li key={plant.id} className="card wall__plant"><Link to="/app/plantes/$plantId" params={{ plantId: plant.id }}>{thumbs[plant.id] ? <img src={thumbs[plant.id]} alt="" /> : <span className="wall__fallback" aria-hidden="true"><span className="icon" data-icon="leaf" /></span>}<strong>{names.get(plant.id)}</strong>{age === null ? null : <span>{t('wall.age', { count: age })}</span>}</Link></li>;
         })}
       </ul>
     </section>

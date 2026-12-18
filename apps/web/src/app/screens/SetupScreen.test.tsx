@@ -61,6 +61,14 @@ describe('SetupScreen', () => {
     expect(await screen.findAllByText('Libre')).toHaveLength(4);
     await user.click(screen.getByRole('button', { name: 'Ouvrir l’emplacement 1' }));
     await user.click(screen.getByRole('button', { name: 'QuickFire' }));
+    await user.click(screen.getByRole('tab', { name: 'Envies' }));
+    expect(screen.queryByRole('button', { name: 'Ajouter aux candidats' })).toBeNull();
+    await user.click(screen.getByRole('tab', { name: 'Catalogue' }));
+    await user.click(screen.getByRole('button', { name: 'QuickFire' }));
+    await user.type(screen.getByRole('searchbox'), 'zzzz');
+    expect(screen.queryByRole('button', { name: 'Prévu' })).toBeNull();
+    await user.clear(screen.getByRole('searchbox'));
+    await user.click(screen.getByRole('button', { name: 'QuickFire' }));
     await user.click(screen.getByRole('button', { name: 'Ajouter aux candidats' }));
     expect(await screen.findByText('En réflexion')).toBeInTheDocument();
 

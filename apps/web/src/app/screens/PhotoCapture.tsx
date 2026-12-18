@@ -1,3 +1,4 @@
+import { usePlantNames } from './usePlantNames';
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import type { PhotoRepo, Plant, PlantRepo } from '@capi/domain';
@@ -42,12 +43,12 @@ export function PhotoCapture({
       setError(t(key));
     }
   };
-  const name = (plant: Plant) => plant.nickname ?? plant.customVariety ?? plant.varietyId ?? t('plant.unknown');
+  const names = usePlantNames(active);
 
   return (
     <section className="stack photo-capture" aria-labelledby="photo-title">
       <h1 id="photo-title" className="text-display">{t('photo.title')}</h1>
-      {active.length > 1 ? <div className="photo-capture__plants">{active.map((plant) => <button type="button" key={plant.id} aria-pressed={selected === plant.id} onClick={() => setSelected(plant.id)}>{name(plant)}</button>)}</div> : null}
+      {active.length > 1 ? <div className="photo-capture__plants">{active.map((plant) => <button type="button" key={plant.id} aria-pressed={selected === plant.id} onClick={() => setSelected(plant.id)}>{names.get(plant.id)}</button>)}</div> : null}
       {active.length === 0 ? <p className="empty-state">{t('photo.noPlant')} <a className="button" href="/app/semer">{t('photo.sowFirst')}</a></p> : null}
       {selected ? <label className="button photo-capture__pick">{t('photo.take')}<input type="file" accept="image/*" capture="environment" onChange={(event) => void save(event.target.files?.[0])} /></label> : null}
       {error ? <p role="alert">{error}</p> : null}
