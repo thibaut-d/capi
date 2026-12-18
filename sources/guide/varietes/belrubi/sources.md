@@ -20,3 +20,8 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chi
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 18 décembre 2026
+
+- [Description morphologique lue](https://www.ipcb.pt/media/zykijjjk/35.pdf#page=28) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait reprend la forme du fruit de droite dans la figure 1 d’Agroforum. La [fiche de Semillas Batlle](https://semillasbatlle.com/productosbatlle/seeds/horticultural-seeds/pepper/belrubi-chilli-pepper/) confirme les dimensions. Droits **inspiration seule**.

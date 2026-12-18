@@ -7685,3 +7685,80 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Piment Wrinkled Old Man rouge, fripé et allongé.
+
+## Vingt-huitième lot de portraits du catalogue · 18 décembre 2026
+
+### 7-pot-lobotomy/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment 7 Pot Lobotomy jaune vif, allongé et étroit
+
+### africansk/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Africansk rouge, conique et légèrement pointu
+
+### aji-huanuco/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Aji Huánuco rouge vif, allongé et lisse
+
+### antalya-dan/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Antalya Dan rouge et brillant, long et effilé
+
+### bella-pianta/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Bella Pianta rouge, effilé et ridé
+
+### belrubi/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Belrubi rouge, allongé et pointu
+
+### big-red-mojo/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Gros piment Big Red Mojo rouge profond à la peau bosselée
+
+### bonnet-bell-hot/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petit piment Bonnet Bell Hot jaune orangé en forme de poivron
+
+### borg-9-chocolat-pheno-b/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Borg 9 Chocolat Pheno B brun, rugueux et prolongé d’une petite pointe
+
+### btr-the-end/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment BTR × The End rouge, allongé, tordu et très ridé
+
+### burundi-pheno-3/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Burundi Pheno 3 rouge sombre, étroit et arrondi au bout
+
+### catarina/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petit piment Catarina rouge vif, ovale et légèrement pointu
+
+### cha-cha/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Cha Cha ronds, orange, dressés sur leur branche
+
+### cheiro-recife/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Cheiro Recife ronds et rouges, dressés sur leur branche
+
+### chicanna/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Chicanna mûr, rouge, fin et allongé

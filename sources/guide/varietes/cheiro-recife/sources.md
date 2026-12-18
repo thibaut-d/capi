@@ -28,3 +28,7 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 80,000�
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 18 décembre 2026
+
+- [Description morphologique lue](https://tummelstachili.com/capsicum-chinense/cheiro-recife/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.

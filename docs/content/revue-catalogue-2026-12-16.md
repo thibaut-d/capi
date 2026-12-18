@@ -815,3 +815,27 @@ Pour Rocoto Rio Huallaga, la photo de culture repérée sert de repère visuel. 
 - [Why Not](../../packages/content/varieties/why-not.json) · [description du fruit](https://fataliiseeds.net/product/why-not/).
 - [Wild Purple Guatemala](../../packages/content/varieties/wild-purple-guatemala.json) · [description du fruit](https://fataliiseeds.net/product/wild-purple-guatemala/).
 - [Wrinkled Old Man](../../packages/content/varieties/wrinkled-old-man.json) · [description du fruit](https://www.barney.dk/products/wrinkled-old-man-c-annuum).
+
+## Vingt-huitième lot · 18 décembre 2026
+
+15 portraits générés ajoutés et signalés sur les fiches. La recherche par nom de variété n’a donné aucune photo libre dont l’identité soit confirmée pour ces 15 fiches. 1010 variétés sur 1417 disposent directement d’un portrait.
+
+Parmi les 407 fiches de variétés sans portrait direct, 12 renseignent les trois repères du fruit et 395 en laissent au moins un à documenter.
+
+Le portrait du 7 Pot Lobotomy montre la sélection jaune. Celui du Catarina montre le fruit frais mûr, rouge vif, décrit par Larousse Cocina.
+
+- [7 Pot Lobotomy](../../packages/content/varieties/7-pot-lobotomy.json) · [description du fruit](https://www.packinheat.com.au/peppers/7-pot-lobotomy-yellow).
+- [Africansk](../../packages/content/varieties/africansk.json) · [description du fruit](https://chilibaron.ch/produkt/africansk-chilisamen-2/).
+- [Aji Huánuco](../../packages/content/varieties/aji-huanuco.json) · [description du fruit](https://chilibaron.ch/produkt/aji-huanuco-chilisamen-2/).
+- [Antalya Dan](../../packages/content/varieties/antalya-dan.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/antalya-dan-chilli-seeds/).
+- [Bella Pianta](../../packages/content/varieties/bella-pianta.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/1093-semi-bella-pianta.html).
+- [Belrubi](../../packages/content/varieties/belrubi.json) · [description du fruit](https://www.ipcb.pt/media/zykijjjk/35.pdf#page=28).
+- [Big Red Mojo](../../packages/content/varieties/big-red-mojo.json) · [description du fruit](https://chililovers.nu/produkt/big-red-mojo/).
+- [Bonnet Bell Hot](../../packages/content/varieties/bonnet-bell-hot.json) · [description du fruit](https://www.barney.dk/products/bonnet-bell-hot-c-annuum-x-c-chinense).
+- [Borg 9 Chocolat Pheno B](../../packages/content/varieties/borg-9-chocolat-pheno-b.json) · [description du fruit](https://www.passionpiment.com/product-page/borg9-chocolat-pheno-b).
+- [BTR x The End](../../packages/content/varieties/btr-the-end.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/btr-x-the-end-chilli-seeds/).
+- [Burundi Pheno 3](../../packages/content/varieties/burundi-pheno-3.json) · [description du fruit](https://www.gorolchilli.cz/eshop/burundi).
+- [Catarina](../../packages/content/varieties/catarina.json) · [description du fruit](https://laroussecocina.mx/palabra/chile-catarina/).
+- [Cha Cha](../../packages/content/varieties/cha-cha.json) · [description du fruit](https://tummelstachili.com/capsicum-annuum/cha-cha/).
+- [Cheiro Recife](../../packages/content/varieties/cheiro-recife.json) · [description du fruit](https://tummelstachili.com/capsicum-chinense/cheiro-recife/).
+- [Chicanna](../../packages/content/varieties/chicanna.json) · [description du fruit](https://www.barney.dk/products/chicanna-purple-c-annuum).
