@@ -1,10 +1,11 @@
-import { useId, useMemo, useState } from 'react';
+import { useEffect, useId, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { judgeOutdoor, rankForProfile, type ClimateCity, type Mean, type Profile } from '@capi/domain';
 import type { VarietyIndexEntry } from '@capi/content';
 import { appLang, meansText, verdictLine } from '../engine/format';
 import { useEngine } from '../engine/useEngine';
 import { CityPicker } from './profile/CityPicker';
+import type { Portrait } from '../../lib/variety-card';
 import { EngineCard } from './profile/EngineCard';
 import { ProfileChips, type ChipPanel } from './profile/ProfileChips';
 
@@ -21,6 +22,20 @@ export function ChezMoiScreen() {
   const id = useId();
   const { status, data, profile, city, saveProfile } = useEngine();
   const [open, setOpen] = useState<ChipPanel | null>(null);
+
+  // L'absence du manifeste ne doit jamais bloquer les verdicts, même hors ligne.
+  const [portraits, setPortraits] = useState<Record<string, Portrait>>({});
+  const hasCity = !!city;
+  useEffect(() => {
+    if (!hasCity) return;
+    const controller = new AbortController();
+    fetch('/app/portraits.json', { signal: controller.signal })
+      .then(async (response) => {
+        if (response.ok) setPortraits(await response.json() as Record<string, Portrait>);
+      })
+      .catch(() => { /* Les cartes restent lisibles sans photo. */ });
+    return () => controller.abort();
+  }, [hasCity]);
 
   const byId = useMemo(() => new Map((data?.varieties ?? []).map((v) => [v.id, v])), [data]);
   const ranked = useMemo(() => {
@@ -42,7 +57,7 @@ export function ChezMoiScreen() {
 
   const card = (entry: VarietyIndexEntry, owned: Profile['means']) => {
     const j = judgeOutdoor(entry.needs, city, owned, data.engine);
-    return <EngineCard key={entry.id} entry={entry} verdict={j.verdict} line={verdictLine(t, lang, j, entry.needs, city, data.engine)} />;
+    return <EngineCard key={entry.id} entry={entry} portrait={portraits[entry.id]} verdict={j.verdict} line={verdictLine(t, lang, j, entry.needs, city, data.engine)} />;
   };
   const withMean = (m: Mean) => ({ ...profile.means, [m]: true });
   const strongest = [...ranked.unlocks].sort((a, b) => b.ids.length - a.ids.length)[0];

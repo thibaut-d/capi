@@ -1,5 +1,5 @@
 import 'fake-indexeddb/auto';
-import { render, screen, within } from '@testing-library/react';
+import { fireEvent, render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { I18nextProvider } from 'react-i18next';
 import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
@@ -39,7 +39,12 @@ const varieties = [
   { id: 'rapide', crop: 'chili', kind: 'variety', name: { fr: 'Rapide' }, access: 'free', scores: { taste: 4, heat: 2 }, needs: need([70, 80]) },
   { id: 'lente', crop: 'chili', kind: 'variety', name: { fr: 'Lente' }, access: 'free', scores: { taste: 5, heat: 3 }, needs: need([400, 420]) },
 ];
-const files: Record<string, unknown> = { '/varieties.index.json': varieties, '/climate.index.json': [lyon], '/engine.config.json': engine };
+const files: Record<string, unknown> = {
+  '/varieties.index.json': varieties, '/climate.index.json': [lyon], '/engine.config.json': engine,
+  '/app/portraits.json': {
+    rapide: { src: '/images/varieties/rapide/hero-640.webp', alt: { fr: 'Fruit rouge' }, credit: { fr: 'Générée', en: 'Generated' } },
+  },
+};
 const show = () => render(<I18nextProvider i18n={i18n}><ChezMoiScreen /></I18nextProvider>);
 
 describe('ChezMoiScreen', () => {
@@ -72,6 +77,13 @@ describe('ChezMoiScreen', () => {
     expect(within(possible).getByText('Rapide')).toBeInTheDocument();
     expect(within(possible).queryByText('Lente')).toBeNull();
     expect(within(possible).getByText(/sème .*, dehors /)).toBeInTheDocument();
+    const image = await within(possible).findByRole('img', { name: 'Fruit rouge' });
+    expect(image).toHaveAttribute('src', '/images/varieties/rapide/hero-640.webp');
+    expect(within(possible).getByText('Générée')).toBeVisible();
+    fireEvent.error(image);
+    expect(within(possible).queryByRole('img')).toBeNull();
+    expect(within(possible).queryByText('Générée')).toBeNull();
+    expect(within(possible).getByRole('link', { name: 'Rapide' })).toBeVisible();
   });
 
   it('« Très bon » enregistre le goût 4 à 5 dès le choix dans la fenêtre', async () => {

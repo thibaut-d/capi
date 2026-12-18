@@ -236,6 +236,19 @@ plus faciles. L'effort accepté est dans le profil ; dans cette limite, le goût
   ligne verdict et effort (« ✅ sème en mars, dehors en mai »). Une ligne ⚠️ dit d'abord la raison
   du critère qui la retient (« ⚠️ possible avec réserves ~ — saison juste : récolte courte ; sème
   début mars, dehors début mai »). *(Ajouté à l'exécution le 2026-09-28, à confirmer sur capture.)*
+  Le 2026-12-18, le propriétaire demande de retrouver les portraits du catalogue dans cette liste.
+  Le fruit permet de reconnaître la variété avant de lire les notes. Même présentation dans les
+  listes repliées. Maquette mobile à 360 px pour Espelette Gorria, avec les valeurs de la capture.
+
+      ┌───────────┐  ESPELETTE GORRIA
+      │  portrait │  Goût    ♥ ♥ ♥ ♥ ♥  5/5
+      │    crédit │  Force   ● ○ ○ ○ ○  1/5
+      └───────────┘
+      Possible avec réserves (estimé)
+      Saison juste · récolte courte
+
+  La vignette porte sa provenance en bas à droite. Le verdict et les dates occupent toute la largeur.
+  Sans portrait ou si le fichier est indisponible hors ligne, le nom et les notes reprennent la place.
 - **« Avec un moyen de plus »** : « Avec une serre : +14 variétés ›», une ligne par moyen non coché
   qui ouvre quelque chose.
 - **Replié en bas** : « pas encore connu (N) », « hors de ta force ou de ton goût (N) ».

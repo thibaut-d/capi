@@ -1018,6 +1018,17 @@ html:has(.profile-dialog[open]) { overflow: hidden; }
 .profile-panel__use { font-size: var(--font-size-sm); }
 .chez-moi__tell { display: block; width: 100%; min-height: 2.75rem; padding: var(--space-sm); border: 1px solid var(--color-control); border-radius: var(--radius-sm); background: transparent; color: var(--color-ink); font: inherit; font-weight: 700; text-align: left; overflow-wrap: normal; cursor: pointer; }
 .chez-moi details > summary { font-weight: 700; font-size: var(--font-size-lg); cursor: pointer; min-height: 2.75rem; padding: var(--space-xs) 0; font-family: inherit; text-transform: none; letter-spacing: 0; color: var(--color-ink); }
+.chez-moi .vcard__top { gap: .75rem; align-items: center; }
+.chez-moi .vcard__link { max-width: 100%; overflow-wrap: anywhere; hyphens: auto; }
+.chez-moi .vcard__thumb { width: clamp(5.5rem, 29vw, 7.5rem); height: auto; aspect-ratio: 1; }
+.chez-moi .image-credit { right: .2rem; bottom: .2rem; max-width: calc(100% - .4rem); line-height: 1.25; text-align: right; }
+.chez-moi .vcard__scores { gap: .25rem; }
+.chez-moi .rating-row { column-gap: .25rem; }
+.chez-moi .rating-row__dot { width: 1rem; height: 1rem; margin-right: 2px; }
+@media (max-width: 22rem) {
+  .chez-moi .rating-row__dot { width: .875rem; height: .875rem; }
+  .chez-moi .rating-row__value { font-size: 1rem; }
+}
 .engine-line { margin: var(--space-xs) 0 0; font-weight: 700; }
 .city-hits { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-xs); }
 .local-climate { margin-block: var(--space-lg) var(--space-xl); padding-block: var(--space-lg); border-block: 1px solid var(--color-rule); }

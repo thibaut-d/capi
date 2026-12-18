@@ -15,10 +15,24 @@ type Translate = (key: UiKey) => string;
 type Icon = { icon: string; text: string };
 type Score = { icon: string; label: string; value: number; outOf: string; locale: string; note?: string; tilde?: boolean };
 type Credit = { creditLabel: string; creditHref?: string; creditTitle?: string };
+export type Portrait = {
+  src: string;
+  alt: ImageEntry['alt'];
+  credit: { fr: string; en: string };
+};
+
 type Picture = { image: string; imageAlt: string; imageWidth: number; imageHeight: number };
 
 /** Largeur des vignettes `hero-640.webp` (scripts/build-thumbs.mjs) : une carte n'a pas besoin de l'original. */
 export const THUMB_WIDTH = 640;
+export function cardImageUrls(entry: ImageEntry) {
+  // Une couverture plus large que la vignette est servie en vignette (`src`) ; l'original reste proposé
+  // dans `srcset` aux écrans denses. Sans vignette (photo déjà étroite), l'original seul.
+  const full = `/images/varieties/${entry.path}`;
+  const thumb = /\/hero\.webp$/.test(entry.path) && entry.width > THUMB_WIDTH ? full.replace(/hero\.webp$/, `hero-${THUMB_WIDTH}.webp`) : undefined;
+  return { full, thumb };
+}
+
 /** Largeur de la photo d'une carte pleine : une, deux ou trois colonnes (global.css, `.card-grid`). */
 export const CARD_IMAGE_SIZES = '(min-width: 1100px) 33vw, (min-width: 700px) 50vw, 100vw';
 
@@ -52,10 +66,7 @@ const common = (v: Variety, ctx: CardContext) => {
   const range = ([a, b]: readonly [number, number]) => (a === b ? num(a) : `${num(a)} – ${num(b)}`);
 
   const entry = card.heroImage ? images.find((i) => i.path === card.heroImage) : undefined;
-  // Une couverture plus large que la vignette est servie en vignette (`src`) ; l'original reste proposé
-  // dans `srcset` aux écrans denses. Sans vignette (photo déjà étroite), l'original seul.
-  const full = entry ? `/images/varieties/${entry.path}` : undefined;
-  const thumb = entry && full && /\/hero\.webp$/.test(entry.path) && entry.width > THUMB_WIDTH ? full.replace(/hero\.webp$/, `hero-${THUMB_WIDTH}.webp`) : undefined;
+  const { full, thumb } = entry ? cardImageUrls(entry) : { full: undefined, thumb: undefined };
   const picture: Partial<Picture> = entry
     ? { image: full!, imageAlt: pick(entry.alt, lang), imageWidth: entry.width, imageHeight: entry.height }
     : {};

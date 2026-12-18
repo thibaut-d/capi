@@ -84,6 +84,7 @@ export default defineConfig({
           'climate.index.json',
           'engine.config.json',
           'app/models.json',
+          'app/portraits.json',
           '_astro/*.{js,css}',
         ],
         // Caches bornés : 60 entrées / 30 jours, sinon images et fiches s'accumulent sans limite.

@@ -72,3 +72,22 @@ test('Mon jardin garde tous les choix visibles après défilement sur mobile', a
   await dialog.getByRole('radio', { name: 'Exceptionnel' }).check();
   await expect(dialog.getByRole('button', { name: 'Fermer' })).toBeInViewport({ ratio: 1 });
 });
+
+test('les trois portraits du jardin reprennent les vignettes et les crédits du catalogue', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 640 });
+  await page.goto('/app/');
+  await page.getByLabel('Ta ville').fill('Lyon');
+  await page.getByRole('button', { name: 'Lyon (FR)' }).click();
+  for (const id of ['corbaci', 'espelette-gorria', 'poblano-ancho']) {
+    const card = page.locator(`.chez-moi [data-id="${id}"]`).first();
+    const image = card.locator('img');
+    await expect(image).toHaveAttribute('src', `/images/varieties/${id}/hero-640.webp`);
+    await expect(image).toHaveAttribute('alt', /.+/);
+    await expect(card.locator('.image-credit')).toHaveText(/.+/);
+    await expect(card.locator('.engine-line')).toHaveText(/.+/);
+  }
+  const first = page.locator('.chez-moi .vcard:visible img').first();
+  await first.scrollIntoViewIfNeeded();
+  await expect.poll(() => first.evaluate((img: HTMLImageElement) => img.naturalWidth)).toBeGreaterThan(0);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
+});
