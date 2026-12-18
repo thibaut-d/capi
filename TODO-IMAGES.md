@@ -7603,3 +7603,85 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Piment Rocoto Orange CAP 867 orange vif, rond comme une petite pomme.
+
+## Vingt-septième lot de portraits du catalogue · 18 décembre 2026
+
+### rocoto-quantash/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Rocoto Quantash rouge, à quatre pans et aux bords arrondis.
+
+### rocoto-rio-huallaga/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Rocoto Rio Huallaga jaune orangé, rond et de la taille d’une clémentine.
+
+### rocoto-sukanya-white-flower/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Rocoto Sukanya White Flower jaune orangé, rond comme une pomme.
+
+### romanian-tomato/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivron Romanian Tomato Pepper rouge bordeaux, arrondi et aplati comme une tomate.
+
+### rrc-420-moruga-scorpion/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : RRC‑420 Moruga Scorpion rouge vif, compact et profondément ridé.
+
+### salatiga-orange-block/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivron Salatiga Orange Block orange mandarine, charnu et carré.
+
+### salmon/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Salmon rouges, minces, à bout arrondi, dressés en grappe.
+
+### sativa-rosso/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivron Rosso rouge vif, long et se terminant en pointe douce.
+
+### tears-of-fire/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Tears of Fire rouge, charnu et en forme de goutte.
+
+### telica/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Jalapeño Telica rouge profond, allongé et à bout arrondi.
+
+### the-endorphinator/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment The Endorphinator rouge intense, noueux et fortement ridé.
+
+### tiger-thunder/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Tiger Thunder rouge, mince et légèrement bosselé, sur un plant au feuillage panaché.
+
+### umorok-red-ghost/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Umorok Red Ghost rouge vif, ridé et terminé par une petite pointe en crochet.
+
+### why-not/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Why Not blanc crème, à peau texturée, terminé par une petite queue.
+
+### wild-purple-guatemala/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petit piment Wild Purple Guatemala rouge vif et pointu, sur un plant au feuillage sombre.
+
+### wrinkled-old-man/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Wrinkled Old Man rouge, fripé et allongé.

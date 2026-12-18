@@ -24,3 +24,8 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : 10,000 to 
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 18 décembre 2026
+
+- [Description morphologique lue](https://tummelstachili.com/capsicum-annuum/tiger-thunder/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- [Packin Heat](https://www.packinheat.com.au/peppers/tiger-thunder) et [Gaia Organics](https://gaiaorganics.ca/product/tiger-thunder-hot-pepper/) corroborent le fruit long et mince, rouge à maturité, et le feuillage panaché. Droits **inspiration seule**. La galerie de [Towns-End Chili & Spice](https://towns-endchiliandspice.com/products/tiger-thunder-long-pepper-seeds) montre des fruits pendants, alors que le texte de Tummelsta les décrit dressés. Le portrait suit la posture observée dans la galerie. Droits **inspiration seule**.

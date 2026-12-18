@@ -32,3 +32,7 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chi
 **Limite conservée :** Ne pas dériver les caractères d’une espèce, d’une couleur ou d’un homonyme commercial.
 
 <!-- source-reinforcement-2026-10-16:end -->
+
+## Portrait et vérification du 18 décembre 2026
+
+- [Description morphologique lue](https://fataliiseeds.net/product/wild-purple-guatemala/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.

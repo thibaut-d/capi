@@ -24,3 +24,8 @@ Espèce annoncée : *C. pubescens* (1) — à confirmer. SHU annoncés : aucun (
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 18 décembre 2026
+
+- [Description morphologique lue](https://www.coqhot.com/shop/rocoto-rio-huallaga/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait suit la description de CoqHot, qui compare la taille du fruit à celle d’une clémentine. La [photo de culture de Diana’s mooie moestuin](https://www.mooiemoestuin.nl/peper/rocoto-rio-hualaga) n’indique pas de licence libre. Droits **inspiration seule**.

@@ -28,3 +28,8 @@ Espèce annoncée : *C. pubescens* (1) — à confirmer. SHU annoncés : aucun (
 ## Identification des fiches de novembre (2026-12-01)
 
 - [Référence d'identité](https://fataliiseeds.net/product/rocoto-sukanya-white-flower/) — D, semencier. Droits **inspiration seule**. La mention White Flower est explicite sur le visuel et correspond à l'intitulé de Fatalii Seeds.
+
+## Portrait et vérification du 18 décembre 2026
+
+- [Description morphologique lue](https://fataliiseeds.net/product/rocoto-sukanya-white-flower/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le nom de la lignée fait référence à la fleur. La vue représente le fruit mûr jaune orangé, décrit par Fatalii Seeds.

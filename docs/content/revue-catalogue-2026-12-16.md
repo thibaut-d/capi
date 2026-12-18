@@ -790,3 +790,28 @@ La photo Flickr de Pink Habanero est publiée avec tous droits réservés. La re
 - [Red x DD](../../packages/content/varieties/red-dd.json) · [description du fruit](https://tummelstachili.com/capsicum-chinense/red-x-dd/).
 - [Rocoto Mini Olive](../../packages/content/varieties/rocoto-mini-olive.json) · [description du fruit](https://southdevonchillifarm.co.uk/products/rocoto-mini-olive-chilli-seeds).
 - [Rocoto Orange (CAP 867)](../../packages/content/varieties/rocoto-orange-cap-867.json) · [description du fruit](https://fataliiseeds.net/product/rocoto-orange-cap867/).
+
+## Vingt-septième lot · 18 décembre 2026
+
+16 portraits générés ajoutés et signalés sur les fiches. La recherche par nom de variété n’a donné aucune photo libre dont l’identité soit confirmée pour ces 16 fiches. 995 variétés sur 1417 disposent directement d’un portrait.
+
+Parmi les 422 fiches de variétés sans portrait direct, 12 renseignent les trois repères du fruit et 410 en laissent au moins un à documenter.
+
+Pour Rocoto Rio Huallaga, la photo de culture repérée sert de repère visuel. Le portrait est fondé sur la description de CoqHot. Pour Tiger Thunder, le portrait représente le fruit rouge mûr et le feuillage panaché décrits par les sources.
+
+- [Rocoto Quantash](../../packages/content/varieties/rocoto-quantash.json) · [description du fruit](https://www.gorolchilli.cz/eshop/quantash-rocoto).
+- [Rocoto Rio Huallaga](../../packages/content/varieties/rocoto-rio-huallaga.json) · [description du fruit](https://www.coqhot.com/shop/rocoto-rio-huallaga/).
+- [Rocoto Sukanya White Flower](../../packages/content/varieties/rocoto-sukanya-white-flower.json) · [description du fruit](https://fataliiseeds.net/product/rocoto-sukanya-white-flower/).
+- [Romanian Tomato Pepper](../../packages/content/varieties/romanian-tomato.json) · [description du fruit](https://sowdiverse.ie/products/tomato-pepper).
+- [RRC-420 Moruga Scorpion](../../packages/content/varieties/rrc-420-moruga-scorpion.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/rrc-420-moruga-scorpion-chilli-seeds/).
+- [Salatiga Orange Block](../../packages/content/varieties/salatiga-orange-block.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/salatiga-orange-block-sweet-pepper-seeds/).
+- [Salmon](../../packages/content/varieties/salmon.json) · [description du fruit](https://www.barney.dk/products/salmon-chilli).
+- [Rosso](../../packages/content/varieties/sativa-rosso.json) · [description du fruit](https://www.sativa.bio/en/rosso-pepper-pa10).
+- [Tears of Fire](../../packages/content/varieties/tears-of-fire.json) · [description du fruit](https://www.barney.dk/products/tears-of-fire-c-annuum).
+- [Telica](../../packages/content/varieties/telica.json) · [description du fruit](https://www.barney.dk/products/telica-c-annuum).
+- [The Endorphinator](../../packages/content/varieties/the-endorphinator.json) · [description du fruit](https://www.barney.dk/products/the-endorphinator-c-chinense).
+- [Tiger Thunder](../../packages/content/varieties/tiger-thunder.json) · [description du fruit](https://tummelstachili.com/capsicum-annuum/tiger-thunder/).
+- [Umorok Red Ghost](../../packages/content/varieties/umorok-red-ghost.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/umorok-red-ghost-chilli-seeds/).
+- [Why Not](../../packages/content/varieties/why-not.json) · [description du fruit](https://fataliiseeds.net/product/why-not/).
+- [Wild Purple Guatemala](../../packages/content/varieties/wild-purple-guatemala.json) · [description du fruit](https://fataliiseeds.net/product/wild-purple-guatemala/).
+- [Wrinkled Old Man](../../packages/content/varieties/wrinkled-old-man.json) · [description du fruit](https://www.barney.dk/products/wrinkled-old-man-c-annuum).
