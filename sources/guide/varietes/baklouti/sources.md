@@ -20,3 +20,8 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 2.200.00
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 18 décembre 2026
+
+- [Portrait de Chouikhi, Ilahy, Tlili et R’him](https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1955772/full) · Droits **CC-BY-4.0**. La vue est recadrée.
+- Vue recadrée de la figure 1 de [Chouikhi et al., Frontiers in Plant Science](https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1955772/full), qui identifie les fruits comme Baklouti, cultivés à Teboulba, en Tunisie. Conversion en WebP. Licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

@@ -24,3 +24,8 @@ Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiff
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 18 décembre 2026
+
+- [Description morphologique lue](https://www.reddragonseeds.co.uk/shop/7-pot-slimer-chilli-seeds-copy/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le [portrait variétal de Packin Heat](https://www.packinheat.com.au/peppers/7-pot-slimer) précise la peau très ridée, marquée de petites fossettes, et la couleur vert moutarde. Droits **inspiration seule**.

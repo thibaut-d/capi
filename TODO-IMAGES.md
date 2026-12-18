@@ -7070,3 +7070,210 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Piment Yellow Reaper jaune vif, trapu et plissé, avec une petite pointe.
+
+## Vingt-troisième lot de portraits du catalogue · 18 décembre 2026
+
+### 7-pot-shardana-bbg7/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment 7 Pot Shardana BBG7 rouge vif, rond et profondément plissé.
+
+### 7-pot-slimer/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment 7 Pot Slimer vert moutarde à la peau très ridée.
+
+### 7pot-brainstrain/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment 7 Pot Brainstrain rouge à la peau profondément sillonnée.
+
+### aji-calabaza/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petit piment Aji Calabaza orange, côtelé comme une citrouille.
+
+### aji-mandarin/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Aji Mandarin orange vif, allongé et légèrement conique.
+
+### aji-monika/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Aji Monika crème rayé de jaune doré, au fruit allongé.
+
+### aji-peach/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Aji Peach allongé, orange pêche aux nuances rosées.
+
+### aji-unicorn/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Aji Unicorn blanc crème, allongé et torsadé.
+
+### ampuis/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petit poivron d’Ampuis rouge, en lanterne très côtelée.
+
+### ancient-sweet/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Grand poivron Ancient Sweet rouge foncé, très allongé.
+
+### andromeda/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petit piment Andromeda rouge presque noir, rond et dressé sur son pédoncule.
+
+### antep-aci-dolma/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Antep Aci Dolma rouge profond, large et carré.
+
+### ashe-county-pimento/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petit poivron Ashe County Pimento rouge vif, en cœur aplati.
+
+### b9bpo/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment B9BPO rouge vif, allongé et très ridé, terminé en pointe.
+
+### baklouti/hero.webp
+- Statut : done — CC-BY-4.0 · Chouikhi, Ilahy, Tlili et R’him
+- Taille : 545 × 342
+- Sujet : Quatre piments Baklouti de l’étude de Teboulba, compacts et irréguliers, du vert mêlé de rouge au rouge foncé.
+
+### bido-tacana-pi543181/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Bido Tacana rouge, irrégulier, côtelé et terminé par une petite pointe.
+
+### black-beauty/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivron Black Beauty carré, violet presque noir.
+
+### guindilla-amarilla/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Guindilla Amarilla jaune-vert, fin et légèrement courbé, au stade de récolte.
+
+### harvey/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Harvey orange, long et triangulaire, du type corne de chèvre.
+
+### indien-de-navdanya/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Indien de Navdanya rouge et allongé.
+
+### jaune-du-burkina/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Jaune du Burkina jaune vif, arrondi, lobé et légèrement fripé.
+
+### naga-salmon/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Naga Salmon saumon, effilé et irrégulier.
+
+### purple-sunset/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Purple Sunset rond, crème strié de violet, dressé sur le plant.
+
+### rocoto-giant/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Rocoto Giant rouge foncé, rond comme une pomme.
+
+### sex-bomb/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Sex Bomb rouge, long, lisse et charnu.
+
+### shakira/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Shakira F1 rouge profond, long et pointu.
+
+### sombral/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Sombral rouge à marques noires, allongé et légèrement bosselé.
+
+### sugar-rush-amarillo/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Sugar Rush Amarillo jaune, trapu et charnu.
+
+### sweet-apple-kambe/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivron Sweet Apple Kambe rouge, large et aplati comme une tomate.
+
+### sweet-heat-f1/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Sweet Heat F1 rouge, allongé et légèrement effilé.
+
+### sweet-spiralus/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment doux Sweet Spiralus rouge vif, enroulé en spirale.
+
+### teja-s17/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Teja S17 rouge vif, fin, allongé et pointu.
+
+### tekne-dolmasi/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Gros poivron Tekne Dolmasi rouge, carré et à larges épaules.
+
+### thors-hammer/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Thor’s Hammer Peach couleur pêche, allongé et très ridé.
+
+### trinidad-bean/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petit piment Trinidad Bean rouge, pendant et en forme de haricot.
+
+### trinidad-big-bite/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Trinidad Big Bite rouge feu, bosselé et terminé par une petite queue.
+
+### white-ghost/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment White Ghost blanc crème, ridé et pointu.
+
+### white-nipple/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment White Nipple mûr, rouge, petit et rond avec une pointe.
+
+### wild-olive/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petit piment Wild Olive rouge vif, rond et dressé sur le plant.
+
+### yala-rela/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivrons Yala et Rela à maturité, le premier rouge et le second jaune.
+
+### zazu/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivron Zazu jaune soleil, conique et dressé sur le plant.

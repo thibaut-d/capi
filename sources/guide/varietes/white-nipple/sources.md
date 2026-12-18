@@ -20,3 +20,8 @@ Espèce annoncée : *C. frutescens* (1) — à confirmer. SHU annoncés : aucun 
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 18 décembre 2026
+
+- [Description morphologique lue](https://fataliiseeds.net/product/white-nipple/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- La vue montre le fruit rouge à maturité. Fatalii Seeds signale aussi des fruits crème et orange sur le plant à d’autres stades.

@@ -9,3 +9,7 @@
 - [Ashe County Pimento — The Utopian Seed Project](https://www.utopianseed.org/store/p/ashe-county-pimento-pepper-seeds) — D. Droits **inspiration seule**.
 
 The Utopian Seed Project cultive le lot en Caroline du Nord. Annuum doux et charnu, petit cœur aplati rouge vif. Farce, conserves au vinaigre et pimento cheese.
+
+## Portrait et vérification du 18 décembre 2026
+
+- [Description morphologique lue](https://www.utopianseed.org/store/p/ashe-county-pimento-pepper-seeds) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.

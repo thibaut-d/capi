@@ -10,3 +10,7 @@
 - [Sweet Heat F1 — PanAmerican Seed, catalogue, p. 199](https://catalog.panamseed.com/view/445948364/199/) — D. Droits **inspiration seule**.
 
 Catalogue F1. La page produit décrit un annuum dressé de 25 × 36 cm, fruit de 9–10 × 3–4 cm, vert à 40–45 jours et rouge à 55–60 jours après repiquage, légèrement piquant.
+
+## Portrait et vérification du 18 décembre 2026
+
+- [Description morphologique lue](https://www.panamseed.com/Products/048300001026129/pepper-sweet-heat/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.

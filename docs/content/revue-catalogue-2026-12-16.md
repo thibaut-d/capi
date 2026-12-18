@@ -647,3 +647,55 @@ Parmi les 543 fiches de variétés sans portrait direct, 25 renseignent les troi
 - [Tendre de Chateaurenard](../../packages/content/varieties/tendre-de-chateaurenard.json) · [description du fruit](https://www.graines-et-bio.fr/graines-de-poivron-et-piment/poivron-rouge-tendre-chateaurenard).
 - [Trippaul Thread Bhuter](../../packages/content/varieties/trippaul-thread-bhuter.json) · [description du fruit](https://www.gorolchilli.cz/eshop/trippaul-thread-bhuter-white).
 - [Yellow Reaper](../../packages/content/varieties/yellow-reaper.json) · [description du fruit](https://www.gorolchilli.cz/eshop/yellow-reaper).
+
+## Vingt-troisième lot · 18 décembre 2026
+
+41 portraits ajoutés, dont une photographie libre pour Baklouti. Les 40 autres portraits sont des reconstitutions signalées sur les fiches. 915 variétés sur 1417 disposent directement d’un portrait.
+
+Parmi les 502 fiches de variétés sans portrait direct, 13 renseignent les trois repères du fruit et 489 en laissent au moins un à documenter.
+
+Deux accessions restent sans portrait à ce stade. Pour PI 260560, le registre américain décrit un fruit allongé alors que Tummelsta le décrit rond. Pour PI 260567, les mesures du registre américain divergent entre les deux essais. Leurs fiches renvoient au registre.
+
+La photo de Baklouti provient de la figure 1 d’une étude qui a cultivé et identifié cette variété à Teboulba. Les portraits générés suivent les descriptions de forme et de couleur. La taille est reprise lorsqu’une source donne une mesure, un ordre de grandeur ou un repère visuel.
+
+- [7 Pot Shardana BBG7](../../packages/content/varieties/7-pot-shardana-bbg7.json) · [description du fruit](https://www.gorolchilli.cz/eshop/7-pot-shardana-bbg7-red).
+- [7 Pot Slimer](../../packages/content/varieties/7-pot-slimer.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/7-pot-slimer-chilli-seeds-copy/).
+- [7 Pot Brainstrain](../../packages/content/varieties/7pot-brainstrain.json) · [description du fruit](https://chillichumpseeds.com/s/7pot-brainstrain/).
+- [Aji Calabaza](../../packages/content/varieties/aji-calabaza.json) · [description du fruit](https://www.hrseeds.com/product-page/aji-calabaza-pepper).
+- [Aji Mandarin](../../packages/content/varieties/aji-mandarin.json) · [description du fruit](https://www.barney.dk/products/aji-mandarin-c-baccatum).
+- [Aji Monika](../../packages/content/varieties/aji-monika.json) · [description du fruit](https://www.coqhot.com/shop/aji-monika/).
+- [Aji Peach](../../packages/content/varieties/aji-peach.json) · [description du fruit](https://tummelstachili.com/capsicum-baccatum/aji-peach/).
+- [Aji Unicorn](../../packages/content/varieties/aji-unicorn.json) · [description du fruit](https://xn--svenskafrn-mcb.se/produkt/aji-unicorn/).
+- [Poivron d'Ampuis](../../packages/content/varieties/ampuis.json) · [description du fruit](https://graines-grelin-grelinette.fr/tout-notre-jardin/poivron-d-ampuis/).
+- [Ancient Sweet](../../packages/content/varieties/ancient-sweet.json) · [description du fruit](https://www.barney.dk/products/ancient-sweet-c-annuum).
+- [Andromeda](../../packages/content/varieties/andromeda.json) · [description du fruit](https://tummelstachili.com/capsicum-annuum/andromeda/).
+- [Antep Aci Dolma](../../packages/content/varieties/antep-aci-dolma.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/antep-aci-dolma-chilli-seeds/).
+- [Ashe County Pimento](../../packages/content/varieties/ashe-county-pimento.json) · [description du fruit](https://www.utopianseed.org/store/p/ashe-county-pimento-pepper-seeds).
+- [B9BPO](../../packages/content/varieties/b9bpo.json) · [description du fruit](https://peperhof.be/product/zaden-b9bpo/).
+- [Baklouti](../../packages/content/varieties/baklouti.json) · [photo et licence](https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1955772/full).
+- [Bido Tacana (PI543181)](../../packages/content/varieties/bido-tacana-pi543181.json) · [description du fruit](https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1438117).
+- [Black Beauty](../../packages/content/varieties/black-beauty.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/black-beauty-sweet-pepper-seeds/).
+- [Guindilla Amarilla](../../packages/content/varieties/guindilla-amarilla.json) · [description du fruit](https://tummelstachili.com/capsicum-annuum/guindilla-amarilla/).
+- [Harvey](../../packages/content/varieties/harvey.json) · [description du fruit](https://www.graines-baumaux.fr/306238-piment-harvey.html).
+- [Piment Indien de Navdanya](../../packages/content/varieties/indien-de-navdanya.json) · [description du fruit](https://www.millevarietesanciennes.org/produit/piment-indien-de-navdanya/).
+- [Piment Jaune du Burkina](../../packages/content/varieties/jaune-du-burkina.json) · [description du fruit](https://www.labonnegraine.com/graines-piments/2671-jaune-burkina.html).
+- [Naga Salmon](../../packages/content/varieties/naga-salmon.json) · [description du fruit](https://www.sementidotto.it/prodotto/peperoncino-naga-salmon/).
+- [Purple Sunset](../../packages/content/varieties/purple-sunset.json) · [description du fruit](https://tummelstachili.com/capsicum-chinense/purple-sunset/).
+- [Rocoto Giant](../../packages/content/varieties/rocoto-giant.json) · [description du fruit](https://tummelstachili.com/capsicum-pubescens/rocoto-giant/).
+- [Sex Bomb](../../packages/content/varieties/sex-bomb.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/976-semi-sex-bomb.html).
+- [Shakira](../../packages/content/varieties/shakira.json) · [description du fruit](https://www.enzazaden.com/de/products-and-services/our-products/paprika/Shakira).
+- [Sombral](../../packages/content/varieties/sombral.json) · [description du fruit](https://www.coqhot.com/shop/sombral/).
+- [Sugar Rush Amarillo](../../packages/content/varieties/sugar-rush-amarillo.json) · [description du fruit](https://fataliiseeds.net/product/sugar-rush-amarillo/).
+- [Sweet Apple Kambe](../../packages/content/varieties/sweet-apple-kambe.json) · [description du fruit](https://fataliiseeds.net/product/sweet-apple-kambe/).
+- [Sweet Heat F1](../../packages/content/varieties/sweet-heat-f1.json) · [description du fruit](https://www.panamseed.com/Products/048300001026129/pepper-sweet-heat/).
+- [Sweet Spiralus](../../packages/content/varieties/sweet-spiralus.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/sweet-spiralus-spiral-chilli-seeds/).
+- [Teja S17](../../packages/content/varieties/teja-s17.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/teja-s17-chilli-seeds/).
+- [Tekne Dolmasi](../../packages/content/varieties/tekne-dolmasi.json) · [description du fruit](https://tummelstachili.com/capsicum-annuum/tekne-dolmasi/).
+- [Thor's Hammer Peach](../../packages/content/varieties/thors-hammer.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/thors-hammer-peach-chilli-seeds/).
+- [Trinidad Bean](../../packages/content/varieties/trinidad-bean.json) · [description du fruit](https://chillichumpseeds.com/s/trinidad-bean/).
+- [Trinidad Big Bite](../../packages/content/varieties/trinidad-big-bite.json) · [description du fruit](https://chililovers.nu/produkt/trinidad-big-bite/).
+- [White Ghost](../../packages/content/varieties/white-ghost.json) · [description du fruit](https://fataliiseeds.net/product/white-ghost/).
+- [White Nipple](../../packages/content/varieties/white-nipple.json) · [description du fruit](https://fataliiseeds.net/product/white-nipple/).
+- [Wild Olive](../../packages/content/varieties/wild-olive.json) · [description du fruit](https://tummelstachili.com/capsicum-annuum/wild-olive/).
+- [Yala & Rela](../../packages/content/varieties/yala-rela.json) · [description du fruit](https://tummelstachili.com/capsicum-annuum/yala-rela/).
+- [Zazu](../../packages/content/varieties/zazu.json) · [description du fruit](https://tummelstachili.com/capsicum-annuum/zazu/).

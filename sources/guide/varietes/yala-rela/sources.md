@@ -31,3 +31,8 @@ Ce que disait la fiche `yala-038-rela` : **Yala & Rela** (identifiant « yala-03
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 18 décembre 2026
+
+- [Description morphologique lue](https://tummelstachili.com/capsicum-annuum/yala-rela/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- La composition montre les deux formes mûres décrites par Tummelsta Chili, Yala rouge et Rela jaune.

@@ -24,3 +24,8 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : aucun (c
 ## Vérification de l’identité du 17 décembre 2026
 
 - [USDA GRIN — PI 543181 (Bido)](https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1438117) · Droits **inspiration seule** pour la description. Le passeport de la banque décrit des fruits d’environ 5 cm, irréguliers et un peu côtelés, qui mûrissent du vert au rouge. Bjarne’s décrit des fruits jaune doré à maturité. Le rapprochement commercial reste à confirmer.
+
+## Portrait et vérification du 18 décembre 2026
+
+- [Description morphologique lue](https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1438117) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le [descriptif de collecte repris par CHILLIESontheWEB](https://chilligrowingguide.co.uk/products/BIDO-TACANA-PI-543181.html) décrit un fruit rouge mûr de 5 cm, irrégulier, un peu côtelé et terminé en pointe. Droits **inspiration seule**.

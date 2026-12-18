@@ -10,3 +10,7 @@ Ce qu'on retient : Baccatum en forme de petite citrouille, doux et parfumé, 800
   · Droits : **inspiration seule (© CoqHot, tous droits réservés)**
   · Pages : fiche « Aji Calabaza », « Chinense et baccatum sans piquant »
   · Ce qu'on y prend : Un piment en forme de petite citrouille, doux et parfumé ; 800 à 2 000 SHU ; origine États-Unis ; plants de 90 à 150 cm ; Capsicum baccatum ; extrait : « Voici le piment Aji Calabaza , une variété créée en 2014 par Pepperlover aux États-Unis . Son nom signifie « citrouille » en espagnol, en référence directe à la forme et à la couleur de ses fruits. La plante, vigoureuse, peut atteindre près de 1,50 m de haut… »
+
+## Portrait et vérification du 18 décembre 2026
+
+- [Description morphologique lue](https://www.hrseeds.com/product-page/aji-calabaza-pepper) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
