@@ -7762,3 +7762,82 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Piment Chicanna mûr, rouge, fin et allongé
+
+## Vingt-neuvième lot de portraits du catalogue · 18 décembre 2026
+
+- Campanilla : réutilise la [photo de Retama](https://commons.wikimedia.org/wiki/File:Pimiento_campanilla.jpg) déjà enregistrée sous `bishops-crown/fruit.webp` (CC BY-SA 3.0).
+
+### cornel/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivron Cornel rouge, arrondi et légèrement aplati
+
+### cream-fantasy/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Cream Fantasy blanc ivoire en forme de lanterne
+
+### devils-naga-brain/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Devil’s Naga Brain rouge profond, couvert de bosses et de replis
+
+### devon-flame/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Devon Flame mûr, rouge, long et mince
+
+### dumas/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Dumas rouge brillant, rond et aplati comme une petite tomate
+
+### early-perfect-italian/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivron Early Perfect Italian rouge mûr et pointu
+
+### elephants-trunk/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Elephant’s Trunk rouge, très long, mince et courbé
+
+### f6-variegated-mutant-brw-yellow-bouquet/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Grappe de piments blancs, jaunes, orange et rouges sur un rameau à feuilles panachées
+
+### faddas-ac-101-b/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments ronds Faddas AC 101 B, marbrés de sombre
+
+### florida-predator/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Florida Predator jaune vif, à la peau irrégulière et bosselée
+
+### fox-purple-ghost-gnarly-ruby/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Fox Purple Ghost Gnarly Ruby rouge rubis et violet, allongé et noueux
+
+### fujiwhara/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Fujiwhara couleur pêche, à la peau très ridée
+
+### giant-orange-scorpion/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Gros piment Giant Orange Scorpion orange vif, ridé, à pointe recourbée
+
+### giant-yellow-cardi/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Gros piment Giant Yellow Cardi Scorpion jaune vif, bosselé et contorsionné
+
+### giant-yellow-scorpion/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Giant Yellow Scorpion jaune doré, froissé, en forme de lanterne

@@ -20,3 +20,8 @@ Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : aucun (c
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 18 décembre 2026
+
+- [Portrait de Retama](https://commons.wikimedia.org/wiki/File:Pimiento_campanilla.jpg) · Droits **CC-BY-SA-3.0**. La vue est réutilisée telle quelle.
+- Retama identifie ces fruits verts comme la variété traditionnelle espagnole pimiento campanilla, photographiée à Bullas, en Espagne. [Sow Diverse](https://sowdiverse.ie/collections/open-pollinated-seeds/products/peppecampanilla) décrit les fruits mûrs rouge rosé. Droits de cette description **inspiration seule**.

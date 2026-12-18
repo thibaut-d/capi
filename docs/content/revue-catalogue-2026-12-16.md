@@ -839,3 +839,28 @@ Le portrait du 7 Pot Lobotomy montre la sélection jaune. Celui du Catarina mont
 - [Cha Cha](../../packages/content/varieties/cha-cha.json) · [description du fruit](https://tummelstachili.com/capsicum-annuum/cha-cha/).
 - [Cheiro Recife](../../packages/content/varieties/cheiro-recife.json) · [description du fruit](https://tummelstachili.com/capsicum-chinense/cheiro-recife/).
 - [Chicanna](../../packages/content/varieties/chicanna.json) · [description du fruit](https://www.barney.dk/products/chicanna-purple-c-annuum).
+
+## Vingt-neuvième lot · 18 décembre 2026
+
+1 photo libre réutilisée et 15 portraits générés ajoutés et signalés sur les fiches. 1026 variétés sur 1417 disposent directement d’un portrait.
+
+Parmi les 391 fiches de variétés sans portrait direct, 11 renseignent les trois repères du fruit et 380 en laissent au moins un à documenter.
+
+Le Campanilla est illustré par les fruits verts photographiés par Retama en Espagne. Le lot réutilise la photo déjà créditée dans le catalogue sous licence CC BY-SA 3.0. Pour Florida Predator, le portrait représente la sélection jaune.
+
+- [Campanilla](../../packages/content/varieties/campanilla.json) · [photo et licence](https://commons.wikimedia.org/wiki/File:Pimiento_campanilla.jpg).
+- [Cornel](../../packages/content/varieties/cornel.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/cornel-sweet-pepper-seeds/).
+- [Cream Fantasy](../../packages/content/varieties/cream-fantasy.json) · [description du fruit](https://www.ferme-du-bois-taillis.fr/product/21374113/piment-aji-cream-fantasy).
+- [Devil's Naga Brain](../../packages/content/varieties/devils-naga-brain.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/devils-naga-brain-chilli-seeds/).
+- [Devon Flame](../../packages/content/varieties/devon-flame.json) · [description du fruit](https://southdevonchillifarm.co.uk/products/devon-flame-chilli-seeds).
+- [Dumas](../../packages/content/varieties/dumas.json) · [description du fruit](https://tummelstachili.com/capsicum-annuum/dumas/).
+- [Early Perfect Italian](../../packages/content/varieties/early-perfect-italian.json) · [description du fruit](https://kwekerijkweek.be/products/paprika-early-perfect-italian-zaden).
+- [Elephant's Trunk](../../packages/content/varieties/elephants-trunk.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/elephant-trunk-chilli-seeds/).
+- [F6 Variegated Mutant x BRW x Yellow Bouquet](../../packages/content/varieties/f6-variegated-mutant-brw-yellow-bouquet.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/variegated-mutant-x-brw-x-yellow-bouquet/).
+- [Faddas AC 101 B](../../packages/content/varieties/faddas-ac-101-b.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/faddas-a-c-101-b-chilli-seeds/).
+- [Florida Predator](../../packages/content/varieties/florida-predator.json) · [description du fruit](https://chililovers.nu/produkt/florida-predator-yellow/).
+- [Fox Purple Ghost Gnarly Ruby](../../packages/content/varieties/fox-purple-ghost-gnarly-ruby.json) · [description du fruit](https://www.gorolchilli.cz/eshop/fox-purple-ghost-gnarly-rubby?sort=1).
+- [Fujiwhara](../../packages/content/varieties/fujiwhara.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/fujiwhara-chilli-seeds/).
+- [Giant Orange Scorpion](../../packages/content/varieties/giant-orange-scorpion.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/giant-orange-scorpion-chilli-seeds/).
+- [Giant Yellow Cardi Scorpion](../../packages/content/varieties/giant-yellow-cardi.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/giant-yellow-cardi-chilli-seeds/).
+- [Giant Yellow Scorpion](../../packages/content/varieties/giant-yellow-scorpion.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/giant-yellow-scorpion-chilli/).
