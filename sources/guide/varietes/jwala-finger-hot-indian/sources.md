@@ -20,3 +20,8 @@ Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiff
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 18 décembre 2026
+
+- [Description morphologique lue](https://www.barney.dk/products/jwala-finger-hot-indian-chilli) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Bjarne’s décrit le fruit mûr rouge, ridé, jusqu’à 10 cm. La [photo Flickr de Pusa Jwala](https://www.flickr.com/photos/38030576@N07/19483908168/) est signalée « tous droits réservés ».

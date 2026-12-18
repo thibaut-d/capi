@@ -7277,3 +7277,150 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Poivron Zazu jaune soleil, conique et dressé sur le plant.
+
+## Vingt-quatrième lot de portraits du catalogue · 18 décembre 2026
+
+### aji-panameno/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Ají Panameño Negro brun très foncé, trapu et luisant.
+
+### bbg7-reaper/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment BBG7 x Reaper rouge, noueux et terminé par une pointe.
+
+### big-bomb/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Gros piment cerise Big Bomb rouge vif, au fruit rond.
+
+### bird-eye-italico/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petit piment Bird Eye Italico rouge, allongé et pointu.
+
+### bismarck/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Bismarck rouge, gros et bosselé, à pointe de scorpion.
+
+### blot/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivron Blot au stade crème, marbré de violet.
+
+### boia-quatrefoil/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Boia Quatrefoil Chocolate brun clair, trapu et très fripé.
+
+### boldog/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Boldog rouge, allongé et effilé, légèrement fripé.
+
+### bolivian-wild/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Bolivian Wild rouge, rond et de la taille d’une groseille.
+
+### bombay-morich/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Bombay Morich rouge vif, long et terminé en pointe.
+
+### brasileiro-tres-lobos/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Brasileiro Tres Lobos jaune, à trois lobes, dressé sur son pédoncule.
+
+### capperino/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Capperino F1 rouge vif et rond, de la taille d’une balle de golf.
+
+### cheiro-do-laranja/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petit piment Cheiro do Laranja orange vif, en forme de lanterne.
+
+### cherio-roxa/hero.webp
+- Statut : done — CC-BY-SA-4.0 · Mptu22
+- Taille : 1200 × 900
+- Sujet : Petits piments Cheiro Roxa rouge pourpre, légèrement lobés, sur leurs tiges.
+
+### chocolate-banana/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivron Chocolate Banana brun chocolat, long et courbé.
+
+### cubo/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivron Cubo Orange orange profond, de forme carrée.
+
+### dong-xuan-market/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Dong Xuan Market rouge, en tonnelet terminé par une petite pointe.
+
+### dragon-claw/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Dragon Claw rouge foncé, long, lisse et courbé.
+
+### dragons-toe/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Dragon’s Toe rouge vif, long, ridé et tordu en griffe.
+
+### ear-bob/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petit piment Ear Bob rouge, rond et aplati, terminé par une pointe marquée.
+
+### ecuadorian-devil/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petit piment Ecuadorian Devil rouge orangé, en forme de tonnelet.
+
+### fluorescent-scarlet/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petit piment Fluorescent Scarlet rouge vif, long et mince.
+
+### giant-chocolate-rocoto/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Gros Giant Chocolate Rocoto brun chocolat, trapu et anguleux.
+
+### heart-thromb/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Heart Thromb rouge, en forme de cœur.
+
+### heavyweight-hybrid/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Grand poivron Heavyweight Hybrid Yellow, jaune doré, carré et charnu.
+
+### jamaican-red-mushroom/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Jamaican Red Mushroom rouge foncé, trapu et évasé comme un chapeau.
+
+### jigsaw-moruga/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Jigsaw x Moruga rouge profond, bosselé et terminé par une petite queue.
+
+### jwala-finger-hot-indian/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Jwala rouge, fin et légèrement ridé.
+
+### kardoula/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Kardoula rouge vif, en forme de cœur.

@@ -699,3 +699,41 @@ La photo de Baklouti provient de la figure 1 d’une étude qui a cultivé et id
 - [Wild Olive](../../packages/content/varieties/wild-olive.json) · [description du fruit](https://tummelstachili.com/capsicum-annuum/wild-olive/).
 - [Yala & Rela](../../packages/content/varieties/yala-rela.json) · [description du fruit](https://tummelstachili.com/capsicum-annuum/yala-rela/).
 - [Zazu](../../packages/content/varieties/zazu.json) · [description du fruit](https://tummelstachili.com/capsicum-annuum/zazu/).
+
+## Vingt-quatrième lot · 18 décembre 2026
+
+29 portraits ajoutés, dont une photographie libre pour Cherio Roxa. Les 28 autres portraits sont des reconstitutions signalées sur les fiches. 944 variétés sur 1417 disposent directement d’un portrait.
+
+Parmi les 473 fiches de variétés sans portrait direct, 12 renseignent les trois repères du fruit et 461 en laissent au moins un à documenter.
+
+Chez Blot, le portrait représente le stade crème marbré de violet. Chez Ají Panameño et Bombay Morich, il représente respectivement les sélections Negro et rouge.
+
+- [Aji Panameño](../../packages/content/varieties/aji-panameno.json) · [description du fruit](https://www.gorolchilli.cz/eshop/aji-panameno-negro).
+- [BBG7 x Reaper](../../packages/content/varieties/bbg7-reaper.json) · [description du fruit](https://chililovers.nu/produkt/bbg7-x-reaper/).
+- [Big Bomb](../../packages/content/varieties/big-bomb.json) · [description du fruit](https://southdevonchillifarm.co.uk/products/big-bomb).
+- [Bird Eye Italico](../../packages/content/varieties/bird-eye-italico.json) · [description du fruit](https://www.barney.dk/products/bird-eye-italico-capsicum-annuum).
+- [Bismarck](../../packages/content/varieties/bismarck.json) · [description du fruit](https://www.packinheat.com.au/peppers/bismark).
+- [Blot](../../packages/content/varieties/blot.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/blot-sweet-pepper-seeds/).
+- [Boia Quatrefoil](../../packages/content/varieties/boia-quatrefoil.json) · [description du fruit](https://www.gorolchilli.cz/eshop/boia-quatrefoil-chocolate).
+- [Boldog](../../packages/content/varieties/boldog.json) · [description du fruit](https://fedcoseeds.com/seeds/boldog-hungarian-spice-organic-paprika-pepper-3759).
+- [Bolivian Wild](../../packages/content/varieties/bolivian-wild.json) · [description du fruit](https://www.kraeuter-und-duftpflanzen.de/pflanzen-saatgut/gagelstrauch-guduchi/gewuerzpaprika-chili/chili-bolivian-wild-saatgut).
+- [Bombay Morich](../../packages/content/varieties/bombay-morich.json) · [description du fruit](https://www.gorolchilli.cz/eshop/bombay-morich).
+- [Brasileiro Tres Lobos](../../packages/content/varieties/brasileiro-tres-lobos.json) · [description du fruit](https://tummelstachili.com/capsicum-baccatum/brasileiro-tres-lobos-2/).
+- [Capperino F1](../../packages/content/varieties/capperino.json) · [description du fruit](https://chillichumpseeds.com/s/capperino/).
+- [Cheiro do Laranja](../../packages/content/varieties/cheiro-do-laranja.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/cheiro-do-laranja-chilli-seeds/).
+- [Cherio Roxa](../../packages/content/varieties/cherio-roxa.json) · [photo et licence](https://commons.wikimedia.org/wiki/File:Cheiro_roxa1.jpg).
+- [Chocolate Banana](../../packages/content/varieties/chocolate-banana.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/chocolate-banana-sweet-pepper-seeds/).
+- [Cubo Orange](../../packages/content/varieties/cubo.json) · [description du fruit](https://tummelstachili.com/capsicum-annuum/cubo-orange/).
+- [Dong Xuan Market](../../packages/content/varieties/dong-xuan-market.json) · [description du fruit](https://www.gorolchilli.cz/eshop/dong-xuan-market).
+- [Dragon Claw](../../packages/content/varieties/dragon-claw.json) · [description du fruit](https://www.barney.dk/products/dragon-claw-chilli).
+- [Dragon's Toe](../../packages/content/varieties/dragons-toe.json) · [description du fruit](https://www.coqhot.com/shop/dragons-toe/).
+- [Ear Bob](../../packages/content/varieties/ear-bob.json) · [description du fruit](https://southdevonchillifarm.co.uk/products/ear-bob).
+- [Ecuadorian Devil](../../packages/content/varieties/ecuadorian-devil.json) · [description du fruit](https://www.barney.dk/products/ecuadorian-devil-chilli).
+- [Fluorescent Scarlet](../../packages/content/varieties/fluorescent-scarlet.json) · [description du fruit](https://fataliiseeds.net/product/fluorescent-scarlet/).
+- [Giant Chocolate Rocoto](../../packages/content/varieties/giant-chocolate-rocoto.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/giant-chocolate-rocoto-chilli-seeds/).
+- [Heart Thromb](../../packages/content/varieties/heart-thromb.json) · [description du fruit](https://tummelstachili.com/capsicum-annuum/heart-thromb/).
+- [Heavyweight Hybrid Yellow](../../packages/content/varieties/heavyweight-hybrid.json) · [description du fruit](https://www.gorolchilli.cz/eshop/heavyweight-hybrid-yellow-iso).
+- [Jamaican Red Mushroom](../../packages/content/varieties/jamaican-red-mushroom.json) · [description du fruit](https://fataliiseeds.net/product/jamaican-red-mushroom/).
+- [Jigsaw x Moruga](../../packages/content/varieties/jigsaw-moruga.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/jigsaw-x-moruga-chilli-seeds/).
+- [Jwala (Finger hot Indian)](../../packages/content/varieties/jwala-finger-hot-indian.json) · [description du fruit](https://www.barney.dk/products/jwala-finger-hot-indian-chilli).
+- [Kardoula](../../packages/content/varieties/kardoula.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/kardoula-chilli-seeds/).

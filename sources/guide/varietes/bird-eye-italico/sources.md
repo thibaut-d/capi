@@ -31,3 +31,8 @@ Ce que disait la fiche `italico-bird-eye` : **Italico Bird Eye = Bird Eye Italic
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 18 décembre 2026
+
+- [Description morphologique lue](https://www.barney.dk/products/bird-eye-italico-capsicum-annuum) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- [ChiliLovers](https://chililovers.nu/produkt/italico-bird-eye/) précise que le fruit rouge est petit, mince et pointu. Droits **inspiration seule**.

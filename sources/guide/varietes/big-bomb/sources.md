@@ -24,3 +24,8 @@ Espèce annoncée : non annoncée — à confirmer. SHU annoncés : 2,000 - 4,00
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 18 décembre 2026
+
+- [Description morphologique lue](https://southdevonchillifarm.co.uk/products/big-bomb) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le [fichier Wikimedia Commons de l’université de Bayreuth](https://commons.wikimedia.org/wiki/File:Capsicum_annuum_Big_Bomb.jpg) représente un panneau d’information. La description du fruit vient de South Devon Chilli Farm. Droits **inspiration seule** pour cette description.

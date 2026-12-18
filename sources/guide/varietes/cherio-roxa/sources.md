@@ -20,3 +20,8 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 30 000 �
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 18 décembre 2026
+
+- [Portrait de Mptu22](https://commons.wikimedia.org/wiki/File:Cheiro_roxa1.jpg) · Droits **CC-BY-SA-4.0**. La vue est recadrée.
+- La fiche emploie la graphie « Cherio Roxa » de ChiliLovers. Le fichier est intitulé « Cheiro roxa1.jpg » et légendé comme un plant de Cheiro roxa. Recadrage et conversion en WebP sous la même licence [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

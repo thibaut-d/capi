@@ -20,3 +20,8 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : aucun (c
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 18 décembre 2026
+
+- [Description morphologique lue](https://www.gorolchilli.cz/eshop/aji-panameno-negro) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait illustre la forme Negro décrite par Gorol, mûre et brun très foncé. La [photo Flickr d’ají panameño](https://www.flickr.com/photos/66696206@N04/27012571520/) est signalée « tous droits réservés » et son titre ne précise pas la forme Negro.
