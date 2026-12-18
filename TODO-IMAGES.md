@@ -7424,3 +7424,100 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Piment Kardoula rouge vif, en forme de cœur.
+
+## Vingt-cinquième lot de portraits du catalogue · 18 décembre 2026
+
+### komtesa/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petit poivron Komtesa rouge et rond, dressé sur le plant.
+
+### ks-starrgazer/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petit piment KS Starrgazer rouge profond, fin et dressé sur son pédoncule.
+
+### kusburnu/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petit piment Kuşburnu rouge vif, fin et dressé sur le plant.
+
+### lamuyo-f1/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Grand poivron Lamuyo F1 rouge, allongé et large.
+
+### lazzaretto/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Lazzaretto Chocolate brun chocolat, allongé et légèrement bosselé.
+
+### little-bastard/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petit piment Little Bastard rouge, ridé et en forme de tonnelet.
+
+### loran/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivron Loran mûr rouge, grand et de forme carrée.
+
+### lucifers-lemons/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petit piment Lucifer’s Lemons jaune vif et rond, à calice jaune.
+
+### macarena/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Macarena rouge sombre, effilé comme une pointe de lance.
+
+### marbles/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Grappes de petits piments Marbles ronds et dressés, crème, jaunes, violets, orange et rouges.
+
+### mayan/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Mayan Brown brun brillant et allongé.
+
+### mechico/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petit piment Mechico rouge mûr, à la forme conique.
+
+### milder-spiral/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Milder Spiral rouge, très long et recourbé en spirale.
+
+### multicolour-acorn/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petit piment Multicolour Acorn rouge à maturité, en forme de gland.
+
+### mustard-ghost-scorpion/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Mustard Ghost Scorpion jaune moutarde, à la peau profondément ridée.
+
+### mystic-nebula/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Mystic Nebula crème pêche marbré de violet foncé, à la peau légèrement ridée.
+
+### ninfadora/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Ninfadora rouges et ronds sur un plant au feuillage panaché.
+
+### north-star-f1/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petit poivron North Star F1 rouge, cubique et à quatre lobes.
+
+### numex-6-4-heritage/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment NuMex Heritage 6-4 vert, long et lisse, au stade de récolte.

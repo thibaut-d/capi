@@ -24,3 +24,8 @@ Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiff
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 18 décembre 2026
+
+- [Description morphologique lue](https://pubs.nmsu.edu/research/horticulture/RR792/index.html) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait représente le stade vert de récolte décrit et montré par [Paul Bosland dans HortScience](https://cpi.nmsu.edu/_assets/documents/H64.full_.pdf). Les [conditions de la NMSU](https://pubs.nmsu.edu/guidelines/copyright-permissions.html) limitent la réutilisation de ses publications aux usages non commerciaux et aux reproductions sans modification. Droits **inspiration seule**.

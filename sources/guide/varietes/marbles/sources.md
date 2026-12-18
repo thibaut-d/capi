@@ -27,3 +27,8 @@ Ce que disait la fiche `marbles-annum` : **Marbles (« annum »)** = `marbles` :
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 18 décembre 2026
+
+- [Description morphologique lue](https://fataliiseeds.net/product/marbles/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait repose aussi sur la description de [l’université d’État de l’Oregon](https://extension.oregonstate.edu/es/catalog/ec-1227-grow-your-own-peppers). La figure 16 identifie Marbles, avec un crédit et un copyright de l’université. Droits **inspiration seule**.

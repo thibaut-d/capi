@@ -737,3 +737,31 @@ Chez Blot, le portrait représente le stade crème marbré de violet. Chez Ají 
 - [Jigsaw x Moruga](../../packages/content/varieties/jigsaw-moruga.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/jigsaw-x-moruga-chilli-seeds/).
 - [Jwala (Finger hot Indian)](../../packages/content/varieties/jwala-finger-hot-indian.json) · [description du fruit](https://www.barney.dk/products/jwala-finger-hot-indian-chilli).
 - [Kardoula](../../packages/content/varieties/kardoula.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/kardoula-chilli-seeds/).
+
+## Vingt-cinquième lot · 18 décembre 2026
+
+19 portraits générés ajoutés et signalés sur les fiches. La recherche par nom de variété n’a donné aucune photo libre dont l’identité soit confirmée pour ces 19 fiches. 963 variétés sur 1417 disposent directement d’un portrait.
+
+Parmi les 454 fiches de variétés sans portrait direct, 12 renseignent les trois repères du fruit et 442 en laissent au moins un à documenter.
+
+La photo de Miniature Chocolate Bell trouvée sur Wikimedia Commons correspond à l’entrée déjà illustrée qui porte ce nom. La fiche Mini Choc Bell est fondée sur une offre décrite par le vendeur comme un fruit de style poivron miniature. Le lien avec la sélection Miniature Chocolate Bell reste à confirmer.
+
+- [Komtesa](../../packages/content/varieties/komtesa.json) · [description du fruit](https://tummelstachili.com/capsicum-annuum/komtesa/).
+- [KS Starrgazer](../../packages/content/varieties/ks-starrgazer.json) · [description du fruit](https://tummelstachili.com/capsicum-annuum/ks-starrgazer/).
+- [Kuşburnu](../../packages/content/varieties/kusburnu.json) · [description du fruit](https://chilibaron.ch/produkt/kusburnu-chilisamen/).
+- [Lamuyo F1](../../packages/content/varieties/lamuyo-f1.json) · [description du fruit](https://www.willemsefrance.fr/products/graines-poivron-vert-lamuyo-f1).
+- [Lazzaretto Chocolate](../../packages/content/varieties/lazzaretto.json) · [description du fruit](https://www.barney.dk/products/lazzaretto-chocolate-c-annuum).
+- [Little Bastard](../../packages/content/varieties/little-bastard.json) · [description du fruit](https://www.gorolchilli.cz/eshop/little-bastard).
+- [Loran](../../packages/content/varieties/loran.json) · [description du fruit](https://www.barney.dk/products/peberfrugt-loran-c-annuum).
+- [Lucifer's Lemons](../../packages/content/varieties/lucifers-lemons.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/lucifers-lemons-chilli-seeds/).
+- [Macarena](../../packages/content/varieties/macarena.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/219-semi-macarena.html).
+- [Marbles](../../packages/content/varieties/marbles.json) · [description du fruit](https://fataliiseeds.net/product/marbles/).
+- [Mayan Brown](../../packages/content/varieties/mayan.json) · [description du fruit](https://www.barney.dk/products/mayan-brown-c-annuum).
+- [Mechico](../../packages/content/varieties/mechico.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/981-semi-mechico.html).
+- [Milder Spiral](../../packages/content/varieties/milder-spiral.json) · [description du fruit](https://www.alsagarden.com/boutique/piment-milder-spiral-capsicum-annuum-graines/).
+- [Multicolour Acorn](../../packages/content/varieties/multicolour-acorn.json) · [description du fruit](https://www.barney.dk/products/multicolour-acorn-c-baccatum).
+- [Mustard Ghost Scorpion](../../packages/content/varieties/mustard-ghost-scorpion.json) · [description du fruit](https://fataliiseeds.net/product/mustard-ghost-scorpion/).
+- [Mystic Nebula](../../packages/content/varieties/mystic-nebula.json) · [description du fruit](https://fataliiseeds.net/product/mystic-nebula/).
+- [Ninfadora](../../packages/content/varieties/ninfadora.json) · [description du fruit](https://www.coqhot.com/shop/ninfadora/).
+- [North Star F1](../../packages/content/varieties/north-star-f1.json) · [description du fruit](https://www.vreeken.nl/en/products/205970).
+- [NuMex Heritage 6-4](../../packages/content/varieties/numex-6-4-heritage.json) · [description du fruit](https://pubs.nmsu.edu/research/horticulture/RR792/index.html).

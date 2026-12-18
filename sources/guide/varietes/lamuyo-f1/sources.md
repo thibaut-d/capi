@@ -24,3 +24,8 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chi
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 18 décembre 2026
+
+- [Description morphologique lue](https://www.willemsefrance.fr/products/graines-poivron-vert-lamuyo-f1) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Willemse décrit la récolte au stade vert et la pleine maturité rouge. Le portrait montre le fruit mûr.
