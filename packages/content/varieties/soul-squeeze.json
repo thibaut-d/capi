@@ -27,9 +27,23 @@
   "fruit": {
     "shape": {
       "text": {
-        "fr": "Certains fruits semblent avoir une petite épine qui descend au centre de la gousse, d'où un aspect inhabituel, presque squelettique (Red Dragon Seeds : « a little spine running down the centre of the pod », « almost skeletal appearance »)"
+        "fr": "Fruit orange, à larges lobes irréguliers et parfois à petite pointe recourbée."
       },
-      "tags": []
+      "tags": [
+        "wrinkled"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Du jaune clair à l’orange selon Red Dragon Seeds."
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "yellow",
+        "orange"
+      ]
     }
   },
   "taste": {
@@ -98,8 +112,13 @@
         "identity",
         "closing",
         "chili.species",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "soul-squeeze/hero.webp"
+  }
 }

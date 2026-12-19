@@ -9518,3 +9518,145 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Piments Rimmerhus Purple Lemon jaune crème et violets, bosselés.
+
+## Soixante et unième lot de portraits du catalogue · 19 décembre 2026
+
+### roberto/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Roberto rouges, fins et recourbés.
+
+### rocoto-guatemala/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Rocotos Guatemala Yellow jaunes, oblongs et à longs pédoncules.
+
+### romanian-giallo/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Romanian Giallo rouges, longs et effilés.
+
+### romanian-sweet/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivrons Romanian Sweet jaune pâle et rouges, en cône large.
+
+### rompedor/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Rompedor rouges, charnus et ovoïdes.
+
+### saltillo/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Saltillo rouges et verts, lisses et oblongs.
+
+### salvatore-jones/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Salvatore Jones Yellow jaunes et légèrement plissés.
+
+### secret-potion/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Secret Potion brun rouge, trapus et à petite pointe crochue.
+
+### sepia-reaper/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Sepia Reaper brun chocolat, trapus et très bosselés.
+
+### sigaretta-dolce/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Sigaretta Dolce verts, longs et recourbés, dont un ouvert.
+
+### soul-squeeze/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Soul Squeeze orange aux lobes irréguliers.
+
+### srtsl-sara-ragoonan-trinidad-scorpion/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments SRTSL rouges, longs, bosselés et pointus.
+
+### star-scream/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Star Scream couleur pêche, courts et bosselés.
+
+### testa-rossa-drax/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Testa Rossa Drax rouges, longs, effilés et plissés.
+
+### testarossa/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Testarossa bosselés, orange et rouge brun.
+
+### the-purple-dream/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments The Purple Dream violets, allongés et plissés.
+
+### trinidad-hornet/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Trinidad Hornet rouges et fortement recourbés.
+
+### trinidad-purple-viper/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Trinidad Purple Viper rouges à zones violettes, oblongs et bosselés.
+
+### trinidad-scorpion-sunrise/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Trinidad Scorpion Sunrise rouges, trapus et plissés.
+
+### uchu-creme-trinidad-purple-coffee/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Uchu Creme × Trinidad Purple Coffee F6 rouges et violet sombre, étroits et pointus.
+
+### v-2/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Chile V. 2 jaune crème, charnus et pointus.
+
+### variegated-calcutta/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Variegated Calcutta crème et verts sur la plante.
+
+### variegated-cobra/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Variegated Cobra rouges et longs sur un feuillage panaché.
+
+### variegated-mutant-dracula/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Variegated Mutant Dracula violet noir et rouges, étroits sur feuillage panaché.
+
+### venezuelan-purple/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Venezuelan Purple ronds, violets et rouges.
+
+### venus-von-willendorf/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Venus von Willendorf rouges à épaules larges.
+
+### vette/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Vette rouges, oblongs et lisses.
+
+### violet-sparkle-tmlh-ninfadora/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Violet Sparkle × TMLH × Ninfadora violets sur feuillage panaché.

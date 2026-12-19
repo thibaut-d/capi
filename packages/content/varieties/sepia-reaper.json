@@ -40,7 +40,26 @@
     }
   },
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Fruit brun trapu, très bosselé et terminé par une petite pointe."
+      },
+      "tags": [
+        "wrinkled",
+        "scorpionTail"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Brun sépia chez DiavoloPiccante."
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": []
+    }
+  },
   "taste": {},
   "traits": {},
   "strengths": [],
@@ -112,8 +131,13 @@
         "identity",
         "closing",
         "chili",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "sepia-reaper/hero.webp"
+  }
 }

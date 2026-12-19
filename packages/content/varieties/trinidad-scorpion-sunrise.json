@@ -37,7 +37,25 @@
     }
   },
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Fruit rouge, trapu et plissé sur la photo du lot de Bjarne’s."
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Rouge sur la photo du lot de Bjarne’s."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    }
+  },
   "taste": {},
   "traits": {},
   "strengths": [],
@@ -106,8 +124,13 @@
         "identity",
         "closing",
         "chili",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "trinidad-scorpion-sunrise/hero.webp"
+  }
 }

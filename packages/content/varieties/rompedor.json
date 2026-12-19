@@ -34,9 +34,11 @@
     },
     "shape": {
       "text": {
-        "fr": "Des fruits lisses (Bjarne's : « glatte frugter »)"
+        "fr": "Fruit rouge charnu et ovoïde, porté vers le bas."
       },
-      "tags": []
+      "tags": [
+        "elongated"
+      ]
     }
   },
   "taste": {
@@ -96,8 +98,12 @@
         "identity",
         "closing",
         "chili.species",
-        "market"
+        "market",
+        "fruit.shape"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "rompedor/hero.webp"
+  }
 }

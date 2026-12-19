@@ -40,11 +40,21 @@
   "fruit": {
     "shape": {
       "text": {
-        "fr": "Un fruit qui rappelle une lanterne, avec beaucoup de graines à l'intérieur (DiavoloPiccante : « il frutto ricorda una lanterna »)"
+        "fr": "Fruit charnu en forme de cœur, terminé en pointe."
       },
       "tags": [
-        "lantern"
+        "lantern",
+        "cone"
       ]
+    },
+    "color": {
+      "text": {
+        "fr": "Jaune pâle chez DiavoloPiccante."
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": []
     }
   },
   "taste": {
@@ -120,8 +130,13 @@
         "identity",
         "closing",
         "chili",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "v-2/hero.webp"
+  }
 }

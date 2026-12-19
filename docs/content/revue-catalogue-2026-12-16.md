@@ -1458,3 +1458,38 @@ Sur les 68 fiches de variétés sans portrait direct, 67 laissent au moins un re
 - [Rimmerhus Bloody Mary](../../packages/content/varieties/rimmerhus-bloody-mary.json) · [description du fruit](https://www.barney.dk/products/rimmerhus-bloody-mary-c-chinense-2).
 - [Rimmerhus Petite Rouge](../../packages/content/varieties/rimmerhus-petite.json) · [description du fruit](https://www.barney.dk/products/habanero-petit-rouge-c-chinense).
 - [Rimmerhus Purple Lemon](../../packages/content/varieties/rimmerhus-purple-lemon.json) · [description du fruit](https://www.barney.dk/products/rimmerhus-purple-lemon-c-chinense-x-c-baccatum).
+
+## Soixante et unième lot · 19 décembre 2026
+
+28 portraits générés ajoutés et signalés sur les fiches. Les photos commerciales consultées servent de référence morphologique. 1377 variétés sur 1417 disposent directement d’un portrait.
+
+Sur les 40 fiches de variétés sans portrait direct, 39 laissent au moins un repère du fruit à documenter. La fiche de PI 260567 renseigne les trois repères, avec une identité commerciale qui reste à confirmer.
+
+- [Roberto](../../packages/content/varieties/roberto.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/820-semi-roberto.html).
+- [Rocoto Guatemala Yellow](../../packages/content/varieties/rocoto-guatemala.json) · [description du fruit](https://www.barney.dk/products/rocoto-guatemala-yellow-c-pubescens).
+- [Romanian Giallo](../../packages/content/varieties/romanian-giallo.json) · [description du fruit](https://www.barney.dk/products/romanian-giallo-chilli).
+- [Romanian Sweet](../../packages/content/varieties/romanian-sweet.json) · [description du fruit](https://www.barney.dk/products/romanian-sweet).
+- [Rompedor](../../packages/content/varieties/rompedor.json) · [description du fruit](https://www.barney.dk/products/rompedor-c-chinense).
+- [Saltillo](../../packages/content/varieties/saltillo.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/982-semi-saltillo.html).
+- [Salvatore Jones](../../packages/content/varieties/salvatore-jones.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/1098-semi-salvatore-jones-yellow.html).
+- [Secret Potion](../../packages/content/varieties/secret-potion.json) · [description du fruit](https://www.barney.dk/products/secret-potion-c-chinense).
+- [Sepia Reaper](../../packages/content/varieties/sepia-reaper.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/259-sepia-reaper.html).
+- [Sigaretta Dolce](../../packages/content/varieties/sigaretta-dolce.json) · [description du fruit](https://www.barney.dk/products/sigaretta-dolce-c-annuum).
+- [Soul Squeeze](../../packages/content/varieties/soul-squeeze.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/soul-squeeze-chilli-seeds/).
+- [SRTSL (Sara Ragoonan Trinidad Scorpion)](../../packages/content/varieties/srtsl-sara-ragoonan-trinidad-scorpion.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/srtsl-chilli-seeds/).
+- [Star Scream](../../packages/content/varieties/star-scream.json) · [description du fruit](https://www.hrseeds.com/product-page/star-scream-pepper).
+- [Testa Rossa Drax](../../packages/content/varieties/testa-rossa-drax.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/1099-testa-rossa-drax.html).
+- [Testarossa](../../packages/content/varieties/testarossa.json) · [description du fruit](https://www.barney.dk/products/testarossa-c-chinense).
+- [The Purple Dream](../../packages/content/varieties/the-purple-dream.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/the-purple-dream-chilli-seeds/).
+- [Trinidad Hornet](../../packages/content/varieties/trinidad-hornet.json) · [description du fruit](https://www.barney.dk/products/trinidad-hornet-c-chinense).
+- [Trinidad Purple Viper](../../packages/content/varieties/trinidad-purple-viper.json) · [description du fruit](https://www.barney.dk/products/trinidad-purple-viper-c-chinense).
+- [Trinidad Scorpion Sunrise](../../packages/content/varieties/trinidad-scorpion-sunrise.json) · [description du fruit](https://www.barney.dk/products/trinidad-scorpion-sunrise-c-chinense).
+- [Uchu Creme × Trinidad Purple Coffee F6](../../packages/content/varieties/uchu-creme-trinidad-purple-coffee.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/uchu-creme-x-trinidad-purple-coffee/).
+- [Chile V. 2](../../packages/content/varieties/v-2.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/830-chile-v-2.html).
+- [Variegated Calcutta](../../packages/content/varieties/variegated-calcutta.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/variegated-calcutta-chilli-seeds/).
+- [Variegated Cobra](../../packages/content/varieties/variegated-cobra.json) · [description du fruit](https://southdevonchillifarm.co.uk/products/variegated-cobra-chilli-seeds).
+- [Variegated Mutant Dracula](../../packages/content/varieties/variegated-mutant-dracula.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/variegated-mutant-dracula-chilli-seeds/).
+- [Venezuelan Purple](../../packages/content/varieties/venezuelan-purple.json) · [description du fruit](https://www.barney.dk/products/venezuelan-purple-c-annuum).
+- [Venus von Willendorf](../../packages/content/varieties/venus-von-willendorf.json) · [description du fruit](https://www.barney.dk/products/venus-von-willendorff-chilli).
+- [Vette](../../packages/content/varieties/vette.json) · [description du fruit](https://www.barney.dk/products/vette-c-baccatum).
+- [Violet Sparkle × TMLH × Ninfadora](../../packages/content/varieties/violet-sparkle-tmlh-ninfadora.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/violet-sparklet-tmlh-ninfadora-chilli-seeds/).

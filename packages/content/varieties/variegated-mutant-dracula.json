@@ -29,7 +29,29 @@
       }
     }
   },
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Petit fruit effilé, violet presque noir ou rouge dans le lot montré par Red Dragon Seeds."
+      },
+      "tags": [
+        "elongated",
+        "cone"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Violet presque noir et rouge sur la photo de Red Dragon Seeds."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "purple",
+        "red"
+      ]
+    }
+  },
   "taste": {
     "sensation": {
       "text": {
@@ -101,8 +123,13 @@
         "identity",
         "closing",
         "chili.species",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "variegated-mutant-dracula/hero.webp"
+  }
 }

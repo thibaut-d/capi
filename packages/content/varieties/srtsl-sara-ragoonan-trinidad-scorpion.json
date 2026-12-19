@@ -61,9 +61,21 @@
     },
     "shape": {
       "text": {
-        "fr": "Des gousses qui portent souvent un nez ou une queue distinctifs à un bout (Red Dragon Seeds : « often sporting a distinctive nose or tail at one end »)"
+        "fr": "Fruit allongé, bosselé et terminé par une pointe."
       },
-      "tags": []
+      "tags": [
+        "elongated",
+        "wrinkled"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Rouge dans le lot photographié par Red Dragon Seeds."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
     }
   },
   "taste": {
@@ -168,8 +180,13 @@
         "identity",
         "closing",
         "chili",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "srtsl-sara-ragoonan-trinidad-scorpion/hero.webp"
+  }
 }

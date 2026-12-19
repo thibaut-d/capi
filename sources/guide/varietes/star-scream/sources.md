@@ -32,3 +32,8 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : aucun (c
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://www.hrseeds.com/product-page/star-scream-pepper) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Fruit trapu et bosselé, parfois terminé par une courte pointe. Le portrait montre le lot clair de HRSeeds.

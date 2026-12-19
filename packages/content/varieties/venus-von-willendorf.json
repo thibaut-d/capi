@@ -27,9 +27,21 @@
   "fruit": {
     "shape": {
       "text": {
-        "fr": "Des fruits dodus (Bjarne's : « Frugterne er buttede »)"
+        "fr": "Fruit à épaules larges, se resserrant en pointe, avec un long pédoncule."
       },
-      "tags": []
+      "tags": [
+        "elongated",
+        "cone"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Rouge sur la photo de Bjarne’s."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
     }
   },
   "taste": {
@@ -107,8 +119,13 @@
         "identity",
         "closing",
         "chili.species",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "venus-von-willendorf/hero.webp"
+  }
 }
