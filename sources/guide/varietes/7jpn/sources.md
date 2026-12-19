@@ -20,3 +20,8 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : aucun (c
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://www.gorolchilli.cz/eshop/7jpn-black) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait montre la sélection noire de Gorol, dont certains fruits développent des plages orange en mûrissant.

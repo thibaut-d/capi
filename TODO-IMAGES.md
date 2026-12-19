@@ -8284,3 +8284,35 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Petits piments Holly-Anne dressés, verts, jaunes et rouges.
+
+## Trente-neuvième lot de portraits du catalogue · 19 décembre 2026
+
+### 7jpn/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments 7JPN Black noirs à côtes marquées, avec des plages orange.
+
+### artiglio-di-drago/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Artiglio di Drago rouge vif, recourbés et pointus.
+
+### japanese-lantern/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Japanese Lantern ronds, violets, jaunes, orange et rouges.
+
+### joes-long-purple-haze/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Joe’s Long Purple Haze étroits, violets presque noirs et rouges.
+
+### ljubo-palm/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Gros poivrons Ljubo’s Palm rouges, allongés et lobés.
+
+### purple-peach-reaper-ds/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Purple Peach Reaper DS violets, très bosselés, à pointe fine.

@@ -1028,3 +1028,18 @@ Les portraits de Holly-Anne, Fatboy et Faddas Moruga suivent les sélections dé
 - [Fatboy](../../packages/content/varieties/fatboy.json) · [description du fruit](https://tummelstachili.com/capsicum-chinense/fatboy-yellow/).
 - [Hanoi Red](../../packages/content/varieties/hanoi.json) · [description du fruit](https://chilibaron.ch/produkt/hanoi-red-chilisamen-2/).
 - [Holly-Anne](../../packages/content/varieties/holly-anne.json) · [description du fruit](https://tummelstachili.com/capsicum-annuum/holly-anne/).
+
+## Trente-neuvième lot · 19 décembre 2026
+
+6 portraits générés ajoutés et signalés sur les fiches. Les photos commerciales consultées servent de référence morphologique. 1117 variétés sur 1417 disposent directement d’un portrait.
+
+Sur les 300 fiches de variétés sans portrait direct, 299 laissent au moins un repère du fruit à documenter. La fiche de PI 260567 renseigne les trois repères, avec une identité commerciale qui reste à confirmer.
+
+Les portraits de 7JPN et Joe’s Long Purple Haze suivent les sélections de Gorol. Le portrait Purple Peach Reaper DS montre le stade violet décrit dans sa fiche.
+
+- [7JPN](../../packages/content/varieties/7jpn.json) · [description du fruit](https://www.gorolchilli.cz/eshop/7jpn-black).
+- [Artiglio di Drago](../../packages/content/varieties/artiglio-di-drago.json) · [description du fruit](https://diavolopiccante.it/content/547-artiglio-di-drago).
+- [Japanese Lantern](../../packages/content/varieties/japanese-lantern.json) · [description du fruit](https://chilibaron.ch/produkt/japanese-lantern-chilisamen-2/).
+- [Joe's Long Purple Haze](../../packages/content/varieties/joes-long-purple-haze.json) · [description du fruit](https://www.gorolchilli.cz/eshop/joes-ph-f2).
+- [Ljubo's Palm](../../packages/content/varieties/ljubo-palm.json) · [description du fruit](https://www.tomatofifou.com/en/produit/ljubov-dlan/).
+- [Purple Peach Reaper DS](../../packages/content/varieties/purple-peach-reaper-ds.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/purple-peach-reaper-ds-chilli-seeds/).
