@@ -20,3 +20,8 @@ Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : aucun (c
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://fataliiseeds.net/product/cumari-colorado-red-f7/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait suit les fruits rouges allongés et légèrement ridés photographiés par Fatalii Seeds.

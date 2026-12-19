@@ -21,3 +21,8 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : aucun (c
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://fataliiseeds.net/product/lavender-peach/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Fatalii Seeds décrit une peau lisse, des tons pêche et lavande, et des calices parfois teintés comme les fruits. La sélection est encore en cours de stabilisation.

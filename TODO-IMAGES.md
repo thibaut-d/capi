@@ -8384,3 +8384,52 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Grappe de piments Pueblo cylindriques et dressés, rouges et verts.
+
+## Quarante-quatrième lot de portraits du catalogue · 19 décembre 2026
+
+### barbaros-antipodes/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Barbaros Antipodes rouges et vert, aux épaules larges et à pointe courte.
+
+### cumari-colorado-red-f7/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Fruits Cumari Colorado Red F7 rouges, allongés et légèrement ridés.
+
+### lavender/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Lavender Peach lisses, nuancés de pêche et de violet lavande.
+
+### piment-sauvage-enrage/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments enragés dressés, rouges et verts, au bout de fins pédoncules.
+
+### purple-princess/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Purple Princess dressés, verts ou rouge violacé, sur un feuillage sombre.
+
+## Quarante-cinquième lot de portraits du catalogue · 19 décembre 2026
+
+### martinique/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Martinique courts et trapus, du rouge orangé au rouge franc.
+
+### moruglah/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Fruits Moruglah très bosselés, rouges et rouge orangé, dont un à petite queue.
+
+### pdn-douglah-1-1/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments PDN x Douglah 1.1 bosselés, brun chocolat à presque noirs.
+
+### rocoto-p-360/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Rocotos P 360 jaunes et ronds, dont un ouvert sur ses graines noires.

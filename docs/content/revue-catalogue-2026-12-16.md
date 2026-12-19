@@ -1091,3 +1091,30 @@ Le portrait du Pueblo suit la description de Bjarne. Le lien avec le Pueblo Mosc
 - [Alotenango](../../packages/content/varieties/alotenango.json) · [description du fruit](https://chilibaron.ch/produkt/alotenango-chilisamen-2/).
 - [Baumchili Rocoto](../../packages/content/varieties/baumchili-rocoto.json) · [description du fruit](https://www.kraeuter-und-duftpflanzen.de/pflanzen-saatgut/gagelstrauch-guduchi/gewuerzpaprika-chili/baumchili-rot-saatgut).
 - [Pueblo](../../packages/content/varieties/pueblo.json) · [description du fruit](https://www.barney.dk/products/pueblo-chilli).
+
+## Quarante-quatrième lot · 19 décembre 2026
+
+5 portraits générés ajoutés et signalés sur les fiches. Les photos commerciales consultées servent de référence morphologique. 1134 variétés sur 1417 disposent directement d’un portrait.
+
+Sur les 283 fiches de variétés sans portrait direct, 282 laissent au moins un repère du fruit à documenter. La fiche de PI 260567 renseigne les trois repères, avec une identité commerciale qui reste à confirmer.
+
+Les photos de ChilliChump, Fatalii Seeds et Alsagarden ont permis de vérifier la silhouette des fruits. Deux illustrations ont été reprises après cette comparaison.
+
+- [Barbaros Antipodes](../../packages/content/varieties/barbaros-antipodes.json) · [description du fruit](https://chillichumpseeds.com/s/barbaros-antipodes/).
+- [Cumari Colorado Red F7](../../packages/content/varieties/cumari-colorado-red-f7.json) · [description du fruit](https://fataliiseeds.net/product/cumari-colorado-red-f7/).
+- [Lavender Peach](../../packages/content/varieties/lavender.json) · [description du fruit](https://fataliiseeds.net/product/lavender-peach/).
+- [Piment sauvage enragé](../../packages/content/varieties/piment-sauvage-enrage.json) · [description du fruit](https://www.alsagarden.com/boutique/piment-sauvage-enrage-capsicum-frutenscens-graines/).
+- [Purple Princess](../../packages/content/varieties/purple-princess.json) · [description du fruit](https://southdevonchillifarm.co.uk/products/purple-princess).
+
+## Quarante-cinquième lot · 19 décembre 2026
+
+4 portraits générés ajoutés et signalés sur les fiches. Les photos commerciales consultées servent de référence morphologique. 1138 variétés sur 1417 disposent directement d’un portrait.
+
+Sur les 279 fiches de variétés sans portrait direct, 278 laissent au moins un repère du fruit à documenter. La fiche de PI 260567 renseigne les trois repères, avec une identité commerciale qui reste à confirmer.
+
+Le catalogue de Myllypellon taimet confirme la silhouette ronde et les parois épaisses du Rocoto P 360. Le portrait de Moruglah suit la sélection orangée à rouge de South Devon Chilli Farm.
+
+- [Martinique](../../packages/content/varieties/martinique.json) · [description du fruit](https://www.kraeuter-und-duftpflanzen.de/pflanzen-saatgut/gagelstrauch-guduchi/gewuerzpaprika-chili/martinique-chili-saatgut).
+- [Moruglah](../../packages/content/varieties/moruglah.json) · [description du fruit](https://southdevonchillifarm.co.uk/products/moruglah-chilli-seeds-copy).
+- [PDN x Douglah 1.1](../../packages/content/varieties/pdn-douglah-1-1.json) · [description du fruit](https://chililovers.nu/produkt/pdn-x-douglah-1-1-2/).
+- [Rocoto P 360](../../packages/content/varieties/rocoto-p-360.json) · [description du fruit](https://myllypellontaimet.fi/paprikat-ja-chilit-2025/).
