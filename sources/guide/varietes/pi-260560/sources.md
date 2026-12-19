@@ -36,3 +36,8 @@ Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : 1,000 Sc
 ## Recherche du portrait · 19 décembre 2026
 
 Le registre de la banque de gènes montre une accession allongée. Le lot commercial est décrit comme petit, rond et rouge.
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Portrait de Robert L. Jarret (USDA, ARS)](https://npgsweb.ars-grin.gov/gringlobal/ImgDisplay?id=1198443) · Droits **public-domain**. La vue est recadrée.
+- Robert L. Jarret (USDA, ARS) a photographié sur le plant en 2003 le fruit rouge allongé de l’accession 279. La [politique des collections de l’ARS](https://www.ars.usda.gov/ARSUserFiles/00000000/NPS/ARS%20Policy%20for%20Scientific%20Collections.pdf#page=13) place les données associées aux accessions dans le domaine public, sauf exception signalée. [Vreeken’s Zaden](https://www.vreeken.nl/209255-peper-pi-260560) décrit sous ce nom des fruits pendants qui rougissent et ressemblent aux fruits du Tabasco. Droits **inspiration seule** pour cette description commerciale. TummelstaChili décrit des fruits ronds et dressés sous le même numéro.
