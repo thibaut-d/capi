@@ -1056,3 +1056,15 @@ Les portraits de Madame Paraplü et Mocha Swirl suivent les descriptions de Culi
 - [Madame Paraplü](../../packages/content/varieties/madame-paraplu.json) · [description du fruit](https://culinaris-saatgut.de/wp-content/uploads/2022/12/Culinaris_English_Catalogue23.pdf#page=22).
 - [Mocha Swirl](../../packages/content/varieties/mocha-swirl.json) · [description du fruit](https://www.ballseed.com/catalogsbrochures/PdfAssets/pdfpage.aspx?pdfid=3311#page=66).
 - [Mustard Tiger](../../packages/content/varieties/mustard-tiger.json) · [description du fruit](https://tummelstachili.com/capsicum-chinense/mustard-tiger/).
+
+## Quarante et unième lot · 19 décembre 2026
+
+3 portraits générés ajoutés et signalés sur les fiches. Les photos commerciales consultées servent de référence morphologique. 1124 variétés sur 1417 disposent directement d’un portrait.
+
+Sur les 293 fiches de variétés sans portrait direct, 292 laissent au moins un repère du fruit à documenter. La fiche de PI 260567 renseigne les trois repères, avec une identité commerciale qui reste à confirmer.
+
+La planche publiée par Sarmah et ses collègues documente les petits fruits dressés de Mem Jolokia.
+
+- [Bağcı Çarliston](../../packages/content/varieties/bagc-carliston.json) · [description du fruit](https://www.asgen.com.tr/urun/bagci-carliston-biber-tohumu).
+- [Mem Jolokia](../../packages/content/varieties/mem-jolokia.json) · [description du fruit](https://www.chili-shop24.com/growing-chillies/chili-seeds/spice-level-9-10/2792/mem-jolokia-chili-seeds).
+- [Purple Flowered Chacoense](../../packages/content/varieties/purple-flowered-chacoense.json) · [description du fruit](https://fataliiseeds.net/product/purple-flowered-chacoense/).

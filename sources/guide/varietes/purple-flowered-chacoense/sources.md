@@ -24,3 +24,8 @@ Espèce annoncée : *C. chacoense* (1) — à confirmer. SHU annoncés : aucun (
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://fataliiseeds.net/product/purple-flowered-chacoense/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Fatalii Seeds décrit des fruits petits et dressés qui mûrissent en rouge. HRSeeds montre des fruits allongés et indique une longueur d’environ un demi-pouce.

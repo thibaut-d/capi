@@ -8338,3 +8338,20 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Piments Mustard Tiger ronds, crème et violets avant maturité puis brun foncé.
+
+## Quarante et unième lot de portraits du catalogue · 19 décembre 2026
+
+### bagc-carliston/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Longs piments Bağcı Çarliston, d’un vert tirant sur le jaune.
+
+### mem-jolokia/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Mem Jolokia dressés, verts clairs et rouge vif.
+
+### purple-flowered-chacoense/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Purple Flowered Chacoense minuscules, dressés, verts et rouges.

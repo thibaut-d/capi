@@ -20,3 +20,8 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chi
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://www.chili-shop24.com/growing-chillies/chili-seeds/spice-level-9-10/2792/mem-jolokia-chili-seeds) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait suit les petits fruits dressés décrits par Chili-Shop24 et photographiés sur la planche 3 de Sarmah et ses collègues. La planche est sous licence CC BY 4.0. Son fichier image était inaccessible lors de la relecture. Le portrait reste une reconstitution originale.

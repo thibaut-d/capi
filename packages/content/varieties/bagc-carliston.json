@@ -37,11 +37,25 @@
     },
     "shape": {
       "text": {
-        "fr": "Longs fruits (Bjarne's : « Lange lysegrønne frugter »)"
+        "fr": "Long, conique et pointu, avec des épaules assez larges."
       },
       "tags": [
         "elongated"
       ]
+    },
+    "sizeCm": {
+      "range": [
+        15,
+        15
+      ],
+      "text": {
+        "fr": "Environ 15 cm de long chez Asgen."
+      },
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Longueur moyenne annoncée par Asgen."
+      }
     }
   },
   "taste": {
@@ -102,6 +116,18 @@
         "chili.species",
         "market"
       ]
+    },
+    {
+      "title": "Asgen — Bağcı Çarliston",
+      "url": "https://www.asgen.com.tr/urun/bagci-carliston-biber-tohumu",
+      "supports": [
+        "fruit.shape",
+        "fruit.color",
+        "fruit.sizeCm"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "bagc-carliston/hero.webp"
+  }
 }

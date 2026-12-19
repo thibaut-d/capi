@@ -39,9 +39,25 @@
     },
     "shape": {
       "text": {
-        "fr": "Des petits fruits (Bjarne's : « småfrugtet »)"
+        "fr": "Petit piment allongé qui pousse dressé."
       },
-      "tags": []
+      "tags": [
+        "elongated"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        4,
+        4
+      ],
+      "text": {
+        "fr": "Environ 4 cm de long sur 1 cm de large."
+      },
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Dimensions publiées dans la fiche Chili-Shop24."
+      }
     }
   },
   "taste": {
@@ -103,6 +119,26 @@
         "chili.species",
         "market"
       ]
+    },
+    {
+      "title": "Sarmah, Sarma et Gogoi — Mem Jolokia, planche 3",
+      "url": "https://openaccesspub.org/jgrc/article/878",
+      "supports": [
+        "fruit.shape",
+        "fruit.color"
+      ]
+    },
+    {
+      "title": "Chili-Shop24 — Mem Jolokia",
+      "url": "https://www.chili-shop24.com/growing-chillies/chili-seeds/spice-level-9-10/2792/mem-jolokia-chili-seeds",
+      "supports": [
+        "fruit.shape",
+        "fruit.color",
+        "fruit.sizeCm"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "mem-jolokia/hero.webp"
+  }
 }
