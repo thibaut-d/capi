@@ -1068,3 +1068,14 @@ La planche publiée par Sarmah et ses collègues documente les petits fruits dre
 - [Bağcı Çarliston](../../packages/content/varieties/bagc-carliston.json) · [description du fruit](https://www.asgen.com.tr/urun/bagci-carliston-biber-tohumu).
 - [Mem Jolokia](../../packages/content/varieties/mem-jolokia.json) · [description du fruit](https://www.chili-shop24.com/growing-chillies/chili-seeds/spice-level-9-10/2792/mem-jolokia-chili-seeds).
 - [Purple Flowered Chacoense](../../packages/content/varieties/purple-flowered-chacoense.json) · [description du fruit](https://fataliiseeds.net/product/purple-flowered-chacoense/).
+
+## Quarante-deuxième lot · 19 décembre 2026
+
+2 portraits générés ajoutés et signalés sur les fiches. Les photos commerciales consultées servent de référence morphologique. 1126 variétés sur 1417 disposent directement d’un portrait.
+
+Sur les 291 fiches de variétés sans portrait direct, 290 laissent au moins un repère du fruit à documenter. La fiche de PI 260567 renseigne les trois repères, avec une identité commerciale qui reste à confirmer.
+
+PepperFriends et Bjarne décrivent des productivités différentes pour Rocoto Onore. La fiche attribue les deux descriptions.
+
+- [Hydra](../../packages/content/varieties/hydra.json) · [description du fruit](https://www.barney.dk/products/hydra-c-chinense).
+- [Rocoto Onore](../../packages/content/varieties/rocoto-onore.json) · [description du fruit](https://www.pepperfriends.org/dbpf/rocoto-ponore_001.asp?param=1).

@@ -8355,3 +8355,15 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Piments Purple Flowered Chacoense minuscules, dressés, verts et rouges.
+
+## Quarante-deuxième lot de portraits du catalogue · 19 décembre 2026
+
+### hydra/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Fruits Hydra rouges et verts, bosselés et terminés par une petite queue.
+
+### rocoto-onore/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Rocotos rouges ovales, dont un ouvert sur ses graines noires.

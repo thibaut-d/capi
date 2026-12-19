@@ -8,13 +8,13 @@
     "en": "Rocoto Onore"
   },
   "subtitle": {
-    "fr": "Pubescens robuste, productif, goût frais et fruité"
+    "fr": "Un rocoto équatorien ovale et charnu."
   },
   "highlights": [
     {
       "icon": "species",
       "text": {
-        "fr": "Pubescens robuste, productif, fruits rouge intense, chair épaisse, goût frais fruité"
+        "fr": "Fruit ovale rouge à maturité, à chair épaisse."
       }
     }
   ],
@@ -37,13 +37,28 @@
       "tags": [
         "red"
       ],
-      "sequence": []
+      "sequence": [
+        "green",
+        "red"
+      ]
     },
     "shape": {
       "text": {
-        "fr": "Des fruits charnus à parois épaisses (Bjarne's : « kødfulde med tykke vægge »)"
+        "fr": "Fruit ovale et charnu, à paroi épaisse."
       },
       "tags": []
+    },
+    "sizeCm": {
+      "range": [
+        7,
+        7
+      ],
+      "text": {
+        "fr": "Environ 7 cm de long en moyenne sur le plant observé par PepperFriends."
+      },
+      "why": {
+        "fr": "Moyenne annoncée pour un seul plant cultivé en 2014."
+      }
     }
   },
   "taste": {
@@ -70,14 +85,14 @@
   "weaknesses": [],
   "identity": {
     "origin": {
-      "fr": "Non dite par Bjarne's"
+      "fr": "Équateur, selon PepperFriends. Les graines étudiées provenaient du père Onore."
     }
   },
   "closing": {
     "fr": "Une plante forte, grande, qui supporte le frais et hiverne."
   },
   "sourcesNote": {
-    "fr": "Bjarne's dit la plante forte, grande et de longue durée (« Planten bliver kraftig, stor og langtidsholdbar »), plus tolérante au climat frais que les autres espèces de piment, et qu'on peut faire hiverner (« Tåler køligere klima bedre end andre chiliarter », « Lang levetid – kan overvintres »), et la variété « stable et forte » (« Stabil og kraftig pubescens-sort », sens non précisé : lignée fixée ou plante robuste). Il écrit « markant men behagelig styrke » (force marquée mais agréable), sans SHU ni échelle ; la page ajoute un guide de semis. Titre « Rocoto Onore - C.Pubescens »."
+    "fr": "Bjarne's dit la plante forte, grande et de longue durée (« Planten bliver kraftig, stor og langtidsholdbar »), plus tolérante au climat frais que les autres espèces de piment, et qu'on peut faire hiverner (« Tåler køligere klima bedre end andre chiliarter », « Lang levetid – kan overvintres »), et la variété « stable et forte » (« Stabil og kraftig pubescens-sort », sens non précisé : lignée fixée ou plante robuste). Il écrit « markant men behagelig styrke » (force marquée mais agréable), sans SHU ni échelle ; la page ajoute un guide de semis. Titre « Rocoto Onore - C.Pubescens ». Bjarne annonce une forte productivité. PepperFriends a observé peu de fruits sur son seul plant en 2014."
   },
   "market": {
     "stability": "unknown",
@@ -99,13 +114,13 @@
     {
       "field": "subtitle",
       "text": {
-        "fr": "Un Capsicum pubescens que Bjarne's dit robuste et à haut rendement, aux fleurs violettes et aux feuilles poilues, au goût frais et fruité de rocoto"
+        "fr": "Un Capsicum pubescens diffusé par le père Onore en Équateur, selon PepperFriends. Bjarne le décrit comme robuste, à fleurs violettes et feuilles poilues."
       }
     },
     {
       "field": "highlights.0",
       "text": {
-        "fr": "Un Capsicum pubescens que Bjarne's dit robuste et à haut rendement, aux fruits rouge intense à maturité à la chair épaisse, à la saveur fraîche et fruitée de rocoto, et dont les fleurs violettes et les feuilles poilues sont décoratives (Bjarne's : « robust og højtydende Capsicum pubescens », « intens rød farve ved modenhed », « friske, frugtige rocoto-smag », « lilla blomster og hårede blade gør den dekorativ »)"
+        "fr": "Bjarne décrit des fruits charnus, rouge intense à maturité. Sur le plant observé par PepperFriends, les fruits sont ovales, avec des graines noires."
       }
     },
     {
@@ -129,6 +144,20 @@
         "chili.species",
         "market"
       ]
+    },
+    {
+      "title": "PepperFriends — Rocoto P. Onore, observation de culture 2014",
+      "url": "https://www.pepperfriends.org/dbpf/rocoto-ponore_001.asp?param=1",
+      "supports": [
+        "identity",
+        "highlights",
+        "fruit.color",
+        "fruit.shape",
+        "fruit.sizeCm"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "rocoto-onore/hero.webp"
+  }
 }
