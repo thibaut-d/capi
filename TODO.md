@@ -21,9 +21,9 @@ remettent pas en cause les décisions déjà prises.
   d’une variété et écarter les cultures terminées.
 - [ ] **Familles** — [26 pistes et quatre témoins](docs/content/variety-families.json)
   croisés avec les catalogues. [33 fiches 7 Pot triées](docs/content/variety-families-notes.md).
-  Rocoto recoupé par espèce, 52 candidats et un hybride à part. Le 19 décembre,
-  neuf formes de couleur repérées sur cinq fiches. Poursuivre le contrôle des
-  synonymes et des hybrides avant de publier le pilote Rocoto.
+  Poursuivre la recherche par nom de famille et le tri des cinq cas Rocoto en attente.
+  - [x] Second pilote Rocoto le 19 décembre. 47 membres, un hybride distingué,
+    liste par lots de 24 et retour à la même longueur après lecture d’une fiche.
   - [x] Premier pilote 7 Pot le 19 décembre. Sept membres, liens retour,
     fourchettes calculées, portraits et filtres limités au groupe en français et anglais.
 - [ ] **Assistant de culture** — [trois cas et parcours proposé](docs/product/parcours-2026-12-18.md).
@@ -32,8 +32,9 @@ remettent pas en cause les décisions déjà prises.
     vérification avant enregistrement. Première contrainte traitée, la lumière.
   - [x] Comparer quatre modèles documentés par le matériel et les gestes
     de culture. Le choix reste explicite et préserve le nom.
-  - [ ] Intégrer le budget,
-    le temps disponible et les concessions sans modifier les choix verrouillés.
+  - [x] Comparer les estimations personnelles de chaque modèle au budget de départ
+    et au temps hebdomadaire disponibles, sans enregistrer ces montants.
+  - [ ] Proposer des concessions sans modifier les choix verrouillés.
   - [x] Le 19 décembre, retirer les dimensions arbitraires du modèle d’étagère.
     Demander la hauteur disponible si elle est connue. Permettre de corriger
     les lieux existants sans modifier les mesures enregistrées à leur ouverture.
@@ -49,13 +50,16 @@ remettent pas en cause les décisions déjà prises.
   Le 19 décembre, [quatre sources relues](docs/content/semis-lumiere-notes.md).
   Avance au semis et crédit thermique visibles. Estimation signalée quand le calcul
   utilise ce crédit. Poursuivre les essais comparables avant de recalibrer les seuils.
+  - [x] Ancrer la rentrée deux semaines avant le premier gel local même avec
+    un abri et afficher dès décembre les rappels de janvier à moins de seize jours.
   - [x] Aligner les rappels de semis et de sortie sur les moyens retenus par
     la fiche, conserver le rappel de rentrée et signaler les dates estimées.
 - [ ] **Traductions** — sept étapes de Commencer traduites, textes et descriptions
   des images inclus. Le 19 décembre, 97 textes anglais ajoutés aux quatre variétés
   proposées et 12 articles liés dotés de titres et résumés anglais. Les cinq
   écrans de Récolter régulièrement et les deux descriptions d’images sont traduits.
-  Continuer par les onze autres articles, les justifications des notes et les sources.
+  - [x] Traduire les cinq écrans de Vert ou mûr et la description de l’image.
+  - [ ] Continuer par les dix autres articles, les justifications des notes et les sources.
 
 ## Feuille de route validée le 2026-12-13
 
@@ -1298,8 +1302,8 @@ Starfish, Bode, Cheiro, Testanera, Jay's…).
    travaillée · ce qui change entre les membres · fourchettes force et taille · membres · à ne pas
    confondre avec · sources), sur le même principe que la fiche variété : saisie une fois, carte et
    détails projetés.
-5. [ ] Deux familles pilotes de nature différente — **Rocoto** (type, *C. pubescens*, déjà bien
-   sourcé) et **Ají Fantasy** ou **7 Pot** (série moderne très déclinée) — rédigées à partir des
+5. [x] Deux familles pilotes de nature différente — **Rocoto** (type, *C. pubescens*, déjà bien
+   sourcé) et **7 Pot** (série moderne très déclinée) — rédigées à partir des
    `sources.md` existants.
 6. [ ] Liens dans les deux sens et recherche : taper « rocoto » ouvre la famille, pas une fiche au
    hasard ; une fiche variété affiche sa famille.

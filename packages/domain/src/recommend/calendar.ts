@@ -38,7 +38,7 @@ export function calendarFor(needs: Needs, city: ClimateCity, used: Mean[], cfg: 
     sow: local(noFrost ? w.start : w.start - seedling),
     plantOut: noFrost ? null : local(w.start),
     firstFruit: fruit === null ? null : local(fruit),
-    bringIn: means.overwinter && !noFrost ? local(w.end - 14) : null,
+    bringIn: means.overwinter && !noFrost && city.firstFrost !== null ? toFortnight(city.firstFrost - 14) : null,
     estimated,
   };
 }

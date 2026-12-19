@@ -30,7 +30,9 @@ export type Reminder = {
 const fortnightDate = (fortnight: Fortnight, year: number) => new Date(Date.UTC(year, fortnight.month - 1, fortnight.half === 1 ? 1 : 16));
 const dueSoon = (fortnight: Fortnight, today: Date) => {
   const start = Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate());
-  const target = fortnightDate(fortnight, today.getUTCFullYear()).getTime();
+  const year = today.getUTCFullYear();
+  const current = fortnightDate(fortnight, year).getTime();
+  const target = current < start ? fortnightDate(fortnight, year + 1).getTime() : current;
   const days = Math.floor((target - start) / DAY_MS);
   return days >= 0 && days <= 15;
 };

@@ -51,3 +51,11 @@ it('ne décale pas le semis pour une lampe ou un abri superflus et conserve le r
   expect(reminder?.sow).toEqual(calendarFor(standard, lyon, [], cfg)?.sow);
   expect(reminder?.bringIn).toBeTruthy();
 });
+
+it('ne repousse pas la rentrée après le premier gel quand l’abri prolonge la saison', () => {
+  const south = { ...lyon, south: true, firstFrost: 150, lastFrost: 250 };
+  expect(calendarFor(rocoto, south, ['overwinter'], cfg)?.bringIn).toEqual(toFortnight(136));
+  const fall = calendarFor(rocoto, lyon, ['overwinter', 'shelter'], cfg);
+  expect(fall?.bringIn).toEqual(toFortnight(lyon.firstFrost! - 14));
+  expect(fall?.bringIn).toEqual(calendarFor(rocoto, lyon, ['overwinter'], cfg)?.bringIn);
+});

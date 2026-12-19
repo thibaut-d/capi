@@ -28,3 +28,48 @@ test('comparer ne modifie rien, choisir un balcon garde le nom et enlève la lam
   await expect(page.getByLabel(/Hauteur disponible/)).toHaveCount(0);
   await expect(page.getByRole('checkbox', { name: 'Terreau', exact: true })).toBeChecked();
 });
+
+test('Rocoto garde le second lot au retour de la fiche', async ({ page }) => {
+  await page.goto('/fr/varietes/familles/rocoto/');
+  const cards = page.locator('[data-catalogue-source] [data-id]:visible');
+  const more = page.locator('[data-catalogue-more] button');
+  await expect(more).toBeVisible();
+  await expect(cards).toHaveCount(24);
+  await page.evaluate(() => document.fonts.ready.then(() => undefined));
+  const color = page.getByRole('button', { name: 'Couleur', exact: true });
+  expect(await color.evaluate((button) => {
+    const range = document.createRange();
+    range.selectNodeContents(button);
+    return range.getClientRects().length;
+  })).toBe(1);
+  await more.click();
+  await expect(cards).toHaveCount(47);
+  await expect(page.locator('[data-id="rocopica"]')).toHaveCount(0);
+  await expect(page).toHaveURL(/voir=48/);
+  const last = cards.last();
+  const id = await last.getAttribute('data-id');
+  await last.locator('a').first().click();
+  await expect(page).toHaveURL(new RegExp('/varietes/' + id + '/'));
+  await page.goBack();
+  await expect(cards).toHaveCount(47);
+  await expect(more).toHaveCount(0);
+});
+
+test('budget et temps restent indépendants et propres à chaque modèle', async ({ page }) => {
+  await page.goto('/app/setups/nouveau');
+  await page.getByText('Comparer les installations').click();
+  await page.getByText('Tes limites', { exact: true }).click();
+  await page.getByLabel('Budget de départ (€)').fill('10,5');
+  await page.getByLabel('Temps disponible (min/semaine)').fill('20');
+  const pot = page.locator('.card').filter({ hasText: 'Balcon en pot' });
+  await pot.getByText('Tes estimations').click();
+  await page.getByLabel('Achats pour Balcon en pot (€)').fill('11');
+  await page.getByLabel('Entretien pour Balcon en pot (min/semaine)').fill('20');
+  await expect(pot.getByText('Au-dessus de ta limite')).toBeVisible();
+  await expect(pot.getByText('Dans ta limite')).toBeVisible();
+  const garden = page.locator('.card').filter({ hasText: 'Jardin en pleine terre' });
+  await garden.getByText('Tes estimations').click();
+  await expect(garden.getByText('Estimation manquante')).toHaveCount(2);
+  await expect(page.getByLabel('Budget de départ (€)')).toHaveValue('10,5');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
+});

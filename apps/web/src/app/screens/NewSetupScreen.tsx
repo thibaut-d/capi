@@ -2,9 +2,9 @@ import { useEffect, useState } from 'react';
 import { useNavigate } from '@tanstack/react-router';
 import { useTranslation } from 'react-i18next';
 import { z } from 'zod';
-import { setupSchema } from '@capi/domain';
+import { compareLimit, setupSchema } from '@capi/domain';
 import { localizedText, pick, type SetupModel } from '@capi/content';
-import { Select } from '../../ui/react';
+import { Select, TextField } from '../../ui/react';
 import { repo } from '../repos';
 import { useLangStore } from '../store/lang';
 import { SetupForm } from './SetupForm';
@@ -16,10 +16,33 @@ const MODELS_URL = '/app/models.json';
 // la forme du domaine (blocs = setupSchema) ; un fichier invalide vaut un fetch raté (aucun modèle).
 const modelsSchema = z.array(z.object({ id: z.string(), name: localizedText, description: localizedText, blocks: setupSchema }));
 
+const axes = ['budget', 'time'] as const;
+type Values = Record<typeof axes[number], string>;
+const empty: Values = { budget: '', time: '' };
+
+function Estimates({ limits, name }: { limits: Values; name: string }) {
+  const { t } = useTranslation();
+  const [values, setValues] = useState(empty);
+  return <details className="setup-height">
+    <summary>{t('setupForm.estimates')}</summary>
+    <div className="stack">
+      {axes.map(axis => {
+        const result = compareLimit(limits[axis], values[axis]);
+        return <div key={axis}>
+          <TextField label={t('setupForm.' + axis + 'Estimate', { name })} inputMode="decimal"
+            value={values[axis]} onChange={e => setValues({ ...values, [axis]: e.target.value })} />
+          <p role="status">{t('setupForm.limitResult.' + result)}</p>
+        </div>;
+      })}
+    </div>
+  </details>;
+}
+
 export function NewSetupScreen() {
   const { t } = useTranslation();
   const lang = useLangStore((s) => s.lang);
   const navigate = useNavigate();
+  const [limits, setLimits] = useState(empty);
   const [models, setModels] = useState<SetupModel[]>([]);
   const [modelId, setModelId] = useState('');
 
@@ -45,9 +68,18 @@ export function NewSetupScreen() {
         <summary>{t('setupForm.compare')}</summary>
         <div className="stack">
           <p className="text-muted">{t('setupForm.comparisonLimits')}</p>
+          <details className="setup-height">
+            <summary>{t('setupForm.myLimits')}</summary>
+            <div className="stack">
+              {axes.map(axis => <TextField key={axis} label={t('setupForm.' + axis + 'Limit')} inputMode="decimal"
+                error={compareLimit(limits[axis], '') === 'invalid' ? t('setupForm.limitResult.invalid') : undefined}
+                value={limits[axis]} onChange={e => setLimits({ ...limits, [axis]: e.target.value })} />)}
+            </div>
+          </details>
           {models.map(m => <div key={m.id} className="card">
             <h2 className="text-title">{pick(m.name, lang)}</h2>
             <p>{pick(m.description, lang)}</p>
+            <Estimates name={pick(m.name, lang)} limits={limits} />
             <button type="button" className="link-button" aria-pressed={modelId === m.id} onClick={(event) => {
               setModelId(m.id);
               const panel = event.currentTarget.closest('details');

@@ -25,7 +25,8 @@ export default defineConfig({
   ignoreSnapshots: !!process.env.CI,
   // `--ignore-lock` : Astro 7 met `preview` en arrière-plan quand il détecte un agent (Claude Code…)
   // et Playwright croit alors le serveur mort ; ce drapeau force le premier plan, sans fichier de verrou.
-  webServer: { command: 'pnpm preview --host 127.0.0.1 --port 4321 --ignore-lock', url: 'http://127.0.0.1:4321/fr/', reuseExistingServer: !process.env.CI },
+  // Sous Windows, le démarrage après un build complet peut prendre plus d’une minute.
+  webServer: { timeout: 180_000, command: 'pnpm preview --host 127.0.0.1 --port 4321 --ignore-lock', url: 'http://127.0.0.1:4321/fr/', reuseExistingServer: !process.env.CI },
   // Navigateur en français : l'app suit la langue du navigateur (i18n.ts) et les scénarios lisent les libellés fr.
   use: { baseURL: 'http://127.0.0.1:4321', locale: 'fr-FR' },
   projects: [{ name: 'chromium', use: { ...devices['Desktop Chrome'], viewport: { width: 390, height: 844 } } }],

@@ -1128,8 +1128,8 @@ html:has(.profile-dialog[open]) { overflow: hidden; }
   .entry-card__title { font-size: var(--font-size-sm); }
   .entry-card__lead { display: none; }
   /* Catalogue : le premier piment doit se voir sans défiler ; les filtres restent à un toucher. */
-  .catalogue-filters__primary { grid-template-columns: repeat(auto-fit, minmax(4.25rem, 1fr)); gap: var(--space-xs); }
-  .catalogue-filters__trigger { padding: var(--space-xs); }
+  .catalogue-filters__primary { display: flex; flex-wrap: wrap; gap: var(--space-xs); }
+  .catalogue-filters__trigger { flex: 1 0 auto; max-width: 100%; padding: var(--space-xs); }
   .catalogue-filters__count { padding-top: var(--space-xs); }
   .info-row { grid-template-columns: 2rem minmax(0, 1fr); align-items: start; gap: var(--space-xs) var(--space-sm); padding: var(--space-md) 0; }
   .info-row + .info-row { padding-top: var(--space-md); }

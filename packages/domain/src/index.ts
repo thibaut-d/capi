@@ -76,3 +76,4 @@ export type { GuideSuggestion } from './guide/suggest';
 export { suggestedPaths } from './guide/paths';
 
 export { setupForSlot } from './recommend/indoor';
+export { compareLimit } from './setup/limits';

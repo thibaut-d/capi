@@ -172,4 +172,22 @@ Pour Rennie, le texte du brouillon donnait des annonces partielles. La fiche
 actuelle retient une borne haute plus large, à 1 400 000 SHU. Les fourchettes
 publiées se recalculent à partir des fiches, sans ressaisir les annonces.
 La liste n’établit ni une généalogie ni un seuil automatique de publication.
-Le brouillon Rocoto reste à part pendant le tri des synonymes et des hybrides.
+## Pilote Rocoto du 19 décembre 2026
+
+La [fiche Rocoto](../../packages/content/families/rocoto.json) regroupe 47 fiches.
+Le décompte exploratoire de 52 candidats inclut cinq cas laissés en attente.
+Le recoupement par espèce sert à retrouver les noms sans « rocoto », pas à
+attribuer automatiquement une famille.
+
+- [Rocopica](../../sources/guide/varietes/rocopica/sources.md) reste à part,
+  comme hybride interspécifique. [Rocoto Chocolate PS](../../sources/guide/varietes/rocoto-chocolate-ps/sources.md)
+  est décrit comme un croisement entre deux rocotos.
+- [Grande](../../sources/guide/varietes/rocoto-grande/sources.md) est en F2, encore instable.
+- [Guatemala](../../sources/guide/varietes/rocoto-guatemala/sources.md) et
+  [Guatemalan](../../sources/guide/varietes/rocoto-guatemalan/sources.md) restent à départager,
+  tout comme [Mini Olive](../../sources/guide/varietes/rocoto-mini-olive/sources.md)
+  et [Minirocoto Olive](../../sources/guide/varietes/minirocoto-olive/sources.md).
+  Les noms commerciaux seuls ne justifient ni deux membres ni une fusion.
+- Les synonymes déjà réunis sur Cristobal Colon, Manzano, Ecuadorian Red from Hell
+  et Green Olive comptent une seule fois par fiche. Les couleurs décrites dans
+  une fiche ne créent pas de membres supplémentaires.

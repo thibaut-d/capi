@@ -83,6 +83,7 @@ const portraits = members.map(v => varietyCardProps(v, ctx(v))).filter(card => c
     <CardGrid>
       {members.map((variety) => <VarietyCard {...varietyCardProps(variety, ctx(variety))} />)}
     </CardGrid>
+    <div class="show-more-slot" data-catalogue-more></div>
   </div>
   <p>{pick(family.distinction.reason, lang)} <a href={`/${lang}/varietes/${excluded.id}/`}>{pick(excluded.name, lang)}</a></p>
 </Base>

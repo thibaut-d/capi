@@ -81,6 +81,13 @@ describe('reminderLine', () => {
     expect(reminderLine([], [], [calendar('rawit', [5, 1])], new Date('2026-03-01T10:00:00Z'))).toBeNull();
   });
 
+  it('anticipe le début janvier dans les quinze derniers jours de décembre', () => {
+    const seeds = [{ varietyId: 'aji', crop: 'chili', status: 'owned' as const, updatedAt: T0 }];
+    const calendars = [calendar('aji', [1, 1])];
+    expect(reminderLine(seeds, [], calendars, new Date('2028-12-16T12:00Z'))).toBeNull();
+    expect(reminderLine(seeds, [], calendars, new Date('2028-12-17T12:00Z'))?.key).toBe('wall.reminderSow');
+  });
+
   it('préfère la rentrée, puis la sortie, puis le semis possédé', () => {
     const plants = [{ ...sowing, varietyId: 'rawit' }, { ...sowing, id: newId(), varietyId: 'rocoto' }];
     const seeds = [{ varietyId: 'aji', crop: 'chili', status: 'owned' as const, updatedAt: T0 }];
