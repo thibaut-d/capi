@@ -22,7 +22,27 @@
   "related": [],
   "scores": {},
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Petit fruit irrégulier et bosselé, souvent oblong, à calice foncé sur les photos."
+      },
+      "tags": [
+        "elongated",
+        "wrinkled"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Jaune crème sur les photos de Red Dragon Seeds."
+      },
+      "tags": [
+        "white",
+        "yellow"
+      ],
+      "sequence": []
+    }
+  },
   "taste": {},
   "traits": {},
   "strengths": [],
@@ -67,8 +87,13 @@
         "identity",
         "closing",
         "chili.species",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "bbg-alchemy/hero.webp"
+  }
 }

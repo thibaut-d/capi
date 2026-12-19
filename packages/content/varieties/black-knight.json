@@ -31,7 +31,26 @@
       }
     }
   },
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Petit fruit oblong à extrémité arrondie, sur la photo de Bjarne’s."
+      },
+      "tags": [
+        "elongated"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Violet presque noir, avec des zones rouge sombre sur la photo de Bjarne’s."
+      },
+      "tags": [
+        "purple",
+        "red"
+      ],
+      "sequence": []
+    }
+  },
   "taste": {
     "aromas": {
       "text": {
@@ -94,8 +113,13 @@
         "identity",
         "closing",
         "chili.species",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "black-knight/hero.webp"
+  }
 }

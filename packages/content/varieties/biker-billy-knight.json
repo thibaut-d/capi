@@ -34,9 +34,23 @@
   "fruit": {
     "shape": {
       "text": {
-        "fr": "De type jalapeño (Red Dragon Seeds : « jalapeño-type chilli »)"
+        "fr": "Fruit de type jalapeño, lisse et épais. Le semencier montre des stades violet sombre et rouge."
       },
-      "tags": []
+      "tags": [
+        "elongated"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Violet sombre puis rouge dans le lot illustré chez Red Dragon Seeds."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "purple",
+        "red"
+      ]
     }
   },
   "taste": {
@@ -105,8 +119,13 @@
         "identity",
         "closing",
         "chili.species",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "biker-billy-knight/hero.webp"
+  }
 }

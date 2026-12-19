@@ -42,7 +42,27 @@
     }
   },
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Fruit épais et allongé, aux lobes et aux plis profonds, à pointe émoussée."
+      },
+      "tags": [
+        "elongated",
+        "wrinkled"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Rouge orangé sur la photo de DiavoloPiccante."
+      },
+      "tags": [
+        "red",
+        "orange"
+      ],
+      "sequence": []
+    }
+  },
   "taste": {
     "sensation": {
       "text": {
@@ -116,8 +136,13 @@
         "closing",
         "chili",
         "scores.heat",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "drax-in-fire/hero.webp"
+  }
 }

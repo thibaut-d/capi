@@ -22,7 +22,25 @@
   "related": [],
   "scores": {},
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Fruit trapu, de surface très granuleuse. La fiche du semencier représente la sélection Chocolate."
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Brun chocolat dans le lot Chocolate de Red Dragon Seeds."
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": []
+    }
+  },
   "taste": {},
   "traits": {},
   "strengths": [],
@@ -57,7 +75,9 @@
         "closing",
         "chili.species",
         "market",
-        "forms"
+        "forms",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
   ],
@@ -68,5 +88,8 @@
         "reddragon"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "blackbird-sr-71/hero.webp"
+  }
 }

@@ -47,9 +47,22 @@
   "fruit": {
     "shape": {
       "text": {
-        "fr": "Des fruits qui semblent rappeler ceux des Roberto, mais plus charnus (DiavoloPiccante : « Sembrano ricordare i Roberto ma più carnosi »)"
+        "fr": "Fruit très fin et légèrement recourbé, terminé en pointe."
       },
-      "tags": []
+      "tags": [
+        "elongated",
+        "cone"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Rouge orangé sur la photo de DiavoloPiccante."
+      },
+      "tags": [
+        "red",
+        "orange"
+      ],
+      "sequence": []
     }
   },
   "taste": {
@@ -126,8 +139,13 @@
         "closing",
         "chili",
         "scores.heat",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "elicendio/hero.webp"
+  }
 }

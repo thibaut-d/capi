@@ -60,26 +60,21 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Presque noir-vert, puis jaune, orange et rouge, reflet bleuté"
+        "fr": "Orange à jaune avec des zones brunes sur les fruits photographiés par Tummelsta. La teinte varie selon le fruit."
       },
       "tags": [
-        "red",
         "orange",
-        "yellow"
-      ],
-      "sequence": [
-        "green",
         "yellow",
-        "orange",
-        "red"
-      ]
+        "chocolate"
+      ],
+      "sequence": []
     },
     "shape": {
       "text": {
-        "fr": "De taille moyenne, ronds à un peu allongés, pendants, peau d'épaisseur moyenne"
+        "fr": "Les photos de Tummelsta montrent des silhouettes trapues ou allongées et des fruits orange à zones brunes."
       },
       "tags": [
-        "round",
+        "wrinkled",
         "elongated"
       ]
     }
@@ -245,7 +240,9 @@
         "chili.species",
         "chili.scovilleShu",
         "scores.heat",
-        "market.suppliers"
+        "market.suppliers",
+        "fruit.shape",
+        "fruit.color"
       ]
     },
     {
@@ -276,5 +273,8 @@
         "market"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "dueling-horizon/hero.webp"
+  }
 }

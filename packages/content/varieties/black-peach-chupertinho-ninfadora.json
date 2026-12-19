@@ -24,7 +24,25 @@
   ],
   "scores": {},
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Petit fruit presque rond, parfois plus large à l’extrémité, dans le lot F6 de Red Dragon Seeds."
+      },
+      "tags": [
+        "round"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Crème à pêche pâle dans le lot F6 photographié."
+      },
+      "tags": [
+        "peach"
+      ],
+      "sequence": []
+    }
+  },
   "taste": {},
   "traits": {},
   "strengths": [],
@@ -62,8 +80,13 @@
         "identity",
         "closing",
         "chili.species",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "black-peach-chupertinho-ninfadora/hero.webp"
+  }
 }

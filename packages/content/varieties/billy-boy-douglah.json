@@ -40,9 +40,21 @@
   "fruit": {
     "shape": {
       "text": {
-        "fr": "Une forme qui varie beaucoup d'un fruit à l'autre (Bjarne's : « Formen varierer meget fra frugt til frugt »)"
+        "fr": "Fruit trapu à lobes larges et irréguliers sur la photo de Bjarne’s."
       },
-      "tags": []
+      "tags": [
+        "wrinkled",
+        "lantern"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Rouge dans le lot photographié par Bjarne’s."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
     }
   },
   "taste": {
@@ -103,8 +115,13 @@
         "closing",
         "chili",
         "scores.heat",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "billy-boy-douglah/hero.webp"
+  }
 }

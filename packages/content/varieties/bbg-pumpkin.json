@@ -27,11 +27,21 @@
   "fruit": {
     "shape": {
       "text": {
-        "fr": "Gousses ridées et trapues comme un potiron ; la couleur déborde dans le calice"
+        "fr": "Fruit orange, aplati et très lobé, au relief marqué."
       },
       "tags": [
+        "round",
         "wrinkled"
       ]
+    },
+    "color": {
+      "text": {
+        "fr": "Orange à maturité sur les photos de Red Dragon Seeds."
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": []
     }
   },
   "taste": {
@@ -100,8 +110,13 @@
         "identity",
         "closing",
         "chili.species",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "bbg-pumpkin/hero.webp"
+  }
 }

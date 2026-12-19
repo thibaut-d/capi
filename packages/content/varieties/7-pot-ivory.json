@@ -40,9 +40,22 @@
   "fruit": {
     "shape": {
       "text": {
-        "fr": "Un gros fruit, très bon, dont les plus grands peuvent approcher une balle de tennis (Bjarne's : « meget lækker og stor frugt », « næsten som en tennis bold »)"
+        "fr": "Grand fruit bosselé, étiré, avec une petite pointe recourbée sur la photo de Bjarne’s."
       },
-      "tags": []
+      "tags": [
+        "elongated",
+        "wrinkled"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Ivoire à jaune crème sur la photo de Bjarne’s."
+      },
+      "tags": [
+        "white",
+        "yellow"
+      ],
+      "sequence": []
     }
   },
   "taste": {
@@ -133,8 +146,13 @@
         "closing",
         "chili",
         "scores.heat",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "7-pot-ivory/hero.webp"
+  }
 }

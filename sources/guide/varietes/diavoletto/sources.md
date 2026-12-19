@@ -20,3 +20,8 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 2.200.00
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://www.graines-baumaux.fr/305142-piment-diavoletto.html) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Fruit très mince et sinueux sur les photos de Graines Baumaux. Le portrait montre le stade violet.

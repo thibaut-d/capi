@@ -27,12 +27,22 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Noir intense avant maturité (Passion Piment : « Les fruits immatures sont d'une couleur noire intense »)"
+        "fr": "Rouge avec une zone violet presque noir sur la photo de Passion Piment."
       },
       "tags": [
+        "red",
         "black"
       ],
       "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Fruit allongé à peau bosselée, qui se resserre en pointe. Passion Piment le montre rouge et noir."
+      },
+      "tags": [
+        "elongated",
+        "wrinkled"
+      ]
     }
   },
   "taste": {},
@@ -82,8 +92,13 @@
         "identity",
         "closing",
         "chili.species",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "black-fournaise/hero.webp"
+  }
 }

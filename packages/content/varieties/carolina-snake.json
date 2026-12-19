@@ -42,9 +42,22 @@
   "fruit": {
     "shape": {
       "text": {
-        "fr": "Une forme ondulée étrange qui rappelle un serpent (DiavoloPiccante : « la strana forma ondeggiante ricorda un serpente »)"
+        "fr": "Fruit rouge allongé, souvent courbé en S, et terminé par une pointe crochue."
       },
-      "tags": []
+      "tags": [
+        "elongated",
+        "wrinkled",
+        "scorpionTail"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Rouge dans le lot Carolina Snake de DiavoloPiccante. Le vendeur propose à part une forme jaune."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
     }
   },
   "taste": {
@@ -128,7 +141,9 @@
         "identity",
         "chili",
         "scores.heat",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     },
     {
@@ -140,5 +155,8 @@
         "scores.heat"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "carolina-snake/hero.webp"
+  }
 }

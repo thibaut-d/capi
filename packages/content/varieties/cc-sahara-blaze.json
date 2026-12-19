@@ -58,6 +58,15 @@
       "why": {
         "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
       }
+    },
+    "shape": {
+      "text": {
+        "fr": "Fruit lisse et très pointu, porté vers le haut sur la plante chez ChiliChump."
+      },
+      "tags": [
+        "elongated",
+        "cone"
+      ]
     }
   },
   "taste": {
@@ -117,8 +126,12 @@
         "identity",
         "closing",
         "chili.species",
-        "market"
+        "market",
+        "fruit.shape"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "cc-sahara-blaze/hero.webp"
+  }
 }

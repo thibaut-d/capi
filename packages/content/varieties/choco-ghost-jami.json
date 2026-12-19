@@ -37,7 +37,26 @@
     }
   },
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Fruit allongé à peau très bosselée, se resserrant jusqu’à une pointe courte."
+      },
+      "tags": [
+        "elongated",
+        "wrinkled"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Brun chocolat sur la photo de Passion Piment."
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": []
+    }
+  },
   "taste": {
     "sensation": {
       "text": {
@@ -124,8 +143,13 @@
         "chili.species",
         "scores.heat",
         "market",
-        "chili.scovilleShu"
+        "chili.scovilleShu",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "choco-ghost-jami/hero.webp"
+  }
 }

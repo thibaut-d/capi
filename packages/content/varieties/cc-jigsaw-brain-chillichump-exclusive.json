@@ -41,7 +41,26 @@
     }
   },
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Fruit cintré et allongé, très plissé, qui se resserre jusqu’à la pointe."
+      },
+      "tags": [
+        "elongated",
+        "wrinkled"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Rouge vif dans le lot photographié par ChiliChump."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    }
+  },
   "taste": {
     "sensation": {
       "text": {
@@ -114,8 +133,13 @@
         "closing",
         "chili",
         "scores.heat",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "cc-jigsaw-brain-chillichump-exclusive/hero.webp"
+  }
 }

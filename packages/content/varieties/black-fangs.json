@@ -64,6 +64,15 @@
       "why": {
         "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
       }
+    },
+    "shape": {
+      "text": {
+        "fr": "Fruit pendant, étroit et effilé, légèrement recourbé chez Bjarne’s."
+      },
+      "tags": [
+        "elongated",
+        "cone"
+      ]
     }
   },
   "taste": {
@@ -130,8 +139,12 @@
         "identity",
         "chili",
         "scores.heat",
-        "market"
+        "market",
+        "fruit.shape"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "black-fangs/hero.webp"
+  }
 }

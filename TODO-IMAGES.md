@@ -8997,3 +8997,155 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Piments Tomato Pepper rouges, aplatis et côtelés.
+
+## Cinquante-huitième lot de portraits du catalogue · 19 décembre 2026
+
+### 7-pot-ivory/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments 7 Pot Ivory crème, bosselés et terminés par une petite pointe.
+
+### african-naga/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments African Naga rouges et jaunes aux formes irrégulières.
+
+### aji-corita/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Aji Corita rouges et verts, lisses et pointus.
+
+### aji-de-jardin/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Aji de Jardin rouges et violets, courts et pointus.
+
+### aji-strawberry-drop/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Aji Strawberry Drop rouges et effilés.
+
+### bahamian-beast/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Bahamian Beast Peach couleur pêche, trapus et bosselés.
+
+### bbg-alchemy/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments BBG Alchemy jaune crème, bosselés, à calice foncé.
+
+### bbg-pumpkin/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments BBG Pumpkin orange, aplatis et profondément lobés.
+
+### big-riot/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Big Riot Chocolate bruns et très bosselés, à pointe recourbée.
+
+### bih-jolokia-light/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Bih Jolokia Light Green vert clair, plissés et pointus.
+
+### biker-billy-knight/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Jalapeños Biker Billy Knight rouges et violet sombre sur feuillage panaché.
+
+### billy-boy-douglah/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Billy Boy Douglah rouges, trapus et largement plissés.
+
+### black-fangs/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Black Fangs violet sombre et rouges, longs et pointus.
+
+### black-fournaise/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Black Fournaise rouge marqué de noir, long et bosselé.
+
+### black-hole-horizon/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Black Hole Horizon violet noir, courts et irréguliers.
+
+### black-knight/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Black Knight violet presque noir et rouge sombre.
+
+### black-peach-chupertinho-ninfadora/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Black Peach Chupertinho × Ninfadora F6, ronds et couleur pêche.
+
+### blackbird-sr-71/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Blackbird SR-71 Chocolate brun chocolat, trapus et très bosselés.
+
+### blood-ghost/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Blood Ghost rouges avec des zones violet sombre, bosselés et pointus.
+
+### brasiliera-marimbondo/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Brasiliera Marimbondo rouges, allongés et légèrement lobés.
+
+### cabai-kopay/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Cabai Kopay rouges, très longs, fins et sinueux.
+
+### carolina-snake/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Carolina Snake rouges, bosselés et recourbés en S.
+
+### cc-jigsaw-brain-chillichump-exclusive/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments CC Jigsaw Brain rouge vif, longs et très plissés.
+
+### cc-sahara-blaze/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments CC Sahara Blaze rouges, très pointus et dressés.
+
+### choco-ghost-jami/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Choco Ghost Jami brun chocolat, allongés et très bosselés.
+
+### diavoletto/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Diavoletto violets, longs, minces et torsadés.
+
+### drax-in-fire/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Drax in Fire rouge orangé, épais et profondément plissés.
+
+### dueling-horizon/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Dueling Horizon orange et bruns, bosselés et de formes variables.
+
+### elicendio/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Elicendio rouge orangé, très fins et recourbés.
+
+### embassy-naga/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Embassy Naga rouges, allongés et très ridés.

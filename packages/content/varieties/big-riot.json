@@ -43,9 +43,21 @@
   "fruit": {
     "shape": {
       "text": {
-        "fr": "Fruit de grande taille, pouvant donner des fruits au calice coloré, trait connu de son parent 7 Pot Bubblegum (DiavoloPiccante : « Frutto di grande dimensioni », « potrebbe dare anche frutti con il calice colorato »)"
+        "fr": "Fruit très bosselé, prolongé par une pointe souvent recourbée sur la photo de DiavoloPiccante."
       },
-      "tags": []
+      "tags": [
+        "wrinkled",
+        "scorpionTail"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Brun chocolat dans le lot Big Riot Chocolate de DiavoloPiccante."
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": []
     }
   },
   "taste": {},
@@ -113,8 +125,13 @@
         "closing",
         "chili",
         "scores.heat",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "big-riot/hero.webp"
+  }
 }

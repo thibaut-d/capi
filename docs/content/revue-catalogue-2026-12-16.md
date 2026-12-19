@@ -1334,3 +1334,40 @@ Sur les 171 fiches de variétés sans portrait direct, 170 laissent au moins un 
 - [Red Glow](../../packages/content/varieties/red-glow.json) · [description du fruit](https://www.barney.dk/products/red-glow-c-baccatum).
 - [Snacking Red](../../packages/content/varieties/snacking-red.json) · [description du fruit](https://www.barney.dk/products/snack-peber-snacking-red-c-annuum).
 - [Tomato Pepper](../../packages/content/varieties/tomato.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/101-semi-tomato-pepper-peperoncino-pomodoro.html).
+
+## Cinquante-huitième lot · 19 décembre 2026
+
+30 portraits générés ajoutés et signalés sur les fiches. Les photos commerciales consultées servent de référence morphologique. 1276 variétés sur 1417 disposent directement d’un portrait.
+
+Sur les 141 fiches de variétés sans portrait direct, 140 laissent au moins un repère du fruit à documenter. La fiche de PI 260567 renseigne les trois repères, avec une identité commerciale qui reste à confirmer.
+
+- [7 Pot Ivory](../../packages/content/varieties/7-pot-ivory.json) · [description du fruit](https://www.barney.dk/products/7-pot-ivory-c-chinense).
+- [African Naga](../../packages/content/varieties/african-naga.json) · [description du fruit](https://www.barney.dk/products/african-naga-c-chinense).
+- [Aji Corita](../../packages/content/varieties/aji-corita.json) · [description du fruit](https://tummelstachili.com/capsicum-annuum/aji-corita/).
+- [Aji de Jardin](../../packages/content/varieties/aji-de-jardin.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/aji-de-jardin-chilli-seeds/).
+- [Aji Strawberry Drop](../../packages/content/varieties/aji-strawberry-drop.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/aji-strawberry-chilli-seeds/).
+- [Bahamian Beast Peach](../../packages/content/varieties/bahamian-beast.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/bahamian-beast-peach-chilli-seeds/).
+- [BBG Alchemy](../../packages/content/varieties/bbg-alchemy.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/bbg-alchemy-chilli-seeds/).
+- [BBG Pumpkin](../../packages/content/varieties/bbg-pumpkin.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/bbg-pumpkin-chilli-seeds/).
+- [Big Riot](../../packages/content/varieties/big-riot.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/816-semi-big-riot-chocolate.html).
+- [Bih Jolokia Light Green](../../packages/content/varieties/bih-jolokia-light.json) · [description du fruit](https://www.barney.dk/products/bih-jolokia-light-green-c-chinense).
+- [Biker Billy Knight](../../packages/content/varieties/biker-billy-knight.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/biker-billy-knight-chilli-seeds/).
+- [Billy Boy Douglah](../../packages/content/varieties/billy-boy-douglah.json) · [description du fruit](https://www.barney.dk/products/billy-boy-douglah-c-chinense).
+- [Black Fangs](../../packages/content/varieties/black-fangs.json) · [description du fruit](https://www.barney.dk/products/black-fangs-c-annuum).
+- [Black Fournaise](../../packages/content/varieties/black-fournaise.json) · [description du fruit](https://www.passionpiment.com/product-page/black-fournaise).
+- [Black Hole Horizon](../../packages/content/varieties/black-hole-horizon.json) · [description du fruit](https://tummelstachili.com/capsicum-chinense/black-hole-horizon/).
+- [Black Knight](../../packages/content/varieties/black-knight.json) · [description du fruit](https://www.barney.dk/products/black-knight-c-annuum).
+- [Black Peach Chupertinho x Ninfadora](../../packages/content/varieties/black-peach-chupertinho-ninfadora.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/black-peach-chupertinho-x-ninfadora-f6/).
+- [Blackbird SR-71](../../packages/content/varieties/blackbird-sr-71.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/blackbird-sr-71-chocolate-chilli-seeds/).
+- [Blood Ghost](../../packages/content/varieties/blood-ghost.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/blood-ghost-chilli-seeds/).
+- [Brasiliera Marimbondo](../../packages/content/varieties/brasiliera-marimbondo.json) · [description du fruit](https://www.barney.dk/products/brasiliera-marimbondo-c-chinense).
+- [Cabai Kopay](../../packages/content/varieties/cabai-kopay.json) · [description du fruit](https://www.barney.dk/products/cabai-kopay-capsicum-annuum).
+- [Carolina Snake](../../packages/content/varieties/carolina-snake.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/245-semi-carolina-snake.html).
+- [CC Jigsaw Brain](../../packages/content/varieties/cc-jigsaw-brain-chillichump-exclusive.json) · [description du fruit](https://chillichumpseeds.com/s/cc-jigsaw-brain/).
+- [CC Sahara Blaze](../../packages/content/varieties/cc-sahara-blaze.json) · [description du fruit](https://chillichumpseeds.com/s/cc-sahara-blaze/).
+- [Choco Ghost Jami](../../packages/content/varieties/choco-ghost-jami.json) · [description du fruit](https://www.passionpiment.com/product-page/choco-ghost-jami).
+- [Diavoletto](../../packages/content/varieties/diavoletto.json) · [description du fruit](https://www.graines-baumaux.fr/305142-piment-diavoletto.html).
+- [Drax in Fire](../../packages/content/varieties/drax-in-fire.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/1085-semi-drax-in-fire.html).
+- [Dueling Horizon](../../packages/content/varieties/dueling-horizon.json) · [description du fruit](https://tummelstachili.com/capsicum-chinense/dueling-horizon/).
+- [Elicendio](../../packages/content/varieties/elicendio.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/1032-semi-elicendio.html).
+- [Embassy Naga](../../packages/content/varieties/embassy-naga.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/embassy-naga/).

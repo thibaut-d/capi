@@ -22,7 +22,27 @@
   "related": [],
   "scores": {},
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Fruit rouge allongé et pointu, légèrement bosselé, avec des zones violet sombre."
+      },
+      "tags": [
+        "elongated",
+        "wrinkled"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Rouge et violet sombre dans le lot montré par Red Dragon Seeds."
+      },
+      "tags": [
+        "red",
+        "purple"
+      ],
+      "sequence": []
+    }
+  },
   "taste": {},
   "traits": {},
   "strengths": [],
@@ -59,8 +79,13 @@
         "identity",
         "closing",
         "chili.species",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "blood-ghost/hero.webp"
+  }
 }
