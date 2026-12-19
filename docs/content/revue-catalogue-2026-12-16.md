@@ -1147,3 +1147,7 @@ Le portrait du 7 Pot Congo SR Gigantic montre la forme rouge. Pour Black Drachar
 - [Beni Highland](../../packages/content/varieties/beni-highland.json) · [description du fruit](https://fesaja-versand.de/chili-samen/beni-highland.html).
 - [Billy Goat](../../packages/content/varieties/billy-goat.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/billy-goat-chilli-seeds/).
 - [Black Dracharys](../../packages/content/varieties/black-dracharys.json) · [description du fruit](https://fataliiseeds.net/product/black-dracharys-f4/).
+
+## Vérification de PI 49793 São Paulo · 19 décembre 2026
+
+Le catalogue emploie PI 49793 São Paulo comme nom commercial. Le numéro affiché renvoie dans GRIN-Global à Colacion, une liane collectée au Guatemala. La fiche précise le désaccord et reste sans portrait direct. [Registre de l’USDA](https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1617190).

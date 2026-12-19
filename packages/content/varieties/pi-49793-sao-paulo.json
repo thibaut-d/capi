@@ -70,13 +70,13 @@
     "en": "PI 49793 Sao Paulo"
   },
   "subtitle": {
-    "fr": "Une accession de baccatum du Brésil, aux notes de citron"
+    "fr": "Un piment aux notes de citron selon les semenciers. Son numéro d’accession reste à confirmer."
   },
   "highlights": [
     {
       "icon": "origin",
       "text": {
-        "fr": "Accession USDA originaire de la région de São Paulo, au Brésil"
+        "fr": "Vendu comme un baccatum de São Paulo. L’origine exacte reste à confirmer."
       }
     }
   ],
@@ -102,14 +102,14 @@
   },
   "identity": {
     "origin": {
-      "fr": "Région de São Paulo, au Brésil (Tummelsta Chili : « originally comes from the Sao Paulo region » ; Svenskafrön : « härstammar från São Paulo-regionen »)"
+      "fr": "Région de São Paulo, selon Tummelsta Chili et Svenskafrön. L’origine reste à confirmer."
     },
     "nameOrigin": {
-      "fr": "Numéro de matériel génétique de la collection de l'USDA"
+      "fr": "Nom de vente. Dans le registre de l’USDA, PI 49793 désigne Antigonon leptopus, une liane collectée au Guatemala."
     }
   },
   "sourcesNote": {
-    "fr": "Accession de banque de gènes : ces pages ne valent que pour elle. Towns-End Chili & Spice la vend « C. Baccatum », « Non-Isolated »."
+    "fr": "Le passeport de l’USDA contredit l’attribution du numéro PI 49793 à ce piment. Les caractéristiques du piment viennent des semenciers. Tummelsta Chili décrit un fruit qui rougit. Towns-End Chili & Spice montre des fruits jaune doré, sans préciser leur stade de maturité."
   },
   "market": {
     "stability": "unknown",
@@ -160,7 +160,7 @@
     {
       "field": "identity.nameOrigin",
       "text": {
-        "fr": "« Pi 49793 » est un numéro de matériel génétique de la collection de l'USDA (Tummelsta Chili) ; le numéro d'accession officiel de la base de données américaine des ressources génétiques (Svenskafrön)"
+        "fr": "Le registre GRIN-Global rattache PI 49793 à Colacion (Antigonon leptopus). Le nom PI 49793 São Paulo reste affiché pour retrouver les lots de piment vendus sous cette appellation."
       }
     },
     {
@@ -178,7 +178,7 @@
     {
       "field": "highlights.0",
       "text": {
-        "fr": "Accession USDA originaire de la région de São Paulo, au Brésil (Tummelsta Chili, Svenskafrön)"
+        "fr": "Tummelsta Chili et Svenskafrön attribuent le piment à São Paulo. Le passeport GRIN-Global du numéro cité concerne une autre plante, collectée au Guatemala."
       }
     },
     {
@@ -233,6 +233,14 @@
         "closing",
         "chili.species",
         "scores.heat"
+      ]
+    },
+    {
+      "title": "USDA GRIN-Global — PI 49793, Antigonon leptopus",
+      "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1617190",
+      "supports": [
+        "identity",
+        "highlights"
       ]
     }
   ]
