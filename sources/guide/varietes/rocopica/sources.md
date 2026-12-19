@@ -24,3 +24,8 @@ par héritage du rocoto, sans preuve), `coldTolerance = high` par les parents ; 
 - [Rocopica Cross, Large](https://fataliiseeds.net/product/rocopica-cross-large/) — Fatalii Seeds, fiche produit ★ · Droits : **inspiration seule** · « a cross between Rocopica (C cardenasii x C. pubescens) and Rocoto (C. pubescens) » ; difficulté 2 (longue saison), plus rapide qu'un rocoto, gros fruits, chair épaisse mais moins que le rocoto, très productif ; **aucune mention de gel ni d'hivernage**.
 - [Scirpidiella's Plants — Rocopica, Ulupica Large](http://unusualediblesandtheirwildrelatives.blogspot.com/2018/02/rocopica-ulupica-large-capsicum.html) — blog, Pologne, 2018 · **non relue** · d'après l'extrait : arbuste semi-persistant de ~1 m en deux ans, fleurs violettes, fruits rouges de 1-2 cm, juteux.
 - Contexte : la lignée *pubescens* survit une nuit de gel léger, pas un hiver ([rocoto-canario/sources.md](../rocoto-canario/sources.md)) ; *C. cardenasii* n'a aucune donnée de gel ([capsicum-cardenasii/sources.md](../capsicum-cardenasii/sources.md)).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://fataliiseeds.net/product/rocopica-cross-large/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Fatalii Seeds montre de grands fruits rouges irréguliers pour le croisement Rocopica Cross Large. Ce portrait représente le croisement commercial avec le rocoto.

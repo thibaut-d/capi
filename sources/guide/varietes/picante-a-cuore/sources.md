@@ -20,3 +20,8 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chi
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://wikipepper.org/pepper/picante-a-cuore) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- La copie indexée de WikiPepper décrit des piments pendants en forme de cœur, verts puis rouges, avec un crédit photographique Atlantic Pepper Seeds. Le lien direct était inaccessible lors du contrôle. La fiche de Bjarne confirme la couleur rouge.

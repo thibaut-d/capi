@@ -1232,3 +1232,19 @@ Le Jubilandska illustré représente la forme allongée décrite par MoreVeg. Le
 - [Medrano F1](../../packages/content/varieties/medrano-f1.json) · [description du fruit](https://www.willemsefrance.fr/products/graines-poivron-medrano-f1).
 - [Mini Meanie](../../packages/content/varieties/mini-meanie.json) · [description du fruit](https://southdevonchillifarm.co.uk/products/mini-meanie).
 - [Moruga Brain Mustard](../../packages/content/varieties/moruga-brain.json) · [description du fruit](https://peperhof.be/product/zaden-moruga-brain-mustard/).
+
+## Cinquante-troisième lot · 19 décembre 2026
+
+7 portraits générés ajoutés et signalés sur les fiches. Les photos commerciales consultées servent de référence morphologique. 1192 variétés sur 1417 disposent directement d’un portrait.
+
+Sur les 225 fiches de variétés sans portrait direct, 224 laissent au moins un repère du fruit à documenter. La fiche de PI 260567 renseigne les trois repères, avec une identité commerciale qui reste à confirmer.
+
+Le catalogue PepperFriends documente les fruits jaune orangé du Petenero et son origine dans le Petén. Le Ramiro illustré est la forme Orange décrite par Runåbergs Fröer.
+
+- [Japones](../../packages/content/varieties/japones.json) · [description du fruit](https://pepperjoe.com/products/japones-pepper-seeds).
+- [Peperoncino Ciliegia Giallo](../../packages/content/varieties/peperoncino-ciliegia.json) · [description du fruit](https://diavolopiccante.it/content/513-peperoncino-ciliegia-giallo).
+- [Petenero](../../packages/content/varieties/petenero.json) · [description du fruit](https://www.pepperfriends.org/dbpf/varieta.pdf#page=80).
+- [Picante a Cuore](../../packages/content/varieties/picante-a-cuore.json) · [description du fruit](https://wikipepper.org/pepper/picante-a-cuore).
+- [Ramiro](../../packages/content/varieties/ramiro.json) · [description du fruit](https://en.runabergsfroer.se/?p=1082).
+- [Redskin F1](../../packages/content/varieties/redskin-f1.json) · [description du fruit](https://pepperseeds.eu/redskin-f1-patio-red-skin/).
+- [Rocopica Cross, Large](../../packages/content/varieties/rocopica.json) · [description du fruit](https://fataliiseeds.net/product/rocopica-cross-large/).

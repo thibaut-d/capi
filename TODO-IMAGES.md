@@ -8682,3 +8682,40 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Piments Moruga Brain Mustard trapus et très ridés, vert olive et moutarde.
+
+## Cinquante-troisième lot de portraits du catalogue · 19 décembre 2026
+
+### japones/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Japonés allongés et pointus, rouges et vert tendre.
+
+### peperoncino-ciliegia/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments cerises Ciliegia Giallo ronds et lisses, jaune vif.
+
+### petenero/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Petenero jaune orangé, ronds et lobés.
+
+### picante-a-cuore/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Picante a Cuore en forme de cœur, rouges et vert, sur le plant.
+
+### ramiro/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Longs poivrons Ramiro Orange fuselés, à pédoncules verts.
+
+### redskin-f1/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivrons Redskin F1 rouges et vert, lobés, sur un plant compact.
+
+### rocopica/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Gros fruits Rocopica Cross Large rouges, renflés et irréguliers.

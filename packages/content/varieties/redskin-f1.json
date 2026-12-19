@@ -34,7 +34,28 @@
       }
     }
   },
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Poivron charnu, cubique ou un peu allongé."
+      },
+      "tags": [
+        "bell"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    }
+  },
   "taste": {
     "aromas": {
       "text": {
@@ -96,6 +117,17 @@
         "chili",
         "market"
       ]
+    },
+    {
+      "title": "Pepperseeds — Redskin F1",
+      "url": "https://pepperseeds.eu/redskin-f1-patio-red-skin/",
+      "supports": [
+        "fruit.shape",
+        "fruit.color"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "redskin-f1/hero.webp"
+  }
 }

@@ -46,6 +46,15 @@
         "yellow"
       ],
       "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Petit fruit rond à légèrement aplati, de type cerise."
+      },
+      "tags": [
+        "round",
+        "cherry"
+      ]
     }
   },
   "taste": {
@@ -61,7 +70,7 @@
   "weaknesses": [],
   "identity": {},
   "sourcesNote": {
-    "fr": "DiavoloPiccante invite à consulter, par un lien, son encyclopédie des piments à la rubrique « cherry peppers » ; la page ne nomme pas l'espèce."
+    "fr": "DiavoloPiccante invite à consulter, par un lien, son encyclopédie des piments à la rubrique « cherry peppers » ; la page ne nomme pas l'espèce. La fiche du fruit frais de DiavoloPiccante précise Capsicum annuum."
   },
   "market": {
     "stability": "unknown",
@@ -76,7 +85,7 @@
     "tier": "specialty"
   },
   "chili": {
-    "species": "other",
+    "species": "annuum",
     "scovilleShu": {
       "range": [
         10000,
@@ -123,6 +132,25 @@
         "chili",
         "market"
       ]
+    },
+    {
+      "title": "DiavoloPiccante — Peperoncino Ciliegia Giallo",
+      "url": "https://diavolopiccante.it/content/513-peperoncino-ciliegia-giallo",
+      "supports": [
+        "fruit.shape",
+        "fruit.color"
+      ]
+    },
+    {
+      "title": "DiavoloPiccante — Peperoncino Ciliegia Giallo frais",
+      "url": "https://diavolopiccante.it/peperoncino-fresco/776-peperoncino-ciliegia-giallo-fresco.html",
+      "supports": [
+        "fruit.color",
+        "chili.species"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "peperoncino-ciliegia/hero.webp"
+  }
 }

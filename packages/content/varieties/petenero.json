@@ -22,7 +22,26 @@
   "related": [],
   "scores": {},
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Fruit arrondi et lobé sur la planche de PepperFriends."
+      },
+      "tags": [
+        "round"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Jaune à jaune orangé sur la planche de PepperFriends."
+      },
+      "tags": [
+        "yellow",
+        "orange"
+      ],
+      "sequence": []
+    }
+  },
   "taste": {
     "sensation": {
       "text": {
@@ -35,7 +54,7 @@
   "weaknesses": [],
   "identity": {
     "origin": {
-      "fr": "Guatemala, d'après la rumeur : jungle du lac Petén"
+      "fr": "Petén, dans le nord du Guatemala, selon PepperFriends."
     }
   },
   "sourcesNote": {
@@ -83,6 +102,18 @@
         "chili.species",
         "market"
       ]
+    },
+    {
+      "title": "PepperFriends — variétés, Petenero, planche 80",
+      "url": "https://www.pepperfriends.org/dbpf/varieta.pdf#page=80",
+      "supports": [
+        "fruit.shape",
+        "fruit.color",
+        "identity.origin"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "petenero/hero.webp"
+  }
 }

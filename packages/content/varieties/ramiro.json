@@ -42,9 +42,24 @@
   "fruit": {
     "shape": {
       "text": {
-        "fr": "De grands et beaux fruits à chair épaisse (Bjarne's : « Store flotte tyk kødede frugter »)"
+        "fr": "Grand poivron long et pointu, à chair épaisse selon Bjarne."
       },
-      "tags": []
+      "tags": [
+        "elongated",
+        "cone"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Du vert à l’orange vif pour Ramiro Orange."
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
     }
   },
   "taste": {
@@ -115,6 +130,17 @@
         "chili",
         "market"
       ]
+    },
+    {
+      "title": "Runåbergs Fröer — Ramiro Orange",
+      "url": "https://en.runabergsfroer.se/?p=1082",
+      "supports": [
+        "fruit.shape",
+        "fruit.color"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "ramiro/hero.webp"
+  }
 }
