@@ -20,3 +20,8 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chi
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Portrait de Robert L. Jarret, USDA Agricultural Research Service](https://npgsweb.ars-grin.gov/gringlobal/ImgDisplay?id=1461783) · Droits **public-domain**. La vue est recadrée.
+- Photographie de Robert L. Jarret, USDA Agricultural Research Service, portant sur l’accession PI 566812. La légende du fichier a été vérifiée. Le registre décrit des fruits de 1 à 2 cm de long sur 0,5 à 1 cm de large. Larousse décrit un fruit frais de Simojovel plus large, à 2,5 cm. La concordance du lot commercial de Gorol avec PI 566812 reste à confirmer. [Politique de l’USDA ARS sur les photographies](https://www.ars.usda.gov/oc/images/copyright/).

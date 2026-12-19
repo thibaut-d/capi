@@ -40,15 +40,38 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Un fruit qui mûrit du vert au rouge franc (Bjarne's : « modner fra grøn til klart rød »)"
+        "fr": "Du vert au rouge. ChilePlants décrit un stade orange intermédiaire."
       },
       "tags": [
         "red"
       ],
       "sequence": [
         "green",
+        "orange",
         "red"
       ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Petit fruit pendant, à peu près aussi large que long."
+      },
+      "tags": [
+        "round"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        1.9,
+        2.5
+      ],
+      "text": {
+        "fr": "Environ 2 à 2,5 cm de long et de large chez ChilePlants."
+      },
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Plage de 0,75 à 1 pouce annoncée par la pépinière ChilePlants."
+      }
     }
   },
   "taste": {},
@@ -100,6 +123,18 @@
         "scores.heat",
         "market"
       ]
+    },
+    {
+      "title": "ChilePlants — Bulgarian Apple",
+      "url": "https://www.chileplants.com/search.aspx?CategoryID=1&Color=&DeterminancyID=&FleshID=&FoliageID=&HeatID=&HeightID=&Keyword=&LengthID=&Letter=&Location=&NewProduct=&OrientationID=&ProductCode=CHIBUA&SearchButton=Pressed&SearchMode=simple&SearchName=BULGARIAN+APPLE+PEPPER+PLANTS&SeasonID=2&SizeID=&TypeID=&UseID=&WidthID=&pagesize=20",
+      "supports": [
+        "fruit.shape",
+        "fruit.color",
+        "fruit.sizeCm"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "bulgarian-apple/hero.webp"
+  }
 }

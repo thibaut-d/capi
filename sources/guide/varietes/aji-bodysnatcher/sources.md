@@ -20,3 +20,8 @@ Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiff
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://fataliiseeds.net/product/aji-bodysnatcher/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Fatalii Seeds décrit le croisement de Dennis Hughes et montre les fruits jaunes, longs, minces et légèrement bosselés. La forme peut varier sur cette lignée.

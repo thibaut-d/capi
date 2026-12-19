@@ -46,15 +46,39 @@
         "red"
       ],
       "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Petit fruit conique ou ovoïde, dressé sur la photographie de l’accession PI 566812."
+      },
+      "tags": [
+        "cone"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        1,
+        2
+      ],
+      "text": {
+        "fr": "De 1 à 2 cm de long pour l’accession PI 566812."
+      },
+      "why": {
+        "fr": "Dimensions du passeport de l’USDA. Larousse décrit aussi un fruit de 2 cm de long, plus large."
+      }
     }
   },
   "taste": {},
   "traits": {},
   "strengths": [],
   "weaknesses": [],
-  "identity": {},
+  "identity": {
+    "origin": {
+      "fr": "Simojovel, Chiapas (Mexique), selon le registre de l’USDA et Larousse Cocina."
+    }
+  },
   "sourcesNote": {
-    "fr": "La page de Gorol se réduit à son en-tête : espèce « Capsicum annuum s. l. », 10 graines, 50 000 – 100 000 SHU, rouge, rendement « extrémní ». Elle est « Není skladem »."
+    "fr": "La page de Gorol se réduit à son en-tête : espèce « Capsicum annuum s. l. », 10 graines, 50 000 – 100 000 SHU, rouge, rendement « extrémní ». Elle est « Není skladem ». La photo montre l’accession PI 566812 de l’USDA. Le lien entre cette accession et le lot actuellement documenté par Gorol reste à confirmer."
   },
   "market": {
     "stability": "unknown",
@@ -101,6 +125,27 @@
         "scores.heat",
         "market"
       ]
+    },
+    {
+      "title": "USDA GRIN — Chilito de Simojovel, accession PI 566812",
+      "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1461783",
+      "supports": [
+        "identity",
+        "fruit",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Larousse Cocina — Chile Simojovel",
+      "url": "https://laroussecocina.mx/palabra/chile-simojovel/",
+      "supports": [
+        "fruit.shape",
+        "fruit.sizeCm",
+        "identity"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "chilito-de-simojovel/hero.webp"
+  }
 }

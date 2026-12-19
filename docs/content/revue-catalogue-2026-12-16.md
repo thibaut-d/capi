@@ -1118,3 +1118,17 @@ Le catalogue de Myllypellon taimet confirme la silhouette ronde et les parois é
 - [Moruglah](../../packages/content/varieties/moruglah.json) · [description du fruit](https://southdevonchillifarm.co.uk/products/moruglah-chilli-seeds-copy).
 - [PDN x Douglah 1.1](../../packages/content/varieties/pdn-douglah-1-1.json) · [description du fruit](https://chililovers.nu/produkt/pdn-x-douglah-1-1-2/).
 - [Rocoto P 360](../../packages/content/varieties/rocoto-p-360.json) · [description du fruit](https://myllypellontaimet.fi/paprikat-ja-chilit-2025/).
+
+## Quarante-sixième lot · 19 décembre 2026
+
+Ce lot ajoute 4 portraits générés signalés et 1 photographie du domaine public. 1143 variétés sur 1417 disposent directement d’un portrait.
+
+Sur les 274 fiches de variétés sans portrait direct, 273 laissent au moins un repère du fruit à documenter. La fiche de PI 260567 renseigne les trois repères, avec une identité commerciale qui reste à confirmer.
+
+Le portrait du Chilito de Simojovel est une photographie de l’accession PI 566812 de l’USDA. La fiche distingue ce plant du lot commercial décrit par Gorol.
+
+- [Aji Bodysnatcher](../../packages/content/varieties/aji-bodysnatcher.json) · [description du fruit](https://fataliiseeds.net/product/aji-bodysnatcher/).
+- [Aji Lily Teolinda](../../packages/content/varieties/aji-lily-teolinda.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/aji-lily-teolinda-chilli-seeds/).
+- [Aji Monagre](../../packages/content/varieties/aji-monagre.json) · [description du fruit](https://www.tomatofifou.com/en/produit/aji-monagre/).
+- [Bulgarian Apple](../../packages/content/varieties/bulgarian-apple.json) · [description du fruit](https://www.chileplants.com/search.aspx?CategoryID=1&Color=&DeterminancyID=&FleshID=&FoliageID=&HeatID=&HeightID=&Keyword=&LengthID=&Letter=&Location=&NewProduct=&OrientationID=&ProductCode=CHIBUA&SearchButton=Pressed&SearchMode=simple&SearchName=BULGARIAN+APPLE+PEPPER+PLANTS&SeasonID=2&SizeID=&TypeID=&UseID=&WidthID=&pagesize=20).
+- [Chilito de Simojovel](../../packages/content/varieties/chilito-de-simojovel.json) · [photo et licence](https://npgsweb.ars-grin.gov/gringlobal/ImgDisplay?id=1461783).

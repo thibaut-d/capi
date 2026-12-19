@@ -20,3 +20,8 @@ Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : 5,000 to
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://www.chileplants.com/search.aspx?CategoryID=1&Color=&DeterminancyID=&FleshID=&FoliageID=&HeatID=&HeightID=&Keyword=&LengthID=&Letter=&Location=&NewProduct=&OrientationID=&ProductCode=CHIBUA&SearchButton=Pressed&SearchMode=simple&SearchName=BULGARIAN+APPLE+PEPPER+PLANTS&SeasonID=2&SizeID=&TypeID=&UseID=&WidthID=&pagesize=20) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- ChilePlants décrit des fruits pendants aussi larges que longs, avec un stade orange entre le vert pâle et le rouge.

@@ -8433,3 +8433,30 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Rocotos P 360 jaunes et ronds, dont un ouvert sur ses graines noires.
+
+## Quarante-sixième lot de portraits du catalogue · 19 décembre 2026
+
+### aji-bodysnatcher/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Aji Bodysnatcher jaunes et verts, longs et bosselés, pendants sur le plant.
+
+### aji-lily-teolinda/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Fruits Aji Lily Teolinda allongés et pendants, crème à orange, rayés de rouge orangé.
+
+### aji-monagre/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Fruits rouges Ají Monagre, coniques et allongés comme des cornes.
+
+### bulgarian-apple/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Bulgarian Apple ronds, pendants, du vert pâle au rouge en passant par l’orange.
+
+### chilito-de-simojovel/hero.webp
+- Statut : done — public-domain · Robert L. Jarret, USDA Agricultural Research Service
+- Taille : 480 × 328
+- Sujet : Fruits coniques dressés, verts, orange et rouges, sur le plant de Chilito de Simojovel conservé par l’USDA.

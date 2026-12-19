@@ -41,6 +41,29 @@
         "green",
         "red"
       ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Fruit conique en forme de corne, parfois trilobé à la pointe."
+      },
+      "tags": [
+        "elongated",
+        "cone"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        10,
+        10
+      ],
+      "text": {
+        "fr": "Environ 10 cm de long chez Tomatofifou."
+      },
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Dimensions publiées dans le catalogue Tomatofifou."
+      }
     }
   },
   "taste": {
@@ -211,6 +234,18 @@
         "closing",
         "market.suppliers"
       ]
+    },
+    {
+      "title": "Tomatofifou — Ají Monagre",
+      "url": "https://www.tomatofifou.com/en/produit/aji-monagre/",
+      "supports": [
+        "fruit.shape",
+        "fruit.color",
+        "fruit.sizeCm"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "aji-monagre/hero.webp"
+  }
 }
