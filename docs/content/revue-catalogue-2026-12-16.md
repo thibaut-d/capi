@@ -1043,3 +1043,16 @@ Les portraits de 7JPN et Joe’s Long Purple Haze suivent les sélections de Gor
 - [Joe's Long Purple Haze](../../packages/content/varieties/joes-long-purple-haze.json) · [description du fruit](https://www.gorolchilli.cz/eshop/joes-ph-f2).
 - [Ljubo's Palm](../../packages/content/varieties/ljubo-palm.json) · [description du fruit](https://www.tomatofifou.com/en/produit/ljubov-dlan/).
 - [Purple Peach Reaper DS](../../packages/content/varieties/purple-peach-reaper-ds.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/purple-peach-reaper-ds-chilli-seeds/).
+
+## Quarantième lot · 19 décembre 2026
+
+4 portraits générés ajoutés et signalés sur les fiches. Les photos commerciales consultées servent de référence morphologique. 1121 variétés sur 1417 disposent directement d’un portrait.
+
+Sur les 296 fiches de variétés sans portrait direct, 295 laissent au moins un repère du fruit à documenter. La fiche de PI 260567 renseigne les trois repères, avec une identité commerciale qui reste à confirmer.
+
+Les portraits de Madame Paraplü et Mocha Swirl suivent les descriptions de Culinaris et Ball Seed.
+
+- [Improved Naga](../../packages/content/varieties/improved-naga.json) · [description du fruit](https://tummelsta.se/chilifron/improved-naga/).
+- [Madame Paraplü](../../packages/content/varieties/madame-paraplu.json) · [description du fruit](https://culinaris-saatgut.de/wp-content/uploads/2022/12/Culinaris_English_Catalogue23.pdf#page=22).
+- [Mocha Swirl](../../packages/content/varieties/mocha-swirl.json) · [description du fruit](https://www.ballseed.com/catalogsbrochures/PdfAssets/pdfpage.aspx?pdfid=3311#page=66).
+- [Mustard Tiger](../../packages/content/varieties/mustard-tiger.json) · [description du fruit](https://tummelstachili.com/capsicum-chinense/mustard-tiger/).

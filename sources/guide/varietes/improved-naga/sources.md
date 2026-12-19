@@ -28,3 +28,8 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 900,000�
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://tummelsta.se/chilifron/improved-naga/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait suit les fruits robustes et plutôt longs photographiés sur la fiche suédoise de TummelstaChili. Son texte les décrit comme ronds à ovales.

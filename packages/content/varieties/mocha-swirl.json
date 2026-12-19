@@ -79,7 +79,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert à rayures crème, puis brun moka à pourpre ; les sources divergent"
+        "fr": "Vert à stries crème, puis brun chocolat à stries rouges selon Ball Seed. D’autres lots sont décrits à teinte moka ou pourpre."
       },
       "tags": [
         "chocolate",
@@ -93,11 +93,25 @@
     },
     "shape": {
       "text": {
-        "fr": "Coniques (CoqHot : « fruits coniques ») ; ovoïdes, robustes, comme un petit poivron, à surface lisse (Gorol : « Vejčité, robustní », « zcela hladké »)"
+        "fr": "Poivron allongé de type snack selon Ball Seed. Gorol décrit aussi des fruits ovoïdes et robustes."
       },
       "tags": [
         "cone"
       ]
+    },
+    "sizeCm": {
+      "range": [
+        10.16,
+        10.16
+      ],
+      "text": {
+        "fr": "Environ 10 cm de long dans le registre des cultivars HortScience."
+      },
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Le registre reprend la longueur commerciale de 4 pouces."
+      }
     }
   },
   "taste": {
@@ -255,6 +269,27 @@
         "scores.heat",
         "market"
       ]
+    },
+    {
+      "title": "Ball Seed — catalogue, Mocha Swirl F1",
+      "url": "https://www.ballseed.com/catalogsbrochures/PdfAssets/pdfpage.aspx?pdfid=3311#page=66",
+      "supports": [
+        "identity",
+        "fruit.color",
+        "fruit.shape"
+      ]
+    },
+    {
+      "title": "HortScience — registre des cultivars, Mocha Swirl",
+      "url": "https://journals.ashs.org/downloadpdf/view/journals/hortsci/60/11/article-p2169.pdf#page=11",
+      "supports": [
+        "identity",
+        "fruit.color",
+        "fruit.sizeCm"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "mocha-swirl/hero.webp"
+  }
 }

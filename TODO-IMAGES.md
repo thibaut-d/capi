@@ -8316,3 +8316,25 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Piments Purple Peach Reaper DS violets, très bosselés, à pointe fine.
+
+## Quarantième lot de portraits du catalogue · 19 décembre 2026
+
+### improved-naga/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Improved Naga rouges, charnus et allongés, à peau légèrement ridée.
+
+### madame-paraplu/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Madame Paraplü coniques et striés, du vert crème au rouge brun.
+
+### mocha-swirl/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivrons Mocha Swirl striés de crème avant maturité, puis de brun et de rouge.
+
+### mustard-tiger/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Mustard Tiger ronds, crème et violets avant maturité puis brun foncé.

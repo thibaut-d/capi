@@ -27,3 +27,8 @@ Ce que disait la fiche `madame-paraplu-snackpeber` : **Faux identifiant** (« Sn
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://culinaris-saatgut.de/wp-content/uploads/2022/12/Culinaris_English_Catalogue23.pdf#page=22) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait suit les fruits coniques tronqués et striés décrits par Culinaris et Philipp Lammer sous le nom CA44.
