@@ -46,6 +46,28 @@
         "orange",
         "red"
       ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Petit fruit ovale et dressé."
+      },
+      "tags": [
+        "cone"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        3,
+        3
+      ],
+      "text": {
+        "fr": "Environ 3 cm de long chez Chili-Shop24."
+      },
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Longueur annoncée par Chili-Shop24."
+      }
     }
   },
   "taste": {},
@@ -111,6 +133,18 @@
         "chili.species",
         "market"
       ]
+    },
+    {
+      "title": "Chili-Shop24 — Ecuador Purple",
+      "url": "https://www.bee-seeds.eu/vegetables/chilli/spice-level-4-6/2978/ecuador-purple-chili-seeds",
+      "supports": [
+        "fruit.shape",
+        "fruit.color",
+        "fruit.sizeCm"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "ecuador-purple/hero.webp"
+  }
 }

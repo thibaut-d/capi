@@ -1181,3 +1181,20 @@ Le portrait du Black Kathumby suit le lot photographié par Red Dragon Seeds. Pa
 - [Carbon Bhut x 7 Pot](../../packages/content/varieties/carbon-bhut-7-pot.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/carbon-bhut-7-pot-red-chilli-seeds/).
 - [CP115](../../packages/content/varieties/cp115.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/cp115-chocolate-chilli-seeds/).
 - [Devil's Rib](../../packages/content/varieties/devils-rib.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/devils-rib/).
+
+## Cinquantième lot · 19 décembre 2026
+
+8 portraits générés ajoutés et signalés sur les fiches. Les photos commerciales consultées servent de référence morphologique. 1169 variétés sur 1417 disposent directement d’un portrait.
+
+Sur les 248 fiches de variétés sans portrait direct, 247 laissent au moins un repère du fruit à documenter. La fiche de PI 260567 renseigne les trois repères, avec une identité commerciale qui reste à confirmer.
+
+Le portrait du Deadpool suit la forme rouge documentée par Texas Hot Peppers et visible dans le catalogue Red Dragon Seeds. La fiche signale que le tableau de Red Dragon Seeds donne une autre couleur.
+
+- [Deadpool](../../packages/content/varieties/deadpool.json) · [description du fruit](https://texashotpeppers.net/products/deadpool).
+- [Ecuador Purple](../../packages/content/varieties/ecuador-purple.json) · [description du fruit](https://www.bee-seeds.eu/vegetables/chilli/spice-level-4-6/2978/ecuador-purple-chili-seeds).
+- [Faddas Reaper Perfume](../../packages/content/varieties/faddas-reaper-perfume.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/faddas-reaper-perfume-chilli-seeds/).
+- [Fat Bird](../../packages/content/varieties/fat-bird.json) · [description du fruit](https://victoriananursery.co.uk/Chilli-Pepper-Seed-Fat-Bird/).
+- [Fatahaba](../../packages/content/varieties/fatahaba.json) · [description du fruit](https://fataliiseeds.net/product/fatahaba-f3/).
+- [Frankenstein BBG](../../packages/content/varieties/frankenstein-bbg.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/frankenstein-bbg-chilli-seeds/).
+- [Halloween Black and Orange Thai](../../packages/content/varieties/halloween-black-and-orange-thai.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/halloween-black-and-orange-thai-chilli-seeds/).
+- [Hawaiian Sweet Hot](../../packages/content/varieties/hawaiian-sweet-hot.json) · [description du fruit](https://www.reimerseeds.com/hawaiian-sweet-hot-pepper-seeds).

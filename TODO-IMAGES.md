@@ -8556,3 +8556,45 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Trois piments Devil’s Rib rouges, allongés et rainurés, à la pointe courbée.
+
+## Cinquantième lot de portraits du catalogue · 19 décembre 2026
+
+### deadpool/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Deadpool rouges, allongés et bosselés, à la pointe courte.
+
+### ecuador-purple/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Ecuador Purple dressés, du violet au rouge en passant par le jaune et l’orange.
+
+### faddas-reaper-perfume/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Faddas Reaper Perfume courts, rouges et irrégulièrement lobés.
+
+### fat-bird/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Fat Bird rouge foncé, pendants, élargis aux épaules et pointus.
+
+### fatahaba/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Fatahaba F3 dorés, courts et fuselés, sur un fond clair.
+
+### frankenstein-bbg/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Frankenstein BBG rouges et bosselés sur le plant, avec un calice orangé.
+
+### halloween-black-and-orange-thai/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Halloween Black and Orange Thai longs et fins, presque noirs ou orange vif.
+
+### hawaiian-sweet-hot/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Hawaiian Sweet Hot coniques et dressés, rouges et vert clair.

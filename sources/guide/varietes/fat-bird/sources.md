@@ -20,3 +20,8 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : 40,000 SHU
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://victoriananursery.co.uk/Chilli-Pepper-Seed-Fat-Bird/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Victoriana Nursery a obtenu Fat Bird en 2016 à Challock. Ses photos montrent le fruit rouge profond, plus épais aux épaules qu’un petit Bird’s Eye et pointu à l’extrémité.

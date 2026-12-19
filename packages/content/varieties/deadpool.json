@@ -8,7 +8,7 @@
     "en": "Deadpool"
   },
   "subtitle": {
-    "fr": "Un superhot blanc-crème de Jeff Remmert, annoncé au-dessus de 2 millions de SHU"
+    "fr": "Un piment rouge et bosselé de Jeff Remmert, annoncé comme extrêmement fort."
   },
   "highlights": [
     {
@@ -40,12 +40,21 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Blanc ou crème, d'après le champ « Colour » de Red Dragon (« White/Cream »)"
+        "fr": "Rouge pour le lot photographié. Le tableau de Red Dragon Seeds indique blanc ou crème, en désaccord avec ses photos."
       },
       "tags": [
-        "white"
+        "red"
       ],
       "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Fruit allongé et bosselé, parfois prolongé par une courte pointe."
+      },
+      "tags": [
+        "elongated",
+        "wrinkled"
+      ]
     }
   },
   "taste": {},
@@ -58,7 +67,7 @@
     }
   },
   "sourcesNote": {
-    "fr": "La page de Red Dragon se réduit à une phrase et à une couleur ; elle range la plante en « Chinense » et « Super Hot Chilli Seeds »."
+    "fr": "La page de Red Dragon se réduit à une phrase et à une couleur ; elle range la plante en « Chinense » et « Super Hot Chilli Seeds ». Texas Hot Peppers décrit un Deadpool rouge de Jeff Remmert. Les photos des deux semenciers montrent des fruits rouges. Le tableau de Red Dragon Seeds indique blanc ou crème."
   },
   "market": {
     "stability": "unknown",
@@ -113,6 +122,17 @@
         "scores.heat",
         "market"
       ]
+    },
+    {
+      "title": "Texas Hot Peppers — Deadpool",
+      "url": "https://texashotpeppers.net/products/deadpool",
+      "supports": [
+        "fruit.shape",
+        "fruit.color"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "deadpool/hero.webp"
+  }
 }

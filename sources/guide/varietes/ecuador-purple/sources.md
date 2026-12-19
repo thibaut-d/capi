@@ -11,3 +11,8 @@ Candidat **secondaire** de l'axe `WINDOW_NATURAL_LIGHT_PRODUCTION` ([window-prod
 Aucune observation derrière une fenêtre dans le corpus : la variété est ici comme **candidate** (grade D : plausibilité horticole — compacte, précoce, petits fruits), pas comme variété documentée. Pas de bloc `evidence.windowProduction` tant qu'aucune observation A-C n'existe ; le moteur dérive la plausibilité des traits et l'écran affiche « estimé ».
 
 <!-- window-production:end -->
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://www.bee-seeds.eu/vegetables/chilli/spice-level-4-6/2978/ecuador-purple-chili-seeds) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Tomatofifou et Chili-Shop24 décrivent des fruits courts et dressés, aux couleurs changeantes. Les photos de la pépinière montrent aussi un feuillage teinté de violet.

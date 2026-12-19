@@ -32,7 +32,32 @@
       "tags": [
         "red"
       ],
-      "sequence": []
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Petit fruit conique et dressé."
+      },
+      "tags": [
+        "cone"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        5,
+        5
+      ],
+      "text": {
+        "fr": "Environ 5 cm de long chez Reimer Seeds."
+      },
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Reimer Seeds annonce environ 2 pouces."
+      }
     }
   },
   "taste": {
@@ -94,6 +119,18 @@
         "chili.species",
         "market"
       ]
+    },
+    {
+      "title": "Reimer Seeds — Hawaiian Sweet Hot",
+      "url": "https://www.reimerseeds.com/hawaiian-sweet-hot-pepper-seeds",
+      "supports": [
+        "fruit.shape",
+        "fruit.color",
+        "fruit.sizeCm"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "hawaiian-sweet-hot/hero.webp"
+  }
 }
