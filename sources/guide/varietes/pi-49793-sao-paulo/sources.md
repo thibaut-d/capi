@@ -36,3 +36,8 @@ Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : 30,000-5
 ## Recherche du portrait · 19 décembre 2026
 
 L’USDA rattache PI 49793 à Antigonon leptopus. Les semenciers utilisent ce numéro pour un piment et divergent sur la couleur du fruit mûr.
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://towns-endchiliandspice.com/collections/pepper-seeds/products/pi-49793-sau-paulo-pepper-seeds) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- La reconstitution suit les fruits rouges, ronds et côtelés de la galerie Towns-End Chili & Spice consultée le 19 décembre 2026. La fiche de TummelstaChili décrit également une maturation au rouge. Le numéro désigne une autre plante dans le registre GRIN de l’USDA ; il s’agit ici du nom commercial du piment.

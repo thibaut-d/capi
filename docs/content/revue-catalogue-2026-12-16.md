@@ -1547,17 +1547,26 @@ Sur les 10 fiches de variétés sans portrait direct, 9 laissent au moins un rep
 - [Coração de Boi](../../packages/content/varieties/coracao-de-boi.json) · [description du fruit](https://www.gorolchilli.cz/eshop/chilli-novinky-2025?sort=2).
 - [Venezuela Tiger](../../packages/content/varieties/venezuela-tiger.json) · [description du fruit](https://welshdragonchilli.weebly.com/).
 
+## Soixante-cinquième lot · 19 décembre 2026
+
+1 photo du domaine public et 3 portraits générés ajoutés et signalés sur les fiches. 1411 variétés sur 1417 disposent directement d’un portrait.
+
+6 fiches restent sans portrait direct. Pour chacune, un caractère du fruit ou l’identité de la lignée reste à confirmer.
+
+La photo de PI 260560 montre l’accession de l’USDA. Les reconstitutions de PI 260567 et de PI 49793 São Paulo identifient les lots commerciaux représentés. Le portrait enregistré sous Tesque Pueblo montre le fruit documenté sous le nom Tesuque Pueblo par Der Tomatenflüsterer.
+
+- [PI 260560](../../packages/content/varieties/pi-260560.json) · [photo et licence](https://npgsweb.ars-grin.gov/gringlobal/ImgDisplay?id=1198443).
+- [PI 260567](../../packages/content/varieties/pi-260567.json) · [description du fruit](https://www.gorolchilli.cz/eshop/pi260567).
+- [PI 49793 Sao Paulo](../../packages/content/varieties/pi-49793-sao-paulo.json) · [description du fruit](https://towns-endchiliandspice.com/collections/pepper-seeds/products/pi-49793-sau-paulo-pepper-seeds).
+- [Tesque Pueblo](../../packages/content/varieties/tesuque-pueblo.json) · [description du fruit](https://www.tomatenfluesterer.at/products/tesuque-pueblo).
+
 ## Bilan des portraits
 
-Le 19 décembre 2026, la relecture documente 10 fiches encore sans portrait direct.
+Le 19 décembre 2026, 6 fiches restent sans portrait direct.
 
 - [Goan Hot Sweet](../../packages/content/varieties/goan-hot-sweet.json) · Victoriana Nursery décrit une teinte rouge noir et propose un rapprochement avec Aldona. La forme du fruit et ce rapprochement restent à confirmer.
 - [Kerela Kerela](../../packages/content/varieties/kerela-kerela.json) · Victoriana Nursery indique un fruit rouge, sans photo ni indication de forme. Les autres résultats consultés renvoient à des cultures ou des variétés différentes.
-- [PI 260560](../../packages/content/varieties/pi-260560.json) · Le registre de la banque de gènes montre une accession allongée. Le lot commercial est décrit comme petit, rond et rouge.
-- [PI 260567](../../packages/content/varieties/pi-260567.json) · La banque de gènes montre un fruit jaune allongé. Gorol décrit un très petit fruit qui rougit. Le matériel étudié par Tanaka et ses collègues reste à rattacher à l’un de ces lots.
-- [PI 49793 Sao Paulo](../../packages/content/varieties/pi-49793-sao-paulo.json) · L’USDA rattache PI 49793 à Antigonon leptopus. Les semenciers utilisent ce numéro pour un piment et divergent sur la couleur du fruit mûr.
 - [Capsicum recurvatum, red flower](../../packages/content/varieties/recurvatum-red-flower.json) · Gorol suspend la diffusion, le type botanique de ses plants reste à confirmer. La liste de HRSeeds pointe vers une page générale sans photo propre à cette forme.
 - [Red Delight](../../packages/content/varieties/red-delight.json) · Gorol indique un fruit rouge et annonce une description et une galerie en préparation.
 - [Rocoto Choco Grande](../../packages/content/varieties/rocoto-choco-grande.json) · Bjarne’s décrit des fruits charnus. La page affiche une image générique et ne précise pas leur forme.
 - [Rocoto Puerto Rico Red](../../packages/content/varieties/rocoto-puerto-rico.json) · Bjarne’s décrit des fruits charnus. La page affiche une image générique et ne précise pas leur forme.
-- [Tesque Pueblo](../../packages/content/varieties/tesuque-pueblo.json) · New Mexico State University recense la lignée locale Tesuque Pueblo. Red Dragon Seeds présente un lot nommé Tesque Pueblo et annonce une photo à venir. Les sources consultées ne précisent pas la forme du fruit de ce lot.

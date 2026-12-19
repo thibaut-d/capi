@@ -32,3 +32,8 @@ Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : aucun (c
 ## Recherche du portrait · 19 décembre 2026
 
 La banque de gènes montre un fruit jaune allongé. Gorol décrit un très petit fruit qui rougit. Le matériel étudié par Tanaka et ses collègues reste à rattacher à l’un de ces lots.
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://www.gorolchilli.cz/eshop/pi260567) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- La reconstitution suit le lot de Gorol, aux petits fruits rouges en forme de haricot. Le lien entre ce lot, l’échantillon de Tanaka et l’accession du registre américain reste à confirmer. Les dimensions et la couleur du fruit jaune photographié par l’USDA diffèrent.

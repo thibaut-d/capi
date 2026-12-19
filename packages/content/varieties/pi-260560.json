@@ -31,9 +31,10 @@
     },
     "shape": {
       "text": {
-        "fr": "Petits et ronds ; fruits dressés, à peau fine"
+        "fr": "La photo de l’USDA montre un fruit allongé et pendant. Vreeken décrit aussi des fruits pendants. TummelstaChili décrit de petits fruits ronds et dressés."
       },
       "tags": [
+        "elongated",
         "round"
       ]
     }
@@ -123,7 +124,7 @@
     }
   },
   "sourcesNote": {
-    "fr": "Accession de banque de gènes : ces pages ne valent que pour elle. Fatalii Photo publie une photo de fleur de cette accession, sans texte. Le registre de la banque décrit un fruit jaune étroit, d’environ 9 cm. Ses photographies montrent des fruits allongés, notamment rouges sur le plant. Le semencier décrit de petits fruits ronds et rouges. Le rapprochement commercial reste à confirmer."
+    "fr": "Accession de banque de gènes : ces pages ne valent que pour elle. Fatalii Photo publie une photo de fleur de cette accession, sans texte. Le registre de la banque décrit un fruit jaune étroit, d’environ 9 cm. Ses photographies montrent des fruits allongés, notamment rouges sur le plant. Le semencier décrit de petits fruits ronds et rouges. Le rapprochement commercial reste à confirmer. La photo de la fiche représente le plant de l’USDA."
   },
   "market": {
     "stability": "unknown",
@@ -258,6 +259,25 @@
         "fruit.shape",
         "fruit.sizeCm"
       ]
+    },
+    {
+      "title": "USDA GRIN — Galerie de PI 260560 (Robert L. Jarret, 2003)",
+      "url": "https://npgsweb.ars-grin.gov/gringlobal/ImgDisplay?id=1198443",
+      "supports": [
+        "fruit.shape",
+        "fruit.color"
+      ]
+    },
+    {
+      "title": "Vreeken’s Zaden — Pi 260560",
+      "url": "https://www.vreeken.nl/209255-peper-pi-260560",
+      "supports": [
+        "fruit.shape",
+        "fruit.color"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "pi-260560/hero.webp"
+  }
 }

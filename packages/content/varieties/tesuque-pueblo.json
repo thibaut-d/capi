@@ -24,7 +24,24 @@
   "related": [],
   "scores": {},
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge pour la lignée Tesuque Pueblo décrite par Der Tomatenflüsterer."
+      },
+      "tags": [
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongé et à paroi fine pour la lignée Tesuque Pueblo décrite par Der Tomatenflüsterer."
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
   "taste": {
     "uses": {
       "text": {
@@ -51,7 +68,7 @@
     "fr": "Pour sauces, salsas, séchage et poudre de piment."
   },
   "sourcesNote": {
-    "fr": "Red Dragon Seeds titre « Tesque Pueblo Chilli Seeds » (URL « tesque-pueblo ») et dit les plantes à leur meilleur avec beaucoup de chaleur et de soleil (« perform best with plenty of warmth and sunlight »). Rubriques : « Species: Capsicum annuum », « Heat: Hot », « Best For: Sauces, salsas, drying and chilli powder » ; aucun SHU. New Mexico State University recense la lignée locale sous le nom Tesuque Pueblo. La correspondance entre cette lignée et le lot nommé Tesque Pueblo par Red Dragon Seeds reste à confirmer."
+    "fr": "Red Dragon Seeds titre « Tesque Pueblo Chilli Seeds » (URL « tesque-pueblo ») et dit les plantes à leur meilleur avec beaucoup de chaleur et de soleil (« perform best with plenty of warmth and sunlight »). Rubriques : « Species: Capsicum annuum », « Heat: Hot », « Best For: Sauces, salsas, drying and chilli powder » ; aucun SHU. New Mexico State University recense la lignée locale sous le nom Tesuque Pueblo. La correspondance entre cette lignée et le lot nommé Tesque Pueblo par Red Dragon Seeds reste à confirmer. La reconstitution montre les fruits rouges allongés du Tesuque Pueblo documenté par Der Tomatenflüsterer."
   },
   "market": {
     "stability": "unknown",
@@ -109,6 +126,18 @@
         "identity",
         "aliases"
       ]
+    },
+    {
+      "title": "Der Tomatenflüsterer — Tesuque Pueblo",
+      "url": "https://www.tomatenfluesterer.at/products/tesuque-pueblo",
+      "supports": [
+        "fruit.color",
+        "fruit.shape",
+        "fruit.sizeCm"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "tesuque-pueblo/hero.webp"
+  }
 }

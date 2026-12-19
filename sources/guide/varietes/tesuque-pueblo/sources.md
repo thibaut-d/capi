@@ -24,3 +24,8 @@ Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiff
 ## Recherche du portrait · 19 décembre 2026
 
 New Mexico State University recense la lignée locale Tesuque Pueblo. Red Dragon Seeds présente un lot nommé Tesque Pueblo et annonce une photo à venir. Les sources consultées ne précisent pas la forme du fruit de ce lot. [Recensement des lignées locales](https://pubs.nmsu.edu/_circulars/CR679/) · Droits **inspiration seule**.
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://www.tomatenfluesterer.at/products/tesuque-pueblo) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- La fiche et les photographies de Der Tomatenflüsterer documentent sous le nom Tesuque Pueblo des fruits rouges allongés, à paroi fine, de 5 à 10 cm selon le vendeur. La reconstitution montre cette forme. Le rapprochement avec le lot commercial nommé Tesque Pueblo par Red Dragon Seeds reste à confirmer.

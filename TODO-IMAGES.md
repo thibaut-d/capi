@@ -9820,3 +9820,25 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 ## Bilan du catalogue · 19 décembre 2026
 
 1407 variétés illustrées sur 1417. Les 10 fiches encore sans portrait direct et les motifs figurent au [registre de relecture](docs/content/revue-catalogue-2026-12-16.md#bilan-des-portraits).
+
+## Soixante-cinquième lot de portraits du catalogue · 19 décembre 2026
+
+### pi-260560/hero.webp
+- Statut : done — public-domain · Robert L. Jarret (USDA, ARS)
+- Taille : 386 × 439
+- Sujet : Fruit rouge allongé et pendant de PI 260560 sur le plant de la collection USDA
+
+### pi-260567/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments rouges en forme de haricot du lot commercial Gorol nommé PI 260567
+
+### pi-49793-sao-paulo/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 960
+- Sujet : Piment rouge et côtelé du lot commercial vendu sous le nom PI 49793 São Paulo
+
+### tesuque-pueblo/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Tesuque Pueblo mûr, rouge et allongé
