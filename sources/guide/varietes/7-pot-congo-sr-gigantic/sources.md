@@ -66,3 +66,8 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 1.200.00
 ### À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://www.reddragonseeds.co.uk/shop/7-pot-gigantic-congo-sr-chilli-seeds/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait représente le lot rouge photographié par Red Dragon Seeds. Le tableau 1 et la figure 1 d’Omolo et coll. documentent également un 7-Pod Congo SR Gigantic cultivé à partir de graines Pepperlover. La figure est créditée et publiée sous CC BY 4.0, mais son fichier source était inaccessible lors du contrôle.

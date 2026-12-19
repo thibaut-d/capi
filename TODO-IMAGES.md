@@ -8460,3 +8460,35 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — public-domain · Robert L. Jarret, USDA Agricultural Research Service
 - Taille : 480 × 328
 - Sujet : Fruits coniques dressés, verts, orange et rouges, sur le plant de Chilito de Simojovel conservé par l’USDA.
+
+## Quarante-septième lot de portraits du catalogue · 19 décembre 2026
+
+### 7-pot-congo-sr-gigantic/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Grands piments rouges 7 Pot Congo SR Gigantic, en lanterne et très ridés.
+
+### aquiel/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Aquiel F4 orange vif, aux silhouettes trapues et bosselées.
+
+### bbg-hellwalker/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Fruits BBG Hellwalker Peach, bosselés et marbrés de violet et de pêche.
+
+### beni-highland/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Beni Highland jaunes et verts, allongés et pointus, sur le plant.
+
+### billy-goat/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Billy Goat rouge vif et rouge orangé, courts et à larges épaules.
+
+### black-dracharys/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Black Dracharys fins, violets presque noirs avec une joue pêche.

@@ -40,12 +40,24 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Rouge (Peperhof : « Kleur Rood »)"
+        "fr": "Rouge à maturité, après un stade orange chez Red Dragon Seeds."
       },
       "tags": [
         "red"
       ],
-      "sequence": []
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Fruit court à larges épaules, de type habanero, chez Red Dragon Seeds."
+      },
+      "tags": [
+        "lantern"
+      ]
     }
   },
   "taste": {},
@@ -104,6 +116,17 @@
         "scores.heat",
         "market"
       ]
+    },
+    {
+      "title": "Red Dragon Seeds — Billy Goat",
+      "url": "https://www.reddragonseeds.co.uk/shop/billy-goat-chilli-seeds/",
+      "supports": [
+        "fruit.shape",
+        "fruit.color"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "billy-goat/hero.webp"
+  }
 }

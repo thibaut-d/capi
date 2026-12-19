@@ -1132,3 +1132,18 @@ Le portrait du Chilito de Simojovel est une photographie de l’accession PI 566
 - [Aji Monagre](../../packages/content/varieties/aji-monagre.json) · [description du fruit](https://www.tomatofifou.com/en/produit/aji-monagre/).
 - [Bulgarian Apple](../../packages/content/varieties/bulgarian-apple.json) · [description du fruit](https://www.chileplants.com/search.aspx?CategoryID=1&Color=&DeterminancyID=&FleshID=&FoliageID=&HeatID=&HeightID=&Keyword=&LengthID=&Letter=&Location=&NewProduct=&OrientationID=&ProductCode=CHIBUA&SearchButton=Pressed&SearchMode=simple&SearchName=BULGARIAN+APPLE+PEPPER+PLANTS&SeasonID=2&SizeID=&TypeID=&UseID=&WidthID=&pagesize=20).
 - [Chilito de Simojovel](../../packages/content/varieties/chilito-de-simojovel.json) · [photo et licence](https://npgsweb.ars-grin.gov/gringlobal/ImgDisplay?id=1461783).
+
+## Quarante-septième lot · 19 décembre 2026
+
+6 portraits générés ajoutés et signalés sur les fiches. Les photos commerciales consultées servent de référence morphologique. 1149 variétés sur 1417 disposent directement d’un portrait.
+
+Sur les 268 fiches de variétés sans portrait direct, 267 laissent au moins un repère du fruit à documenter. La fiche de PI 260567 renseigne les trois repères, avec une identité commerciale qui reste à confirmer.
+
+Le portrait du 7 Pot Congo SR Gigantic montre la forme rouge. Pour Black Dracharys, Fatalii Seeds illustre son lot F4 avec une photographie légendée F3. La source conserve ce repère de génération.
+
+- [7 Pot Congo SR Gigantic](../../packages/content/varieties/7-pot-congo-sr-gigantic.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/7-pot-gigantic-congo-sr-chilli-seeds/).
+- [Aquiel](../../packages/content/varieties/aquiel.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/aquiel-f4-orange-chilli-seeds/).
+- [BBG Hellwalker Peach](../../packages/content/varieties/bbg-hellwalker.json) · [description du fruit](https://peppermerchant.net/products/bbg-hellwalker-peach).
+- [Beni Highland](../../packages/content/varieties/beni-highland.json) · [description du fruit](https://fesaja-versand.de/chili-samen/beni-highland.html).
+- [Billy Goat](../../packages/content/varieties/billy-goat.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/billy-goat-chilli-seeds/).
+- [Black Dracharys](../../packages/content/varieties/black-dracharys.json) · [description du fruit](https://fataliiseeds.net/product/black-dracharys-f4/).

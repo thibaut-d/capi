@@ -20,3 +20,8 @@ Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiff
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://www.reddragonseeds.co.uk/shop/billy-goat-chilli-seeds/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Red Dragon Seeds montre des fruits courts à larges épaules, rouge orangé puis rouges. La fiche de la pépinière est utilisée comme référence pour ce portrait.
