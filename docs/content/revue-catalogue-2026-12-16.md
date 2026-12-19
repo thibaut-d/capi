@@ -970,3 +970,18 @@ Le portrait d’Albaregia suit la sélection entretenue par ReinSaat. Les descri
 - [Alma Picante](../../packages/content/varieties/alma-picante.json) · [description du fruit](https://agrosel.ro/seminte-ardei-iute-rotund-alma-picante-0-25g).
 - [Black Horse](../../packages/content/varieties/black-horse.json) · [description du fruit](https://www.potagerornemental.com/en/produit/black-horse-sweet-pepper/).
 - [Boule de Feu](../../packages/content/varieties/boule-de-feu.json) · [description du fruit](https://www.graines-baumaux.fr/281222-piment-boule-de-feu-c-chinense.html).
+
+## Trente-cinquième lot · 19 décembre 2026
+
+6 portraits générés ajoutés et signalés sur les fiches. Les photos commerciales consultées servent de référence morphologique. 1093 variétés sur 1417 disposent directement d’un portrait.
+
+Sur les 324 fiches de variétés sans portrait direct, 323 laissent au moins un repère du fruit à documenter. La fiche de PI 260567 renseigne les trois repères, avec une identité commerciale qui reste à confirmer.
+
+Le Big Daddy pourpre et le Big Daddy Marconi jaune correspondent à deux lignées commerciales. Le portrait suit la lignée pourpre déjà décrite dans la fiche.
+
+- [Big Daddy](../../packages/content/varieties/big-daddy.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/big-daddy-purple-sweet-pepper-seeds/).
+- [Black Ghost](../../packages/content/varieties/black-ghost.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/black-ghost-chilli-seeds/).
+- [Black Phantom Orange](../../packages/content/varieties/black-phantom.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/black-phantom-orange/).
+- [Coffee](../../packages/content/varieties/coffee.json) · [description du fruit](https://southdevonchillifarm.co.uk/products/sri-lankan-green-chilli).
+- [Cozumel](../../packages/content/varieties/cozumel.json) · [description du fruit](https://victoriananursery.co.uk/Chilli-Pepper-Seed-Cozumel/).
+- [Golden Nuggets](../../packages/content/varieties/golden-nuggets.json) · [description du fruit](https://www.ferme-du-bois-taillis.fr/product/21092337/piment-golden-nuggets).

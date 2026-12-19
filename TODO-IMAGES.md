@@ -8156,3 +8156,35 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Petits piments Boule de Feu ronds et rouge vif.
+
+## Trente-cinquième lot de portraits du catalogue · 19 décembre 2026
+
+### big-daddy/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivrons doux Big Daddy Purple, lilas pâle et rouge chocolat.
+
+### black-ghost/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Black Ghost allongés, noirs, verts et rouges selon la maturité.
+
+### black-phantom/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Black Phantom Orange, orange pâle moucheté de violet et de noir.
+
+### coffee/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Coffee brun café, arrondis à allongés, avec des nuances vertes.
+
+### cozumel/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Cozumel allongés, jaunes, orange et rouges, avec des côtes fines.
+
+### golden-nuggets/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Golden Nuggets dorés au milieu du feuillage panaché.
