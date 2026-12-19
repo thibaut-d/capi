@@ -1151,3 +1151,17 @@ Le portrait du 7 Pot Congo SR Gigantic montre la forme rouge. Pour Black Drachar
 ## Vérification de PI 49793 São Paulo · 19 décembre 2026
 
 Le catalogue emploie PI 49793 São Paulo comme nom commercial. Le numéro affiché renvoie dans GRIN-Global à Colacion, une liane collectée au Guatemala. La fiche précise le désaccord et reste sans portrait direct. [Registre de l’USDA](https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1617190).
+
+## Quarante-huitième lot · 19 décembre 2026
+
+5 portraits générés ajoutés et signalés sur les fiches. Les photos commerciales consultées servent de référence morphologique. 1154 variétés sur 1417 disposent directement d’un portrait.
+
+Sur les 263 fiches de variétés sans portrait direct, 262 laissent au moins un repère du fruit à documenter. La fiche de PI 260567 renseigne les trois repères, avec une identité commerciale qui reste à confirmer.
+
+Le portrait du Black Thai suit la sélection TQ. Celui de l’Alien Reaper Drops Lemon suit le lot F7 décrit par son obtenteur Michael Ekegren.
+
+- [Aji Brazilian Bonanza](../../packages/content/varieties/aji-brazilian-bonanza.json) · [description du fruit](https://peperhof.be/product/zaden-aji-brazilian-bonanza/).
+- [Alien Reaper Drops Lemon](../../packages/content/varieties/alien-reaper-drops-lemon.json) · [description du fruit](https://alienchili.se/produkt/alien-reaper-drops-lemon-chilifron-2024-f7/).
+- [Black Shark](../../packages/content/varieties/black-shark.json) · [description du fruit](https://diavolopiccante.it/content/508-black-shark).
+- [Black Thai](../../packages/content/varieties/black-thai.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/black-thai-tq-chilli-seeds/).
+- [Blue Sky](../../packages/content/varieties/blue-sky.json) · [description du fruit](https://chililovers.nu/produkt/blue-sky/).

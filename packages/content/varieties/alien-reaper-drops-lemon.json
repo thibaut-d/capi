@@ -46,13 +46,26 @@
         "yellow"
       ],
       "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Fruit jaune, allongé et pointu, proche du Habanero Lemon selon son obtenteur."
+      },
+      "tags": [
+        "elongated",
+        "cone"
+      ]
     }
   },
   "taste": {},
   "traits": {},
   "strengths": [],
   "weaknesses": [],
-  "identity": {},
+  "identity": {
+    "breeder": {
+      "fr": "Michael Ekegren (Alien Chili)."
+    }
+  },
   "closing": {
     "fr": "Un chinense jaune, de taille standard."
   },
@@ -104,6 +117,18 @@
         "scores.heat",
         "market"
       ]
+    },
+    {
+      "title": "Alien Chili — Alien Reaper Drops Lemon F7",
+      "url": "https://alienchili.se/produkt/alien-reaper-drops-lemon-chilifron-2024-f7/",
+      "supports": [
+        "fruit.shape",
+        "fruit.color",
+        "identity.breeder"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "alien-reaper-drops-lemon/hero.webp"
+  }
 }

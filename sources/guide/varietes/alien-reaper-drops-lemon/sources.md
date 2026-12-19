@@ -20,3 +20,8 @@ Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiff
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://alienchili.se/produkt/alien-reaper-drops-lemon-chilifron-2024-f7/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait suit le lot F7 de Michael Ekegren, dont les fruits jaunes et allongés ressemblent à Habanero Lemon. Ekegren précise que cette sélection diffère de ses lots Alien Reaper Drops précédents.

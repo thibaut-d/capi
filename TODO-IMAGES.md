@@ -8492,3 +8492,30 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Piments Black Dracharys fins, violets presque noirs avec une joue pêche.
+
+## Quarante-huitième lot de portraits du catalogue · 19 décembre 2026
+
+### aji-brazilian-bonanza/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Aji Brazilian Bonanza rouges, pendants et allongés, sur deux pédoncules verts.
+
+### alien-reaper-drops-lemon/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Alien Reaper Drops Lemon jaunes, allongés et terminés par une pointe.
+
+### black-shark/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Fruits Black Shark coniques et rugueux, rouges bordeaux avec des plages sombres.
+
+### black-thai/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Fruits Black Thai TQ longs et pointus, du noir violacé au rouge profond.
+
+### blue-sky/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Blue Sky coniques et dressés, violets et rouges.
