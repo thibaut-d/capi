@@ -27,7 +27,6 @@ test('Lyon, force doux → fort, goût à partir de « Bon » : la liste se rang
   await page.getByRole('button', { name: 'Lyon (FR)' }).click();
   await expect(page.getByText("D'après Lyon")).toBeVisible();
   await expect(page.getByRole('region', { name: 'Possible chez toi' })).toBeVisible();
-
   await page.getByRole('button', { name: /Force/ }).click();
   await page.getByRole('checkbox', { name: /Doux/ }).check();
   await page.getByRole('checkbox', { name: /Fort/ }).check();
@@ -86,6 +85,14 @@ test('les trois portraits du jardin reprennent les vignettes et les crédits du 
     await expect(card.locator('.image-credit')).toHaveText(/.+/);
     await expect(card.locator('.engine-line')).toHaveText(/.+/);
   }
+  const extra = page.locator('.chez-moi details').first();
+  await expect(extra.locator('summary')).toBeVisible();
+  await expect(page.locator('.chez-moi details article')).toHaveCount(0);
+  await extra.locator('summary').click();
+  await expect(extra.locator('article').first()).toBeVisible();
+  await extra.locator('summary').click();
+  await expect(extra.locator('article')).toHaveCount(0);
+
   const first = page.locator('.chez-moi .vcard:visible img').first();
   await first.scrollIntoViewIfNeeded();
   await expect.poll(() => first.evaluate((img: HTMLImageElement) => img.naturalWidth)).toBeGreaterThan(0);

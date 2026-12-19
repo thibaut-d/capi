@@ -1,4 +1,4 @@
-import { useId, useMemo, useState } from 'react';
+import { useId, useMemo, useState, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import { judgeOutdoor, rankForProfile, type ClimateCity, type Mean, type Profile } from '@capi/domain';
 import type { VarietyIndexEntry } from '@capi/content';
@@ -10,6 +10,16 @@ import { EngineCard } from './profile/EngineCard';
 import { ProfileChips, type ChipPanel } from './profile/ProfileChips';
 
 const emptyProfile = (): Profile => ({ schemaVersion: 1, means: {}, updatedAt: new Date().toISOString() });
+
+function MoreResults({ title, children }: { title: string; children: () => ReactNode }) {
+  const [expanded, setExpanded] = useState(false);
+  return (
+    <details className="details" onToggle={(event) => setExpanded(event.currentTarget.open)}>
+      <summary className="details__head">{title}</summary>
+      {expanded && children()}
+    </details>
+  );
+}
 
 /**
  * Porte B — « Quoi planter chez moi, et quand ? » (spec moteur § 7.1). Sans ville : la seule question
@@ -42,8 +52,7 @@ export function ChezMoiScreen() {
   }
   if (!ranked) return null;
 
-  const card = (entry: VarietyIndexEntry, owned: Profile['means']) => {
-    const j = judgeOutdoor(entry.needs, city, owned, data.engine);
+  const card = (entry: VarietyIndexEntry, j: ReturnType<typeof judgeOutdoor>) => {
     return <EngineCard key={entry.id} entry={entry} portrait={portraits[entry.id]} verdict={j.verdict} line={verdictLine(t, lang, j, entry.needs, city, data.engine)} />;
   };
   const withMean = (m: Mean) => ({ ...profile.means, [m]: true });
@@ -83,7 +92,7 @@ export function ChezMoiScreen() {
           </p>
         ) : (
           <div className="card-grid card-grid--compact">
-            {ranked.possible.map((r) => card(byId.get(r.id)!, profile.means))}
+            {ranked.possible.map((r) => card(byId.get(r.id)!, r.judgement))}
           </div>
         )}
       </section>
@@ -92,24 +101,29 @@ export function ChezMoiScreen() {
         <section className="stack" aria-labelledby={`${id}-more`}>
           <h2 id={`${id}-more`} className="text-title">{t('chezMoi.oneMore')}</h2>
           {ranked.unlocks.map((u) => (
-            <details key={u.mean} className="details">
-              <summary className="details__head">{t('chezMoi.unlock', { mean: meansText(t, lang, [u.mean]), count: u.ids.length })}</summary>
-              {u.mean === 'shelter' && shelterNote}
-              <div className="card-grid card-grid--compact">
-                {u.ids.map((vid) => card(byId.get(vid)!, withMean(u.mean)))}
-              </div>
-            </details>
+            <MoreResults key={u.mean} title={t('chezMoi.unlock', { mean: meansText(t, lang, [u.mean]), count: u.ids.length })}>
+              {() => <>
+                {u.mean === 'shelter' && shelterNote}
+                <div className="card-grid card-grid--compact">
+                  {u.ids.map((vid) => {
+                    const entry = byId.get(vid)!;
+                    return card(entry, judgeOutdoor(entry.needs, city, withMean(u.mean), data.engine));
+                  })}
+                </div>
+              </>}
+            </MoreResults>
           ))}
         </section>
       ) : null}
 
       {ranked.unknownData.length > 0 ? (
-        <details className="details">
-          <summary className="details__head">{t('chezMoi.unknownData', { count: ranked.unknownData.length })}</summary>
-          <div className="card-grid card-grid--compact">
-            {ranked.unknownData.map((r) => card(byId.get(r.id)!, profile.means))}
-          </div>
-        </details>
+        <MoreResults title={t('chezMoi.unknownData', { count: ranked.unknownData.length })}>
+          {() => (
+            <div className="card-grid card-grid--compact">
+              {ranked.unknownData.map((r) => card(byId.get(r.id)!, r.judgement))}
+            </div>
+          )}
+        </MoreResults>
       ) : null}
       {ranked.outOfTaste > 0 ? <p className="text-muted">{t('chezMoi.outOfTaste', { count: ranked.outOfTaste })}</p> : null}
     </div>
