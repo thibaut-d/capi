@@ -21,13 +21,20 @@ remettent pas en cause les décisions déjà prises.
   d’une variété et écarter les cultures terminées.
 - [ ] **Familles** — [26 pistes et quatre témoins](docs/content/variety-families.json)
   croisés avec les catalogues. [33 fiches 7 Pot triées](docs/content/variety-families-notes.md).
-  Rocoto recoupé par espèce, 52 candidats et un hybride à part. Vérifier les formes et les liens dans les deux sens.
+  Rocoto recoupé par espèce, 52 candidats et un hybride à part. Le 19 décembre,
+  neuf formes de couleur repérées sur cinq fiches. Poursuivre le contrôle des
+  synonymes, des hybrides et des liens dans les deux sens.
 - [ ] **Assistant de culture** — [trois cas et parcours proposé](docs/product/parcours-2026-12-18.md).
   Valider l’ordre des questions avant de construire l’écran.
-  - [ ] Corriger le seul modèle proposé. À 60 cm, il reste 14 cm au plant et aucune
-    variété de hauteur connue ne passe. Distinguer une étagère d’exemple d’une
-    installation compatible, sans inventer la puissance reçue ni l’autonomie.
+  - [x] Le 19 décembre, retirer les dimensions arbitraires du modèle d’étagère.
+    Demander la hauteur disponible si elle est connue. Permettre de corriger
+    les lieux existants sans modifier les mesures enregistrées à leur ouverture.
+- [x] **Jardin sur mobile** — le 19 décembre, rendre visible l’état des interrupteurs,
+  garder les onglets lisibles à 320 px et rouvrir les lieux et plantes après
+  rechargement, y compris depuis les anciennes adresses.
 - [ ] **Précision des recommandations** — [abri, sources et tests séparés](docs/content/abri-notes.md).
+  Depuis le 19 décembre, les hypothèses de l’abri sont visibles et les verdicts
+  qui en dépendent sont signalés comme estimés.
   Distinguer jour et nuit, printemps et automne avant tout changement des seuils.
   Poursuivre les preuves sur le semis anticipé et les besoins en lumière.
 - [ ] **Traductions** — sept étapes de Commencer traduites, textes et descriptions

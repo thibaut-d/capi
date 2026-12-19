@@ -48,6 +48,9 @@ test('du portrait aux plantes passées, même après la dernière culture', asyn
     await choice.click();
     await save.click();
     await expect(page.locator('.plant-screen__timeline')).toBeVisible();
+    await expect(page).toHaveURL(/\/app\/#\/plantes\/[\w-]+$/);
+    await page.reload();
+    await expect(page.locator('.plant-screen__timeline')).toContainText('Semé');
   }
   await page.goto('/app/photo');
   for (const n of [1, 2]) await expect(page.getByRole('button', { name: `Espelette Gorria · Plant ${n}` })).toBeVisible();
@@ -63,4 +66,50 @@ test('du portrait aux plantes passées, même après la dernière culture', asyn
   await expect(page.getByText('Culture terminée')).toBeVisible();
   await expect(page.locator('.plant-screen__timeline')).toContainText('Semé');
   await expect(page.locator('.plant-screen button, .plant-screen a[href*="photo"]')).toHaveCount(0);
+});
+
+test('une étagère garde la mesure saisie et la fibre de coco après rechargement', async ({ page }) => {
+  await page.goto('/app/setups/nouveau');
+  await page.getByLabel(/Partir d.un modèle/).selectOption('etagere-led-coco');
+  await expect(page.getByRole('checkbox', { name: 'Fibre de coco' })).toBeChecked();
+  const height = page.getByLabel('Hauteur disponible (cm)');
+  await expect(height).toHaveValue('');
+  await height.fill('0');
+  await page.getByLabel('Environnement').selectOption('openAir');
+  await expect(height).toHaveCount(0);
+  await page.getByLabel('Environnement').selectOption('shelf');
+  await expect(height).toHaveValue('');
+  await height.fill('48,5');
+  await page.getByLabel('Nom').fill('Étagère haute');
+  await page.getByRole('button', { name: 'Enregistrer' }).click();
+  await page.getByRole('link', { name: 'Étagère haute' }).click();
+  await expect(page.getByText('Hauteur disponible · 48,5 cm')).toBeVisible();
+  await page.reload();
+  await page.getByText('Hauteur disponible · 48,5 cm').click();
+  await height.fill('55');
+  await page.getByRole('button', { name: 'Enregistrer' }).click();
+  await expect(page.getByText('Hauteur disponible · 55 cm')).toBeVisible();
+  await page.reload();
+  await expect(page.getByText('Hauteur disponible · 55 cm')).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
+});
+
+test('la serre affiche ses hypothèses quand on active le choix', async ({ page }) => {
+  await page.goto('/app/chez-moi');
+  await page.getByLabel('Ta ville').fill('Lyon');
+  await page.getByRole('button', { name: 'Lyon (FR)' }).click();
+  const shelter = page.getByRole('button', { name: /une serre ou un abri/i });
+  await shelter.click();
+  const note = page.locator('.chez-moi__head').getByText(/le calcul suppose 2 °C de plus et jusqu’à 21 jours/);
+  await expect(note).toBeVisible();
+  const toggle = () => shelter.evaluate((element) => {
+    const style = getComputedStyle(element, '::after');
+    return { track: style.backgroundColor, thumb: style.backgroundImage };
+  });
+  const active = await toggle();
+  expect(active.track).not.toBe('rgba(0, 0, 0, 0)');
+  expect(active.thumb).toContain('radial-gradient');
+  await shelter.click();
+  await expect(note).toHaveCount(0);
+  expect((await toggle()).thumb).not.toBe(active.thumb);
 });

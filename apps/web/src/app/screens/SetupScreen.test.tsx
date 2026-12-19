@@ -82,3 +82,29 @@ describe('SetupScreen', () => {
     expect(await screen.findByText('Planté')).toBeInTheDocument();
   });
 });
+
+it('permet de corriger les 14 cm calculés d’une ancienne étagère sans changer son matériel', async () => {
+  const user = userEvent.setup();
+  const old: SetupRecord = { ...setup, blocks: { ...setup.blocks, environment: { kind: 'shelf', heightCm: 60 },
+    light: { sources: [{ kind: 'led', fixtureHeightCm: 4, distanceCm: 20 }] },
+    container: { kind: 'pot', count: 4, volumeL: 10, heightCm: 22 } } };
+  let saved = old;
+  const setups = { get: async () => saved, put: async (record: SetupRecord) => { saved = record; } } as unknown as SetupRepo;
+  render(<I18nextProvider i18n={i18n}><SetupScreen setupId={old.id} setups={setups} garden={new Garden()}
+    loadData={async () => ({ varieties: [variety], cities: [], engine: {} as never })} /></I18nextProvider>);
+  await user.click(await screen.findByText('Hauteur calculée · 14 cm'));
+  const field = screen.getByLabelText('Hauteur disponible (cm)');
+  await user.type(field, '0');
+  await user.click(screen.getByRole('button', { name: 'Enregistrer' }));
+  expect(screen.getByRole('alert')).toBeVisible();
+  expect(saved).toBe(old);
+  await user.clear(field);
+  await user.type(field, '42,5');
+  await user.click(screen.getByRole('button', { name: 'Enregistrer' }));
+  expect(saved.blocks).toEqual({ ...old.blocks, environment: { ...old.blocks.environment, usableHeightCm: 42.5 } });
+  await user.click(await screen.findByText('Hauteur disponible · 42,5 cm'));
+  await user.clear(field);
+  await user.click(screen.getByRole('button', { name: 'Enregistrer' }));
+  expect(saved.blocks).toEqual(old.blocks);
+  expect(await screen.findByText('Hauteur calculée · 14 cm')).toBeVisible();
+});

@@ -100,3 +100,10 @@ describe('checkHeat', () => {
     expect(checkHeat({}, lyon, {}, cfg).status).toBe('unknown');
   });
 });
+
+it('signale une estimation quand le calcul emploie les gains de l’abri', () => {
+  expect(checkSeason(standard, lyon, {}, cfg).basis).toBe('sourced');
+  expect(checkSeason(standard, lyon, { shelter: true }, cfg).basis).toBe('estimated');
+  expect(checkHeat(standard, lyon, { shelter: true }, cfg).basis).toBe('estimated');
+  expect(judgeOutdoor(standard, lyon, { shelter: true }, cfg)).toMatchObject({ means: [], estimated: false });
+});

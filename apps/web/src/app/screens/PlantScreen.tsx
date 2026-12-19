@@ -5,6 +5,7 @@ import { appLang, verdictText, worstReason } from '../engine/format';
 import { useEngine } from '../engine/useEngine';
 import { VerdictIcon } from '../components/VerdictIcon';
 import { gardenRepo, photoRepo, repo as setupRepo } from '../repos';
+import { NotFoundScreen } from './NotFoundScreen';
 import { SplitSheet } from './SplitSheet';
 
 type Place = Slot & { setupName: string };
@@ -29,7 +30,7 @@ export function PlantScreen({
 }) {
   const { t, i18n } = useTranslation();
   const engine = useEngine();
-  const [plant, setPlant] = useState<Plant>();
+  const [plant, setPlant] = useState<Plant | null>();
   const [all, setAll] = useState<Plant[]>([]);
   const [events, setEvents] = useState<GardenEvent[]>([]);
   const [plantPhotos, setPlantPhotos] = useState<Photo[]>([]);
@@ -48,7 +49,7 @@ export function PlantScreen({
       ev.push(...previous);
       pics.push(...earlierPhotos);
     }
-    setPlant(current); setAll(every); setEvents(ev); setPlantPhotos(pics); setPhases(phaseList); setSetupRecords(setupList);
+    setPlant(current ?? null); setAll(every); setEvents(ev); setPlantPhotos(pics); setPhases(phaseList); setSetupRecords(setupList);
     const placeLists = await Promise.all(setupList.filter((setup) => !setup.archived).map(async (setup) => (await slots.listSlots(setup.id)).map((slot) => ({ ...slot, setupName: setup.name }))));
     setPlaces(placeLists.flat());
     setUrls(Object.fromEntries(await Promise.all(pics.map(async (photo) => [photo.id, await photos.fullUrl(photo.id)]))));
@@ -70,6 +71,7 @@ export function PlantScreen({
   };
   const finish = async () => { await plants.end(plantId, endReason, new Date().toISOString()); onEnded(); };
 
+  if (plant === null) return <NotFoundScreen />;
   if (!plant) return <p>{t('plant.loading')}</p>;
   const ended = plant.status === 'ended';
   const currentPhase = [...phases].reverse().find((phase) => !phase.endedAt);

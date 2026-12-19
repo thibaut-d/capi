@@ -2,6 +2,12 @@
   "app": { "title": "Mon jardin", "setups": "Mes lieux de culture", "newSetup": "Nouveau lieu", "settings": "Réglages", "empty": "Aucun lieu pour l'instant.", "errorTitle": "Quelque chose s'est cassé", "errorHint": "Recharge la page. Tes lieux de culture sont conservés sur cet appareil.", "reload": "Recharger", "notFoundTitle": "Page introuvable", "notFoundHint": "Cette adresse ne mène à aucun écran de ton jardin.", "notFoundBack": "Retour à Mon jardin" },
   "setupForm": {
     "name": "Nom", "location": "Lieu", "environment": "Environnement", "light": "Lumière", "container": "Contenant", "volumeL": "Volume (L)", "submit": "Enregistrer",
+    "height": "Hauteur disponible (cm)",
+    "heightHint": "Du terreau au sommet possible du plant, en gardant un espace sous la lampe. Laisse vide si tu ne sais pas.",
+    "addHeight": "Indiquer la hauteur disponible",
+    "measured": "Hauteur disponible · {{cm}} cm",
+    "calculated": "Hauteur calculée · {{cm}} cm",
+    "badHeight": "Indique une hauteur supérieure à zéro ou laisse le champ vide.",
     "fromModel": "Partir d'un modèle", "noModel": "Aucun", "fromModelKept": "Les détails du modèle (hauteurs, lampe) sont conservés",
     "growingMedia": "Dans quoi poussent tes plants ?", "growingMediaHint": "Un mélange coco + perlite compte comme coco.", "growingMediaUnknown": "Je ne sais pas", "photoCredits": "Photos : crédits", "photoCreditLine": "{{medium}} : {{author}}, {{license}} ·", "photoCreditSource": "Voir la photo",
     "errors": { "name": "Donne un nom", "nameLong": "80 caractères maximum", "volumeGround": "Pas de volume en pleine terre", "invalid": "Valeur invalide", "save": "Impossible d'enregistrer" }
@@ -121,6 +127,7 @@
     "taste": { "1": "Pour le piquant", "2": "Correct", "3": "Bon", "4": "Très bon", "5": "Exceptionnel", "label": "Goût", "any": "Peu importe", "from": "à partir de" },
     "decorative": "Décoratif",
     "decorativeOn": "je cherche des piments décoratifs",
+    "shelterEstimate": "Avec un abri, le calcul suppose {{degrees}} °C de plus et jusqu’à {{days}} jours gagnés à chaque bout de saison. Sans chauffage, les nuits peuvent rester aussi froides que dehors.",
     "meansLabel": "Mes moyens",
     "means": { "earlyStart": "semer tôt sous lampe", "shelter": "une serre ou un abri", "overwinter": "de la place l'hiver" },
     "verdict": { "great": "Très adaptée", "good": "Adaptée", "limited": "Possible avec réserves", "no": "Pas ici", "unknown": "On ne sait pas", "estimated": "estimé" },

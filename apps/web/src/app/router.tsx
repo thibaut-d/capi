@@ -20,7 +20,7 @@ function SowRoute() {
 function SowingRoute() {
   const { plantId } = useParams({ from: '/app/plantes/$plantId' });
   const navigate = useNavigate();
-  return <PlantScreen plantId={plantId} onSplit={(children) => void navigate({ to: '/app/plantes/$plantId', params: { plantId: children[0]?.id ?? plantId } })} onEnded={() => void navigate({ to: '/app' })} />;
+  return <PlantScreen key={plantId} plantId={plantId} onSplit={(children) => void navigate({ to: '/app/plantes/$plantId', params: { plantId: children[0]?.id ?? plantId } })} onEnded={() => void navigate({ to: '/app' })} />;
 }
 
 function PhotoRoute() {
@@ -31,7 +31,7 @@ function PhotoRoute() {
 
 function SetupRoute() {
   const { setupId } = useParams({ from: '/app/lieux/$setupId' });
-  return <SetupScreen setupId={setupId} />;
+  return <SetupScreen key={setupId} setupId={setupId} />;
 }
 
 /** Les écrans sans entrée propre restent rattachés à leur rubrique : on sait toujours où l'on est. */
@@ -72,5 +72,28 @@ const sowing = createRoute({ getParentRoute: () => root, path: '/app/plantes/$pl
 const photo = createRoute({ getParentRoute: () => root, path: '/app/photo', component: PhotoRoute });
 
 // Astro sert `/app/` (app/index.html) : sans barre finale côté routeur, `/app` et `/app/` mènent au même écran.
-export const router = createRouter({ routeTree: root.addChildren([home, setups, setup, oldSetups, newSetup, chezMoi, settings, seeds, sow, sowing, photo]), trailingSlash: 'never' });
+// Seul /app/ est servi pour les fiches locales. Le fragment reste sur l’appareil,
+// y compris au rechargement sans service worker. Les autres pages gardent leur URL.
+const localRecord = /^\/(lieux|plantes)\/[a-zA-Z0-9_-]+$/;
+export const router = createRouter({
+  rewrite: {
+    input: ({ url }) => {
+      const path = url.hash.slice(1);
+      if ((url.pathname === '/app/' || url.pathname === '/app') && localRecord.test(path)) {
+        url.pathname = '/app' + path;
+        url.hash = '';
+      }
+      return url;
+    },
+    output: ({ url }) => {
+      const path = url.pathname.slice('/app'.length);
+      if (url.pathname.startsWith('/app/') && localRecord.test(path)) {
+        url.pathname = '/app/';
+        url.hash = path;
+      }
+      return url;
+    },
+  },
+  routeTree: root.addChildren([home, setups, setup, oldSetups, newSetup, chezMoi, settings, seeds, sow, sowing, photo]), trailingSlash: 'never',
+});
 declare module '@tanstack/react-router' { interface Register { router: typeof router } }

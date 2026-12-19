@@ -2,6 +2,12 @@
   "app": { "title": "My garden", "setups": "My growing places", "newSetup": "New place", "settings": "Settings", "empty": "No place yet.", "errorTitle": "Something broke", "errorHint": "Reload the page. Your growing places are kept on this device.", "reload": "Reload", "notFoundTitle": "Page not found", "notFoundHint": "This address leads to no screen of your garden.", "notFoundBack": "Back to My garden" },
   "setupForm": {
     "name": "Name", "location": "Location", "environment": "Environment", "light": "Light", "container": "Container", "volumeL": "Volume (L)", "submit": "Save",
+    "height": "Available height (cm)",
+    "heightHint": "Measure from the compost to the highest point the plant can reach, leaving space below the light. Leave blank if unsure.",
+    "addHeight": "Enter the available height",
+    "measured": "Available height · {{cm}} cm",
+    "calculated": "Calculated height · {{cm}} cm",
+    "badHeight": "Enter a height greater than zero or leave this blank.",
     "fromModel": "Start from a model", "noModel": "None", "fromModelKept": "The model's details (heights, lamp) are kept",
     "growingMedia": "What do your plants grow in?", "growingMediaHint": "A coco + perlite mix counts as coco.", "growingMediaUnknown": "I don't know", "photoCredits": "Photos: credits", "photoCreditLine": "{{medium}}: {{author}}, {{license}} ·", "photoCreditSource": "See the photo",
     "errors": { "name": "Give it a name", "nameLong": "80 characters maximum", "volumeGround": "No volume in open ground", "invalid": "Invalid value", "save": "Could not save" }
@@ -121,6 +127,7 @@
     "taste": { "1": "For the heat", "2": "Fair", "3": "Good", "4": "Very good", "5": "Exceptional", "label": "Taste", "any": "Any", "from": "from" },
     "decorative": "Ornamental",
     "decorativeOn": "I'm looking for ornamental peppers",
+    "shelterEstimate": "For shelter, the estimate assumes an extra {{degrees}} °C and up to {{days}} more days at each end of the season. Without heating, nights can be as cold as outside.",
     "meansLabel": "My means",
     "means": { "earlyStart": "early sowing under a lamp", "shelter": "a greenhouse or shelter", "overwinter": "room indoors in winter" },
     "verdict": { "great": "Very suitable", "good": "Suitable", "limited": "Possible, with caveats", "no": "Not here", "unknown": "We don't know", "estimated": "estimated" },

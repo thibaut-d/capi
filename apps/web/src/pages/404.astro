@@ -19,6 +19,11 @@ const items = [
 ---
 
 <Base lang="fr" title={T('notFound')} description={T('notFound')} noindex>
+  <script is:inline>
+    // Anciennes adresses des fiches locales enregistrées avant le 19 décembre.
+    const record = location.pathname.match(/^\/app\/(lieux|plantes)\/([a-zA-Z0-9_-]+)\/?$/);
+    if (record) location.replace('/app/#/' + record[1] + '/' + record[2]);
+  </script>
   <header class="page-header">
     <Text variant="display" as="h1">{T('notFound')}</Text>
   </header>

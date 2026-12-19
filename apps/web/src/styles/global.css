@@ -46,6 +46,13 @@ img { max-width: 100%; height: auto; display: block; border-radius: var(--radius
 .site-nav a[aria-current] { color: var(--color-brush-red); }
 .site-nav a[aria-current] .site-nav__icon { background: color-mix(in srgb, var(--color-brush-red) 12%, var(--color-paper)); }
 .site-nav .icon { --icon-color: currentColor; }
+/* Sur un petit écran, Guide laisse de la place à Catalogue et Recherche. */
+@media (max-width: 359px) {
+  .site-nav {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, .8fr) minmax(0, 1.2fr) minmax(0, .85fr);
+    column-gap: 0;
+  }
+}
 /* Pied de page : ce qui ne mérite pas un onglet, mais qu'on doit pouvoir retrouver. */
 .site-footer { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 var(--space-lg); margin-top: var(--space-xl); padding-top: var(--space-sm); border-top: 1px solid var(--color-rule); font-size: var(--font-size-sm); font-weight: 700; }
 .site-footer a { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--color-ink); }
@@ -952,6 +959,30 @@ a.step-card__title:focus-visible::after { outline: 3px solid var(--color-accent-
 .slot-sheet__actions { padding-block: .5rem; gap: .5rem; justify-content: start; }
 .slot-sheet__actions a, .past-plants a { display: flex; align-items: center; min-height: 2.75rem; }
 .past-plants a { justify-content: space-between; gap: .5rem; flex-wrap: wrap; border-bottom: 1px solid var(--color-rule); }
+.setup-height { border-block: 1px solid var(--color-rule); }
+.setup-height > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-xs);
+  min-height: 3rem;
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+  cursor: pointer;
+}
+.setup-height > summary::-webkit-details-marker { display: none; }
+.setup-height > summary::after {
+  content: '';
+  width: .5rem;
+  height: .5rem;
+  margin-inline: .5rem;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+  flex-shrink: 0;
+}
+.setup-height[open] > summary::after { transform: rotate(225deg); }
+.setup-height form { padding-bottom: var(--space-sm); }
 .past-plants time { font-size: 1rem; color: var(--color-ink-muted); }
 .sow__varieties .garden-portrait, .seeds-list .garden-portrait, .slot-choice .garden-portrait {
   display: block; flex: 0 0 5.5rem; align-self: center;
@@ -1005,7 +1036,8 @@ a.step-card__title:focus-visible::after { outline: 3px solid var(--color-accent-
 }
 .profile-setting[aria-pressed=true]::after {
   border-color: var(--color-brush-red);
-  background: radial-gradient(circle at right .7rem center, white .48rem, transparent .52rem) var(--color-brush-red);
+  background-color: var(--color-brush-red);
+  background-image: radial-gradient(circle at calc(100% - .7rem) 50%, white .48rem, transparent .52rem);
 }
 html:has(.profile-dialog[open]) { overflow: hidden; }
 .profile-dialog {

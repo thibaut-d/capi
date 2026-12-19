@@ -34,7 +34,8 @@ export function checkSeason(needs: Needs, city: ClimateCity, means: Means, cfg: 
   const need = seasonNeedGdd(needs, means, cfg);
   if (!need) return { criterion: 'season', status: 'unknown', reason: 'season.unknown' };
   const secondYear = !!(means.overwinter && needs.overwinter?.value);
-  const basis = secondYear ? needs.overwinter!.basis : needs.season!.basis;
+  // Les gains liés à un abri sont estimés, même avec des normales et des besoins sourcés.
+  const basis = means.shelter ? 'estimated' : secondYear ? needs.overwinter!.basis : needs.season!.basis;
   const w = seasonWindow(city, means, cfg);
   if (!w) return { criterion: 'season', status: 'no', reason: 'season.noWindow', basis };
   const c = toNorthFrame(city);
@@ -55,7 +56,7 @@ export function checkHeat(needs: Needs, city: ClimateCity, means: Means, cfg: En
   const gain = means.shelter ? cfg.shelter.tempGainC : 0;
   const warmNights = Math.max(...city.tn) + gain;
   const expert = { warmNightsC: Math.round(warmNights * 10) / 10 };
-  const basis = needs.heat.basis;
+  const basis = means.shelter ? 'estimated' : needs.heat.basis;
   if (needs.heat.value === 'low') return { criterion: 'heat', status: 'ok', reason: 'heat.ok', basis, strong: true, expert };
   if (warmNights < cfg.heat.noBelowC) return { criterion: 'heat', status: needs.heat.value === 'high' ? 'no' : 'warn', reason: 'heat.coldNights', basis, expert };
   if (warmNights < cfg.heat.warnBelowC && needs.heat.value === 'high') return { criterion: 'heat', status: 'warn', reason: 'heat.coolNights', basis, expert };

@@ -32,8 +32,21 @@ for (const value of [250, 400, 700]) {
 }
 
 const { blocks } = JSON.parse(readFileSync('packages/content/setups/etagere-led-coco.json', 'utf8'));
-for (const heightCm of [blocks.environment.heightCm, 45]) {
-  const setup = { ...blocks, environment: { ...blocks.environment, heightCm } };
+// Reconstituer le modèle publié avant le 19 décembre pour garder le contrôle reproductible.
+const previousShelf = (heightCm) => ({
+  schemaVersion: 1,
+  environment: { kind: 'shelf', heightCm },
+  light: { sources: [{ kind: 'led', powerW: 120, fixtureHeightCm: 4, distanceCm: 20 }] },
+  container: { kind: 'pot', volumeL: 10, heightCm: 22 },
+});
+const shelves = {
+  ancien60: previousShelf(60),
+  ancien45: previousShelf(45),
+  modele: blocks,
+  exempleMesure: { ...blocks, environment: { ...blocks.environment, usableHeightCm: 48.5 } },
+};
+for (const [label, setup] of Object.entries(shelves)) {
+
   const counts = {};
   for (const entry of entries) {
     for (const check of judgeSetup(entry.needs, setup, config).checks) {
@@ -41,5 +54,6 @@ for (const heightCm of [blocks.environment.heightCm, 45]) {
       counts[key] = (counts[key] ?? 0) + 1;
     }
   }
-  console.log('Étagère', heightCm, 'cm, hauteur utile', usablePlantHeightCm(setup).valueCm, 'cm', counts);
+  const height = usablePlantHeightCm(setup);
+  console.log(label, height.confidence === 'unknown' ? 'hauteur inconnue' : height.valueCm + ' cm', counts);
 }

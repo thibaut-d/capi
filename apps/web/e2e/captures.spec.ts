@@ -148,7 +148,7 @@ test('application : lieu et emplacements', async ({ page }) => {
     return setup.id;
   });
   await page.getByRole('link', { name: 'Mes quatre pots' }).click();
-  await expect(page).toHaveURL(new RegExp(`/app/lieux/${setupId}$`));
+  await expect(page).toHaveURL(new RegExp(`/app/#/lieux/${setupId}$`));
   await expect(page.getByText('Libre')).toHaveCount(4);
   await page.getByRole('button', { name: 'Ouvrir l’emplacement 1' }).click();
   await page.getByRole('tab', { name: 'Catalogue' }).click();

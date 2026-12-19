@@ -74,3 +74,46 @@ sans préjuger de la pureté d’une lignée.
 
 Restent 52 candidats au type, à contrôler pour les synonymes et les formes avant
 publication. Les huit identifiants sans fiche variété restent exclus de la liste.
+
+## 19 décembre · essai des fourchettes et des formes
+
+Question du lecteur — « Jusqu’où vont les différences dans cette famille ? »
+Afficher le nombre de fiches renseignées avec chaque fourchette. Ne jamais
+interpréter une mesure absente comme un zéro. Séparer les parents et descendants
+signalés à part dans le tri du 18 décembre. Conserver les estimations visibles.
+
+| Groupe de travail | Hauteur déclarée ou dérivée | Force annoncée ou estimée |
+| --- | --- | --- |
+| 52 candidats Rocoto | 50 à 400 cm sur 33 fiches | 15 000 à 200 000 SHU sur 38 fiches |
+| 7 types et sélections 7 Pot | 80 à 120 cm sur 4 fiches | 400 000 à 1 853 986 SHU sur 7 fiches |
+
+Relevé de contrôle à partir des intervalles des fiches, bornes extrêmes incluses.
+Pour Rocoto, reprendre la liste du filtre par espèce en retirant Rocopica.
+Pour 7 Pot, reprendre seulement la première ligne du tableau de tri. Ne pas
+recopier ces résultats dans les données de publication. Les recalculer au rendu
+sur la liste effective et permettre de retrouver les fiches qui portent les bornes.
+
+- La hauteur basse vient de [Green Olive](../../packages/content/varieties/rocoto-green-olive.json).
+  Pour [Marlene](../../packages/content/varieties/rocoto-marlene.json), un vendeur
+  indique jusqu’à 4 m **avec l’âge**, un autre 1 à 1,5 m. Garder la nuance près
+  du chiffre. La borne basse de force vient aussi de Marlene. Pour
+  [San Miguel de Tucuman](../../packages/content/varieties/san-miguel-de-tucuman.json),
+  un même vendeur annonce 200 000 SHU en tête et 120 000 au plus dans le texte.
+- [Yellow](../../packages/content/varieties/7-pot-yellow.json) porte les deux extrêmes
+  de hauteur 7 Pot. Les bornes de force viennent de [Rennie](../../packages/content/varieties/7-pot-rennie.json)
+  et [Douglah](../../packages/content/varieties/7-pot-douglah.json). La borne haute est estimée.
+- Conserver les neuf formes sur leurs cinq fiches. Baumchili Rocoto en porte une,
+  Manzano trois, Chaguanas deux, Rennie une et Brain Strain deux. Aucune carte
+  supplémentaire pour ces couleurs. Rocoto Chocolate PS est décrit comme un
+  croisement de rocotos, alors que la notice de Rocoto Mini Olive parle seulement
+  d’hybride. Garder cette incertitude avant de publier la liste définitive.
+
+### Maquette de lecture
+
+    Air de famille · Rocoto
+    Hauteur     50 cm à 4 m avec l’âge     33 sur 52
+    Force       15 000 à 200 000 SHU        38 sur 52
+    [D’où viennent ces chiffres ?]
+    [Filtrer]     [Trier]
+    … cartes de variétés avec leurs propres notes …
+    À distinguer · Rocopica Cross, Large
