@@ -61,6 +61,26 @@
         "green"
       ],
       "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Fruit court à légèrement allongé, souvent lobé, de type habanero."
+      },
+      "tags": [
+        "lantern"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        5.8,
+        5.8
+      ],
+      "text": {
+        "fr": "5,8 cm de long dans l’essai d’Oregon State University en 2017."
+      },
+      "why": {
+        "fr": "Mesure du lot Southern Exposure Seed Exchange dans cet essai."
+      }
     }
   },
   "taste": {
@@ -143,6 +163,26 @@
         "chili",
         "market"
       ]
+    },
+    {
+      "title": "Seedway — Zavory",
+      "url": "https://www.seedway.com/product/zavory-habanero-type-pepper-not-treated/",
+      "supports": [
+        "fruit.shape",
+        "fruit.color"
+      ]
+    },
+    {
+      "title": "Oregon State University Extension — essai variétal 2017",
+      "url": "https://extension.oregonstate.edu/sites/extd8/files/documents/em8777-17.pdf#page=8",
+      "supports": [
+        "fruit.sizeCm",
+        "fruit.color",
+        "chili.species"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "zavory/hero.webp"
+  }
 }

@@ -26,3 +26,8 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : aucun (c
 - [Trinidad Pimento — Sistah Seeds](https://sistahseeds.com/products/trinidad-pimento-pepper) — D. Droits **inspiration seule**.
 
 Sistah Seeds rattache explicitement le nom Trinidad Pimento à Trinidad Seasoning Pepper. Chinense de cuisine à Trinité-et-Tobago, arôme de habanero presque sans piquant, vert clair puis rouge orangé puis rouge vif, environ 3 pouces. Green seasoning.
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://sistahseeds.com/products/trinidad-pimento-pepper) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait suit le piment rouge à silhouette oblongue et lobée photographié par Sistah Seeds.

@@ -20,3 +20,8 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : aucun (c
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://www.seedway.com/product/zavory-habanero-type-pepper-not-treated/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Seedway montre des fruits rouges lobés. Dans son essai de 2017, Oregon State University a mesuré des fruits de 5,8 cm de long sur 2,8 cm de large. Les tailles annoncées ailleurs varient.

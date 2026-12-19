@@ -27,12 +27,28 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Des fruits jaunes (Bjarne's : « gule tykkødede frugter »)"
+        "fr": "Jaune avant maturité complète. Chez Siskiyou Seeds, les fruits passent ensuite à l’orange puis au rouge."
       },
       "tags": [
-        "yellow"
+        "yellow",
+        "orange",
+        "red"
       ],
-      "sequence": []
+      "sequence": [
+        "green",
+        "yellow",
+        "orange",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Fruit allongé et charnu, légèrement fuselé sur la photographie de Siskiyou Seeds."
+      },
+      "tags": [
+        "elongated",
+        "cone"
+      ]
     }
   },
   "taste": {
@@ -96,6 +112,17 @@
         "chili.species",
         "market"
       ]
+    },
+    {
+      "title": "Siskiyou Seeds — Wenk’s Yellow Hot",
+      "url": "https://www.siskiyouseeds.com/products/pepper-wenks-yellow-hot",
+      "supports": [
+        "fruit.shape",
+        "fruit.color"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "wenks-yellow-hot/hero.webp"
+  }
 }

@@ -1248,3 +1248,19 @@ Le catalogue PepperFriends documente les fruits jaune orangé du Petenero et son
 - [Ramiro](../../packages/content/varieties/ramiro.json) · [description du fruit](https://en.runabergsfroer.se/?p=1082).
 - [Redskin F1](../../packages/content/varieties/redskin-f1.json) · [description du fruit](https://pepperseeds.eu/redskin-f1-patio-red-skin/).
 - [Rocopica Cross, Large](../../packages/content/varieties/rocopica.json) · [description du fruit](https://fataliiseeds.net/product/rocopica-cross-large/).
+
+## Cinquante-quatrième lot · 19 décembre 2026
+
+7 portraits générés ajoutés et signalés sur les fiches. Les photos commerciales consultées servent de référence morphologique. 1199 variétés sur 1417 disposent directement d’un portrait.
+
+Sur les 218 fiches de variétés sans portrait direct, 217 laissent au moins un repère du fruit à documenter. La fiche de PI 260567 renseigne les trois repères, avec une identité commerciale qui reste à confirmer.
+
+Le catalogue PanAmerican Seed précise l’espèce de Sangria. La fiche du Zavory reprend la longueur mesurée dans un essai d’Oregon State University.
+
+- [Sangria](../../packages/content/varieties/sangria.json) · [description du fruit](https://www.panamseed.com/Products/045600001006968/ornamental-pepper-sangria/).
+- [De Boia Szegedi](../../packages/content/varieties/szegedi-paprika.json) · [description du fruit](https://sowdiverse.ie/products/de-boia-szegedi-chili-pepper).
+- [Thai Compact](../../packages/content/varieties/thai-hot-compact.json) · [description du fruit](https://www.reimerseeds.com/thai-compact-pepper-seeds).
+- [Trinidad Pimento](../../packages/content/varieties/trinidad-pimento.json) · [description du fruit](https://sistahseeds.com/products/trinidad-pimento-pepper).
+- [Turkish Snake](../../packages/content/varieties/turkish-snake.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/turkish-snake-chilli-seeds/).
+- [Wenk's Yellow Hot](../../packages/content/varieties/wenks-yellow-hot.json) · [description du fruit](https://www.siskiyouseeds.com/products/pepper-wenks-yellow-hot).
+- [Zavory](../../packages/content/varieties/zavory.json) · [description du fruit](https://www.seedway.com/product/zavory-habanero-type-pepper-not-treated/).

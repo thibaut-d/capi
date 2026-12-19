@@ -8719,3 +8719,40 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Gros fruits Rocopica Cross Large rouges, renflés et irréguliers.
+
+## Cinquante-quatrième lot de portraits du catalogue · 19 décembre 2026
+
+### sangria/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Sangria dressés, étroits et pointus, du violet au rouge avec des fruits orange.
+
+### szegedi-paprika/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments De Boia Szegedi rouges, longs et légèrement courbes.
+
+### thai-hot-compact/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Thai Compact courts et coniques, rouges et vert clair, dressés en bouquet.
+
+### trinidad-pimento/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Trinidad Pimento rouges et rouge orangé, oblongs et lobés.
+
+### turkish-snake/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Turkish Snake rouges, très longs, étroits et sinueux.
+
+### wenks-yellow-hot/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Wenk’s Yellow Hot aux stades jaune, orange et rouge.
+
+### zavory/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Zavory rouge vif, légèrement allongés et lobés.

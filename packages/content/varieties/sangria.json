@@ -41,6 +41,15 @@
         "yellow"
       ],
       "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Fruit mince, pointu et dressé."
+      },
+      "tags": [
+        "elongated",
+        "cone"
+      ]
     }
   },
   "taste": {
@@ -69,7 +78,7 @@
     }
   },
   "sourcesNote": {
-    "fr": "La page de Fatalii Seeds est en finnois, à 0,00 €, URL « sangria-copy » ; elle range la plante « Chilipensaat » (plants de piment). Rubriques : « Plant size S », « Heat 1 / 5 » sans unité ; aucun SHU n'est donné, ni espèce."
+    "fr": "La page de Fatalii Seeds est en finnois, à 0,00 €, URL « sangria-copy » ; elle range la plante « Chilipensaat » (plants de piment). Rubriques : « Plant size S », « Heat 1 / 5 » sans unité ; aucun SHU n'est donné, ni espèce. PanAmerican Seed présente Sangria comme un Capsicum annuum ornemental à fruits sans piquant."
   },
   "market": {
     "stability": "unknown",
@@ -84,7 +93,7 @@
     "tier": "specialty"
   },
   "chili": {
-    "species": "other",
+    "species": "annuum",
     "bellPepper": false
   },
   "fieldDetails": [
@@ -115,6 +124,18 @@
         "chili.species",
         "market"
       ]
+    },
+    {
+      "title": "PanAmerican Seed — Ornamental Pepper Sangria",
+      "url": "https://www.panamseed.com/Products/045600001006968/ornamental-pepper-sangria/",
+      "supports": [
+        "fruit.shape",
+        "fruit.color",
+        "chili.species"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "sangria/hero.webp"
+  }
 }

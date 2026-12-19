@@ -20,3 +20,8 @@ Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiff
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://www.panamseed.com/Products/045600001006968/ornamental-pepper-sangria/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- PanAmerican Seed présente Sangria F1 comme un Capsicum annuum à fruits non piquants. Ses photos et celles de Fatalii Seeds montrent des fruits étroits, dressés et multicolores.
