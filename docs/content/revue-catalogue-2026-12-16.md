@@ -1493,3 +1493,30 @@ Sur les 40 fiches de variétés sans portrait direct, 39 laissent au moins un re
 - [Venus von Willendorf](../../packages/content/varieties/venus-von-willendorf.json) · [description du fruit](https://www.barney.dk/products/venus-von-willendorff-chilli).
 - [Vette](../../packages/content/varieties/vette.json) · [description du fruit](https://www.barney.dk/products/vette-c-baccatum).
 - [Violet Sparkle × TMLH × Ninfadora](../../packages/content/varieties/violet-sparkle-tmlh-ninfadora.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/violet-sparklet-tmlh-ninfadora-chilli-seeds/).
+
+## Soixante-deuxième lot · 19 décembre 2026
+
+20 portraits générés ajoutés et signalés sur les fiches. Les photos commerciales consultées servent de référence morphologique. 1397 variétés sur 1417 disposent directement d’un portrait.
+
+Sur les 20 fiches de variétés sans portrait direct, 19 laissent au moins un repère du fruit à documenter. La fiche de PI 260567 renseigne les trois repères, avec une identité commerciale qui reste à confirmer.
+
+- [Ají de Belén](../../packages/content/varieties/aji-de-belen.json) · [description du fruit](https://peperhof.be/product/zaden-aji-de-belen/).
+- [Argent F1](../../packages/content/varieties/argent-f1-c-annuuum-pg3.json) · [description du fruit](https://www.seminte1.eu/argent-f1-20-seminte-de-ardei-gras-galben-hibrid-timpuriu-as7-299-f1-agrosel).
+- [BBG Purple Ghost Scorpion](../../packages/content/varieties/bbg-purple-ghost-scorpion.json) · [description du fruit](https://peperhof.be/product/zaden-bbg-purple-ghost-scorpion/).
+- [BBM x Scorpion](../../packages/content/varieties/bbm-scorpion.json) · [description du fruit](https://peperhof.be/product/zaden-bbm-x-scorpion-red/).
+- [Boldog WHP](../../packages/content/varieties/boldog-whp.json) · [description du fruit](https://peperhof.be/product/zaden-boldog-whp/).
+- [Bolivar de Minas Gerais](../../packages/content/varieties/bolivar-de-minas-gerais.json) · [description du fruit](https://chilibaron.ch/produkt/bolivar-de-minas-gerais-chilisamen/).
+- [Carolina Tiger](../../packages/content/varieties/carolina-tiger.json) · [description du fruit](https://peperhof.be/product/zaden-carolina-tiger/).
+- [Cobra India](../../packages/content/varieties/cobra-india.json) · [description du fruit](https://www.barney.dk/products/cobra-india-c-annuum).
+- [Crazy Head DD](../../packages/content/varieties/crazy-head-dd.json) · [description du fruit](https://peperhof.be/product/zaden-crazy-head-dd/).
+- [Dynamite Dundicut](../../packages/content/varieties/dynamite-dundicut.json) · [description du fruit](https://peperhof.be/product/zaden-dynamite-dundicut-orange/).
+- [Pandemonio](../../packages/content/varieties/pandemonio.json) · [description du fruit](https://peperhof.be/product/zaden-pandemonio/).
+- [Pimenta Jolokia Peach Fire](../../packages/content/varieties/pimenta-jolokia-peach-fire.json) · [description du fruit](https://peperhof.be/product/zaden-pimenta-jolokia-peach-fire/).
+- [Podzilla](../../packages/content/varieties/podzilla.json) · [description du fruit](https://peperhof.be/product/zaden-podzilla/).
+- [Poison Tail](../../packages/content/varieties/poison-tail.json) · [description du fruit](https://peperhof.be/product/zaden-poison-tail/).
+- [Purple Massacre](../../packages/content/varieties/purple-massacre.json) · [description du fruit](https://peperhof.be/product/zaden-purple-massacre-brown/).
+- [Roxa Lantern](../../packages/content/varieties/roxa-lantern.json) · [description du fruit](https://peperhof.be/product/zaden-roxa-lantern/).
+- [Sombrero](../../packages/content/varieties/sombrero.json) · [description du fruit](https://peperhof.be/product/zaden-sombrero/).
+- [Tenerife](../../packages/content/varieties/tenerife.json) · [description du fruit](https://victoriananursery.co.uk/Chilli-Pepper-Seed-Tenerife/).
+- [Tongues of Fire](../../packages/content/varieties/tongues-of-fire.json) · [description du fruit](https://www.vreeken.nl/nl-eu/products/209479).
+- [Turdcicle](../../packages/content/varieties/turdcicle.json) · [description du fruit](https://peperhof.be/product/zaden-turdcicle-peach/).

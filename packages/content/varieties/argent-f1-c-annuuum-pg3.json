@@ -25,9 +25,34 @@
   "fruit": {
     "shape": {
       "text": {
-        "fr": "Fruits uniformes, de taille moyenne, à la surface lisse (Bjarne's : « ensartede, mellemstore frugter med glat overflade »)"
+        "fr": "Poivron charnu à quatre lobes, le plus souvent plus long que large."
       },
-      "tags": []
+      "tags": [
+        "bell"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Jaune doré à jaune clair dans le lot Agrosel."
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "range": [
+        11,
+        13
+      ],
+      "text": {
+        "fr": "De 11 à 13 cm de long et de 7 à 8 cm de large selon le catalogue Seminte1."
+      },
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Dimensions annoncées pour Argent F1 Agrosel, référence AS7-299 F1."
+      }
     }
   },
   "taste": {
@@ -68,7 +93,7 @@
     }
   },
   "sourcesNote": {
-    "fr": "La page de Bjarne's, titrée « Paprika - Argent F1 - C.Annuuum - PG3 », est la seule qui décrit la plante ; elle ne donne ni chiffre de SHU, ni hauteur, ni taille de fruit chiffrée, ni jours à maturité. Les consignes de semis de cette page ne sont pas reprises."
+    "fr": "La page de Bjarne's, titrée « Paprika - Argent F1 - C.Annuuum - PG3 », est la seule qui décrit la plante ; elle ne donne ni chiffre de SHU, ni hauteur, ni taille de fruit chiffrée, ni jours à maturité. Les consignes de semis de cette page ne sont pas reprises. Le catalogue Seminte1 documente la forme, la teinte jaune doré et les dimensions de l’hybride Agrosel AS7-299 F1."
   },
   "market": {
     "stability": "f1",
@@ -100,6 +125,18 @@
         "chili.species",
         "market"
       ]
+    },
+    {
+      "title": "Seminte1 — Argent F1 Agrosel (AS7-299 F1)",
+      "url": "https://www.seminte1.eu/argent-f1-20-seminte-de-ardei-gras-galben-hibrid-timpuriu-as7-299-f1-agrosel",
+      "supports": [
+        "fruit.shape",
+        "fruit.color",
+        "fruit.sizeCm"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "argent-f1-c-annuuum-pg3/hero.webp"
+  }
 }

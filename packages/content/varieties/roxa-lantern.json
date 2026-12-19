@@ -40,10 +40,21 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Rubrique « Kleur » : « Paars, Zalm », sans dire de quelle partie"
+        "fr": "Rose violet à orangé sur les photos de Peperhof."
       },
-      "tags": [],
+      "tags": [
+        "purple",
+        "orange"
+      ],
       "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Fruit pendant en lanterne, plus ou moins allongé, parfois nettement lobé."
+      },
+      "tags": [
+        "lantern"
+      ]
     }
   },
   "taste": {},
@@ -109,8 +120,13 @@
         "identity",
         "closing",
         "chili",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "roxa-lantern/hero.webp"
+  }
 }

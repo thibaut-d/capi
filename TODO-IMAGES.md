@@ -9660,3 +9660,105 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Piments Violet Sparkle × TMLH × Ninfadora violets sur feuillage panaché.
+
+## Soixante-deuxième lot de portraits du catalogue · 19 décembre 2026
+
+### aji-de-belen/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Ají de Belén du lot Peperhof, rouges, lisses et allongés.
+
+### argent-f1-c-annuuum-pg3/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivrons Argent F1 jaune doré, à quatre lobes.
+
+### bbg-purple-ghost-scorpion/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments BBG Purple Ghost Scorpion orange, courts et à pointe arrondie.
+
+### bbm-scorpion/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments BBM × Scorpion Red, rouges, charnus et pointus.
+
+### boldog-whp/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Boldog WHP rouge orangé, oblongs et bosselés.
+
+### bolivar-de-minas-gerais/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Bolivar de Minas Gerais orange et rouges, lisses et oblongs.
+
+### carolina-tiger/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Carolina Tiger orange et violacés, aux formes irrégulières.
+
+### cobra-india/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Cobra India rouges et verts, fins et recourbés.
+
+### crazy-head-dd/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Crazy Head DD rouges et presque noirs, allongés et bosselés.
+
+### dynamite-dundicut/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Dynamite Dundicut jaunes et orange, longs et recourbés.
+
+### pandemonio/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Pandemonio violet sombre, recourbés et bosselés.
+
+### pimenta-jolokia-peach-fire/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Pimenta Jolokia Peach Fire violets et pêche, aux épaules larges.
+
+### podzilla/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Podzilla rouges, très plissés et souvent pointus.
+
+### poison-tail/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Poison Tail rouges, bosselés et à pointe recourbée.
+
+### purple-massacre/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Purple Massacre Brown bruns et bosselés, à pointe recourbée.
+
+### roxa-lantern/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Roxa Lantern rose violet et orangés, pendants et lobés.
+
+### sombrero/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Sombrero orange, fins et dressés au-dessus du feuillage.
+
+### tenerife/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Tenerife rouges, charnus et à extrémités arrondies.
+
+### tongues-of-fire/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Tongues of Fire rouges, minces et dressés en bouquets.
+
+### turdcicle/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Turdcicle Peach couleur pêche, allongés et bosselés.

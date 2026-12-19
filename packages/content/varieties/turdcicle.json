@@ -37,7 +37,26 @@
     }
   },
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Fruit allongé, bosselé et souvent recourbé. Le portrait représente le lot Peach de Peperhof."
+      },
+      "tags": [
+        "elongated",
+        "wrinkled"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Pêche dans le lot Peach de Peperhof. Le lot Orange est vendu séparément."
+      },
+      "tags": [
+        "peach"
+      ],
+      "sequence": []
+    }
+  },
   "taste": {},
   "traits": {},
   "strengths": [],
@@ -117,7 +136,9 @@
         "forms",
         "closing",
         "chili",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     },
     {
@@ -133,5 +154,8 @@
         "market"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "turdcicle/hero.webp"
+  }
 }

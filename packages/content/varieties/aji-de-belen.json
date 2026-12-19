@@ -40,6 +40,14 @@
         "red"
       ],
       "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Fruit rouge lisse et allongé dans le lot de Peperhof. Pepperseeds.ca décrit un autre lot sous le même nom."
+      },
+      "tags": [
+        "elongated"
+      ]
     }
   },
   "taste": {},
@@ -51,7 +59,7 @@
     "fr": "Une petite plante, de moins de 50 cm."
   },
   "sourcesNote": {
-    "fr": "La page de Peperhof est la seule qui décrit la plante, par un simple tableau : « Klein (-50cm) », soit moins de 50 cm selon la catégorie, sans hauteur mesurée. Elle se contredit sur la force : « Mild » au tableau, avec 30 000 – 50 000 SHU, alors que Peperhof classe « Pittig » ses pages à 5 000 – 30 000."
+    "fr": "La page de Peperhof est la seule qui décrit la plante, par un simple tableau : « Klein (-50cm) », soit moins de 50 cm selon la catégorie, sans hauteur mesurée. Elle se contredit sur la force : « Mild » au tableau, avec 30 000 – 50 000 SHU, alors que Peperhof classe « Pittig » ses pages à 5 000 – 30 000. Le portrait représente exclusivement le lot à fruits allongés de Peperhof, classé C. baccatum par ce semencier. Pepperseeds.ca présente sous le même nom un lot classé C. chinense."
   },
   "market": {
     "stability": "unknown",
@@ -96,7 +104,16 @@
         "closing",
         "chili",
         "scores.heat",
-        "market"
+        "market",
+        "fruit.shape"
+      ]
+    },
+    {
+      "title": "Pepperseeds.ca — Aji De Belen",
+      "url": "https://pepperseeds.ca/index.php?product_id=2535&route=product%2Fproduct",
+      "supports": [
+        "identity",
+        "chili.species"
       ]
     }
   ],
@@ -107,5 +124,8 @@
         "fr": "Un baccatum rouge à petite plante (Peperhof : « Capsicum baccatum », « Rood », « Klein »)"
       }
     }
-  ]
+  ],
+  "images": {
+    "hero": "aji-de-belen/hero.webp"
+  }
 }

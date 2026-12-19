@@ -25,9 +25,24 @@
   "fruit": {
     "shape": {
       "text": {
-        "fr": "Une forme de serpent (Bjarne's : « ligner en slange i form »)"
+        "fr": "Fruit fin et recourbé. La photo de Bjarne’s montre des fruits rouges et verts."
       },
-      "tags": []
+      "tags": [
+        "elongated",
+        "cone"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Rouge dans le lot photographié par Bjarne’s."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
     }
   },
   "taste": {},
@@ -71,8 +86,13 @@
         "identity",
         "closing",
         "chili.species",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "cobra-india/hero.webp"
+  }
 }
