@@ -32,11 +32,20 @@
   "fruit": {
     "shape": {
       "text": {
-        "fr": "Un poivron en blocs, gros comme un poing d'enfant (Kwekerij Kweek : « blokpaprika », « Een kindervuist groot »)"
+        "fr": "Petit poivron côtelé, un peu plus long que large, à extrémité arrondie."
       },
       "tags": [
         "bell"
       ]
+    },
+    "color": {
+      "text": {
+        "fr": "Rouge à maturité sur les photos de Kwekerij Kweek."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
     }
   },
   "taste": {
@@ -99,8 +108,13 @@
         "identity",
         "closing",
         "chili.species",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "earliest/hero.webp"
+  }
 }

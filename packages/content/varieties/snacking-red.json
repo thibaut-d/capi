@@ -63,6 +63,15 @@
       "why": {
         "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; la page ne dit pas que c'est la longueur"
       }
+    },
+    "shape": {
+      "text": {
+        "fr": "Mini-poivron rouge en cône allongé, souvent légèrement recourbé."
+      },
+      "tags": [
+        "elongated",
+        "cone"
+      ]
     }
   },
   "taste": {
@@ -134,8 +143,12 @@
         "identity",
         "closing",
         "chili.species",
-        "market"
+        "market",
+        "fruit.shape"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "snacking-red/hero.webp"
+  }
 }

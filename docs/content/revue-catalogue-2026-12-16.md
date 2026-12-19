@@ -1300,3 +1300,37 @@ Sur les 198 fiches de variétés sans portrait direct, 197 laissent au moins un 
 - [Tianjin](../../packages/content/varieties/tianjin.json) · [description du fruit](https://www.barney.dk/products/thai-chilli-tianjin-c-annuum).
 - [Tricorno](../../packages/content/varieties/tricorno.json) · [description du fruit](https://xn--svenskafrn-mcb.se/produkt/tricorno/).
 - [Volcano](../../packages/content/varieties/volcano.json) · [description du fruit](https://www.barney.dk/products/volcano-c-annuum).
+
+## Cinquante-septième lot · 19 décembre 2026
+
+27 portraits générés ajoutés et signalés sur les fiches. Les photos commerciales consultées servent de référence morphologique. 1246 variétés sur 1417 disposent directement d’un portrait.
+
+Sur les 171 fiches de variétés sans portrait direct, 170 laissent au moins un repère du fruit à documenter. La fiche de PI 260567 renseigne les trois repères, avec une identité commerciale qui reste à confirmer.
+
+- [Aji Orange](../../packages/content/varieties/aji-orange.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/aji-orange-chilli-seeds/).
+- [Aji Red](../../packages/content/varieties/aji-red.json) · [description du fruit](https://southdevonchillifarm.co.uk/products/aji-red).
+- [Balls of Fire](../../packages/content/varieties/balls-of-fire.json) · [description du fruit](https://www.barney.dk/products/balls-of-fire-c-chinense).
+- [Berbere Hot](../../packages/content/varieties/berbere-hot.json) · [description du fruit](https://www.barney.dk/products/berbere-hot-c-annuum).
+- [Burke Backyard](../../packages/content/varieties/burke-backyard.json) · [description du fruit](https://www.coqhot.com/shop/burke-backyard/).
+- [Cabai Burung Ungu](../../packages/content/varieties/cabai-burung-ungu.json) · [description du fruit](https://www.barney.dk/products/cabai-burung-ungu-c-frutescens).
+- [Cancun](../../packages/content/varieties/cancun.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/983-semi-cancun.html).
+- [Cayambe](../../packages/content/varieties/cayembe.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/1029-semi-di-cayambe-f1.html).
+- [Cheiro Goias](../../packages/content/varieties/cheiro-goias.json) · [description du fruit](https://www.barney.dk/products/cheiro-goias-c-chinense).
+- [Chilly Chilli (Heatless)](../../packages/content/varieties/chilly-heatless.json) · [description du fruit](https://southdevonchillifarm.co.uk/products/chilly-chilli-heatless).
+- [Confetti](../../packages/content/varieties/confetti.json) · [description du fruit](https://www.barney.dk/products/confetti-c-annuum).
+- [Earliest Red](../../packages/content/varieties/earliest.json) · [description du fruit](https://kwekerijkweek.be/products/paprika-earliest-red-zaden).
+- [Esplendor](../../packages/content/varieties/esplendor.json) · [description du fruit](https://www.barney.dk/products/esplendor-chilli).
+- [Fuoco della Prateria](../../packages/content/varieties/fuoco-della-prateria.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/106-semi-fuoco-della-prateria.html).
+- [Green Pearl](../../packages/content/varieties/green-pearl.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/211-semi-green-pearl.html).
+- [Happy Birds F1](../../packages/content/varieties/happy-birds.json) · [description du fruit](https://www.barney.dk/products/happy-birds-chilli-f1).
+- [Hungarian Death](../../packages/content/varieties/hungarian-death.json) · [description du fruit](https://www.barney.dk/products/hungarian-death-c-annuum).
+- [Indian Bullet](../../packages/content/varieties/indian-bullet.json) · [description du fruit](https://southdevonchillifarm.co.uk/products/indian-bullet-chilli-seeds).
+- [Korean Hot](../../packages/content/varieties/korean-hot.json) · [description du fruit](https://www.coqhot.com/shop/korean-hot/).
+- [Ljuti](../../packages/content/varieties/ljuti.json) · [description du fruit](https://www.barney.dk/products/ljuti-c-annuum).
+- [Nebru](../../packages/content/varieties/nebru.json) · [description du fruit](https://www.barney.dk/products/nebru-c-chinense).
+- [Nosegay](../../packages/content/varieties/nosegay.json) · [description du fruit](https://www.barney.dk/products/nosegay-chilli).
+- [Orange Glow](../../packages/content/varieties/orange-glow.json) · [description du fruit](https://www.barney.dk/products/orange-glow-c-baccatum).
+- [Pyramid](../../packages/content/varieties/pyramid.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/979-semi-pyramid.html).
+- [Red Glow](../../packages/content/varieties/red-glow.json) · [description du fruit](https://www.barney.dk/products/red-glow-c-baccatum).
+- [Snacking Red](../../packages/content/varieties/snacking-red.json) · [description du fruit](https://www.barney.dk/products/snack-peber-snacking-red-c-annuum).
+- [Tomato Pepper](../../packages/content/varieties/tomato.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/101-semi-tomato-pepper-peperoncino-pomodoro.html).

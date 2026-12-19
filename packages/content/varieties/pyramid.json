@@ -47,6 +47,14 @@
         "orange",
         "red"
       ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Petit fruit conique à épaules rondes et à pointe émoussée."
+      },
+      "tags": [
+        "cone"
+      ]
     }
   },
   "taste": {
@@ -184,7 +192,8 @@
         "identity",
         "chili.scovilleShu",
         "scores.heat",
-        "market"
+        "market",
+        "fruit.shape"
       ]
     },
     {
@@ -201,5 +210,8 @@
         "market"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "pyramid/hero.webp"
+  }
 }

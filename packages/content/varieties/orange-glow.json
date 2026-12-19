@@ -60,6 +60,15 @@
       "why": {
         "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur"
       }
+    },
+    "shape": {
+      "text": {
+        "fr": "Fruit orange allongé et assez large, qui se resserre à l’extrémité."
+      },
+      "tags": [
+        "elongated",
+        "cone"
+      ]
     }
   },
   "taste": {},
@@ -121,8 +130,12 @@
         "identity",
         "closing",
         "chili",
-        "market"
+        "market",
+        "fruit.shape"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "orange-glow/hero.webp"
+  }
 }

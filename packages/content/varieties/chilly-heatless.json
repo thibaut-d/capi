@@ -67,6 +67,15 @@
       "why": {
         "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
       }
+    },
+    "shape": {
+      "text": {
+        "fr": "Fruit effilé, souvent recourbé et porté en bouquets dressés."
+      },
+      "tags": [
+        "elongated",
+        "cone"
+      ]
     }
   },
   "taste": {
@@ -123,8 +132,12 @@
         "identity",
         "closing",
         "chili.species",
-        "market"
+        "market",
+        "fruit.shape"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "chilly-heatless/hero.webp"
+  }
 }

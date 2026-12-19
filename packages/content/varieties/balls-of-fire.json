@@ -58,11 +58,21 @@
   "fruit": {
     "shape": {
       "text": {
-        "fr": "De nombreux petits fruits ronds, de 20 à 50 par plante (Bjarne's : « 20-50 små runde frugter »)"
+        "fr": "Petit fruit rond. Le sachet Voglia Piccante montre des fruits rouges et jaune pâle."
       },
       "tags": [
-        "round"
+        "round",
+        "cherry"
       ]
+    },
+    "color": {
+      "text": {
+        "fr": "Rouge dans le lot photographié sur le sachet Voglia Piccante. Des fruits plus clairs sont aussi visibles."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
     }
   },
   "taste": {},
@@ -117,8 +127,13 @@
         "closing",
         "chili",
         "scores.heat",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "balls-of-fire/hero.webp"
+  }
 }

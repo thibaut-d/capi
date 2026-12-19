@@ -56,11 +56,21 @@
   "fruit": {
     "shape": {
       "text": {
-        "fr": "Des fruits longs et dressés (DiavoloPiccante : « i suoi frutti sono lunghi e di portamento eretto »)"
+        "fr": "Fruit droit ou légèrement recourbé, très étroit et pointu sur la photo de DiavoloPiccante."
       },
       "tags": [
-        "elongated"
+        "elongated",
+        "cone"
       ]
+    },
+    "color": {
+      "text": {
+        "fr": "Rouge sur la photo de DiavoloPiccante."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
     }
   },
   "taste": {},
@@ -124,8 +134,13 @@
         "identity",
         "chili",
         "scores.heat",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "cayembe/hero.webp"
+  }
 }

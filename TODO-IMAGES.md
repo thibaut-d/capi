@@ -8860,3 +8860,140 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Piments Volcano longs et pointus, jaunes, rouges et verts.
+
+## Cinquante-septième lot de portraits du catalogue · 19 décembre 2026
+
+### aji-orange/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Aji Orange orange vif, longs et pointus.
+
+### aji-red/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Aji Red translucides, rouges et orange, suspendus sous le feuillage.
+
+### balls-of-fire/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Balls of Fire ronds, rouges et jaune pâle.
+
+### berbere-hot/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Berbere Hot brun café, allongés et légèrement courbés.
+
+### burke-backyard/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Burke Backyard coniques, rouges, orange et violets.
+
+### cabai-burung-ungu/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Cabai Burung Ungu violets et rouges, fins et dressés.
+
+### cancun/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Cancun ovoïdes, violet sombre, orange et rouges.
+
+### cayembe/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Cayambe F1 rouges, étroits et recourbés.
+
+### cheiro-goias/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Cheiro Goias rouges, oblongs et pendants.
+
+### chilly-heatless/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Chilly Chilli dressés, orange et rouges.
+
+### confetti/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Confetti violets, orange et rouges.
+
+### earliest/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivrons Earliest Red rouges, courts et légèrement côtelés.
+
+### esplendor/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Esplendor fins et dressés, violets et rouges.
+
+### fuoco-della-prateria/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Fuoco della Prateria rouges et violets, à pointe arrondie.
+
+### green-pearl/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Green Pearl vert olive et rouges, ovales et lisses.
+
+### happy-birds/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Happy Birds F1 rouges en bouquets dressés.
+
+### hungarian-death/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Hungarian Death rouges marqués de noir.
+
+### indian-bullet/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Indian Bullet rouges, dressés en bouquets.
+
+### korean-hot/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Très petits piments Korean Hot rouges, courts et coniques.
+
+### ljuti/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Ljuti jaunes et verts, longs et pointus.
+
+### nebru/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Nebru jaunes, trapus et irréguliers.
+
+### nosegay/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Nosegay ronds, rouges, orange et jaune clair.
+
+### orange-glow/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Orange Glow orange, allongés et pointus.
+
+### pyramid/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Pyramid coniques, orange, rouges et violets.
+
+### red-glow/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Red Glow rouges, longs et effilés.
+
+### snacking-red/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Mini-poivrons Snacking Red rouges, longs et pointus.
+
+### tomato/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Tomato Pepper rouges, aplatis et côtelés.

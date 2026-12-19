@@ -39,7 +39,26 @@
     }
   },
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Fruit rouge rond, un peu aplati, aux côtes bien marquées."
+      },
+      "tags": [
+        "round",
+        "bell"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Rouge à maturité sur la photo de DiavoloPiccante."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    }
+  },
   "taste": {
     "aromas": {
       "text": {
@@ -140,8 +159,13 @@
         "identity",
         "closing",
         "chili",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "tomato/hero.webp"
+  }
 }
