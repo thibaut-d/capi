@@ -9804,3 +9804,19 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Petits fruits verts et ronds de Capsicum schottianum Red Flower.
+
+## Soixante-quatrième lot de portraits du catalogue · 19 décembre 2026
+
+### coracao-de-boi/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Coração de Boi Orange F2, orange pâle et en forme de tonnelet.
+
+### venezuela-tiger/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Gros piments Venezuelan Tiger verts et rouge orangé, oblongs et lobés.
+
+## Bilan du catalogue · 19 décembre 2026
+
+1407 variétés illustrées sur 1417. Les 10 fiches encore sans portrait direct et les motifs figurent au [registre de relecture](docs/content/revue-catalogue-2026-12-16.md#bilan-des-portraits).

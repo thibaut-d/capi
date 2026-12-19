@@ -28,3 +28,7 @@ Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : aucun (c
 ## Relecture du 19 décembre 2026
 
 - [Tanaka et al. — tableau 1](https://ousar.lib.okayama-u.ac.jp/files/public/5/54775/20170203172306139939/srfa_106_027_032.pdf#page=2) · Droits **inspiration seule**. Neuf fruits mûrs ont été mesurés. Pour le matériel nommé PI 260567, les dimensions moyennes sont de 18,7 sur 10,0 mm. L’étude ne précise pas d’où vient ce lot en particulier. La divergence avec le registre GRIN demeure.
+
+## Recherche du portrait · 19 décembre 2026
+
+La banque de gènes montre un fruit jaune allongé. Gorol décrit un très petit fruit qui rougit. Le matériel étudié par Tanaka et ses collègues reste à rattacher à l’un de ces lots.

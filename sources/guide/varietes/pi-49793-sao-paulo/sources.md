@@ -32,3 +32,7 @@ Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : 30,000-5
 ## Contrôle du numéro cité
 
 - [USDA GRIN-Global — PI 49793, Colacion](https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1617190) · Source institutionnelle B, droits **inspiration seule**. Le passeport nomme *Antigonon leptopus* et indique une collecte au Guatemala. Aucun portrait n’est retenu pour le piment tant que sa morphologie et son identité commerciale restent à préciser.
+
+## Recherche du portrait · 19 décembre 2026
+
+L’USDA rattache PI 49793 à Antigonon leptopus. Les semenciers utilisent ce numéro pour un piment et divergent sur la couleur du fruit mûr.

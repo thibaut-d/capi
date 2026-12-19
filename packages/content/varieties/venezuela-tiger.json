@@ -18,11 +18,35 @@
       }
     }
   ],
-  "aliases": [],
+  "aliases": [
+    "Venezuelan Tiger"
+  ],
   "related": [],
   "scores": {},
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Gros fruit oblong, à larges épaules et à lobes irréguliers dans le lot de Welsh Dragon Chilli."
+      },
+      "tags": [
+        "elongated",
+        "lantern"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Du vert clair au rouge dans le lot nommé Venezuelan Tiger chez Refining Fire Chiles."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    }
+  },
   "taste": {
     "uses": {
       "text": {
@@ -39,11 +63,11 @@
   "weaknesses": [],
   "identity": {
     "origin": {
-      "fr": "Non dite par Red Dragon Seeds"
+      "fr": "Venezuela, d’après Welsh Dragon Chilli et Refining Fire Chiles."
     }
   },
   "sourcesNote": {
-    "fr": "La page de Red Dragon Seeds n'a pas de description : quatre lignes d'accroche (« Rare Chilli Variety », « Hot Chilli », « Unusual and Highly Collectable Pepper Variety », « Excellent for Specialist Chilli Collections, Sauces and Drying »). Elle ne dit pas l'espèce ; elle la range sous « Chilli Seeds », « New » et « Super Hot Chilli Seeds », : « Hot Chilli » selon l'accroche ; « Super Hot Chilli Seeds » selon la catégorie. La page ne dit pas l'espèce. 10 graines (« 10 Fresh Seeds »). Aucun SHU, aucune couleur, aucune taille."
+    "fr": "Le portrait représente le lot de Welsh Dragon Chilli, issu de graines venues du Venezuela. Welsh Dragon Chilli et Refining Fire Chiles décrivent une sélection de C. chinense à gros fruits et peu piquante. Red Dragon Seeds ne montre pas de photo et décrit son lot comme fort. La correspondance avec ce dernier lot reste à confirmer."
   },
   "market": {
     "stability": "unknown",
@@ -58,7 +82,7 @@
     "tier": "specialty"
   },
   "chili": {
-    "species": "other",
+    "species": "chinense",
     "bellPepper": false
   },
   "fieldDetails": [
@@ -81,6 +105,29 @@
         "chili.species",
         "market"
       ]
+    },
+    {
+      "title": "Welsh Dragon Chilli — Venezuelan Tiger",
+      "url": "https://welshdragonchilli.weebly.com/",
+      "supports": [
+        "fruit.shape",
+        "identity",
+        "chili.species",
+        "taste"
+      ]
+    },
+    {
+      "title": "Refining Fire Chiles — Venezuelan Tiger (sur SeedWise)",
+      "url": "https://www.seedwise.com/listing/406/venezuelan-tiger",
+      "supports": [
+        "fruit.color",
+        "chili.species",
+        "identity",
+        "taste"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "venezuela-tiger/hero.webp"
+  }
 }

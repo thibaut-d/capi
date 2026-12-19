@@ -20,3 +20,7 @@ Espèce annoncée : *C. pubescens* (1) — à confirmer. SHU annoncés : aucun (
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Recherche du portrait · 19 décembre 2026
+
+Bjarne’s décrit des fruits charnus. La page affiche une image générique et ne précise pas leur forme.

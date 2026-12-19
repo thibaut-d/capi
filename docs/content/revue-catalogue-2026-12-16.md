@@ -1,8 +1,10 @@
 # Relecture du catalogue · 16 décembre 2026
 
+**État au 19 décembre 2026.** 1407 variétés sur 1417 ont un portrait direct. Les 10 fiches encore sans portrait présentent une identité de lot incertaine ou une description trop sommaire du fruit. Le motif est détaillé dans le [bilan](#bilan-des-portraits) et le [relevé par fiche](revue-catalogue-2026-12-16.tsv).
+
 Les 1422 fiches passent un contrôle des identifiants, des dossiers, des liens déclarés et des portraits en service. Le [relevé par fiche](revue-catalogue-2026-12-16.tsv) indique la présence des champs décrivant le fruit. Le contrôle des liens vérifie leur format et la présence du dossier de sources. La relecture éditoriale des sources concerne les variétés listées ci-dessous.
 
-64 portraits ajoutés, dont 22 photos libres et 42 images photoréalistes générées et signalées. Les prompts, licences et crédits sont au [manifeste](../../packages/content/images.json).
+Le premier lot a apporté 64 portraits, dont 22 photos libres et 42 images photoréalistes générées et signalées. Les prompts, licences et crédits sont au [manifeste](../../packages/content/images.json).
 
 ## Corrections issues des sources
 
@@ -1535,3 +1537,27 @@ Sur les 12 fiches de variétés sans portrait direct, 11 laissent au moins un re
 - [Naga Raja Mirch](../../packages/content/varieties/naga-raja-mirch.json) · [description du fruit](https://www.dpiit.gov.in/static/uploads/2025/07/401e520a4d92c8ddb55269ae7d837501.pdf#page=12).
 - [Roberto's Cuban Seasoning](../../packages/content/varieties/robertos-cuban-seasoning.json) · [description du fruit](https://davesgarden.com/guides/pf/go/196301/).
 - [Capsicum schottianum Red Flower](../../packages/content/varieties/schottianum-red-flower.json) · [description du fruit](https://austinpeppers.com/buy/schottanium-red-flower-pepper-plant).
+
+## Soixante-quatrième lot · 19 décembre 2026
+
+2 portraits générés ajoutés et signalés sur les fiches. Les photos commerciales consultées servent de référence morphologique. 1407 variétés sur 1417 disposent directement d’un portrait.
+
+Sur les 10 fiches de variétés sans portrait direct, 9 laissent au moins un repère du fruit à documenter. La fiche de PI 260567 renseigne les trois repères, avec une identité commerciale qui reste à confirmer.
+
+- [Coração de Boi](../../packages/content/varieties/coracao-de-boi.json) · [description du fruit](https://www.gorolchilli.cz/eshop/chilli-novinky-2025?sort=2).
+- [Venezuela Tiger](../../packages/content/varieties/venezuela-tiger.json) · [description du fruit](https://welshdragonchilli.weebly.com/).
+
+## Bilan des portraits
+
+Le 19 décembre 2026, la relecture documente 10 fiches encore sans portrait direct.
+
+- [Goan Hot Sweet](../../packages/content/varieties/goan-hot-sweet.json) · Victoriana Nursery décrit une teinte rouge noir et propose un rapprochement avec Aldona. La forme du fruit et ce rapprochement restent à confirmer.
+- [Kerela Kerela](../../packages/content/varieties/kerela-kerela.json) · Victoriana Nursery indique un fruit rouge, sans photo ni indication de forme. Les autres résultats consultés renvoient à des cultures ou des variétés différentes.
+- [PI 260560](../../packages/content/varieties/pi-260560.json) · Le registre de la banque de gènes montre une accession allongée. Le lot commercial est décrit comme petit, rond et rouge.
+- [PI 260567](../../packages/content/varieties/pi-260567.json) · La banque de gènes montre un fruit jaune allongé. Gorol décrit un très petit fruit qui rougit. Le matériel étudié par Tanaka et ses collègues reste à rattacher à l’un de ces lots.
+- [PI 49793 Sao Paulo](../../packages/content/varieties/pi-49793-sao-paulo.json) · L’USDA rattache PI 49793 à Antigonon leptopus. Les semenciers utilisent ce numéro pour un piment et divergent sur la couleur du fruit mûr.
+- [Capsicum recurvatum, red flower](../../packages/content/varieties/recurvatum-red-flower.json) · Gorol suspend la diffusion, le type botanique de ses plants reste à confirmer. La liste de HRSeeds pointe vers une page générale sans photo propre à cette forme.
+- [Red Delight](../../packages/content/varieties/red-delight.json) · Gorol indique un fruit rouge et annonce une description et une galerie en préparation.
+- [Rocoto Choco Grande](../../packages/content/varieties/rocoto-choco-grande.json) · Bjarne’s décrit des fruits charnus. La page affiche une image générique et ne précise pas leur forme.
+- [Rocoto Puerto Rico Red](../../packages/content/varieties/rocoto-puerto-rico.json) · Bjarne’s décrit des fruits charnus. La page affiche une image générique et ne précise pas leur forme.
+- [Tesque Pueblo](../../packages/content/varieties/tesuque-pueblo.json) · New Mexico State University recense la lignée locale Tesuque Pueblo. Red Dragon Seeds présente un lot nommé Tesque Pueblo et annonce une photo à venir. Les sources consultées ne précisent pas la forme du fruit de ce lot.

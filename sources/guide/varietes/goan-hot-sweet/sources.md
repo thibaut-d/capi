@@ -20,3 +20,7 @@ Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiff
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Recherche du portrait · 19 décembre 2026
+
+Victoriana Nursery décrit une teinte rouge noir et propose un rapprochement avec Aldona. La forme du fruit et ce rapprochement restent à confirmer.

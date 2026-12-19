@@ -20,3 +20,7 @@ Espèce annoncée : non annoncée — à confirmer. SHU annoncés : 2,000 SHU (c
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Recherche du portrait · 19 décembre 2026
+
+Victoriana Nursery indique un fruit rouge, sans photo ni indication de forme. Les autres résultats consultés renvoient à des cultures ou des variétés différentes.

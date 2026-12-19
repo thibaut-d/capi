@@ -32,3 +32,7 @@ Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : 1,000 Sc
 ## Vérification de l’identité du 17 décembre 2026
 
 - [USDA GRIN — PI 260560 (279)](https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1198443) · Droits **inspiration seule** pour la description. Le registre de la banque décrit un fruit jaune étroit, d’environ 9 cm. Ses photographies montrent des fruits allongés, notamment rouges sur le plant. Le semencier décrit de petits fruits ronds et rouges. Le rapprochement commercial reste à confirmer.
+
+## Recherche du portrait · 19 décembre 2026
+
+Le registre de la banque de gènes montre une accession allongée. Le lot commercial est décrit comme petit, rond et rouge.

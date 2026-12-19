@@ -20,3 +20,9 @@ Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiff
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://welshdragonchilli.weebly.com/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Gros fruit oblong, à larges épaules et à lobes irréguliers dans le lot de Welsh Dragon Chilli.
+- [Refining Fire Chiles](https://www.seedwise.com/listing/406/venezuelan-tiger) décrit des fruits mûrs rouges et une force faible. Le lot Red Dragon Seeds est présenté comme fort. Droits **inspiration seule**.

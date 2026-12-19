@@ -20,3 +20,7 @@ Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiff
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Recherche du portrait · 19 décembre 2026
+
+New Mexico State University recense la lignée locale Tesuque Pueblo. Red Dragon Seeds présente un lot nommé Tesque Pueblo et annonce une photo à venir. Les sources consultées ne précisent pas la forme du fruit de ce lot. [Recensement des lignées locales](https://pubs.nmsu.edu/_circulars/CR679/) · Droits **inspiration seule**.
