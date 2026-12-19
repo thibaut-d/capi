@@ -1520,3 +1520,18 @@ Sur les 20 fiches de variétés sans portrait direct, 19 laissent au moins un re
 - [Tenerife](../../packages/content/varieties/tenerife.json) · [description du fruit](https://victoriananursery.co.uk/Chilli-Pepper-Seed-Tenerife/).
 - [Tongues of Fire](../../packages/content/varieties/tongues-of-fire.json) · [description du fruit](https://www.vreeken.nl/nl-eu/products/209479).
 - [Turdcicle](../../packages/content/varieties/turdcicle.json) · [description du fruit](https://peperhof.be/product/zaden-turdcicle-peach/).
+
+## Soixante-troisième lot · 19 décembre 2026
+
+8 portraits générés ajoutés et signalés sur les fiches. Les photos commerciales consultées servent de référence morphologique. 1405 variétés sur 1417 disposent directement d’un portrait.
+
+Sur les 12 fiches de variétés sans portrait direct, 11 laissent au moins un repère du fruit à documenter. La fiche de PI 260567 renseigne les trois repères, avec une identité commerciale qui reste à confirmer.
+
+- [7 Pot Brown Gravedigger](../../packages/content/varieties/7-pot-brown-gravedigger.json) · [description du fruit](https://www.barney.dk/products/7-pot-brown-gravedigger-c-chinense).
+- [Chinese Pot](../../packages/content/varieties/chinese-pot-chilli.json) · [description du fruit](https://www.barney.dk/products/chinese-pot-chilli).
+- [Jay's Gold Scorpion](../../packages/content/varieties/jays-gold-scorpion.json) · [description du fruit](https://tummelstachili.com/de/capsicum-chinense/jays-gold-scorpion/).
+- [Maui Purple](../../packages/content/varieties/maui.json) · [description du fruit](https://www.pepperfriends.org/dbpf/maui-purple_001.asp).
+- [Moruga Blend](../../packages/content/varieties/moruga-blend.json) · [description du fruit](https://www.vreeken.nl/en/products/209458).
+- [Naga Raja Mirch](../../packages/content/varieties/naga-raja-mirch.json) · [description du fruit](https://www.dpiit.gov.in/static/uploads/2025/07/401e520a4d92c8ddb55269ae7d837501.pdf#page=12).
+- [Roberto's Cuban Seasoning](../../packages/content/varieties/robertos-cuban-seasoning.json) · [description du fruit](https://davesgarden.com/guides/pf/go/196301/).
+- [Capsicum schottianum Red Flower](../../packages/content/varieties/schottianum-red-flower.json) · [description du fruit](https://austinpeppers.com/buy/schottanium-red-flower-pepper-plant).

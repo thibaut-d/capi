@@ -40,9 +40,23 @@
   "fruit": {
     "shape": {
       "text": {
-        "fr": "Ressemble un peu à un habanero (Bjarne's : « ligner lidt en habanero »)"
+        "fr": "Petit fruit aplati, vert puis rouge selon la fiche PlantFiles."
       },
-      "tags": []
+      "tags": [
+        "round"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Vert puis rouge à maturité selon PlantFiles."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
     }
   },
   "taste": {
@@ -130,6 +144,17 @@
         "chili",
         "market"
       ]
+    },
+    {
+      "title": "PlantFiles — Roberto’s Cuban Seasoning",
+      "url": "https://davesgarden.com/guides/pf/go/196301/",
+      "supports": [
+        "fruit.shape",
+        "fruit.color"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "robertos-cuban-seasoning/hero.webp"
+  }
 }

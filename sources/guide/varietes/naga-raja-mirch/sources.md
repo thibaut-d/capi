@@ -20,3 +20,8 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 1,598,22
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://www.dpiit.gov.in/static/uploads/2025/07/401e520a4d92c8ddb55269ae7d837501.pdf#page=12) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Fruit conique à peau irrégulière, allongé et terminé en pointe dans la documentation de l’indication géographique.

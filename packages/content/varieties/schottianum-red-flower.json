@@ -39,7 +39,17 @@
     }
   },
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Petits fruits verts et sphériques sur une photo du lot Red Flower d’Austin Peppers. Le stade mûr reste à confirmer."
+      },
+      "tags": [
+        "round",
+        "cherry"
+      ]
+    }
+  },
   "taste": {},
   "traits": {},
   "strengths": [],
@@ -50,7 +60,7 @@
     }
   },
   "sourcesNote": {
-    "fr": "La page de Gorol, titrée « Capsicum schottianum Red Flower », ne décrit pas la plante : en-tête « DRUH: Capsicum schottianum », « SHU: 10.000 - 30.000 », « BARVA: žlutá », « VÝNOS: standardní » et mention « NASKLADNÍME: NEDOSTUPNÉ DO ODVOLÁNÍ » (non disponible jusqu'à nouvel ordre), suivies de la même explication que pour Capsicum schottianum : la graine ne sera vendue que lorsque Gorol sera sûr qu'elle est botaniquement pure, ses plants cultivés plusieurs années montrant des signes de populations hybrides. Le sens de « Red Flower » (fleur rouge) n'est pas détaillé."
+    "fr": "La page de Gorol, titrée « Capsicum schottianum Red Flower », ne décrit pas la plante : en-tête « DRUH: Capsicum schottianum », « SHU: 10.000 - 30.000 », « BARVA: žlutá », « VÝNOS: standardní » et mention « NASKLADNÍME: NEDOSTUPNÉ DO ODVOLÁNÍ » (non disponible jusqu'à nouvel ordre), suivies de la même explication que pour Capsicum schottianum : la graine ne sera vendue que lorsque Gorol sera sûr qu'elle est botaniquement pure, ses plants cultivés plusieurs années montrant des signes de populations hybrides. Le sens de « Red Flower » (fleur rouge) n'est pas détaillé. Le portrait montre le stade vert de la sélection Red Flower photographiée par Welsh Dragon et présentée chez Austin Peppers. La correspondance avec le lot de Gorol et la couleur à maturité restent à confirmer."
   },
   "market": {
     "stability": "unknown",
@@ -109,6 +119,16 @@
         "chili",
         "market"
       ]
+    },
+    {
+      "title": "Austin Peppers — Schottianum Red Flower, photographie de Welsh Dragon Chilli",
+      "url": "https://austinpeppers.com/buy/schottanium-red-flower-pepper-plant",
+      "supports": [
+        "fruit.shape"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "schottianum-red-flower/hero.webp"
+  }
 }

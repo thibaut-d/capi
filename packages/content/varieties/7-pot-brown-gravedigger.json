@@ -22,7 +22,17 @@
   "related": [],
   "scores": {},
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Fruit oblong et bosselé dans le lot illustré par Bjarne’s. La photo montre une teinte ocre, sans préciser le stade."
+      },
+      "tags": [
+        "elongated",
+        "wrinkled"
+      ]
+    }
+  },
   "taste": {
     "sensation": {
       "text": {
@@ -76,7 +86,8 @@
         "identity",
         "closing",
         "chili.species",
-        "market"
+        "market",
+        "fruit.shape"
       ]
     },
     {
@@ -89,5 +100,8 @@
         "market"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "7-pot-brown-gravedigger/hero.webp"
+  }
 }

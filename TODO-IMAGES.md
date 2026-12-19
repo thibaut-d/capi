@@ -9762,3 +9762,45 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Piments Turdcicle Peach couleur pêche, allongés et bosselés.
+
+## Soixante-troisième lot de portraits du catalogue · 19 décembre 2026
+
+### 7-pot-brown-gravedigger/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments 7 Pot Brown Gravedigger ocre et bosselés.
+
+### chinese-pot-chilli/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Chinese Pot rouges et verts, au-dessus du feuillage.
+
+### jays-gold-scorpion/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Jay’s Gold Scorpion brun doré, bosselés et de formes variables.
+
+### maui/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Maui Purple violet noir et rouges, fins et dressés.
+
+### moruga-blend/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Moruga Blend rouges, trapus et très bosselés.
+
+### naga-raja-mirch/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Naga Raja Mirch rouges, allongés et très plissés.
+
+### robertos-cuban-seasoning/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Roberto’s Cuban Seasoning rouges et aplatis.
+
+### schottianum-red-flower/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits fruits verts et ronds de Capsicum schottianum Red Flower.
