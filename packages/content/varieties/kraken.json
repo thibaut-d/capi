@@ -33,6 +33,14 @@
         "chocolate"
       ],
       "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Fruit brun chocolat, trapu, bosselé et rétréci aux extrémités."
+      },
+      "tags": [
+        "wrinkled"
+      ]
     }
   },
   "taste": {
@@ -93,7 +101,8 @@
       "supports": [
         "aliases",
         "closing",
-        "chili.species"
+        "chili.species",
+        "fruit.shape"
       ]
     },
     {
@@ -109,5 +118,8 @@
         "market"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "kraken/hero.webp"
+  }
 }

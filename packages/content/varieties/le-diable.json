@@ -24,7 +24,26 @@
   "related": [],
   "scores": {},
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Petit fruit oblong, lisse et à extrémité arrondie sur la photo de Passion Piment."
+      },
+      "tags": [
+        "elongated"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "La photo de Passion Piment montre des teintes ambre et brun olive."
+      },
+      "tags": [
+        "orange",
+        "chocolate"
+      ],
+      "sequence": []
+    }
+  },
   "taste": {
     "sensation": {
       "text": {
@@ -93,8 +112,13 @@
         "identity",
         "closing",
         "chili.species",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "le-diable/hero.webp"
+  }
 }

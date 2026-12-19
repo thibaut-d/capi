@@ -40,9 +40,20 @@
   "fruit": {
     "shape": {
       "text": {
-        "fr": "De petits fruits (DiavoloPiccante : « frutti di piccole dimensioni »)"
+        "fr": "Petit fruit lisse et ovale, à pédoncule long."
       },
-      "tags": []
+      "tags": [
+        "round"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Rouge sur la photo de DiavoloPiccante."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
     }
   },
   "taste": {
@@ -108,8 +119,13 @@
         "taste",
         "identity",
         "chili",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "nasetto/hero.webp"
+  }
 }

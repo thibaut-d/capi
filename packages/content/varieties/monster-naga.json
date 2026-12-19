@@ -28,9 +28,21 @@
   "fruit": {
     "shape": {
       "text": {
-        "fr": "Des fruits gros, épais et juteux (Bjarne's : « store, tykke og saftige »)"
+        "fr": "Fruit brun, long et aplati par endroits, aux plis longitudinaux marqués."
       },
-      "tags": []
+      "tags": [
+        "elongated",
+        "wrinkled"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Brun rougeâtre dans le lot Monster Naga Brown de Bjarne’s."
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": []
     }
   },
   "taste": {
@@ -91,8 +103,13 @@
         "identity",
         "closing",
         "chili.species",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "monster-naga/hero.webp"
+  }
 }

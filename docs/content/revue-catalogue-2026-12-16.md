@@ -1371,3 +1371,47 @@ Sur les 141 fiches de variétés sans portrait direct, 140 laissent au moins un 
 - [Dueling Horizon](../../packages/content/varieties/dueling-horizon.json) · [description du fruit](https://tummelstachili.com/capsicum-chinense/dueling-horizon/).
 - [Elicendio](../../packages/content/varieties/elicendio.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/1032-semi-elicendio.html).
 - [Embassy Naga](../../packages/content/varieties/embassy-naga.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/embassy-naga/).
+
+## Cinquante-neuvième lot · 19 décembre 2026
+
+37 portraits générés ajoutés et signalés sur les fiches. Les photos commerciales consultées servent de référence morphologique. 1313 variétés sur 1417 disposent directement d’un portrait.
+
+Sur les 104 fiches de variétés sans portrait direct, 103 laissent au moins un repère du fruit à documenter. La fiche de PI 260567 renseigne les trois repères, avec une identité commerciale qui reste à confirmer.
+
+- [Fantomas Multicolor](../../packages/content/varieties/fantomas-multicolor.json) · [description du fruit](https://peperhof.be/product/zaden-fantomas-multicolor/).
+- [Flourescent Purple](../../packages/content/varieties/flourescent.json) · [description du fruit](https://www.barney.dk/products/flourescent-purple-c-annuum).
+- [FruitGum Multicoloured](../../packages/content/varieties/fruitgum-orange-multicoloured.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/fruitgum-orange-multicoloured-chilli-seeds/).
+- [Fuszer](../../packages/content/varieties/fuszer.json) · [description du fruit](https://www.barney.dk/products/fuszer-paprika-c-annuum).
+- [Galabert](../../packages/content/varieties/galabert.json) · [description du fruit](https://www.coqhot.com/shop/galabert/).
+- [Ghorpion Peach](../../packages/content/varieties/ghorpion.json) · [description du fruit](https://peperhof.be/product/zaden-ghorpion-peach/).
+- [Godzilla Reaper Peach](../../packages/content/varieties/godzilla-reaper.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/1035-godzilla-reaper-peach.html).
+- [HabaReaper](../../packages/content/varieties/habareaper.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/habareaper-chilli-seeds/).
+- [Harold St. Bart](../../packages/content/varieties/harold-st-bart.json) · [description du fruit](https://www.barney.dk/products/harold-st-bart-c-chinense).
+- [HJ2 Meteor Space](../../packages/content/varieties/hj2-meteor-space.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/hj2-meteor-space-chilli-seeds/).
+- [HJ3 Solar Flare Space](../../packages/content/varieties/hj3-solar-flare-space.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/hj3-solar-flare-space-chilli-seeds/).
+- [HJ9 Big Bang Space](../../packages/content/varieties/hj9-big-bang-space.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/hj9-big-bang-space-chilli-seeds/).
+- [Indian Ghost Chocolate](../../packages/content/varieties/indian-ghost.json) · [description du fruit](https://peperhof.be/product/zaden-indian-ghost-chocolate/).
+- [Iscream Scorpion](../../packages/content/varieties/iscream-scorpion.json) · [description du fruit](https://www.barney.dk/products/iscream-scorpion-c-chinense).
+- [Jabba Da Hut](../../packages/content/varieties/jabba-da-hut.json) · [description du fruit](https://www.barney.dk/products/jabba-da-hut-c-chinense).
+- [Joker](../../packages/content/varieties/joker.json) · [description du fruit](https://seaspringseeds.co.uk/shop/vegetable-seeds/sweet-pepper-seeds/joker-sweet-pepper-seed/).
+- [JS Reaper Brains](../../packages/content/varieties/js-reaper-brains.json) · [description du fruit](https://peperhof.be/product/zaden-js-reaper-brains/).
+- [Juma](../../packages/content/varieties/juma.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/1007-semi-juma-yellow.html).
+- [Kaleidoscope](../../packages/content/varieties/kaleidoscope.json) · [description du fruit](https://www.barney.dk/products/kaleidoscope-c-baccatum).
+- [Kaos](../../packages/content/varieties/kaos.json) · [description du fruit](https://www.barney.dk/products/kaos-chili-c-chinense).
+- [Kogi](../../packages/content/varieties/kogi.json) · [description du fruit](https://www.barney.dk/products/kogi-c-annuum).
+- [Kraken](../../packages/content/varieties/kraken.json) · [description du fruit](https://www.barney.dk/products/chili-kraken-scorpion-c-chinense).
+- [Le Diable](../../packages/content/varieties/le-diable.json) · [description du fruit](https://www.passionpiment.com/product-page/piment-le-diable-1).
+- [Lingua di Drago](../../packages/content/varieties/lingua-di-drago.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/1000-semi-lingua-di-drago.html).
+- [Lord Ruthvendo](../../packages/content/varieties/lord-ruthvendo.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/1090-semi-lord-ruthvendo.html).
+- [MA Daisy Cutter](../../packages/content/varieties/ma-daisy-cutter.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/m-a-daisycutter-chilli-seeds/).
+- [Madballz Chocolate x 7 Pot Burgundy](../../packages/content/varieties/madballz-chocolate-7-pot-burgundy.json) · [description du fruit](https://peperhof.be/product/zaden-madballz-chocolate-x-7-pot-burgundy/).
+- [Mahatara Orange](../../packages/content/varieties/mahatara.json) · [description du fruit](https://peperhof.be/product/zaden-mahatara-orange/).
+- [Messicano Biker Billy Yellow](../../packages/content/varieties/messicano-biker-billy.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/1724-semi-messicano-biker-billy-yellow.html).
+- [Mini-Chili (Bonsai-Chili)](../../packages/content/varieties/mini-bonsai.json) · [description du fruit](https://www.kraeuter-und-duftpflanzen.de/pflanzen-saatgut/gagelstrauch-guduchi/gewuerzpaprika-chili/mini-chili-bonsai-chili-saatgut).
+- [MiniGum](../../packages/content/varieties/minigum.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/992-semi-minigum-orange.html).
+- [Mojo Scoundrel](../../packages/content/varieties/mojo-scoundrel.json) · [description du fruit](https://chililovers.nu/produkt/mojo-scoundrel-2-2/).
+- [Monster Naga Brown](../../packages/content/varieties/monster-naga.json) · [description du fruit](https://www.barney.dk/products/monster-naga-brown-c-chinense).
+- [Naga x 7 Pod](../../packages/content/varieties/naga-7-pod.json) · [description du fruit](https://www.barney.dk/products/naga-x-7-pod-c-chinense).
+- [Naga Twister Black](../../packages/content/varieties/naga-twister.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/naga-twister-black-chilli-seeds/).
+- [Naranja](../../packages/content/varieties/naranja.json) · [description du fruit](https://www.barney.dk/products/naranja-chilli).
+- [Nasetto](../../packages/content/varieties/nasetto.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/1091-semi-nasetto.html).

@@ -58,6 +58,24 @@
       "why": {
         "fr": "Rühlemann's écrit des millimètres ; conversion faite ici ; chiffre d'un seul vendeur, aucune mesure indépendante"
       }
+    },
+    "shape": {
+      "text": {
+        "fr": "Très petits fruits rouges, fins et dressés, visibles au-dessus du feuillage."
+      },
+      "tags": [
+        "elongated",
+        "cone"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Rouge sur les photos de Rühlemann."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
     }
   },
   "taste": {
@@ -115,7 +133,9 @@
         "identity",
         "closing",
         "chili.species",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     },
     {
@@ -126,5 +146,8 @@
         "market"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "mini-bonsai/hero.webp"
+  }
 }

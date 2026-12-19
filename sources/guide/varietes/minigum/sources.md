@@ -20,3 +20,8 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 900.000 
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://diavolopiccante.it/semi-peperoncino/992-semi-minigum-orange.html) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Très petit fruit oblong, plissé et terminé par une extrémité arrondie.

@@ -34,6 +34,14 @@
         "yellow"
       ],
       "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Fruit jaune, large et lobé, fini par une pointe courte. Le lot brun est un autre lot commercial."
+      },
+      "tags": [
+        "lantern"
+      ]
     }
   },
   "taste": {},
@@ -119,7 +127,8 @@
         "identity",
         "closing",
         "market.suppliers",
-        "chili.species"
+        "chili.species",
+        "fruit.shape"
       ]
     },
     {
@@ -132,5 +141,8 @@
         "market.suppliers"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "jabba-da-hut/hero.webp"
+  }
 }

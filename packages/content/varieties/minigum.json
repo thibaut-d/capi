@@ -39,7 +39,26 @@
     }
   },
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Très petit fruit oblong, plissé et terminé par une extrémité arrondie."
+      },
+      "tags": [
+        "elongated",
+        "wrinkled"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Orange chez DiavoloPiccante."
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": []
+    }
+  },
   "taste": {
     "aromas": {
       "text": {
@@ -97,8 +116,13 @@
         "taste",
         "identity",
         "chili",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "minigum/hero.webp"
+  }
 }

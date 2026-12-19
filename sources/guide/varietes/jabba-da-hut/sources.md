@@ -31,3 +31,8 @@ Ce que disait la fiche `jabba-da-hutt` : **Jabba Da Hutt Chocolate** = forme bru
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://www.barney.dk/products/jabba-da-hut-c-chinense) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Fruit jaune, large et lobé, fini par une pointe courte. Le lot brun est un autre lot commercial.

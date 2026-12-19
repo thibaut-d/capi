@@ -42,11 +42,20 @@
     },
     "shape": {
       "text": {
-        "fr": "Des fruits anguleux et allongés (Bjarne's : « kantede aflange frugter »)"
+        "fr": "Fruit pendant, charnu et allongé, à extrémité émoussée."
       },
       "tags": [
         "elongated"
       ]
+    },
+    "color": {
+      "text": {
+        "fr": "Rouge à maturité sur la photo de Bjarne’s."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
     }
   },
   "taste": {
@@ -109,8 +118,13 @@
         "identity",
         "closing",
         "chili.species",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "kaleidoscope/hero.webp"
+  }
 }

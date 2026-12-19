@@ -38,11 +38,21 @@
   "fruit": {
     "shape": {
       "text": {
-        "fr": "Des fruits très ridés, d'aspect irrégulier (Red Dragon Seeds : « heavily wrinkled, irregular appearance »)"
+        "fr": "Fruit jaune à lobes larges, souvent un peu aplati."
       },
       "tags": [
+        "round",
         "wrinkled"
       ]
+    },
+    "color": {
+      "text": {
+        "fr": "Jaune vif sur les photos de Red Dragon Seeds."
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": []
     }
   },
   "taste": {
@@ -74,7 +84,10 @@
       "fr": "Associée à l'obtenteur américain Matthew Arthur (MA) (Red Dragon Seeds : « associated with American chilli breeder Matthew Arthur (MA) »)"
     }
   },
-  "lineage": { "family": "ma-daisy-cutter", "role": "parent" },
+  "lineage": {
+    "family": "ma-daisy-cutter",
+    "role": "parent"
+  },
   "sourcesNote": {
     "fr": "Red Dragon Seeds range la page sous « Chinense » et « Super Hot Chilli Seeds » et dit « Capsicum chinense » ; sa rubrique « color » dit « Yellow », non reprise. Aucune SHU ni taille."
   },
@@ -115,8 +128,13 @@
         "identity",
         "closing",
         "chili.species",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "ma-daisy-cutter/hero.webp"
+  }
 }

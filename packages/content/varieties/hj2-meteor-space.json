@@ -27,11 +27,20 @@
   "fruit": {
     "shape": {
       "text": {
-        "fr": "Longs, tordus, en tire-bouchon, paroi mince ; jusqu'à environ 30 cm"
+        "fr": "Long fruit rouge, souvent courbé, avec des plis longitudinaux."
       },
       "tags": [
         "elongated"
       ]
+    },
+    "color": {
+      "text": {
+        "fr": "Rouge à maturité dans le lot de Red Dragon Seeds."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
     }
   },
   "taste": {
@@ -97,8 +106,13 @@
         "identity",
         "closing",
         "chili.species",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "hj2-meteor-space/hero.webp"
+  }
 }

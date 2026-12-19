@@ -41,9 +41,21 @@
     },
     "shape": {
       "text": {
-        "fr": "Des gousses exceptionnellement grandes, tordues ou en tire-bouchon (Red Dragon : « exceptionally large pods », « twisting or corkscrew-like appearance »)"
+        "fr": "Fruit rouge allongé, effilé et un peu ondulé dans le lot de Red Dragon Seeds."
       },
-      "tags": []
+      "tags": [
+        "elongated",
+        "cone"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Rouge sur le sachet de Red Dragon Seeds."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
     }
   },
   "taste": {
@@ -108,8 +120,13 @@
         "identity",
         "closing",
         "chili.species",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "hj9-big-bang-space/hero.webp"
+  }
 }

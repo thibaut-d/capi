@@ -42,11 +42,21 @@
   "fruit": {
     "shape": {
       "text": {
-        "fr": "Un fruit très ridé (DiavoloPiccante : « Frutto molto rugoso »)"
+        "fr": "Fruit étroit et très bosselé, de couleur brun très sombre sur la photo du semencier."
       },
       "tags": [
+        "elongated",
         "wrinkled"
       ]
+    },
+    "color": {
+      "text": {
+        "fr": "Brun très sombre sur la photo de DiavoloPiccante."
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": []
     }
   },
   "taste": {},
@@ -119,8 +129,13 @@
         "identity",
         "closing",
         "chili",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "lord-ruthvendo/hero.webp"
+  }
 }

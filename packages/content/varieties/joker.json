@@ -40,10 +40,23 @@
   "fruit": {
     "shape": {
       "text": {
-        "fr": "Des douzaines, voire des centaines de fruits fins, allongés, à la pointe très aiguë (Sea Spring Seeds : « dozens, if not hundreds », « thin elongated fruit with a very sharp tip »)"
+        "fr": "Fruit étroit, pointu et dressé. Sea Spring Seeds le décrit comme visuellement semblable à son piment Spike."
       },
       "tags": [
-        "elongated"
+        "elongated",
+        "cone"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Rouge à maturité sur les photos de Sea Spring Seeds."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
       ]
     }
   },
@@ -120,8 +133,13 @@
         "identity",
         "closing",
         "chili",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "joker/hero.webp"
+  }
 }

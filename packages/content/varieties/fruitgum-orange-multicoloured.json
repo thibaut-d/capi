@@ -38,6 +38,15 @@
         "orange"
       ],
       "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Fruit noueux et allongé dans le lot Orange Multicoloured. Red Dragon Seeds vend aussi des formes blanches et rouges."
+      },
+      "tags": [
+        "elongated",
+        "wrinkled"
+      ]
     }
   },
   "taste": {},
@@ -123,7 +132,8 @@
       "supports": [
         "forms",
         "closing",
-        "market"
+        "market",
+        "fruit.shape"
       ]
     },
     {
@@ -134,5 +144,8 @@
         "closing"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "fruitgum-orange-multicoloured/hero.webp"
+  }
 }

@@ -49,11 +49,22 @@
   "fruit": {
     "shape": {
       "text": {
-        "fr": "Un aspect monstrueux, avec la petite queue caractéristique du Carolina Reaper (DiavoloPiccante : « aspetto mostruoso », « caratteristica codina del Carolina Reaper »)"
+        "fr": "Fruit très bosselé et allongé, terminé par une pointe crochue."
       },
       "tags": [
+        "elongated",
+        "wrinkled",
         "scorpionTail"
       ]
+    },
+    "color": {
+      "text": {
+        "fr": "Pêche pâle dans le lot Godzilla Reaper Peach de DiavoloPiccante."
+      },
+      "tags": [
+        "peach"
+      ],
+      "sequence": []
     }
   },
   "taste": {},
@@ -123,8 +134,13 @@
         "closing",
         "chili",
         "scores.heat",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "godzilla-reaper/hero.webp"
+  }
 }

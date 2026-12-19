@@ -39,7 +39,27 @@
     }
   },
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Fruit élancé et recourbé, terminé par une pointe."
+      },
+      "tags": [
+        "elongated",
+        "cone"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Jaune orangé dans le lot Yellow de DiavoloPiccante."
+      },
+      "tags": [
+        "yellow",
+        "orange"
+      ],
+      "sequence": []
+    }
+  },
   "taste": {},
   "traits": {},
   "strengths": [],
@@ -93,8 +113,13 @@
         "scores.heat",
         "identity",
         "chili",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "messicano-biker-billy/hero.webp"
+  }
 }

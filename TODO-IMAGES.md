@@ -9149,3 +9149,190 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Piments Embassy Naga rouges, allongés et très ridés.
+
+## Cinquante-neuvième lot de portraits du catalogue · 19 décembre 2026
+
+### fantomas-multicolor/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Fantomas Multicolor violets, foncés et pointus.
+
+### flourescent/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Flourescent Purple orange et rouges sur des tiges violettes.
+
+### fruitgum-orange-multicoloured/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments FruitGum Orange Multicoloured orange, bosselés et allongés.
+
+### fuszer/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Fuszer rouge foncé, lisses, longs et pointus.
+
+### galabert/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Minuscules piments Galabert rouges, ovales, à longs pédoncules.
+
+### ghorpion/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Ghorpion Peach orange, trapus et profondément lobés.
+
+### godzilla-reaper/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Godzilla Reaper Peach couleur pêche, très bosselés et à pointe crochue.
+
+### habareaper/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments HabaReaper rouges, trapus et lobés.
+
+### harold-st-bart/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Harold St. Bart orange, charnus et lobés.
+
+### hj2-meteor-space/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments HJ2 Meteor Space rouges, longs et sinueux.
+
+### hj3-solar-flare-space/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments HJ3 Solar Flare Space orange, très fins et recourbés.
+
+### hj9-big-bang-space/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments HJ9 Big Bang Space rouges, effilés et légèrement ondulés.
+
+### indian-ghost/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Indian Ghost Chocolate brun foncé, plissés et pointus.
+
+### iscream-scorpion/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Iscream Scorpion jaunes, courts et à petite pointe.
+
+### jabba-da-hut/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Jabba Da Hut jaunes, à larges épaules et à pointe courte.
+
+### joker/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments doux Joker rouges et verts, minces, recourbés et dressés.
+
+### js-reaper-brains/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments JS Reaper Brains rouges, trapus et très plissés.
+
+### juma/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Juma Yellow jaunes, oblongs et à pointe arrondie.
+
+### kaleidoscope/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Kaleidoscope rouges et verts, oblongs et pendants.
+
+### kaos/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Kaos rouges, allongés et plissés.
+
+### kogi/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Kogi rouges et verts, longs et très fins.
+
+### kraken/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Kraken brun chocolat, trapus et bosselés.
+
+### le-diable/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Le Diable ambre et brun olive, courts et lisses.
+
+### lingua-di-drago/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Lingua di Drago rouges, étroits et plissés.
+
+### lord-ruthvendo/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Lord Ruthvendo brun très sombre, longs et très bosselés.
+
+### ma-daisy-cutter/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments MA Daisy Cutter jaunes, larges et lobés.
+
+### madballz-chocolate-7-pot-burgundy/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Madballz Chocolate × 7 Pot Burgundy bruns, oblongs et côtelés.
+
+### mahatara/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Mahatara Orange charnus et légèrement lobés.
+
+### messicano-biker-billy/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Messicano Biker Billy Yellow jaune orangé, longs et courbés.
+
+### mini-bonsai/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Mini-Chili Bonsai rouges, fins et dressés au-dessus du feuillage.
+
+### minigum/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments MiniGum Orange très petits, oblongs et plissés.
+
+### mojo-scoundrel/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Mojo Scoundrel ocre et rouge brun, allongés et plissés.
+
+### monster-naga/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Monster Naga Brown bruns, longs et fortement plissés.
+
+### naga-7-pod/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Naga × 7 Pod rouges, lobés et légèrement bosselés.
+
+### naga-twister/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Naga Twister Black très sombres, plissés et terminés en pointe.
+
+### naranja/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Naranja orange, oblongs et pendants.
+
+### nasetto/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Nasetto rouges, ovales et lisses.
