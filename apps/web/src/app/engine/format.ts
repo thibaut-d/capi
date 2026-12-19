@@ -12,13 +12,22 @@ export const appLang = (language: string | undefined): AppLang => (language?.sta
  */
 export const VERDICT_ICON: Record<Verdict, string> = { great: 'verdict-great', good: 'verdict-good', limited: 'verdict-limited', no: 'verdict-no', unknown: 'verdict-unknown' };
 
+const months = {
+  fr: new Intl.DateTimeFormat('fr', { month: 'long' }),
+  en: new Intl.DateTimeFormat('en', { month: 'long' }),
+};
+const conjunctions = {
+  fr: new Intl.ListFormat('fr', { type: 'conjunction' }),
+  en: new Intl.ListFormat('en', { type: 'conjunction' }),
+};
+
 export function fortnightText(t: TFunction, lang: AppLang, f: Fortnight): string {
-  const month = new Intl.DateTimeFormat(lang, { month: 'long' }).format(new Date(2021, f.month - 1, 15));
+  const month = months[lang].format(new Date(2021, f.month - 1, 15));
   return t(`chezMoi.fortnight.${f.half}`, { month });
 }
 
 export function meansText(t: TFunction, lang: AppLang, means: readonly Mean[]): string {
-  return new Intl.ListFormat(lang, { type: 'conjunction' }).format(means.map((m) => t(`chezMoi.means.${m}`)));
+  return conjunctions[lang].format(means.map((m) => t(`chezMoi.means.${m}`)));
 }
 
 /** « Adaptée (estimé) » : le mot du verdict, et la mention quand il repose sur une estimation. */

@@ -5,6 +5,14 @@ const flat = (v: number) => Array(12).fill(v) as number[];
 const lyonTm = [3.6, 4.8, 8.6, 11.8, 15.9, 19.8, 22.4, 22, 17.9, 13.6, 8, 4.4];
 
 describe('climat', () => {
+  it('isole les séries quotidiennes et suit les corrections des températures mensuelles', () => {
+    const months = flat(12);
+    dailySeries(months)[15] = 99;
+    expect(dailySeries(months)[15]).toBe(12);
+    months[0] = 8;
+    expect(dailySeries(months)[15]).toBe(8);
+    expect(dailySeries(flat(12))[15]).toBe(12);
+  });
   it('dailySeries : 365 jours, valeur du mois au 15', () => {
     const s = dailySeries(lyonTm);
     expect(s).toHaveLength(365);

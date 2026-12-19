@@ -20,16 +20,20 @@ export function rankForProfile(entries: RankInput[], city: ClimateCity, profile:
   const unlockIds = new Map<Mean, string[]>();
   let outOfTaste = 0;
   for (const entry of entries) {
-    const judgement = judgeOutdoor(entry.needs, city, profile.means, cfg);
     const heat = entry.scores.heat, taste = entry.scores.taste;
     const missing = (profile.heat && heat === undefined) || (profile.taste && taste === undefined) || (profile.decorative && entry.decorative === undefined);
     const outside = (profile.heat && heat !== undefined && !inBand(heat, profile.heat))
       || (profile.taste && taste !== undefined && (taste < profile.taste[0] || taste > profile.taste[1]))
       || (profile.decorative && entry.decorative !== undefined && entry.decorative < 4);
     if (outside) { outOfTaste++; continue; }
+    const judgement = judgeOutdoor(entry.needs, city, profile.means, cfg);
     const r = { id: entry.id, judgement, entry };
     if (judgement.verdict === 'no' || judgement.verdict === 'unknown') {
-      for (const u of judgement.unlocks) unlockIds.set(u.mean, [...(unlockIds.get(u.mean) ?? []), entry.id]);
+      for (const u of judgement.unlocks) {
+        const ids = unlockIds.get(u.mean);
+        if (ids) ids.push(entry.id);
+        else unlockIds.set(u.mean, [entry.id]);
+      }
       continue;
     }
     (missing ? unknownData : possible).push(r);

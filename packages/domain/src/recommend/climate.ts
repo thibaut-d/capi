@@ -15,7 +15,14 @@ export type ClimateCity = {
 const MONTH_START = [0, 31, 59, 90, 120, 151, 181, 212, 243, 273, 304, 334];
 const MID = MONTH_START.map((d) => d + 15); // jour (0-based) du milieu de chaque mois
 
+// Le classement alterne les minimales et les moyennes d'une même ville pour chaque
+// variété. Deux séries suffisent, y compris quand le repère sud recrée les tableaux.
+const recentSeries: { months: number[]; days: number[] }[] = [];
+
 export function dailySeries(monthly: number[]): number[] {
+  const cached = recentSeries.find(({ months }) =>
+    months.length === monthly.length && months.every((v, i) => Object.is(v, monthly[i])));
+  if (cached) return cached.days.slice();
   const out: number[] = [];
   for (let d = 0; d < 365; d++) {
     // i : index du milieu de mois précédent ; -1 avant le 15 janvier, -2 après le 15 décembre.
@@ -26,6 +33,8 @@ export function dailySeries(monthly: number[]): number[] {
     else { a = i; b = i + 1; ta = MID[i]!; tb = MID[i + 1]!; }
     out.push(monthly[a]! + (monthly[b]! - monthly[a]!) * ((d - ta) / (tb - ta)));
   }
+  recentSeries.unshift({ months: monthly.slice(), days: out.slice() });
+  if (recentSeries.length > 2) recentSeries.pop();
   return out;
 }
 

@@ -1,3 +1,4 @@
+import { memo } from 'react';
 import { GardenPortrait } from '../GardenPortrait';
 import { useTranslation } from 'react-i18next';
 import { pick, type VarietyIndexEntry } from '@capi/content';
@@ -8,7 +9,7 @@ import { VerdictIcon } from '../../components/VerdictIcon';
 import type { Portrait } from '../../../lib/variety-card';
 
 /** Même vignette et même provenance que la carte compacte du catalogue. */
-export function EngineCard({ entry, portrait, line, verdict, level = 3 }: { entry: VarietyIndexEntry; portrait?: Portrait | undefined; line: string; verdict?: Verdict; level?: 2 | 3 }) {
+export const EngineCard = memo(function EngineCard({ entry, portrait, line, verdict, level = 3 }: { entry: VarietyIndexEntry; portrait?: Portrait | undefined; line: string; verdict?: Verdict; level?: 2 | 3 }) {
   const { t, i18n } = useTranslation();
   const lang = appLang(i18n.language);
   const Title = level === 2 ? 'h2' : 'h3';
@@ -30,4 +31,4 @@ export function EngineCard({ entry, portrait, line, verdict, level = 3 }: { entr
       <p className="engine-line">{verdict ? <VerdictIcon verdict={verdict} /> : null}{line}</p>
     </article>
   );
-}
+});
