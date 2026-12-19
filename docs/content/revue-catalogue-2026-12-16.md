@@ -1198,3 +1198,20 @@ Le portrait du Deadpool suit la forme rouge documentée par Texas Hot Peppers et
 - [Frankenstein BBG](../../packages/content/varieties/frankenstein-bbg.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/frankenstein-bbg-chilli-seeds/).
 - [Halloween Black and Orange Thai](../../packages/content/varieties/halloween-black-and-orange-thai.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/halloween-black-and-orange-thai-chilli-seeds/).
 - [Hawaiian Sweet Hot](../../packages/content/varieties/hawaiian-sweet-hot.json) · [description du fruit](https://www.reimerseeds.com/hawaiian-sweet-hot-pepper-seeds).
+
+## Cinquante et unième lot · 19 décembre 2026
+
+8 portraits générés ajoutés et signalés sur les fiches. Les photos commerciales consultées servent de référence morphologique. 1177 variétés sur 1417 disposent directement d’un portrait.
+
+Sur les 240 fiches de variétés sans portrait direct, 239 laissent au moins un repère du fruit à documenter. La fiche de PI 260567 renseigne les trois repères, avec une identité commerciale qui reste à confirmer.
+
+Le catalogue de l’obtenteur précise l’espèce et les deux couleurs mûres du Jalapearl. Les origines italiennes données pour le Melrose divergent selon les semenciers.
+
+- [Daybreaker](../../packages/content/varieties/daybreaker.json) · [description du fruit](https://peppermerchant.net/products/daybreaker).
+- [Indonesian Variegated x Sweet Sunshine](../../packages/content/varieties/indonesian-vareigated-sweet-sunshine.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/indonesian-vareigated-x-sweet-sunshine-chilli-seeds/).
+- [Jalahot F1](../../packages/content/varieties/jalahot.json) · [description du fruit](https://www.semo.cz/en/wp-content/uploads/download/semo-profi-vegetable-seeds-catalog-2020.pdf#page=47).
+- [Jalapearl](../../packages/content/varieties/jalapearl.json) · [description du fruit](https://diavolopiccante.it/content/545-jalapearl).
+- [Kobold F1](../../packages/content/varieties/kobold-f1.json) · [description du fruit](https://www.samenhaus.de/paprikasamen-rote-topfpaprika-kobold-von-quedlinburger-saatgut/a-531979).
+- [Little Blue](../../packages/content/varieties/little-blue.json) · [description du fruit](https://grainesdefolie.com/piments/3271-piment-little-blue.html).
+- [Melrose](../../packages/content/varieties/melrose.json) · [description du fruit](https://store.underwoodgardens.com/Melrose-Pepper-Capsicum-annuum/productinfo/V1106/).
+- [Murasaki](../../packages/content/varieties/murasaki.json) · [description du fruit](https://www.fermedesaintemarthe.com/products/poivron-murasaki-purple-ab).

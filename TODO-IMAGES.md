@@ -8598,3 +8598,45 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Petits piments Hawaiian Sweet Hot coniques et dressés, rouges et vert clair.
+
+## Cinquante et unième lot de portraits du catalogue · 19 décembre 2026
+
+### daybreaker/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Daybreaker ronds, pourpres et rouges, aux stries orangées.
+
+### indonesian-vareigated-sweet-sunshine/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Fruits longs et pointus, jaune orangé, du croisement Indonesian Variegated × Sweet Sunshine.
+
+### jalahot/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Fruits Jalahot F1 cylindriques, rouges et vert foncé, à légères craquelures.
+
+### jalapearl/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Jalapearl lisses à bout arrondi, rouge, vert sombre et violet presque noir.
+
+### kobold-f1/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits poivrons Kobold F1 cubiques et lobés, verts et rouges sur le plant.
+
+### little-blue/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petites gousses Little Blue violet pourpre, coniques et dressées.
+
+### melrose/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivrons Melrose rouges et allongés, légèrement courbés.
+
+### murasaki/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivrons Murasaki fins et allongés, violet foncé et rouge sombre.

@@ -10,3 +10,8 @@
 - [Melrose — Baker Creek Heirloom Seeds](https://www.rareseeds.com/pepper-sweet-melrose) — D. Droits **inspiration seule**.
 
 Baker Creek décrit un annuum doux à frire, rouge à maturité, également consommé cru. Le semencier raconte son trajet depuis Belsito en Calabre vers Melrose Park. Il annonce 70 à 80 jours sans préciser le départ.
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://store.underwoodgardens.com/Melrose-Pepper-Capsicum-annuum/productinfo/V1106/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Terroir Seeds décrit un fruit allongé et légèrement courbe, à peau fine. La base Cornell indique des fruits à maturité rouge franc. Les semenciers divergent sur la localité italienne d’origine.

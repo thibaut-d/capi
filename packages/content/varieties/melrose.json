@@ -24,6 +24,29 @@
       "sequence": [
         "red"
       ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Fruit allongé, fuselé et légèrement courbé, à la peau fine et un peu ridée."
+      },
+      "tags": [
+        "elongated",
+        "wrinkled"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        10,
+        15
+      ],
+      "text": {
+        "fr": "De 10 à 15 cm de long selon Terroir Seeds."
+      },
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Terroir Seeds indique 4 à 6 pouces. La base Cornell indique 4 pouces."
+      }
     }
   },
   "taste": {
@@ -61,7 +84,7 @@
   },
   "identity": {
     "origin": {
-      "fr": "De Calabre à Melrose Park, dans l’Illinois"
+      "fr": "D’Italie à Melrose Park, dans l’Illinois. Baker Creek cite la Calabre et Terroir Seeds, la Campanie."
     }
   },
   "market": {
@@ -96,6 +119,28 @@
         "closing",
         "traits.maturationDays"
       ]
+    },
+    {
+      "title": "Terroir Seeds — Melrose sweet pepper",
+      "url": "https://store.underwoodgardens.com/Melrose-Pepper-Capsicum-annuum/productinfo/V1106/",
+      "supports": [
+        "fruit.shape",
+        "fruit.color",
+        "fruit.sizeCm",
+        "identity"
+      ]
+    },
+    {
+      "title": "Cornell Cooperative Extension — Melrose",
+      "url": "https://vegvariety.cce.cornell.edu/main/detail.php?filterBy=&variety_id=4047",
+      "supports": [
+        "fruit.sizeCm",
+        "fruit.color",
+        "identity"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "melrose/hero.webp"
+  }
 }

@@ -20,3 +20,8 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chi
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://www.samenhaus.de/paprikasamen-rote-topfpaprika-kobold-von-quedlinburger-saatgut/a-531979) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Sluis Garden décrit un petit poivron doux de 50 à 70 g. Samenhaus et le catalogue Voltz décrivent des fruits cubiques, verts puis rouges.

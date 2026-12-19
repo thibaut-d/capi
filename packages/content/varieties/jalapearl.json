@@ -42,7 +42,26 @@
     }
   },
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Fruit allongé à bout arrondi, à peau très lisse. DiavoloPiccante annonce jusqu’à 5 cm de long."
+      },
+      "tags": [
+        "elongated"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Vert au départ, puis rouge ou presque noir à maturité selon le fruit."
+      },
+      "tags": [
+        "red",
+        "black"
+      ],
+      "sequence": []
+    }
+  },
   "taste": {
     "aromas": {
       "text": {
@@ -62,7 +81,7 @@
     }
   },
   "sourcesNote": {
-    "fr": "DiavoloPiccante l'étiquette « Ibrido F1 » ; sa page ne nomme pas l'espèce. Onglet « Dettagli » relu : mêmes informations."
+    "fr": "La page encyclopédique de DiavoloPiccante précise que ce croisement de Jalapeño et Black Pearl est un Capsicum annuum. Elle décrit une sélection encore variable, aux fruits mûrs rouges ou noirs."
   },
   "market": {
     "stability": "f1",
@@ -77,7 +96,7 @@
     "tier": "specialty"
   },
   "chili": {
-    "species": "other",
+    "species": "annuum",
     "scovilleShu": {
       "range": [
         15000,
@@ -119,6 +138,19 @@
         "chili",
         "market"
       ]
+    },
+    {
+      "title": "DiavoloPiccante — Jalapearl",
+      "url": "https://diavolopiccante.it/content/545-jalapearl",
+      "supports": [
+        "fruit.shape",
+        "fruit.color",
+        "chili.species",
+        "identity"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "jalapearl/hero.webp"
+  }
 }

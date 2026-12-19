@@ -20,3 +20,8 @@ Espèce annoncée : non annoncée — à confirmer. SHU annoncés : 15.000 SHU (
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://www.semo.cz/en/wp-content/uploads/download/semo-profi-vegetable-seeds-catalog-2020.pdf#page=47) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- SEMO décrit un jalapeño cylindrique à chair épaisse et à fines craquelures, d’environ 7 cm sur 3 cm. Les fruits mûrs rougissent.
