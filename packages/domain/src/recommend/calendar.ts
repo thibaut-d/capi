@@ -1,7 +1,7 @@
 // Le calendrier (spec moteur § 7.3) : en quinzaines, dans le repère local de la ville.
 import { dailySeries, fromNorthFrame, toNorthFrame, type ClimateCity } from './climate';
-import { seasonNeedGdd, seasonWindow } from './outdoor';
-import type { EngineConfig, Mean, Needs } from './types';
+import { judgeOutdoor, seasonNeedGdd, seasonWindow } from './outdoor';
+import type { EngineConfig, Mean, Means, Needs } from './types';
 
 export type Fortnight = { month: number; half: 1 | 2 };
 export type Calendar = { sow: Fortnight; plantOut: Fortnight | null; firstFruit: Fortnight | null; bringIn: Fortnight | null; estimated: boolean };
@@ -21,7 +21,8 @@ export function calendarFor(needs: Needs, city: ClimateCity, used: Mean[], cfg: 
   if (!need || !w) return null;
   const c = toNorthFrame(city);
   const local = (d: number) => toFortnight(fromNorthFrame(city, d));
-  const seedling = cfg.season.seedlingAgeDays + (means.earlyStart ? cfg.earlyStart.extraSeedlingDays : 0);
+  const secondYear = means.overwinter && needs.overwinter?.value;
+  const seedling = cfg.season.seedlingAgeDays + (means.earlyStart && !secondYear ? cfg.earlyStart.extraSeedlingDays : 0);
   const base = needs.lateSeason?.value ? cfg.lateSeason.gddBaseC : cfg.season.gddBaseC;
   const gain = means.shelter ? cfg.shelter.tempGainC : 0;
   const tm = dailySeries(c.tm);
@@ -31,7 +32,8 @@ export function calendarFor(needs: Needs, city: ClimateCity, used: Mean[], cfg: 
     if (sum >= need[0]) { fruit = d; break; }
   }
   const noFrost = w.basis === 'none';
-  const estimated = (needs.season?.basis ?? needs.overwinter?.basis) === 'estimated' || w.basis === 'estimated';
+  const basis = secondYear ? needs.overwinter?.basis : needs.season?.basis;
+  const estimated = !!means.shelter || !!(means.earlyStart && !secondYear) || basis === 'estimated' || w.basis === 'estimated';
   return {
     sow: local(noFrost ? w.start : w.start - seedling),
     plantOut: noFrost ? null : local(w.start),
@@ -39,4 +41,13 @@ export function calendarFor(needs: Needs, city: ClimateCity, used: Mean[], cfg: 
     bringIn: means.overwinter && !noFrost ? local(w.end - 14) : null,
     estimated,
   };
+}
+
+/** Mêmes moyens que la fiche. Conserver le rappel de protection des plants déjà présents. */
+export function reminderCalendar(needs: Needs, city: ClimateCity, owned: Means, cfg: EngineConfig): Calendar | null {
+  const judgement = judgeOutdoor(needs, city, owned, cfg);
+  const calendar = calendarFor(needs, city, judgement.means, cfg);
+  if (!calendar || !owned.overwinter || calendar.bringIn) return calendar;
+  const winter = calendarFor(needs, city, [...judgement.means, 'overwinter'], cfg);
+  return { ...calendar, bringIn: winter?.bringIn ?? null };
 }

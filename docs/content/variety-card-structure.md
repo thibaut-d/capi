@@ -182,6 +182,13 @@ doit pouvoir contrôler les différences et la solidité de chaque rapprochement
    croisements écartés. Les exclure des chiffres. Les cas non tranchés restent
    dans les notes de travail. Terminer par les sources et leurs limites.
 
+Le contrat de publication est [familySchema](../../packages/content/schemas/family.ts).
+Chaque JSON de `packages/content/families` porte un identifiant distinct des
+variétés, le nom, le résumé, les différences, la liste sans doublons et un cas
+à distinguer avec son motif. Les mesures et leurs sources restent sur les
+fiches membres. Les noms, descriptions et motifs suivent la règle de langue
+des fiches. Aucun seuil de publication automatique.
+
 La liste des membres fait foi dans les deux sens. La fiche de variété renvoie
 à chaque famille qui la cite. Le couple parent et variante de `lineage` reste
 indépendant. Un membre comme Rocoto Turbo Pube peut avoir une famille sans

@@ -1,14 +1,17 @@
 ---
 import { getCollection } from 'astro:content';
 import type { GetStaticPaths } from 'astro';
-import { pick, type Crop, type Family, type ImageEntry, type Lang, type Variety } from '@capi/content';
+import { pick, type Crop, type ImageEntry, type Lang, type Variety } from '@capi/content';
 import Base from '../../../../layouts/Base.astro';
+import ImageCredit from '../../../../ui/astro/ImageCredit.astro';
 import CardGrid from '../../../../ui/astro/CardGrid.astro';
 import Text from '../../../../ui/astro/Text.astro';
 import VarietyCard from '../../../../ui/astro/VarietyCard.astro';
 import { t } from '../../../../i18n/ui';
 import { fill } from '../../../../lib/fiche';
 import { varietyCardProps, type CardContext } from '../../../../lib/variety-card';
+import { CatalogueFilters } from '../../../../app/islands/CatalogueFilters';
+import { catalogueFilterLabels } from '../../../../lib/catalogue-filter-labels';
 import { families } from '../../../../lib/families';
 
 export const getStaticPaths = (async () => {
@@ -19,7 +22,7 @@ export const getStaticPaths = (async () => {
 }) satisfies GetStaticPaths;
 
 const { lang } = Astro.params as { lang: Lang };
-const { family } = Astro.props as { family: Family };
+const { family } = Astro.props as { family: typeof families[number] };
 const T = t(lang);
 const name = pick(family.name, lang);
 const varieties = (await getCollection('varieties')).map((entry) => entry.data as Variety);
@@ -27,19 +30,66 @@ const members = family.members.flatMap((id) => {
   const variety = varieties.find((entry) => entry.id === id);
   return variety ? [variety] : [];
 });
+const excluded = varieties.find(v => v.id === family.distinction.variety)!;
+const number = new Intl.NumberFormat(lang);
+const ranges = (get: (v: Variety) => number[] | undefined, unit: string) => {
+  const values = members.flatMap(v => {
+    const range = get(v);
+    return range ? [{ v, range }] : [];
+  });
+  if (!values.length) return null;
+  const low = values.reduce((a,b) => a.range[0]! <= b.range[0]! ? a : b);
+  const high = values.reduce((a,b) => a.range[1]! >= b.range[1]! ? a : b);
+  return {
+    text: fill(T('familyRange'), {
+      low: number.format(low.range[0]!), high: number.format(high.range[1]!), unit,
+      known: number.format(values.length), total: number.format(members.length),
+    }),
+    sources: low.v === high.v ? [low.v] : [low.v, high.v],
+  };
+};
+const measures = [
+  { label: T('height'), value: ranges(v => v.plant?.heightCm?.range, 'cm') },
+  { label: T('familyHeat'), value: ranges(v => v.chili?.scovilleShu?.range, 'SHU') },
+];
 const crops = (await getCollection('crops')).map((entry) => entry.data as Crop);
 const images = (await getCollection('images')).map((entry) => entry.data as ImageEntry);
 const ctx = (variety: Variety): CardContext => ({ lang, T, crop: crops.find((crop) => crop.id === variety.crop)!, images, level: 2 });
+const portraits = members.map(v => varietyCardProps(v, ctx(v))).filter(card => card.image).slice(0, 3);
 ---
 
-<Base lang={lang} title={fill(T('familyTitle'), { name })} description={T('familyLead')} indexable wide>
+<Base lang={lang} title={fill(T('familyTitle'), { name })} description={pick(family.summary, lang)} indexable wide>
   <header class="page-header">
-    <Text variant="display" as="h1">{fill(T('familyTitle'), { name })}</Text>
-    <Text variant="body">{T('familyLead')}</Text>
+    <p class="text-muted">{T('familyKicker')}</p>
+    <Text variant="display" as="h1">{name}</Text>
+    {portraits.length > 0 && <div class="family-portraits">
+      {portraits.map(card => <a href={card.href} aria-label={card.name}>
+        <img src={card.image} width={card.imageWidth} height={card.imageHeight} alt={card.imageAlt} />
+        {card.creditLabel && <ImageCredit label={card.creditLabel} />}
+      </a>)}
+    </div>}
+    <Text variant="body">{pick(family.summary, lang)}</Text>
   </header>
+  <details class="setup-height">
+    <summary>{T('familySpread')}</summary>
+    <Text variant="body">{pick(family.differences, lang)}</Text>
+    {measures.map(({label, value}) => value && <p><strong>{label}</strong> {value.text}<br />
+      {value.sources.map((v, i) => <>{i > 0 && ' · '}<a href={`/${lang}/varietes/${v.id}/`}>{pick(v.name, lang)}</a></>)}
+    </p>)}
+    <p class="text-muted">{T('familyCaution')}</p>
+  </details>
+  <div class="catalogue-filters-slot"><CatalogueFilters client:only="react" lang={lang} members={family.members} labels={catalogueFilterLabels(T)} /></div>
   <div data-catalogue-source>
     <CardGrid>
       {members.map((variety) => <VarietyCard {...varietyCardProps(variety, ctx(variety))} />)}
     </CardGrid>
   </div>
+  <p>{pick(family.distinction.reason, lang)} <a href={`/${lang}/varietes/${excluded.id}/`}>{pick(excluded.name, lang)}</a></p>
 </Base>
+
+<style>
+  .family-portraits { display: flex; gap: var(--space-xs); width: 100%; max-width: 38rem; }
+  .family-portraits a { position: relative; flex: 1; min-width: 0; }
+  .family-portraits img { width: 100%; aspect-ratio: 1; height: auto; object-fit: cover; display: block; }
+  .family-portraits :global(.image-credit) { right: .15rem; bottom: .15rem; max-width: calc(100% - .3rem); }
+</style>

@@ -270,6 +270,14 @@ export function validateContent(c: Content, opts: ValidateOptions): ValidateResu
   const errors: string[] = []; const warnings: string[] = [];
   const provenance: Provenance = { sourced: 0, estimated: 0, unsourced: 0 };
   const pageIds = new Set(c.pages.map((p) => p.id)); const varietyIds = new Set(c.varieties.map((v) => v.id));
+  const familyIds = new Set<string>();
+  for (const f of c.families ?? []) {
+    if (familyIds.has(f.id) || varietyIds.has(f.id)) errors.push(`famille ${f.id} : identifiant en double`);
+    familyIds.add(f.id);
+    for (const member of [...f.members, f.distinction.variety]) {
+      if (!c.varieties.some(v => v.id === member && v.kind === 'variety')) errors.push(`famille ${f.id} : variété absente ${member}`);
+    }
+  }
   const glossaryIds = new Set(c.glossary.map((g) => g.id));
   const thingIds = new Set(c.things.map((t) => t.id)); const organismIds = new Set(c.organisms.map((o) => o.id));
   const breederIds = new Set(opts.refs.breeders.map((b) => b.id));

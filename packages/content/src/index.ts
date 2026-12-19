@@ -14,7 +14,9 @@ import type { Organism } from '../schemas/organism';
 import type { SetupModel } from '../schemas/setup-model';
 import type { DoctorEntry, DoctorGroup, DoctorSymptom } from '../schemas/doctor';
 
-export type Content = { crops: Crop[]; varieties: Variety[]; pages: Page[]; paths: Path[]; glossary: GlossaryTerm[]; images: ImageEntry[]; setups: SetupModel[]; things: Thing[]; organisms: Organism[]; doctor: DoctorEntry[]; chapters: Chapter[] };
+import type { PublishedFamily } from '../schemas/family';
+
+export type Content = { families?: PublishedFamily[]; crops: Crop[]; varieties: Variety[]; pages: Page[]; paths: Path[]; glossary: GlossaryTerm[]; images: ImageEntry[]; setups: SetupModel[]; things: Thing[]; organisms: Organism[]; doctor: DoctorEntry[]; chapters: Chapter[] };
 export const pick = (text: LocalizedText, lang: Lang): string => text[lang] ?? text.fr;
 export type { Lang, LocalizedText, Variety, Page, Path, Chapter, GlossaryTerm, Crop, ImageEntry, SetupModel, Thing, Organism, DoctorEntry, DoctorGroup, DoctorSymptom };
 export { LANGS, localizedText } from '../schemas/common';

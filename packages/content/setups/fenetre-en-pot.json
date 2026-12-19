@@ -1,0 +1,33 @@
+{
+  "id": "fenetre-en-pot",
+  "name": {
+    "fr": "Fenêtre en pot",
+    "en": "Windowsill pot"
+  },
+  "description": {
+    "fr": "Un pot de terreau sur un rebord ensoleillé. Surveille la température près des feuilles. La récolte reste incertaine sans lampe.",
+    "en": "A pot of potting mix on a sunny sill. Check the temperature near the leaves. A harvest is uncertain without a lamp."
+  },
+  "blocks": {
+    "schemaVersion": 1,
+    "location": {
+      "kind": "window"
+    },
+    "environment": {
+      "kind": "openRoom"
+    },
+    "light": {
+      "sources": [
+        {
+          "kind": "window"
+        }
+      ]
+    },
+    "container": {
+      "kind": "pot"
+    },
+    "growingMedia": [
+      "pottingMix"
+    ]
+  }
+}

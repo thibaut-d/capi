@@ -4,6 +4,7 @@
 // l'entrée navigateur `@capi/content` (pick, LANGS, types, index léger).
 import { readdirSync, readFileSync } from 'node:fs';
 import { z } from 'zod';
+import { familySchema } from '../schemas/family';
 import { cropSchema } from '../schemas/crop';
 import { varietySchema, type Variety } from '../schemas/variety';
 import { pageSchema } from '../schemas/page';
@@ -76,6 +77,7 @@ let cache: Content | undefined;
 export function loadContent(): Content {
   if (cache) return cache;
   const content: Content = {
+    families: loadDir('families', familySchema),
     crops: loadDir('crops', cropSchema), varieties: loadDir('varieties', varietySchema), pages: loadDir('pages', pageSchema),
     paths: loadDir('paths', pathSchema), glossary: loadDir('glossary', glossarySchema), setups: loadDir('setups', setupModelSchema),
     things: loadDir('things', thingSchema), organisms: loadDir('organisms', organismSchema),

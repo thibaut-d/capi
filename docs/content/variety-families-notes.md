@@ -161,3 +161,15 @@ vient d’une sélection de Habanero Giant White d’après son obtenteur Gorol 
 
 Contrôle éditorial — l’attribution de Brain Strain à un sélectionneur précis
 reste à confirmer. Ne pas la présenter comme acquise.
+
+## Passage du premier groupe 7 Pot en pilote · 19 décembre
+
+La [fiche 7 Pot](../../packages/content/families/7-pot.json) reprend uniquement
+les sept types et sélections de la première ligne du tri. La localisation de
+Chaguanas et la diversité des fruits viennent de sa notice, la couleur de Douglah
+et les plis de Brain Strain des leurs. Voir les liens du brouillon ci-dessus.
+Pour Rennie, le texte du brouillon donnait des annonces partielles. La fiche
+actuelle retient une borne haute plus large, à 1 400 000 SHU. Les fourchettes
+publiées se recalculent à partir des fiches, sans ressaisir les annonces.
+La liste n’établit ni une généalogie ni un seuil automatique de publication.
+Le brouillon Rocoto reste à part pendant le tri des synonymes et des hybrides.

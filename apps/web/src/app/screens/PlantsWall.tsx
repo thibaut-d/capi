@@ -4,7 +4,7 @@ import { useTranslation } from 'react-i18next';
 // Le lien vers une plante passe par le routeur client : `/app/plantes/<id>` n'a pas de page sur le
 // serveur et donnait « Page introuvable » tant que le service worker ne contrôlait pas la page.
 import { Link } from '@tanstack/react-router';
-import { calendarFor, plantAgeDays, reminderLine, type GardenCalendar, type PhotoRepo, type Plant, type Seed, type SeedRepo } from '@capi/domain';
+import { reminderCalendar, plantAgeDays, reminderLine, type GardenCalendar, type PhotoRepo, type Plant, type Seed, type SeedRepo } from '@capi/domain';
 import { gardenRepo, photoRepo } from '../repos';
 import { useEngine } from '../engine/useEngine';
 
@@ -29,12 +29,16 @@ export function PlantsWall({ plants, photos = photoRepo, seedsRepo = gardenRepo,
   const varieties = useMemo(() => new Map((engine.data?.varieties ?? []).map((variety) => [variety.id, variety])), [engine.data]);
   const calendars = useMemo<GardenCalendar[]>(() => {
     if (!engine.city || !engine.data) return [];
-    const means = Object.entries(engine.profile?.means ?? {}).filter(([, enabled]) => enabled).map(([mean]) => mean as 'earlyStart' | 'shelter' | 'overwinter');
-    return engine.data.varieties.flatMap((variety) => {
-      const calendar = calendarFor(variety.needs, engine.city!, means, engine.data!.engine);
-      return calendar ? [{ varietyId: variety.id, calendar }] : [];
+    const owned = engine.profile?.means ?? {};
+    const ids = new Set([...seeds.map(s => s.varietyId), ...active.map(p => p.varietyId)]);
+    return engine.data.varieties.filter(v => ids.has(v.id)).flatMap((variety) => {
+      const city = engine.city!;
+      const cfg = engine.data!.engine;
+      const calendar = reminderCalendar(variety.needs, city, owned, cfg);
+      if (!calendar) return [];
+      return [{ varietyId: variety.id, calendar }];
     });
-  }, [engine.city, engine.data, engine.profile]);
+  }, [engine.city, engine.data, engine.profile, seeds, active]);
   const reminder = reminderLine(seeds, active, calendars, now);
   const names = usePlantNames(active);
 

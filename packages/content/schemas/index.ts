@@ -13,3 +13,4 @@ export * from './images';
 export * from './refs';
 export * from './supplier';
 export * from './setup-model';
+export * from './family';

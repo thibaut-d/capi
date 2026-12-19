@@ -1,0 +1,33 @@
+{
+  "id": "balcon-en-pot",
+  "name": {
+    "fr": "Balcon en pot",
+    "en": "Balcony pot"
+  },
+  "description": {
+    "fr": "Un pot de terreau au soleil, sans lampe. Vérifie le pot chaque jour et deux fois par temps chaud, sec ou venteux.",
+    "en": "A pot of potting mix in sunlight, without a lamp. Check it daily and twice a day in hot, dry or windy weather."
+  },
+  "blocks": {
+    "schemaVersion": 1,
+    "location": {
+      "kind": "balcony"
+    },
+    "environment": {
+      "kind": "openAir"
+    },
+    "light": {
+      "sources": [
+        {
+          "kind": "sun"
+        }
+      ]
+    },
+    "container": {
+      "kind": "pot"
+    },
+    "growingMedia": [
+      "pottingMix"
+    ]
+  }
+}

@@ -23,13 +23,16 @@ remettent pas en cause les décisions déjà prises.
   croisés avec les catalogues. [33 fiches 7 Pot triées](docs/content/variety-families-notes.md).
   Rocoto recoupé par espèce, 52 candidats et un hybride à part. Le 19 décembre,
   neuf formes de couleur repérées sur cinq fiches. Poursuivre le contrôle des
-  synonymes et des hybrides. Deux brouillons rédigés. Les liens retour suivent
-  désormais la liste des membres. Tester les deux pilotes publiables avec leurs filtres.
+  synonymes et des hybrides avant de publier le pilote Rocoto.
+  - [x] Premier pilote 7 Pot le 19 décembre. Sept membres, liens retour,
+    fourchettes calculées, portraits et filtres limités au groupe en français et anglais.
 - [ ] **Assistant de culture** — [trois cas et parcours proposé](docs/product/parcours-2026-12-18.md).
   Le 19 décembre, ordre validé par le propriétaire dans la [spécification](docs/superpowers/specs/2026-09-17-setup-advisor-design.md).
   - [x] Proposer le parcours facultatif lieu, place, contraintes avec retour et
     vérification avant enregistrement. Première contrainte traitée, la lumière.
-  - [ ] Comparer plusieurs modèles documentés, puis intégrer le budget,
+  - [x] Comparer quatre modèles documentés par le matériel et les gestes
+    de culture. Le choix reste explicite et préserve le nom.
+  - [ ] Intégrer le budget,
     le temps disponible et les concessions sans modifier les choix verrouillés.
   - [x] Le 19 décembre, retirer les dimensions arbitraires du modèle d’étagère.
     Demander la hauteur disponible si elle est connue. Permettre de corriger
@@ -46,10 +49,13 @@ remettent pas en cause les décisions déjà prises.
   Le 19 décembre, [quatre sources relues](docs/content/semis-lumiere-notes.md).
   Avance au semis et crédit thermique visibles. Estimation signalée quand le calcul
   utilise ce crédit. Poursuivre les essais comparables avant de recalibrer les seuils.
+  - [x] Aligner les rappels de semis et de sortie sur les moyens retenus par
+    la fiche, conserver le rappel de rentrée et signaler les dates estimées.
 - [ ] **Traductions** — sept étapes de Commencer traduites, textes et descriptions
   des images inclus. Le 19 décembre, 97 textes anglais ajoutés aux quatre variétés
-  proposées et 12 articles liés dotés de titres et résumés anglais. Continuer par
-  leurs écrans, les justifications des notes et les libellés des sources.
+  proposées et 12 articles liés dotés de titres et résumés anglais. Les cinq
+  écrans de Récolter régulièrement et les deux descriptions d’images sont traduits.
+  Continuer par les onze autres articles, les justifications des notes et les sources.
 
 ## Feuille de route validée le 2026-12-13
 

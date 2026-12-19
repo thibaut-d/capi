@@ -1,0 +1,33 @@
+{
+  "id": "jardin-pleine-terre",
+  "name": {
+    "fr": "Jardin en pleine terre",
+    "en": "Garden bed"
+  },
+  "description": {
+    "fr": "Un coin de jardin au soleil, sans pot ni lampe. Surveille la pluie pour ajuster les arrosages.",
+    "en": "A sunny garden bed with no pot or lamp. Watch the rainfall to adjust watering."
+  },
+  "blocks": {
+    "schemaVersion": 1,
+    "location": {
+      "kind": "garden"
+    },
+    "environment": {
+      "kind": "openAir"
+    },
+    "light": {
+      "sources": [
+        {
+          "kind": "sun"
+        }
+      ]
+    },
+    "container": {
+      "kind": "ground"
+    },
+    "growingMedia": [
+      "ground"
+    ]
+  }
+}

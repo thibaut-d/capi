@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { calendarFor, toFortnight } from '../src/recommend/calendar';
+import { calendarFor, reminderCalendar, toFortnight } from '../src/recommend/calendar';
 import { brest, cfg, lyon, rocoto, standard, tropical } from './fixtures';
 
 describe('calendrier', () => {
@@ -34,4 +34,20 @@ describe('calendrier', () => {
   it('sans besoin saison : null', () => {
     expect(calendarFor({}, lyon, [], cfg)).toBeNull();
   });
+});
+
+it('signale les dates sous abri ou sous lampe et respecte le besoin de deuxième année', () => {
+  expect(calendarFor(standard, lyon, [], cfg)?.estimated).toBe(false);
+  expect(calendarFor(standard, lyon, ['earlyStart'], cfg)?.estimated).toBe(true);
+  expect(calendarFor(standard, lyon, ['shelter'], cfg)?.estimated).toBe(true);
+  const perennial = { ...standard, overwinter: rocoto.overwinter };
+  const winter = calendarFor(perennial, lyon, ['overwinter'], cfg);
+  expect(winter?.estimated).toBe(true);
+  expect(calendarFor(perennial, lyon, ['overwinter', 'earlyStart'], cfg)).toEqual(winter);
+});
+
+it('ne décale pas le semis pour une lampe ou un abri superflus et conserve le rappel de rentrée', () => {
+  const reminder = reminderCalendar(standard, lyon, { earlyStart: true, shelter: true, overwinter: true }, cfg);
+  expect(reminder?.sow).toEqual(calendarFor(standard, lyon, [], cfg)?.sow);
+  expect(reminder?.bringIn).toBeTruthy();
 });

@@ -50,6 +50,7 @@ export type CatalogueFilterLabels = {
 };
 
 type Props = {
+  members?: string[];
   lang: string;
   labels: CatalogueFilterLabels;
   loadData?: () => Promise<CatalogueData>;
@@ -96,7 +97,7 @@ const homeBadge = (verdict: Verdict, word: string): Node[] => {
   return [icon, document.createTextNode(word)];
 };
 
-export function CatalogueFilters({ lang, labels, loadData = defaultLoadData, pageSize = PAGE_SIZE, loadCards = loadAllCards }: Props) {
+export function CatalogueFilters({ lang, labels, members, loadData = defaultLoadData, pageSize = PAGE_SIZE, loadCards = loadAllCards }: Props) {
   const initial = typeof window === 'undefined' ? { filters: {}, sort: 'taste' as SortKey } : queryToFilters(window.location.search);
   const [filters, setFilters] = useState<FilterState>(initial.filters);
   const [sort, setSort] = useState<SortKey>(initial.sort);
@@ -189,7 +190,8 @@ export function CatalogueFilters({ lang, labels, loadData = defaultLoadData, pag
   }, [data, city]);
 
   const result = useMemo(() => {
-    const all = data?.varieties ?? [];
+    const index = data?.varieties ?? [];
+    const all = members ? index.filter(v => members.includes(v.id)) : index;
     let candidates = all;
     if (query.trim().length >= 2) {
       const ids = new Set(searchVarieties(toSearchEntries(all), query, all.length).hits.map((hit) => hit.id));
@@ -205,7 +207,7 @@ export function CatalogueFilters({ lang, labels, loadData = defaultLoadData, pag
     const unknown = sortCatalogue(filtered.unknown.filter(possibleAtHome), sort, (item) => item.name[lang as 'fr' | 'en'] ?? item.name.fr, lang);
     const homeHidden = homeOnly ? filtered.shown.length + filtered.unknown.length - shown.length - unknown.length : 0;
     return { shown, unknown, hiddenCount: filtered.hiddenCount + homeHidden, candidates };
-  }, [data, query, filters, sort, lang, homeOnly, judgements]);
+  }, [data, members, query, filters, sort, lang, homeOnly, judgements]);
 
   useEffect(() => {
     // Tant que l'index n'est pas là, aucune carte n'est « hors filtres » : les cartes du serveur restent

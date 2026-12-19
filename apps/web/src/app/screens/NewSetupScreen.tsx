@@ -41,6 +41,24 @@ export function NewSetupScreen() {
   return (
     <section className="stack" aria-labelledby="new-setup-title">
       <h1 id="new-setup-title" className="text-display">{t('app.newSetup')}</h1>
+      {models.length > 1 && <details className="setup-height">
+        <summary>{t('setupForm.compare')}</summary>
+        <div className="stack">
+          <p className="text-muted">{t('setupForm.comparisonLimits')}</p>
+          {models.map(m => <div key={m.id} className="card">
+            <h2 className="text-title">{pick(m.name, lang)}</h2>
+            <p>{pick(m.description, lang)}</p>
+            <button type="button" className="link-button" aria-pressed={modelId === m.id} onClick={(event) => {
+              setModelId(m.id);
+              const panel = event.currentTarget.closest('details');
+              if (panel) {
+                panel.open = false;
+                panel.querySelector('summary')?.focus();
+              }
+            }}>{t('setupForm.chooseModel', { name: pick(m.name, lang) })}</button>
+          </div>)}
+        </div>
+      </details>}
       {models.length > 0 ? <Select label={t('setupForm.fromModel')} options={options} value={modelId} onChange={(e) => setModelId(e.target.value)} /> : null}
       {model ? <p className="text-muted">{pick(model.description, lang)}</p> : null}
       <SetupForm initial={model?.blocks} onSubmit={async (r) => { await repo.put(r); await navigate({ to: '/app/lieux' }); }} />
