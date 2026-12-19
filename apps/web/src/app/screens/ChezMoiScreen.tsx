@@ -56,6 +56,10 @@ export function ChezMoiScreen() {
     return <EngineCard key={entry.id} entry={entry} portrait={portraits[entry.id]} verdict={j.verdict} line={verdictLine(t, lang, j, entry.needs, city, data.engine)} />;
   };
   const withMean = (m: Mean) => ({ ...profile.means, [m]: true });
+  const earlyNote = <p className="text-muted">{t('chezMoi.earlyEstimate', {
+    days: new Intl.NumberFormat(lang).format(data.engine.earlyStart.extraSeedlingDays),
+    gain: new Intl.NumberFormat(lang).format(data.engine.earlyStart.gddSaved),
+  })}</p>;
   const shelterNote = <p className="text-muted">{t('chezMoi.shelterEstimate', {
     degrees: new Intl.NumberFormat(lang).format(data.engine.shelter.tempGainC),
     days: new Intl.NumberFormat(lang).format(data.engine.shelter.extendDays),
@@ -77,6 +81,7 @@ export function ChezMoiScreen() {
           <button type="button" className="link-button" onClick={changeCity}>{t('chezMoi.change')}</button>
         </p>
         <ProfileChips profile={profile} open={open} setOpen={setOpen} onChange={(p) => void save(p)} />
+        {profile.means.earlyStart && earlyNote}
         {profile.means.shelter && shelterNote}
         {untouched ? (
           <button type="button" className="callout chez-moi__tell" onClick={() => setOpen('heat')}>{t('chezMoi.tellUs')}</button>
@@ -103,6 +108,7 @@ export function ChezMoiScreen() {
           {ranked.unlocks.map((u) => (
             <MoreResults key={u.mean} title={t('chezMoi.unlock', { mean: meansText(t, lang, [u.mean]), count: u.ids.length })}>
               {() => <>
+                {u.mean === 'earlyStart' && earlyNote}
                 {u.mean === 'shelter' && shelterNote}
                 <div className="card-grid card-grid--compact">
                   {u.ids.map((vid) => {

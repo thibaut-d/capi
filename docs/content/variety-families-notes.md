@@ -117,3 +117,47 @@ sur la liste effective et permettre de retrouver les fiches qui portent les born
     [Filtrer]     [Trier]
     … cartes de variétés avec leurs propres notes …
     À distinguer · Rocopica Cross, Large
+
+## 19 décembre · deux brouillons de lecture
+
+À relire avec les fourchettes et les listes de travail ci-dessus. Les liens
+pointent sur les dossiers de preuve. Les chiffres commerciaux restent attribués.
+
+### Air de famille · Rocoto
+
+Un rocoto peut porter un autre nom. En Équateur, les semenciers décrivent
+[Ají Lucento](../../sources/guide/varietes/aji-lucento/sources.md) et
+[Cuencano](../../sources/guide/varietes/cuencano/sources.md) comme des rocotos.
+Les deux donnent des fruits allongés à graines noires. Chez Lucento, ils se
+coudent. Chez Cuencano, ils peuvent atteindre 14 cm selon Gorol.
+
+**Comment reconnaître un fruit mûr ?** [Marlene](../../sources/guide/varietes/rocoto-marlene/sources.md)
+rougit et sa chair est épaisse. [Green Olive](../../sources/guide/varietes/rocoto-green-olive/sources.md)
+reste vert. Vérifie la couleur sur la fiche avant de cueillir.
+
+**À distinguer.** [Rocopica Cross, Large](../../sources/guide/varietes/rocopica/sources.md)
+descend d’un croisement avec une autre espèce. Le garder à part dans la comparaison.
+
+Contrôle éditorial du 19 décembre — Olive Green Rocoto a déjà été fusionné avec
+Green Olive. En revanche, les deux [Mini Olive](../../sources/guide/varietes/minirocoto-olive/sources.md)
+restent séparés. Les catalogues diffèrent sur la maturité et l’un prévient
+que les descendants peuvent varier. L’identité de la lignée reste incertaine.
+
+### Air de famille · 7 Pot
+
+Le nom 7 Pot renvoie ici à des piments très forts de Trinidad et à leurs
+sélections. [Chaguanas](../../sources/guide/varietes/7-pot-chaguanas/sources.md)
+porte le nom d’une ville de l’île. Sur le même plant, la forme des fruits peut
+varier. [Douglah](../../sources/guide/varietes/7-pot-douglah/sources.md) brunit
+en mûrissant. [Brain Strain](../../sources/guide/varietes/7pot-brainstrain/sources.md)
+se reconnaît à ses nombreux plis.
+
+**Lequel pique le plus ?** Pour [Rennie](../../sources/guide/varietes/7-pot-rennie/sources.md)
+seul, les annonces vont de 400 000 à 1 100 000 SHU. Les notices ne donnent
+aucune mesure comparable qui permettrait de départager tous les membres.
+
+**À distinguer.** Malgré son nom, [7 Pot Elizabeth](../../sources/guide/varietes/7-pot-elizabeth/sources.md)
+vient d’une sélection de Habanero Giant White d’après son obtenteur Gorol Chilli.
+
+Contrôle éditorial — l’attribution de Brain Strain à un sélectionneur précis
+reste à confirmer. Ne pas la présenter comme acquise.

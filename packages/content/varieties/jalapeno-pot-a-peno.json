@@ -5,12 +5,12 @@
   "access": "free",
 
   "name": { "fr": "Pot-a-Peño", "en": "Pot-a-Peño" },
-  "subtitle": { "fr": "Un jalapeño nain, fait pour le pot" },
-  "tagline": { "fr": "Le jalapeño du balcon, piquant doux." },
+  "subtitle": { "fr": "Un jalapeño nain, fait pour le pot", "en": "A dwarf jalapeño bred for pots" },
+  "tagline": { "fr": "Le jalapeño du balcon, piquant doux.", "en": "A balcony jalapeño with gentle heat." },
 
   "images": { "hero": "jalapeno-pot-a-peno/hero.webp", "fruit": "jalapeno-pot-a-peno/fruit.webp" },
 
-  "highlights": [{ "icon": "trophy", "text": { "fr": "Prix All-America Selections" }, "value": "2021" }],
+  "highlights": [{ "icon": "trophy", "text": { "fr": "Prix All-America Selections", "en": "All-America Selections winner" }, "value": "2021" }],
   "aliases": ["Jalapeño Pot-a-Peño", "Jalapeno Pot-a-peno", "Pot-a-peno"],
   "related": [],
 
@@ -25,20 +25,20 @@
   },
 
   "plant": {
-    "heightCm": { "range": [30, 38], "note": { "fr": "30 à 50 cm annoncés par Tummelsta Chili" } },
-    "habit": { "text": { "fr": "Buisson compact en dôme" }, "tag": "compact" }
+    "heightCm": { "range": [30, 38], "note": { "fr": "30 à 50 cm annoncés par Tummelsta Chili", "en": "Tummelsta Chili lists a height of 30 to 50 cm" } },
+    "habit": { "text": { "fr": "Buisson compact en dôme", "en": "Compact, rounded bush" }, "tag": "compact" }
   },
 
   "fruit": {
-    "color": { "text": { "fr": "Vert, puis rouge si on attend" }, "tags": ["green", "red"], "sequence": ["green", "red"] },
-    "sizeCm": { "text": { "fr": "7,5 – 10 cm" }, "range": [7.5, 10] },
-    "shape": { "text": { "fr": "Jalapeño, cône pointu" }, "tags": ["cone"] }
+    "color": { "text": { "fr": "Vert, puis rouge si on attend", "en": "Green at first, red if left to ripen" }, "tags": ["green", "red"], "sequence": ["green", "red"] },
+    "sizeCm": { "text": { "fr": "7,5 – 10 cm", "en": "7.5–10 cm" }, "range": [7.5, 10] },
+    "shape": { "text": { "fr": "Jalapeño, cône pointu", "en": "A pointed, cone-shaped jalapeño" }, "tags": ["cone"] }
   },
 
   "taste": {
-    "aromas": { "text": { "fr": "Jalapeño classique en vert • sucré et épicé en rouge" }, "tags": ["sweet", "fruity"] },
-    "sensation": { "text": { "fr": "Piquant doux, pas écrasant" } },
-    "uses": { "text": { "fr": "Cru, dans tout plat à relever" }, "tags": ["fresh", "cooked"] }
+    "aromas": { "text": { "fr": "Jalapeño classique en vert • sucré et épicé en rouge", "en": "Classic jalapeño flavour when green, sweet and spicy when red" }, "tags": ["sweet", "fruity"] },
+    "sensation": { "text": { "fr": "Piquant doux, pas écrasant", "en": "Mild heat that lets the flavour through" } },
+    "uses": { "text": { "fr": "Cru, dans tout plat à relever", "en": "Eat raw or add to any dish that needs a kick" }, "tags": ["fresh", "cooked"] }
   },
 
   "traits": {
@@ -47,26 +47,26 @@
   },
 
   "strengths": [
-    { "icon": "pot", "text": { "fr": "Fait pour le pot et le patio" } },
-    { "icon": "clock", "text": { "fr": "Plus précoce que les autres jalapeños" } },
-    { "icon": "basket", "text": { "fr": "Beaucoup de fruits, cueillette facile" } }
+    { "icon": "pot", "text": { "fr": "Fait pour le pot et le patio", "en": "Bred for pots and patios" } },
+    { "icon": "clock", "text": { "fr": "Plus précoce que les autres jalapeños", "en": "Earlier than other jalapeños" } },
+    { "icon": "basket", "text": { "fr": "Beaucoup de fruits, cueillette facile", "en": "Plenty of fruit within easy reach" } }
   ],
   "weaknesses": [
-    { "icon": "flame", "text": { "fr": "Piquant jamais mesuré" } },
-    { "icon": "ruler", "text": { "fr": "Taille du fruit : sources en désaccord" } },
-    { "icon": "magnifier", "text": { "fr": "Un seul essai indépendant" } }
+    { "icon": "flame", "text": { "fr": "Piquant jamais mesuré", "en": "Heat has never been measured" } },
+    { "icon": "ruler", "text": { "fr": "Taille du fruit : sources en désaccord", "en": "Sources disagree on fruit size" } },
+    { "icon": "magnifier", "text": { "fr": "Un seul essai indépendant", "en": "Only one independent trial" } }
   ],
   "tips": [
-    { "icon": "pot", "text": { "fr": "Un pot de 25-30 cm de diamètre" } },
-    { "icon": "basket", "text": { "fr": "Cueille vert dès 45-50 jours" } },
-    { "icon": "taste", "text": { "fr": "Laisse rougir pour un goût plus sucré" } },
-    { "icon": "sun", "text": { "fr": "Donne-lui le plein soleil" } }
+    { "icon": "pot", "text": { "fr": "Un pot de 25-30 cm de diamètre", "en": "Use a pot 25–30 cm across" } },
+    { "icon": "basket", "text": { "fr": "Cueille vert dès 45-50 jours", "en": "Pick green after as little as 45–50 days" } },
+    { "icon": "taste", "text": { "fr": "Laisse rougir pour un goût plus sucré", "en": "Let it turn red for a sweeter flavour" } },
+    { "icon": "sun", "text": { "fr": "Donne-lui le plein soleil", "en": "Give it full sun" } }
   ],
 
   "identity": {
-    "origin": { "fr": "États-Unis (PanAmerican Seed, Illinois)" }
+    "origin": { "fr": "États-Unis (PanAmerican Seed, Illinois)", "en": "United States (PanAmerican Seed, Illinois)" }
   },
-  "closing": { "fr": "Le jalapeño du balcon : doux, précoce, sans tuteur." },
+  "closing": { "fr": "Le jalapeño du balcon : doux, précoce, sans tuteur.", "en": "An early, mild balcony jalapeño that needs no staking." },
 
   "market": {
     "stability": "f1",

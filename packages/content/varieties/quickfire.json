@@ -5,12 +5,12 @@
   "access": "free",
 
   "name": { "fr": "Quickfire", "en": "Quickfire" },
-  "subtitle": { "fr": "Le petit piment thaï qui va vite" },
-  "tagline": { "fr": "Un plant de 15 cm, des fruits qui piquent fort." },
+  "subtitle": { "fr": "Le petit piment thaï qui va vite", "en": "A little Thai pepper in a hurry" },
+  "tagline": { "fr": "Un plant de 15 cm, des fruits qui piquent fort.", "en": "A 15 cm plant with fiery fruit." },
 
   "images": { "hero": "quickfire/hero.webp", "fruit": "quickfire/fruit.webp" },
 
-  "highlights": [{ "icon": "trophy", "text": { "fr": "Prix All-America Selections" }, "value": "2022" }],
+  "highlights": [{ "icon": "trophy", "text": { "fr": "Prix All-America Selections", "en": "All-America Selections winner" }, "value": "2022" }],
   "aliases": [],
   "related": [],
 
@@ -25,21 +25,21 @@
   },
 
   "plant": {
-    "heightCm": { "range": [15, 15], "note": { "fr": "15 à 30 cm annoncés par Tummelsta Chili" } },
-    "habit": { "text": { "fr": "Buisson compact, trapu" }, "tag": "compact" },
-    "decorative": { "score": 4, "label": { "fr": "Plant ornemental" } }
+    "heightCm": { "range": [15, 15], "note": { "fr": "15 à 30 cm annoncés par Tummelsta Chili", "en": "Tummelsta Chili lists a height of 15 to 30 cm" } },
+    "habit": { "text": { "fr": "Buisson compact, trapu", "en": "Compact, stocky bush" }, "tag": "compact" },
+    "decorative": { "score": 4, "label": { "fr": "Plant ornemental", "en": "Ornamental plant" } }
   },
 
   "fruit": {
-    "color": { "text": { "fr": "Rouge vif à maturité" }, "tags": ["red"] },
-    "sizeCm": { "text": { "fr": "≈ 4,3 cm" }, "range": [4.3, 4.3] },
-    "shape": { "text": { "fr": "Petit cône pointu, dressé" }, "tags": ["cone"] }
+    "color": { "text": { "fr": "Rouge vif à maturité", "en": "Bright red when ripe" }, "tags": ["red"] },
+    "sizeCm": { "text": { "fr": "≈ 4,3 cm", "en": "About 4.3 cm" }, "range": [4.3, 4.3] },
+    "shape": { "text": { "fr": "Petit cône pointu, dressé", "en": "Small, pointed cones that grow upright" }, "tags": ["cone"] }
   },
 
   "taste": {
-    "aromas": { "text": { "fr": "Peu décrits : « bonne saveur » (jury AAS), fruité (vendeur)" }, "tags": ["fruity"] },
-    "sensation": { "text": { "fr": "Très piquant, dès la première bouchée" } },
-    "uses": { "text": { "fr": "Cuisine thaïe et d'Asie du Sud-Est, pot décoratif" }, "tags": ["ornamental"] }
+    "aromas": { "text": { "fr": "Peu décrits : « bonne saveur » (jury AAS), fruité (vendeur)", "en": "Few tasting notes. The AAS judges liked the flavour and one seller describes it as fruity." }, "tags": ["fruity"] },
+    "sensation": { "text": { "fr": "Très piquant, dès la première bouchée", "en": "Very hot from the first bite" } },
+    "uses": { "text": { "fr": "Cuisine thaïe et d'Asie du Sud-Est, pot décoratif", "en": "Thai and other Southeast Asian dishes, ornamental pots" }, "tags": ["ornamental"] }
   },
 
   "traits": {
@@ -47,27 +47,27 @@
   },
 
   "strengths": [
-    { "icon": "basket", "text": { "fr": "Récolte énorme selon le jury" } },
-    { "icon": "window", "text": { "fr": "Tient sur un rebord de fenêtre" } },
-    { "icon": "leaf", "text": { "fr": "Plant trapu, sans tuteur" } },
-    { "icon": "clock", "text": { "fr": "Au moins trois mois de récolte" } }
+    { "icon": "basket", "text": { "fr": "Récolte énorme selon le jury", "en": "A huge crop according to the judges" } },
+    { "icon": "window", "text": { "fr": "Tient sur un rebord de fenêtre", "en": "Fits on a windowsill" } },
+    { "icon": "leaf", "text": { "fr": "Plant trapu, sans tuteur", "en": "Sturdy enough to grow without a stake" } },
+    { "icon": "clock", "text": { "fr": "Au moins trois mois de récolte", "en": "At least three months of picking" } }
   ],
   "weaknesses": [
-    { "icon": "flame", "text": { "fr": "Pique fort (All-America Selections : « darn hot »)" } },
-    { "icon": "taste", "text": { "fr": "Arômes peu décrits" } },
-    { "icon": "magnifier", "text": { "fr": "Un seul essai indépendant" } }
+    { "icon": "flame", "text": { "fr": "Pique fort (All-America Selections : « darn hot »)", "en": "Very hot according to All-America Selections" } },
+    { "icon": "taste", "text": { "fr": "Arômes peu décrits", "en": "Few descriptions of the aroma" } },
+    { "icon": "magnifier", "text": { "fr": "Un seul essai indépendant", "en": "Only one independent trial" } }
   ],
   "tips": [
-    { "icon": "thermometer", "text": { "fr": "Fais germer à 25-30 °C" } },
-    { "icon": "sun", "text": { "fr": "Donne-lui le plein soleil" } },
-    { "icon": "basket", "text": { "fr": "Cueille souvent : il produit plus longtemps" } },
-    { "icon": "timer", "text": { "fr": "Sème à tout moment pour la fenêtre" } }
+    { "icon": "thermometer", "text": { "fr": "Fais germer à 25-30 °C", "en": "Germinate at 25–30 °C" } },
+    { "icon": "sun", "text": { "fr": "Donne-lui le plein soleil", "en": "Give it full sun" } },
+    { "icon": "basket", "text": { "fr": "Cueille souvent : il produit plus longtemps", "en": "Pick often to keep it producing longer" } },
+    { "icon": "timer", "text": { "fr": "Sème à tout moment pour la fenêtre", "en": "Sow at any time for a windowsill crop" } }
   ],
 
   "identity": {
-    "origin": { "fr": "Royaume-Uni (Tozer Seeds, Surrey)" }
+    "origin": { "fr": "Royaume-Uni (Tozer Seeds, Surrey)", "en": "United Kingdom (Tozer Seeds, Surrey)" }
   },
-  "closing": { "fr": "Pour récolter vite, si tu aimes quand ça pique." },
+  "closing": { "fr": "Pour récolter vite, si tu aimes quand ça pique.", "en": "A quick harvest for anyone who loves heat." },
 
   "market": {
     "stability": "f1",

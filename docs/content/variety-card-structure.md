@@ -146,7 +146,47 @@ annonce quelque chose (*Rocoto*, *7 Pot*, *NuMex*, *Ají Fantasy*…) forment un
 côté lecteur (page « Air de famille »), `kind: "family"` côté modèle, « groupe de cultivars » (ICNCP)
 dans les détails pour l'expert. Une famille regroupe des fiches qui se justifient séparément ; elle ne
 remplace ni la règle « une fiche par lignée » ni `forms[]`. Place dans la recherche et la navigation :
-[spec du catalogue](../superpowers/specs/2026-09-27-catalogue-design.md) § 7 ; contenu : TODO chantier 6.
+[spec du catalogue](../superpowers/specs/2026-09-27-catalogue-design.md) § 7.
+
+#### Air de famille · structure de lecture du 19 décembre 2026
+
+Le lecteur qui rencontre un nom pour la première fois doit comprendre ce que
+ses membres partagent et pouvoir choisir une fiche. Celui qui connaît le nom
+doit pouvoir contrôler les différences et la solidité de chaque rapprochement.
+
+    Air de famille · 7 Pot
+    Ce que le nom annonce                     [Origine et sélection]
+    Ce qui change entre les membres           [Voir les fourchettes]
+    Membres · 7                               [Filtrer] [Trier]
+    [Portrait · Chaguanas]                    [Portrait · Douglah]
+    À distinguer                              [Pourquoi ?]
+    Sources
+
+1. **Carte de recherche.** Nom usuel, nature du groupe (type, série ou base
+   de croisement), nombre de fiches distinctes. Ni note agrégée ni rareté
+   collective. Un nom commun peut correspondre à plusieurs histoires.
+2. **En tête.** Dire en une phrase ce que le nom permet de reconnaître.
+   Replier l’origine géographique, les dates, les obtenteurs et les sélections.
+   Citer chaque affirmation et attribuer les récits commerciaux. Omettre une
+   origine inconnue. Ne jamais présenter une parenté déclarée comme prouvée.
+3. **Comparaison.** Décrire les différences observées. Calculer séparément
+   hauteur et force avec les bornes des membres renseignés, en cm et en SHU.
+   Afficher le nombre renseigné sur le total, les estimations et les conditions
+   des extrêmes. Renvoyer aux fiches qui les portent. Avec une seule fiche
+   renseignée, citer cette fiche seule. Sans donnée, omettre la ligne.
+4. **Membres.** Reprendre les cartes, filtres et tris du catalogue. Conserver
+   les chiffres de la famille entière au-dessus des filtres et compter à part
+   les résultats visibles. Une fiche compte une fois, quel que soit le nombre
+   d’alias et de formes. Garder les couleurs de Manzano sur sa fiche.
+5. **À distinguer.** Donner le motif et un lien pour les homonymes et les
+   croisements écartés. Les exclure des chiffres. Les cas non tranchés restent
+   dans les notes de travail. Terminer par les sources et leurs limites.
+
+La liste des membres fait foi dans les deux sens. La fiche de variété renvoie
+à chaque famille qui la cite. Le couple parent et variante de `lineage` reste
+indépendant. Un membre comme Rocoto Turbo Pube peut avoir une famille sans
+qu’un parent soit désigné pour toute l’espèce. Les
+[deux essais chiffrés](variety-families-notes.md) restent provisoires.
 
 ### 0.4 Un seul identifiant par fiche (décision du 2026-09-20)
 

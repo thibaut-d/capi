@@ -23,12 +23,15 @@ remettent pas en cause les décisions déjà prises.
   croisés avec les catalogues. [33 fiches 7 Pot triées](docs/content/variety-families-notes.md).
   Rocoto recoupé par espèce, 52 candidats et un hybride à part. Le 19 décembre,
   neuf formes de couleur repérées sur cinq fiches. Poursuivre le contrôle des
-  synonymes, des hybrides et des liens dans les deux sens.
+  synonymes et des hybrides. Deux brouillons rédigés. Les liens retour suivent
+  désormais la liste des membres. Tester les deux pilotes publiables avec leurs filtres.
 - [ ] **Assistant de culture** — [trois cas et parcours proposé](docs/product/parcours-2026-12-18.md).
   Valider l’ordre des questions avant de construire l’écran.
   - [x] Le 19 décembre, retirer les dimensions arbitraires du modèle d’étagère.
     Demander la hauteur disponible si elle est connue. Permettre de corriger
     les lieux existants sans modifier les mesures enregistrées à leur ouverture.
+  - [x] Le 19 décembre, permettre de saisir, corriger ou retirer la lumière reçue
+    au niveau des feuilles pour une lampe unique, sans la déduire des watts.
 - [x] **Jardin sur mobile** — le 19 décembre, rendre visible l’état des interrupteurs,
   garder les onglets lisibles à 320 px et rouvrir les lieux et plantes après
   rechargement, y compris depuis les anciennes adresses.
@@ -36,10 +39,13 @@ remettent pas en cause les décisions déjà prises.
   Depuis le 19 décembre, les hypothèses de l’abri sont visibles et les verdicts
   qui en dépendent sont signalés comme estimés.
   Distinguer jour et nuit, printemps et automne avant tout changement des seuils.
-  Poursuivre les preuves sur le semis anticipé et les besoins en lumière.
+  Le 19 décembre, [quatre sources relues](docs/content/semis-lumiere-notes.md).
+  Avance au semis et crédit thermique visibles. Estimation signalée quand le calcul
+  utilise ce crédit. Poursuivre les essais comparables avant de recalibrer les seuils.
 - [ ] **Traductions** — sept étapes de Commencer traduites, textes et descriptions
-  des images inclus. Continuer par les fiches citées, les renvois et les libellés de
-  sources, puis le reste du guide et les autres langues.
+  des images inclus. Le 19 décembre, 97 textes anglais ajoutés aux quatre variétés
+  proposées et 12 articles liés dotés de titres et résumés anglais. Continuer par
+  leurs écrans, les justifications des notes et les libellés des sources.
 
 ## Feuille de route validée le 2026-12-13
 
@@ -1278,7 +1284,7 @@ Starfish, Bode, Cheiro, Testanera, Jay's…).
    `seed-catalogues-lineages.json` : nombre de fiches, de formes, de semenciers) →
    `docs/content/variety-families.json`.
 3. [ ] Trier les vraies familles, les homonymes et les couleurs. [Premier tri de 7 Pot et Rocoto](docs/content/variety-families-notes.md).
-4. [ ] Écrire la structure de la fiche de famille (ce que le nom annonce · d'où ça vient · qui l'a
+4. [x] [Structure de lecture du 19 décembre](docs/content/variety-card-structure.md) — écrire la structure de la fiche de famille (ce que le nom annonce · d'où ça vient · qui l'a
    travaillée · ce qui change entre les membres · fourchettes force et taille · membres · à ne pas
    confondre avec · sources), sur le même principe que la fiche variété : saisie une fois, carte et
    détails projetés.

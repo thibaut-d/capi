@@ -9,3 +9,8 @@ const files = import.meta.glob('../../../../packages/content/families/*.json', {
 }) as Record<string, Family>;
 
 export const families = Object.values(files);
+
+/** Le lien retour suit la liste éditoriale, indépendamment du parent généalogique. */
+export function familiesOf(varietyId: string, catalogue: readonly Family[] = families) {
+  return catalogue.filter((family) => family.members.includes(varietyId));
+}

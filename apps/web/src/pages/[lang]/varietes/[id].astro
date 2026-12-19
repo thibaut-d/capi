@@ -42,7 +42,7 @@ import {
   regionName, scaleReference, shipping, shown, slugTitle, speciesKicker, type Verdict,
 } from '../../../lib/fiche';
 import { varietySummaryProps } from '../../../lib/variety-card';
-import { families } from '../../../lib/families';
+import { familiesOf } from '../../../lib/families';
 
 export async function getStaticPaths() {
   const varieties = await getCollection('varieties');
@@ -104,8 +104,9 @@ const credit = (path: string | null | undefined) => {
 };
 
 const name = p(v.name);
-const family = v.lineage ? families.find((entry) => entry.id === v.lineage?.family) : undefined;
-const familyName = family ? p(family.name) : undefined;
+const memberships = familiesOf(v.id);
+const lineage = memberships.find((entry) => entry.id === v.lineage?.family);
+const familyName = lineage ? p(lineage.name) : undefined;
 // Dernier mot du nom en accent brossé (« Carolina REAPER »), comme sur la maquette.
 const words = name.split(' ');
 const titleAccent = words.length > 1 ? words[words.length - 1] : undefined;
@@ -527,7 +528,7 @@ const shown_ = {
           <span class={`status status--${v.market?.tier ?? 'none'}`}>{tierKey ? T(tierKey) : T('tierUnavailable')}</span>
           <span class="text-muted">{v.market ? tierCount : T('noSupplier')}</span>
         </p>
-        {family && familyName && <p class="family-link"><a href={`/${lang}/varietes/familles/${family.id}/`}>{fill(T('familyLink'), { name: familyName })}</a></p>}
+        {memberships.map((family) => <p class="family-link"><a href={`/${lang}/varietes/familles/${family.id}/`}>{fill(T('familyLink'), { name: p(family.name) })}</a></p>)}
         {(identityFacts.length > 0 || identitySources.length > 0 || identityDetails.length > 0) && (
           <Details label={T('details')}>
             {identityDetails.map((f) => <p class="details__fact"><b>{f.label}</b> — {f.value}</p>)}

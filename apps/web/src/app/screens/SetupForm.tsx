@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { canMeasureHeight, heightInput, HeightField } from './SetupHeight';
+import { canMeasureHeight, measurementInput, MeasurementField, isLamp } from './SetupMeasurement';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
@@ -19,13 +19,14 @@ const formSchema = z.object({
   environment: z.string(),
   light: z.string(),
   container: z.string(),
-  height: heightInput,
+  height: measurementInput,
+  ppfd: measurementInput,
   volumeL: z.union([z.literal(''), z.coerce.number().positive('invalid')], { error: 'invalid' }),
 });
 type FormInput = z.input<typeof formSchema>;
 type FormValues = z.output<typeof formSchema>;
 
-const DEFAULTS: FormInput = { name: '', location: 'livingRoom', environment: 'shelf', light: 'led', container: 'pot', height: '', volumeL: '' };
+const DEFAULTS: FormInput = { name: '', location: 'livingRoom', environment: 'shelf', light: 'led', container: 'pot', height: '', ppfd: '', volumeL: '' };
 
 /** Valeurs de formulaire dérivées des blocs d'un modèle ; les champs absents gardent la valeur par défaut. */
 function valuesFrom(initial: Setup | undefined): FormInput {
@@ -36,6 +37,7 @@ function valuesFrom(initial: Setup | undefined): FormInput {
     environment: initial.environment?.kind ?? DEFAULTS.environment,
     light: initial.light?.sources[0]?.kind ?? DEFAULTS.light,
     container: initial.container?.kind ?? DEFAULTS.container,
+    ppfd: initial.light?.sources[0]?.ppfd?.toString() ?? '',
     height: initial.environment?.usableHeightCm?.toString() ?? '',
     volumeL: initial.container?.volumeL ?? DEFAULTS.volumeL,
   };
@@ -74,6 +76,9 @@ export function SetupForm({ onSubmit, initial }: SetupFormProps) {
     if (canMeasureHeight(f.environment) && f.height !== '') environment.usableHeightCm = f.height;
     else delete environment.usableHeightCm;
     const firstLight = initial?.light?.sources[0];
+    const source = { ...keepIfSameKind(firstLight, f.light), kind: f.light };
+    if (isLamp(f.light) && f.ppfd !== '') source.ppfd = f.ppfd;
+    else delete source.ppfd;
     const container: Record<string, unknown> = { ...keepIfSameKind(initial?.container, f.container), kind: f.container };
     if (typeof f.volumeL === 'number') container['volumeL'] = f.volumeL; else delete container['volumeL'];
     const now = new Date().toISOString();
@@ -84,7 +89,7 @@ export function SetupForm({ onSubmit, initial }: SetupFormProps) {
         schemaVersion: 1,
         location: { ...keepIfSameKind(initial?.location, f.location), kind: f.location },
         environment,
-        light: { sources: [{ ...keepIfSameKind(firstLight, f.light), kind: f.light }] },
+        light: { sources: [source] },
         container,
         ...(media.length > 0 ? { growingMedia: media } : unsure ? { growingMediaUnknown: true } : {}),
       },
@@ -110,10 +115,11 @@ export function SetupForm({ onSubmit, initial }: SetupFormProps) {
       <TextField label={t('setupForm.name')} autoComplete="off" error={errorText(errors.name?.message)} {...register('name')} />
       <Select label={t('setupForm.location')} options={options('location', LOCATION_KINDS)} {...register('location')} />
       <Select label={t('setupForm.environment')} options={options('environment', ENVIRONMENT_KINDS)} {...register('environment', { onChange: () => setValue('height', '', { shouldValidate: true }) })} />
-      <Select label={t('setupForm.light')} options={options('light', LIGHT_KINDS)} {...register('light')} />
+      <Select label={t('setupForm.light')} options={options('light', LIGHT_KINDS)} {...register('light', { onChange: () => setValue('ppfd', '', { shouldValidate: true }) })} />
+      {isLamp(watch('light')) && <MeasurementField field="ppfd" {...register('ppfd')} error={errors.ppfd ? t('setupForm.badPpfd') : undefined} />}
       <Select label={t('setupForm.container')} options={options('container', CONTAINER_KINDS)} {...register('container')} />
       <TextField label={t('setupForm.volumeL')} type="number" inputMode="decimal" min={0} step="any" error={errorText(errors.volumeL?.message)} {...register('volumeL')} />
-      {bounded && <HeightField {...register('height')} error={errors.height ? t('setupForm.badHeight') : undefined} />}
+      {bounded && <MeasurementField field="height" {...register('height')} error={errors.height ? t('setupForm.badHeight') : undefined} />}
       <CheckCardGroup
         legend={t('setupForm.growingMedia')}
         hint={t('setupForm.growingMediaHint')}

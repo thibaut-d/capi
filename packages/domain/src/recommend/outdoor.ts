@@ -34,7 +34,7 @@ export function checkSeason(needs: Needs, city: ClimateCity, means: Means, cfg: 
   const need = seasonNeedGdd(needs, means, cfg);
   if (!need) return { criterion: 'season', status: 'unknown', reason: 'season.unknown' };
   const secondYear = !!(means.overwinter && needs.overwinter?.value);
-  // Les gains liés à un abri sont estimés, même avec des normales et des besoins sourcés.
+  // Un plant hiverné utilise un besoin distinct, sans crédit de semis anticipé.
   const basis = means.shelter ? 'estimated' : secondYear ? needs.overwinter!.basis : needs.season!.basis;
   const w = seasonWindow(city, means, cfg);
   if (!w) return { criterion: 'season', status: 'no', reason: 'season.noWindow', basis };
@@ -42,7 +42,8 @@ export function checkSeason(needs: Needs, city: ClimateCity, means: Means, cfg: 
   const base = needs.lateSeason?.value ? cfg.lateSeason.gddBaseC : cfg.season.gddBaseC;
   const gain = means.shelter ? cfg.shelter.tempGainC : 0;
   const available = Math.round(gdd(c.tm, w.start, w.end, base, gain));
-  const estimated = basis === 'estimated' || w.basis === 'estimated' ? 'estimated' : 'sourced';
+  const earlyGain = !secondYear && means.earlyStart && cfg.earlyStart.gddSaved > 0;
+  const estimated = earlyGain || basis === 'estimated' || w.basis === 'estimated' ? 'estimated' : 'sourced';
   const expert = { availableGdd: available, needMinGdd: Math.round(need[0]), needMaxGdd: Math.round(need[1]), windowStart: w.start, windowEnd: w.end };
   const ok = secondYear ? 'season.secondYear' : 'season.ripens';
   if (available >= need[1] * cfg.season.comfortMargin) return { criterion: 'season', status: 'ok', reason: ok, basis: estimated, strong: true, expert };

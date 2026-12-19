@@ -5,12 +5,12 @@
   "access": "free",
 
   "name": { "fr": "Siberian Indoor Pepper", "en": "Siberian Indoor Pepper" },
-  "subtitle": { "fr": "Le piment d'appartement, fait pour la fenêtre" },
-  "tagline": { "fr": "Il fleurit l'hiver, même sans lampe." },
+  "subtitle": { "fr": "Le piment d'appartement, fait pour la fenêtre", "en": "An indoor pepper for the windowsill" },
+  "tagline": { "fr": "Il fleurit l'hiver, même sans lampe.", "en": "It flowers in winter even without a grow light." },
 
   "images": { "hero": "siberian-indoor-pepper/hero.webp" },
 
-  "highlights": [{ "icon": "window", "text": { "fr": "Fleurit et noue l'hiver derrière une fenêtre, sans lampe" } }],
+  "highlights": [{ "icon": "window", "text": { "fr": "Fleurit et noue l'hiver derrière une fenêtre, sans lampe", "en": "Flowers and sets fruit by a window in winter without a grow light" } }],
   "aliases": ["Grandpa's Siberian Home Pepper", "Siberian Home"],
   "related": [],
 
@@ -23,20 +23,20 @@
   },
 
   "plant": {
-    "heightCm": { "range": [45, 60], "note": { "fr": "mesuré par deux cultivateurs ; les vendeurs annoncent 50 à 80 cm, jusqu'à 120 cm chez Magic Garden Seeds" } },
-    "habit": { "text": { "fr": "Buissonnant, compact" }, "tag": "bushy" }
+    "heightCm": { "range": [45, 60], "note": { "fr": "mesuré par deux cultivateurs ; les vendeurs annoncent 50 à 80 cm, jusqu'à 120 cm chez Magic Garden Seeds", "en": "Measured by two growers. Sellers list 50 to 80 cm, with Magic Garden Seeds quoting up to 120 cm." } },
+    "habit": { "text": { "fr": "Buissonnant, compact", "en": "Bushy and compact" }, "tag": "bushy" }
   },
 
   "fruit": {
-    "color": { "text": { "fr": "Vert → rouge" }, "tags": ["red"], "sequence": ["green", "red"] },
-    "sizeCm": { "text": { "fr": "2 – 3 cm" }, "range": [2, 3] },
-    "shape": { "text": { "fr": "Petit cône dressé" }, "tags": ["cone"] }
+    "color": { "text": { "fr": "Vert → rouge", "en": "Green to red" }, "tags": ["red"], "sequence": ["green", "red"] },
+    "sizeCm": { "text": { "fr": "2 – 3 cm", "en": "2–3 cm" }, "range": [2, 3] },
+    "shape": { "text": { "fr": "Petit cône dressé", "en": "Small, upright cone" }, "tags": ["cone"] }
   },
 
   "taste": {
-    "aromas": { "text": { "fr": "Paprika sucré, fruité • peu marquant pour d'autres cultivateurs" }, "tags": ["sweet", "fruity"] },
-    "sensation": { "text": { "fr": "Franchement piquant, plus que parfumé" } },
-    "uses": { "text": { "fr": "Sauces, cuisine de tous les jours" }, "tags": ["sauce", "cooked"] }
+    "aromas": { "text": { "fr": "Paprika sucré, fruité • peu marquant pour d'autres cultivateurs", "en": "Sweet paprika and fruit notes. Some growers find the flavour unremarkable." }, "tags": ["sweet", "fruity"] },
+    "sensation": { "text": { "fr": "Franchement piquant, plus que parfumé", "en": "More heat than aroma" } },
+    "uses": { "text": { "fr": "Sauces, cuisine de tous les jours", "en": "Sauces and everyday cooking" }, "tags": ["sauce", "cooked"] }
   },
 
   "traits": {
@@ -53,32 +53,32 @@
       "events": ["F", "N", "G", "M"],
       "winterEvidence": "fruitGrowth",
       "observations": ["obs-shp-enibas-2009", "obs-shp-mph-description", "obs-shp-abramis-multi-year"],
-      "caveat": { "fr": "enibas 2009 : plus de 80 fruits verts en plein hiver, maturation hivernale non démontrée ; Abramis (≥ 5 saisons) : récolte de l'été au début de l'hiver sur rebord, LED non mentionnée ; mph : recommandation. Piquant et goût jugés modestes." }
+      "caveat": { "fr": "enibas 2009 : plus de 80 fruits verts en plein hiver, maturation hivernale non démontrée ; Abramis (≥ 5 saisons) : récolte de l'été au début de l'hiver sur rebord, LED non mentionnée ; mph : recommandation. Piquant et goût jugés modestes.", "en": "In 2009, enibas reported over 80 green peppers in midwinter. Winter ripening remains unconfirmed. Over at least five seasons, Abramis harvested on a windowsill from summer to early winter, with no mention of LEDs. The grower mph recommends it. Both heat and flavour were rated modest." }
     }
   },
 
   "strengths": [
-    { "icon": "leaf", "text": { "fr": "Lève vite, pousse vite" } },
-    { "icon": "basket", "text": { "fr": "Jusqu'à 200 fruits par plant" } },
-    { "icon": "recycle", "text": { "fr": "Graines fidèles d'une année à l'autre" } }
+    { "icon": "leaf", "text": { "fr": "Lève vite, pousse vite", "en": "Sprouts and grows quickly" } },
+    { "icon": "basket", "text": { "fr": "Jusqu'à 200 fruits par plant", "en": "Up to 200 peppers per plant" } },
+    { "icon": "recycle", "text": { "fr": "Graines fidèles d'une année à l'autre", "en": "Seeds grow true to type year after year" } }
   ],
   "weaknesses": [
-    { "icon": "taste", "text": { "fr": "Goût peu marquant" } },
-    { "icon": "clock", "text": { "fr": "S'épuise au début de l'hiver" } },
-    { "icon": "ruler", "text": { "fr": "Hauteur annoncée très variable" } }
+    { "icon": "taste", "text": { "fr": "Goût peu marquant", "en": "Little distinctive flavour" } },
+    { "icon": "clock", "text": { "fr": "S'épuise au début de l'hiver", "en": "Runs out of steam in early winter" } },
+    { "icon": "ruler", "text": { "fr": "Hauteur annoncée très variable", "en": "Reported heights vary widely" } }
   ],
   "tips": [
-    { "icon": "window", "text": { "fr": "Quatre à cinq plants par mètre de rebord" } },
-    { "icon": "thermometer", "text": { "fr": "Fais germer au chaud, 20 à 30 °C" } },
-    { "icon": "droplet", "text": { "fr": "Terre riche, toujours un peu humide" } }
+    { "icon": "window", "text": { "fr": "Quatre à cinq plants par mètre de rebord", "en": "Allow four to five plants per metre of windowsill" } },
+    { "icon": "thermometer", "text": { "fr": "Fais germer au chaud, 20 à 30 °C", "en": "Keep seeds warm at 20–30 °C to germinate" } },
+    { "icon": "droplet", "text": { "fr": "Terre riche, toujours un peu humide", "en": "Use rich soil and keep it slightly moist" } }
   ],
 
   "identity": {
-    "origin": { "fr": "Sibérie, selon la tradition des cultivateurs (non documenté)" },
-    "nameOrigin": { "fr": "Sibérie dit l'histoire de la graine, pas le froid ; piment d'appartement" }
+    "origin": { "fr": "Sibérie, selon la tradition des cultivateurs (non documenté)", "en": "Siberia, according to grower tradition. No documentary evidence." },
+    "nameOrigin": { "fr": "Sibérie dit l'histoire de la graine, pas le froid ; piment d'appartement", "en": "The Siberian name comes from the seed’s story. This is an indoor pepper." }
   },
-  "closing": { "fr": "Piment de fenêtre d’hiver : pour la récolte, pas le goût." },
-  "sourcesNote": { "fr": "Le piment de la fenêtre d'hiver : pour la récolte, pas pour le goût." },
+  "closing": { "fr": "Piment de fenêtre d’hiver : pour la récolte, pas le goût.", "en": "A winter windowsill pepper prized for its yield more than its flavour." },
+  "sourcesNote": { "fr": "Le piment de la fenêtre d'hiver : pour la récolte, pas pour le goût.", "en": "A winter windowsill pepper prized for its yield more than its flavour." },
 
   "market": {
     "stability": "stable",
@@ -103,7 +103,8 @@
     {
       "field": "identity.nameOrigin",
       "text": {
-        "fr": "« Sibérie » dit l'histoire de la graine, pas le froid : c'est un piment d'appartement, pas un piment qui résiste au gel. En allemand : « Sibirischer Hauspaprika »."
+        "fr": "« Sibérie » dit l'histoire de la graine, pas le froid : c'est un piment d'appartement, pas un piment qui résiste au gel. En allemand : « Sibirischer Hauspaprika ».",
+        "en": "The Siberian name refers to the history of the seed. This indoor pepper cannot withstand frost. Its German name is Sibirischer Hauspaprika."
       }
     }
   ],

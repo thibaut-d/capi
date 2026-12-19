@@ -1,0 +1,75 @@
+import { useId, useRef, useState, type ComponentProps } from 'react';
+import { useTranslation } from 'react-i18next';
+import { z } from 'zod';
+import { UNBOUNDED_ENVIRONMENTS, setupRecordSchema, usablePlantHeightCm, type SetupRecord, type SetupRepo } from '@capi/domain';
+import { Button, TextField } from '../../ui/react';
+
+export const canMeasureHeight = (kind: string) => !(UNBOUNDED_ENVIRONMENTS as readonly string[]).includes(kind);
+export const measurementInput = z.string().trim().transform((value) => value.replace(',', '.'))
+  .pipe(z.union([z.literal(''), z.string().regex(/^\d+(?:\.\d+)?$/).pipe(z.coerce.number<string>().positive())]));
+
+export const isLamp = (kind: string) => ['led', 'fluorescent', 'hps'].includes(kind);
+
+export function MeasurementField({ field, ...props }: { field: 'height' | 'ppfd' } & Omit<ComponentProps<typeof TextField>, 'label'>) {
+  const { t } = useTranslation();
+  const hint = useId();
+  return <div>
+    <TextField label={t('setupForm.' + field)} inputMode="decimal" {...props} {...(!props.error && { 'aria-describedby': hint })} />
+    <p id={hint} className="text-muted">{t('setupForm.' + field + 'Hint')}</p>
+  </div>;
+}
+
+export function SetupMeasurement({ setup, setups, onSaved, field }: {
+  field: 'height' | 'ppfd';
+  setup: SetupRecord; setups: SetupRepo; onSaved: (record: SetupRecord) => void;
+}) {
+  const { t, i18n } = useTranslation();
+  const details = useRef<HTMLDetailsElement>(null);
+  const [saving, setSaving] = useState(false);
+  const [error, setError] = useState<string>();
+  const env = setup.blocks.environment;
+  const light = setup.blocks.light;
+  const lamp = light?.sources[0];
+  const measuringLight = field === 'ppfd';
+  if (measuringLight ? !lamp || !isLamp(lamp.kind) || light?.sources.length !== 1 : !env || !canMeasureHeight(env.kind)) return null;
+  const height = usablePlantHeightCm(setup.blocks);
+  const format = new Intl.NumberFormat(i18n.language);
+  const label = measuringLight
+    ? lamp?.ppfd ? t('setupForm.lightMeasured', { ppfd: format.format(lamp.ppfd) }) : t('setupForm.addLight')
+    : height.confidence === 'unknown' ? t('setupForm.addHeight')
+    : t(height.confidence === 'measured' ? 'setupForm.measured' : 'setupForm.calculated',
+      { cm: new Intl.NumberFormat(i18n.language).format(height.valueCm) });
+
+  return <details className="setup-height" ref={details}>
+    <summary>{label}</summary>
+    <form className="stack" onSubmit={async (event) => {
+      event.preventDefault();
+      const parsed = measurementInput.safeParse(new FormData(event.currentTarget).get(field));
+      if (!parsed.success) { setError(t(measuringLight ? 'setupForm.badPpfd' : 'setupForm.badHeight')); return; }
+      const blocks = { ...setup.blocks };
+      if (measuringLight && light && lamp) {
+        const source = { ...lamp };
+        if (parsed.data === '') delete source.ppfd;
+        else source.ppfd = parsed.data;
+        blocks.light = { ...light, sources: [source] };
+      } else if (env && !measuringLight) {
+        const environment = { ...env };
+        if (parsed.data === '') delete environment.usableHeightCm;
+        else environment.usableHeightCm = parsed.data;
+        blocks.environment = environment;
+      } else return;
+      const record = { ...setup, blocks, updatedAt: new Date().toISOString() };
+      if (!setupRecordSchema.safeParse(record).success) { setError(t('setupForm.errors.invalid')); return; }
+      setSaving(true);
+      try {
+        await setups.put(record);
+        onSaved(record);
+        if (details.current) details.current.open = false;
+      } catch { setError(t('setupForm.errors.save')); }
+      finally { setSaving(false); }
+    }}>
+      <MeasurementField field={field} name={field} defaultValue={(measuringLight ? lamp?.ppfd : env?.usableHeightCm) ?? ''} error={error} onChange={() => setError(undefined)} />
+      <Button type="submit" disabled={saving}>{t(measuringLight ? 'setupForm.saveLight' : 'setupForm.submit')}</Button>
+    </form>
+  </details>;
+}

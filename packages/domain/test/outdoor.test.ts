@@ -107,3 +107,12 @@ it('signale une estimation quand le calcul emploie les gains de l’abri', () =>
   expect(checkHeat(standard, lyon, { shelter: true }, cfg).basis).toBe('estimated');
   expect(judgeOutdoor(standard, lyon, { shelter: true }, cfg)).toMatchObject({ means: [], estimated: false });
 });
+
+it('attribue le gain du semis anticipé uniquement à la première saison qui en profite', () => {
+  const early = { earlyStart: true };
+  expect(checkSeason(standard, lyon, early, cfg).basis).toBe('estimated');
+  expect(checkHeat(standard, lyon, early, cfg).basis).toBe('sourced');
+  expect(judgeOutdoor(standard, lyon, early, cfg)).toMatchObject({ means: [], estimated: false });
+  const perennial = { ...standard, overwinter: { ...rocoto.overwinter, basis: 'sourced' as const } };
+  expect(checkSeason(perennial, lyon, { ...early, overwinter: true }, cfg).basis).toBe('sourced');
+});
