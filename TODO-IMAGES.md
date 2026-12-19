@@ -8188,3 +8188,45 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Petits piments Golden Nuggets dorés au milieu du feuillage panaché.
+
+## Trente-septième lot de portraits du catalogue · 19 décembre 2026
+
+### ata-ijosi/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Ata Ijosi rouges, dressés en grappe
+
+### bonzi/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Minuscules piments Bonzi rouges, dressés sur leur rameau
+
+### hj6-pulsar-space/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment HJ6 Pulsar Space mûr, rouge et très allongé
+
+### kroo-town-street-market/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Kroo Town Street Market rouge mûr en forme de lanterne
+
+### la-fournaise/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment La Fournaise rouge vif, à la peau profondément plissée
+
+### lanterna-de-foc/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Lanterna de Foc orange vif, étroits et dressés
+
+### mirch-masala/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Mirch Masala rouge, mince et allongé
+
+### razzamatazz/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Razzamatazz dressés, violets, jaunes, orange et rouges

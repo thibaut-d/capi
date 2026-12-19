@@ -20,3 +20,12 @@ Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiff
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://foreningensesam.se/wp-content/uploads/2025/02/Arsboken-2025_web.pdf#page=10) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait montre la forme allongée documentée par Föreningen Sesam et Red Dragon Seeds, avec des fruits droits ou courbés.
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://www.reddragonseeds.co.uk/shop/hj6-pulsar-space-chilli-seeds/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.

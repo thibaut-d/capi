@@ -985,3 +985,20 @@ Le Big Daddy pourpre et le Big Daddy Marconi jaune correspondent à deux lignée
 - [Coffee](../../packages/content/varieties/coffee.json) · [description du fruit](https://southdevonchillifarm.co.uk/products/sri-lankan-green-chilli).
 - [Cozumel](../../packages/content/varieties/cozumel.json) · [description du fruit](https://victoriananursery.co.uk/Chilli-Pepper-Seed-Cozumel/).
 - [Golden Nuggets](../../packages/content/varieties/golden-nuggets.json) · [description du fruit](https://www.ferme-du-bois-taillis.fr/product/21092337/piment-golden-nuggets).
+
+## Trente-septième lot · 19 décembre 2026
+
+8 portraits générés ajoutés et signalés sur les fiches. La recherche par nom de variété n’a donné aucune photo libre dont l’identité soit confirmée pour ces fiches. Après intégration des deux lots, 1105 variétés sur 1417 disposent directement d’un portrait.
+
+Sur les 312 fiches de variétés sans portrait direct, 311 laissent au moins un repère du fruit à documenter. L’identité de PI 260567 reste à confirmer.
+
+Le Razzamatazz est illustré à quatre stades de maturation. Le Lanterna de Foc montre les fruits orange dressés décrits par Meraki Seeds.
+
+- [Ata Ijosi](../../packages/content/varieties/ata-ijosi.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/ata-ljosi-chilli-seeds/).
+- [Bonzi](../../packages/content/varieties/bonzi.json) · [description du fruit](https://www.123seeds.com/hot-pot-pepper-bonzi).
+- [HJ6 Pulsar Space](../../packages/content/varieties/hj6-pulsar-space.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/hj6-pulsar-space-chilli-seeds/).
+- [Kroo Town Street Market](../../packages/content/varieties/kroo-town-street-market.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/kroo-town-street-market-chilli-seeds/).
+- [La Fournaise](../../packages/content/varieties/la-fournaise.json) · [description du fruit](https://www.passionpiment.com/product-page/la-fournaise).
+- [Lanterna de Foc](../../packages/content/varieties/lanterna-de-foc.json) · [description du fruit](https://merakiseeds.com/lanterna-de-foc-chili-pepper).
+- [Mirch Masala](../../packages/content/varieties/mirch-masala.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/mirch-masala-chilli-seeds/).
+- [Razzamatazz](../../packages/content/varieties/razzamatazz.json) · [description du fruit](https://www.rhs.org.uk/plants/329591/capsicum-annuum-razzamatazz/details).

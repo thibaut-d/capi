@@ -35,3 +35,8 @@ Ce que disait la fiche `lanterna-di-foc` : **Lanterna di Foc = Lanterna de Foc**
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://merakiseeds.com/lanterna-de-foc-chili-pepper) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait montre la forme à fruits dressés orange vif décrite par Meraki Seeds. Une autre source de la fiche décrit une maturation jusqu’au rouge.
