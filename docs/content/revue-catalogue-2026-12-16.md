@@ -1264,3 +1264,20 @@ Le catalogue PanAmerican Seed précise l’espèce de Sangria. La fiche du Zavor
 - [Turkish Snake](../../packages/content/varieties/turkish-snake.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/turkish-snake-chilli-seeds/).
 - [Wenk's Yellow Hot](../../packages/content/varieties/wenks-yellow-hot.json) · [description du fruit](https://www.siskiyouseeds.com/products/pepper-wenks-yellow-hot).
 - [Zavory](../../packages/content/varieties/zavory.json) · [description du fruit](https://www.seedway.com/product/zavory-habanero-type-pepper-not-treated/).
+
+## Cinquante-cinquième lot · 19 décembre 2026
+
+8 portraits générés ajoutés et signalés sur les fiches. Les photos commerciales consultées servent de référence morphologique. 1207 variétés sur 1417 disposent directement d’un portrait.
+
+Sur les 210 fiches de variétés sans portrait direct, 209 laissent au moins un repère du fruit à documenter. La fiche de PI 260567 renseigne les trois repères, avec une identité commerciale qui reste à confirmer.
+
+Le St Lucia Seasoning illustré est le lot jaune de Red Dragon Seeds. The Chilli Guru documente aussi des fruits rouges et orangés sous ce nom.
+
+- [St Lucia Seasoning](../../packages/content/varieties/st-lucia-seasoning.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/st-lucia-seasoning-chilli-seed/).
+- [St Thomas USVI](../../packages/content/varieties/st-thomas-usvi.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/st-thomas-usvi-chilli-seeds/).
+- [Stalagtite White](../../packages/content/varieties/stalagtite.json) · [description du fruit](https://fataliiseeds.net/product/stalagtite-white/).
+- [Turco lungo](../../packages/content/varieties/turco-lungo.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/823-turco-lungo.html).
+- [Ungarische Kirschpeperoni](../../packages/content/varieties/ungarische-kirschpeperoni.json) · [description du fruit](https://www.spicegarden.eu/Samen-ungarische-Kirschpeperoni-Capsicum-annuum).
+- [Variegated White Thai](../../packages/content/varieties/variegated-white-thai.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/variegated-white-thai-chilli-seeds/).
+- [Westlandia](../../packages/content/varieties/westlandia.json) · [description du fruit](https://www.wongsamhing.com/wp-content/uploads/2021/12/Catalogue_EN_01-12-21-1.pdf#page=13).
+- [Yellow Siam](../../packages/content/varieties/yellow-siam.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/yellow-siam-chilli-seeds/).

@@ -25,11 +25,35 @@
   "fruit": {
     "shape": {
       "text": {
-        "fr": "Des peperoni ronds (Rühlemann's : « Runde, dickfleischige Peperonen »)"
+        "fr": "Fruit rond et charnu, de type cerise."
       },
       "tags": [
-        "round"
+        "round",
+        "cherry"
       ]
+    },
+    "color": {
+      "text": {
+        "fr": "Rouge vif à maturité selon Spicegarden."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "range": [
+        3,
+        3
+      ],
+      "text": {
+        "fr": "Environ 3 cm de diamètre chez Spicegarden."
+      },
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Diamètre annoncé dans le catalogue Spicegarden."
+      }
     }
   },
   "taste": {},
@@ -83,6 +107,18 @@
         "chili.species",
         "market"
       ]
+    },
+    {
+      "title": "Spicegarden — Ungarische Kirschpeperoni",
+      "url": "https://www.spicegarden.eu/Samen-ungarische-Kirschpeperoni-Capsicum-annuum",
+      "supports": [
+        "fruit.shape",
+        "fruit.color",
+        "fruit.sizeCm"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "ungarische-kirschpeperoni/hero.webp"
+  }
 }

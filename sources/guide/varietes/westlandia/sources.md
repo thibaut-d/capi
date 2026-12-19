@@ -19,3 +19,8 @@ la fiche brouillon annonce 15 000-30 000 SHU, cohérent avec un cayenne mais non
 - [Westlandia — Sluis Garden](https://www.sluisgarden.com/product/cayenne-pepper-westlandia/) — D. Droits **inspiration seule**.
 
 La fiche actuelle de Sluis Garden porte Cayenne Pepper Westlandia. Capsicum annuum, environ 75 cm de haut et 25 fruits par plant selon le vendeur. Force 4 sur 5 du vendeur, sans conversion en SHU.
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://www.wongsamhing.com/wp-content/uploads/2021/12/Catalogue_EN_01-12-21-1.pdf#page=13) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le catalogue Sluis Garden montre le cayenne Westlandia en longs fruits rouges pointus.

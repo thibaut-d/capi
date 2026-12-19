@@ -23,7 +23,26 @@
       }
     }
   },
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Long fruit rouge et pointu, de type cayenne."
+      },
+      "tags": [
+        "elongated",
+        "cone"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Rouge à maturité sur le catalogue Sluis Garden."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    }
+  },
   "taste": {},
   "traits": {},
   "identity": {},
@@ -55,6 +74,17 @@
         "subtitle",
         "plant"
       ]
+    },
+    {
+      "title": "Sluis Garden — Catalogue de semences 2022, Westlandia",
+      "url": "https://www.wongsamhing.com/wp-content/uploads/2021/12/Catalogue_EN_01-12-21-1.pdf#page=13",
+      "supports": [
+        "fruit.shape",
+        "fruit.color"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "westlandia/hero.webp"
+  }
 }

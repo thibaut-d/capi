@@ -53,6 +53,23 @@
       "why": {
         "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; conversion de 2 à 2,5 pouces, longueur"
       }
+    },
+    "shape": {
+      "text": {
+        "fr": "Petit fruit jaune, oblong et irrégulier dans le lot du semencier."
+      },
+      "tags": [
+        "elongated"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Jaune pour le lot de Red Dragon Seeds montré sur la fiche."
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": []
     }
   },
   "taste": {
@@ -90,7 +107,7 @@
     "fr": "Un habanero jaune et doux."
   },
   "sourcesNote": {
-    "fr": "Red Dragon Seeds titre la page « St Lucia Yellow Seasoning Chilli Seed » ; la rubrique « color » donne « Yellow » sans dire de quelle partie. Il range la page dans « Chinense », « Habanero Chilli Seeds » et « Mild »."
+    "fr": "Red Dragon Seeds titre la page « St Lucia Yellow Seasoning Chilli Seed » ; la rubrique « color » donne « Yellow » sans dire de quelle partie. Il range la page dans « Chinense », « Habanero Chilli Seeds » et « Mild ». Le portrait illustre la forme jaune de Red Dragon Seeds. The Chilli Guru décrit aussi des fruits mûrs rouges ou orange sous le même nom."
   },
   "market": {
     "stability": "unknown",
@@ -158,6 +175,16 @@
         "chili",
         "market"
       ]
+    },
+    {
+      "title": "The Chilli Guru — St Lucia Seasoning",
+      "url": "https://www.chilliguru.uk/chinense/stlucia.html",
+      "supports": [
+        "fruit.color"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "st-lucia-seasoning/hero.webp"
+  }
 }

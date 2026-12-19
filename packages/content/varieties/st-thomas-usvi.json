@@ -37,7 +37,25 @@
     }
   },
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Petit fruit rouge oblong, légèrement bosselé, à long pédoncule."
+      },
+      "tags": [
+        "elongated"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Rouge sur les photos de Red Dragon Seeds."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    }
+  },
   "taste": {
     "aromas": {
       "text": {
@@ -136,5 +154,8 @@
         "market"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "st-thomas-usvi/hero.webp"
+  }
 }

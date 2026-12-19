@@ -8756,3 +8756,45 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Piments Zavory rouge vif, légèrement allongés et lobés.
+
+## Cinquante-cinquième lot de portraits du catalogue · 19 décembre 2026
+
+### st-lucia-seasoning/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments St Lucia Seasoning jaunes, oblongs et irréguliers.
+
+### st-thomas-usvi/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments St Thomas USVI rouges et oblongs, à longs pédoncules.
+
+### stalagtite/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Stalagtite White blanc crème, lisses et pointus, pendants sur la plante.
+
+### turco-lungo/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Trois piments Turco Lungo rouges, longs et recourbés.
+
+### ungarische-kirschpeperoni/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments cerises hongrois rouges, dont un ouvert sur sa chair et ses graines.
+
+### variegated-white-thai/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Variegated White Thai étroits et pointus, crème, orange et rouges.
+
+### westlandia/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Westlandia de type cayenne, rouges, longs et pointus.
+
+### yellow-siam/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Yellow Siam jaunes et orange, allongés et légèrement courbés.
