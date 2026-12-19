@@ -40,16 +40,16 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Du vert citron ou jaune-vert à l'orange puis au rouge"
+        "fr": "Du jaune citron à l’orange, puis au rouge sombre."
       },
       "tags": [
-        "red",
-        "orange",
         "yellow",
-        "green"
+        "orange",
+        "red"
       ],
       "sequence": [
-        "green",
+        "yellow",
+        "orange",
         "red"
       ]
     },
@@ -185,6 +185,17 @@
         "chili.species",
         "market"
       ]
+    },
+    {
+      "title": "Adaptive Seeds — Gabi Hot Wax, catalogue 2019",
+      "url": "https://www.adaptiveseeds.com/wp-content/uploads/2018/12/2019-Adaptive-Seeds-Catalog-FINAL-small.pdf#page=75",
+      "supports": [
+        "fruit.color",
+        "fruit.shape"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "gabi-hot-wax/hero.webp"
+  }
 }

@@ -24,3 +24,8 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 500 000 
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://towns-endchiliandspice.com/products/cartel-karen-pepper-seeds) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait montre des fruits crème et des plages violettes comme sur les photos du lot de Towns-End Chili & Spice.

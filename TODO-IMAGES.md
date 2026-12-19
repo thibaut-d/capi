@@ -8189,6 +8189,28 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Taille : 1200 × 900
 - Sujet : Petits piments Golden Nuggets dorés au milieu du feuillage panaché.
 
+## Trente-sixième lot de portraits du catalogue · 19 décembre 2026
+
+### bird-aji/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Bird Aji arrondis, rouge vif et verts.
+
+### carboruga/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Carboruga Red allongés, rouges et très ridés.
+
+### cartel-karen/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Cartel Karen crème, irréguliers et parfois marbrés de violet.
+
+### gabi-hot-wax/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Gabi Hot Wax allongés, jaune citron, orange et rouge sombre.
+
 ## Trente-septième lot de portraits du catalogue · 19 décembre 2026
 
 ### ata-ijosi/hero.webp

@@ -24,3 +24,7 @@ Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : aucun (c
 ## Vérification de l’identité du 17 décembre 2026
 
 - [USDA GRIN — PI 260567 (300)](https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1198450) · Droits **inspiration seule** pour la description. Le registre de la banque décrit un fruit jaune d’environ 10 cm. Le semencier décrit un petit fruit qui rougit, long de 1 à 1,2 cm. La photographie de la banque présente un fruit jaune allongé sur le plant. Le rapprochement commercial reste à confirmer.
+
+## Relecture du 19 décembre 2026
+
+- [Tanaka et al. — tableau 1](https://ousar.lib.okayama-u.ac.jp/files/public/5/54775/20170203172306139939/srfa_106_027_032.pdf#page=2) · Droits **inspiration seule**. Neuf fruits mûrs ont été mesurés. Pour le matériel nommé PI 260567, les dimensions moyennes sont de 18,7 sur 10,0 mm. L’étude ne précise pas d’où vient ce lot en particulier. La divergence avec le registre GRIN demeure.

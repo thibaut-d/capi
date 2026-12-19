@@ -28,3 +28,8 @@ page en 503, non citée avant relecture).
 **Ce que ça change pour la fiche** : 75 jours, gros fruits lourds (la fiche brouillon a raison : pas pour
 30 cm) ; le trait « frais » est répété par deux vendeurs indépendants — même statut que Hungarian Hot Wax,
 dont c'est une sélection à gros fruits.
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://www.adaptiveseeds.com/wp-content/uploads/2018/12/2019-Adaptive-Seeds-Catalog-FINAL-small.pdf#page=75) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait suit la maturation jaune citron, orange et rouge sombre décrite par Adaptive Seeds.

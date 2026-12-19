@@ -986,6 +986,17 @@ Le Big Daddy pourpre et le Big Daddy Marconi jaune correspondent à deux lignée
 - [Cozumel](../../packages/content/varieties/cozumel.json) · [description du fruit](https://victoriananursery.co.uk/Chilli-Pepper-Seed-Cozumel/).
 - [Golden Nuggets](../../packages/content/varieties/golden-nuggets.json) · [description du fruit](https://www.ferme-du-bois-taillis.fr/product/21092337/piment-golden-nuggets).
 
+## Trente-sixième lot · 19 décembre 2026
+
+Quatre portraits générés, signalés sur les fiches. Les sources consultées décrivent les fruits représentés.
+
+Les dimensions publiées par Tanaka et ses collègues corroborent la petite taille de Bird Aji et la forme allongée de Francos Aji. L’identité de PI 260567 reste à confirmer.
+
+- [Bird Aji](../../packages/content/varieties/bird-aji.json) · [description du fruit](https://ousar.lib.okayama-u.ac.jp/files/public/5/54775/20170203172306139939/srfa_106_027_032.pdf#page=2).
+- [Carboruga](../../packages/content/varieties/carboruga.json) · [description du fruit](https://spicesontheweb.co.uk/chilli-seeds/carboruga-red-chilli-seeds/).
+- [Cartel Karen](../../packages/content/varieties/cartel-karen.json) · [description du fruit](https://towns-endchiliandspice.com/products/cartel-karen-pepper-seeds).
+- [Gabi Hot Wax](../../packages/content/varieties/gabi-hot-wax.json) · [description du fruit](https://www.adaptiveseeds.com/wp-content/uploads/2018/12/2019-Adaptive-Seeds-Catalog-FINAL-small.pdf#page=75).
+
 ## Trente-septième lot · 19 décembre 2026
 
 8 portraits générés ajoutés et signalés sur les fiches. La recherche par nom de variété n’a donné aucune photo libre dont l’identité soit confirmée pour ces fiches. Après intégration des deux lots, 1105 variétés sur 1417 disposent directement d’un portrait.

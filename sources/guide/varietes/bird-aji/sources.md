@@ -20,3 +20,8 @@ Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiff
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://ousar.lib.okayama-u.ac.jp/files/public/5/54775/20170203172306139939/srfa_106_027_032.pdf#page=2) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait montre la forme presque ronde mesurée par Tanaka et ses collègues. Le lot de Garden Hoard confirme le rouge à maturité et présente parfois une pointe.

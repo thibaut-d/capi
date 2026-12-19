@@ -52,20 +52,32 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Rouge à maturité (Svenskafrön : « Fruktfärg (mogen) Röd »)"
+        "fr": "Du vert au rouge."
       },
       "tags": [
         "red"
       ],
-      "sequence": []
+      "sequence": [
+        "green",
+        "red"
+      ]
     },
     "shape": {
       "text": {
-        "fr": "De petits fruits en forme de baies (Svenskafrön : « små bärformade frukterna »)"
+        "fr": "De petits fruits presque ronds. Le lot de Garden Hoard présente parfois une pointe."
       },
       "tags": [
         "cherry"
       ]
+    },
+    "sizeCm": {
+      "range": [
+        1.16,
+        1.16
+      ],
+      "text": {
+        "fr": "1,16 cm de long et 1,04 cm de large en moyenne, sur neuf fruits mesurés."
+      }
     }
   },
   "taste": {
@@ -176,6 +188,25 @@
         "scores.heat",
         "market"
       ]
+    },
+    {
+      "title": "Tanaka et al. — mesures de Bird Aji, tableau 1",
+      "url": "https://ousar.lib.okayama-u.ac.jp/files/public/5/54775/20170203172306139939/srfa_106_027_032.pdf#page=2",
+      "supports": [
+        "fruit.shape",
+        "fruit.sizeCm"
+      ]
+    },
+    {
+      "title": "Garden Hoard — Bird Aji",
+      "url": "https://www.gardenhoard.com/hot-pepper-bird-aji-seeds-certified-organic.html",
+      "supports": [
+        "fruit.color",
+        "fruit.shape"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "bird-aji/hero.webp"
+  }
 }

@@ -29,3 +29,7 @@ Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : 10,000-2
 
 - [Description morphologique lue](https://chili-pepper.de/threads/francos-aji.1162/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
 - Le portrait montre la forme allongée observée par Chili-Pepper.de et décrite par Deaflora. La fiche de TummelstaChili décrit des fruits arrondis en cloche.
+
+## Relecture du 19 décembre 2026
+
+- [Tanaka et al. — tableau 1](https://ousar.lib.okayama-u.ac.jp/files/public/5/54775/20170203172306139939/srfa_106_027_032.pdf#page=2) · Droits **inspiration seule**. Neuf fruits mûrs ont été mesurés. Pour Francos Aji, la longueur moyenne est de 102,4 mm et la largeur moyenne de 29,9 mm. Ces mesures confirment la silhouette allongée représentée dans le portrait.
