@@ -1165,3 +1165,19 @@ Le portrait du Black Thai suit la sélection TQ. Celui de l’Alien Reaper Drops
 - [Black Shark](../../packages/content/varieties/black-shark.json) · [description du fruit](https://diavolopiccante.it/content/508-black-shark).
 - [Black Thai](../../packages/content/varieties/black-thai.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/black-thai-tq-chilli-seeds/).
 - [Blue Sky](../../packages/content/varieties/blue-sky.json) · [description du fruit](https://chililovers.nu/produkt/blue-sky/).
+
+## Quarante-neuvième lot · 19 décembre 2026
+
+7 portraits générés ajoutés et signalés sur les fiches. Les photos commerciales consultées servent de référence morphologique. 1161 variétés sur 1417 disposent directement d’un portrait.
+
+Sur les 256 fiches de variétés sans portrait direct, 255 laissent au moins un repère du fruit à documenter. La fiche de PI 260567 renseigne les trois repères, avec une identité commerciale qui reste à confirmer.
+
+Le portrait du Black Kathumby suit le lot photographié par Red Dragon Seeds. Passion Piment décrit une sélection qui reste noire à maturité.
+
+- [Archibo](../../packages/content/varieties/archibo.json) · [description du fruit](https://peperhof.be/product/zaden-archibo/).
+- [Bad Brains](../../packages/content/varieties/bad-brains.json) · [description du fruit](https://peperhof.be/product/zaden-bad-brains/).
+- [Black Kathumby](../../packages/content/varieties/black-kathumby.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/black-kathumby-chilli-seeds/).
+- [Bolivian Rainbow Sweet Giant (F6)](../../packages/content/varieties/bolivian-rainbow-sweet-giant.json) · [description du fruit](https://fataliiseeds.net/product/bolivian-rainbow-sweet-giant-f6/).
+- [Carbon Bhut x 7 Pot](../../packages/content/varieties/carbon-bhut-7-pot.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/carbon-bhut-7-pot-red-chilli-seeds/).
+- [CP115](../../packages/content/varieties/cp115.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/cp115-chocolate-chilli-seeds/).
+- [Devil's Rib](../../packages/content/varieties/devils-rib.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/devils-rib/).

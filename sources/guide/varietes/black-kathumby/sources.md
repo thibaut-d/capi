@@ -31,3 +31,8 @@ Ce que disait la fiche `kathumby-black-noir-rare` : **Kathumby Black** (« Katum
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://www.reddragonseeds.co.uk/shop/black-kathumby-chilli-seeds/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait suit le lot photographié par Red Dragon Seeds, avec des fruits noirs et parfois teintés de bordeaux. Passion Piment décrit une sélection qui garde sa couleur noire à maturité.

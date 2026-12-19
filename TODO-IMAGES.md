@@ -8519,3 +8519,40 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Petits piments Blue Sky coniques et dressés, violets et rouges.
+
+## Quarante-neuvième lot de portraits du catalogue · 19 décembre 2026
+
+### archibo/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Trois piments Archibo orange, lisses et légèrement lobés, sur le plant.
+
+### bad-brains/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Bad Brains jaunes et orange, volumineux et légèrement plissés.
+
+### black-kathumby/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Black Kathumby allongés, noir violacé ou marqués de bordeaux.
+
+### bolivian-rainbow-sweet-giant/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Bolivian Rainbow Sweet Giant pendants, violet strié, jaune orangé et rouge.
+
+### carbon-bhut-7-pot/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Fruits rouges Carbon Bhut x 7 Pot, pendants, bosselés et pointus.
+
+### cp115/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments CP115 Chocolate bruns et fortement ridés, sur le plant.
+
+### devils-rib/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Trois piments Devil’s Rib rouges, allongés et rainurés, à la pointe courbée.
