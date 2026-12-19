@@ -27,3 +27,8 @@ n'est retrouvée nulle part ; garder « précoce, fleurit tôt, montagne » (Kok
 
 Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.
 - [New Mexico Native Chile Pepper](https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/new-mexico-native-chile-pepper/) — Slow Food Foundation (Ark of Taste), anglais ; réutilisable sans modification, non commercial, citer la source : landraces natives (Chimayó, Dixon, Velarde…) : « The flavor and heat varies depending upon where and how it was grown » — neutre.
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://kokopelli-semences.fr/en/p/canoncito-new-mexico-fort-early-pepper) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait montre plusieurs silhouettes de fruits allongés d’après les photos de Kokopelli. Une étude de McCoy et al. identifie le Cañoncito comme une population locale du Nouveau-Mexique.

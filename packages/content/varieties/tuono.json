@@ -35,11 +35,25 @@
     },
     "shape": {
       "text": {
-        "fr": "De longs fruits brillants (Bjarne's : « lange skinnende frugter »)"
+        "fr": "Long et brillant chez Bjarne. Conique et légèrement plissé pour le Tuono F1 décrit par S.A.I.S."
       },
       "tags": [
         "elongated"
       ]
+    },
+    "sizeCm": {
+      "range": [
+        12,
+        12
+      ],
+      "text": {
+        "fr": "12 cm de long sur 1,5 cm de large d’après l’obtenteur du Tuono F1."
+      },
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Dimensions publiées par S.A.I.S. pour le Tuono F1."
+      }
     }
   },
   "taste": {},
@@ -55,7 +69,7 @@
     "fr": "Longs fruits brillants, verts puis rouges, sur une plante vigoureuse."
   },
   "sourcesNote": {
-    "fr": "La description de Bjarne's tient en une phrase : « Tuono chilipeber grøn/rød med lange skinnende frugter, kraftigvoksende plante, yderig. » ; la fiche ne lit pas le mot « yderig ». Titre « Tuono - C. annuum » ; adresse de la page orthographiée « touno-chili » ; au moins 10 graines (« minimum 10 frø ») ; rubriques « Capsicum annuum » et « Chilifrø - Milde ». Aucun SHU, aucune taille."
+    "fr": "La description de Bjarne's tient en une phrase : « Tuono chilipeber grøn/rød med lange skinnende frugter, kraftigvoksende plante, yderig. » ; la fiche ne lit pas le mot « yderig ». Titre « Tuono - C. annuum » ; adresse de la page orthographiée « touno-chili » ; au moins 10 graines (« minimum 10 frø ») ; rubriques « Capsicum annuum » et « Chilifrø - Milde ». Aucun SHU, aucune taille. Le portrait et les dimensions suivent le Tuono F1 de S.A.I.S. Bjarne ne précise pas la génération de son lot."
   },
   "market": {
     "stability": "unknown",
@@ -85,6 +99,19 @@
         "chili.species",
         "market"
       ]
+    },
+    {
+      "title": "S.A.I.S. — Tuono F1",
+      "url": "https://professionale.saissementi.it/en/prodotti/peperone/piccante/tuono-f1/",
+      "supports": [
+        "identity",
+        "fruit.color",
+        "fruit.shape",
+        "fruit.sizeCm"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "tuono/hero.webp"
+  }
 }

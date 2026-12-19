@@ -20,3 +20,8 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chi
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://professionale.saissementi.it/en/prodotti/peperone/piccante/tuono-f1/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait suit la description du Tuono F1 de S.A.I.S., à fruits de 12 cm sur 1,5 cm. La fiche de Bjarne ne précise pas la génération de son lot.

@@ -24,3 +24,8 @@ Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : 10,000-2
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://chili-pepper.de/threads/francos-aji.1162/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait montre la forme allongée observée par Chili-Pepper.de et décrite par Deaflora. La fiche de TummelstaChili décrit des fruits arrondis en cloche.

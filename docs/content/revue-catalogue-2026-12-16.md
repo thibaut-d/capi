@@ -935,3 +935,22 @@ Le Purple Reaper est illustré à son stade violet. Le Reaper Sbagliato montre l
 - [St. Lucia Island](../../packages/content/varieties/st-lucia-island.json) · [description du fruit](https://www.hrseeds.com/product-page/st-lucia-island-hot-pepper).
 - [Trinidad Scorpion Chocolate](../../packages/content/varieties/trinidad-scorpion-chocolate.json) · [description du fruit](https://www.reimerseeds.com/trinidad-scorpion-chocolate-pepper-seeds).
 - [Xion Mutant](../../packages/content/varieties/xion-mutant.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/xion-mutant-chilli-seeds/).
+
+## Trente-troisième lot · 19 décembre 2026
+
+10 portraits générés ajoutés et signalés sur les fiches. Les photos commerciales consultées servent de référence morphologique. 1080 variétés sur 1417 disposent directement d’un portrait.
+
+Parmi les 337 fiches de variétés sans portrait direct, 1 renseignent les trois repères du fruit et 336 en laissent au moins un à documenter.
+
+Les portraits suivent des formes documentées pour Aji Francos, Cañoncito, Pimenta Bela et Teapot. Les variantes décrites par les semenciers restent consignées dans leurs fiches.
+
+- [Aji Francos](../../packages/content/varieties/aji-francos.json) · [description du fruit](https://chili-pepper.de/threads/francos-aji.1162/).
+- [Canoncito New Mexico](../../packages/content/varieties/canoncito-new-mexico.json) · [description du fruit](https://kokopelli-semences.fr/en/p/canoncito-new-mexico-fort-early-pepper).
+- [Habanero Mild Orange](../../packages/content/varieties/habanero-mild-orange.json) · [description du fruit](https://fataliiseeds.net/product/habanero-mild-orange/).
+- [Jes's Moranga Purple Peach](../../packages/content/varieties/jess-moranga.json) · [description du fruit](https://towns-endchiliandspice.com/products/jess-moranga-purple-peach-pepper-seeds).
+- [MA Daisy Cutter Flat](../../packages/content/varieties/ma-daisy-cutter-flat.json) · [description du fruit](https://texashotpeppers.net/products/ma-daisy-cutter-flat).
+- [Pimenta Bela Purple](../../packages/content/varieties/pimenta-bela.json) · [description du fruit](https://www.coqhot.com/en/shop/pimenta-bela-purple/).
+- [Pimenta Cougar](../../packages/content/varieties/pimenta-cougar.json) · [description du fruit](https://chililovers.nu/produkt/pimenta-cougar/).
+- [Rocoto Chocolate X PS](../../packages/content/varieties/rocoto-chocolate-ps.json) · [description du fruit](https://www.gorolchilli.cz/eshop/rocoto-choco-xps).
+- [Teapot](../../packages/content/varieties/teapot.json) · [description du fruit](https://www.barney.dk/products/teapot-red-c-chinense).
+- [Tuono](../../packages/content/varieties/tuono.json) · [description du fruit](https://professionale.saissementi.it/en/prodotti/peperone/piccante/tuono-f1/).

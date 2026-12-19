@@ -8067,3 +8067,55 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Piment Xion Mutant mûr, rouge, aux replis noueux
+
+## Trente-troisième lot de portraits du catalogue · 19 décembre 2026
+
+### aji-francos/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Aji Francos orange mûr, allongés et légèrement plissés.
+
+### canoncito-new-mexico/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Trois fruits mûrs du piment Cañoncito, allongés, rouges et de formes variées.
+
+### habanero-mild-orange/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Habanero Mild Orange orange vif, en forme de lanterne.
+
+### jess-moranga/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Jes’s Moranga Purple Peach pendants, couleur pêche à plages pourpres.
+
+### ma-daisy-cutter-flat/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments MA Daisy Cutter Flat jaune orangé, aplatis et lobés.
+
+### pimenta-bela/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Pimenta Bela Purple allongés, violet foncé puis rouge vif.
+
+### pimenta-cougar/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Pimenta Cougar ridés, rouge sombre et brun rougeâtre.
+
+### rocoto-chocolate-ps/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Rocoto Chocolate PS brun, long et conique, entier et en coupe à graines noires.
+
+### teapot/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments allongés de la sélection Teapot Red, rouge vif.
+
+### tuono/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Tuono F1 fins et légèrement plissés, verts puis rouges.
