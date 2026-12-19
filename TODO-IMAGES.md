@@ -8640,3 +8640,45 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Poivrons Murasaki fins et allongés, violet foncé et rouge sombre.
+
+## Cinquante-deuxième lot de portraits du catalogue · 19 décembre 2026
+
+### jubilandska/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivrons Jubilandska allongés, à épaules larges, rouges et orange.
+
+### lang-nepal/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Lang Nepal très longs et fins, rouges et verts, pendants sur le plant.
+
+### major-pain-yaki-blue/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Major Pain x Yaki Blue coniques et bosselés, rouge sombre, orangés et violets.
+
+### maui-purple-multicolor/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Maui Purple Multicolor dressés, violets, saumon et rouges.
+
+### maya-black-blood/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Maya Black Blood fins, dressés et recourbés, noirs ou rouge orangé.
+
+### medrano-f1/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Longs poivrons Medrano F1 à épaules larges, rouges et vert.
+
+### mini-meanie/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Mini Meanie jaune soleil, fuselés et pointus.
+
+### moruga-brain/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Moruga Brain Mustard trapus et très ridés, vert olive et moutarde.

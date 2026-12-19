@@ -20,3 +20,8 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 70,000 S
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://southdevonchillifarm.co.uk/products/lang-nepal-chilli-seeds) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- South Devon Chilli Farm montre des fruits longs, fins et pendants, passant du vert au rouge. La forme et la couleur suivent ce lot.

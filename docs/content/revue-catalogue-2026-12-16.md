@@ -1215,3 +1215,20 @@ Le catalogue de l’obtenteur précise l’espèce et les deux couleurs mûres d
 - [Little Blue](../../packages/content/varieties/little-blue.json) · [description du fruit](https://grainesdefolie.com/piments/3271-piment-little-blue.html).
 - [Melrose](../../packages/content/varieties/melrose.json) · [description du fruit](https://store.underwoodgardens.com/Melrose-Pepper-Capsicum-annuum/productinfo/V1106/).
 - [Murasaki](../../packages/content/varieties/murasaki.json) · [description du fruit](https://www.fermedesaintemarthe.com/products/poivron-murasaki-purple-ab).
+
+## Cinquante-deuxième lot · 19 décembre 2026
+
+8 portraits générés ajoutés et signalés sur les fiches. Les photos commerciales consultées servent de référence morphologique. 1185 variétés sur 1417 disposent directement d’un portrait.
+
+Sur les 232 fiches de variétés sans portrait direct, 231 laissent au moins un repère du fruit à documenter. La fiche de PI 260567 renseigne les trois repères, avec une identité commerciale qui reste à confirmer.
+
+Le Jubilandska illustré représente la forme allongée décrite par MoreVeg. Le portrait de Medrano F1 suit la forme rouge de Sluis Garden et de Willemse.
+
+- [Jubilandska](../../packages/content/varieties/jubilandska.json) · [description du fruit](https://moreveg.co.uk/products/pepper-jubilandska).
+- [Lang Nepal](../../packages/content/varieties/lang-nepal.json) · [description du fruit](https://southdevonchillifarm.co.uk/products/lang-nepal-chilli-seeds).
+- [Major Pain x Yaki Blue](../../packages/content/varieties/major-pain-yaki-blue.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/major-pain-x-yaki-blue-chilli-seeds/).
+- [Maui Purple Multicolor](../../packages/content/varieties/maui-purple-multicolor.json) · [description du fruit](https://peperhof.be/product/zaden-maui-purple-multicolor/).
+- [Maya Black Blood](../../packages/content/varieties/maya-black-blood.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/maya-black-blood-chilli-seeds/).
+- [Medrano F1](../../packages/content/varieties/medrano-f1.json) · [description du fruit](https://www.willemsefrance.fr/products/graines-poivron-medrano-f1).
+- [Mini Meanie](../../packages/content/varieties/mini-meanie.json) · [description du fruit](https://southdevonchillifarm.co.uk/products/mini-meanie).
+- [Moruga Brain Mustard](../../packages/content/varieties/moruga-brain.json) · [description du fruit](https://peperhof.be/product/zaden-moruga-brain-mustard/).
