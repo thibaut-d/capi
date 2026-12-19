@@ -21,7 +21,9 @@ remettent pas en cause les décisions déjà prises.
   d’une variété et écarter les cultures terminées.
 - [ ] **Familles** — [26 pistes et quatre témoins](docs/content/variety-families.json)
   croisés avec les catalogues. [33 fiches 7 Pot triées](docs/content/variety-families-notes.md).
-  Poursuivre la recherche par nom de famille et le tri des cinq cas Rocoto en attente.
+  Poursuivre le tri des cinq cas Rocoto en attente.
+  - [x] Proposer la famille dans le catalogue quand on saisit son nom complet.
+    Conserver la grille des variétés et la recherche générale.
   - [x] Second pilote Rocoto le 19 décembre. 47 membres, un hybride distingué,
     liste par lots de 24 et retour à la même longueur après lecture d’une fiche.
   - [x] Premier pilote 7 Pot le 19 décembre. Sept membres, liens retour,
@@ -34,7 +36,10 @@ remettent pas en cause les décisions déjà prises.
     de culture. Le choix reste explicite et préserve le nom.
   - [x] Comparer les estimations personnelles de chaque modèle au budget de départ
     et au temps hebdomadaire disponibles, sans enregistrer ces montants.
-  - [ ] Proposer des concessions sans modifier les choix verrouillés.
+  - [x] Chiffrer les dépassements de budget et de temps. Permettre de fixer
+    chaque limite séparément et adapter les propositions sans la modifier.
+  - [ ] Comparer les concessions entre installations en respectant aussi les
+    contraintes de lieu, de place et de lumière.
   - [x] Le 19 décembre, retirer les dimensions arbitraires du modèle d’étagère.
     Demander la hauteur disponible si elle est connue. Permettre de corriger
     les lieux existants sans modifier les mesures enregistrées à leur ouverture.
@@ -50,6 +55,9 @@ remettent pas en cause les décisions déjà prises.
   Le 19 décembre, [quatre sources relues](docs/content/semis-lumiere-notes.md).
   Avance au semis et crédit thermique visibles. Estimation signalée quand le calcul
   utilise ce crédit. Poursuivre les essais comparables avant de recalibrer les seuils.
+  - [x] Corriger la conversion des dates locales au sud sur les 365 jours.
+    Les dates de gel estimées de 21 villes sont décalées d’un jour plus tard
+    (du 15 au 16 par exemple). Aucune mesure ni aucun seuil ne change.
   - [x] Ancrer la rentrée deux semaines avant le premier gel local même avec
     un abri et afficher dès décembre les rappels de janvier à moins de seize jours.
   - [x] Aligner les rappels de semis et de sortie sur les moyens retenus par
@@ -59,7 +67,8 @@ remettent pas en cause les décisions déjà prises.
   proposées et 12 articles liés dotés de titres et résumés anglais. Les cinq
   écrans de Récolter régulièrement et les deux descriptions d’images sont traduits.
   - [x] Traduire les cinq écrans de Vert ou mûr et la description de l’image.
-  - [ ] Continuer par les dix autres articles, les justifications des notes et les sources.
+  - [x] Traduire les six écrans d’Étiqueter ses plants et leurs notes de sources.
+  - [ ] Continuer par les neuf autres articles, les justifications des notes et les sources.
 
 ## Feuille de route validée le 2026-12-13
 
@@ -1305,8 +1314,8 @@ Starfish, Bode, Cheiro, Testanera, Jay's…).
 5. [x] Deux familles pilotes de nature différente — **Rocoto** (type, *C. pubescens*, déjà bien
    sourcé) et **7 Pot** (série moderne très déclinée) — rédigées à partir des
    `sources.md` existants.
-6. [ ] Liens dans les deux sens et recherche : taper « rocoto » ouvre la famille, pas une fiche au
-   hasard ; une fiche variété affiche sa famille.
+6. [x] Liens dans les deux sens et recherche. Saisir « rocoto » propose un lien vers
+   la famille dans la recherche et le catalogue. Chaque membre renvoie à sa famille.
 7. [ ] Vérifier que ça ne double pas `forms[]` : une **forme** reste dans la fiche variété (couleur
    d'une même lignée), une **famille** regroupe des fiches qui se justifient séparément.
 

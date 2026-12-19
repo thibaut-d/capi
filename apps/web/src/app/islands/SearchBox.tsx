@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { searchVarieties, type SearchEntry } from '@capi/domain';
+import { normalizeName, searchVarieties, type SearchEntry } from '@capi/domain';
 import type { VarietyIndexEntry } from '@capi/content';
 import { useCatalogueSearchStore } from '../store/catalogueSearch';
 
@@ -14,6 +14,7 @@ import { useCatalogueSearchStore } from '../store/catalogueSearch';
 export type SearchScope = 'all' | 'varieties' | 'guide';
 
 export type SearchBoxLabels = {
+  familyLink: string;
   placeholder: string;
   scopeAll: string;
   scopeVarieties: string;
@@ -190,6 +191,12 @@ export function SearchBox({
   // En place sur la page Variétés, le panneau ne sert que le cas « aucun résultat » : la grille
   // statique porte déjà les résultats trouvés (cartes montrées/masquées ci-dessus).
   const showInlineNoResult = inline && scopeProp === 'varieties' && query.trim().length >= 2 && varietyResult.hits.length === 0;
+  const family = inline && scopeProp === 'varieties' && query.trim().length >= 2
+    ? varietyResult.hits.find(hit => hit.kind === 'family')
+    : undefined;
+  const group = family && byId.get(family.id);
+  const familyName = group && [group.name.fr, group.name.en].some(name => name && normalizeName(name) === normalizeName(query))
+    ? group.name[lang as 'fr' | 'en'] ?? group.name.fr : undefined;
   const showGuidePanel = (scope === 'all' || scope === 'guide') && query.trim().length >= 2;
 
   return (
@@ -207,6 +214,11 @@ export function SearchBox({
           data-testid="search-input"
         />
       </form>
+      {group && familyName && (
+        <p className="family-link">
+          <a href={`/${lang}/varietes/familles/${group.id}/`}>{labels.familyLink.replace('{name}', familyName)}</a>
+        </p>
+      )}
 
       {!inline && (
         <div className="search-box__scopes" role="radiogroup" aria-label={labels.placeholder}>

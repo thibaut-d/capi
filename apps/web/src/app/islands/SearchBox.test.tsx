@@ -15,6 +15,7 @@ const labels: SearchBoxLabels = {
   seeAllVarieties: 'Voir tout ›',
   seeAllGuide: 'Voir tout ›',
   seeInGuide: 'Voir aussi dans le guide ›',
+  familyLink: 'Famille : {name} ›',
   seeInVarieties: 'Voir aussi les variétés ›',
   loading: 'Chargement…',
 };
@@ -50,6 +51,15 @@ describe('SearchBox', () => {
     fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'carolina' } });
     await waitFor(() => expect(screen.queryByText(labels.loading)).toBeNull());
     expect(screen.queryByText('Carolina Reaper')).toBeNull();
+  });
+
+  it('propose la famille dans le catalogue puis retire le lien pour une variété précise', async () => {
+    render(<SearchBox lang="fr" labels={labels} scope="varieties" inline fetchIndex={fetchIndex} />);
+    const input = screen.getByRole('searchbox');
+    fireEvent.change(input, { target: { value: '  ROCOTO ' } });
+    expect(await screen.findByRole('link', { name: /Famille : Rocoto/ })).toHaveAttribute('href', '/fr/varietes/familles/rocoto/');
+    fireEvent.change(input, { target: { value: 'rocoto turbo pube' } });
+    expect(screen.queryByRole('link', { name: /Famille/ })).toBeNull();
   });
 
   it('un nom de famille ouvre la page de famille', async () => {

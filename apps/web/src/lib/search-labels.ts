@@ -10,6 +10,7 @@ export const searchPlaceholderKey = (scope: 'all' | 'varieties' | 'guide' = 'all
   scope === 'varieties' ? 'searchPlaceholderVarieties' : scope === 'guide' ? 'searchPlaceholderGuide' : 'searchPlaceholder';
 
 export const searchLabels = (T: Translate, scope: 'all' | 'varieties' | 'guide' = 'all'): SearchBoxLabels => ({
+  familyLink: T('familyLink'),
   placeholder: T(searchPlaceholderKey(scope)),
   scopeAll: T('searchScopeAll'),
   scopeVarieties: T('varieties'),

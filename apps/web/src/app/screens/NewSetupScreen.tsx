@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { useNavigate } from '@tanstack/react-router';
 import { useTranslation } from 'react-i18next';
 import { z } from 'zod';
-import { compareLimit, setupSchema } from '@capi/domain';
+import { compareLimit, excessOverLimit, setupSchema } from '@capi/domain';
 import { localizedText, pick, type SetupModel } from '@capi/content';
 import { Select, TextField } from '../../ui/react';
 import { repo } from '../repos';
@@ -18,20 +18,27 @@ const modelsSchema = z.array(z.object({ id: z.string(), name: localizedText, des
 
 const axes = ['budget', 'time'] as const;
 type Values = Record<typeof axes[number], string>;
+type Locks = Record<typeof axes[number], boolean>;
 const empty: Values = { budget: '', time: '' };
 
-function Estimates({ limits, name }: { limits: Values; name: string }) {
-  const { t } = useTranslation();
+function Estimates({ limits, name, locks }: { limits: Values; name: string; locks: Locks }) {
+  const { t, i18n } = useTranslation();
   const [values, setValues] = useState(empty);
   return <details className="setup-height">
     <summary>{t('setupForm.estimates')}</summary>
     <div className="stack">
       {axes.map(axis => {
         const result = compareLimit(limits[axis], values[axis]);
+        const excess = excessOverLimit(limits[axis], values[axis]);
         return <div key={axis}>
           <TextField label={t('setupForm.' + axis + 'Estimate', { name })} inputMode="decimal"
             value={values[axis]} onChange={e => setValues({ ...values, [axis]: e.target.value })} />
-          <p role="status">{t('setupForm.limitResult.' + result)}</p>
+          <div role="status">
+            <p>{t('setupForm.limitResult.' + result)}</p>
+            {excess !== null && <p>{t('setupForm.' + axis + (locks[axis] ? 'Fixed' : 'Flexible'), {
+              amount: new Intl.NumberFormat(i18n.language, { maximumSignificantDigits: 12 }).format(excess),
+            })}</p>}
+          </div>
         </div>;
       })}
     </div>
@@ -42,6 +49,7 @@ export function NewSetupScreen() {
   const { t } = useTranslation();
   const lang = useLangStore((s) => s.lang);
   const navigate = useNavigate();
+  const [locks, setLocks] = useState<Locks>({ budget: false, time: false });
   const [limits, setLimits] = useState(empty);
   const [models, setModels] = useState<SetupModel[]>([]);
   const [modelId, setModelId] = useState('');
@@ -71,15 +79,22 @@ export function NewSetupScreen() {
           <details className="setup-height">
             <summary>{t('setupForm.myLimits')}</summary>
             <div className="stack">
-              {axes.map(axis => <TextField key={axis} label={t('setupForm.' + axis + 'Limit')} inputMode="decimal"
+              {axes.map(axis => <div key={axis}>
+                <TextField readOnly={locks[axis]} label={t('setupForm.' + axis + 'Limit')} inputMode="decimal"
                 error={compareLimit(limits[axis], '') === 'invalid' ? t('setupForm.limitResult.invalid') : undefined}
-                value={limits[axis]} onChange={e => setLimits({ ...limits, [axis]: e.target.value })} />)}
+                value={limits[axis]} onChange={e => setLimits({ ...limits, [axis]: e.target.value })} />
+                {compareLimit(limits[axis], '') === 'unknown' && <label className="choice">
+                  <input type="checkbox" checked={locks[axis]}
+                    onChange={e => setLocks({ ...locks, [axis]: e.target.checked })} />
+                  {t('setupForm.' + axis + 'Lock')}
+                </label>}
+              </div>)}
             </div>
           </details>
           {models.map(m => <div key={m.id} className="card">
             <h2 className="text-title">{pick(m.name, lang)}</h2>
             <p>{pick(m.description, lang)}</p>
-            <Estimates name={pick(m.name, lang)} limits={limits} />
+            <Estimates name={pick(m.name, lang)} limits={limits} locks={locks} />
             <button type="button" className="link-button" aria-pressed={modelId === m.id} onClick={(event) => {
               setModelId(m.id);
               const panel = event.currentTarget.closest('details');

@@ -67,6 +67,14 @@ test('budget et temps restent indépendants et propres à chaque modèle', async
   await page.getByLabel('Entretien pour Balcon en pot (min/semaine)').fill('20');
   await expect(pot.getByText('Au-dessus de ta limite')).toBeVisible();
   await expect(pot.getByText('Dans ta limite')).toBeVisible();
+  await expect(pot.getByText(/Prévois 0,5 € de plus/)).toBeVisible();
+  const lock = page.getByLabel('Garder ce budget');
+  await lock.check();
+  await expect(page.getByLabel('Budget de départ (€)')).not.toBeEditable();
+  await expect(pot.getByText(/réduis les achats de 0,5 €/)).toBeVisible();
+  await expect(page.getByLabel('Temps disponible (min/semaine)')).toBeEditable();
+  await lock.uncheck();
+  await expect(page.getByLabel('Budget de départ (€)')).toBeEditable();
   const garden = page.locator('.card').filter({ hasText: 'Jardin en pleine terre' });
   await garden.getByText('Tes estimations').click();
   await expect(garden.getByText('Estimation manquante')).toHaveCount(2);

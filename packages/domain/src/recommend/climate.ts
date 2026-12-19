@@ -71,14 +71,17 @@ export function estimateFrost(tn: number[], thresholdC: number): { last: number 
   return { last, first };
 }
 
-const shift = (d: number | null) => (d === null ? null : ((d - 1 + 182) % 365) + 1);
+// 182 + 182 ne couvre que 364 jours. Inverser le décalage, même avant le 1er janvier.
+const northOffset = 182;
+const wrapDay = (d: number) => ((d - 1) % 365 + 365) % 365 + 1;
+const shift = (d: number | null) => (d === null ? null : wrapDay(d + northOffset));
 const rot = (a: number[]) => [...a.slice(6), ...a.slice(0, 6)];
 
 export function toNorthFrame(c: ClimateCity): ClimateCity {
   return c.south ? { ...c, tn: rot(c.tn), tm: rot(c.tm), lastFrost: shift(c.lastFrost), firstFrost: shift(c.firstFrost) } : c;
 }
 /** Ramène un jour du repère nord au repère local de la ville. */
-export const fromNorthFrame = (c: ClimateCity, d: number) => (c.south ? shift(d)! : d);
+export const fromNorthFrame = (c: ClimateCity, d: number) => (c.south ? wrapDay(d - northOffset) : d);
 
 type Coordinates = Pick<ClimateCity, 'lat' | 'lon'>;
 const rad = Math.PI / 180;

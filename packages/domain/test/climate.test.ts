@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { dailySeries, estimateFrost, firstDayAtLeast, gdd, nearestCity, toNorthFrame, type ClimateCity } from '../src/recommend/climate';
+import { fromNorthFrame, dailySeries, estimateFrost, firstDayAtLeast, gdd, nearestCity, toNorthFrame, type ClimateCity } from '../src/recommend/climate';
 
 const flat = (v: number) => Array(12).fill(v) as number[];
 const lyonTm = [3.6, 4.8, 8.6, 11.8, 15.9, 19.8, 22.4, 22, 17.9, 13.6, 8, 4.4];
@@ -57,6 +57,12 @@ describe('climat', () => {
     expect(n.tn[0]).toBe(4);
     expect(n.lastFrost).toBe(23);
     expect(n.firstFrost).toBe(351);
+    for (let day = 1; day <= 365; day++) {
+      const north = toNorthFrame({ ...hobart, firstFrost: day });
+      expect(fromNorthFrame(hobart, north.firstFrost!)).toBe(day);
+    }
+    expect(fromNorthFrame(hobart, -1)).toBe(182);
+    expect(fromNorthFrame(hobart, 366)).toBe(184);
   });
   it('nearestCity', () => {
     const a = { lat: 45, lon: 5 } as ClimateCity, b = { lat: 48, lon: 2 } as ClimateCity;
