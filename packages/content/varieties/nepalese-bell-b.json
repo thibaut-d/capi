@@ -22,7 +22,28 @@
   "related": [],
   "scores": {},
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Fruit aplati, aux bords largement lobés, vert puis rouge chez Bjarne’s."
+      },
+      "tags": [
+        "bell"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Vert et rouge sur la photo de Bjarne’s."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    }
+  },
   "taste": {
     "sensation": {
       "text": {
@@ -74,8 +95,13 @@
         "identity",
         "closing",
         "chili.species",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "nepalese-bell-b/hero.webp"
+  }
 }

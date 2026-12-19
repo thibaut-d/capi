@@ -47,10 +47,21 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Des gousses qui ont l'aspect d'une peinture au pinceau (Red Dragon Seeds : « pods that feature a brushed paint appearance »)"
+        "fr": "Violet et brun cuivré sur les photos de Red Dragon Seeds."
       },
-      "tags": [],
+      "tags": [
+        "purple",
+        "chocolate"
+      ],
       "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Fruit oblong, aux extrémités lobées, violet à brun cuivré sur les photos."
+      },
+      "tags": [
+        "elongated"
+      ]
     }
   },
   "taste": {
@@ -133,8 +144,13 @@
         "identity",
         "closing",
         "chili",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "rh-lilac/hero.webp"
+  }
 }

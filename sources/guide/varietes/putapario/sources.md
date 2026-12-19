@@ -71,3 +71,8 @@ sous-bois, et aucun cultivateur n'a rapporté un plant survivant à une tempéra
 - [Ají Putapario — HRSeeds](https://www.hrseeds.com/product-page/aji-putapario-pepper) — D. Droits **inspiration seule**.
 
 HRSeeds propose explicitement le lot 1 de 2026 sous le nom Aji Putapario, aussi Tova. Capsicum chacoense, fruit rouge orangé de 1 pouce, texture tendre, usage frais ou en sauce, 10 000 à 40 000 SHU. Les traits concernent ce lot et ne sont pas étendus à toute l’espèce.
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://www.hrseeds.com/product-page/aji-putapario-pepper) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Petit fruit oblong, lisse et dressé dans le lot de HRSeeds.

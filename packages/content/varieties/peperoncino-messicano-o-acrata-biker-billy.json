@@ -42,7 +42,25 @@
     }
   },
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Fruit rouge et charnu, souvent fortement recourbé dans le lot de DiavoloPiccante."
+      },
+      "tags": [
+        "elongated"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Rouge chez DiavoloPiccante. La forme Yellow est vendue séparément."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    }
+  },
   "taste": {},
   "traits": {},
   "strengths": [],
@@ -124,8 +142,13 @@
         "identity",
         "closing",
         "chili",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "peperoncino-messicano-o-acrata-biker-billy/hero.webp"
+  }
 }

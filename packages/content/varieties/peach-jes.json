@@ -26,7 +26,25 @@
   ],
   "scores": {},
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Fruit oblong et légèrement côtelé, avec une extrémité arrondie."
+      },
+      "tags": [
+        "elongated"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Pêche pâle dans le lot photographié par Red Dragon Seeds."
+      },
+      "tags": [
+        "peach"
+      ],
+      "sequence": []
+    }
+  },
   "taste": {},
   "traits": {},
   "strengths": [],
@@ -77,8 +95,13 @@
         "closing",
         "chili.species",
         "market",
-        "related"
+        "related",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "peach-jes/hero.webp"
+  }
 }

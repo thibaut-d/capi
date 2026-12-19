@@ -1415,3 +1415,46 @@ Sur les 104 fiches de variétés sans portrait direct, 103 laissent au moins un 
 - [Naga Twister Black](../../packages/content/varieties/naga-twister.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/naga-twister-black-chilli-seeds/).
 - [Naranja](../../packages/content/varieties/naranja.json) · [description du fruit](https://www.barney.dk/products/naranja-chilli).
 - [Nasetto](../../packages/content/varieties/nasetto.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/1091-semi-nasetto.html).
+
+## Soixantième lot · 19 décembre 2026
+
+36 portraits générés ajoutés et signalés sur les fiches. Les photos commerciales consultées servent de référence morphologique. 1349 variétés sur 1417 disposent directement d’un portrait.
+
+Sur les 68 fiches de variétés sans portrait direct, 67 laissent au moins un repère du fruit à documenter. La fiche de PI 260567 renseigne les trois repères, avec une identité commerciale qui reste à confirmer.
+
+- [Nepalese Bell](../../packages/content/varieties/nepalese-bell-b.json) · [description du fruit](https://www.barney.dk/products/nepalese-bell-chilli).
+- [Odin Chocolate](../../packages/content/varieties/odin.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/odin-chocolate-chilli-seeds/).
+- [Peach x Drax](../../packages/content/varieties/peach-drax.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/1092-semi-peach-x-drax.html).
+- [Peach Jes](../../packages/content/varieties/peach-jes.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/peach-jes-chilli-seeds/).
+- [Cserko](../../packages/content/varieties/peber-cserko.json) · [description du fruit](https://www.barney.dk/products/chili-peber-cserko-c-annuum).
+- [Green Curry Chabai](../../packages/content/varieties/peber-green-curry-chabai.json) · [description du fruit](https://www.barney.dk/products/peber-green-curry-chabai).
+- [Pintea](../../packages/content/varieties/peber-pintea-pg2.json) · [description du fruit](https://www.barney.dk/products/chili-peber-pintea-c-annuum).
+- [Peperoncino Calabrese Big](../../packages/content/varieties/peperoncino-calabrese-big.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/1720-semi-peperoncino-calabrese-big.html).
+- [Peperoncino Messicano o Acrata Biker Billy](../../packages/content/varieties/peperoncino-messicano-o-acrata-biker-billy.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/1008-semi-messicano-biker-billy.html).
+- [Peppa Purple Tangerine](../../packages/content/varieties/peppa-purple-tangerine.json) · [description du fruit](https://www.barney.dk/products/peppa-purple-tangerine-c-annuum).
+- [Petit Cevenol](../../packages/content/varieties/petit-cevenol.json) · [description du fruit](https://sowdiverse.ie/products/sweet-pepper-petit-cevenol).
+- [Phat Karen](../../packages/content/varieties/phat-karen.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/phat-karen-chilli-seeds/).
+- [Phiringi Jolokia](../../packages/content/varieties/phiringi-jolokia.json) · [description du fruit](https://www.barney.dk/products/phiringi-jolokia-chilli).
+- [PHR v1](../../packages/content/varieties/phr-v-1.json) · [description du fruit](https://www.passionpiment.com/product-page/phrv1).
+- [Pickergill's Orange](../../packages/content/varieties/pickersgills-orange.json) · [description du fruit](https://www.barney.dk/products/pickergills-orange-c-chinense).
+- [Pimenta Jolokia Ice](../../packages/content/varieties/pimenta-jolokia-ice.json) · [description du fruit](https://xn--svenskafrn-mcb.se/produkt/pj-ice/).
+- [Pimenta Morango](../../packages/content/varieties/pimenta-morango.json) · [description du fruit](https://www.barney.dk/products/pimenta-morango-c-chinense).
+- [Poivron Anaconda Géant](../../packages/content/varieties/poivron-anaconda-geant.json) · [description du fruit](https://www.passionpiment.com/product-page/poivron-anaconda-g%C3%A9ant).
+- [Puma Bubblegum Yellow](../../packages/content/varieties/puma-bubblegum-yellow.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/1097-semi-puma-bubblebum-yellow.html).
+- [Purple Cacho White Leaf](../../packages/content/varieties/purple-cacho-white-leaf.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/purple-cacho-white-leaf/).
+- [Purple Thai](../../packages/content/varieties/purple-thai.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/purple-thai-chilli-seeds/).
+- [Purple Uprising](../../packages/content/varieties/purple-uprising.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/purple-uprising-red-chilli-seeds/).
+- [Ají Putapario](../../packages/content/varieties/putapario.json) · [description du fruit](https://www.hrseeds.com/product-page/aji-putapario-pepper).
+- [Rainforest](../../packages/content/varieties/rainforest.json) · [description du fruit](https://www.barney.dk/products/rainforrest-chilli).
+- [Ramirobell Choklad](../../packages/content/varieties/ramirobell.json) · [description du fruit](https://xn--svenskafrn-mcb.se/produkt/ramirobell-choklad/).
+- [Reaper X JPGS](../../packages/content/varieties/reaper-jpgs.json) · [description du fruit](https://tummelstachili.com/capsicum-chinense/reaper-x-jpgs-2/).
+- [Reaper Lava Volcano](../../packages/content/varieties/reaper-lava-volcano.json) · [description du fruit](https://www.passionpiment.com/product-page/reaper-lava-volcano).
+- [Reaper Moruga](../../packages/content/varieties/reaper-moruga.json) · [description du fruit](https://www.barney.dk/products/reaper-moruga-red-c-chinense).
+- [Red Gum Tiger](../../packages/content/varieties/red-gum-tiger.json) · [description du fruit](https://www.barney.dk/products/red-gum-tiger-c-chinense).
+- [Red Torpedo](../../packages/content/varieties/red-torpedo.json) · [description du fruit](https://www.barney.dk/products/red-torpedo-c-baccatum).
+- [Remmert](../../packages/content/varieties/remmert.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/remmert-chilli-seeds/).
+- [RH Lilac](../../packages/content/varieties/rh-lilac.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/rh-lilac-chilli-seeds/).
+- [Rimmerhus Big Yellow](../../packages/content/varieties/rimmerhus-big.json) · [description du fruit](https://www.barney.dk/products/rimmerhus-big-yellow-c-chinense-f3).
+- [Rimmerhus Bloody Mary](../../packages/content/varieties/rimmerhus-bloody-mary.json) · [description du fruit](https://www.barney.dk/products/rimmerhus-bloody-mary-c-chinense-2).
+- [Rimmerhus Petite Rouge](../../packages/content/varieties/rimmerhus-petite.json) · [description du fruit](https://www.barney.dk/products/habanero-petit-rouge-c-chinense).
+- [Rimmerhus Purple Lemon](../../packages/content/varieties/rimmerhus-purple-lemon.json) · [description du fruit](https://www.barney.dk/products/rimmerhus-purple-lemon-c-chinense-x-c-baccatum).

@@ -9336,3 +9336,185 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Petits piments Nasetto rouges, ovales et lisses.
+
+## Soixantième lot de portraits du catalogue · 19 décembre 2026
+
+### nepalese-bell-b/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Nepalese Bell verts et rouges en forme de cloche aplatie.
+
+### odin/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Odin Chocolate bruns et bosselés, à petite pointe.
+
+### peach-drax/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Peach × Drax pêche, profondément plissés et à pointe crochue.
+
+### peach-jes/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Peach Jes pêche et oblongs, dont un ouvert.
+
+### peber-cserko/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Cserko ronds, rouges et verts.
+
+### peber-green-curry-chabai/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Green Curry Chabai verts, étroits et pointus.
+
+### peber-pintea-pg2/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Pintea rouges et verts, longs et sinueux.
+
+### peperoncino-calabrese-big/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Peperoncino Calabrese Big rouge foncé, oblongs et à longs pédoncules.
+
+### peperoncino-messicano-o-acrata-biker-billy/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Peperoncino Messicano o Acrata Biker Billy rouges et recourbés.
+
+### peppa-purple-tangerine/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Peppa Purple Tangerine violets, orange et rouges.
+
+### petit-cevenol/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivrons Petit Cevenol rouges, allongés et légèrement côtelés.
+
+### phat-karen/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Phat Karen violets, courts et légèrement plissés.
+
+### phiringi-jolokia/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Phiringi Jolokia rouges et oblongs à longs pédoncules.
+
+### phr-v-1/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments PHR v1 rouges, lisses et pointus.
+
+### pickersgills-orange/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Pickergill’s Orange oblongs et pointus.
+
+### pimenta-jolokia-ice/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Pimenta Jolokia Ice violets et orangés, de formes irrégulières.
+
+### pimenta-morango/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Pimenta Morango rouge sombre, courts et pointus.
+
+### poivron-anaconda-geant/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivrons Anaconda Géant rouges, très longs et terminés en pointe.
+
+### puma-bubblegum-yellow/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Puma Bubblegum Yellow jaunes, ovales et bosselés.
+
+### purple-cacho-white-leaf/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Purple Cacho White Leaf marbrés de violet et de vert.
+
+### purple-thai/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Purple Thai violets, courts et pointus.
+
+### purple-uprising/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Purple Uprising Red rouges à épaules larges.
+
+### putapario/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Ají Putapario orange et rouges, oblongs et dressés.
+
+### rainforest/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Rainforest rouges, trapus et légèrement plissés.
+
+### ramirobell/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivrons Ramirobell Choklad rouge brun, longs et courbés.
+
+### reaper-jpgs/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Reaper × JPGS orange, très plissés et pointus.
+
+### reaper-lava-volcano/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Reaper Lava Volcano bruns, trapus et très bosselés.
+
+### reaper-moruga/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Reaper Moruga rouges et plissés à courte pointe.
+
+### red-gum-tiger/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Red Gum Tiger rouges, plissés et légèrement pointus.
+
+### red-torpedo/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Red Torpedo rouges, longs et pendants.
+
+### remmert/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Remmert ridés, rouges et bruns, rétrécis à la pointe.
+
+### rh-lilac/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments RH Lilac violets et brun cuivré, à extrémités lobées.
+
+### rimmerhus-big/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Rimmerhus Big Yellow jaunes, larges et lobés.
+
+### rimmerhus-bloody-mary/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Rimmerhus Bloody Mary rouges, aplatis et plissés.
+
+### rimmerhus-petite/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Rimmerhus Petite Rouge rouges, courts et ovoïdes.
+
+### rimmerhus-purple-lemon/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Rimmerhus Purple Lemon jaune crème et violets, bosselés.

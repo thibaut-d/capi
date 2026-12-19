@@ -50,11 +50,21 @@
   "fruit": {
     "shape": {
       "text": {
-        "fr": "Des fruits rugueux, qui rappellent la lave volcanique refroidie et fragmentée (Passion Piment : « les phénotypes les plus rugueux », « rappelant sans nul doute la lave volcanique refroidie et fragmentée »)"
+        "fr": "Fruit trapu, brun et très bosselé sur les photos de Passion Piment."
       },
       "tags": [
+        "round",
         "wrinkled"
       ]
+    },
+    "color": {
+      "text": {
+        "fr": "Brun rougeâtre sur les photos de Passion Piment."
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": []
     }
   },
   "taste": {
@@ -137,8 +147,13 @@
         "closing",
         "market",
         "scores.heat",
-        "chili.scovilleShu"
+        "chili.scovilleShu",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "reaper-lava-volcano/hero.webp"
+  }
 }

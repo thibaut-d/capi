@@ -39,7 +39,25 @@
     }
   },
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Fruit oblong, à extrémité émoussée et à pédoncule long."
+      },
+      "tags": [
+        "elongated"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Rouge foncé sur la photo de DiavoloPiccante."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    }
+  },
   "taste": {},
   "traits": {},
   "strengths": [],
@@ -99,11 +117,16 @@
         "identity",
         "chili",
         "market",
-        "closing"
+        "closing",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
   ],
   "closing": {
     "fr": "Des fruits trois fois plus gros, dit-on (DiavoloPiccante : « di triple dimensioni »)"
+  },
+  "images": {
+    "hero": "peperoncino-calabrese-big/hero.webp"
   }
 }

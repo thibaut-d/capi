@@ -22,7 +22,25 @@
   "related": [],
   "scores": {},
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Fruit orange oblong, parcouru de légers plis, qui se resserre en pointe."
+      },
+      "tags": [
+        "elongated"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Orange chez Bjarne’s."
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": []
+    }
+  },
   "taste": {
     "sensation": {
       "text": {
@@ -78,8 +96,13 @@
         "identity",
         "closing",
         "chili.species",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "pickersgills-orange/hero.webp"
+  }
 }

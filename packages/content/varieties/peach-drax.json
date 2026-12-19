@@ -37,7 +37,28 @@
     }
   },
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Fruit allongé et très plissé, parfois terminé par une petite pointe recourbée."
+      },
+      "tags": [
+        "elongated",
+        "wrinkled",
+        "scorpionTail"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Pêche à orange pâle sur la photo de DiavoloPiccante."
+      },
+      "tags": [
+        "peach",
+        "orange"
+      ],
+      "sequence": []
+    }
+  },
   "taste": {
     "aromas": {
       "text": {
@@ -111,8 +132,13 @@
         "taste",
         "identity",
         "chili",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "peach-drax/hero.webp"
+  }
 }

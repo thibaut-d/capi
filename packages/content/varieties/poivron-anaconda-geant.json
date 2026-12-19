@@ -38,6 +38,24 @@
       "why": {
         "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; Passion Piment ne dit pas s'il s'agit de la longueur"
       }
+    },
+    "shape": {
+      "text": {
+        "fr": "Poivron rouge très long, aux épaules larges et à l’extrémité pointue."
+      },
+      "tags": [
+        "elongated",
+        "cone"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Rouge dans le lot photographié par Passion Piment."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
     }
   },
   "taste": {
@@ -107,8 +125,13 @@
         "taste",
         "closing",
         "chili",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "poivron-anaconda-geant/hero.webp"
+  }
 }

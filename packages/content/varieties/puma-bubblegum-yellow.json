@@ -41,7 +41,26 @@
     }
   },
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Fruit jaune et bosselé, de forme ovale, parfois terminé par une petite pointe."
+      },
+      "tags": [
+        "wrinkled",
+        "round"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Jaune orangé dans le lot Yellow de DiavoloPiccante."
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": []
+    }
+  },
   "taste": {},
   "traits": {},
   "strengths": [],
@@ -123,8 +142,13 @@
         "identity",
         "closing",
         "chili",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "puma-bubblegum-yellow/hero.webp"
+  }
 }

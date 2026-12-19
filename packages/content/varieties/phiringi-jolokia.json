@@ -40,9 +40,20 @@
   "fruit": {
     "shape": {
       "text": {
-        "fr": "Une forme de fruit atypique pour les variétés indiennes (Bjarne's : « Formen på frugten er atypisk for de indiske sorter »)"
+        "fr": "Fruit rouge court et oblong, portant un pédoncule long."
       },
-      "tags": []
+      "tags": [
+        "elongated"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Rouge sur la photo de Bjarne’s."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
     }
   },
   "taste": {},
@@ -111,8 +122,13 @@
         "identity",
         "closing",
         "chili",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "phiringi-jolokia/hero.webp"
+  }
 }

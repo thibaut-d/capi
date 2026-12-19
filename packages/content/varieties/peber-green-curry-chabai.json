@@ -22,7 +22,17 @@
   "related": [],
   "scores": {},
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Fruit vert dans le lot montré sur le sachet Buzzy, long et pointu. Ce stade est celui du portrait."
+      },
+      "tags": [
+        "elongated",
+        "cone"
+      ]
+    }
+  },
   "taste": {},
   "traits": {},
   "strengths": [],
@@ -56,8 +66,12 @@
         "identity",
         "closing",
         "chili.species",
-        "market"
+        "market",
+        "fruit.shape"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "peber-green-curry-chabai/hero.webp"
+  }
 }

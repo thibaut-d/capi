@@ -25,9 +25,20 @@
   "fruit": {
     "shape": {
       "text": {
-        "fr": "Forme de fraise, assez irrégulière ; paroi très épaisse, un peu juteuse à maturité"
+        "fr": "Petit fruit rouge sombre, court et pointu."
       },
-      "tags": []
+      "tags": [
+        "cone"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Rouge foncé sur la photo de Bjarne’s."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
     }
   },
   "taste": {},
@@ -82,8 +93,13 @@
         "identity",
         "closing",
         "chili.species",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "pimenta-morango/hero.webp"
+  }
 }

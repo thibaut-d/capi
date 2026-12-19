@@ -20,3 +20,8 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : 30.000 SHU
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://diavolopiccante.it/semi-peperoncino/1720-semi-peperoncino-calabrese-big.html) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Fruit oblong, à extrémité émoussée et à pédoncule long.
