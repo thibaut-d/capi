@@ -914,3 +914,24 @@ Le Peruvian Creole est illustré par la photo recadrée de l’accession PI 5936
 - [Poseidon](../../packages/content/varieties/poseidon.json) · [description du fruit](https://www.barney.dk/products/poseidon-c-annuum).
 - [Red Squash](../../packages/content/varieties/red-squash.json) · [description du fruit](https://www.barney.dk/products/red-squash-c-chinense).
 - [Red Wine UFO](../../packages/content/varieties/red-wine-ufo.json) · [description du fruit](https://www.barney.dk/products/red-wine-ufo).
+
+## Trente-deuxième lot · 19 décembre 2026
+
+12 portraits générés ajoutés et signalés sur les fiches. La recherche par nom de variété n’a donné aucune photo libre dont l’identité soit confirmée pour ces fiches. 1070 variétés sur 1417 disposent directement d’un portrait.
+
+Parmi les 347 fiches de variétés sans portrait direct, 9 renseignent les trois repères du fruit et 338 en laissent au moins un à documenter.
+
+Le Purple Reaper est illustré à son stade violet. Le Reaper Sbagliato montre la sélection orange. Les deux choix suivent les descriptions de leurs sources.
+
+- [Orozoco](../../packages/content/varieties/orozoco.json) · [description du fruit](https://chililovers.nu/produkt/orozoco/).
+- [Pimenta Black Bhut](../../packages/content/varieties/pimenta-black-bhut.json) · [description du fruit](https://chililovers.nu/produkt/pimenta-black-bhut/).
+- [Prik Chi FAA](../../packages/content/varieties/prik-chi-faa.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/prik-chi-faa-chilli-seeds/).
+- [Purple Ghost Scorpion](../../packages/content/varieties/purple-ghost-scorpion.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/purple-ghost-scorpion-red-chilli-seeds/).
+- [Purple Naga Jolokia](../../packages/content/varieties/purple-naga-jolokia.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/purple-naga-chilli-seeds/).
+- [Purple Reaper](../../packages/content/varieties/purple-reaper.json) · [description du fruit](https://tummelstachili.com/capsicum-chinense/purple-reaper-2/).
+- [Reaper x BOC](../../packages/content/varieties/reaper-boc.json) · [description du fruit](https://chililovers.nu/produkt/reaper-x-boc/).
+- [Reaper Sbagliato](../../packages/content/varieties/reaper-sbagliato.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/reaper-sbagliato-orange-chilli-seeds/).
+- [Rocoto Pineapple](../../packages/content/varieties/rocoto-pineapple.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/rocoto-pineapple-chilli-seeds/).
+- [St. Lucia Island](../../packages/content/varieties/st-lucia-island.json) · [description du fruit](https://www.hrseeds.com/product-page/st-lucia-island-hot-pepper).
+- [Trinidad Scorpion Chocolate](../../packages/content/varieties/trinidad-scorpion-chocolate.json) · [description du fruit](https://www.reimerseeds.com/trinidad-scorpion-chocolate-pepper-seeds).
+- [Xion Mutant](../../packages/content/varieties/xion-mutant.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/xion-mutant-chilli-seeds/).

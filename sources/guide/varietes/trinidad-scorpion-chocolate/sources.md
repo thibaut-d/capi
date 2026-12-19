@@ -10,3 +10,8 @@
 - [Trinidad Scorpion Chocolate — Reimer Seeds](https://www.reimerseeds.com/trinidad-scorpion-chocolate-pepper-seeds) — D. Droits **inspiration seule**.
 
 Reimer décrit un chinense de Trinité-et-Tobago de 3 pouces, vert puis brun, avec pointe en queue de scorpion. Sauces et marinades. Au moins 120 jours, 1 000 000 SHU annoncés. Ne pas transférer les chiffres de Moruga.
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://www.reimerseeds.com/trinidad-scorpion-chocolate-pepper-seeds) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Reimer Seeds décrit la couleur brun chocolat. [Deaflora](https://deaflora.de/Shop/Chili/Chili-Trinidad-Scorpion-Chocolate.html?language=de) décrit un fruit en forme de cloche. Droits **inspiration seule**.

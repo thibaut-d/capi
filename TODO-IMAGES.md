@@ -8005,3 +8005,65 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Petit piment Red Wine UFO rouge vin, rond et aplati
+
+## Trente-deuxième lot de portraits du catalogue · 19 décembre 2026
+
+### orozoco/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Orozoco rouge brun, long, mince et légèrement courbé
+
+### pimenta-black-bhut/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Pimenta Black Bhut violet presque noir, allongé et ridé
+
+### prik-chi-faa/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Prik Chi FAA mûr, rouge vif, fin et allongé
+
+### purple-ghost-scorpion/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Purple Ghost Scorpion rouge à nuances violettes et à pointe recourbée
+
+### purple-naga-jolokia/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Purple Naga Jolokia violet profond, allongé et pointu
+
+### purple-reaper/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Purple Reaper violet foncé, bosselé et prolongé d’une petite pointe
+
+### reaper-boc/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Reaper × BOC orange, irrégulier et bosselé, à petite pointe
+
+### reaper-sbagliato/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Reaper Sbagliato Orange orange vif, à la peau ridée
+
+### rocoto-pineapple/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Rocoto Pineapple ovale et orange doré
+
+### st-lucia-island/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment St. Lucia Island rouge mûr, rond et profondément côtelé
+
+### trinidad-scorpion-chocolate/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Trinidad Scorpion Chocolate brun chocolat, ridé, à pointe recourbée
+
+### xion-mutant/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Xion Mutant mûr, rouge, aux replis noueux
