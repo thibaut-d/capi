@@ -7923,3 +7923,85 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Piment Lazzaretto Abruzzese rouge mûr et allongé
+
+## Trente et unième lot de portraits du catalogue · 19 décembre 2026
+
+### lord-voldemort-moruga/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Lord Voldemort × Moruga Brown brun foncé, bosselé et ridé
+
+### ma-warthog/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment MA Warthog rouge vif, tordu et très ridé
+
+### macska-sarga/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Macska Sarga mûr, allongé et jaune brillant
+
+### magma-rotondo-variegata/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments ronds sur un rameau panaché, de violet sombre à rouge rayé de vert
+
+### menderes-aci-kil/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Menderes Aci Kil vert, long et mince
+
+### meringue-ghost-scorpion/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Meringue Ghost Scorpion blanc crème, bosselé et contorsionné
+
+### mini-choc-bell/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivron miniature Mini Choc Bell brun chocolat
+
+### naga-khorika/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Naga Khorika rouge foncé, ridé et effilé
+
+### nagabon/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Nagabon rouge mûr, trapu et plissé
+
+### nha-tang-market/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Nha Tang Market rouge mûr, fin et allongé
+
+### peruvian-creole/hero.webp
+- Statut : done — public-domain · Robert L. Jarret (USDA, ARS)
+- Taille : 413 × 405
+- Sujet : Piments Peruvian Creole récoltés, allongés, orange et verts
+
+### pimenta-leopard/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Pimenta Leopard rouge bordeaux, aux renflements symétriques
+
+### poblano-vsrp/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Poblano × VSRP violet rayé, large aux épaules et effilé
+
+### poseidon/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Poseidon rouge, allongé et pointu comme une corne
+
+### red-squash/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piment Red Squash rouge vif, aplati aux contours lobés
+
+### red-wine-ufo/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petit piment Red Wine UFO rouge vin, rond et aplati

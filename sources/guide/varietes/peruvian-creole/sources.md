@@ -20,3 +20,8 @@ Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : aucun (c
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Portrait de Robert L. Jarret (USDA, ARS)](https://npgsweb.ars-grin.gov/gringlobal/ImgDisplay?id=1515417) · Droits **public-domain**. La vue est recadrée.
+- Photographie de fruits récoltés de l’accession PI 593605, attribuée à Robert L. Jarret (USDA, ARS, 2003). [Vreeken’s Zaden](https://www.vreeken.nl/207683-peper-aji-peruvian-creole-pi-593605) identifie l’Ají Peruvian Creole sous ce numéro. Droits de la fiche du vendeur **inspiration seule**. La [politique des collections de l’ARS](https://www.ars.usda.gov/ARSUserFiles/00000000/NPS/ARS%20Policy%20for%20Scientific%20Collections.pdf#page=13) place les données associées à ces accessions dans le domaine public, sauf exception signalée.

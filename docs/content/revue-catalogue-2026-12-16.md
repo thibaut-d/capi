@@ -889,3 +889,28 @@ Le Keystone Resistant est illustré par la photo de l’accession PI 617083, dat
 - [Krakatoa](../../packages/content/varieties/krakatoa.json) · [description du fruit](https://chililovers.nu/produkt/krakatoa-2/).
 - [Large Orange Thai](../../packages/content/varieties/large-orange-thai.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/large-orange-thai-chilli-seeds/).
 - [Lazzaretto Abruzzese](../../packages/content/varieties/lazzaretto-abruzzese.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/lazzaretto-abruzzese-chilli-seeds/).
+
+## Trente et unième lot · 19 décembre 2026
+
+1 photo du domaine public et 15 portraits générés ajoutés sur les fiches. 1058 variétés sur 1417 disposent directement d’un portrait.
+
+Parmi les 359 fiches de variétés sans portrait direct, 11 renseignent les trois repères du fruit et 348 en laissent au moins un à documenter.
+
+Le Peruvian Creole est illustré par la photo recadrée de l’accession PI 593605. Les portraits de PI 260560 et PI 260567 restent à documenter. Les [images de PI 260560](https://npgsweb.ars-grin.gov/gringlobal/ImgDisplay?id=1198443) montrent des fruits effilés alors que la description du catalogue indique des fruits ronds. Les [images de PI 260567](https://npgsweb.ars-grin.gov/gringlobal/ImgDisplay?id=1198450) montrent plusieurs formes et la vue sur le plant porte la mention « Mixed ».
+
+- [Lord Voldemort x Moruga Brown](../../packages/content/varieties/lord-voldemort-moruga.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/lord-voldermort-moruga-brown-chilli-seeds/).
+- [MA Warthog](../../packages/content/varieties/ma-warthog.json) · [description du fruit](https://chillichumpseeds.com/s/warthog/).
+- [Macska Sarga](../../packages/content/varieties/macska-sarga.json) · [description du fruit](https://www.barney.dk/products/macska-sarga-chilli).
+- [Magma Rotondo Variegata](../../packages/content/varieties/magma-rotondo-variegata.json) · [description du fruit](https://www.gorolchilli.cz/eshop/magma-rotondo-variegata-f4).
+- [Menderes Aci Kil](../../packages/content/varieties/menderes-aci-kil.json) · [description du fruit](https://www.barney.dk/products/menderes-aci-kil-c-annuum).
+- [Meringue Ghost Scorpion](../../packages/content/varieties/meringue-ghost-scorpion.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/meringue-ghost-scorpion-chilli-seeds/).
+- [Mini Choc Bell](../../packages/content/varieties/mini-choc-bell.json) · [description du fruit](https://southdevonchillifarm.co.uk/products/mini-choc-bell-chilli-seeds).
+- [Naga Khorika](../../packages/content/varieties/naga-khorika.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/naga-khorika-chilli-seeds/).
+- [Nagabon](../../packages/content/varieties/nagabon.json) · [description du fruit](https://www.barney.dk/products/nagabon-c-chinense).
+- [Nha Tang Market](../../packages/content/varieties/nha-tang-market.json) · [description du fruit](https://www.barney.dk/products/nha-tang-market-c-annuum).
+- [Peruvian Creole](../../packages/content/varieties/peruvian-creole.json) · [photo et licence](https://npgsweb.ars-grin.gov/gringlobal/ImgDisplay?id=1515417).
+- [Pimenta Leopard](../../packages/content/varieties/pimenta-leopard.json) · [description du fruit](https://diavolopiccante.it/semi-peperoncino/1094-semi-pimenta-leopard.html).
+- [Poblano × VSRP](../../packages/content/varieties/poblano-vsrp.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/poblano-x-vsrp-chilli-seeds/).
+- [Poseidon](../../packages/content/varieties/poseidon.json) · [description du fruit](https://www.barney.dk/products/poseidon-c-annuum).
+- [Red Squash](../../packages/content/varieties/red-squash.json) · [description du fruit](https://www.barney.dk/products/red-squash-c-chinense).
+- [Red Wine UFO](../../packages/content/varieties/red-wine-ufo.json) · [description du fruit](https://www.barney.dk/products/red-wine-ufo).
