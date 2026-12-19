@@ -24,3 +24,8 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : 800,000-
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://tummelstachili.com/capsicum-chinense/faddas-moruga-white/) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait montre le lot White décrit par TummelstaChili, à fruits crème avec une queue courte.

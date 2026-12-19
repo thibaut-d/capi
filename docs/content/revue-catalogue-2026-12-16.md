@@ -1013,3 +1013,18 @@ Le Razzamatazz est illustré à quatre stades de maturation. Le Lanterna de Foc 
 - [Lanterna de Foc](../../packages/content/varieties/lanterna-de-foc.json) · [description du fruit](https://merakiseeds.com/lanterna-de-foc-chili-pepper).
 - [Mirch Masala](../../packages/content/varieties/mirch-masala.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/mirch-masala-chilli-seeds/).
 - [Razzamatazz](../../packages/content/varieties/razzamatazz.json) · [description du fruit](https://www.rhs.org.uk/plants/329591/capsicum-annuum-razzamatazz/details).
+
+## Trente-huitième lot · 19 décembre 2026
+
+6 portraits générés ajoutés et signalés sur les fiches. Les photos commerciales consultées servent de référence morphologique. 1111 variétés sur 1417 disposent directement d’un portrait.
+
+Sur les 306 fiches de variétés sans portrait direct, 305 laissent au moins un repère du fruit à documenter. La fiche de PI 260567 renseigne les trois repères, avec une identité commerciale qui reste à confirmer.
+
+Les portraits de Holly-Anne, Fatboy et Faddas Moruga suivent les sélections décrites dans leurs fiches. Le Burundi Phénotype 1 a été illustré d’après la description publiée par Gorol.
+
+- [Burundi Pheno 1](../../packages/content/varieties/burundi-pheno-1.json) · [description du fruit](https://www.gorolchilli.cz/eshop/burundi-pheno-1).
+- [Cobachina](../../packages/content/varieties/cobachina.json) · [description du fruit](https://tummelstachili.com/capsicum-chinense/cobachina-orange/).
+- [Faddas Moruga White](../../packages/content/varieties/faddas-moruga.json) · [description du fruit](https://tummelstachili.com/capsicum-chinense/faddas-moruga-white/).
+- [Fatboy](../../packages/content/varieties/fatboy.json) · [description du fruit](https://tummelstachili.com/capsicum-chinense/fatboy-yellow/).
+- [Hanoi Red](../../packages/content/varieties/hanoi.json) · [description du fruit](https://chilibaron.ch/produkt/hanoi-red-chilisamen-2/).
+- [Holly-Anne](../../packages/content/varieties/holly-anne.json) · [description du fruit](https://tummelstachili.com/capsicum-annuum/holly-anne/).

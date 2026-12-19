@@ -8252,3 +8252,35 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Piments Razzamatazz dressés, violets, jaunes, orange et rouges
+
+## Trente-huitième lot de portraits du catalogue · 19 décembre 2026
+
+### burundi-pheno-1/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Burundi Phénotype 1 rouges, de forme conique.
+
+### cobachina/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Cobachina Orange ronds, de couleur orange vif.
+
+### faddas-moruga/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Faddas Moruga White crème, bosselés, à courte queue de scorpion.
+
+### fatboy/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Fatboy Yellow longs, charnus et jaune vif.
+
+### hanoi/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Hanoi Red allongés et lisses, verts et rouge foncé.
+
+### holly-anne/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Holly-Anne dressés, verts, jaunes et rouges.
