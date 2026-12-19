@@ -24,3 +24,8 @@ Espèce annoncée : *C. frutescens* (1) — à confirmer. SHU annoncés : aucun 
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://www.barney.dk/products/pueblo-chilli) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait suit le Pueblo à fruits cylindriques, rouges et dressés décrit par Bjarne. La fiche du vendeur est inaccessible lors de la relecture. Le rapprochement avec Mosco, le Pueblo du Colorado, reste à confirmer.

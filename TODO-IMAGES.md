@@ -8367,3 +8367,20 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Rocotos rouges ovales, dont un ouvert sur ses graines noires.
+
+## Quarante-troisième lot de portraits du catalogue · 19 décembre 2026
+
+### alotenango/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux piments Alotenango rouges et un vert, ronds et légèrement aplatis.
+
+### baumchili-rocoto/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Rocotos Baumchili rouges et charnus, dont un ouvert sur ses graines noires.
+
+### pueblo/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Grappe de piments Pueblo cylindriques et dressés, rouges et verts.

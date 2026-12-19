@@ -32,3 +32,8 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : 15 000 à 
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://www.kraeuter-und-duftpflanzen.de/pflanzen-saatgut/gagelstrauch-guduchi/gewuerzpaprika-chili/baumchili-rot-saatgut) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Le portrait représente le Baumchili rouge vendu par Rühlemann. Baumchili est un nom générique de rocoto. Les autres formes peuvent être jaunes ou orange.

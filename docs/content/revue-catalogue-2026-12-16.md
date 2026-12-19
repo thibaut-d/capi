@@ -1079,3 +1079,15 @@ PepperFriends et Bjarne décrivent des productivités différentes pour Rocoto O
 
 - [Hydra](../../packages/content/varieties/hydra.json) · [description du fruit](https://www.barney.dk/products/hydra-c-chinense).
 - [Rocoto Onore](../../packages/content/varieties/rocoto-onore.json) · [description du fruit](https://www.pepperfriends.org/dbpf/rocoto-ponore_001.asp?param=1).
+
+## Quarante-troisième lot · 19 décembre 2026
+
+3 portraits générés ajoutés et signalés sur les fiches. Les photos commerciales consultées servent de référence morphologique. 1129 variétés sur 1417 disposent directement d’un portrait.
+
+Sur les 288 fiches de variétés sans portrait direct, 287 laissent au moins un repère du fruit à documenter. La fiche de PI 260567 renseigne les trois repères, avec une identité commerciale qui reste à confirmer.
+
+Le portrait du Pueblo suit la description de Bjarne. Le lien avec le Pueblo Mosco du Colorado reste à confirmer. Le Baumchili illustré est la forme rouge de Rühlemann.
+
+- [Alotenango](../../packages/content/varieties/alotenango.json) · [description du fruit](https://chilibaron.ch/produkt/alotenango-chilisamen-2/).
+- [Baumchili Rocoto](../../packages/content/varieties/baumchili-rocoto.json) · [description du fruit](https://www.kraeuter-und-duftpflanzen.de/pflanzen-saatgut/gagelstrauch-guduchi/gewuerzpaprika-chili/baumchili-rot-saatgut).
+- [Pueblo](../../packages/content/varieties/pueblo.json) · [description du fruit](https://www.barney.dk/products/pueblo-chilli).
