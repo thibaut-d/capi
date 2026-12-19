@@ -22,7 +22,26 @@
   "related": [],
   "scores": {},
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Fruit étroit, pointu et peu charnu. Bjarne’s annonce une longueur qui peut atteindre 10 cm."
+      },
+      "tags": [
+        "elongated",
+        "cone"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Rouge à maturité sur les photos du semencier."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    }
+  },
   "taste": {
     "uses": {
       "text": {
@@ -87,8 +106,13 @@
         "identity",
         "closing",
         "chili.species",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "thai-ladyfinger/hero.webp"
+  }
 }

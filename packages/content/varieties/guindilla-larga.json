@@ -24,7 +24,26 @@
   "related": [],
   "scores": {},
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Fruit étroit, long et pointu. Rouge à maturité sur les photos du semencier."
+      },
+      "tags": [
+        "elongated",
+        "cone"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Rouge à maturité sur les photos du semencier."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    }
+  },
   "taste": {
     "uses": {
       "text": {
@@ -75,8 +94,13 @@
         "identity",
         "closing",
         "chili.species",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "guindilla-larga/hero.webp"
+  }
 }

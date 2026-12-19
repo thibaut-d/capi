@@ -45,6 +45,15 @@
       "why": {
         "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
       }
+    },
+    "shape": {
+      "text": {
+        "fr": "Poivron en cône large, aux épaules arrondies et à l’extrémité pointue."
+      },
+      "tags": [
+        "elongated",
+        "cone"
+      ]
     }
   },
   "taste": {
@@ -91,8 +100,12 @@
         "taste",
         "identity",
         "chili.species",
-        "market"
+        "market",
+        "fruit.shape"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "boyanska-kapiya/hero.webp"
+  }
 }

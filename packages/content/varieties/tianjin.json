@@ -22,7 +22,29 @@
   "related": [],
   "scores": {},
   "plant": {},
-  "fruit": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Fruits étroits et pointus, groupés en bouquets dressés chez Bjarne’s."
+      },
+      "tags": [
+        "elongated",
+        "cone"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Rouge sur les fruits mûrs et vert sur les plus jeunes, d’après les photos du semencier."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    }
+  },
   "taste": {
     "uses": {
       "text": {
@@ -87,8 +109,13 @@
         "identity",
         "closing",
         "chili.species",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "tianjin/hero.webp"
+  }
 }

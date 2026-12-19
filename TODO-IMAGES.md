@@ -8798,3 +8798,65 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Piments Yellow Siam jaunes et orange, allongés et légèrement courbés.
+
+## Cinquante-sixième lot de portraits du catalogue · 19 décembre 2026
+
+### aji-pacay/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Longs piments Ají Pacay orange, étroits et pointus.
+
+### aji-russian-yellow/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Ají Russian Yellow jaunes et verts, longs et pointus.
+
+### ancho-l-pinky/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Gros piments Ancho L Pinky rouge sombre à brun chocolat.
+
+### boyanska-kapiya/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivrons Boyanska Kapiya rouges en cônes larges.
+
+### chervena-chuska-irish-grown/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivrons Chervena Chuska rouges en cônes aplatis.
+
+### guindilla-larga/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Guindilla Larga Roja rouges, longs et pointus.
+
+### royal-black/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Royal Black violets presque noirs et rouges, près d’une fleur blanche et violette.
+
+### szechuan-girl-f1/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Szechuan Girl F1 rouges et verts, très longs et fins.
+
+### thai-ladyfinger/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Thai Ladyfinger rouges, étroits, longs et aigus.
+
+### tianjin/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Tianjin rouges en bouquets dressés.
+
+### tricorno/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivrons Tricorno rouges, longs et recourbés.
+
+### volcano/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Volcano longs et pointus, jaunes, rouges et verts.

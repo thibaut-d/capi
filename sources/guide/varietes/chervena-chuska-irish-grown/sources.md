@@ -25,3 +25,8 @@ Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiff
 
 - [Sow Diverse](https://sowdiverse.ie/products/chervena-chuska-pepper) — D, semencier-producteur. Droits **inspiration seule**. Le semencier utilise Chervena Chuska pour ses semences produites à Cork. « Irish grown » qualifie la provenance du lot de semences.
 - [Cornell Cooperative Extension](https://vegvariety.cce.cornell.edu/main/detail.php?filterBy=0&variety_id=3414) — B, extension universitaire. Droits **inspiration seule**. L'orthographe Chervena Chushka désigne le poivron bulgare. L'image n'indique pas la provenance particulière du lot de semences.
+
+## Portrait et vérification du 19 décembre 2026
+
+- [Description morphologique lue](https://sowdiverse.ie/products/chervena-chuska-pepper) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
+- Fruit long, assez large et aplati, qui se resserre vers une pointe parfois courbée.

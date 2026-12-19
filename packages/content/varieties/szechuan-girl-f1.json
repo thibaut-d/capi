@@ -39,11 +39,21 @@
     },
     "shape": {
       "text": {
-        "fr": "Des fruits à paroi mince (Bjarne's : « tyndvæggede »)"
+        "fr": "Fruit très fin et allongé, parfois courbé. Le semencier montre des fruits verts et rouges."
       },
       "tags": [
-        "elongated"
+        "elongated",
+        "cone"
       ]
+    },
+    "color": {
+      "text": {
+        "fr": "Les photos du semencier montrent des fruits verts et rouges."
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
     }
   },
   "taste": {},
@@ -95,8 +105,13 @@
         "identity",
         "closing",
         "chili.species",
-        "market"
+        "market",
+        "fruit.shape",
+        "fruit.color"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "szechuan-girl-f1/hero.webp"
+  }
 }

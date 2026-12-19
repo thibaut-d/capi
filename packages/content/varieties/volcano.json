@@ -54,6 +54,15 @@
         "orange",
         "red"
       ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Fruit long, à épaules larges, qui se rétrécit jusqu’à la pointe."
+      },
+      "tags": [
+        "elongated",
+        "cone"
+      ]
     }
   },
   "taste": {
@@ -136,8 +145,12 @@
         "identity",
         "closing",
         "chili",
-        "market"
+        "market",
+        "fruit.shape"
       ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "volcano/hero.webp"
+  }
 }

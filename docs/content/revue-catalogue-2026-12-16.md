@@ -1281,3 +1281,22 @@ Le St Lucia Seasoning illustré est le lot jaune de Red Dragon Seeds. The Chilli
 - [Variegated White Thai](../../packages/content/varieties/variegated-white-thai.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/variegated-white-thai-chilli-seeds/).
 - [Westlandia](../../packages/content/varieties/westlandia.json) · [description du fruit](https://www.wongsamhing.com/wp-content/uploads/2021/12/Catalogue_EN_01-12-21-1.pdf#page=13).
 - [Yellow Siam](../../packages/content/varieties/yellow-siam.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/yellow-siam-chilli-seeds/).
+
+## Cinquante-sixième lot · 19 décembre 2026
+
+12 portraits générés ajoutés et signalés sur les fiches. Les photos commerciales consultées servent de référence morphologique. 1219 variétés sur 1417 disposent directement d’un portrait.
+
+Sur les 198 fiches de variétés sans portrait direct, 197 laissent au moins un repère du fruit à documenter. La fiche de PI 260567 renseigne les trois repères, avec une identité commerciale qui reste à confirmer.
+
+- [Aji Pacay](../../packages/content/varieties/aji-pacay.json) · [description du fruit](https://www.reddragonseeds.co.uk/shop/aji-pacay-chilli-seeds/).
+- [Ají Russian Yellow](../../packages/content/varieties/aji-russian-yellow.json) · [description du fruit](https://seedhouse.ie/product/chili-pepper-aji-russian-yellow-irish-seed/).
+- [Ancho L Pinky](../../packages/content/varieties/ancho-l-pinky.json) · [description du fruit](https://xn--svenskafrn-mcb.se/produkt/ancho-l-pinky/).
+- [Boyanska Kapiya](../../packages/content/varieties/boyanska-kapiya.json) · [description du fruit](https://graines-grelin-grelinette.fr/tout-notre-jardin/poivron-boyanska-kapiya/).
+- [Chervena Chuska](../../packages/content/varieties/chervena-chuska-irish-grown.json) · [description du fruit](https://sowdiverse.ie/products/chervena-chuska-pepper).
+- [Guindilla Larga Roja](../../packages/content/varieties/guindilla-larga.json) · [description du fruit](https://www.barney.dk/products/guindilla-larga-roja-c-annuum).
+- [Royal Black](../../packages/content/varieties/royal-black.json) · [description du fruit](https://fataliiseeds.net/product/jannen-chilipensas-royal-black/).
+- [Szechuan Girl F1](../../packages/content/varieties/szechuan-girl-f1.json) · [description du fruit](https://www.barney.dk/products/szechuan-girl-chilli-f1hybrid).
+- [Thai Chilli Ladyfinger](../../packages/content/varieties/thai-ladyfinger.json) · [description du fruit](https://www.barney.dk/products/thai-chilli-ladyfinger-c-annuum).
+- [Tianjin](../../packages/content/varieties/tianjin.json) · [description du fruit](https://www.barney.dk/products/thai-chilli-tianjin-c-annuum).
+- [Tricorno](../../packages/content/varieties/tricorno.json) · [description du fruit](https://xn--svenskafrn-mcb.se/produkt/tricorno/).
+- [Volcano](../../packages/content/varieties/volcano.json) · [description du fruit](https://www.barney.dk/products/volcano-c-annuum).
