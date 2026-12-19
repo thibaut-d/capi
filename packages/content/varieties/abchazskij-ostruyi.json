@@ -75,6 +75,20 @@
       "tags": [
         "elongated"
       ]
+    },
+    "sizeCm": {
+      "range": [
+        5,
+        11
+      ],
+      "text": {
+        "fr": "5 à 11 cm de long chez Chili-Planet."
+      },
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Longueur annoncée par Chili-Planet."
+      }
     }
   },
   "taste": {
@@ -329,6 +343,26 @@
         "scores.heat",
         "market.suppliers"
       ]
+    },
+    {
+      "title": "Camillas Trädgård — Abchazskij Ostruyi, photos de culture",
+      "url": "https://camillastradgard.se/froer/abchazskij-ostruyi/",
+      "supports": [
+        "fruit.color",
+        "fruit.shape"
+      ]
+    },
+    {
+      "title": "Chili-Planet — Abchazskij Ostruyi",
+      "url": "https://chili-planet.com/en/products/abchazskij-ostruyi",
+      "supports": [
+        "fruit.color",
+        "fruit.shape",
+        "fruit.sizeCm"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "abchazskij-ostruyi/hero.webp"
+  }
 }

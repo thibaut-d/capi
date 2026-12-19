@@ -954,3 +954,19 @@ Les portraits suivent des formes documentées pour Aji Francos, Cañoncito, Pime
 - [Rocoto Chocolate X PS](../../packages/content/varieties/rocoto-chocolate-ps.json) · [description du fruit](https://www.gorolchilli.cz/eshop/rocoto-choco-xps).
 - [Teapot](../../packages/content/varieties/teapot.json) · [description du fruit](https://www.barney.dk/products/teapot-red-c-chinense).
 - [Tuono](../../packages/content/varieties/tuono.json) · [description du fruit](https://professionale.saissementi.it/en/prodotti/peperone/piccante/tuono-f1/).
+
+## Trente-quatrième lot · 19 décembre 2026
+
+7 portraits générés ajoutés et signalés sur les fiches. Les photos commerciales consultées servent de référence morphologique. 1087 variétés sur 1417 disposent directement d’un portrait.
+
+Sur les 330 fiches de variétés sans portrait direct, 329 laissent au moins un repère du fruit à documenter. La fiche de PI 260567 renseigne les trois repères, avec une identité commerciale qui reste à confirmer.
+
+Le portrait d’Albaregia suit la sélection entretenue par ReinSaat. Les descriptions divergentes restent consignées dans les fiches.
+
+- [7 Pot Burgundy](../../packages/content/varieties/7-pot-burgundy.json) · [description du fruit](https://towns-endchiliandspice.com/products/7-pot-burgandy-pepper-seeds).
+- [Abchazskij Ostruyi](../../packages/content/varieties/abchazskij-ostruyi.json) · [description du fruit](https://camillastradgard.se/froer/abchazskij-ostruyi/).
+- [Aji Tapachula](../../packages/content/varieties/aji-tapachula.json) · [description du fruit](https://www.zaadgids.nl/upload/docs/01-Zaden-Groenten_en_Fruit.pdf#page=80).
+- [Albaregia](../../packages/content/varieties/albaregia.json) · [description du fruit](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2025-EN-WEB.pdf#page=62).
+- [Alma Picante](../../packages/content/varieties/alma-picante.json) · [description du fruit](https://agrosel.ro/seminte-ardei-iute-rotund-alma-picante-0-25g).
+- [Black Horse](../../packages/content/varieties/black-horse.json) · [description du fruit](https://www.potagerornemental.com/en/produit/black-horse-sweet-pepper/).
+- [Boule de Feu](../../packages/content/varieties/boule-de-feu.json) · [description du fruit](https://www.graines-baumaux.fr/281222-piment-boule-de-feu-c-chinense.html).

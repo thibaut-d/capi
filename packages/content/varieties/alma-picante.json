@@ -36,9 +36,12 @@
     },
     "shape": {
       "text": {
-        "fr": "Des fruits de la taille d'une cerise (Bjarne's : « på størrelse med kirsebær »)"
+        "fr": "Rond, de la taille d’une cerise."
       },
-      "tags": []
+      "tags": [
+        "round",
+        "cherry"
+      ]
     }
   },
   "taste": {
@@ -111,6 +114,17 @@
       "supports": [
         "closing"
       ]
+    },
+    {
+      "title": "Agrosel — Alma Picante",
+      "url": "https://agrosel.ro/seminte-ardei-iute-rotund-alma-picante-0-25g",
+      "supports": [
+        "fruit.color",
+        "fruit.shape"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "alma-picante/hero.webp"
+  }
 }

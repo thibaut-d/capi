@@ -25,18 +25,36 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Noir (Bjarne's : « sort-farvet frugt », « sort farve »)"
+        "fr": "Violet presque noir avant maturité, puis rouge sombre."
       },
       "tags": [
-        "black"
+        "black",
+        "red"
       ],
-      "sequence": []
+      "sequence": [
+        "black",
+        "red"
+      ]
     },
     "shape": {
       "text": {
-        "fr": "En forme de « peber » (Bjarne's : « der er form som en peber »), à chair épaisse (« Tykt kød »)"
+        "fr": "Poivron carré, légèrement allongé et à chair épaisse."
       },
       "tags": []
+    },
+    "sizeCm": {
+      "range": [
+        7,
+        9
+      ],
+      "text": {
+        "fr": "7 à 9 cm de diamètre chez Le Potager ornemental de Catherine."
+      },
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Diamètre annoncé par Le Potager ornemental de Catherine."
+      }
     }
   },
   "taste": {
@@ -57,7 +75,7 @@
     "fr": "Une variété précoce et douce, un annuum."
   },
   "sourcesNote": {
-    "fr": "Bjarne's vend la plante sous « Chili Black Horse - C. annuum » et la dit précoce, à 110 – 120 jours (« Tidlig sort (110-120 dage) »), sans dire depuis quand ces jours sont comptés. Bjarne's la classe dans « Chilifrø - Milde » (graines de piment doux)."
+    "fr": "Bjarne's vend la plante sous « Chili Black Horse - C. annuum » et la dit précoce, à 110 – 120 jours (« Tidlig sort (110-120 dage) »), sans dire depuis quand ces jours sont comptés. Bjarne's la classe dans « Chilifrø - Milde » (graines de piment doux). Le portrait montre deux stades du poivron Cherniy Kon cultivé par Le Potager ornemental de Catherine, violet presque noir puis rouge sombre."
   },
   "market": {
     "stability": "unknown",
@@ -88,6 +106,18 @@
         "chili.species",
         "market"
       ]
+    },
+    {
+      "title": "Le Potager ornemental de Catherine — Black Horse",
+      "url": "https://www.potagerornemental.com/en/produit/black-horse-sweet-pepper/",
+      "supports": [
+        "fruit.color",
+        "fruit.shape",
+        "fruit.sizeCm"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "black-horse/hero.webp"
+  }
 }

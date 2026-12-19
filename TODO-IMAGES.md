@@ -8119,3 +8119,40 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Piments Tuono F1 fins et légèrement plissés, verts puis rouges.
+
+## Trente-quatrième lot de portraits du catalogue · 19 décembre 2026
+
+### 7-pot-burgundy/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments 7 Pot Burgundy ronds, bordeaux, à peau légèrement plissée.
+
+### abchazskij-ostruyi/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Abchazskij Ostruyi rouges et verts, longs et pointus.
+
+### aji-tapachula/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Aji Tapachula rouge vif et verts, ronds comme des cerises.
+
+### albaregia/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Poivrons Albaregia à épaules larges, du jaune pâle à l’orange-rouge.
+
+### alma-picante/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Piments Alma Picante rouges, ronds comme des cerises, avec un fruit vert.
+
+### black-horse/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Deux poivrons Black Horse, l’un violet presque noir et l’autre rouge sombre.
+
+### boule-de-feu/hero.webp
+- Statut : done — generated · Brindilo
+- Taille : 1200 × 900
+- Sujet : Petits piments Boule de Feu ronds et rouge vif.

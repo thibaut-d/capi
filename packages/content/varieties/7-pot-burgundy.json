@@ -39,6 +39,20 @@
         "fr": "Peau plus lisse que celle des 7 Pot traditionnels (Bjarne's : « Huden er mere glat end de traditionelle 7 Pots »)"
       },
       "tags": []
+    },
+    "sizeCm": {
+      "range": [
+        3,
+        6
+      ],
+      "text": {
+        "fr": "3 à 6 cm de long chez Towns-End Chili & Spice."
+      },
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Longueur annoncée par Towns-End Chili & Spice."
+      }
     }
   },
   "taste": {
@@ -88,6 +102,18 @@
         "chili.species",
         "market"
       ]
+    },
+    {
+      "title": "Towns-End Chili & Spice — 7 Pot Burgundy",
+      "url": "https://towns-endchiliandspice.com/products/7-pot-burgandy-pepper-seeds",
+      "supports": [
+        "fruit.color",
+        "fruit.shape",
+        "fruit.sizeCm"
+      ]
     }
-  ]
+  ],
+  "images": {
+    "hero": "7-pot-burgundy/hero.webp"
+  }
 }
