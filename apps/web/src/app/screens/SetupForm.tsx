@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { canMeasureHeight, measurementInput, MeasurementField, isLamp } from './SetupMeasurement';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
@@ -66,10 +66,34 @@ export function SetupForm({ onSubmit, initial }: SetupFormProps) {
     setUnsure(false);
     setMedia((current) => (checked ? GROWING_MEDIA.filter((m) => m === value || current.includes(m)) : current.filter((m) => m !== value)));
   };
-  const { register, handleSubmit, reset, watch, setValue, getValues, setError, formState: { errors, isSubmitting } } = useForm<FormInput, unknown, FormValues>({ resolver: zodResolver(formSchema), defaultValues: valuesFrom(initial) });
+  const { register, handleSubmit, reset, watch, setValue, getValues, setError, trigger, formState: { errors, isSubmitting } } = useForm<FormInput, unknown, FormValues>({ resolver: zodResolver(formSchema), defaultValues: valuesFrom(initial) });
   // Changer de modèle re-remplit les champs dérivés des blocs, sans effacer le nom déjà tapé.
   useEffect(() => { reset({ ...valuesFrom(initial), name: getValues('name') }); setMedia(knownMedia(initial)); setUnsure(initial?.growingMediaUnknown === true); }, [initial, reset, getValues]);
 
+  const [step, setStep] = useState(0);
+  const form = useRef<HTMLFormElement>(null);
+  const title = useRef<HTMLHeadingElement>(null);
+  const returningToForm = useRef(false);
+  useEffect(() => {
+    if (step) {
+      title.current?.focus({ preventScroll: true });
+      title.current?.parentElement?.scrollIntoView?.({ block: 'start' });
+    }
+    else if (returningToForm.current) form.current?.querySelector<HTMLInputElement>('input[name=name]')?.focus();
+  }, [step]);
+  const review = () => { returningToForm.current = true; setStep(0); };
+  const advance = async () => {
+    if (step === 2) {
+      if (!(await trigger(['height', 'volumeL'], { shouldFocus: true }))) return;
+      if (getValues('container') === 'ground' && getValues('volumeL') !== '') {
+        setError('volumeL', { message: 'volumeGround' }, { shouldFocus: true });
+        return;
+      }
+    }
+    if (step === 3) {
+      if (await trigger('ppfd', { shouldFocus: true })) review();
+    } else setStep(step + 1);
+  };
   const bounded = canMeasureHeight(watch('environment'));
   const submit = async (f: FormValues) => {
     const environment = { ...keepIfSameKind(initial?.environment, f.environment), kind: f.environment };
@@ -111,15 +135,46 @@ export function SetupForm({ onSubmit, initial }: SetupFormProps) {
   const errorText = (message: string | undefined) => (message ? t(`setupForm.errors.${message}`, { defaultValue: t('setupForm.errors.invalid') }) : undefined);
 
   return (
-    <form className="stack" onSubmit={handleSubmit(submit)} noValidate>
-      <TextField label={t('setupForm.name')} autoComplete="off" error={errorText(errors.name?.message)} {...register('name')} />
-      <Select label={t('setupForm.location')} options={options('location', LOCATION_KINDS)} {...register('location')} />
-      <Select label={t('setupForm.environment')} options={options('environment', ENVIRONMENT_KINDS)} {...register('environment', { onChange: () => setValue('height', '', { shouldValidate: true }) })} />
-      <Select label={t('setupForm.light')} options={options('light', LIGHT_KINDS)} {...register('light', { onChange: () => setValue('ppfd', '', { shouldValidate: true }) })} />
-      {isLamp(watch('light')) && <MeasurementField field="ppfd" {...register('ppfd')} error={errors.ppfd ? t('setupForm.badPpfd') : undefined} />}
-      <Select label={t('setupForm.container')} options={options('container', CONTAINER_KINDS)} {...register('container')} />
-      <TextField label={t('setupForm.volumeL')} type="number" inputMode="decimal" min={0} step="any" error={errorText(errors.volumeL?.message)} {...register('volumeL')} />
-      {bounded && <MeasurementField field="height" {...register('height')} error={errors.height ? t('setupForm.badHeight') : undefined} />}
+    <form ref={form} className="stack" onSubmit={step ? (event) => { event.preventDefault(); void advance(); } : handleSubmit(submit)} noValidate>
+      {step === 0 ? <button type="button" className="link-button" onClick={() => setStep(1)}>{t('setupForm.guide')}</button> :
+        <header className="stack">
+          <p className="text-muted">{t('setupForm.progress', { step })}</p>
+          <h2 className="text-title" tabIndex={-1} ref={title}>{t('setupForm.question' + step)}</h2>
+          <button type="button" className="link-button" onClick={review}>{t('setupForm.wholeForm')}</button>
+        </header>}
+      {step === 0 && <TextField label={t('setupForm.name')} autoComplete="off" error={errorText(errors.name?.message)} {...register('name')} />}
+      {step === 1 && <div className="setup-shortcuts">
+        {([['balcony', 'openAir'], ['garden', 'openAir'], ['window', 'openRoom'], ['indoor', 'shelf'], ['indoor', 'tent']] as const).map(([location, environment]) =>
+          <button key={location + environment} type="button" onClick={() => {
+            if (getValues('environment') !== environment) setValue('height', '', { shouldValidate: true });
+            setValue('location', location);
+            setValue('environment', environment);
+          }}>{t('setupForm.place.' + (location === 'indoor' ? environment : location))}</button>)}
+      </div>}
+      {(step === 0 || step === 1) && <>
+        <Select label={t('setupForm.location')} options={options('location', LOCATION_KINDS)} {...register('location')} />
+        <Select label={t('setupForm.environment')} options={options('environment', ENVIRONMENT_KINDS)} {...register('environment', { onChange: () => setValue('height', '', { shouldValidate: true }) })} />
+      </>}
+      {(step === 0 || step === 2) && <>
+        <Select label={t('setupForm.container')} options={options('container', CONTAINER_KINDS)} {...register('container')} />
+        <TextField label={t('setupForm.volumeL')} type="number" inputMode="decimal" min={0} step="any" error={errorText(errors.volumeL?.message)} {...register('volumeL')} />
+        {bounded && <MeasurementField field="height" {...register('height')} error={errors.height ? t('setupForm.badHeight') : undefined} />}
+      </>}
+      {step === 3 && <div className="setup-shortcuts">
+        {(['sun', 'window'] as const).map((kind) =>
+          <button key={kind} type="button" onClick={() => {
+            setValue('light', kind);
+            setValue('ppfd', '', { shouldValidate: true });
+          }}>{t('setupForm.withoutLamp.' + kind)}</button>)}
+      </div>}
+      {(step === 0 || step === 3) && <>
+        <Select label={t('setupForm.light')} options={options('light', LIGHT_KINDS)} {...register('light', { onChange: () => setValue('ppfd', '', { shouldValidate: true }) })} />
+        {isLamp(watch('light')) && <MeasurementField field="ppfd" {...register('ppfd')} error={errors.ppfd ? t('setupForm.badPpfd') : undefined} />}
+      </>}
+      {step > 0 ? <>
+        {step > 1 && <button className="link-button" type="button" onClick={() => setStep(step - 1)}>{t('setupForm.previous')}</button>}
+        <Button type="submit">{t(step === 3 ? 'setupForm.review' : 'setupForm.next')}</Button>
+      </> : <>
       <CheckCardGroup
         legend={t('setupForm.growingMedia')}
         hint={t('setupForm.growingMediaHint')}
@@ -140,6 +195,7 @@ export function SetupForm({ onSubmit, initial }: SetupFormProps) {
       {errors.root?.message ? <p className="field__error" role="alert">{errorText(errors.root.message)}</p> : null}
       <Button type="submit" disabled={isSubmitting}>{t('setupForm.submit')}</Button>
       {initial && (initial.environment?.heightCm || initial.light?.sources[0]?.powerW || initial.container?.heightCm) ? <p className="text-muted">{t('setupForm.fromModelKept')}</p> : null}
+      </>}
     </form>
   );
 }

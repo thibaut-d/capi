@@ -26,7 +26,11 @@ remettent pas en cause les décisions déjà prises.
   synonymes et des hybrides. Deux brouillons rédigés. Les liens retour suivent
   désormais la liste des membres. Tester les deux pilotes publiables avec leurs filtres.
 - [ ] **Assistant de culture** — [trois cas et parcours proposé](docs/product/parcours-2026-12-18.md).
-  Valider l’ordre des questions avant de construire l’écran.
+  Le 19 décembre, ordre validé par le propriétaire dans la [spécification](docs/superpowers/specs/2026-09-17-setup-advisor-design.md).
+  - [x] Proposer le parcours facultatif lieu, place, contraintes avec retour et
+    vérification avant enregistrement. Première contrainte traitée, la lumière.
+  - [ ] Comparer plusieurs modèles documentés, puis intégrer le budget,
+    le temps disponible et les concessions sans modifier les choix verrouillés.
   - [x] Le 19 décembre, retirer les dimensions arbitraires du modèle d’étagère.
     Demander la hauteur disponible si elle est connue. Permettre de corriger
     les lieux existants sans modifier les mesures enregistrées à leur ouverture.

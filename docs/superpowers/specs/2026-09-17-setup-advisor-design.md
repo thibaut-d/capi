@@ -1,6 +1,6 @@
 # Assistant de setup (« Quel setup pour moi ? ») : design
 
-Date : 2026-09-17. Statut : proposition, contrat seulement — pas d'écran. Complète la
+Date : 2026-09-17. Statut : ordre validé le 19 décembre 2026, classement encore proposé. Complète la
 [vision](../../product/vision.md), qui suppose que l'utilisateur *a* un setup, et le
 [modèle des setups](2026-09-17-growing-setup-model-design.md), qui sait le décrire. Ici : l'aider
 à **choisir** avant de l'avoir, en fonction de ses contraintes et de ses envies, en lui disant
@@ -133,7 +133,40 @@ son point d'entrée naturel (« je n'ai pas encore de setup → aide-moi à choi
 pré-rempli »). Le socle prépare : le champ `profile` dans le schéma des modèles de setup, et le type
 de page `story`.
 
-## 7. Non décidé
+## 7. Ordre validé le 19 décembre 2026
 
-Les questions exactes et leur ordre ; la pondération ; la liste des règles de conflit (une dizaine
+Décision du propriétaire — **lieu, place, contraintes**. Commencer par le lieu
+pour écarter les questions inutiles. Ne demander une hauteur disponible que si
+le plant rencontre une limite. Garder les réponses quand on revient en arrière.
+
+Première application dans le formulaire de création, à la demande. Les trois
+étapes préparent un formulaire modifiable. L’enregistrement reste explicite.
+Distinguer ce parcours du classement des installations qui demande plusieurs
+profils comparables.
+
+    [Me guider en 3 étapes]
+    1 sur 3 · Où veux-tu cultiver ?
+    [Balcon en plein air] [Jardin en plein air] [Fenêtre] [Étagère] [Tente]
+    Lieu                 Balcon
+    Environnement        Plein air
+    [Continuer]
+
+    2 sur 3 · Quelle place as-tu ?
+    Contenant            Pot
+    Volume               [     ] L
+    [Retour] [Continuer]
+
+    3 sur 3 · Quelles contraintes veux-tu garder ?
+    Lumière              Soleil
+    [Sans lampe, au soleil] [Sans lampe, à la fenêtre]
+    [Retour] [Revoir mes choix]
+
+Le choix d’un raccourci de lieu ne tranche pas la question de la lumière.
+Afficher la source et permettre de la remplacer à la troisième étape.
+Laisser le formulaire direct accessible. Aucune suggestion de coût, de rendement
+ou d’autonomie ne se déduit d’un seul modèle.
+
+## 8. Non décidé
+
+Les questions complémentaires, la pondération et la liste des règles de conflit (une dizaine
 au départ, tirées des cas du propriétaire) ; l'écran.

@@ -175,3 +175,29 @@ describe('SetupForm', () => {
     expect(credits.querySelectorAll('a[href^="https://commons.wikimedia.org/wiki/File:"]')).toHaveLength(5);
   });
 });
+
+it('guide du lieu à la lumière en conservant la place et le nom jusqu’à la confirmation', async () => {
+  const user = userEvent.setup();
+  const onSubmit = vi.fn();
+  render(<I18nextProvider i18n={i18n}><SetupForm onSubmit={onSubmit} /></I18nextProvider>);
+  const click = (name: string) => user.click(screen.getByRole('button', { name }));
+  await user.type(screen.getByLabelText('Nom'), 'Balcon');
+  await click('Me guider en 3 étapes');
+  await click('Balcon en plein air');
+  await click('Continuer');
+  expect(screen.queryByLabelText(/Hauteur disponible/)).toBeNull();
+  await user.type(screen.getByLabelText('Volume (L)'), '12');
+  await click('Continuer');
+  await click('Sans lampe, au soleil');
+  expect(screen.queryByLabelText(/PPFD/)).toBeNull();
+  await click('Retour');
+  expect(screen.getByLabelText('Volume (L)')).toHaveValue(12);
+  await click('Continuer');
+  await click('Revoir mes choix');
+  expect(onSubmit).not.toHaveBeenCalled();
+  expect(screen.getByLabelText('Nom')).toHaveFocus();
+  await click('Enregistrer');
+  expect(onSubmit).toHaveBeenCalledWith(expect.objectContaining({ name: 'Balcon', blocks: expect.objectContaining({
+    location: { kind: 'balcony' }, environment: { kind: 'openAir' }, container: { kind: 'pot', volumeL: 12 }, light: { sources: [{ kind: 'sun' }] },
+  }) }));
+});

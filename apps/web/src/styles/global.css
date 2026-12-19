@@ -959,6 +959,18 @@ a.step-card__title:focus-visible::after { outline: 3px solid var(--color-accent-
 .slot-sheet__actions { padding-block: .5rem; gap: .5rem; justify-content: start; }
 .slot-sheet__actions a, .past-plants a { display: flex; align-items: center; min-height: 2.75rem; }
 .past-plants a { justify-content: space-between; gap: .5rem; flex-wrap: wrap; border-bottom: 1px solid var(--color-rule); }
+.setup-shortcuts { display: flex; flex-wrap: wrap; gap: var(--space-xs); }
+.setup-shortcuts button {
+  min-height: 2.75rem;
+  padding: .5rem .75rem;
+  border: 1px solid currentColor;
+  border-radius: .5rem;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: var(--font-size-sm);
+  cursor: pointer;
+}
 .setup-height { border-block: 1px solid var(--color-rule); }
 .setup-height > summary {
   display: flex;

@@ -139,3 +139,25 @@ test('la serre affiche ses hypothèses quand on active le choix', async ({ page 
   await early.click();
   await expect(gain).toHaveCount(0);
 });
+
+test('le parcours guidé garde les mesures et revient au formulaire avant tout enregistrement', async ({ page }) => {
+  await page.goto('/app/setups/nouveau');
+  const click = (name: string) => page.getByRole('button', { name, exact: true }).click();
+  await click('Me guider en 3 étapes');
+  await expect(page.getByRole('button', { name: 'Tente', exact: true })).toBeInViewport({ ratio: 1 });
+  await click('Tente');
+  await click('Continuer');
+  const height = page.getByLabel('Hauteur disponible (cm)');
+  await height.fill('0');
+  await click('Continuer');
+  await expect(page.getByRole('alert')).toBeVisible();
+  await height.fill('85,5');
+  await click('Continuer');
+  await click('Retour');
+  await expect(height).toHaveValue('85,5');
+  await click('Continuer');
+  await click('Revoir mes choix');
+  await expect(page.getByLabel('Environnement')).toHaveValue('tent');
+  await expect(height).toHaveValue('85,5');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
+});
