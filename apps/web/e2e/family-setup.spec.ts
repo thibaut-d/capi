@@ -81,3 +81,24 @@ test('budget et temps restent indépendants et propres à chaque modèle', async
   await expect(page.getByLabel('Budget de départ (€)')).toHaveValue('10,5');
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
 });
+
+test('comparer deux modèles laisse le formulaire et les limites en place', async ({ page }) => {
+  await page.goto('/app/setups/nouveau');
+  await page.getByLabel('Nom').fill('Au sud');
+  await page.getByText('Comparer les installations').click();
+  await page.getByText('Tes limites', { exact: true }).click();
+  await page.getByLabel('Budget de départ (€)').fill('15');
+  await page.getByLabel('Garder ce budget').check();
+  const select = page.getByLabel('Comparer avec');
+  await select.selectOption('balcon-en-pot');
+  const garden = page.locator('.card').filter({ hasText: 'Jardin en pleine terre' });
+  await expect(garden.getByText('Balcon → Jardin')).toBeVisible();
+  await expect(garden.getByText('Pot → Pleine terre')).toBeVisible();
+  await select.selectOption('etagere-led-coco');
+  await expect(garden.getByText('LED → Soleil')).toBeVisible();
+  await expect(garden.getByText('Non précisé → Jardin')).toBeVisible();
+  await expect(page.getByLabel('Nom')).toHaveValue('Au sud');
+  await expect(page.getByLabel('Budget de départ (€)')).not.toBeEditable();
+  await expect(page.getByLabel('Lumière', { exact: true })).toHaveValue('led');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
+});

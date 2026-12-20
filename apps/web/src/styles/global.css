@@ -1245,3 +1245,8 @@ html:has(.profile-dialog[open]) { overflow: hidden; }
 .backup button:disabled { opacity: .6; cursor: default; }
 .backup [role=status]:empty { margin: 0; }
 .backup__warning { border-block: 2px solid var(--color-brush-red); padding-block: var(--space-md); }
+
+.model-comparison { margin-block: var(--space-sm); }
+.model-comparison > div { padding-block: var(--space-xs); border-top: 1px solid var(--color-rule); }
+.model-comparison dt { color: var(--color-ink-muted); font-size: var(--font-size-sm); }
+.model-comparison dd { margin: 0; font-weight: 700; overflow-wrap: anywhere; }

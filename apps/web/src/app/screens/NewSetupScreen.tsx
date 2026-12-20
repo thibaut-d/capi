@@ -45,6 +45,33 @@ function Estimates({ limits, name, locks }: { limits: Values; name: string; lock
   </details>;
 }
 
+function ModelComparison({ reference, candidate }: { reference: SetupModel; candidate: SetupModel }) {
+  const { t, i18n } = useTranslation();
+  const describe = ({ blocks }: SetupModel) => {
+    const label = (group: string, kind?: string) => kind
+      ? t('kinds.' + group + '.' + kind, { defaultValue: kind }) : t('setupForm.unspecified');
+    const litres = blocks.container?.volumeL;
+    return {
+      location: label('location', blocks.location?.kind),
+      environment: label('environment', blocks.environment?.kind),
+      container: label('container', blocks.container?.kind) + (litres === undefined ? '' :
+        ' · ' + new Intl.NumberFormat(i18n.language, { style: 'unit', unit: 'liter' }).format(litres)),
+      light: blocks.light?.sources.map(s => label('light', s.kind)).join(' + ') || t('setupForm.unspecified'),
+    };
+  };
+  const before = describe(reference);
+  const after = describe(candidate);
+  return <dl className="model-comparison">
+    {(['location', 'environment', 'container', 'light'] as const).map(key => (
+      <div key={key}>
+        <dt>{t('setupForm.' + key)}</dt>
+        <dd>{before[key] === after[key] ? after[key] :
+          t('setupForm.modelChange', { before: before[key], after: after[key] })}</dd>
+      </div>
+    ))}
+  </dl>;
+}
+
 export function NewSetupScreen() {
   const { t } = useTranslation();
   const lang = useLangStore((s) => s.lang);
@@ -52,6 +79,8 @@ export function NewSetupScreen() {
   const [locks, setLocks] = useState<Locks>({ budget: false, time: false });
   const [limits, setLimits] = useState(empty);
   const [models, setModels] = useState<SetupModel[]>([]);
+  const [referenceId, setReferenceId] = useState('');
+  const reference = models.find(m => m.id === referenceId);
   const [modelId, setModelId] = useState('');
 
   useEffect(() => {
@@ -91,9 +120,14 @@ export function NewSetupScreen() {
               </div>)}
             </div>
           </details>
+          <Select label={t('setupForm.compareWith')} options={options} value={referenceId}
+            onChange={event => setReferenceId(event.target.value)} />
           {models.map(m => <div key={m.id} className="card">
             <h2 className="text-title">{pick(m.name, lang)}</h2>
             <p>{pick(m.description, lang)}</p>
+            {reference && (reference.id === m.id
+              ? <p className="text-muted">{t('setupForm.reference')}</p>
+              : <ModelComparison reference={reference} candidate={m} />)}
             <Estimates name={pick(m.name, lang)} limits={limits} locks={locks} />
             <button type="button" className="link-button" aria-pressed={modelId === m.id} onClick={(event) => {
               setModelId(m.id);

@@ -191,3 +191,15 @@ attribuer automatiquement une famille.
 - Les synonymes déjà réunis sur Cristobal Colon, Manzano, Ecuadorian Red from Hell
   et Green Olive comptent une seule fois par fiche. Les couleurs décrites dans
   une fiche ne créent pas de membres supplémentaires.
+
+### Noms voisins du 20 décembre
+
+Les cinq fiches citées ci-dessus restent consultables séparément. Pour les deux
+Guatemala, Bjarne’s dit Yellow dans le titre seul. Chilibaron indique orange
+et CoqHot jaune orangé. La couleur seule ne permet pas de trancher la parenté.
+Pour les deux Olive, South Devon Chilli Farm décrit un fruit qui finit bordeaux
+et avertit d’une possible instabilité. Gorol décrit un vert clair et dit aussi
+moutarde. Le lot vert de Bjarne’s est déjà traité dans Green Olive. Ne pas
+fusionner ces noms ni attribuer un fruit à partir du seul mot Olive.
+Gorol présente Grande Rojo F2 comme instable. Conserver cette mention sans
+supposer une nouvelle lignée fixée. Les 47 membres ne changent pas.

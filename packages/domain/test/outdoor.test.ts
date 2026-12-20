@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { calendarFor } from '../src/recommend/calendar';
 import { checkHeat, checkSeason, judgeOutdoor, seasonWindow } from '../src/recommend/outdoor';
 import { brest, cfg, lyon, rocoto, standard, tropical, city } from './fixtures';
 
@@ -115,4 +116,14 @@ it('attribue le gain du semis anticipé uniquement à la première saison qui en
   expect(judgeOutdoor(standard, lyon, early, cfg)).toMatchObject({ means: [], estimated: false });
   const perennial = { ...standard, overwinter: { ...rocoto.overwinter, basis: 'sourced' as const } };
   expect(checkSeason(perennial, lyon, { ...early, overwinter: true }, cfg).basis).toBe('sourced');
+});
+
+it('ne fait pas mûrir un fruit par arrondi du cumul thermique', () => {
+  const site = (total: number) => city(Array(12).fill(10 + total / 365), Array(12).fill(11), null, null);
+  const below = site(1049.8);
+  expect(checkSeason(standard, below, {}, cfg).status).toBe('no');
+  expect(calendarFor(standard, below, [], cfg)?.firstFruit).toBeNull();
+  expect(checkSeason(standard, site(1050.2), {}, cfg).status).toBe('warn');
+  expect(checkSeason(standard, site(1199.8), {}, cfg).status).toBe('warn');
+  expect(checkSeason(standard, site(1200.2), {}, cfg).status).toBe('ok');
 });

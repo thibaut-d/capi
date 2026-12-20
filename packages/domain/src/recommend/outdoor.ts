@@ -41,10 +41,11 @@ export function checkSeason(needs: Needs, city: ClimateCity, means: Means, cfg: 
   const c = toNorthFrame(city);
   const base = needs.lateSeason?.value ? cfg.lateSeason.gddBaseC : cfg.season.gddBaseC;
   const gain = means.shelter ? cfg.shelter.tempGainC : 0;
-  const available = Math.round(gdd(c.tm, w.start, w.end, base, gain));
+  // Comme dans le calendrier, juger sur le cumul réel avant de l’arrondir pour la lecture.
+  const available = gdd(c.tm, w.start, w.end, base, gain);
   const earlyGain = !secondYear && means.earlyStart && cfg.earlyStart.gddSaved > 0;
   const estimated = earlyGain || basis === 'estimated' || w.basis === 'estimated' ? 'estimated' : 'sourced';
-  const expert = { availableGdd: available, needMinGdd: Math.round(need[0]), needMaxGdd: Math.round(need[1]), windowStart: w.start, windowEnd: w.end };
+  const expert = { availableGdd: Math.round(available), needMinGdd: Math.round(need[0]), needMaxGdd: Math.round(need[1]), windowStart: w.start, windowEnd: w.end };
   const ok = secondYear ? 'season.secondYear' : 'season.ripens';
   if (available >= need[1] * cfg.season.comfortMargin) return { criterion: 'season', status: 'ok', reason: ok, basis: estimated, strong: true, expert };
   if (available >= need[1]) return { criterion: 'season', status: 'ok', reason: ok, basis: estimated, expert };

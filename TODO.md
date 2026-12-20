@@ -21,7 +21,10 @@ remettent pas en cause les décisions déjà prises.
   d’une variété et écarter les cultures terminées.
 - [ ] **Familles** — [26 pistes et quatre témoins](docs/content/variety-families.json)
   croisés avec les catalogues. [33 fiches 7 Pot triées](docs/content/variety-families-notes.md).
-  Poursuivre le tri des cinq cas Rocoto en attente.
+  - [x] Le 20 décembre, expliquer les deux paires de noms voisins et la F2 instable.
+    Voir le [tri des cinq cas](docs/content/variety-families-notes.md). Conserver les
+    fiches distinctes hors du décompte en attendant des preuves de filiation.
+  - [ ] Poursuivre les autres familles et surveiller les cinq identités incertaines.
   - [x] Proposer la famille dans le catalogue quand on saisit son nom complet.
     Conserver la grille des variétés et la recherche générale.
   - [x] Second pilote Rocoto le 19 décembre. 47 membres, un hybride distingué,
@@ -38,8 +41,11 @@ remettent pas en cause les décisions déjà prises.
     et au temps hebdomadaire disponibles, sans enregistrer ces montants.
   - [x] Chiffrer les dépassements de budget et de temps. Permettre de fixer
     chaque limite séparément et adapter les propositions sans la modifier.
-  - [ ] Comparer les concessions entre installations en respectant aussi les
-    contraintes de lieu, de place et de lumière.
+  - [x] Le 20 décembre, comparer chaque modèle avec une référence librement choisie.
+    Afficher le lieu, l’environnement, le contenant, son volume connu et la lumière
+    sans charger le modèle dans le formulaire ni changer les limites.
+  - [ ] Confronter les modèles aux dimensions personnelles et aux contraintes
+    de lumière du parcours guidé. Identifier les concessions incompatibles.
   - [x] Le 19 décembre, retirer les dimensions arbitraires du modèle d’étagère.
     Demander la hauteur disponible si elle est connue. Permettre de corriger
     les lieux existants sans modifier les mesures enregistrées à leur ouverture.
@@ -55,6 +61,8 @@ remettent pas en cause les décisions déjà prises.
   Le 19 décembre, [quatre sources relues](docs/content/semis-lumiere-notes.md).
   Avance au semis et crédit thermique visibles. Estimation signalée quand le calcul
   utilise ce crédit. Poursuivre les essais comparables avant de recalibrer les seuils.
+  - [x] Le 20 décembre, comparer les degrés-jours avant arrondi comme dans
+    le calendrier. Tester les deux bornes du besoin thermique.
   - [x] Corriger la conversion des dates locales au sud sur les 365 jours.
     Les dates de gel estimées de 21 villes sont décalées d’un jour plus tard
     (du 15 au 16 par exemple). Aucune mesure ni aucun seuil ne change.
@@ -68,7 +76,9 @@ remettent pas en cause les décisions déjà prises.
   écrans de Récolter régulièrement et les deux descriptions d’images sont traduits.
   - [x] Traduire les cinq écrans de Vert ou mûr et la description de l’image.
   - [x] Traduire les six écrans d’Étiqueter ses plants et leurs notes de sources.
-  - [ ] Continuer par les neuf autres articles, les justifications des notes et les sources.
+  - [x] Le 20 décembre, traduire les sept écrans de Que faire des fruits verts
+    en fin de saison et leurs précisions. Les deux images avaient déjà un texte anglais.
+  - [ ] Continuer par les huit autres articles, les justifications des notes et les sources.
 
 ## Feuille de route validée le 2026-12-13
 
