@@ -1,11 +1,11 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
+import { captureDirectory as CAPTURES } from './capture-directory';
 
 // Les pages de chapitre (`/<lang>/guide/chapitre/<id>/`) : la question d'entrée, des sections de cartes,
 // le lien depuis Explorer. Le chapitre « Semer et lancer les plants » sert de témoin. La barre de
 // navigation fixe est masquée pour les captures pleine page.
 const HIDE_FIXED = '.site-nav, .toc-sheet, .compare-bar { visibility: hidden; }';
-const CAPTURES = 'C:/code/capsicum/tmp/captures-guide-pilotes';
 
 test('Explorer : tous les chapitres ont une page ou une cible, aucun « En préparation »', async ({ page }) => {
   await page.goto('/fr/guide/explorer/');

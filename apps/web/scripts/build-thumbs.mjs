@@ -9,6 +9,9 @@ import { existsSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
+import { limitImages } from '../../../scripts/lib/dev-lock.mjs';
+
+await limitImages(sharp);
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '../public/images/varieties');
 const WIDTH = 640;

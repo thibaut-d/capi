@@ -4,6 +4,8 @@ import { defineConfig } from 'vitest/config';
 // The apps/* glob stays empty until apps/web exists (later task) — globs tolerate no match.
 export default defineConfig({
   test: {
+    maxWorkers: 2,
+    minWorkers: 1,
     projects: ['packages/*/vitest.config.ts', 'tools/*/vitest.config.ts', 'apps/*/vitest.config.ts'],
   },
 });

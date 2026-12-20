@@ -108,6 +108,29 @@ prise en conversation est reportée dans le document concerné le jour même, da
 - Les scripts jetables vont dans `tmp/` (hors git) ; les scripts qui servent deux fois vont dans
   `scripts/` avec un commentaire d'usage.
 
+### Ressources du poste (2026-12-20)
+
+- Pour le gate, lancer **une fois** `pnpm --filter web build:production`, puis `e2e` et
+  `lighthouse` séparément avec le même `SITE`. Pour une préversion, garder `build` sans
+  `STAGE`. Passer par les scripts pnpm du dépôt, y compris dans les worktrees. Le verrou
+  commun met les tâches lourdes en attente. Laisser la commande attendre, sans la doubler
+  avec `astro build`, `playwright test` ou un autre dossier de travail.
+- Utiliser la copie en cours quand c'est possible. Pour une isolation indispensable, vérifier
+  `git worktree list` et l'état de la copie. Ne jamais écraser une copie occupée, créer un
+  clone du dépôt sous `tmp/` pour gagner du temps ou enlever automatiquement un worktree.
+- Exécuter les lots d'images en série. Pour un nouveau script Sharp, appeler
+  `await limitImages(sharp)` de `scripts/lib/dev-lock.mjs` avant toute lecture du manifeste.
+  Pour les captures, utiliser le Playwright du paquet web et fermer le navigateur en `finally`.
+  Arrêter uniquement les serveurs et processus créés par la tâche.
+- Consacrer un dossier temporaire **neuf** à chaque tâche. En retirer à la fin uniquement
+  ses sorties régénérables. Séparer originaux, reçus d'images, sauvegardes et résultats métier.
+  Ne jamais purger `tmp/`, `.astro/`, les profils existants ou les fichiers ignorés en bloc.
+  `pnpm dev:clean --dry-run` inventorie les rapports gérés. Après examen, `--apply` les
+  retire si leur empreinte est intacte. `--include-build` ajoute le seul `dist` de la copie
+  courante, à éviter si elle sert à une préversion ou à un déploiement.
+  `--legacy-html` ne vise que d'anciens HTML Lighthouse reconstruits exactement depuis leurs JSON.
+  Voir [l'audit et les limites](docs/developpement-ressources.md).
+
 ## 6. Architecture et règles de dépendance
 
 Monorepo pnpm ([spec socle](docs/superpowers/specs/2026-09-16-capi-foundation-design.md) § 3) :
@@ -164,9 +187,9 @@ pnpm test                    # vitest : packages/*, tools/*, apps/web
 pnpm validate:content        # Zod + références + images + licences
 pnpm build:refs              # tools/refs, échoue si refs/ diffère
 pnpm build:tokens            # packages/tokens, échoue si dist/tokens.css diffère des jetons
-pnpm --filter web build      # astro build
+pnpm --filter web build:production # même production que Lighthouse
 pnpm --filter web e2e        # playwright + axe sur chaque page visitée
-pnpm --filter web lighthouse # reconstruit en STAGE=production ; budgets : performance ≥ 90, accessibilité ≥ 95, SEO ≥ 90
+pnpm --filter web lighthouse # vérifie la production puis audite à chaque fois. Performance ≥ 90, accessibilité ≥ 95, SEO ≥ 90
 ```
 
 La même séquence est décrite dans `.github/workflows/ci.yml`, mais depuis le 2026-12-06 les jobs

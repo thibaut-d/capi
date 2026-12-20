@@ -1,7 +1,7 @@
 """Produit un OCR d'aide, reprenable et non autoritatif, pour un manifeste de fiches.
 
 Usage :
-  <python-avec-rapidocr> scripts/draft-card-ocr.py <manifest.json> <dossier-sortie> [--workers 4]
+  <python-avec-rapidocr> scripts/draft-card-ocr.py <manifest.json> <dossier-sortie> [--workers 2]
 
 Chaque image produit un JSON nommé par son SHA-256. Une sortie existante et valide est conservée,
 ce qui permet de reprendre un lot interrompu. L'OCR ne remplace jamais la lecture visuelle exigée
@@ -61,7 +61,7 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("manifest", type=Path)
     parser.add_argument("output", type=Path)
-    parser.add_argument("--workers", type=int, default=4)
+    parser.add_argument("--workers", type=int, default=2)
     args = parser.parse_args()
 
     manifest = json.loads(args.manifest.read_text(encoding="utf-8"))

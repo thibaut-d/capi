@@ -3,10 +3,12 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync, unlinkSync, readdirSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { createRequire } from 'node:module';
+import { limitImages } from './lib/dev-lock.mjs';
 
 const root = process.cwd();
 const require = createRequire(join(root, 'apps/web/package.json'));
 const sharp = require('sharp');
+await limitImages(sharp);
 const files = process.argv.slice(2);
 if (!files.length) throw new Error('Donne au moins un reçu JSON d’image relue.');
 const manifestFile = 'packages/content/images.json';

@@ -4,8 +4,10 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { createRequire } from 'node:module';
+import { limitImages } from './lib/dev-lock.mjs';
 const require = createRequire(new URL('../apps/web/package.json', import.meta.url));
 const sharp = require('sharp');
+await limitImages(sharp);
 
 const [planFile, generatedFile] = process.argv.slice(2);
 if (!planFile || !generatedFile) throw new Error('Usage : <plan.json> <generated.json>');

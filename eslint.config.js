@@ -64,7 +64,7 @@ const noHardcodedStrings = {
 };
 
 export default tseslint.config(
-  { ignores: ['**/dist/**', '**/.astro/**', 'node_modules/**', 'sources/**', 'docs/**', 'scripts/**', 'tmp*/**', '.dev/**'] },
+  { ignores: ['**/dist/**', '**/.astro/**', '**/.capi-dev/**', '**/tmp/**', 'node_modules/**', 'sources/**', 'docs/**', 'scripts/**', 'tmp*/**', '.dev/**', '.codex-attachments/**'] },
   ...tseslint.configs.recommended,
   ...astro.configs['flat/recommended'],
   { plugins: { import: importPlugin, react }, ...resolver },

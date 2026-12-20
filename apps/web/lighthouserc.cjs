@@ -1,9 +1,9 @@
 // Budgets Lighthouse du gate (spec § 8.1) : la fiche Carolina Reaper et la coquille de l'application.
-// Le script `lighthouse` reconstruit `dist/` en `STAGE=production` avant d'appeler lhci : hors
+// Le script `lighthouse` vérifie ou construit `dist/` en `STAGE=production` avant d'appeler lhci : hors
 // production le site est `noindex` + `robots.txt Disallow` par conception, l'audit `is-crawlable`
 // vaut 0 et la catégorie SEO plafonne à 0,66 — la porte ne doit pas dépendre du dernier build fait.
 // `staticDistDir` : lhci sert `dist/` lui-même (pas de preview à lancer). Les rapports restent locaux
-// (`.lighthouseci/`, ignoré par git) : rien n'est publié sur une URL publique.
+// (répertoire de travail privé par exécution, nettoyé après succès).
 // Chrome : lhci prend le Chrome installé sur la machine ; sinon, `CHROME_PATH` vers un Chromium
 // (celui de Playwright convient : `pnpm --filter web exec playwright install chromium`).
 // Lighthouse 12 n'a plus de catégorie ni d'audit PWA : l'installabilité (manifeste, service worker,
@@ -19,7 +19,7 @@ const budgets = {
 module.exports = {
   ci: {
     collect: {
-      staticDistDir: './dist',
+      staticDistDir: `${__dirname}/dist`,
       url: [
         'http://localhost/fr/varietes/index.html',
         'http://localhost/fr/varietes/carolina-reaper/index.html',

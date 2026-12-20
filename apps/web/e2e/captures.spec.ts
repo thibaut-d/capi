@@ -1,9 +1,8 @@
 import { expect, test } from '@playwright/test';
+import { captureDirectory as out } from './capture-directory';
 
-// Tour d'inspection : une capture mobile pleine page par écran, pour relecture par le propriétaire
-// (docs/design/captures/<date>/). Ne compare rien : les assertions ne servent qu'à garantir que la
-// page est bien rendue avant la capture. Lancé seul : `pnpm --filter web exec playwright test captures`.
-const out = process.env.CAPTURES_DIR ?? 'test-results/captures';
+// Captures de revue. Les assertions vérifient que l'écran est prêt avant la capture.
+// Pour conserver les PNG, définir CAPTURES_DIR puis lancer `pnpm --filter web e2e captures`.
 
 const shot = async (page: import('@playwright/test').Page, name: string) => {
   await page.screenshot({ path: `${out}/${name}.png`, fullPage: true });

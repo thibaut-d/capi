@@ -7,6 +7,9 @@ import { existsSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
+import { limitImages } from '../../../scripts/lib/dev-lock.mjs';
+
+await limitImages(sharp);
 
 const here = dirname(fileURLToPath(import.meta.url));
 const manifestPath = resolve(here, '../../../packages/content/images.json');
@@ -36,7 +39,9 @@ async function commonsInfo(sourceUrl) {
 }
 
 const manifest = JSON.parse(await readFile(manifestPath, 'utf8'));
-const originals = new Map(); // sourceUrl → Buffer
+// Une photo peut servir à plusieurs entrées. Conserver au plus le dernier
+// original, et vérifier les droits de chaque entrée même en cas de réemploi.
+let last;
 let failures = 0;
 for (const entry of manifest) {
   const out = outOf(entry.path);
@@ -47,17 +52,18 @@ for (const entry of manifest) {
   if (/^(guide|things|organisms)\//.test(entry.path) && existsSync(resolve(here, '../../../packages/content/images', entry.path))) { console.log(`= ${entry.path} (paquet de contenu)`); continue; }
   if (entry.license === 'generated' || !entry.sourceUrl) { console.log(`- ${entry.path} : image générée, rien à télécharger`); continue; }
   try {
-    if (!originals.has(entry.sourceUrl)) {
-      const info = await commonsInfo(entry.sourceUrl);
-      if (info.license !== entry.license) throw new Error(`licence Commons « ${info.license} » ≠ manifeste « ${entry.license} »`);
-      if (!info.author || !entry.author.includes(info.author)) throw new Error(`auteur Commons « ${info.author} » ≠ manifeste « ${entry.author} »`);
+    if (last?.source !== entry.sourceUrl) last = undefined;
+    const info = last?.info ?? await commonsInfo(entry.sourceUrl);
+    if (info.license !== entry.license) throw new Error(`licence Commons « ${info.license} » ≠ manifeste « ${entry.license} »`);
+    if (!info.author || !entry.author.includes(info.author)) throw new Error(`auteur Commons « ${info.author} » ≠ manifeste « ${entry.author} »`);
+    if (!last) {
       const res = await fetch(info.url, { headers: { 'user-agent': userAgent } });
       if (!res.ok) throw new Error(`${info.url} : HTTP ${res.status}`);
-      originals.set(entry.sourceUrl, Buffer.from(await res.arrayBuffer()));
+      last = { source: entry.sourceUrl, info, bytes: Buffer.from(await res.arrayBuffer()) };
       console.log(`↓ ${entry.sourceUrl} — ${info.author} · ${info.license}`);
     }
     await mkdir(dirname(out), { recursive: true });
-    const webp = await sharp(originals.get(entry.sourceUrl)).rotate().resize({ width: MAX_SIDE, height: MAX_SIDE, fit: 'inside', withoutEnlargement: true }).webp({ quality: QUALITY }).toBuffer();
+    const webp = await sharp(last.bytes).rotate().resize({ width: MAX_SIDE, height: MAX_SIDE, fit: 'inside', withoutEnlargement: true }).webp({ quality: QUALITY }).toBuffer();
     await writeFile(out, webp);
     const { width, height } = await sharp(webp).metadata();
     console.log(`✓ ${entry.path} ${width}×${height} ${(webp.length / 1024).toFixed(0)} Ko`);

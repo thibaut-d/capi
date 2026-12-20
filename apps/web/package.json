@@ -5,12 +5,13 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "node ../../scripts/dev-web.mjs build",
+    "build:production": "node ../../scripts/dev-web.mjs build:production",
     "preview": "astro preview",
     "test": "vitest run",
     "typecheck": "astro check && tsc --noEmit -p tsconfig.e2e.json",
-    "e2e": "playwright test",
-    "lighthouse": "cross-env STAGE=production astro build && lhci autorun",
+    "e2e": "node ../../scripts/dev-web.mjs e2e",
+    "lighthouse": "node ../../scripts/dev-web.mjs lighthouse",
     "images": "node scripts/build-images.mjs",
     "thumbs": "node scripts/build-thumbs.mjs"
   },

@@ -1,8 +1,8 @@
 import { expect, test, type Page } from '@playwright/test';
+import { captureDirectory as CAPTURES } from './capture-directory';
 
 // Décision du 2026-12-02 : le lieu de culture porte « Dans quoi poussent tes plants ? » et le guide s'en
 // sert (« pour toi » dans Explorer, ligne de suggestion de l'accueil). Le lieu est créé par le formulaire.
-const CAPTURES = 'C:/code/capsicum/tmp/captures-guide-pilotes';
 const HIDE_FIXED = '.site-nav, .toc-sheet, .compare-bar { visibility: hidden; }';
 
 async function createSetupWithCoco(page: Page) {

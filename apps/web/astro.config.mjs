@@ -1,4 +1,5 @@
 // @ts-check
+import { cpSync } from 'node:fs';
 import { defineConfig } from 'astro/config';
 import react from '@astrojs/react';
 import sitemap from '@astrojs/sitemap';
@@ -21,6 +22,24 @@ export default defineConfig({
   site,
   output: 'static',
   integrations: [
+    // Vite copie public/ puis Astro relit chaque paire source/destination pour
+    // rétablir les dates. Faire les deux en une passe, avant Pagefind et Workbox.
+    // Astro écarte déjà les routes qui ont un homonyme dans public/.
+    {
+      name: 'capi-public',
+      hooks: {
+        'astro:build:setup': ({ updateConfig }) => {
+          updateConfig({ environments: { client: { build: { copyPublicDir: false } } } });
+        },
+        'astro:build:done': ({ dir, logger }) => {
+          const start = Date.now();
+          cpSync(new URL('./public/', import.meta.url), dir, {
+            recursive: true, preserveTimestamps: true, force: false,
+          });
+          logger.info(`Ressources publiques copiées en ${Date.now() - start} ms`);
+        },
+      },
+    },
     react(),
     // La racine `/` n'est qu'une redirection noindex vers /fr/ : hors plan du site, sinon l'intégration
     // la prend pour la version « locale par défaut » et double l'alternate fr-FR de chaque page.

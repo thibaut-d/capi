@@ -50,14 +50,27 @@ pnpm test
 pnpm validate:content
 pnpm build:refs
 pnpm build:tokens              # dist/tokens.css doit être à jour (pnpm --filter @capi/tokens build)
-pnpm --filter web build
+pnpm --filter web build:production
 pnpm --filter web e2e          # une fois : pnpm --filter web exec playwright install chromium
-pnpm --filter web lighthouse   # reconstruit lui-même en STAGE=production ; Chrome installé, ou CHROME_PATH vers un Chromium
+pnpm --filter web lighthouse   # Chrome installé, ou CHROME_PATH vers un Chromium
 ```
 
-`lighthouse` reconstruit `dist/` en production : relancer `pnpm --filter web build` avant un nouvel
-`e2e` si l'on veut tester la préversion (celle que sert le site tant que `STAGE` n'est pas
-`production` : `noindex` sur chaque page, `robots.txt` fermé, pas de plan du site).
+`build:production` prépare la version indexable. `e2e` reprend le dernier mode construit, sauf
+si `STAGE` est précisé. `lighthouse` exige toujours la production et exécute tous les audits.
+Les trois commandes réutilisent une sortie vérifiée à entrées égales. `pnpm --filter web build`
+sans `STAGE` reste la préversion avec `noindex`, robots fermés et sans plan du site.
+
+Les rapports de succès sont temporaires. Pour les garder, définir `CAPI_KEEP_REPORTS=1`.
+Pour exporter les captures de revue dans un dossier précis, définir `CAPTURES_DIR`.
+Les échecs restent consultables dans `apps/web/.capi-dev/`. Les [mesures et garde-fous](docs/developpement-ressources.md)
+précisent le périmètre du nettoyage.
+
+```
+pnpm dev:clean --dry-run                  # fichiers et octets récupérables, simulation par défaut
+pnpm dev:clean --apply                    # rapports gérés et inchangés de cette copie
+pnpm dev:clean --dry-run --include-build  # inclure aussi dist, hors préversion et déploiement actifs
+pnpm dev:clean --dry-run --legacy-html    # anciens HTML Lighthouse reproductibles depuis leur JSON
+```
 
 ## Structure
 

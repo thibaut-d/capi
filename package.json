@@ -8,8 +8,9 @@
   },
   "scripts": {
     "lint": "eslint .",
-    "typecheck": "pnpm -r --if-present typecheck",
-    "test": "vitest run",
+    "typecheck": "pnpm -r --workspace-concurrency=2 --if-present typecheck",
+    "dev:clean": "node scripts/dev-web.mjs clean",
+    "test": "node --test scripts/dev-web.test.mjs && vitest run",
     "sources:configure": "pnpm --filter @capi/source-sync run configure",
     "sources:status": "pnpm --filter @capi/source-sync run status",
     "sources:backup": "pnpm --filter @capi/source-sync run backup",

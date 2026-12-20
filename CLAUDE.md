@@ -15,9 +15,10 @@ que ce qui est propre à Claude Code sur ce dépôt.
   depuis un agent, Astro 7 met `preview` **en arrière-plan** (daemon) ; l'arrêter par
   `pnpm --filter web exec astro preview stop`. Playwright lance le sien avec `--ignore-lock`
   (premier plan) ; Lighthouse sert `dist/` lui-même.
-- Captures e2e, deux pièges vus le 2026-09-27 : Playwright **réutilise** un serveur déjà ouvert sur
-  le port 4321 (`reuseExistingServer`) — un preview resté d'une session précédente sert alors un
-  vieux build ; vérifier que le port est libre avant `e2e`. Et `--update-snapshots` ne réécrit une
+- Ressources partagées, voir AGENTS.md § 5 et § 9. Playwright démarre son propre serveur sur
+  un port libre. Utiliser `pnpm --filter web e2e` et laisser la file commune gérer l'attente.
+  Les rapports de succès sont temporaires. `CAPI_KEEP_REPORTS=1` les conserve pour analyse.
+  Pour les captures, `--update-snapshots` ne réécrit une
   référence que si l'écart dépasse la tolérance : un petit changement voulu (un texte d'aide) exige
   `--update-snapshots=all`. Pour « caché », tester `toBeHidden()`, jamais l'attribut `hidden` seul
   (un `display` en CSS l'annule).

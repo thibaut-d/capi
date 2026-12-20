@@ -1,10 +1,10 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
+import { captureDirectory as CAPTURES } from './capture-directory';
 
 // Plant Doctor, écran d'entrée « Qu'est-ce que tu vois ? » (décision du 2026-12-02), à 390 px
 // (playwright.config.ts). La barre de navigation fixe est masquée pour les captures pleine page.
 const HIDE_FIXED = '.site-nav, .toc-sheet, .compare-bar { visibility: hidden; }';
-const CAPTURES = 'C:/code/capsicum/tmp/captures-guide-pilotes';
 
 test('le bouton « Mon plant a un problème » de l’accueil mène à l’écran, cinq groupes dans l’ordre', async ({ page }) => {
   await page.goto('/fr/guide/');
