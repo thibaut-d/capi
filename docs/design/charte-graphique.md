@@ -57,11 +57,15 @@ immense prend la place de l'image, au même format, entre deux filets, et les ca
 alignent leurs noms, leurs notes et leurs actions ; sur téléphone, la carte reste compacte. Les
 portraits continuent d'arriver par lots, en priorité pour les fiches les plus consultées.
 
-**Exception pour quatre fiches de variété (décision du propriétaire, 20 décembre 2026).** Goan Hot
-Sweet, Kerela Kerela, Rocoto Choco Grande et Rocoto Puerto Rico Red peuvent afficher un dessin au crayon
-sur papier ivoire. Le dessin suggère le piment sans prétendre restituer la forme ou la taille du fruit.
-Le cartouche « Dessin indicatif · généré » signale cette limite sur la fiche et les cartes. Le dessin
-reste en place jusqu’à ce qu’une photo libre ou une documentation suffisante permette un portrait fidèle.
+**Dessin indicatif de dernier recours (décision du propriétaire, 20 décembre 2026).** Une fiche de
+variété peut afficher un croquis au crayon sur papier ivoire lorsque la recherche d’une photo libre
+et plusieurs tentatives de portrait photoréaliste n’ont pas permis d’obtenir un résultat fidèle.
+Lorsque les sources ne permettent pas d’engager une reconstitution fidèle, le dossier de sources
+consigne les pistes examinées et les caractéristiques encore incertaines. Le croquis évoque le piment
+sans lui attribuer une forme, une taille ou une couleur non documentée. Le cartouche
+« Dessin indicatif · généré » signale cette limite sur la fiche et les cartes. Une photo libre ou un
+portrait photoréaliste fidèle remplace le croquis dès que les sources le permettent. Cette exception
+s’applique notamment à Goan Hot Sweet, Kerela Kerela, Rocoto Choco Grande et Rocoto Puerto Rico Red.
 
 ## 3. Typographie
 
