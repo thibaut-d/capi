@@ -5,7 +5,8 @@
     "compare": "Compare growing setups",
     "personalCompare": "Compare with my choices",
     "exampleNote": "These setups are examples. Pot size does not set a minimum for a variety.",
-    "diff": {"location": "Different location", "environment": "Different environment", "container": "Different container", "volumeUnknown": "Check pot volume", "volume": "Larger pot · {{litres}} L", "heightUnknown": "Check available height", "height": "Needs more height than you have", "lightUnknown": "Check the light source", "light": "Different light · {{source}}", "none": "No differences found for the choices you entered."},
+    "diff": {"ppfdUnknown": "No light measurement for this model", "ppfd": "The model receives more light · {{ppfd}} µmol/m²/s", "location": "Different location", "environment": "Different environment", "container": "Different container", "volumeUnknown": "Check pot volume", "volume": "Larger pot · {{litres}} L", "heightUnknown": "Check available height", "height": "Needs more height than you have", "lightUnknown": "Check the light source", "light": "Different light · {{source}}", "none": "No differences found for the choices you entered."},
+    "orientation": "Which way does the window face?", "unknownOrientation": "I don’t know",
     "compareWith": "Compare with",
     "reference": "Reference setup",
     "unspecified": "Not specified",
@@ -53,6 +54,7 @@
     "errors": { "name": "Give it a name", "nameLong": "80 characters maximum", "volumeGround": "No volume in open ground", "invalid": "Invalid value", "save": "Could not save" }
   },
   "kinds": {
+    "orientation": {"N": "North", "NE": "North-east", "E": "East", "SE": "South-east", "S": "South", "SW": "South-west", "W": "West", "NW": "North-west"},
     "location": { "indoor": "Indoors", "outdoor": "Outdoors", "livingRoom": "Living room", "kitchen": "Kitchen", "garage": "Garage", "window": "Window", "terrace": "Terrace", "balcony": "Balcony", "garden": "Garden", "frontYard": "Front yard", "greenhouse": "Greenhouse" },
     "environment": { "openRoom": "Room", "shelf": "Shelf", "tent": "Tent", "greenhouse": "Greenhouse", "heatedGreenhouse": "Heated greenhouse", "miniGreenhouse": "Mini greenhouse", "coldFrame": "Cold frame", "lowTunnel": "Low tunnel", "openAir": "Open air", "shelter": "Shelter", "rooftop": "Rooftop", "cellar": "Cellar", "cabinet": "Cabinet", "growBox": "Grow box", "counterUnit": "Counter unit", "wall": "Wall" },
     "light": { "sun": "Sun", "window": "Window", "led": "LED", "fluorescent": "Fluorescent", "hps": "HPS" },
@@ -187,7 +189,7 @@
     "heat": { "ok": "warm enough", "coolNights": "cool nights: poor fruit set without shelter", "coldNights": "cold nights", "unknown": "heat: we don't know" },
     "height": { "fitsWithMargin": "good height", "fitsTight": "just fits", "fitsIfPruned": "regular pruning", "tooTall": "too tall", "unknown": "enter your shelf height" },
     "pot": { "ok": "good pot size", "small": "pot a bit small", "tooSmall": "pot too small", "ground": "in the ground", "unknown": "enter the pot volume" },
-    "light": { "ok": "enough light", "tooLow": "not enough light to fruit", "windowUntested": "behind a window: rarely enough", "unknown": "enter your light" }
+    "light": { "orientationUnknown": "Enter the direction your window faces", "ok": "enough light", "tooLow": "not enough light to fruit", "windowUntested": "behind a window: rarely enough", "unknown": "enter your light" }
   },
   "compare": {
     "add": "Compare", "added": "Added", "bar": "Compare ({{count}}) ›", "title": "Compare varieties",

@@ -15,11 +15,13 @@ const knownMedia = (initial: Setup | undefined): string[] => (initial?.growingMe
 
 // Mise en forme des saisies seulement (chaînes, volume vide ou nombre) ; la validation du document
 // est celle du domaine, setupRecordSchema, appliquée à la soumission et rapportée champ par champ.
+const orientations = ['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW'] as const;
 const formSchema = z.object({
   name: z.string(),
   location: z.string(),
   environment: z.string(),
   light: z.string(),
+  orientation: z.union([z.literal(''), z.enum(orientations)]),
   container: z.string(),
   height: measurementInput,
   ppfd: measurementInput,
@@ -28,7 +30,7 @@ const formSchema = z.object({
 type FormInput = z.input<typeof formSchema>;
 type FormValues = z.output<typeof formSchema>;
 
-const DEFAULTS: FormInput = { name: '', location: 'livingRoom', environment: 'shelf', light: 'led', container: 'pot', height: '', ppfd: '', volumeL: '' };
+const DEFAULTS: FormInput = { name: '', location: 'livingRoom', environment: 'shelf', light: 'led', orientation: '', container: 'pot', height: '', ppfd: '', volumeL: '' };
 
 /** Valeurs de formulaire dérivées des blocs d'un modèle ; les champs absents gardent la valeur par défaut. */
 function valuesFrom(initial: Setup | undefined): FormInput {
@@ -37,6 +39,7 @@ function valuesFrom(initial: Setup | undefined): FormInput {
     name: DEFAULTS.name,
     location: initial.location?.kind ?? DEFAULTS.location,
     environment: initial.environment?.kind ?? DEFAULTS.environment,
+    orientation: initial.location?.orientation ?? '',
     light: initial.light?.sources[0]?.kind ?? DEFAULTS.light,
     container: initial.container?.kind ?? DEFAULTS.container,
     ppfd: initial.light?.sources[0]?.ppfd?.toString() ?? '',
@@ -102,6 +105,11 @@ export function SetupForm({ onSubmit, initial, models = [] }: SetupFormProps) {
     const environment = { ...keepIfSameKind(initial?.environment, f.environment), kind: f.environment };
     if (canMeasureHeight(f.environment) && f.height !== '') environment.usableHeightCm = f.height;
     else delete environment.usableHeightCm;
+    const location = { ...keepIfSameKind(initial?.location, f.location), kind: f.location };
+    if (f.light === 'window') {
+      if (f.orientation) location.orientation = f.orientation;
+      else delete location.orientation;
+    }
     const firstLight = initial?.light?.sources[0];
     const source = { ...keepIfSameKind(firstLight, f.light), kind: f.light };
     if (isLamp(f.light) && f.ppfd !== '') source.ppfd = f.ppfd;
@@ -114,7 +122,7 @@ export function SetupForm({ onSubmit, initial, models = [] }: SetupFormProps) {
       name: f.name,
       blocks: {
         schemaVersion: 1,
-        location: { ...keepIfSameKind(initial?.location, f.location), kind: f.location },
+        location,
         environment,
         light: { sources: [source] },
         container,
@@ -172,6 +180,9 @@ export function SetupForm({ onSubmit, initial, models = [] }: SetupFormProps) {
       </div>}
       {(step === 0 || step === 3) && <>
         <Select label={t('setupForm.light')} options={options('light', LIGHT_KINDS)} {...register('light', { onChange: () => setValue('ppfd', '', { shouldValidate: true }) })} />
+        {watch('light') === 'window' && <Select label={t('setupForm.orientation')}
+          options={[{ value: '', label: t('setupForm.unknownOrientation') }, ...options('orientation', orientations)]}
+          {...register('orientation')} />}
         {isLamp(watch('light')) && <MeasurementField field="ppfd" {...register('ppfd')} error={errors.ppfd ? t('setupForm.badPpfd') : undefined} />}
       </>}
       {step === 3 && models.length > 0 && <details className="setup-height">
@@ -180,6 +191,7 @@ export function SetupForm({ onSubmit, initial, models = [] }: SetupFormProps) {
         {models.map(model => {
           const issues = setupDifferences({
             location: watch('location'), environment: watch('environment'), container: watch('container'),
+            ppfd: isLamp(watch('light')) && !errors.ppfd ? Number(String(watch('ppfd')).replace(',', '.')) || null : null,
             light: watch('light'), volumeL: Number(watch('volumeL')) || null,
             heightCm: bounded ? Number(String(watch('height')).replace(',', '.')) || null : null,
           }, model.blocks);
@@ -187,6 +199,7 @@ export function SetupForm({ onSubmit, initial, models = [] }: SetupFormProps) {
           return <div key={model.id} className="card">
             <h3 className="text-title">{pick(model.name, lang)}</h3>
             {issues.length ? <ul>{issues.map(issue => <li key={issue}>{t('setupForm.diff.' + issue, {
+              ppfd: new Intl.NumberFormat(lang).format(model.blocks.light?.sources[0]?.ppfd ?? 0),
               litres: volume === undefined ? '' : new Intl.NumberFormat(lang).format(volume),
               source: model.blocks.light?.sources.map(s => t('kinds.light.' + s.kind, { defaultValue: s.kind })).join(' + '),
             })}</li>)}</ul> : <p>{t('setupForm.diff.none')}</p>}

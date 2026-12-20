@@ -201,3 +201,18 @@ it('guide du lieu à la lumière en conservant la place et le nom jusqu’à la 
     location: { kind: 'balcony' }, environment: { kind: 'openAir' }, container: { kind: 'pot', volumeL: 12 }, light: { sources: [{ kind: 'sun' }] },
   }) }));
 });
+
+it('enregistre l’exposition de la fenêtre et ignore la réponse masquée sous lampe', async () => {
+  const onSubmit = vi.fn();
+  render(<I18nextProvider i18n={i18n}><SetupForm onSubmit={onSubmit} /></I18nextProvider>);
+  await userEvent.type(screen.getByLabelText('Nom'), 'Bureau');
+  await userEvent.selectOptions(screen.getByLabelText('Lumière'), 'window');
+  const direction = screen.getByLabelText('Orientation de la fenêtre');
+  expect(direction).toHaveValue('');
+  await userEvent.selectOptions(direction, 'SW');
+  await userEvent.click(screen.getByRole('button', { name: 'Enregistrer' }));
+  expect(onSubmit.mock.calls[0]![0].blocks.location.orientation).toBe('SW');
+  await userEvent.selectOptions(screen.getByLabelText('Lumière'), 'led');
+  await userEvent.click(screen.getByRole('button', { name: 'Enregistrer' }));
+  expect(onSubmit.mock.calls[1]![0].blocks.location.orientation).toBeUndefined();
+});

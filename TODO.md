@@ -26,6 +26,8 @@ remettent pas en cause les décisions déjà prises.
     fiches distinctes hors du décompte en attendant des preuves de filiation.
   - [x] Le 20 décembre, relier les cinq fiches aux noms proches dans un volet
     distinct avant les filtres. Exclure les doublons et les rattachements simultanés.
+  - [x] Le 21 décembre, publier Sugar Rush avec Peach, Amarillo et Stripey.
+    Le croisement Bih Jolokia × Sugar Rush Peach est présenté à part.
   - [ ] Poursuivre les autres familles et surveiller les cinq identités incertaines.
   - [x] Proposer la famille dans le catalogue quand on saisit son nom complet.
     Conserver la grille des variétés et la recherche générale.
@@ -49,8 +51,11 @@ remettent pas en cause les décisions déjà prises.
   - [x] Le 20 décembre, confronter les quatre modèles aux choix du parcours guidé.
     Signaler les différences de lieu, de contenant et de source lumineuse, le pot
     plus grand et la hauteur inconnue, sans modifier la saisie.
-  - [ ] Affiner la comparaison des hauteurs et de la lumière mesurée quand les modèles
-    fournissent des valeurs documentées. Ne pas inventer de minimum.
+  - [x] Le 21 décembre, saisir l’orientation d’une fenêtre dans le formulaire et le
+    parcours guidé. Comparer les mesures au niveau des feuilles à source égale
+    et signaler la mesure manquante du modèle LED.
+  - [ ] Documenter les hauteurs et les mesures de lumière des modèles quand les
+    données sont disponibles. Ne pas inventer de minimum.
   - [x] Le 19 décembre, retirer les dimensions arbitraires du modèle d’étagère.
     Demander la hauteur disponible si elle est connue. Permettre de corriger
     les lieux existants sans modifier les mesures enregistrées à leur ouverture.
@@ -66,6 +71,9 @@ remettent pas en cause les décisions déjà prises.
   Le 19 décembre, [quatre sources relues](docs/content/semis-lumiere-notes.md).
   Avance au semis et crédit thermique visibles. Estimation signalée quand le calcul
   utilise ce crédit. Poursuivre les essais comparables avant de recalibrer les seuils.
+  - [x] Le 21 décembre, ne plus rejeter une variété sur une exposition inconnue
+    lorsque l’orientation de la fenêtre change le résultat. Garder la réserve
+    pour une variété sans récolte observée derrière une vitre.
   - [x] Le 20 décembre, comparer début et fin de saison avec et sans abri pour
     la ville choisie. Distinguer une date inchangée d’une comparaison impossible.
     Signaler aussi le gel estimé quand aucune fenêtre de culture ne se dégage.
@@ -88,7 +96,9 @@ remettent pas en cause les décisions déjà prises.
     en fin de saison et leurs précisions. Les deux images avaient déjà un texte anglais.
   - [x] Le 20 décembre, traduire les six écrans de Comment récolter, les notes
     et la description de la photo de coupe.
-  - [ ] Continuer par les sept autres articles, les justifications des notes et les sources.
+  - [x] Le 21 décembre, traduire les cinq écrans de Trempage des graines,
+    les notes des essais et la description de l’image.
+  - [ ] Continuer par les six autres articles, les justifications des notes et les sources.
 
 ## Feuille de route validée le 2026-12-13
 

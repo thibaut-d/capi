@@ -122,6 +122,7 @@ test('la comparaison guidée respecte la lumière et le volume saisis', async ({
   await page.getByLabel(/Hauteur disponible/).fill('40');
   await page.getByText('Continuer').click();
   await page.getByLabel('Lumière', { exact: true }).selectOption('window');
+  await page.getByLabel('Orientation de la fenêtre').selectOption('SE');
   await page.getByText('Comparer avec mes choix').click();
   const shelf = page.locator('form .card').filter({ hasText: 'Étagère LED en coco' });
   await expect(shelf.getByText('Hauteur à vérifier')).toBeVisible();
@@ -129,7 +130,21 @@ test('la comparaison guidée respecte la lumière et le volume saisis', async ({
   await expect(shelf.getByText('Lumière différente · LED')).toBeVisible();
   await page.getByLabel('Lumière', { exact: true }).selectOption('led');
   await expect(shelf.getByText('Lumière différente · LED')).toHaveCount(0);
+  await expect(page.getByLabel('Orientation de la fenêtre')).toHaveCount(0);
+  await page.getByLabel(/Lumière au niveau des feuilles/).fill('350');
+  await expect(shelf.getByText('Lumière du modèle non mesurée')).toBeVisible();
   await page.getByRole('button', { name: 'Retour', exact: true }).click();
   await expect(page.getByLabel('Volume (L)')).toHaveValue('5');
   await expect(page.getByLabel(/Hauteur disponible/)).toHaveValue('40');
+});
+
+test('Sugar Rush regroupe trois fiches et garde le croisement à part', async ({ page }) => {
+  await page.goto('/fr/varietes/');
+  await page.getByTestId('search-input').fill('Sugar Rush');
+  await page.locator('.search-box .family-link a').click();
+  await expect(page).toHaveURL(/familles[/]sugar-rush[/]/);
+  await expect(page.locator('[data-catalogue-source] [data-id]:visible')).toHaveCount(3);
+  await expect(page.locator('[data-catalogue-source] [data-id="bih-jolokia-sugar-rush"]')).toHaveCount(0);
+  await expect(page.getByRole('link', { name: /Bih Jolokia/ })).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
 });

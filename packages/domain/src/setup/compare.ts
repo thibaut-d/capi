@@ -2,6 +2,7 @@ import type { Setup } from './schema';
 
 type Choices = {
   location: string; environment: string; container: string; light: string;
+  ppfd?: number | null;
   volumeL: number | null; heightCm: number | null;
 };
 
@@ -23,5 +24,11 @@ export function setupDifferences(choices: Choices, model: Setup) {
   }
   if (!model.light?.sources.length) issues.push('lightUnknown');
   else if (model.light.sources.some(s => s.kind !== choices.light)) issues.push('light');
+  else if (choices.ppfd != null) {
+    const sources = model.light.sources;
+    const example = sources.length === 1 ? sources[0]?.ppfd : undefined;
+    if (example === undefined) issues.push('ppfdUnknown');
+    else if (example > choices.ppfd) issues.push('ppfd');
+  }
   return issues;
 }

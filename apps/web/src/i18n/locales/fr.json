@@ -5,7 +5,8 @@
     "compare": "Comparer les installations",
     "personalCompare": "Comparer avec mes choix",
     "exampleNote": "Les modèles sont des exemples. La taille du pot ne fixe pas le minimum pour une variété.",
-    "diff": {"location": "Autre lieu", "environment": "Autre environnement", "container": "Autre contenant", "volumeUnknown": "Volume du pot à vérifier", "volume": "Pot plus grand · {{litres}} L", "heightUnknown": "Hauteur à vérifier", "height": "Plus de hauteur que chez toi", "lightUnknown": "Lumière à vérifier", "light": "Lumière différente · {{source}}", "none": "Aucun écart repéré sur les critères renseignés."},
+    "diff": {"ppfdUnknown": "Lumière du modèle non mesurée", "ppfd": "Le modèle reçoit plus de lumière · {{ppfd}} µmol/m²/s", "location": "Autre lieu", "environment": "Autre environnement", "container": "Autre contenant", "volumeUnknown": "Volume du pot à vérifier", "volume": "Pot plus grand · {{litres}} L", "heightUnknown": "Hauteur à vérifier", "height": "Plus de hauteur que chez toi", "lightUnknown": "Lumière à vérifier", "light": "Lumière différente · {{source}}", "none": "Aucun écart repéré sur les critères renseignés."},
+    "orientation": "Orientation de la fenêtre", "unknownOrientation": "Je ne sais pas",
     "compareWith": "Comparer avec",
     "reference": "Modèle de référence",
     "unspecified": "Non précisé",
@@ -53,6 +54,7 @@
     "errors": { "name": "Donne un nom", "nameLong": "80 caractères maximum", "volumeGround": "Pas de volume en pleine terre", "invalid": "Valeur invalide", "save": "Impossible d'enregistrer" }
   },
   "kinds": {
+    "orientation": {"N": "Nord", "NE": "Nord-est", "E": "Est", "SE": "Sud-est", "S": "Sud", "SW": "Sud-ouest", "W": "Ouest", "NW": "Nord-ouest"},
     "location": { "indoor": "Intérieur", "outdoor": "Extérieur", "livingRoom": "Salon", "kitchen": "Cuisine", "garage": "Garage", "window": "Fenêtre", "terrace": "Terrasse", "balcony": "Balcon", "garden": "Jardin", "frontYard": "Devant la maison", "greenhouse": "Serre" },
     "environment": { "openRoom": "Pièce", "shelf": "Étagère", "tent": "Tente", "greenhouse": "Serre", "heatedGreenhouse": "Serre chauffée", "miniGreenhouse": "Mini-serre", "coldFrame": "Châssis froid", "lowTunnel": "Tunnel bas", "openAir": "Plein air", "shelter": "Abri", "rooftop": "Toit", "cellar": "Cave", "cabinet": "Armoire", "growBox": "Grow box", "counterUnit": "Meuble de comptoir", "wall": "Mur" },
     "light": { "sun": "Soleil", "window": "Fenêtre", "led": "LED", "fluorescent": "Néon", "hps": "HPS" },
@@ -187,7 +189,7 @@
     "heat": { "ok": "chaleur suffisante", "coolNights": "nuits fraîches : nouera mal sans abri", "coldNights": "nuits froides", "unknown": "chaleur : on ne sait pas" },
     "height": { "fitsWithMargin": "bonne hauteur", "fitsTight": "hauteur juste", "fitsIfPruned": "taille régulière", "tooTall": "trop haute", "unknown": "indique la hauteur de ton étagère" },
     "pot": { "ok": "bon volume de pot", "small": "pot un peu petit", "tooSmall": "pot trop petit", "ground": "pleine terre", "unknown": "indique le volume du pot" },
-    "light": { "ok": "lumière suffisante", "tooLow": "pas assez de lumière pour fructifier", "windowUntested": "derrière une fenêtre : rarement assez", "unknown": "indique ta lumière" }
+    "light": { "orientationUnknown": "Précise l’orientation de la fenêtre", "ok": "lumière suffisante", "tooLow": "pas assez de lumière pour fructifier", "windowUntested": "derrière une fenêtre : rarement assez", "unknown": "indique ta lumière" }
   },
   "compare": {
     "add": "Comparer", "added": "Ajoutée", "bar": "Comparer ({{count}}) ›", "title": "Comparer les variétés",

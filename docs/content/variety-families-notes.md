@@ -203,3 +203,20 @@ moutarde. Le lot vert de Bjarne’s est déjà traité dans Green Olive. Ne pas
 fusionner ces noms ni attribuer un fruit à partir du seul mot Olive.
 Gorol présente Grande Rojo F2 comme instable. Conserver cette mention sans
 supposer une nouvelle lignée fixée. Les 47 membres ne changent pas.
+
+## Sugar Rush · 21 décembre
+
+Les quatre résultats du relevé donnent trois fiches de la série et un
+croisement à distinguer. Les couleurs servent à reconnaître les fruits.
+Elles ne démontrent pas à elles seules la filiation.
+
+- [Peach](../../sources/guide/varietes/sugar-rush-peach/sources.md) est une
+  sélection de Chris Fowler au pays de Galles.
+- [Amarillo](../../sources/guide/varietes/sugar-rush-amarillo/sources.md)
+  est la branche jaune selon la [fiche](../../packages/content/varieties/sugar-rush-amarillo.json).
+  Son fruit trapu peut évoquer un habanero. Ne pas lui attribuer un parent direct.
+- [Stripey](../../sources/guide/varietes/sugar-rush-stripey/sources.md)
+  est décrite par Provenance Nursery comme issue de Peach. Cette parenté
+  reste attribuée au vendeur.
+- [Bih Jolokia × Sugar Rush Peach](../../sources/guide/varietes/bih-jolokia-sugar-rush/sources.md)
+  est un croisement entre espèces selon Gorol. Son nom cite un parent.

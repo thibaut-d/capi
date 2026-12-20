@@ -46,6 +46,15 @@ export function checkRootVolume(needs: Needs, setup: Setup): Check {
 export function checkLight(needs: Needs, setup: Setup, cfg: EngineConfig): Check {
   const have = setupLightLevel(setup, cfg);
   if (!have || !needs.light) return { criterion: 'light', status: 'unknown', reason: 'light.unknown' };
+  // Ne pas éliminer une variété faute d’orientation si une autre exposition change le verdict.
+  if (have.kind === 'window' && !setup.location?.orientation &&
+      ORDER.indexOf(have.level) < ORDER.indexOf(needs.light.value) &&
+      ORDER.indexOf(cfg.lightLevels.windowSouth) >= ORDER.indexOf(needs.light.value)) {
+    // Sans récolte observée derrière une vitre, même la meilleure exposition garde une réserve.
+    return needs.windowTested
+      ? { criterion: 'light', status: 'unknown', reason: 'light.orientationUnknown' }
+      : { criterion: 'light', status: 'warn', basis: 'estimated', reason: 'light.orientationUnknown' };
+  }
   const gap = ORDER.indexOf(have.level) - ORDER.indexOf(needs.light.value);
   const expert = { setupLevel: have.level, needLevel: needs.light.value };
   // La table niveau du setup → lumière est estimée (aucun seuil sourcé) : le critère l'est toujours.
