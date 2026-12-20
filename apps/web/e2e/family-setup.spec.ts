@@ -102,3 +102,34 @@ test('comparer deux modèles laisse le formulaire et les limites en place', asyn
   await expect(page.getByLabel('Lumière', { exact: true })).toHaveValue('led');
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
 });
+
+test('les cinq noms voisins restent à part des membres', async ({ page }) => {
+  await page.goto('/fr/varietes/familles/rocoto/');
+  const group = page.locator('details').filter({ hasText: 'Noms proches à vérifier' });
+  await group.locator('summary').click();
+  await expect(group.getByRole('link')).toHaveCount(5);
+  await expect(page.locator('[data-catalogue-source] [data-id="rocoto-grande"]')).toHaveCount(0);
+  await group.getByRole('link', { name: /Grande Rojo/ }).click();
+  await expect(page).toHaveURL(/varietes\/rocoto-grande\//);
+});
+
+test('la comparaison guidée respecte la lumière et le volume saisis', async ({ page }) => {
+  await page.goto('/app/setups/nouveau');
+  await page.getByText('Me guider en 3 étapes').click();
+  await page.getByRole('button', { name: 'Étagère' }).click();
+  await page.getByText('Continuer').click();
+  await page.getByLabel('Volume (L)').fill('5');
+  await page.getByLabel(/Hauteur disponible/).fill('40');
+  await page.getByText('Continuer').click();
+  await page.getByLabel('Lumière', { exact: true }).selectOption('window');
+  await page.getByText('Comparer avec mes choix').click();
+  const shelf = page.locator('form .card').filter({ hasText: 'Étagère LED en coco' });
+  await expect(shelf.getByText('Hauteur à vérifier')).toBeVisible();
+  await expect(shelf.getByText('Pot plus grand · 10 L')).toBeVisible();
+  await expect(shelf.getByText('Lumière différente · LED')).toBeVisible();
+  await page.getByLabel('Lumière', { exact: true }).selectOption('led');
+  await expect(shelf.getByText('Lumière différente · LED')).toHaveCount(0);
+  await page.getByRole('button', { name: 'Retour', exact: true }).click();
+  await expect(page.getByLabel('Volume (L)')).toHaveValue('5');
+  await expect(page.getByLabel(/Hauteur disponible/)).toHaveValue('40');
+});

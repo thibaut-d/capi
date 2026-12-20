@@ -24,7 +24,7 @@ export { MEANS } from './recommend/types';
 export { deriveNeeds } from './recommend/needs';
 export type { NeedsInput } from './recommend/needs';
 export * from './recommend/climate';
-export { seasonWindow, seasonNeedGdd, checkSeason, checkHeat, judgeOutdoor } from './recommend/outdoor';
+export { shelterEffect, seasonWindow, seasonNeedGdd, checkSeason, checkHeat, judgeOutdoor } from './recommend/outdoor';
 export type { Window, OutdoorJudgement } from './recommend/outdoor';
 export { verdictOf, VERDICT_RANK } from './recommend/verdict';
 export { setupLightLevel, checkRootVolume, checkLight, judgeSetup } from './recommend/indoor';
@@ -76,4 +76,5 @@ export type { GuideSuggestion } from './guide/suggest';
 export { suggestedPaths } from './guide/paths';
 
 export { setupForSlot } from './recommend/indoor';
+export { setupDifferences } from './setup/compare';
 export { compareLimit, excessOverLimit } from './setup/limits';

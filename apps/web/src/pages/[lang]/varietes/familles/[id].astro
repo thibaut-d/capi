@@ -30,6 +30,7 @@ const members = family.members.flatMap((id) => {
   const variety = varieties.find((entry) => entry.id === id);
   return variety ? [variety] : [];
 });
+const nearby = (family.nearby ?? []).map(id => varieties.find(v => v.id === id)!);
 const excluded = varieties.find(v => v.id === family.distinction.variety)!;
 const number = new Intl.NumberFormat(lang);
 const ranges = (get: (v: Variety) => number[] | undefined, unit: string) => {
@@ -78,6 +79,10 @@ const portraits = members.map(v => varietyCardProps(v, ctx(v))).filter(card => c
     </p>)}
     <p class="text-muted">{T('familyCaution')}</p>
   </details>
+  {nearby.length > 0 && <details class="setup-height">
+    <summary>{T('familyNearby')}</summary>
+    <ul>{nearby.map(v => <li><a href={`/${lang}/varietes/${v.id}/`}>{pick(v.name, lang)}</a></li>)}</ul>
+  </details>}
   <div class="catalogue-filters-slot"><CatalogueFilters client:only="react" lang={lang} members={family.members} labels={catalogueFilterLabels(T)} /></div>
   <div data-catalogue-source>
     <CardGrid>

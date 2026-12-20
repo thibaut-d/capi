@@ -22,6 +22,13 @@ export function seasonWindow(cityIn: ClimateCity, means: Means, cfg: EngineConfi
   return end > start ? { start, end, basis: c.frostBasis } : null;
 }
 
+export function shelterEffect(city: ClimateCity, cfg: EngineConfig) {
+  const outdoors = seasonWindow(city, {}, cfg);
+  const sheltered = seasonWindow(city, { shelter: true }, cfg);
+  if (!outdoors || !sheltered) return null;
+  return { earlier: outdoors.start - sheltered.start, later: sheltered.end - outdoors.end };
+}
+
 export function seasonNeedGdd(needs: Needs, means: Means, cfg: EngineConfig): [number, number] | null {
   if (means.overwinter && needs.overwinter?.value) return cfg.overwinter.needGdd;
   if (!needs.season) return null;
@@ -37,7 +44,7 @@ export function checkSeason(needs: Needs, city: ClimateCity, means: Means, cfg: 
   // Un plant hiverné utilise un besoin distinct, sans crédit de semis anticipé.
   const basis = means.shelter ? 'estimated' : secondYear ? needs.overwinter!.basis : needs.season!.basis;
   const w = seasonWindow(city, means, cfg);
-  if (!w) return { criterion: 'season', status: 'no', reason: 'season.noWindow', basis };
+  if (!w) return { criterion: 'season', status: 'no', reason: 'season.noWindow', basis: city.frostBasis === 'estimated' ? 'estimated' : basis };
   const c = toNorthFrame(city);
   const base = needs.lateSeason?.value ? cfg.lateSeason.gddBaseC : cfg.season.gddBaseC;
   const gain = means.shelter ? cfg.shelter.tempGainC : 0;

@@ -1,6 +1,6 @@
 import { useId, useMemo, useState, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
-import { judgeOutdoor, rankForProfile, type ClimateCity, type Mean, type Profile } from '@capi/domain';
+import { shelterEffect, judgeOutdoor, rankForProfile, type ClimateCity, type Mean, type Profile } from '@capi/domain';
 import type { VarietyIndexEntry } from '@capi/content';
 import { appLang, meansText, verdictLine } from '../engine/format';
 import { useEngine } from '../engine/useEngine';
@@ -60,6 +60,7 @@ export function ChezMoiScreen() {
     days: new Intl.NumberFormat(lang).format(data.engine.earlyStart.extraSeedlingDays),
     gain: new Intl.NumberFormat(lang).format(data.engine.earlyStart.gddSaved),
   })}</p>;
+  const effect = profile.means.shelter && shelterEffect(city, data.engine);
   const shelterNote = <p className="text-muted">{t('chezMoi.shelterEstimate', {
     degrees: new Intl.NumberFormat(lang).format(data.engine.shelter.tempGainC),
     days: new Intl.NumberFormat(lang).format(data.engine.shelter.extendDays),
@@ -82,7 +83,16 @@ export function ChezMoiScreen() {
         </p>
         <ProfileChips profile={profile} open={open} setOpen={setOpen} onChange={(p) => void save(p)} />
         {profile.means.earlyStart && earlyNote}
-        {profile.means.shelter && shelterNote}
+        {profile.means.shelter && <>
+          {shelterNote}
+          <details className="setup-height">
+            <summary>{t('chezMoi.effect', { city: city.name })}</summary>
+            {effect ? <>
+              <p>{t('chezMoi.earlier', { count: effect.earlier })}</p>
+              <p>{t('chezMoi.later', { count: effect.later })}</p>
+            </> : <p>{t('chezMoi.noComparison')}</p>}
+          </details>
+        </>}
         {untouched ? (
           <button type="button" className="callout chez-moi__tell" onClick={() => setOpen('heat')}>{t('chezMoi.tellUs')}</button>
         ) : null}

@@ -13,7 +13,8 @@
     "en": "Use a safe tool to cut the pepper with a short piece of stalk attached, without damaging the plant."
   },
   "brief": {
-    "fr": "Approfondit « Récolter » sans le répéter : outil, bout de queue, geste, mains. Sources lues le 2026-12-05 (sources/guide/20-recolte-et-conservation/sources.md, section Récolter lot 2). Aucune source lue sur la sécurité des outils coupants pour un enfant : prudence de la page. Le « calice » du plan n'est pas dans les sources, qui parlent de la tige. Aucune longueur de queue chiffrée."
+    "fr": "Approfondit « Récolter » sans le répéter : outil, bout de queue, geste, mains. Sources lues le 2026-12-05 (sources/guide/20-recolte-et-conservation/sources.md, section Récolter lot 2). Aucune source lue sur la sécurité des outils coupants pour un enfant : prudence de la page. Le « calice » du plan n'est pas dans les sources, qui parlent de la tige. Aucune longueur de queue chiffrée.",
+    "en": "Expand the harvesting guide with tools, stems, cutting technique and hand care. Sources reviewed on 5 December 2026 in sources/guide/20-recolte-et-conservation/sources.md, second harvesting batch. Advice about children and sharp tools is our precaution. The sources discuss the stem and give no exact length."
   },
   "body": [],
   "screens": [
@@ -21,30 +22,36 @@
       "id": "adulte-et-outils",
       "icon": "shield",
       "title": {
-        "fr": "Un outil coupant : un adulte"
+        "fr": "Un outil coupant : un adulte",
+        "en": "Ask an adult to help with sharp tools"
       },
       "text": {
-        "fr": "Les ciseaux, le sécateur (de gros ciseaux de jardin, à ressort) et le couteau coupent la peau. Par prudence, un adulte coupe avec toi, ou te montre le geste d'abord."
+        "fr": "Les ciseaux, le sécateur (de gros ciseaux de jardin, à ressort) et le couteau coupent la peau. Par prudence, un adulte coupe avec toi, ou te montre le geste d'abord.",
+        "en": "Scissors, secateurs and knives can cut your skin. Secateurs are sturdy garden scissors with a spring. Ask an adult to cut with you or show you how first."
       },
       "block": {
         "kind": "doDont",
         "do": [
           {
-            "fr": "Demande à un adulte de couper ou de te montrer."
+            "fr": "Demande à un adulte de couper ou de te montrer.",
+            "en": "Ask an adult to make the cut or show you how."
           },
           {
-            "fr": "Pose l'outil, lame fermée, quand tu as fini."
+            "fr": "Pose l'outil, lame fermée, quand tu as fini.",
+            "en": "Close the blades and put the tool down when you finish."
           }
         ],
         "dont": [
           {
-            "fr": "Ne marche pas avec l'outil ouvert."
+            "fr": "Ne marche pas avec l'outil ouvert.",
+            "en": "Never walk around with the blades open."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Aucune source lue ne parle de la sécurité des outils coupants pour un enfant : tout cet écran est une prudence de la page. « Sécateur » traduit « pruners » (North Carolina A&T) ; « shears » (Minnesota, Kentucky State) désigne des cisailles ou des ciseaux de jardin. Le sécateur est un outil à ressort, de gros ciseaux de jardin, pas une pince coupante. Voir aussi « Hygiène du matériel » pour garder l'outil propre."
+          "fr": "Aucune source lue ne parle de la sécurité des outils coupants pour un enfant : tout cet écran est une prudence de la page. « Sécateur » traduit « pruners » (North Carolina A&T) ; « shears » (Minnesota, Kentucky State) désigne des cisailles ou des ciseaux de jardin. Le sécateur est un outil à ressort, de gros ciseaux de jardin, pas une pince coupante. Voir aussi « Hygiène du matériel » pour garder l'outil propre.",
+          "en": "The sources reviewed do not address children’s safety with sharp tools. These precautions are ours. North Carolina A&T uses the word “pruners”. Minnesota and Kentucky State refer to shears. Secateurs are spring-loaded garden scissors. See the tool hygiene guide for cleaning advice."
         },
         "sources": [
           {
@@ -64,14 +71,17 @@
       "id": "quel-outil",
       "icon": "scissors",
       "title": {
-        "fr": "Ciseaux, sécateur ou couteau"
+        "fr": "Ciseaux, sécateur ou couteau",
+        "en": "Scissors, secateurs or a knife"
       },
       "text": {
-        "fr": "Des ciseaux bien coupants ou un sécateur font l'affaire. Un couteau bien coupant marche aussi, mais réserve-le à un adulte."
+        "fr": "Des ciseaux bien coupants ou un sécateur font l'affaire. Un couteau bien coupant marche aussi, mais réserve-le à un adulte.",
+        "en": "Sharp scissors or secateurs work well. A sharp knife works too. Leave the knife to an adult."
       },
       "details": {
         "text": {
-          "fr": "Minnesota : couper la queue « with sharp shears ». North Carolina A&T : « pruners ». Kentucky State (fiche sur le poivron) : « sharp pruning shears ». Alabama : « a sharp knife or garden shears ». Les quatre insistent sur un outil bien coupant (« sharp »), aucune ne compare les outils entre eux. Réserver le couteau à un adulte est une prudence de la page."
+          "fr": "Minnesota : couper la queue « with sharp shears ». North Carolina A&T : « pruners ». Kentucky State (fiche sur le poivron) : « sharp pruning shears ». Alabama : « a sharp knife or garden shears ». Les quatre insistent sur un outil bien coupant (« sharp »), aucune ne compare les outils entre eux. Réserver le couteau à un adulte est une prudence de la page.",
+          "en": "Minnesota recommends sharp shears. North Carolina A&T mentions pruners. Kentucky State recommends sharp pruning shears for bell peppers. Alabama suggests a sharp knife or garden shears. None of these sources compares tools. Reserving knives for adults is our precaution."
         },
         "sources": [
           {
@@ -102,14 +112,17 @@
       "image": "guide/comment-recolter/couper-avec-un-petit-bout-de-queue.webp",
       "icon": "pepper",
       "title": {
-        "fr": "Laisse un petit bout de queue"
+        "fr": "Laisse un petit bout de queue",
+        "en": "Leave a short stem"
       },
       "text": {
-        "fr": "Coupe la queue un peu plus haut que le fruit, pour en laisser un petit bout dessus. Un conseil de jardinage dit que le fruit se garde plus longtemps ainsi."
+        "fr": "Coupe la queue un peu plus haut que le fruit, pour en laisser un petit bout dessus. Un conseil de jardinage dit que le fruit se garde plus longtemps ainsi.",
+        "en": "Cut just above the pepper so a short piece of stem stays on it. This may help it keep longer."
       },
       "details": {
         "text": {
-          "fr": "Alabama (2024) : « Leave a small portion of the stem attached to the pepper to help it last longer » ; Kentucky State (poivron) : couper aux sécateurs « leaving a short stem attached to the fruit » ; Oregon State : cueillir « leaving the stem attached to the fruits ». Aucune source lue ne chiffre la longueur du bout de queue, ni ne compare un fruit avec et sans queue : le gain de conservation est une affirmation de la fiche d'Alabama, sans mesure. Le plan parle de « calice » (la collerette verte du fruit) ; les sources parlent de la tige, et la page suit les sources."
+          "fr": "Alabama (2024) : « Leave a small portion of the stem attached to the pepper to help it last longer » ; Kentucky State (poivron) : couper aux sécateurs « leaving a short stem attached to the fruit » ; Oregon State : cueillir « leaving the stem attached to the fruits ». Aucune source lue ne chiffre la longueur du bout de queue, ni ne compare un fruit avec et sans queue : le gain de conservation est une affirmation de la fiche d'Alabama, sans mesure. Le plan parle de « calice » (la collerette verte du fruit) ; les sources parlent de la tige, et la page suit les sources.",
+          "en": "Alabama says leaving a short stem helps peppers keep longer. Oregon State also suggests keeping the stem attached. None of the sources gives an exact length or compares peppers with and without stems. The storage benefit is unmeasured. The sources discuss the stem rather than the calyx, the green collar at the top of the fruit."
         },
         "sources": [
           {
@@ -134,34 +147,42 @@
       "id": "le-geste",
       "icon": "check",
       "title": {
-        "fr": "Le geste, pas à pas"
+        "fr": "Le geste, pas à pas",
+        "en": "How to cut a pepper"
       },
       "text": {
-        "fr": "Coupe, ne tire pas : tirer peut casser une branche. Un fruit mûr se détache parfois facilement, mais couper abîme moins la plante."
+        "fr": "Coupe, ne tire pas : tirer peut casser une branche. Un fruit mûr se détache parfois facilement, mais couper abîme moins la plante.",
+        "en": "Cut the stem. Pulling can snap a branch. Ripe fruit sometimes comes off easily, but cutting causes less damage."
       },
       "block": {
         "kind": "stepFlow",
         "items": [
           {
-            "fr": "Attends que l'adulte soit là."
+            "fr": "Attends que l'adulte soit là.",
+            "en": "Wait for an adult to join you."
           },
           {
-            "fr": "Repère la queue, entre la branche et le fruit."
+            "fr": "Repère la queue, entre la branche et le fruit.",
+            "en": "Find the stem between the branch and the pepper."
           },
           {
-            "fr": "Place l'outil sur la queue, un peu plus haut que le fruit, l'autre main loin de la lame."
+            "fr": "Place l'outil sur la queue, un peu plus haut que le fruit, l'autre main loin de la lame.",
+            "en": "Place the blades on the stem just above the fruit. Keep your other hand well away."
           },
           {
-            "fr": "Coupe, sans tirer sur le fruit."
+            "fr": "Coupe, sans tirer sur le fruit.",
+            "en": "Cut without pulling on the pepper."
           },
           {
-            "fr": "Pose le fruit sans l'écraser."
+            "fr": "Pose le fruit sans l'écraser.",
+            "en": "Set the pepper down gently."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "North Carolina A&T : « Cut peppers with pruners rather than pulling, to avoid breaking branches ». Washington State (brouillon) : les piments mûrs « break easily from the plant. However, less damage is done to the plants when the fruits are cut off ». Oregon State dit de cueillir en cassant le fruit de la plante en gardant la queue, sans casser de branche entière, et note que certains jardiniers préfèrent couper ; Minnesota : certaines variétés se détachent facilement, la plupart se cueillent en coupant la queue. Les gestes sont une synthèse de la page ; attendre l'adulte, garder l'autre main loin de la lame et ne pas écraser le fruit sont des prudences de la page, sans source."
+          "fr": "North Carolina A&T : « Cut peppers with pruners rather than pulling, to avoid breaking branches ». Washington State (brouillon) : les piments mûrs « break easily from the plant. However, less damage is done to the plants when the fruits are cut off ». Oregon State dit de cueillir en cassant le fruit de la plante en gardant la queue, sans casser de branche entière, et note que certains jardiniers préfèrent couper ; Minnesota : certaines variétés se détachent facilement, la plupart se cueillent en coupant la queue. Les gestes sont une synthèse de la page ; attendre l'adulte, garder l'autre main loin de la lame et ne pas écraser le fruit sont des prudences de la page, sans source.",
+          "en": "North Carolina A&T recommends pruning shears to avoid snapping branches. A Washington State draft notes that ripe fruit comes off easily but cutting reduces damage. Oregon State describes breaking fruit off with its stem, leaving the branch intact, and notes that some gardeners prefer cutting. Minnesota says a few varieties come off easily and most are cut. The steps combine this advice. Waiting for an adult, keeping your other hand away and setting the fruit down gently are our precautions."
         },
         "sources": [
           {
@@ -191,26 +212,31 @@
       "id": "gants-et-mains",
       "icon": "glove",
       "title": {
-        "fr": "Gants, puis mains lavées"
+        "fr": "Gants, puis mains lavées",
+        "en": "Wear gloves, then wash your hands"
       },
       "text": {
-        "fr": "Pour cueillir des piments forts, mets des gants en plastique ou en caoutchouc. Ne touche pas ton visage, puis lave-toi les mains au savon."
+        "fr": "Pour cueillir des piments forts, mets des gants en plastique ou en caoutchouc. Ne touche pas ton visage, puis lave-toi les mains au savon.",
+        "en": "Wear plastic or rubber gloves when picking hot peppers. Avoid touching your face. Wash your hands with soap afterwards."
       },
       "block": {
         "kind": "doDont",
         "do": [
           {
-            "fr": "Pour un piment très fort, laisse un adulte le cueillir : voir « Manipuler un piment très fort »."
+            "fr": "Pour un piment très fort, laisse un adulte le cueillir : voir « Manipuler un piment très fort ».",
+            "en": "Ask an adult to pick very hot peppers. See “Handling very hot peppers”."
           },
           {
-            "fr": "Si ça brûle dans l'œil : voir « Que faire après avoir mangé trop fort » ou « Manipuler un piment très fort »."
+            "fr": "Si ça brûle dans l'œil : voir « Que faire après avoir mangé trop fort » ou « Manipuler un piment très fort ».",
+            "en": "If your eye burns, see “What to do after eating something too hot” or “Handling very hot peppers”."
           }
         ],
         "dont": []
       },
       "details": {
         "text": {
-          "fr": "Gants en plastique ou en caoutchouc : matière reprise de Washington State (pour manipuler les piments forts) et de la page « Récolter ». Minnesota : porter des gants pour cueillir les piments forts, se laver les mains après, avant les toilettes ou de toucher les yeux ; même un piment doux peut contenir assez de capsaïcine pour irriter la peau. Washington State (brouillon) : gants ou lavage immédiat des mains pour éviter cloques et brûlures. Laisser un adulte cueillir un piment très fort est une prudence de la page, alignée sur « Manipuler un piment très fort ». Si ça brûle dans l'œil : voir cette page."
+          "fr": "Gants en plastique ou en caoutchouc : matière reprise de Washington State (pour manipuler les piments forts) et de la page « Récolter ». Minnesota : porter des gants pour cueillir les piments forts, se laver les mains après, avant les toilettes ou de toucher les yeux ; même un piment doux peut contenir assez de capsaïcine pour irriter la peau. Washington State (brouillon) : gants ou lavage immédiat des mains pour éviter cloques et brûlures. Laisser un adulte cueillir un piment très fort est une prudence de la page, alignée sur « Manipuler un piment très fort ». Si ça brûle dans l'œil : voir cette page.",
+          "en": "Washington State recommends plastic or rubber gloves for handling hot peppers. Minnesota recommends gloves when picking hot peppers and washing your hands afterwards, before using the toilet or touching your eyes. Even a mild pepper may contain enough capsaicin to irritate skin. A Washington State draft advises gloves or immediate washing to prevent blisters and burns. Asking an adult to pick very hot peppers is our precaution. See the handling guide for eye irritation."
         },
         "sources": [
           {
@@ -230,23 +256,27 @@
       "id": "apres-la-cueillette",
       "icon": "basket",
       "title": {
-        "fr": "Après la cueillette"
+        "fr": "Après la cueillette",
+        "en": "After picking"
       },
       "text": {
-        "fr": "Sur la plante, un fruit qui a sa couleur finale se dégrade vite : cueille-le. Une fois cueilli, un piment se garde en général une à deux semaines."
+        "fr": "Sur la plante, un fruit qui a sa couleur finale se dégrade vite : cueille-le. Une fois cueilli, un piment se garde en général une à deux semaines.",
+        "en": "Once a pepper reaches its final colour, it can deteriorate quickly on the plant. Pick it then. Fresh peppers generally keep for one to two weeks."
       },
       "block": {
         "kind": "doDont",
         "do": [
           {
-            "fr": "Mets-le non lavé dans un sac aéré, à l'endroit le plus chaud du frigo."
+            "fr": "Mets-le non lavé dans un sac aéré, à l'endroit le plus chaud du frigo.",
+            "en": "Put unwashed peppers in a ventilated bag in the warmest part of the fridge."
           }
         ],
         "dont": []
       },
       "details": {
         "text": {
-          "fr": "Washington State (brouillon) : une fois sa couleur finale atteinte, le piment se dégrade vite et doit être cueilli, donc avant la cueillette, sur la plante. Les piments frais ont une vie courte, une à deux semaines ; WSU conseille pour la maison de les réfrigérer non lavés, dans un sac plastique aéré, à l'endroit le plus chaud du frigo. Minnesota : une semaine ou plus au frigo, la peau peut se marquer après trop longtemps au froid. Oregon State et WSU citent 45 à 50 °F (7 à 10 °C) et 85 à 90 % d'humidité : ce sont les conditions de stockage idéales des fiches américaines, pas un réglage de cuisine. Kentucky State, pour le poivron : une à deux semaines au frais. La durée d'un piment fort en pot n'est pas mesurée. Pour garder plus longtemps : voir « Congeler des piments », « Sécher des piments » et « Que faire de ma récolte ? »."
+          "fr": "Washington State (brouillon) : une fois sa couleur finale atteinte, le piment se dégrade vite et doit être cueilli, donc avant la cueillette, sur la plante. Les piments frais ont une vie courte, une à deux semaines ; WSU conseille pour la maison de les réfrigérer non lavés, dans un sac plastique aéré, à l'endroit le plus chaud du frigo. Minnesota : une semaine ou plus au frigo, la peau peut se marquer après trop longtemps au froid. Oregon State et WSU citent 45 à 50 °F (7 à 10 °C) et 85 à 90 % d'humidité : ce sont les conditions de stockage idéales des fiches américaines, pas un réglage de cuisine. Kentucky State, pour le poivron : une à deux semaines au frais. La durée d'un piment fort en pot n'est pas mesurée. Pour garder plus longtemps : voir « Congeler des piments », « Sécher des piments » et « Que faire de ma récolte ? ».",
+          "en": "A Washington State draft notes rapid deterioration on the plant once fruit reaches its final colour. It gives fresh peppers one to two weeks and recommends storing them unwashed in a ventilated plastic bag in the warmest part of the fridge. Minnesota gives a week or longer and warns of skin damage after prolonged chilling. Oregon State and Washington State cite 45–50 °F (7–10 °C) and 85–90% humidity as ideal storage conditions. These figures are not settings for a home fridge. Kentucky State gives bell peppers one to two weeks in cool storage. The sources do not measure storage life for hot peppers grown in pots. For longer storage, see the guides to freezing, drying and using your harvest."
         },
         "sources": [
           {

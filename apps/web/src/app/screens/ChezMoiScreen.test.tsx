@@ -97,4 +97,12 @@ describe('ChezMoiScreen', () => {
     await userEvent.click(within(dialog).getByRole('button', { name: 'Fermer' }));
     expect(dialog).not.toBeVisible();
   });
+
+  it('donne séparément les écarts de début et de fin de saison pour un abri', async () => {
+    await profileRepo.put({ schemaVersion: 1, city: { name: 'Lyon', country: 'FR' }, means: { shelter: true }, updatedAt: new Date().toISOString() });
+    show();
+    await userEvent.click(await screen.findByText('Effet estimé à Lyon'));
+    expect(screen.getByText(/Début de saison/)).toBeVisible();
+    expect(screen.getByText(/Fin de saison · 21 jours plus tard/)).toBeVisible();
+  });
 });

@@ -24,6 +24,8 @@ remettent pas en cause les décisions déjà prises.
   - [x] Le 20 décembre, expliquer les deux paires de noms voisins et la F2 instable.
     Voir le [tri des cinq cas](docs/content/variety-families-notes.md). Conserver les
     fiches distinctes hors du décompte en attendant des preuves de filiation.
+  - [x] Le 20 décembre, relier les cinq fiches aux noms proches dans un volet
+    distinct avant les filtres. Exclure les doublons et les rattachements simultanés.
   - [ ] Poursuivre les autres familles et surveiller les cinq identités incertaines.
   - [x] Proposer la famille dans le catalogue quand on saisit son nom complet.
     Conserver la grille des variétés et la recherche générale.
@@ -44,8 +46,11 @@ remettent pas en cause les décisions déjà prises.
   - [x] Le 20 décembre, comparer chaque modèle avec une référence librement choisie.
     Afficher le lieu, l’environnement, le contenant, son volume connu et la lumière
     sans charger le modèle dans le formulaire ni changer les limites.
-  - [ ] Confronter les modèles aux dimensions personnelles et aux contraintes
-    de lumière du parcours guidé. Identifier les concessions incompatibles.
+  - [x] Le 20 décembre, confronter les quatre modèles aux choix du parcours guidé.
+    Signaler les différences de lieu, de contenant et de source lumineuse, le pot
+    plus grand et la hauteur inconnue, sans modifier la saisie.
+  - [ ] Affiner la comparaison des hauteurs et de la lumière mesurée quand les modèles
+    fournissent des valeurs documentées. Ne pas inventer de minimum.
   - [x] Le 19 décembre, retirer les dimensions arbitraires du modèle d’étagère.
     Demander la hauteur disponible si elle est connue. Permettre de corriger
     les lieux existants sans modifier les mesures enregistrées à leur ouverture.
@@ -61,6 +66,9 @@ remettent pas en cause les décisions déjà prises.
   Le 19 décembre, [quatre sources relues](docs/content/semis-lumiere-notes.md).
   Avance au semis et crédit thermique visibles. Estimation signalée quand le calcul
   utilise ce crédit. Poursuivre les essais comparables avant de recalibrer les seuils.
+  - [x] Le 20 décembre, comparer début et fin de saison avec et sans abri pour
+    la ville choisie. Distinguer une date inchangée d’une comparaison impossible.
+    Signaler aussi le gel estimé quand aucune fenêtre de culture ne se dégage.
   - [x] Le 20 décembre, comparer les degrés-jours avant arrondi comme dans
     le calendrier. Tester les deux bornes du besoin thermique.
   - [x] Corriger la conversion des dates locales au sud sur les 365 jours.
@@ -78,7 +86,9 @@ remettent pas en cause les décisions déjà prises.
   - [x] Traduire les six écrans d’Étiqueter ses plants et leurs notes de sources.
   - [x] Le 20 décembre, traduire les sept écrans de Que faire des fruits verts
     en fin de saison et leurs précisions. Les deux images avaient déjà un texte anglais.
-  - [ ] Continuer par les huit autres articles, les justifications des notes et les sources.
+  - [x] Le 20 décembre, traduire les six écrans de Comment récolter, les notes
+    et la description de la photo de coupe.
+  - [ ] Continuer par les sept autres articles, les justifications des notes et les sources.
 
 ## Feuille de route validée le 2026-12-13
 

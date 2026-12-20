@@ -120,8 +120,13 @@ test('la serre affiche ses hypothèses quand on active le choix', async ({ page 
   await page.getByRole('button', { name: 'Lyon (FR)' }).click();
   const shelter = page.getByRole('button', { name: /une serre ou un abri/i });
   await shelter.click();
-  const note = page.locator('.chez-moi__head').getByText(/le calcul suppose 2 °C de plus et jusqu’à 21 jours/);
+  const note = page.locator('.chez-moi__head').getByText(/Le calcul ajoute 2 °C aux moyennes et aux températures de nuit/);
   await expect(note).toBeVisible();
+  await expect(note).toContainText('limites liées au gel de 21 jours');
+  const effect = page.getByText('Effet estimé à Lyon');
+  await effect.click();
+  await expect(page.getByText(/Début de saison ·/)).toBeVisible();
+  await expect(page.getByText('Fin de saison · 21 jours plus tard')).toBeVisible();
   const toggle = () => shelter.evaluate((element) => {
     const style = getComputedStyle(element, '::after');
     return { track: style.backgroundColor, thumb: style.backgroundImage };
@@ -131,6 +136,7 @@ test('la serre affiche ses hypothèses quand on active le choix', async ({ page 
   expect(active.thumb).toContain('radial-gradient');
   await shelter.click();
   await expect(note).toHaveCount(0);
+  await expect(effect).toHaveCount(0);
   expect((await toggle()).thumb).not.toBe(active.thumb);
   const early = page.getByRole('button', { name: /semer tôt sous lampe/i });
   await early.click();

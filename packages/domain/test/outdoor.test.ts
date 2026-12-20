@@ -1,7 +1,17 @@
 import { describe, expect, it } from 'vitest';
 import { calendarFor } from '../src/recommend/calendar';
-import { checkHeat, checkSeason, judgeOutdoor, seasonWindow } from '../src/recommend/outdoor';
+import { shelterEffect, checkHeat, checkSeason, judgeOutdoor, seasonWindow } from '../src/recommend/outdoor';
 import { brest, cfg, lyon, rocoto, standard, tropical, city } from './fixtures';
+
+it('sépare les deux extrémités de saison et distingue zéro d’une fenêtre absente', () => {
+  expect(shelterEffect(tropical, cfg)).toEqual({ earlier: 0, later: 0 });
+  const effect = shelterEffect(lyon, cfg)!;
+  expect(effect.later).toBe(21);
+  expect(effect.earlier).toBeGreaterThan(0);
+  const cold = city(Array(12).fill(8), Array(12).fill(1), null, null, { frostBasis: 'estimated' });
+  expect(shelterEffect(cold, cfg)).toBeNull();
+  expect(checkSeason(standard, cold, {}, cfg)).toMatchObject({ basis: 'estimated', reason: 'season.noWindow' });
+});
 
 describe('judgeOutdoor', () => {
   it('prend la combinaison la plus simple parmi les moyens possédés', () => {

@@ -274,7 +274,7 @@ export function validateContent(c: Content, opts: ValidateOptions): ValidateResu
   for (const f of c.families ?? []) {
     if (familyIds.has(f.id) || varietyIds.has(f.id)) errors.push(`famille ${f.id} : identifiant en double`);
     familyIds.add(f.id);
-    for (const member of [...f.members, f.distinction.variety]) {
+    for (const member of [...f.members, f.distinction.variety, ...(f.nearby ?? [])]) {
       if (!c.varieties.some(v => v.id === member && v.kind === 'variety')) errors.push(`famille ${f.id} : variété absente ${member}`);
     }
   }

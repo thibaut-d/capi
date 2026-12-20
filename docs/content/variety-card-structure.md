@@ -150,6 +150,12 @@ remplace ni la règle « une fiche par lignée » ni `forms[]`. Place dans la re
 
 #### Air de famille · structure de lecture du 19 décembre 2026
 
+Complément du 20 décembre. Le bloc facultatif `nearby` liste les identifiants
+des fiches aux noms proches dont le rattachement est incertain. Les liens sont
+repliés avant les cartes. Aucune entrée en double, déjà membre ou déjà expliquée
+dans `distinction`. Ces fiches ne contribuent ni aux plages, ni au nombre de
+membres, ni aux liens de parenté.
+
 Le lecteur qui rencontre un nom pour la première fois doit comprendre ce que
 ses membres partagent et pouvoir choisir une fiche. Celui qui connaît le nom
 doit pouvoir contrôler les différences et la solidité de chaque rapprochement.

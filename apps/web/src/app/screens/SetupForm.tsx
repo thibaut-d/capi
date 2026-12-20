@@ -4,7 +4,9 @@ import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
 import { useTranslation } from 'react-i18next';
-import { CONTAINER_KINDS, ENVIRONMENT_KINDS, GROWING_MEDIA, LIGHT_KINDS, LOCATION_KINDS, setupRecordSchema, type Setup, type SetupRecord } from '@capi/domain';
+import { pick, type SetupModel } from '@capi/content';
+import { useLangStore } from '../store/lang';
+import { setupDifferences, CONTAINER_KINDS, ENVIRONMENT_KINDS, GROWING_MEDIA, LIGHT_KINDS, LOCATION_KINDS, setupRecordSchema, type Setup, type SetupRecord } from '@capi/domain';
 import { Button, CheckCardGroup, Select, TextField } from '../../ui/react';
 import { licenseLabel, MEDIUM_PHOTOS, mediumPhotoSrc } from './medium-photos';
 
@@ -55,8 +57,9 @@ function fieldFor(issue: { path: PropertyKey[]; code: string }): { field: 'name'
   return undefined;
 }
 
-export type SetupFormProps = { onSubmit: (record: SetupRecord) => void | Promise<void>; initial?: Setup | undefined };
-export function SetupForm({ onSubmit, initial }: SetupFormProps) {
+export type SetupFormProps = { models?: SetupModel[]; onSubmit: (record: SetupRecord) => void | Promise<void>; initial?: Setup | undefined };
+export function SetupForm({ onSubmit, initial, models = [] }: SetupFormProps) {
+  const lang = useLangStore(s => s.lang);
   const { t } = useTranslation();
   // Plusieurs milieux possibles ; « Je ne sais pas » les vide et reste coché tant qu'on n'en choisit pas un autre.
   const [media, setMedia] = useState<string[]>(() => knownMedia(initial));
@@ -171,6 +174,25 @@ export function SetupForm({ onSubmit, initial }: SetupFormProps) {
         <Select label={t('setupForm.light')} options={options('light', LIGHT_KINDS)} {...register('light', { onChange: () => setValue('ppfd', '', { shouldValidate: true }) })} />
         {isLamp(watch('light')) && <MeasurementField field="ppfd" {...register('ppfd')} error={errors.ppfd ? t('setupForm.badPpfd') : undefined} />}
       </>}
+      {step === 3 && models.length > 0 && <details className="setup-height">
+        <summary>{t('setupForm.personalCompare')}</summary>
+        <p className="text-muted">{t('setupForm.exampleNote')}</p>
+        {models.map(model => {
+          const issues = setupDifferences({
+            location: watch('location'), environment: watch('environment'), container: watch('container'),
+            light: watch('light'), volumeL: Number(watch('volumeL')) || null,
+            heightCm: bounded ? Number(String(watch('height')).replace(',', '.')) || null : null,
+          }, model.blocks);
+          const volume = model.blocks.container?.volumeL;
+          return <div key={model.id} className="card">
+            <h3 className="text-title">{pick(model.name, lang)}</h3>
+            {issues.length ? <ul>{issues.map(issue => <li key={issue}>{t('setupForm.diff.' + issue, {
+              litres: volume === undefined ? '' : new Intl.NumberFormat(lang).format(volume),
+              source: model.blocks.light?.sources.map(s => t('kinds.light.' + s.kind, { defaultValue: s.kind })).join(' + '),
+            })}</li>)}</ul> : <p>{t('setupForm.diff.none')}</p>}
+          </div>;
+        })}
+      </details>}
       {step > 0 ? <>
         {step > 1 && <button className="link-button" type="button" onClick={() => setStep(step - 1)}>{t('setupForm.previous')}</button>}
         <Button type="submit">{t(step === 3 ? 'setupForm.review' : 'setupForm.next')}</Button>
