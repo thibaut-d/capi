@@ -1599,3 +1599,10 @@ Deux galeries ont été relues directement sur les fiches de Gorol. Les photogra
 Il reste quatre fiches sans portrait. Victoriana Nursery montre des visuels d’attente pour Goan Hot Sweet et Kerela Kerela. Les pages de Bjarne’s ne montrent aucun fruit attribuable à Rocoto Choco Grande ou Rocoto Puerto Rico Red. [Goan Hot Sweet](https://victoriananursery.co.uk/Chilli-Pepper-Seed-Goan-Hot-Sweet/) · [Kerela Kerela](https://victoriananursery.co.uk/Chilli-Pepper-Seed-Kerela-Kerela/) · [Choco Grande](https://www.barney.dk/products/rocoto-choco-grande-c-pubescens-froe) · [Puerto Rico Red](https://www.barney.dk/products/rocoto-puerto-rico-red-c-pubescens)
 
 Le nom « Rocoto Chocolate Grande » est attesté dans des listes de culture. Les photos de récolte retrouvées dans le journal d’un jardinier sont légendées « Rocoto » et la correspondance avec le lot de Bjarne’s reste à établir. [Détail des sources](../../sources/guide/varietes/rocoto-choco-grande/sources.md#piste-rocoto-chocolate-grande--20-décembre-2026)
+
+### Dessins indicatifs · 20 décembre 2026
+
+Sur décision du propriétaire, Goan Hot Sweet, Kerela Kerela, Rocoto Choco Grande et Rocoto Puerto Rico Red
+reçoivent chacun un croquis. La forme exacte de leur fruit reste à documenter. Le cartouche « Dessin
+indicatif · généré » accompagne les images. Les **1 422 fiches** ont désormais une illustration.
+[Images et provenance](../../TODO-IMAGES.md#dessins-indicatifs-des-quatre-dernières-fiches--20-décembre-2026)

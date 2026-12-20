@@ -729,6 +729,7 @@ attribution. Format réel, à copier :
   `public-domain`, `generated`. **Jamais NC, jamais ND, jamais « tous droits réservés ».**
 - `author` : exactement le nom affiché par la source. La pastille CC l'affiche.
 - `sourceUrl` : obligatoire sauf pour `generated`, qui porte un `prompt` à la place.
+- `indicative: true` : réservé aux quatre dessins générés autorisés dans la [charte graphique](../design/charte-graphique.md#2-images). Active le cartouche « Dessin indicatif · généré ».
 - `width` / `height` : les dimensions du **WebP produit**, pas celles de l'original.
 
 ### 5.2 Où trouver une image, et la commande

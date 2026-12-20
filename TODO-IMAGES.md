@@ -9862,3 +9862,16 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 | Recurvatum Red Flower | `recurvatum-red-flower/hero.webp` (960 × 1 200), générée | [Fleur crème tachée de pourpre du lot cultivé par Gorol](https://www.gorolchilli.cz/eshop/c_recurvatum_embu-guacu) |
 
 1 418 fiches sur 1 422 ont un portrait direct. Les [quatre fiches restantes](docs/content/revue-catalogue-2026-12-16.md#galeries-de-gorol--20-décembre-2026) manquent encore de documentation visuelle propre à leur variété.
+
+## Dessins indicatifs des quatre dernières fiches · 20 décembre 2026
+
+| Fiche | Image |
+| --- | --- |
+| Goan Hot Sweet | `goan-hot-sweet/hero.webp` |
+| Kerela Kerela | `kerela-kerela/hero.webp` |
+| Rocoto Choco Grande | `rocoto-choco-grande/hero.webp` |
+| Rocoto Puerto Rico Red | `rocoto-puerto-rico/hero.webp` |
+
+Les quatre croquis ont été générés au format 1 200 × 800. Les consignes complètes figurent dans le
+[manifeste](packages/content/images.json). Les quatre dessins sont signalés sur les fiches et les cartes.
+Le catalogue compte 1 418 portraits et 4 dessins indicatifs, soit 1 422 fiches illustrées sur 1 422.

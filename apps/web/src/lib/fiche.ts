@@ -100,10 +100,10 @@ export const LICENSE_KEY: Record<string, UiKey> = { 'public-domain': 'licensePub
  * de tiers mène à la page de son fichier, et son nom accessible dit l'auteur et la licence.
  */
 export const imageCreditOf = (
-  entry: { license: string; author: string; sourceUrl?: string | undefined },
+  entry: { license: string; author: string; sourceUrl?: string | undefined; indicative?: boolean | undefined },
   T: (key: UiKey) => string,
 ): { label: string; href?: string; title?: string } => {
-  const key = LICENSE_KEY[entry.license];
+  const key = entry.indicative ? 'imageIndicative' : LICENSE_KEY[entry.license];
   const label = ccLabel(entry.license) || (key ? T(key) : entry.license);
   return entry.sourceUrl ? { label, href: entry.sourceUrl, title: `${T('imageCredit')} : ${entry.author} · ${label}` } : { label };
 };

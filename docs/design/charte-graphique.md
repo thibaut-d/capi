@@ -57,6 +57,12 @@ immense prend la place de l'image, au même format, entre deux filets, et les ca
 alignent leurs noms, leurs notes et leurs actions ; sur téléphone, la carte reste compacte. Les
 portraits continuent d'arriver par lots, en priorité pour les fiches les plus consultées.
 
+**Exception pour quatre fiches de variété (décision du propriétaire, 20 décembre 2026).** Goan Hot
+Sweet, Kerela Kerela, Rocoto Choco Grande et Rocoto Puerto Rico Red peuvent afficher un dessin au crayon
+sur papier ivoire. Le dessin suggère le piment sans prétendre restituer la forme ou la taille du fruit.
+Le cartouche « Dessin indicatif · généré » signale cette limite sur la fiche et les cartes. Le dessin
+reste en place jusqu’à ce qu’une photo libre ou une documentation suffisante permette un portrait fidèle.
+
 ## 3. Typographie
 
 | Rôle | Police | Usage |

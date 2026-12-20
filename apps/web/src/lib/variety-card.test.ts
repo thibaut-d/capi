@@ -84,6 +84,9 @@ it('donne la provenance des images au même endroit dans les deux densités : «
     expect(props).toMatchObject({ creditLabel: 'Générée' });
     expect('creditHref' in props).toBe(false);
     expect(project(reaper, { ...ctx, lang: 'en', T: t('en'), images: [generated] })).toMatchObject({ creditLabel: 'Generated' });
+    const indicative = { ...generated, indicative: true };
+    expect(project(reaper, { ...ctx, images: [indicative] })).toMatchObject({ creditLabel: 'Dessin indicatif · généré' });
+    expect(project(reaper, { ...ctx, lang: 'en', T: t('en'), images: [indicative] })).toMatchObject({ creditLabel: 'Illustrative sketch · generated' });
     expect(project(reaper, ctx)).toMatchObject({ creditLabel: 'CC BY-SA', creditHref: 'https://commons.wikimedia.org/wiki/File:Reaper.jpg' });
   }
 });
