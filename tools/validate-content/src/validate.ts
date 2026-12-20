@@ -10,6 +10,7 @@ import type { Content, Crop, LocalizedText, Page, Variety } from '@capi/content'
 import { CHAPTER_ROUTE_KEYS, aromaTag, shapeTag, species } from '@capi/content/schemas';
 import { withoutQuotes } from '@capi/domain';
 import { SCORE_FILES, type Refs, type ScoredAxis } from '@capi/content/node';
+import { doctorReferenceErrors } from './doctor';
 
 export type ImageSize = { width: number; height: number };
 export type ValidateOptions = {
@@ -313,23 +314,8 @@ export function validateContent(c: Content, opts: ValidateOptions): ValidateResu
     }
   }
 
-  // Plant Doctor, écran d'entrée : une cible est un parcours ou une page qui existent, une image est au manifeste.
   const pathIds = new Set(c.paths.map((p) => p.id));
-  for (const entry of c.doctor) {
-    for (const group of entry.groups) {
-      if (group.image !== undefined && !manifest.has(group.image)) {
-        errors.push(`doctor ${entry.id}, groupe ${group.id} : image ${group.image} absente du manifeste — ajoute son entrée à packages/content/images.json, ou retire « image »`);
-      }
-      for (const s of group.symptoms) {
-        if (s.image !== undefined && !manifest.has(s.image)) {
-          errors.push(`doctor ${entry.id}, symptôme ${s.id} : image ${s.image} absente du manifeste — ajoute son entrée à packages/content/images.json, ou retire « image »`);
-        }
-        if (s.target !== undefined && !pathIds.has(s.target) && !pageIds.has(s.target)) {
-          errors.push(`doctor ${entry.id}, symptôme ${s.id} : target ${s.target} introuvable — attendu le nom d'un fichier de packages/content/paths/ ou de packages/content/pages/ (sans .json), ou retire « target » (l'écran dit « En préparation »)`);
-        }
-      }
-    }
-  }
+  errors.push(...doctorReferenceErrors(c.doctor, { pageIds, pathIds, images: manifest }));
 
   // Chapitres : chaque entrée est une page, un parcours, une chose, un organisme ou une clé de catalogue,
   // et une seule de ces cinq (sinon le site ne saurait pas laquelle ouvrir).

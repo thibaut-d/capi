@@ -1,7 +1,9 @@
+import { readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import type { Content } from '@capi/content';
 import { doctorEntrySchema, pageSchema, pathSchema } from '@capi/content/schemas';
-import { loadContent, loadRefs } from '@capi/content/node';
+import { loadDir, loadImages, loadRefs } from '@capi/content/node';
+import { doctorReferenceErrors } from '../src/doctor';
 import { validateContent } from '../src/validate';
 
 const ok = { imageExists: () => true, refs: loadRefs() };
@@ -14,6 +16,13 @@ const content = (doctor: Content['doctor']): Content => ({
   crops: [], varieties: [], pages: [page], paths: [path], glossary: [], setups: [], things: [], organisms: [], images: [{ path: 'guide/cover.webp', alt: { fr: 'Photo' }, author: 'Essai', license: 'CC0', sourceUrl: 'https://exemple.org/cover', width: 100, height: 100 }], doctor, chapters: [],
 });
 const errors = (c: Content) => validateContent(c, ok).errors.join('\n');
+
+/** Les collections Astro lient par nom de fichier. La validation globale vérifie aussi l'id du JSON. */
+const targetIds = (collection: 'pages' | 'paths'): Set<string> => new Set(
+  readdirSync(new URL(`../../../packages/content/${collection}/`, import.meta.url), { withFileTypes: true })
+    .filter((file) => file.isFile() && file.name.endsWith('.json'))
+    .map((file) => file.name.slice(0, -'.json'.length)),
+);
 
 describe('Plant Doctor — références croisées', () => {
   it('accepte une cible qui est un parcours, une page, ou aucune cible', () => {
@@ -32,7 +41,14 @@ describe('Plant Doctor — références croisées', () => {
     expect(errors(content([entry({ target: 'une-page', image: 'guide/absente.webp' })])))
       .toContain('doctor entry, symptôme mouches : image guide/absente.webp absente du manifeste');
   });
-  it('le contenu réel est valide', () => {
-    expect(validateContent(loadContent(), ok).errors).toEqual([]);
+  it('les liens et images de Plant Doctor existent dans le contenu réel', () => {
+    const doctor = loadDir('doctor', doctorEntrySchema);
+    const images = loadImages();
+    expect(doctor).not.toHaveLength(0);
+    expect(doctorReferenceErrors(doctor, {
+      pageIds: targetIds('pages'),
+      pathIds: targetIds('paths'),
+      images: new Map(images.map((i) => [i.path, i])),
+    })).toEqual([]);
   });
 });

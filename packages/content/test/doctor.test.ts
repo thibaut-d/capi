@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { doctorEntrySchema, doctorGroupSchema, doctorSymptomSchema } from '../schemas';
-import { loadContent } from '../src/node';
+import { loadDir } from '../src/node';
 
 const template = (): Record<string, unknown> =>
   JSON.parse(readFileSync(new URL('../__templates__/doctor.json', import.meta.url), 'utf8')) as Record<string, unknown>;
@@ -45,7 +45,7 @@ describe('doctorEntrySchema', () => {
 });
 
 describe('contenu réel de Plant Doctor', () => {
-  const { doctor } = loadContent();
+  const doctor = loadDir('doctor', doctorEntrySchema);
   it('un seul fichier, cinq groupes dans l’ordre voulu', () => {
     expect(doctor.map((d) => d.id)).toEqual(['entry']);
     expect(doctor[0]?.groups.map((g) => g.title.fr)).toEqual(['Feuilles', 'Tiges', 'Fleurs et fruits', 'Racines et terreau', 'Petites bêtes']);
