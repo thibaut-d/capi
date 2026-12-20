@@ -15,3 +15,7 @@ pendants 6 × 1,4 cm rouge intense ; **≈ 90 000 SHU**, bien plus que les dedo-
 
 ## À chercher
 Photo libre (Embrapa © ) ; disponibilité des graines hors Brésil.
+
+## Portrait du 20 décembre 2026
+
+Portrait généré à partir de la description d’Embrapa. Fruit pendant, allongé et rouge intense à maturité, d’environ 6 × 1,4 cm. Les figures de l’article sont utilisées comme documentation. Le dépôt ResearchGate indique une licence CC BY-NC 4.0 pour l’article. [Carvalho et al., 2009, dépôt Embrapa](https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/783051/1/281.pdf#page=1) · [Notice ResearchGate](https://www.researchgate.net/publication/250984458_%27BRS_Mari%27_nova_cultivar_de_pimenta_dedo-de-moca_para_processamento)

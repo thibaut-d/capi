@@ -19,3 +19,7 @@ Climat de naissance : zone 2 (Rock Hill), [breeders-geography.json](../../../../
 
 ## À chercher
 Photo libre (Commons n'en a pas de vérifiée le 2026-09-19) ; test indépendant.
+
+## Portrait du 20 décembre 2026
+
+Portrait généré d’un fruit mûr vert-jaune, à la peau profondément plissée et bosselée d’après les deux reportages, utilisés en inspiration seule. La vidéo classée dans la catégorie Pepper X de Wikimedia Commons décrit les fruits entiers comme des Carolina Reaper. [Guinness World Records](https://www.guinnessworldrecords.com/news/2023/10/pepper-x-dethrones-carolina-reaper-as-worlds-hottest-chilli-pepper-759706) · [Associated Press](https://apnews.com/article/9c28d8cace1db200e1f9339e783cfbf3) · [Vidéo sur Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AEating_the_World%27s_HOTTEST_Pepper-_PEPPER_X.webm)

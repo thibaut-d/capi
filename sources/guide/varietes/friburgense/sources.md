@@ -24,3 +24,7 @@ Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : aucun (c
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Portrait du 20 décembre 2026
+
+La photographie de Gloria E. Barboza montre deux boutons floraux fuchsia du spécimen Barboza et al. 2048. Recadrage du panneau B de la figure 65, sans la lettre de la planche. [Figure 65](https://phytokeys.pensoft.net/issue/3790/pdf/816508#page=193) · [Monographie et licence CC BY 4.0](https://phytokeys.pensoft.net/article/71667/)

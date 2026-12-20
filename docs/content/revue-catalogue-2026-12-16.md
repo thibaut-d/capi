@@ -1570,3 +1570,11 @@ Le 19 décembre 2026, 6 fiches restent sans portrait direct.
 - [Red Delight](../../packages/content/varieties/red-delight.json) · Gorol indique un fruit rouge et annonce une description et une galerie en préparation.
 - [Rocoto Choco Grande](../../packages/content/varieties/rocoto-choco-grande.json) · Bjarne’s décrit des fruits charnus. La page affiche une image générique et ne précise pas leur forme.
 - [Rocoto Puerto Rico Red](../../packages/content/varieties/rocoto-puerto-rico.json) · Bjarne’s décrit des fruits charnus. La page affiche une image générique et ne précise pas leur forme.
+
+Vérifications du 20 décembre 2026. Aucune des six fiches ne dispose d’une photo libre attribuable à sa lignée ni d’une description permettant de générer un portrait fidèle.
+
+- **Goan Hot Sweet**. Rachnakar décrit l’Aldona comme large, effilé et à bout arrondi. Victoriana Nursery présente l’identification de son Goan Hot Sweet comme une hypothèse. Droits des deux sources et de la photo publiée par Rachnakar (crédit à Odette Mascarenhas) à traiter en inspiration seule. [Rachnakar](https://www.rachnakar.com/types-of-chillies-in-india/) · [Victoriana Nursery](https://victoriananursery.co.uk/Chilli-Pepper-Seed-Goan-Hot-Sweet/)
+- **Recurvatum Red Flower**. Les lignes « Red Flower » et « Yellow Flower » de HRSeeds partagent le même lien avec plusieurs autres piments. Le lien ne permet d’attribuer aucune photo à la forme à fleur rouge. Droits de la source en inspiration seule. [HRSeeds](https://www.hrseeds.com/pepper-and-tomato-seed-list)
+- **Rocoto Choco Grande et Rocoto Puerto Rico Red**. Les deux fiches de Bjarne’s utilisent exactement le même fichier dans leur balise d’image de partage, `Baitlab_8_e6d017b2-24e9-42cb-9154-a63de7dbc160.png`. Droits des fiches et de l’image en inspiration seule. [Choco Grande](https://www.barney.dk/products/rocoto-choco-grande-c-pubescens-froe) · [Puerto Rico Red](https://www.barney.dk/products/rocoto-puerto-rico-red-c-pubescens)
+
+Le recomptage des fiches présentes dans le dépôt inclut les fiches de référence. Les quatre nouveaux portraits portent le total à **1 416 fiches illustrées sur 1 422**. [Provenance des quatre portraits](../../TODO-IMAGES.md#portraits-des-fiches-de-référence--20-décembre-2026)

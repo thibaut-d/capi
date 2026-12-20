@@ -17,3 +17,7 @@ davantage de dihydrocapsaïcine). *Capsicum annuum*. Climat de naissance : zone 
 
 ## À chercher
 Photo libre ; disponibilité des graines (Native Seeds/SEARCH, Tucson).
+
+## Portrait du 20 décembre 2026
+
+Portrait généré d’après la figure 6 et le tableau 1 de la circulaire CR-679. Le fruit est court, courbé et effilé, rouge à maturité. Les fruits mesurés font environ 4,9 × 1,7 cm. Photo de la figure traitée en inspiration seule, les conditions limitent la reproduction aux usages éducatifs. [Figure 6 et tableau 1](https://pubs.nmsu.edu/_circulars/CR679/) · [Droits de la circulaire](https://nmsu.contentdm.oclc.org/digital/api/collection/AgCircs/id/92347/download#page=8)

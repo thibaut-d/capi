@@ -9842,3 +9842,14 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 - Statut : done — generated · Brindilo
 - Taille : 1200 × 900
 - Sujet : Piment Tesuque Pueblo mûr, rouge et allongé
+
+## Portraits des fiches de référence · 20 décembre 2026
+
+| Fiche | Image | Provenance |
+| --- | --- | --- |
+| Capsicum friburgense | `friburgense/hero.webp` (465 × 627) | Photo CC BY 4.0 de Gloria E. Barboza, détail du panneau B de la figure 65 de [PhytoKeys](https://phytokeys.pensoft.net/issue/3790/pdf/816508#page=193). |
+| BRS Mari | `brs-mari/hero.webp` (1 200 × 800) | Générée à partir de la [description de la cultivar par Embrapa](https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/783051/1/281.pdf#page=2). |
+| San Felipe Pueblo | `san-felipe/hero.webp` (1 200 × 800) | Générée à partir de la figure 6 et du tableau 1 de la [circulaire CR-679](https://pubs.nmsu.edu/_circulars/CR679/). |
+| Pepper X | `pepper-x/hero.webp` (1 200 × 800) | Générée à partir des descriptions de [Guinness World Records](https://www.guinnessworldrecords.com/news/2023/10/pepper-x-dethrones-carolina-reaper-as-worlds-hottest-chilli-pepper-759706) et de [l’Associated Press](https://apnews.com/article/9c28d8cace1db200e1f9339e783cfbf3). |
+
+1 416 fiches sur 1 422 ont un portrait direct. Les six fiches restantes figurent au [registre de relecture](docs/content/revue-catalogue-2026-12-16.md#bilan-des-portraits).
