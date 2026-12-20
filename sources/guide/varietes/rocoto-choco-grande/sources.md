@@ -24,3 +24,8 @@ Espèce annoncée : *C. pubescens* (1) — à confirmer. SHU annoncés : aucun (
 ## Recherche du portrait · 19 décembre 2026
 
 Bjarne’s décrit des fruits charnus. La page affiche une image générique et ne précise pas leur forme.
+
+## Piste « Rocoto Chocolate Grande » · 20 décembre 2026
+
+- [Liste de graines de Bluesman](https://www.chiliwiki.fi/index.php/Bluesman_siemenet) et [liste des cultures du même jardinier, 2017](https://chiliforum.hot-pain.de/threads/vorstellung-fuer-arbeitsgrupppe-rocoto.32418/page-2). Le nom « Rocoto chocolate grande » figure dans les deux listes, séparément de « Brown rocoto ». Les deux mentions viennent du même jardinier et ne documentent ni la forme du fruit ni un lien avec le lot de Bjarne’s. Droits en inspiration seule.
+- [Journal de culture d’Aleksander, 2016](https://www.tomat-pomidor.com/forums/topic/4607-%D0%BD%D0%B0-%D0%BC%D0%B0%D0%BB%D0%B5%D0%BD%D1%8C%D0%BA%D0%BE%D0%BC-%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%BA%D0%B5-2016/). L’auteur cite Marlene et « Rocoto Chocolate grande » en janvier. Les photos relues sur les pages 13 et 14 montrent des fruits orange, légendés par le nom générique « Rocoto ». Le journal ne permet pas de les rattacher à une variété précise. Droits du journal et des photos en inspiration seule.
