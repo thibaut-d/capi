@@ -58,7 +58,7 @@ export function loadDir<T extends { id: string }>(dir: string | URL, schema: z.Z
  * index dans le tableau : `images.json : entrée 9 (bishops-crown/flower.webp) — license …` se
  * corrige, `ZodError: [{ path: [9, …` ne se corrige pas.
  */
-function loadImages(): Content['images'] {
+export function loadImages(): Content['images'] {
   const url = new URL('images.json', root);
   const raw = parseJson(readFileSync(url, 'utf8'), 'images.json');
   const r = imagesManifestSchema.safeParse(raw);

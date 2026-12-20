@@ -23,12 +23,13 @@ Depuis le 2026-09-22, les photos d'une fiche sont **facultatives** : une fiche s
 (le validateur avertit, il n'échoue pas), et une même photo peut occuper deux emplacements — la
 fiche ne l'affiche alors qu'une fois.
 
-## 1. Deux sources autorisées
+## 1. Sources autorisées
 
 | Source | Quand | Obligations |
 | --- | --- | --- |
 | **Libre de droits** : Wikimedia Commons, Creative Commons (CC0, CC BY, CC BY-SA), domaine public, banques libres (Unsplash, Pexels…) | photos réelles de variétés, de symptômes, de matériel | licence compatible avec une app distribuée ; auteur, URL et licence enregistrés ; attribution affichée **sur l'image même**, par la pastille CC cliquable de la fiche (il n'y a pas d'écran « Crédits ») ; **pas de NC ni de ND** |
 | **Générée photoréaliste** à partir d'un prompt écrit par un agent | ce que les sources libres n'ont pas : héros de fiche, gestes du guide ; toujours après avoir cherché une vraie photo | prompt conservé dans le manifeste pour pouvoir régénérer ; style conforme à la [charte](prompts/visual-charter.md) |
+| **Dessin indicatif généré** | portrait de variété en dernier recours, après recherche d’une photo libre et plusieurs tentatives lorsque les sources permettent une reconstitution | prompt, licence `generated`, `indicative: true` et texte alternatif dans le manifeste ; limites consignées dans le dossier de sources ; [charte graphique](../design/charte-graphique.md#2-images) |
 
 Jamais : image sous copyright sans licence, capture d'un site marchand, logo de marque (Plagron,
 Root Riot…) autrement que par une photo libre ou une illustration générique « flacon A / flacon B ».
