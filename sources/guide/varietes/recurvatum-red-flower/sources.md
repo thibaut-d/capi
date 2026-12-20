@@ -28,3 +28,7 @@ Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : aucun (c
 ## Recherche du portrait · 19 décembre 2026
 
 Gorol suspend la diffusion, le type botanique de ses plants reste à confirmer. La liste de HRSeeds pointe vers une page générale sans photo propre à cette forme.
+
+## Galerie du lot cultivé par Gorol · 20 décembre 2026
+
+La [galerie Red Flower](https://www.gorolchilli.cz/eshop/c_recurvatum_embu-guacu) est distincte de celle de [Capsicum recurvatum](https://www.gorolchilli.cz/eshop/recurvatum). Elle montre notamment des fleurs crème à cinq lobes pointus, aux taches centrales brun pourpre et jaune-vert, sur de fins pédicelles verts. Les photos portent la marque de Gorol et sont utilisées en inspiration seule. Le portrait généré montre une fleur du lot cultivé. Gorol signale des signes d’hybridation et maintient la suspension de la vente de ses graines.

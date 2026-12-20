@@ -24,3 +24,7 @@ Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chi
 ## Recherche du portrait · 19 décembre 2026
 
 Gorol indique un fruit rouge et annonce une description et une galerie en préparation.
+
+## Galerie du lot Red Delight ISO · 20 décembre 2026
+
+La [fiche Gorol](https://www.gorolchilli.cz/eshop/red-delight-iso) affiche des vues de fruits entiers rouge orangé, trapus, à larges épaules et aux lobes peu marqués. La galerie ne fournit aucune échelle. Les photos de Gorol sont utilisées en inspiration seule. Le portrait généré reprend la forme et la couleur visibles dans la galerie, dans une nouvelle composition.

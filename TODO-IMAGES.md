@@ -9853,3 +9853,12 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 | Pepper X | `pepper-x/hero.webp` (1 200 × 800) | Générée à partir des descriptions de [Guinness World Records](https://www.guinnessworldrecords.com/news/2023/10/pepper-x-dethrones-carolina-reaper-as-worlds-hottest-chilli-pepper-759706) et de [l’Associated Press](https://apnews.com/article/9c28d8cace1db200e1f9339e783cfbf3). |
 
 1 416 fiches sur 1 422 ont un portrait direct. Les six fiches restantes figurent au [registre de relecture](docs/content/revue-catalogue-2026-12-16.md#bilan-des-portraits).
+
+## Portraits fondés sur les galeries de Gorol · 20 décembre 2026
+
+| Fiche | Image | Référence |
+| --- | --- | --- |
+| Red Delight | `red-delight/hero.webp` (960 × 1 200), générée | [Fruits rouge orangé, trapus et légèrement lobés](https://www.gorolchilli.cz/eshop/red-delight-iso) |
+| Recurvatum Red Flower | `recurvatum-red-flower/hero.webp` (960 × 1 200), générée | [Fleur crème tachée de pourpre du lot cultivé par Gorol](https://www.gorolchilli.cz/eshop/c_recurvatum_embu-guacu) |
+
+1 418 fiches sur 1 422 ont un portrait direct. Les [quatre fiches restantes](docs/content/revue-catalogue-2026-12-16.md#galeries-de-gorol--20-décembre-2026) manquent encore de documentation visuelle propre à leur variété.
