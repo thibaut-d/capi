@@ -149,16 +149,16 @@ r/gardening, r/Chilli) en est plein ; Claude Code ne peut pas y aller.
 - Ne jamais compter un post qui rapporte l'avis de quelqu'un d'autre (« my friend says ») —
   le signaler dans `limits` ou l'ignorer.
 
-### Liste de travail (état au 2026-10-03)
+### Liste de travail (état au 2026-12-21)
 
 **Non notés ou vendeurs seuls** (grades E/D) : `aji-largo` · `canoncito-new-mexico` ·
 `habanero-mellow`.
 
 **Une seule source indépendante ou un seul éditeur positif** (grade C ; priorité aux fiches
 commerciales peu documentées) : `7-pot-bubblegum` · `aji-ayuyo` ·
-`aji-finlandia` · `aji-minas-gerais` ·
-`aji-white-fantasy` · `apache-f1` · `black-pearl` (ancre 2) ·
-`cascabel` · `chilaca` · `cumari-do-para` · `dedo-de-mocha` ·
+`aji-fantasy-stripey` · `aji-finlandia` · `aji-minas-gerais` ·
+`aji-rico-f1` · `apache-f1` · `black-pearl` (ancre 2) ·
+`cascabel` · `pasilla-bajio` (Chilaca) · `cumari-do-para` · `dedo-de-mocha` ·
 `friggitello` ·
 `jalapeno-pot-a-peno` · `malagueta` · `mulato` · `numex-twilight` (ancre 1) ·
 `peperone-di-senise` · `prairie-fire` · `quickfire` · `rocoto-mini-red`.
@@ -174,6 +174,16 @@ not worth growing again », « superhots that actually taste good ».
 ### Passe du 2026-10-07
 
 Trepadeira Werner : deux cultivateurs Reddit indépendants ajoutés, l'un dans r/HotPeppers pour les fruits de son plant au goût singulier, l'autre dans r/Bonchi pour des fruits fermentés placés parmi ses favoris. Grade C → B, score 2 → 3 ; l'avis négatif de Hot-Pain reste visible. Les recherches croisées sur Friggitello, Cayennetta, Quickfire Thai, Pot-a-Peño, Aji Finlandia et Rocoto Mini Red n'ont pas fourni de dégustation Reddit attribuable avec certitude à un cultivar cultivé par l'auteur. Le fil « rocoto Aji Largo » reste exclu de l'Ají Largo *baccatum* du catalogue.
+
+### Passe du 2026-12-21
+
+Ají Rico reçoit un deuxième avis favorable de cultivateur. Les deux fils
+viennent de r/HotPeppers. Le calcul conserve un seul éditeur, le grade C
+et 3/5. Le croisement accidentel avec Buena Mulata reste séparé.
+Ají Fantasy Stripey avait déjà l’avis de DaKoko. Les recherches sur Ají
+Largo, Cañoncito et Habanero Mellow n’ont fourni aucun nouveau témoignage
+attribuable. La sauce Mellow Habanero ne renseigne pas ce cultivar.
+Ají White Fantasy est déjà au grade B.
 
 ### Passe du 2026-10-04
 

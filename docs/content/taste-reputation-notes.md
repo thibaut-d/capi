@@ -162,7 +162,7 @@ du plafond.
 
 <!-- taste-scores:start -->
 
-_Généré par `scripts/build-taste-scores.mjs` le 2026-11-21 — ne pas éditer._
+_Généré par `scripts/build-taste-scores.mjs` le 2026-12-21 — ne pas éditer._
 
 | Fiche | Grade | Score | Label | Éditeurs indép. (précis / vagues) | Forme | Descripteurs | Réserve | Il manque |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

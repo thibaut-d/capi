@@ -4,7 +4,7 @@
     "fr": "Intérêt gustatif : ce que des sources indépendantes disent du goût d'une variété"
   },
   "version": 1,
-  "updated": "2026-10-04",
+  "updated": "2026-12-21",
   "status": "exploratory",
   "notes": "docs/content/taste-reputation-notes.md",
   "sourceSheets": "sources/guide/varietes/<slug>/sources.md",
@@ -130,6 +130,14 @@
     }
   ],
   "sources": [
+    {
+      "id": "reddit-hotpeppers-aji-rico-2026",
+      "url": "https://www.reddit.com/r/HotPeppers/comments/1rwmb6j/im_blown_away_by_the_aji_rico_advantage_is_there/",
+      "type": "forum",
+      "publisher": "Reddit r/HotPeppers",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
     {
       "id": "ark-jimmy-nardello",
       "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/jimmy-nardellos-sweet-italian-frying-pepper/",
@@ -1877,6 +1885,20 @@
     }
   ],
   "observations": [
+    {
+      "id": "obs-taste-aji-rico-reddit-hailfog",
+      "cultivarId": "aji-rico-f1",
+      "sourceId": "reddit-hotpeppers-aji-rico-2026",
+      "signal": "G",
+      "polarity": "+",
+      "independent": true,
+      "form": "unspecified",
+      "descriptors": [],
+      "quote": "had amazing flavor and a versatile heat level.",
+      "limits": "Hailfog décrit sa propre culture sous le nom Aji Rico. Lot et génération non précisés. Aucun arôme, stade de maturité ou mode de préparation indiqué.",
+      "verified": true,
+      "reviewedOn": "2026-12-21"
+    },
     {
       "id": "obs-taste-jimmy-nardello-ark",
       "cultivarId": "jimmy-nardello",

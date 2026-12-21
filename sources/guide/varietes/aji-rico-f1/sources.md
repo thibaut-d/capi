@@ -47,6 +47,11 @@ Fiches produit reportées :
 [Fatalii Seeds](https://fataliiseeds.net/product/aji-rico/)
 (D, anglais, inspiration seule). Le semencier annonce 50 à 55 jours après repiquage pour le vert et 70 à 75 pour le rouge. Conserver les deux stades. Le délai plus long suggéré par une affiche n’est pas confirmé.
 
+## Axe « réputation gustative » · 21 décembre 2026
+
+- [Hailfog, culture d’Aji Rico](https://www.reddit.com/r/HotPeppers/comments/1rwmb6j/im_blown_away_by_the_aji_rico_advantage_is_there/) — Reddit r/HotPeppers, niveau E, lu le 21 décembre 2026. Droits **inspiration seule**.
+  Le cultivateur apprécie beaucoup la saveur et la polyvalence du piquant. Aucun arôme ni stade de dégustation indiqué. Le message ne précise ni le lot ni la génération. Ne pas convertir la comparaison de germination en délai de récolte.
+
 ## Portrait et vérification du 16 décembre 2026
 
 - [Description morphologique lue](https://www.panamseed.com/PdfAssets/pdfpage.aspx?pdfid=321) · Droits **inspiration seule**. Le portrait est une reconstitution originale signalée comme générée.
