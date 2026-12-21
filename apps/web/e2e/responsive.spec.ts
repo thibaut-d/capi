@@ -58,7 +58,7 @@ for (const width of [320, 375, 390, 768, 1280]) {
         localStorage.setItem('capi.lang', JSON.stringify({ state: { lang: language }, version: 0 }));
       }, lang);
       await page.goto('/app/setups/nouveau');
-      await expect(page.locator('form')).toBeVisible();
+      await expect(page.locator('main form:visible')).toBeVisible();
       await expect(page.locator('html')).toHaveAttribute('lang', lang);
       await expectReadableWidth(page);
     });

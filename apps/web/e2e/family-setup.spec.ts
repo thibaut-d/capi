@@ -117,10 +117,10 @@ test('la comparaison guidée respecte la lumière et le volume saisis', async ({
   await page.goto('/app/setups/nouveau');
   await page.getByText('Me guider en 3 étapes').click();
   await page.getByRole('button', { name: 'Étagère' }).click();
-  await page.getByText('Continuer').click();
+  await page.getByRole('button', { name: 'Continuer', exact: true }).click();
   await page.getByLabel('Volume (L)').fill('5');
   await page.getByLabel(/Hauteur disponible/).fill('40');
-  await page.getByText('Continuer').click();
+  await page.getByRole('button', { name: 'Continuer', exact: true }).click();
   await page.getByLabel('Lumière', { exact: true }).selectOption('window');
   await page.getByLabel('Orientation de la fenêtre').selectOption('SE');
   await page.getByText('Comparer avec mes choix').click();

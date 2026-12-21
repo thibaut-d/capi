@@ -36,7 +36,7 @@ const steps = path.pages
     return {
       id: page.id,
       title: p(page.title),
-      summary: p(page.summary),
+      summary: planned ? '' : p(page.summary),
       planned,
       href: stepHref(lang, path.id, page.id),
       ...(planned || page.screens.length === 0 ? {} : { minutes: T('readingTime').replace('{n}', String(readingMinutes(page))) }),

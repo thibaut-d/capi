@@ -5,9 +5,27 @@
 // toujours reprise depuis l'arrière-plan, et /app change d'écran sans recharger : la nouvelle version
 // n'arrivait qu'après une fermeture complète. On demande donc la vérification nous-mêmes :
 // - au retour au premier plan et au retour du réseau ;
-// - toutes les 30 minutes, mais seulement quand l'application est en arrière-plan, pour que le
-//   rechargement automatique (registerType « autoUpdate ») ne coupe jamais une saisie en cours.
+// - toutes les 30 minutes, mais seulement quand l'application est en arrière-plan.
 const EVERY_MS = 30 * 60 * 1000;
+
+// Une validation peut échouer ou laisser une écriture en cours. Garder la protection
+// jusqu’au prochain chargement, même si le champ a perdu le focus entre-temps.
+export function guardReload(dialog: HTMLDialogElement | null, reload: () => void) {
+  if (!dialog) return reload;
+  let edited = false;
+  const mark = () => { edited = true; };
+  document.addEventListener('input', mark, { capture: true, once: true });
+  document.addEventListener('change', mark, { capture: true, once: true });
+  dialog.addEventListener('close', () => {
+    if (dialog.returnValue === 'reload') reload();
+  });
+  return () => {
+    if (!edited) return reload();
+    if (dialog.open) return;
+    dialog.returnValue = '';
+    dialog.showModal();
+  };
+}
 
 export function watchForUpdates(registration: ServiceWorkerRegistration): () => void {
   const check = () => {

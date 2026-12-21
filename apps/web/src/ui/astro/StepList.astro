@@ -22,7 +22,7 @@ const { steps, soonLabel, readLabel } = Astro.props;
         {step.planned
           ? <span class="step-card__title">{step.title}</span>
           : <a class="step-card__title" href={step.href}>{step.title}</a>}
-        <span class="step-card__summary">{step.summary}</span>
+        {step.summary && <span class="step-card__summary">{step.summary}</span>}
         <span class="step-card__meta">
           {step.planned ? <span class="badge">{soonLabel}</span> : step.minutes}
           <span class="step-card__read"><span aria-hidden="true">✓ </span>{readLabel}</span>

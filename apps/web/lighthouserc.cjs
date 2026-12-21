@@ -12,7 +12,6 @@
 const budgets = {
   'categories:performance': ['error', { minScore: 0.9 }],
   'categories:accessibility': ['error', { minScore: 0.95 }],
-  'categories:seo': ['error', { minScore: 0.9 }],
   'categories:best-practices': ['warn', { minScore: 0.9 }],
 };
 
@@ -29,15 +28,22 @@ module.exports = {
     },
     assert: {
       assertMatrix: [
-        { matchingUrlPattern: '/fr/varietes/', assertions: budgets },
+        { matchingUrlPattern: '/fr/varietes/', assertions: {
+          ...budgets,
+          'categories:seo': ['error', { minScore: 0.9 }],
+          'is-crawlable': 'error',
+        } },
         {
           matchingUrlPattern: '/app/',
           assertions: {
             ...budgets,
-            // `/app` est `noindex` par conception (coquille de l'application, rien à indexer) : l'audit
-            // `is-crawlable` vaut 0 et pèse 4/10 de la catégorie, qui plafonne donc à 0,6. On garde le
-            // budget en avertissement et on exige à la place les audits SEO que la page peut tenir.
-            'categories:seo': ['warn', { minScore: 0.9 }],
+            // Le jardin exige noindex (test de navigation + check-public-build).
+            // Contrôler séparément tous les autres audits SEO pondérés.
+            'http-status-code': 'error',
+            'link-text': 'error',
+            'crawlable-anchors': 'error',
+            'robots-txt': 'error',
+            hreflang: 'error',
             'document-title': 'error',
             'html-has-lang': 'error',
             'meta-description': 'error',

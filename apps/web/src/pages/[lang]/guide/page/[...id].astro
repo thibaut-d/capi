@@ -55,6 +55,7 @@ const p = (x: Parameters<typeof pick>[0]) => pick(x, lang);
 const fill = (s: string, vars: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k: string) => String(vars[k] ?? ''));
 // Page sans contenu publié (`planned` ou `draft`) : hors Pagefind, hors moteurs, hors plan du site.
 const unpublished = !isPublished(page);
+const summary = unpublished ? '' : p(page.summary);
 const images = (await getCollection('images')).map((i) => i.data);
 const organisms = (await getCollection('organisms')).map((i) => i.data);
 const screens = pageScreenViews(page, lang, T, images, organisms);
@@ -87,7 +88,7 @@ const related = relatedLinks(page.related, { pages, varieties, glossary, things,
 const asScreens = !unpublished && screens.length > 0;
 ---
 
-<Base lang={lang} title={p(page.title)} description={p(page.summary)} indexable={!unpublished && !guided} noindex={unpublished || guided} back={neighbours ? { href: getRelativeLocaleUrl(lang, `guide/${neighbours.path.id}`), label: p(neighbours.path.title) } : { href: getRelativeLocaleUrl(lang, 'guide'), label: T('guide') }}>
+<Base lang={lang} title={p(page.title)} description={summary || T('soon')} indexable={!unpublished && !guided} noindex={unpublished || guided} back={neighbours ? { href: getRelativeLocaleUrl(lang, `guide/${neighbours.path.id}`), label: p(neighbours.path.title) } : { href: getRelativeLocaleUrl(lang, 'guide'), label: T('guide') }}>
   {asScreens && neighbours ? (
     <div class="path-progress" aria-label={stepLabel}>
       <p class="path-progress__label">{stepLabel}</p>
@@ -101,7 +102,7 @@ const asScreens = !unpublished && screens.length > 0;
     </div>
   ) : null}
 
-  <PageHeader kicker={neighbours ? p(neighbours.path.title) : T('guide')} title={frenchSpacing(p(page.title), lang)} subtitle={p(page.summary)} />
+  <PageHeader kicker={neighbours ? p(neighbours.path.title) : T('guide')} title={frenchSpacing(p(page.title), lang)} subtitle={summary} />
 
   {!unpublished && page.id === 'ma-region-mois-par-mois-le-calendrier-climatique' && <LocalClimateCalendar client:idle lang={lang === 'en' ? 'en' : 'fr'} />}
 

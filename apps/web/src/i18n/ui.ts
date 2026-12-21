@@ -5,6 +5,8 @@ import type { Lang } from '@capi/content';
 // `{n}` est un emplacement rempli par `fill()` (src/lib/fiche.ts).
 export const ui = {
   fr: {
+    updateReady: 'Mise à jour prête', updateHint: 'Enregistre tes changements avant de recharger.',
+    updateLater: 'Continuer ma saisie', updateReload: 'Recharger maintenant',
     // — Navigation et pages communes —
     siteName: 'Brindilo', varieties: 'Variétés', guide: 'Guide', app: 'Mon jardin', paths: 'Parcours',
     search: 'Recherche', searchPlaceholder: 'Chercher une variété ou une page',
@@ -230,6 +232,8 @@ export const ui = {
     imageCredit: 'Image', licensePublicDomain: 'Domaine public', licenseGenerated: 'Générée', imageIndicative: 'Dessin indicatif · généré',
   },
   en: {
+    updateReady: 'Update ready', updateHint: 'Save your changes before reloading.',
+    updateLater: 'Keep editing', updateReload: 'Reload now',
     siteName: 'Brindilo', varieties: 'Varieties', guide: 'Guide', app: 'My garden', paths: 'Paths',
     search: 'Search', searchPlaceholder: 'Search a variety or a page',
     searchPlaceholderVarieties: 'Search a variety', searchPlaceholderGuide: 'Search the guide',

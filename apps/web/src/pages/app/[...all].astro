@@ -24,4 +24,12 @@ const T = t('fr');
   <App client:only="react">
     <p slot="fallback" class="text-muted">{T('loading')}</p>
   </App>
+  <dialog id="update-ready" class="profile-dialog" aria-labelledby="update-heading" aria-describedby="update-hint">
+    <h2 id="update-heading" data-label-fr={T('updateReady')} data-label-en={t('en')('updateReady')}>{T('updateReady')}</h2>
+    <p id="update-hint" data-label-fr={T('updateHint')} data-label-en={t('en')('updateHint')}>{T('updateHint')}</p>
+    <form method="dialog" class="stack">
+      <button class="button" value="later" data-label-fr={T('updateLater')} data-label-en={t('en')('updateLater')}>{T('updateLater')}</button>
+      <button class="button button--secondary show-more" value="reload" data-label-fr={T('updateReload')} data-label-en={t('en')('updateReload')}>{T('updateReload')}</button>
+    </form>
+  </dialog>
 </Base>

@@ -1,5 +1,20 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { watchForUpdates } from './pwa-updates';
+import { guardReload, watchForUpdates } from './pwa-updates';
+
+it('recharge uniquement sur demande après modification, y compris au clavier', () => {
+  const reload = vi.fn();
+  const dialog = document.createElement('dialog');
+  dialog.showModal = vi.fn();
+  const ready = guardReload(dialog, reload);
+  document.dispatchEvent(new Event('change'));
+  ready();
+  expect(dialog.showModal).toHaveBeenCalledOnce();
+  dialog.dispatchEvent(new Event('close'));
+  expect(reload).not.toHaveBeenCalled();
+  dialog.returnValue = 'reload';
+  dialog.dispatchEvent(new Event('close'));
+  expect(reload).toHaveBeenCalledOnce();
+});
 
 // Une application installée sur un téléphone est reprise depuis l'arrière-plan sans navigation : le
 // navigateur ne revérifie alors jamais sw.js, et la nouvelle version n'arrive pas (signalé le 2026-11-29).
