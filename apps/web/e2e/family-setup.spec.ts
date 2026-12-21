@@ -150,7 +150,7 @@ test('Sugar Rush regroupe trois fiches et garde le croisement à part', async ({
 });
 
 for (const [query, slug, count] of [
-  ['aji fantasy', 'aji-fantasy', 2], ['Testanera', 'serie-testanera', 3], ['jalapeno', 'type-jalapeno', 17],
+  ['aji fantasy', 'aji-fantasy', 2], ['Testanera', 'serie-testanera', 3], ['jalapeno', 'type-jalapeno', 18],
   ['Scotch Bonnet', 'scotch-bonnet-type', 6],
   ['Bode', 'type-bode', 2],
   ['Cheiro', 'cheiro', 7],
@@ -174,6 +174,11 @@ for (const [query, slug, count] of [
     await expect(page).toHaveURL(new RegExp('/familles/' + slug + '/'));
     if (count > 24) await page.locator('[data-catalogue-more] button').click();
     await expect(page.locator('[data-catalogue-source] [data-id]:visible')).toHaveCount(count);
+    if (slug === 'type-jalapeno') {
+      for (const id of ['jalapeno-m', 'jalapeno-ruben']) {
+        await expect(page.locator(`[data-id="${id}"] a[href="/fr/varietes/${id}/"]`).first()).toBeVisible();
+      }
+    }
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
   });
 }
