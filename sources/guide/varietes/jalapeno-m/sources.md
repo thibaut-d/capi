@@ -1,5 +1,9 @@
 # Sources — Jalapeño M
 
+Correction du 21 décembre 2026. La ligne enGraineToi du relevé historique
+ci-dessous concerne [Jalapeño Ruben](../jalapeno-ruben/sources.md).
+Le lien et le vendeur sont retirés de la fiche M.
+
 **Lignée relevée** · [Jalapeño M](../../../../packages/content/varieties/jalapeno-m.json)
 
 **Ce qu'on sait** · *Capsicum annuum*

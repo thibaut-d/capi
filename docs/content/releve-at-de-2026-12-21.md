@@ -1,10 +1,67 @@
 # Allemagne et Autriche · Premier relevé du 21 décembre 2026
 
+## Deuxième lecture · ce que trouve le jardinier
+
+    Recherche « Cubo Yellow »
+    Cubo Orange
+    Autre forme · Cubo Yellow · jaune · ReinSaat
+
+    Quadrato d’Asti
+    Autre forme · Quadrato d’Asti Giallo · jaune
+    Semenciers · Chili Lovers · Bjarne’s · ReinSaat
+
+La photo et les caractéristiques de la fiche restent celles de la forme
+principale. Un vendeur de la forme jaune seule ne change pas la diffusion
+de la forme principale. Pour Cubo, la vente d’Orange est confirmée à part.
+
+## Résultat de la deuxième lecture
+
+Le [tri des 103 produits](tri-at-de-2026-12-21.tsv) reprend chaque ligne
+« Identité à établir » du premier relevé. La colonne « Fiche comparée » est
+une piste de vérification, sauf pour les deux formes rattachées et les cinq
+fiches créées pour six références. Les 95 autres produits restent hors des calculs de diffusion.
+
+| Décision de travail | Produits |
+| --- | ---: |
+| Formes jaunes rattachées à Cubo et Quadrato d’Asti | 2 |
+| Six noms en commun encore à départager, dont De Cayenne chez les trois | 13 |
+| Jalapeño Ruben de ReinSaat, également vendu par Bingenheimer | 2 |
+| Fiches créées pour Pantos, Lady Lou, Sweet Dreams et Fritz | 4 |
+| Sélections déclarées par ReinSaat, hors séries et cas particuliers | 29 |
+| Essais Hong Gochu, Gloriette, Amorino et Roviga | 4 |
+| Maintien variétal, sélections locales et population locale | 6 |
+| Séries, homonymes, types, couleurs, accessions et graphies à vérifier | 20 |
+| Autres dossiers avec un premier repère commercial | 23 |
+
+Les espèces sont des déclarations commerciales. Les deux écritures atypiques
+pour Arwen et Wildpfefferoni sont conservées dans les motifs, sans correction
+automatique. La force des Capela et des Taeyang reprend uniquement l’échelle
+du vendeur. Aucun de ces chiffres ne devient une mesure Scoville.
+
+### Recoupements avec les obtenteurs
+
+- [Liste des obtentions de Kultursaat](https://kultursaat.org/sorten/uebersichtsliste.html) · D, inspiration
+  seule, lue le 21 décembre 2026. Sweet Dreams (2001), Pantos (2007),
+  Lady Lou (2018) et Fritz (2019) apparaissent sous des noms distincts.
+  Les dates reprennent les années d’admission indiquées par l’association.
+- [Lady Lou](https://kultursaat.org/sorten/sortendarstellungen/paprika/lady-lou.html) · D, inspiration seule, lue le
+  21 décembre 2026. La sélection est issue d’une descendance d’Oranos F1.
+  Ne pas classer Lady Lou elle-même en F1 sur cette base.
+- [Pantos](https://kultursaat.org/sorten/sortendarstellungen/paprika/pantos.html) · D, inspiration seule, lue le
+  21 décembre 2026. Kultursaat décrit un travail à partir d’un type hongrois
+  puis une conservation chez Piluweri. Le lieu de conservation ne suffit pas
+  à attribuer une origine géographique aux graines.
+
+Le relevé initial reste daté et inchangé pour suivre les décisions ultérieures.
+La distinction entre une variété locale et un nom de distribution demeure
+nécessaire pour les produits non rattachés.
+
 Quand quelqu’un demande une variété, distinguer la lignée, ses couleurs et
 les lots mélangés avant de proposer sa fiche. Les [146 lignes du relevé](releve-at-de-2026-12-21.tsv)
 comptent les produits de trois vendeurs, avec recoupements entre catalogues.
-40 noms ont une piste dans le catalogue, trois correspondent à des assortiments
-et 103 restent à identifier. Aucun changement de priorité commerciale sur la
+Au premier passage, 40 noms avaient une piste dans le catalogue, trois
+correspondaient à des assortiments et 103 restaient à identifier.
+Aucun changement de priorité commerciale sur la
 seule ressemblance d’un nom.
 
 ## Ce qui a été lu
@@ -26,6 +83,22 @@ En Allemagne, six noms ont une correspondance possible. La comparaison
 ignore accents, casse et ponctuation. Elle n’établit ni la stabilité
 ni la disponibilité en stock.
 
+## Comparaison des 40 pistes initiales
+
+La [comparaison ligne par ligne](comparaison-at-de-2026-12-21.tsv) couvre les
+34 offres autrichiennes et les six offres allemandes déjà rapprochées par
+leur nom. Les liens, le niveau et les droits figurent dans chaque ligne.
+
+- Cubo Orange est vendu par son obtenteur. Cette offre rejoint sa fiche.
+- 21 descriptions concordent sur des traits visibles. Vérifier la lignée
+  avant d’ajouter le vendeur.
+- 11 offres demandent de distinguer des sélections ou des noms voisins.
+- Deux offres concernent Pusztagold, qui a un dossier de sources sans fiche.
+- Cinq écarts demandent une vérification. La forme diffère chez Roter
+  Augsburger et Aurora, l’épaisseur de la paroi chez Sweet Julie et
+  l’espèce chez Ballito. Le cinquième cas concerne la parenté de Thunder
+  Cacho Brown.
+
 ## Cas à ne pas fusionner automatiquement
 
 - NuMex Suave G777 est jaune d’après le tableau allemand. Ne pas l’ajouter
@@ -34,11 +107,13 @@ ni la disponibilité en stock.
   lots Rosso et Giallo avant de les rattacher aux formes. Conserver aussi
   les noms courts Corno Rosso et Corno Giallo du catalogue allemand.
 - Thunder Cacho Brown ressort parmi les formes de Thunder Mountain Longhorn.
-  Conserver cette piste comme telle tant que la parenté n’est pas établie.
+  ReinSaat l’attribue à un croisement avec Cacho Negro réalisé par Jes
+  Christiansen. Rechercher la description de l’obtenteur avant de séparer
+  la fiche et de déplacer les vendeurs concernés.
 - Les trois mélanges de ReinSaat restent hors du compte des lignées.
   Conserver chacun des codes de sélection RS-Pa et les précisions de sélection.
 
-Pour la suite, confronter les 103 titres sans correspondance aux documents
-des obtenteurs et aux dénominations locales, puis seulement verser les
-produits retenus dans le relevé commun et recalculer la diffusion. Ces trois
-vendeurs ne représentent pas la totalité des deux marchés.
+Pour la suite, confronter les 95 produits encore incertains aux documents
+des obtenteurs et aux dénominations locales. Commencer par les six noms
+partagés entre vendeurs avant de recalculer la diffusion des lignées
+confirmées. Ces trois vendeurs ne représentent pas la totalité des deux marchés.

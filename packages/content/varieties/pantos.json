@@ -1,0 +1,94 @@
+{
+  "id": "pantos",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Pantos",
+    "en": "Pantos"
+  },
+  "subtitle": {
+    "fr": "Un grand poivron à chair épaisse",
+    "en": "A large, thick-walled sweet pepper"
+  },
+  "images": {
+    "hero": "pantos/hero.webp"
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert foncé au rouge",
+        "en": "Dark green to red"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Long, large à la base et pointu",
+        "en": "Long, broad at the stem and pointed"
+      },
+      "tags": [
+        "elongated"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        20,
+        20
+      ],
+      "text": {
+        "fr": "Environ 20 cm",
+        "en": "About 20 cm"
+      }
+    }
+  },
+  "taste": {},
+  "identity": {},
+  "traits": {},
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bingenheimer",
+        "role": "producer",
+        "url": "https://info.bingenheimersaatgut.de/dateien/downloads/2025-2026_Hauptkatalog_DE_web.pdf",
+        "seen": "2026-12-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum"
+  },
+  "sourcesNote": {
+    "fr": "Kultursaat décrit un travail de sélection à partir d’un type hongrois. Le catalogue et l’obtenteur ne donnent pas le même repère de précocité.",
+    "en": "Kultursaat describes selection from a Hungarian type. The catalogue and breeder differ on earliness."
+  },
+  "sources": [
+    {
+      "title": "Pantos — Kultursaat",
+      "url": "https://kultursaat.org/sorten/sortendarstellungen/paprika/pantos.html",
+      "supports": [
+        "subtitle",
+        "fruit"
+      ]
+    },
+    {
+      "title": "Bingenheimer Saatgut 2025–2026 · G299 · p. 61",
+      "url": "https://info.bingenheimersaatgut.de/dateien/downloads/2025-2026_Hauptkatalog_DE_web.pdf",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "fruit",
+        "subtitle"
+      ]
+    }
+  ]
+}

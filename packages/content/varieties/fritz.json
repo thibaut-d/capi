@@ -1,0 +1,103 @@
+{
+  "id": "fritz",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Fritz",
+    "en": "Fritz"
+  },
+  "subtitle": {
+    "fr": "Un petit poivron à croquer",
+    "en": "A small snack pepper"
+  },
+  "images": {
+    "hero": "fritz/hero.webp"
+  },
+  "plant": {
+    "habit": {
+      "tag": "compact",
+      "text": {
+        "fr": "Plant compact",
+        "en": "Compact plant"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge carmin",
+        "en": "Green to crimson"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Cône court au bout arrondi",
+        "en": "Short cone with a blunt tip"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une légère note sucrée",
+        "en": "A hint of sweetness"
+      },
+      "tags": [
+        "sweet"
+      ]
+    }
+  },
+  "identity": {},
+  "traits": {},
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bingenheimer",
+        "role": "producer",
+        "url": "https://info.bingenheimersaatgut.de/dateien/downloads/2025-2026_Hauptkatalog_DE_web.pdf",
+        "seen": "2026-12-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum"
+  },
+  "sourcesNote": {
+    "fr": "La sélection est partie de plantes à fruits rouges dans une population issue de Sweet Bite Ophelia. Kultursaat indique le numéro PPR 98.",
+    "en": "Selection started with red-fruited plants in a population descended from Sweet Bite Ophelia. Kultursaat lists the number PPR 98."
+  },
+  "sources": [
+    {
+      "title": "Fritz — Kultursaat",
+      "url": "https://kultursaat.org/dateien/zuechtung/sorten/fritz.pdf#page=1",
+      "supports": [
+        "subtitle",
+        "fruit",
+        "taste",
+        "plant.habit"
+      ]
+    },
+    {
+      "title": "Bingenheimer Saatgut 2025–2026 · G740 · p. 62",
+      "url": "https://info.bingenheimersaatgut.de/dateien/downloads/2025-2026_Hauptkatalog_DE_web.pdf",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "fruit"
+      ]
+    }
+  ]
+}

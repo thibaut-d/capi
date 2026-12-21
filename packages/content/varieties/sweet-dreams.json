@@ -1,0 +1,91 @@
+{
+  "id": "sweet-dreams",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Sweet Dreams",
+    "en": "Sweet Dreams"
+  },
+  "subtitle": {
+    "fr": "Un poivron fin à cultiver dehors",
+    "en": "A slender pepper for outdoor growing"
+  },
+  "images": {
+    "hero": "sweet-dreams/hero.webp"
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du jaune pâle au rouge",
+        "en": "Pale yellow to red"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "yellow",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Étroit et pointu",
+        "en": "Narrow and pointed"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Saveur douce",
+        "en": "Mild flavour"
+      }
+    }
+  },
+  "identity": {},
+  "traits": {},
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bingenheimer",
+        "role": "producer",
+        "url": "https://info.bingenheimersaatgut.de/dateien/downloads/2025-2026_Hauptkatalog_DE_web.pdf",
+        "seen": "2026-12-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum"
+  },
+  "sourcesNote": {
+    "fr": "Le portrait montre le fruit avant sa pleine maturité. Kultursaat indique le numéro d’inscription PPR 52.",
+    "en": "The portrait shows the fruit before it fully ripens. Kultursaat gives the registration number PPR 52."
+  },
+  "sources": [
+    {
+      "title": "Sweet Dreams — Kultursaat",
+      "url": "https://kultursaat.org/sorten/sortendarstellungen/paprika/sweet-dreams.html",
+      "supports": [
+        "subtitle",
+        "fruit",
+        "taste"
+      ]
+    },
+    {
+      "title": "Bingenheimer Saatgut 2025–2026 · G303B · p. 61",
+      "url": "https://info.bingenheimersaatgut.de/dateien/downloads/2025-2026_Hauptkatalog_DE_web.pdf",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "fruit"
+      ]
+    }
+  ]
+}

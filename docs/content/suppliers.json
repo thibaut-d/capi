@@ -1,6 +1,6 @@
 {
   "$schema": "suppliers/v1",
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "note": "Référentiel des semenciers (structure v4 § 4.7). Sources : sources/guide/varietes/sources.md (section « Semenciers-producteurs ») et seed-bestsellers.json — chaque URL a été ouverte le 2026-09-19. type : producer (cultive ses graines), reseller (catalogue propre), marketplace (jamais compté). shipsTo : zones lues sur le site ; null = non précisé sur les pages lues. Une entrée avec agentAccess = blocked n'a pas pu être relue par un agent : ses variétés viennent des autres vendeurs, à retenter à chaque campagne (TODO chantier 2, question 7). Relevé France du 2026-09-22 (docs/content/seed-suppliers-france.md) : 26 maisons françaises ajoutées, chaque URL ouverte ce jour-là ; agentAccess = unknown quand le site répond mais que la gamme piment n'a pas pu être listée (JS, page introuvable). Elles ne sont pas encore dans scripts/survey-seed-catalogues.mjs : les compter dans les niveaux courante/spécialité/rare est une décision ouverte (TODO chantier 2, étape 2).",
   "suppliers": [
     {
@@ -98,6 +98,17 @@
       "agentAccess": "unknown",
       "seen": "2026-09-22",
       "note": "Groupement de 10 fermes bio du Lot-et-Garonne depuis 1981 ; site en JS, gamme piment non listée par un agent au 2026-09-22 — accès agent : le site répond mais la gamme piment n'a pas pu être listée (JS ou page introuvable)"
+    },
+    {
+      "id": "bingenheimer",
+      "name": "Bingenheimer Saatgut",
+      "country": "DE",
+      "type": "producer",
+      "shipsTo": null,
+      "catalogUrl": "https://info.bingenheimersaatgut.de/dateien/downloads/2025-2026_Hauptkatalog_DE_web.pdf",
+      "agentAccess": "ok",
+      "seen": "2026-12-21",
+      "note": "Organise la multiplication avec un réseau de producteurs, nettoie les semences et contrôle la germination."
     },
     {
       "id": "bjarnes",
@@ -890,6 +901,17 @@
       "agentAccess": "ok",
       "seen": "2026-12-13",
       "note": "Catalogue de semences du Maryland."
+    },
+    {
+      "id": "reinsaat",
+      "name": "ReinSaat",
+      "country": "AT",
+      "type": "producer",
+      "shipsTo": null,
+      "catalogUrl": "https://www.reinsaat.at/shop/DE/paprika/",
+      "agentAccess": "ok",
+      "seen": "2026-12-21",
+      "note": "Sélection et production de semences en Autriche."
     },
     {
       "id": "ruhlemanns",

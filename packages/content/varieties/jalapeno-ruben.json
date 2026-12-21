@@ -1,0 +1,161 @@
+{
+  "id": "jalapeno-ruben",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Jalapeño Ruben",
+    "en": "Jalapeño Ruben"
+  },
+  "subtitle": {
+    "fr": "Un jalapeño charnu qui se strie en mûrissant",
+    "en": "A thick-fleshed jalapeño that develops fine streaks as it ripens"
+  },
+  "images": {
+    "hero": "jalapeno-ruben/hero.webp"
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert foncé au rouge",
+        "en": "Dark green to red"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongé, à bout arrondi et à chair épaisse",
+        "en": "Elongated with a rounded tip and thick flesh"
+      },
+      "tags": [
+        "elongated"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        7,
+        7
+      ],
+      "text": {
+        "fr": "Environ 7 cm",
+        "en": "About 7 cm"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une note fruitée",
+        "en": "A fruity note"
+      },
+      "tags": [
+        "fruity"
+      ]
+    }
+  },
+  "identity": { "breeder": { "fr": "ReinSaat", "en": "ReinSaat" } },
+  "traits": {},
+  "market": {
+    "stability": "unknown",
+    "tier": "common",
+    "suppliers": [
+      {
+        "id": "reinsaat",
+        "role": "producer",
+        "url": "https://www.reinsaat.at/shop/DE/pfefferoni_chili/jalape_o_ruben/",
+        "seen": "2026-12-21"
+      },
+      {
+        "id": "bingenheimer",
+        "role": "producer",
+        "url": "https://info.bingenheimersaatgut.de/dateien/downloads/2025-2026_Hauptkatalog_DE_web.pdf",
+        "seen": "2026-12-21"
+      },
+      {
+        "id": "engrainetoi",
+        "role": "reseller",
+        "url": "https://www.engrainetoi.com/piment/1085-1922-graines-piment-jalapeno-ruben-piment-peu-fort-seeds.html",
+        "seen": "2026-12-21"
+      },
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/jalapeno-ruben/",
+        "seen": "2026-12-21"
+      },
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/jalapeno-ruben-chilli-seeds",
+        "seen": "2026-12-21"
+      }
+    ]
+  },
+  "chili": {
+    "species": "annuum"
+  },
+  "sourcesNote": {
+    "fr": "ReinSaat a sélectionné ce jalapeño. De fines lignes couleur liège peuvent apparaître sur le fruit mûr.",
+    "en": "ReinSaat bred this jalapeño. Fine corky lines can appear on ripe fruit."
+  },
+  "sources": [
+    {
+      "title": "ReinSaat · Pa31",
+      "url": "https://www.reinsaat.at/shop/DE/pfefferoni_chili/jalape_o_ruben/",
+      "supports": [
+        "identity.breeder",
+        "market.suppliers",
+        "subtitle",
+        "fruit",
+        "taste",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Bingenheimer Saatgut 2025–2026 · G657 · p. 64",
+      "url": "https://info.bingenheimersaatgut.de/dateien/downloads/2025-2026_Hauptkatalog_DE_web.pdf",
+      "supports": [
+        "market.suppliers",
+        "subtitle",
+        "fruit",
+        "taste",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "enGraineToi · Jalapeño Ruben",
+      "url": "https://www.engrainetoi.com/piment/1085-1922-graines-piment-jalapeno-ruben-piment-peu-fort-seeds.html",
+      "supports": [
+        "market.suppliers",
+        "fruit"
+      ]
+    },
+    {
+      "title": "Fatalii Seeds · Jalapeno, Ruben",
+      "url": "https://fataliiseeds.net/product/jalapeno-ruben/",
+      "supports": [
+        "market.suppliers",
+        "fruit",
+        "taste"
+      ]
+    },
+    {
+      "title": "South Devon Chilli Farm · Jalapeño Ruben",
+      "url": "https://southdevonchillifarm.co.uk/products/jalapeno-ruben-chilli-seeds",
+      "supports": [
+        "market.suppliers",
+        "taste"
+      ]
+    }
+  ],
+  "related": [
+    "jalapeno"
+  ]
+}

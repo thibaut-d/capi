@@ -1,5 +1,14 @@
 # Sources — Variétés (transversal)
 
+## Allemagne · 21 décembre 2026
+
+- [Bingenheimer Saatgut, catalogue 2025–2026](https://info.bingenheimersaatgut.de/dateien/downloads/2025-2026_Hauptkatalog_DE_web.pdf) · D, inspiration seule. Multiplication avec des producteurs partenaires, nettoyage et contrôle de germination (p. 2 et 153). Poivrons et piments p. 60 à 64. Destinations de livraison non relevées.
+
+## Autriche · 21 décembre 2026
+
+- [ReinSaat, production des semences](https://www.reinsaat.at/DE/unternehmen/saatgutproduktion) · D, inspiration seule. Le producteur décrit la récolte, le tri et les tests de germination.
+- [Catalogue de poivrons ReinSaat](https://www.reinsaat.at/shop/DE/paprika/) · D, inspiration seule. Ventes des deux couleurs de Cubo et de la sélection jaune de Quadrato d’Asti. Destinations de livraison non relevées.
+
 Sources communes à toutes les fiches variété : bases de données pour les chiffres (SHU, jours à
 maturité, hauteur, espèce), catalogues de vendeurs pour compléter les fiches brouillon, et pages
 d'origine documentée pour les variétés qui ont une histoire connue. Toutes les URLs ci-dessous ont

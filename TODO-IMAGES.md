@@ -9875,3 +9875,35 @@ Avant d’intégrer le reste, préciser l’écran pour les 57 demandes qui n’
 Les quatre croquis ont été générés au format 1 200 × 800. Les consignes complètes figurent dans le
 [manifeste](packages/content/images.json). Les quatre dessins sont signalés sur les fiches et les cartes.
 Le catalogue compte 1 418 portraits et 4 dessins indicatifs, soit 1 422 fiches illustrées sur 1 422.
+
+## Sélections Kultursaat · 21 décembre 2026
+
+Recherche par nom et espèce sur Wikimedia Commons sans photo libre attribuable
+à ces quatre variétés. Portraits d’après les notices des sélectionneurs.
+
+### pantos/hero.webp
+- Statut : done — 2026-12-21, photoréaliste relu
+- Alt FR : Poivron Pantos rouge foncé, large aux épaules et pointu.
+- Prompt : Use case: photorealistic-natural. Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, fond de feuillage flou ou papier ivoire uni #F8F3E8 selon l'entrée, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Format paysage 3:2. Fruit entier seul, centré, pédoncule vert compris, sur papier ivoire, lumière de fenêtre venant de gauche. Ombre de contact délicate. Un gros poivron Pantos mûr de 20 cm, rouge foncé brillant, environ trois fois plus long que large, chair épaisse, épaules larges légèrement côtelées, forme triangulaire allongée qui se termine en pointe. Disposé en diagonale, tige à gauche.
+
+### lady-lou/hero.webp
+- Statut : done — 2026-12-21, photoréaliste relu
+- Alt FR : Poivron Lady Lou orange, long et effilé.
+- Prompt : Use case: photorealistic-natural. Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, fond de feuillage flou ou papier ivoire uni #F8F3E8 selon l'entrée, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Format paysage 3:2. Fruit entier seul, centré, pédoncule vert compris, sur papier ivoire, lumière de fenêtre venant de gauche. Ombre de contact délicate. Un poivron Lady Lou de 20 cm, orange franc brillant à maturité. Forme longue et étroite de triangle effilé, section ronde, épaule douce sans gros lobes, longueur environ cinq fois la largeur. Légèrement courbe. Tige à droite, pointe vers la gauche.
+
+### sweet-dreams/hero.webp
+- Statut : done — 2026-12-21, photoréaliste relu
+- Alt FR : Poivron Sweet Dreams jaune pâle, étroit et pointu.
+- Prompt : Use case: photorealistic-natural. Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, fond de feuillage flou ou papier ivoire uni #F8F3E8 selon l'entrée, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Format paysage 3:2. Fruit entier seul, centré, pédoncule vert compris, sur papier ivoire, lumière de fenêtre venant de gauche. Ombre de contact délicate. Un poivron Sweet Dreams avant maturité complète, jaune très pâle uniforme, étroit et pointu, longueur 15 cm sur 3 cm de large. Légère courbure naturelle, surface cireuse avec de fines ondulations. Tige à gauche, diagonale discrète.
+
+### fritz/hero.webp
+- Statut : done — 2026-12-21, photoréaliste relu
+- Alt FR : Petit poivron Fritz rouge carmin, conique et court.
+- Prompt : Use case: photorealistic-natural. Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, fond de feuillage flou ou papier ivoire uni #F8F3E8 selon l'entrée, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Format paysage 3:2. Fruit entier seul, centré, pédoncule vert compris, sur papier ivoire, lumière de fenêtre venant de gauche. Ombre de contact délicate. Un seul petit poivron à croquer Fritz mûr. Fruit court rouge carmin, forme conique trapue, pointe émoussée, deux fois plus long que large. Petites irrégularités naturelles et calice vert, vue en trois quarts.
+
+## Sélection ReinSaat · 21 décembre 2026
+
+### jalapeno-ruben/hero.webp
+- Statut : done — 2026-12-21, photoréaliste relu
+- Alt FR : Jalapeño Ruben rouge à fines stries couleur liège.
+- Prompt : Use case: photorealistic-natural. Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, fond de feuillage flou ou papier ivoire uni #F8F3E8 selon l'entrée, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Format paysage 3:2. Fruit entier seul, centré, pédoncule vert compris, sur papier ivoire, lumière de fenêtre venant de gauche. Ombre de contact délicate. Un seul piment Jalapeño Ruben à pleine maturité, rouge vif, charnu, cylindrique légèrement effilé au bout arrondi, long de 7 cm et large de 2,5 cm environ, quelques fines stries liégeuses longitudinales beige clair discontinues typiques du jalapeño, tige verte à gauche. Aucun autre aliment.

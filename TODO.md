@@ -940,7 +940,7 @@ obscurs impossibles à obtenir ou tenus par des particuliers.
      des Graines, De mains en semences, Jardin des Thorains, Graines de Troc, Graines Rebelles,
      Histoire de Semence, Potager nourricier, Graines de Liberté) : gammes courtes mais variétés
      paysannes absentes des catalogues spécialisés.
-2 bis. [~] [Premier relevé Allemagne et Autriche](docs/content/releve-at-de-2026-12-21.md) · 146 produits chez trois vendeurs, dont trois mélanges. Identités et diffusion à confirmer.
+2 bis. [~] [Allemagne et Autriche](docs/content/releve-at-de-2026-12-21.md) · 146 produits chez trois vendeurs, dont trois mélanges. Sur les 103 produits initialement sans correspondance, deux formes jaunes rattachées et cinq fiches illustrées créées pour six produits le 21 décembre 2026. Reprendre les [95 produits à identifier](docs/content/tri-at-de-2026-12-21.tsv), en commençant par les six noms partagés. Voir aussi la [comparaison des 40 pistes initiales](docs/content/comparaison-at-de-2026-12-21.tsv). Vérifier en priorité les cinq écarts, dont le croisement Thunder Cacho Brown, puis les 21 concordances descriptives, les 11 cas à distinguer et les deux offres de Pusztagold. Cubo Orange intégré.
    **Passes par pays, sur le modèle de la France** — la passe française du 2026-09-22 a montré
    que le relevé de septembre était **structurellement incomplet** : quinze semenciers spécialisés ne
    donnent pas le commerce réel d'un pays. En ajoutant dix-sept boutiques françaises, **37 lignées ont

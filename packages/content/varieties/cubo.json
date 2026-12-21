@@ -19,6 +19,9 @@
     }
   ],
   "aliases": [],
+  "forms": [
+    { "name": "Cubo Yellow", "color": "yellow", "suppliers": ["reinsaat"] }
+  ],
   "related": [],
   "scores": {
     "heat": {
@@ -141,11 +144,17 @@
     "fr": "Sélectionnée pour sa santé, son rendement et son goût sucré et fruité."
   },
   "sourcesNote": {
-    "fr": "ReinSaat l'a sélectionnée pour sa santé, son rendement et son goût sucré et fruité. Tummelsta Chili la dit hybride, tout en disant ReinSaat connu pour ses variétés à pollinisation libre.Tummelsta Chili et Svenskafrön la classent « facile » à cultiver."
+    "fr": "ReinSaat l'a sélectionnée pour sa santé, son rendement et son goût sucré et fruité. Tummelsta Chili la dit hybride, tout en disant ReinSaat connu pour ses variétés à pollinisation libre. Tummelsta Chili et Svenskafrön la classent « facile » à cultiver."
   },
   "market": {
     "stability": "unknown",
     "suppliers": [
+      {
+        "id": "reinsaat",
+        "role": "producer",
+        "url": "https://www.reinsaat.at/shop/DE/paprika/cubo_orange/",
+        "seen": "2026-12-21"
+      },
       {
         "id": "tummelsta",
         "role": "producer",
@@ -159,7 +168,7 @@
         "seen": "2026-11-20"
       }
     ],
-    "tier": "specialty"
+    "tier": "common"
   },
   "chili": {
     "species": "annuum",
@@ -244,6 +253,16 @@
     }
   ],
   "sources": [
+    {
+      "title": "Cubo Yellow (ReinSaat)",
+      "url": "https://www.reinsaat.at/shop/DE/paprika/cubo_yellow/",
+      "supports": ["forms"]
+    },
+    {
+      "title": "Cubo Orange (ReinSaat, DE)",
+      "url": "https://www.reinsaat.at/shop/DE/paprika/cubo_orange/",
+      "supports": ["market.suppliers", "identity"]
+    },
     {
       "title": "Cubo Orange (Tummelsta Chili)",
       "url": "https://tummelstachili.com/capsicum-annuum/cubo-orange/",

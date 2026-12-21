@@ -1,5 +1,9 @@
 # Sources — quadrato-asti
 
+## Forme jaune · 21 décembre 2026
+
+- [Quadrato d’Asti giallo, sélection ReinSaat](https://www.reinsaat.at/shop/DE/paprika/quadrato_d_asti_giallo_selektion_reinsaat/) · ReinSaat, D, inspiration seule. Le vendeur précise sa sélection pour la précocité, la tenue et le rendement. Rattacher la vente à la forme jaune uniquement, sans généraliser les performances à la lignée.
+
 **Quadrato Asti** — lignée relevée le 2026-09-20 dans les catalogues de **6 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : rosso.
 Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom.
 

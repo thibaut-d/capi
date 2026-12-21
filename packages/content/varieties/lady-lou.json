@@ -1,0 +1,105 @@
+{
+  "id": "lady-lou",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Lady Lou",
+    "en": "Lady Lou"
+  },
+  "subtitle": {
+    "fr": "Un poivron à croquer, avec peu de graines",
+    "en": "A snack pepper with few seeds"
+  },
+  "images": {
+    "hero": "lady-lou/hero.webp"
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert clair à l’orange",
+        "en": "Light green to orange"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Long, effilé, à paroi fine",
+        "en": "Long and tapered with thin walls"
+      },
+      "tags": [
+        "elongated"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        18,
+        22
+      ],
+      "text": {
+        "fr": "18 à 22 cm",
+        "en": "18 to 22 cm"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Sucré et fruité",
+        "en": "Sweet and fruity"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    }
+  },
+  "identity": {},
+  "traits": {},
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bingenheimer",
+        "role": "producer",
+        "url": "https://info.bingenheimersaatgut.de/dateien/downloads/2025-2026_Hauptkatalog_DE_web.pdf",
+        "seen": "2026-12-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum"
+  },
+  "sourcesNote": {
+    "fr": "Lady Lou a été sélectionnée parmi les descendants d’Oranos F1.",
+    "en": "Lady Lou was selected from offspring of Oranos F1."
+  },
+  "sources": [
+    {
+      "title": "Lady Lou — Kultursaat",
+      "url": "https://kultursaat.org/sorten/sortendarstellungen/paprika/lady-lou.html",
+      "supports": [
+        "subtitle",
+        "fruit",
+        "taste"
+      ]
+    },
+    {
+      "title": "Bingenheimer Saatgut 2025–2026 · G754 · p. 61",
+      "url": "https://info.bingenheimersaatgut.de/dateien/downloads/2025-2026_Hauptkatalog_DE_web.pdf",
+      "supports": [
+        "market.suppliers",
+        "chili.species",
+        "fruit"
+      ]
+    }
+  ]
+}

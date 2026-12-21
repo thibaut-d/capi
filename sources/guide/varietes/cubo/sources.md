@@ -1,5 +1,10 @@
 # Sources — cubo
 
+## Formes et disponibilité · 21 décembre 2026
+
+- [Cubo Yellow](https://www.reinsaat.at/shop/DE/paprika/cubo_yellow/) · ReinSaat, D, inspiration seule. L’obtenteur présente la jaune comme le pendant de Cubo Orange. Garder la couleur et le nom de la forme sans lui transférer les résistances de la forme orange.
+- [Cubo Orange](https://www.reinsaat.at/shop/DE/paprika/cubo_orange/) · ReinSaat, D, inspiration seule. La forme principale est aussi vendue par l’obtenteur. Troisième semencier relevé avec Tummelsta et Svenskafrön.
+
 **Cubo** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs). Formes vendues : orange.
 Espèce annoncée : *C. annuum* (1) — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom.
 
