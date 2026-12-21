@@ -1,5 +1,10 @@
 # Sources — thunder-mountain-longhorn
 
+Correction du 21 décembre 2026. Les offres de [Thunder Cacho Brown](../thunder-cacho-brown/sources.md)
+dans le relevé historique ci-dessous concernent le croisement avec Cacho
+Negro. Seule la forme Thunder Mountain Longhorn Chocolate reste sur la fiche
+du parent. Aucun changement dans les fourchettes de force du parent.
+
 **Thunder Mountain Longhorn** — lignée relevée le 2026-09-20 dans les catalogues de **11 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 1 — courante** (≥ 3 producteurs). Formes vendues : brown, chocolate.
 Espèce annoncée : *C. annuum* (13) — à confirmer. SHU annoncés : 20,000-50,000 Scoville · 2,000-5,000 Scoville · 30.000 SHU · 15.000 SHU (chiffres vendeurs, niveau D). Stabilité annoncée : type traditionnel / heirloom, sélection en cours.
 

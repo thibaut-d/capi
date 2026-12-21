@@ -33,6 +33,19 @@ function buildEntries(): SearchEntry[] {
 const entries = buildEntries();
 const topId = (q: string) => searchVarieties(entries, q).hits[0]?.id;
 
+describe('formes et lignées du relevé allemand et autrichien', () => {
+  it.each([
+    ['Cubo Yellow', 'cubo'],
+    ['Quadrato d’Asti Giallo', 'quadrato-asti'],
+    ['Jalapeno Ruben', 'jalapeno-ruben'],
+    ['Jalapeno M', 'jalapeno-m'],
+    ['Thunder Cacho Brown', 'thunder-cacho-brown'],
+    ['Thunder Mountain Longhorn Chocolate', 'thunder-mountain-longhorn'],
+  ])('« %s » mène à la fiche %s', (query, expected) => {
+    expect(topId(query)).toBe(expected);
+  });
+});
+
 describe('vingt requêtes réelles (spec catalogue § 9)', () => {
   it.each([
     ['Habanero Orange', 'habanero-orange'],

@@ -94,10 +94,10 @@ leur nom. Les liens, le niveau et les droits figurent dans chaque ligne.
   avant d’ajouter le vendeur.
 - 11 offres demandent de distinguer des sélections ou des noms voisins.
 - Deux offres concernent Pusztagold, qui a un dossier de sources sans fiche.
-- Cinq écarts demandent une vérification. La forme diffère chez Roter
+- Quatre écarts demandent une vérification. La forme diffère chez Roter
   Augsburger et Aurora, l’épaisseur de la paroi chez Sweet Julie et
-  l’espèce chez Ballito. Le cinquième cas concerne la parenté de Thunder
-  Cacho Brown.
+  l’espèce chez Ballito.
+- Le cinquième écart a été résolu. Thunder Cacho Brown a sa propre fiche.
 
 ## Cas à ne pas fusionner automatiquement
 
@@ -106,10 +106,11 @@ leur nom. Les liens, le niveau et les droits figurent dans chaque ligne.
 - Corno di Bue figure parmi les autres noms de Corno di Toro. Vérifier les
   lots Rosso et Giallo avant de les rattacher aux formes. Conserver aussi
   les noms courts Corno Rosso et Corno Giallo du catalogue allemand.
-- Thunder Cacho Brown ressort parmi les formes de Thunder Mountain Longhorn.
-  ReinSaat l’attribue à un croisement avec Cacho Negro réalisé par Jes
-  Christiansen. Rechercher la description de l’obtenteur avant de séparer
-  la fiche et de déplacer les vendeurs concernés.
+- [Thunder Cacho Brown](../../sources/guide/varietes/thunder-cacho-brown/sources.md)
+  est vendu comme un croisement de Thunder Mountain Longhorn et de Cacho
+  Negro. Les six offres historiques de cinq vendeurs rejoignent la lignée
+  du croisement. La fiche inclut aussi ReinSaat. La forme Chocolate reste
+  sur la fiche de Thunder Mountain Longhorn.
 - Les trois mélanges de ReinSaat restent hors du compte des lignées.
   Conserver chacun des codes de sélection RS-Pa et les précisions de sélection.
 
