@@ -124,4 +124,14 @@ it('ajoute une exposition sans modifier le pot, la lampe ou le nom du lieu', asy
   await user.click(screen.getByRole('button', { name: 'Enregistrer l’orientation' }));
   expect(saved.blocks).toEqual({ ...original.blocks, location: { ...original.blocks.location, orientation: 'NE' } });
   expect(saved.name).toBe(original.name);
+  const oriented = saved.blocks;
+  await user.click(screen.getByText('Indiquer la lumière reçue'));
+  const field = screen.getByLabelText('Lumière au niveau des feuilles (PPFD)');
+  await user.type(field, '120');
+  await user.click(screen.getByRole('button', { name: 'Enregistrer la lumière' }));
+  expect(saved.blocks).toEqual({ ...oriented, light: { sources: [{ kind: 'window' }, { kind: 'led', powerW: 40, ppfd: 120 }] } });
+  await user.click(screen.getByText(/Lumière reçue · 120/));
+  await user.clear(field);
+  await user.click(screen.getByRole('button', { name: 'Enregistrer la lumière' }));
+  expect(saved.blocks).toEqual(oriented);
 });

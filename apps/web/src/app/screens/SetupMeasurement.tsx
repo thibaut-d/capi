@@ -31,9 +31,10 @@ export function SetupMeasurement({ setup, setups, onSaved, field }: {
   const [error, setError] = useState<string>();
   const env = setup.blocks.environment;
   const light = setup.blocks.light;
-  const lamp = light?.sources[0];
+  const lamps = light?.sources.filter(source => isLamp(source.kind));
+  const lamp = lamps?.length === 1 ? lamps[0] : undefined;
   const measuringLight = field === 'ppfd';
-  if (measuringLight ? !lamp || !isLamp(lamp.kind) || light?.sources.length !== 1 : !env || !canMeasureHeight(env.kind)) return null;
+  if (measuringLight ? !lamp : !env || !canMeasureHeight(env.kind)) return null;
   const height = usablePlantHeightCm(setup.blocks);
   const format = new Intl.NumberFormat(i18n.language);
   const label = measuringLight
@@ -53,7 +54,7 @@ export function SetupMeasurement({ setup, setups, onSaved, field }: {
         const source = { ...lamp };
         if (parsed.data === '') delete source.ppfd;
         else source.ppfd = parsed.data;
-        blocks.light = { ...light, sources: [source] };
+        blocks.light = { ...light, sources: light.sources.map(item => item === lamp ? source : item) };
       } else if (env && !measuringLight) {
         const environment = { ...env };
         if (parsed.data === '') delete environment.usableHeightCm;

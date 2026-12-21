@@ -30,6 +30,8 @@ remettent pas en cause les décisions déjà prises.
     Le croisement Bih Jolokia × Sugar Rush Peach est présenté à part.
   - [x] Le 21 décembre, publier Ají Fantasy (deux fiches) et Testanera (trois).
     Documenter les noms proches et les origines contestées. Starfish reste une fiche.
+  - [x] Le 21 décembre, réunir 17 jalapeños, distinguer le Fresno et vérifier
+    la recherche sans accent sur mobile.
   - [ ] Poursuivre les autres familles et surveiller les cinq identités incertaines.
   - [x] Proposer la famille dans le catalogue quand on saisit son nom complet.
     Conserver la grille des variétés et la recherche générale.
@@ -58,6 +60,8 @@ remettent pas en cause les décisions déjà prises.
     et signaler la mesure manquante du modèle LED.
   - [x] Le 21 décembre, permettre de corriger ou retirer l’orientation sur un
     lieu enregistré, en conservant les autres réglages et ses emplacements.
+  - [x] Le 21 décembre, permettre de saisir et effacer la mesure de l’unique
+    lampe d’appoint sans perdre la fenêtre ni son exposition.
   - [ ] Documenter les hauteurs et les mesures de lumière des modèles quand les
     données sont disponibles. Ne pas inventer de minimum.
   - [x] Le 19 décembre, retirer les dimensions arbitraires du modèle d’étagère.
@@ -75,6 +79,8 @@ remettent pas en cause les décisions déjà prises.
   Le 19 décembre, [quatre sources relues](docs/content/semis-lumiere-notes.md).
   Avance au semis et crédit thermique visibles. Estimation signalée quand le calcul
   utilise ce crédit. Poursuivre les essais comparables avant de recalibrer les seuils.
+  - [x] Le 21 décembre, conserver le meilleur niveau connu entre fenêtre et
+    lampe sans additionner les niveaux. Garder les réserves liées au vitrage.
   - [x] Le 21 décembre, distinguer la source déclarée du lieu. Si une lampe
     sans mesure peut changer le résultat, indiquer la mesure manquante au lieu
     de conclure à un manque de lumière.
@@ -107,7 +113,10 @@ remettent pas en cause les décisions déjà prises.
     les notes des essais et la description de l’image.
   - [x] Le 21 décembre, compléter les six écrans de Combien de temps pour germer,
     y compris les délais en semaines, les notes et la description de l’image.
-  - [ ] Continuer par les cinq autres articles, les justifications des notes et les sources.
+  - [x] Le 21 décembre, traduire les sept écrans de Que faire juste après la
+    levée, les notes et les descriptions des deux illustrations.
+  - [ ] Traduire les quatre autres articles (support de germination, kit de
+    départ, température du sol, calendrier IPM), les justifications des notes et les sources.
 
 ## Feuille de route validée le 2026-12-13
 

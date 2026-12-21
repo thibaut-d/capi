@@ -20,15 +20,18 @@ export function setupLightLevel(setup: Setup, cfg: EngineConfig): { level: Light
   if (sources.some((s) => s.kind === 'sun')) return { level: 'veryHigh', kind: 'sun' };
   const lamps = lampsOf(setup);
   const ppfd = Math.max(0, ...lamps.map((s) => s.ppfd ?? 0));
+  const o = setup.location?.orientation;
+  const windowLevel = usesWindow(setup)
+    ? (o === 'S' || o === 'SE' || o === 'SW' ? cfg.lightLevels.windowSouth : cfg.lightLevels.windowOther)
+    : undefined;
   if (ppfd > 0) {
     const step = [...cfg.lightLevels.byLedPpfd].sort((a, b) => b.minPpfd - a.minPpfd).find((s) => ppfd >= s.minPpfd)!;
-    return { level: step.level, kind: 'lamp' };
+    // À niveau égal la lampe suffit seule. Ne jamais additionner des niveaux estimés.
+    if (!windowLevel || ORDER.indexOf(step.level) >= ORDER.indexOf(windowLevel)) {
+      return { level: step.level, kind: 'lamp' };
+    }
   }
-  if (usesWindow(setup)) {
-    const o = setup.location?.orientation;
-    return { level: o === 'S' || o === 'SE' || o === 'SW' ? cfg.lightLevels.windowSouth : cfg.lightLevels.windowOther, kind: 'window' };
-  }
-  return null;
+  return windowLevel ? { level: windowLevel, kind: 'window' } : null;
 }
 
 // Un volume propre à la place est déjà individuel. Sinon, conserver le partage du bac.
@@ -62,7 +65,7 @@ export function checkLight(needs: Needs, setup: Setup, cfg: EngineConfig): Check
   }
   if (!have || !needs.light) return { criterion: 'light', status: 'unknown', reason: 'light.unknown' };
   // Ne pas éliminer une variété faute d’orientation si une autre exposition change le verdict.
-  if (have.kind === 'window' && !setup.location?.orientation &&
+  if (usesWindow(setup) && !setup.location?.orientation &&
       ORDER.indexOf(have.level) < ORDER.indexOf(needs.light.value) &&
       ORDER.indexOf(cfg.lightLevels.windowSouth) >= ORDER.indexOf(needs.light.value)) {
     // Sans récolte observée derrière une vitre, même la meilleure exposition garde une réserve.

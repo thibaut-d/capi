@@ -36,6 +36,16 @@ describe('lumière', () => {
     expect(setupLightLevel(led(450), cfg)).toEqual({ level: 'high', kind: 'lamp' });
     expect(setupLightLevel(led(120), cfg)).toEqual({ level: 'low', kind: 'lamp' });
   });
+  it('une lampe faible ne dégrade pas une fenêtre et ne remplace pas son orientation', () => {
+    const medium = { light: { ...needs.light, value: 'medium' as const } };
+    const light = { sources: [...led(120).light.sources, { kind: 'window' }] };
+    const south = { ...win('S'), light };
+    expect(checkLight(medium, south, cfg)).toEqual(checkLight(medium, win('S'), cfg));
+    expect(checkLight({ ...medium, windowTested: true }, south, cfg).status).toBe('ok');
+    expect(checkLight(medium, { schemaVersion: 1, light }, cfg).reason).toBe('light.orientationUnknown');
+    expect(checkLight(needs, south, cfg).status).toBe('no');
+    expect(checkLight(needs, { ...south, light: { sources: [{ kind: 'window' }, ...led(450).light.sources] } }, cfg).status).toBe('ok');
+  });
   it('ne refuse pas par défaut une fenêtre sans orientation quand l’exposition est décisive', () => {
     const medium = { light: { ...needs.light, value: 'medium' as const } };
     const windowOnly = { schemaVersion: 1 as const, light: { sources: [{ kind: 'window' }] } };

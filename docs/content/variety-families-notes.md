@@ -239,3 +239,15 @@ Elles ne démontrent pas à elles seules la filiation.
   ne constitue pas un pedigree. Ne pas attribuer toute la série à un obtenteur.
 - [Starfish](../../sources/guide/varietes/starfish/sources.md) reste une seule
   fiche avec ses formes. Le relevé ne justifie pas une famille supplémentaire.
+
+## Jalapeño · 21 décembre
+
+Les 17 membres sont nommés jalapeños ou décrits comme tels dans leurs fiches.
+Le nom commercial ne garantit aucune ascendance commune. Le dossier de
+[Pot-a-Peño](../../sources/guide/varietes/jalapeno-pot-a-peno/sources.md)
+précise le port nain et celui de [TAM](../../sources/guide/varietes/tam-mild-jalapeno/sources.md)
+documente le type doux. Les usages viennent des fiches, y compris pour
+[Nadapeño](../../packages/content/varieties/nadapeno.json).
+Le Fresno reste à part. Une comparaison de force, une ressemblance de forme
+ou un parent jalapeño seul ne suffisent pas (Jalapearl, Scarlett, Jalahot).
+Le slug de la fiche générique reste disponible à son adresse historique.

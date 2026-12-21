@@ -149,7 +149,7 @@ test('Sugar Rush regroupe trois fiches et garde le croisement à part', async ({
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
 });
 
-for (const [query, slug, count] of [['aji fantasy', 'aji-fantasy', 2], ['Testanera', 'serie-testanera', 3]] as const) {
+for (const [query, slug, count] of [['aji fantasy', 'aji-fantasy', 2], ['Testanera', 'serie-testanera', 3], ['jalapeno', 'type-jalapeno', 17]] as const) {
   test('accès à la famille ' + query + ' depuis le catalogue', async ({ page }) => {
     await page.goto('/fr/varietes/');
     await page.getByTestId('search-input').fill(query);
