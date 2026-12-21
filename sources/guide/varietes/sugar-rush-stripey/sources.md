@@ -1,5 +1,13 @@
 # Sources — sugar-rush-stripey
 
+**Lignée relevée** · [Sugar Rush Stripey](../../../../packages/content/varieties/sugar-rush-stripey.json)
+
+**Ce qu'on sait** · *Capsicum baccatum*
+
+**Semenciers de la fiche** · Provenance Nursery (2026-12-13)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Axe « réputation gustative » (2026-10-02)
 
 - [Sugar Rush Stripey](https://www.reddit.com/r/HotPeppers/comments/1ufsj3x/sugar_rush_stripey/) — Reddit r/HotPeppers, TheWildHamburger, 2026 ; **inspiration seule**, lu le 2026-10-02. Cultive et mange ses fruits striés ; douceur très marquée, arrière-goût de raisin. La comparaison à la pomme verte concerne le degré de douceur, pas un arôme de pomme. Il propose un partage de graines entre membres, sans vente commerciale constatée.

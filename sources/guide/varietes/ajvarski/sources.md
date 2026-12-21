@@ -1,5 +1,13 @@
 # Sources — Ajvarski
 
+**Lignée relevée** · [Ajvarski](../../../../packages/content/varieties/ajvarski.json)
+
+**Ce qu'on sait** · *Capsicum annuum*
+
+**Semenciers de la fiche** · Baker Creek Heirloom Seeds (2026-12-13)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Identification des fiches de novembre (2026-12-01)
 
 - [Université Saints-Cyrille-et-Méthode de Skopje](https://repository.ukim.mk/bitstream/20.500.12188/27484/1/EvaluationoffruittraitsinpeppertypekapiyacollectionfromNorthMacedonia-original.pdf#page=2) — A, étude primaire. Droits **inspiration seule**. L'étude relève Ajvarski FZNH 240 à Rakitec et distingue Ajvarski blag et Kurtovska kapija. Aucune accession n'est indiquée sur l'image.

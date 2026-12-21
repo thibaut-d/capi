@@ -1,5 +1,13 @@
 # Sources — capsicum-cardenasii
 
+**Lignée relevée** · [Capsicum cardenasii](../../../../packages/content/varieties/capsicum-cardenasii.json)
+
+**Ce qu'on sait** · *Capsicum cardenasii* · Bolivie, vallées sèches de Luribay, 2 400 à 3 000 m
+
+**Semenciers de la fiche** · Chilibaron (2026-09-22) · Gorol Chilli (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Identité et biologie (2026-09-19)
 
 *Capsicum cardenasii* Heiser & P.G.Sm. — l'« ulupica » des hautes terres de La Paz, endémique étroite

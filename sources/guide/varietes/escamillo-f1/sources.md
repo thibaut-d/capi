@@ -1,5 +1,13 @@
 # Sources — Escamillo F1
 
+**Lignée relevée** · [Escamillo F1](../../../../packages/content/varieties/escamillo-f1.json)
+
+**Ce qu'on sait** · *Capsicum annuum*
+
+**Semenciers de la fiche** · Johnny’s Selected Seeds (2026-12-13)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Identification des fiches de novembre (2026-12-01)
 
 - [All-America Selections](https://all-americaselections.org/wp-content/uploads/2016/10/AAS-Winner-data-sign-5-x-7-V-Pepper-Escamillo-2016-1.pdf#page=1) — C, organisme d'essais. Droits **inspiration seule**. Escamillo F1 est la corne jaune lauréate, identifiée comme une variété distincte de Cornito Giallo.

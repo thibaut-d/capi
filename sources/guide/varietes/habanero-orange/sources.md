@@ -1,5 +1,13 @@
 # Sources — habanero-orange
 
+**Lignée relevée** · [Habanero orange](../../../../packages/content/varieties/habanero-orange.json)
+
+**Ce qu'on sait** · *Capsicum chinense* · Péninsule du Yucatán, Mexique, pour l’appellation protégée.
+
+**Semenciers de la fiche** · Tummelsta Chili (2026-09-22) · Chilibaron (2026-09-22) · ChiliLovers.nu (Heat & Smoke AB) (2026-09-22) · Svenskafrön.se (2026-09-22) · Red Dragon Seeds (2026-09-22) · Bjarne's frø og planter (2026-09-22) · Alsagarden (2026-09-22) · Graines de Folie (2026-09-22) · enGraineToi (2026-09-22) · Graines-Semences (2026-09-22) · Sea Spring Seeds (2026-09-22) · South Devon Chilli Farm (2026-09-22) · La Ferme de Sainte Marthe (2026-09-22) · Graines et Bio (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Réputation gustative : patrimoniale et gastronomique — Denominación de Origen « Chile Habanero de la
 Península de Yucatán » (Mexique, 2010) ; arôme floral et fruité « capable d'être distingué des autres
 piments » ; « accompagne la plupart des plats » du Yucatán. Parent de Habanero Mellow (`../habanero-mellow/`)

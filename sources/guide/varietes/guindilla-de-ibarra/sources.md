@@ -1,5 +1,13 @@
 # Sources — Guindilla de Ibarra (piparra)
 
+**Lignée relevée** · [Guindilla de Ibarra](../../../../packages/content/varieties/guindilla-de-ibarra.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Pays basque, zone d'Ibarra, en Guipuscoa ; variété locale améliorée par les agriculteurs
+
+**Semenciers de la fiche** · La Boîte à Graines (2026-11-21)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
 
 Classement dans le guide : **Piments doux à sécher et à moudre** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : 500 – 1 500 SHU. Espèce : *Capsicum annuum*.

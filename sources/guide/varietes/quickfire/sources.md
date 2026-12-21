@@ -1,5 +1,13 @@
 # Sources — quickfire
 
+**Lignée relevée** · [Quickfire](../../../../packages/content/varieties/quickfire.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Royaume-Uni (Tozer Seeds, Surrey)
+
+**Semenciers de la fiche** · Tummelsta Chili (2026-09-22) · Svenskafrön.se (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Fiche technique
 - [Pepper Quickfire F1](https://all-americaselections.org/product/pepper-quickfire/) — All-America Selections, anglais, fiche de lauréat (organisme officiel de concours variétal)
   · Droits : **inspiration seule** (© 2026 All-America Selections)

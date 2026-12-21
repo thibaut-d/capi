@@ -1,5 +1,13 @@
 # Sources — aji-mango
 
+**Lignée relevée** · [Ají Mango](../../../../packages/content/varieties/aji-mango.json)
+
+**Ce qu'on sait** · *Capsicum baccatum* · Origine non établie par les sources.
+
+**Semenciers de la fiche** · Fatalii Seeds (2026-09-22) · Chilibaron (2026-09-22) · ChiliLovers.nu (Heat & Smoke AB) (2026-09-22) · Gorol Chilli (2026-09-22) · Tummelsta Chili (2026-09-22) · Svenskafrön.se (2026-09-22) · CoqHot (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Fiche technique
 - [Aji Mango](https://fataliiseeds.net/product/aji-mango/) — Fatalii Seeds, anglais, fiche technique (fiche produit semencier)
   · Droits : **inspiration seule** (© Fataliiseeds.net, « Copyright 2026 Fataliiseeds.net. All rights reserved »)

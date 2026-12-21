@@ -1,5 +1,13 @@
 # Sources — Aji Monagre
 
+**Lignée relevée** · [Aji Monagre](../../../../packages/content/varieties/aji-monagre.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Équateur
+
+**Semenciers de la fiche** · Fatalii Seeds (2026-11-20) · Bjarne's frø og planter (2026-11-20)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
 
 Classement dans le guide : **Piments doux à rôtir et à farcir** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : à vérifier (Fatalii : mild / medium) SHU. Espèce : *Capsicum annuum*.

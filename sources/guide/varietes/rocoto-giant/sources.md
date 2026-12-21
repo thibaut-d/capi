@@ -1,5 +1,13 @@
 # Sources — Rocoto Giant
 
+**Lignée relevée** · [Rocoto Giant](../../../../packages/content/varieties/rocoto-giant.json)
+
+**Ce qu'on sait** · *Capsicum pubescens*
+
+**Semenciers de la fiche** · Tummelsta Chili (2026-12-14)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Identification des fiches de novembre (2026-12-01)
 
 - [Référence d'identité](https://www.pepperfriends.org/dbpf/lista.asp) — C, collection de référence. Droits **inspiration seule**. La collection Pepperfriends répertorie Rocoto Giant à côté de plusieurs géants nommés. Le registre conserve le nom exact, avec provenance du lot à confirmer.

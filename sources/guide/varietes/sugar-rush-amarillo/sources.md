@@ -1,5 +1,13 @@
 # Sources — sugar-rush-amarillo
 
+**Lignée relevée** · [Sugar Rush Amarillo](../../../../packages/content/varieties/sugar-rush-amarillo.json)
+
+**Ce qu'on sait** · *Capsicum baccatum* · Baccatum Sugar Rush, croisement accidentel en serre ; affiné par Chris Fowler, dit-on
+
+**Semenciers de la fiche** · Fatalii Seeds (2026-09-22) · Red Dragon Seeds (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Images
 - [File:Sugar Rush Peach pepper (Capsicum baccatum).jpg](https://commons.wikimedia.org/wiki/File:Sugar_Rush_Peach_pepper_(Capsicum_baccatum).jpg) — LlewellynTheLast (2026)
   · **Licence : CC BY-SA 4.0** (réutilisable avec attribution)

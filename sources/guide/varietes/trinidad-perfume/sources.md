@@ -1,5 +1,13 @@
 # Sources — trinidad-perfume
 
+**Lignée relevée** · [Trinidad Perfume](../../../../packages/content/varieties/trinidad-perfume.json)
+
+**Ce qu'on sait** · *Capsicum chinense* · Trinité-et-Tobago
+
+**Semenciers de la fiche** · Tummelsta Chili (2026-09-22) · CoqHot (2026-09-22) · Peperhof (2026-09-22) · Svenskafrön.se (2026-09-22) · Red Dragon Seeds (2026-09-22) · South Devon Chilli Farm (2026-09-22) · Bjarne's frø og planter (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Images
 - [File:Trinidad Perfume.jpg](https://commons.wikimedia.org/wiki/File:Trinidad_Perfume.jpg) — Horticulturalist RJ (2015)
   · **Licence : CC BY-SA 4.0** (réutilisable avec attribution)

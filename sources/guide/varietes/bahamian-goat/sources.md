@@ -1,5 +1,13 @@
 # Sources — bahamian-goat
 
+**Lignée relevée** · [Bahamian Goat](../../../../packages/content/varieties/bahamian-goat.json)
+
+**Ce qu'on sait** · *Capsicum chinense* · Bahamas.
+
+**Semenciers de la fiche** · Tummelsta Chili (2026-09-22) · CoqHot (2026-09-22) · Chilibaron (2026-09-22) · Svenskafrön.se (2026-09-22) · Red Dragon Seeds (2026-09-22) · South Devon Chilli Farm (2026-09-22) · Passion Piment — La Maison du Piment (2026-09-22) · Peperhof (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Réputation gustative : cultivateurs et cuisine locale (Bahamas : conch salad) — « fruity and citrusy,
 with obvious notes of lemon », arôme floral à la coupe, souvent présenté comme « l'habanero qui a
 meilleur goût à chaleur égale ». *Capsicum chinense*, 100 000-300 000 SHU (chiffres vendeurs, de

@@ -1,5 +1,13 @@
 # Sources — aji-norteno
 
+**Lignée relevée** · [Aji Norteño](../../../../packages/content/varieties/aji-norteno.json)
+
+**Ce qu'on sait** · *Capsicum baccatum* · Pérou (vallées côtières du nord : Virú, Lambayeque)
+
+**Semenciers de la fiche** · Fatalii Seeds (2026-09-22) · Chilibaron (2026-09-22) · Red Dragon Seeds (2026-09-22) · Bjarne's frø og planter (2026-09-22) · Gorol Chilli (2026-09-22) · Pepperworld Hot Shop (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Fiche technique
 - [Aji Norteño](https://fataliiseeds.net/product/aji-norteno/) — Fatalii Seeds, anglais, fiche technique (fiche produit semencier)
   · Droits : **inspiration seule** (© Fataliiseeds.net, « Copyright 2026 Fataliiseeds.net. All rights reserved »)

@@ -311,3 +311,12 @@ un terme générique ou un lieu seuls ne définissent pas une famille.
 
 Garder cinq liens séparés et 47 membres comptés. Ne réexaminer ce classement
 que sur pièce nouvelle, par exemple une traçabilité des lots ou une génération fixée.
+
+### Contrôle des formes du 21 décembre
+
+Les 21 familles ont 278 liens vers 260 membres distincts. Sur 1 422 fiches,
+comparer les 265 libellés de `forms[].name` aux noms français de ces membres
+après décomposition Unicode, passage en minuscules et retrait de tout caractère
+hors a–z et 0–9. Aucun libellé de forme ne désigne sous cette graphie un
+membre d’une autre fiche. Ce contrôle complète le tri des 26 pistes.
+Il ne détecte pas les synonymes sans ressemblance de nom.

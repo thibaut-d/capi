@@ -1,5 +1,13 @@
 # Sources — Inferno F1
 
+**Lignée relevée** · [Inferno F1](../../../../packages/content/varieties/inferno.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · États-Unis selon Reimer
+
+**Semenciers de la fiche** · Reimer Seeds (2026-12-13)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Relecture du 13 décembre 2026
 
 - [Inferno F1 — Reimer Seeds](https://www.reimerseeds.com/inferno-hot-banana-peppers) — D. Droits **inspiration seule**.

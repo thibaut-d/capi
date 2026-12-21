@@ -1,5 +1,13 @@
 # Sources — Aji Ayuyo
 
+**Lignée relevée** · [Aji Ayuyo](../../../../packages/content/varieties/aji-ayuyo.json)
+
+**Ce qu'on sait** · *Capsicum baccatum* · Pérou ou Bolivie, dans les Andes — les sources divergent
+
+**Semenciers de la fiche** · CoqHot (2026-09-22) · Chilibaron (2026-09-22) · Pepperworld Hot Shop (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
 
 Classement dans le guide : **Chinense et baccatum sans piquant** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : 1 000 – 2 000 SHU. Espèce : *Capsicum baccatum*.

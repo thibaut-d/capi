@@ -1,5 +1,13 @@
 # Sources — Rezha Macedonian
 
+**Lignée relevée** · [Rezha Macedonian](../../../../packages/content/varieties/rezha-macedonian.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Macédoine, montagnes ; selon une source, Macédoine du Nord
+
+**Semenciers de la fiche** · CoqHot (2026-09-22) · Red Dragon Seeds (2026-09-22) · Sow Diverse (2026-09-22) · La Ferme de Sainte Marthe (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
 
 Classement dans le guide : **Piments doux à sécher et à moudre** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : 1 200 – 5 000 SHU. Espèce : *Capsicum annuum*.

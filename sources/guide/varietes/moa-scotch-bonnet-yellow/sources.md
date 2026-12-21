@@ -1,5 +1,13 @@
 # Sources — MOA Scotch Bonnet Yellow
 
+**Lignée relevée** · [MOA Scotch Bonnet Yellow](../../../../packages/content/varieties/moa-scotch-bonnet-yellow.json)
+
+**Ce qu'on sait** · *Capsicum chinense* · Jamaïque
+
+**Semenciers de la fiche** · Chilibaron (2026-12-13)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Identification des fiches de novembre (2026-12-01)
 
 - [Référence d'identité](https://www.reimerseeds.com/scotch-bonnet-moa-yellow-pepper-seeds) — D, semencier. Droits **inspiration seule**. Le nom est documenté dans le commerce. Ce rapprochement ne certifie pas la provenance ministérielle du lot.

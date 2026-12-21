@@ -1,5 +1,13 @@
 # Sources — Anaheim (NuMex Joe E. Parker)
 
+**Lignée relevée** · [Anaheim](../../../../packages/content/varieties/anaheim.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Californie, États-Unis, issue du groupe des piments du Nouveau-Mexique.
+
+**Semenciers de la fiche** · Tummelsta Chili (2026-09-22) · CoqHot (2026-09-22) · Chilibaron (2026-09-22) · Svenskafrön.se (2026-12-13) · Red Dragon Seeds (2026-12-13) · South Devon Chilli Farm (2026-12-13) · Sow Diverse (2026-12-13) · Bjarne's frø og planter (2026-09-22) · Rühlemann's (2026-09-22) · Grelin Graines (2026-09-22) · Graines de Folie (2026-09-22) · La Bonne Graine (2026-09-22) · Graines Baumaux (2026-12-13)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
 
 Classement dans le guide : **Piments doux à sécher et à moudre** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : 500 – 2 500 SHU. Espèce : *Capsicum annuum*.

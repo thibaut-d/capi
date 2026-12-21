@@ -1,5 +1,13 @@
 # Sources — sugar-rush-peach
 
+**Lignée relevée** · [Sugar Rush Peach](../../../../packages/content/varieties/sugar-rush-peach.json)
+
+**Ce qu'on sait** · *Capsicum baccatum* · Pays de Galles, selon la plupart ; Royaume-Uni ou Pérou selon d'autres
+
+**Semenciers de la fiche** · Fatalii Seeds (2026-11-20) · Tummelsta Chili (2026-11-20) · Svenskafrön.se (2026-11-20) · CoqHot (2026-11-20) · Chilibaron (2026-11-20) · Peperhof (2026-11-20) · ChiliLovers.nu (Heat & Smoke AB) (2026-11-20) · Red Dragon Seeds (2026-11-20) · Gorol Chilli (2026-11-20) · Passion Piment — La Maison du Piment (2026-11-20) · La Boîte à Graines (2026-11-20) · Graines de Folie (2026-11-20) · Ferme du Bois Taillis (2026-11-20)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Réputation gustative : cultivateurs — sélection récente de Chris Fowler (Welsh Dragon Chilli, pays de
 Galles) issue d'un croisement accidentel, « intensely fruity and sweet before the heat », très
 productive et haute. Lignée : même famille que Sugar Rush Amarillo / Cream / Stripey (dossiers

@@ -1,5 +1,13 @@
 # Sources — Aji Calabaza
 
+**Lignée relevée** · [Aji Calabaza](../../../../packages/content/varieties/aji-calabaza.json)
+
+**Ce qu'on sait** · *Capsicum baccatum* · États-Unis : variété créée en 2014 par Pepperlover (CoqHot : « créée en 2014 par Pepperlover aux États-Unis »)
+
+**Semenciers de la fiche** · CoqHot (2026-11-21)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
 
 Classement dans le guide : **Chinense et baccatum sans piquant** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : 800 – 2 000 SHU. Espèce : *Capsicum baccatum*.

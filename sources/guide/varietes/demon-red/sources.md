@@ -1,5 +1,13 @@
 # Sources — Demon Red
 
+**Lignée relevée** · [Demon Red](../../../../packages/content/varieties/demon-red.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Mexique selon une source ; piment de style thaï
+
+**Semenciers de la fiche** · Victoriana Nursery Gardens (2026-09-22) · Pepperworld Hot Shop (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Dossier ouvert le 2026-09-19 par l'axe « fenêtre sans LED » ; les autres angles (identité, goût, culture générale) restent à documenter.
 
 <!-- window-production:start -->

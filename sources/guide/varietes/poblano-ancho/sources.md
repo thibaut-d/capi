@@ -1,5 +1,13 @@
 # Sources — poblano-ancho
 
+**Lignée relevée** · [Poblano (Ancho)](../../../../packages/content/varieties/poblano-ancho.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Puebla, Mexique (Wikipédia ; Tummelsta Chili : « state of Puebla » ; CoqHot ; Inferno Peppers : « Puebla, Mexique » ; Alsagarden : « vallée de Puebla »)
+
+**Semenciers de la fiche** · Tummelsta Chili (2026-09-22) · CoqHot (2026-09-22) · Svenskafrön.se (2026-09-22) · South Devon Chilli Farm (2026-09-22) · Bjarne's frø og planter (2026-09-22) · Inferno Peppers (2026-09-22) · Peperhof (2026-09-22) · Red Dragon Seeds (2026-09-22) · Chilibaron (2026-09-22) · Victoriana Nursery Gardens (2026-09-22) · Alsagarden (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Réputation gustative : gastronomique (cuisine mexicaine — chiles rellenos, chiles en nogada, mole ;
 ancho = poblano séché). *Capsicum annuum*, doux. Voir aussi la section « Variétés du Mexique et
 d'Amérique centrale » de `../sources.md`.

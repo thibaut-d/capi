@@ -1,5 +1,13 @@
 # Sources — peron
 
+**Lignée relevée** · [Rocoto Peron](../../../../packages/content/varieties/peron.json)
+
+**Ce qu'on sait** · *Capsicum pubescens*
+
+**Semenciers de la fiche** · Fatalii Seeds (2026-11-21)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 **Aucune source fiable trouvée le 2026-09-19.** « Rocoto Peron » (« 30-60k SHU, 80-120 cm » dans la
 fiche brouillon « Guide des 12 rocotos d'exception ») n'apparaît chez aucun semencier ni dans les
 sources péruviennes réunies pour le rocoto (INIA, Frontiers 2025, Salas-Zeta 2026). Le nom évoque

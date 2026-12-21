@@ -3,7 +3,7 @@
     "fr": "Référentiel unique des identifiants de fiches variété"
   },
   "version": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-21",
   "rules": [
     "Un identifiant = le slug du dossier sources/guide/varietes/<slug>/ ; c'est la clé de toutes les preuves, de tous les scores et, demain, des fichiers content/varieties/<id>.json.",
     "Toute autre écriture rencontrée (autre session, autre axe) est un alias déclaré ici ; les moteurs d'axes canonicalisent les alias à la lecture ; un identifiant absent du référentiel fait échouer scripts/check-variety-ids.mjs.",
@@ -1426,9 +1426,13 @@
     },
     "siberian-indoor-pepper": {
       "name": "Siberian Indoor Pepper",
-      "aliases": [],
+      "aliases": [
+        "sibirischer-hauspaprika",
+        "siberian-house",
+        "organic-siberian-house"
+      ],
       "folder": true,
-      "priority": 3
+      "priority": 2
     },
     "sivri-biber": {
       "name": "Sivri Biber",
@@ -1894,25 +1898,19 @@
     },
     "big-mustard-mama": {
       "name": "Big Mustard Mama",
-      "aliases": [
-        "big-mama"
-      ],
+      "aliases": [],
       "folder": true,
       "priority": 1
     },
     "big-red-mama": {
       "name": "Big Red Mama",
-      "aliases": [
-        "big-mama"
-      ],
+      "aliases": [],
       "folder": true,
       "priority": 1
     },
     "big-yellow-mama": {
       "name": "Big Yellow Mama",
-      "aliases": [
-        "big-mama"
-      ],
+      "aliases": [],
       "folder": true,
       "priority": 1
     },
@@ -2444,7 +2442,6 @@
       "aliases": [
         "jamaica-hot",
         "jamaican-yellow-mushroom",
-        "jamaican-mushroom",
         "yellow-mushroom"
       ],
       "folder": true,
@@ -2461,7 +2458,6 @@
     "jays-peach-ghost-scorpion": {
       "name": "Jay's Peach Ghost Scorpion",
       "aliases": [
-        "jay-s-ghost-scorpion",
         "peach-ghost-jami"
       ],
       "folder": true,
@@ -2479,7 +2475,6 @@
     "jays-red-ghost-scorpion": {
       "name": "Jay's Red Ghost Scorpion",
       "aliases": [
-        "jay-s-ghost-scorpion",
         "jays-ghost-scorpion",
         "jay-apos-s-ghost-scorpion",
         "jais-ghost-scorpion"
@@ -5594,9 +5589,7 @@
     },
     "giant-orange-scorpion": {
       "name": "Giant Orange Scorpion",
-      "aliases": [
-        "giant-scorpion"
-      ],
+      "aliases": [],
       "folder": true,
       "priority": 3
     },
@@ -5610,9 +5603,7 @@
     },
     "giant-white-scorpion": {
       "name": "Giant White Scorpion",
-      "aliases": [
-        "giant-scorpion"
-      ],
+      "aliases": [],
       "folder": true,
       "priority": 1
     },
@@ -5626,9 +5617,7 @@
     },
     "giant-yellow-scorpion": {
       "name": "Giant Yellow Scorpion",
-      "aliases": [
-        "giant-scorpion"
-      ],
+      "aliases": [],
       "folder": true,
       "priority": 3
     },
@@ -6099,7 +6088,6 @@
     "jamaican-red-mushroom": {
       "name": "Jamaican Red Mushroom",
       "aliases": [
-        "jamaican-mushroom",
         "jamaican-red-red-mushroom"
       ],
       "folder": true,
@@ -8953,15 +8941,6 @@
       "aliases": [],
       "folder": true,
       "priority": 3
-    },
-    "sibirischer-hauspaprika": {
-      "name": "Sibirischer Hauspaprika",
-      "aliases": [
-        "siberian-house",
-        "organic-siberian-house"
-      ],
-      "folder": true,
-      "priority": 2
     },
     "sigaretta-di-bergamo": {
       "name": "Sigaretta di Bergamo",

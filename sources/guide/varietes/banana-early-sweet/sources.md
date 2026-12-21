@@ -1,5 +1,13 @@
 # Sources — Banana Early Sweet
 
+**Lignée relevée** · [Banana Early Sweet](../../../../packages/content/varieties/banana-early-sweet.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Hongrie, selon Kokopelli
+
+**Semenciers de la fiche** · Kokopelli (2026-12-13)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Identification des fiches de novembre (2026-12-01)
 
 - [Kokopelli](https://kokopelli-semences.fr/fr/p/P5029-Banana-Early-Sweet) — D, conservateur et semencier. Droits **inspiration seule**. Le nom exact du visuel correspond au lot P5029. La source ne démontre pas une identité avec l'entrée Sweet Banana déjà présente.

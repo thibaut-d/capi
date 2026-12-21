@@ -1,5 +1,13 @@
 # Sources — de-bresse
 
+**Lignée relevée** · [Piment de Bresse](../../../../packages/content/varieties/de-bresse.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Bresse, probablement cultivé à Romenay depuis le XVIe siècle, origine incertaine
+
+**Semenciers de la fiche** · CoqHot (2026-09-22) · Graines et Bio (2026-09-22) · Grelin Graines (2026-09-22) · Graines de Folie (2026-09-22) · La Ferme de Sainte Marthe (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Guides et articles
 - [Piment Fort Rouge/De Mi-Saison De Bresse](https://kokopelli-semences.com/en/p/de-bresse-fort-mid-season-pepper) — Kokopelli, anglais, fiche technique (semencier)
   · Droits : **inspiration seule** (© Kokopelli)

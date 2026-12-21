@@ -1,5 +1,13 @@
 # Sources — aji-delight
 
+**Lignée relevée** · [Aji Delight](../../../../packages/content/varieties/aji-delight.json)
+
+**Ce qu'on sait** · *Capsicum baccatum*
+
+**Semenciers de la fiche** · Fatalii Seeds (2026-09-22) · Kwekerij KWEEK (2026-09-22) · Graines de Folie (2026-09-22) · Ferme du Bois Taillis (2026-09-22) · La Ferme de Sainte Marthe (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Fiche technique
 - [Aji Delight](https://fataliiseeds.net/product/aji-delight/) — Fatalii Seeds, anglais, fiche technique (fiche produit semencier)
   · Droits : **inspiration seule** (© Fataliiseeds.net, « Copyright 2026 Fataliiseeds.net. All rights reserved »)

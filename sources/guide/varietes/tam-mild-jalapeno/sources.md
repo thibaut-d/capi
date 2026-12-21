@@ -1,5 +1,13 @@
 # Sources — tam-mild-jalapeno
 
+**Lignée relevée** · [TAM Jalapeño](../../../../packages/content/varieties/tam-mild-jalapeno.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · États-Unis, développé à la Texas A&M University (Semillas.de : « Sie stammt aus den USA »)
+
+**Semenciers de la fiche** · Chilibaron (2026-11-21) · ChiliLovers.nu (Heat & Smoke AB) (2026-11-21) · Bjarne's frø og planter (2026-11-21) · Semillas.de (ex-Semillas La Palma) (2026-11-21) · Red Dragon Seeds (2026-11-21)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Jalapeño à faible piquant de Texas A&M (Villalon), puis « TAM Mild Jalapeño II » (Crosby et
 Villalon, 2002) multirésistant aux virus. *Capsicum annuum*. Climat de naissance : zone 12
 (College Station, golfe du Mexique).

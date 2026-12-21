@@ -1,5 +1,13 @@
 # Sources — peppadew
 
+**Lignée relevée** · [Peppadew](../../../../packages/content/varieties/peppadew.json)
+
+**Ce qu'on sait** · *Capsicum baccatum* · Afrique du Sud, années 1990 ; une source dit trouvée au Malawi
+
+**Semenciers de la fiche** · Tummelsta Chili (2026-09-22) · Svenskafrön.se (2026-09-22) · Red Dragon Seeds (2026-09-22) · Bjarne's frø og planter (2026-09-22) · Gorol Chilli (2026-09-22) · ChilliChump Seeds (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Images
 - [File:Peppadew.jpg](https://commons.wikimedia.org/wiki/File:Peppadew.jpg) — Biozinc (2008)
   · **Licence : CC BY 3.0** (réutilisable avec attribution)

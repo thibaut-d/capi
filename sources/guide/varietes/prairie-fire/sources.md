@@ -1,5 +1,13 @@
 # Sources — prairie-fire
 
+**Lignée relevée** · [Prairie Fire](../../../../packages/content/varieties/prairie-fire.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Sélection horticole ; obtenteur et lieu d’origine non documentés dans les sources lues.
+
+**Semenciers de la fiche** · Sea Spring Seeds (2026-09-22) · ChilliChump Seeds (2026-09-22) · Bjarne's frø og planter (2026-09-22) · Victoriana Nursery Gardens (2026-09-22) · La Bonne Graine (2026-09-22) · enGraineToi (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Images
 - [File:Praire fire plant fleur.JPG](https://commons.wikimedia.org/wiki/File:Praire_fire_plant_fleur.JPG) — Léna (2011)
   · **Licence : CC BY 3.0** (réutilisable avec attribution)

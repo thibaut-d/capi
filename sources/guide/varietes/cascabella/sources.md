@@ -1,5 +1,13 @@
 # Sources — cascabella
 
+**Lignée relevée** · [Cascabella](../../../../packages/content/varieties/cascabella.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Mexique, ou Californie vers 1950 selon une source
+
+**Semenciers de la fiche** · Tummelsta Chili (2026-11-20) · Svenskafrön.se (2026-11-20) · Kokopelli (2026-11-20)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Images
 - [File:Pickled Cascabella Peppers.jpg](https://commons.wikimedia.org/wiki/File:Pickled_Cascabella_Peppers.jpg) — Lexi Mattick (Kognise, 2026)
   · **Licence : CC BY 4.0** (réutilisable avec attribution)

@@ -16,10 +16,18 @@ const STAB = { f1: 'hybride F1', selection: 'sélection en cours', unstable: 'in
 const slugify = (k) => k.replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 const tc = (s) => s.replace(/\b([a-z])/g, (c) => c.toUpperCase()).replace(/\b(De|Da|Del|Di)\b/g, (m) => m.toLowerCase()).replace(/Numex/g, 'NuMex').replace(/\bCgn\b/g, 'CGN').replace(/\bKs\b/g, 'KS');
 
+// Le relevé précède certaines fusions. Ne pas recréer un ancien dossier ni
+// attribuer à une seule lignée un nom commun à plusieurs sélections.
+const ids = JSON.parse(fs.readFileSync('docs/content/variety-ids.json', 'utf8')).ids;
+const reserved = new Set([
+  ...Object.values(ids).flatMap(entry => entry.aliases ?? []),
+  ...JSON.parse(fs.readFileSync('docs/content/varieties-excluded.json', 'utf8')).names.map(entry => entry.slug),
+]);
 let created = 0, skipped = 0;
 for (const r of L.lineages) {
   if (r.known === 'form' || r.supplierCount < min) continue;   // les formes vont dans la fiche parente
   const slug = slugify(r.key);
+  if (reserved.has(slug)) { skipped++; continue; }
   if (r.known === 'id' && r.id !== slug) continue;              // même lignée qu'un identifiant écrit autrement : pas de doublon
   const dir = path.join('sources/guide/varietes', slug);
   if (fs.existsSync(dir)) { skipped++; continue; }

@@ -1,5 +1,13 @@
 # Sources — datil
 
+**Lignée relevée** · [Datil](../../../../packages/content/varieties/datil.json)
+
+**Ce qu'on sait** · *Capsicum chinense* · Saint Augustine, Floride ; origine débattue : colons minorquins ou Cuba
+
+**Semenciers de la fiche** · Tummelsta Chili (2026-09-22) · ChilliChump Seeds (2026-09-22) · Svenskafrön.se (2026-09-22) · Red Dragon Seeds (2026-09-22) · Bjarne's frø og planter (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Réputation gustative : patrimoniale (Arche du goût Slow Food, « traditional centerpiece of Old Florida
 cuisine », plante officielle du comté de St. Johns) et cultivateurs (« sweeter and fruitier than the
 similar habanero »). *Capsicum chinense*, 100 000-300 000 SHU.

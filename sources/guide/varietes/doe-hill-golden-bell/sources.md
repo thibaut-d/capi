@@ -1,5 +1,13 @@
 # Sources — Doe Hill Golden Bell
 
+**Lignée relevée** · [Doe Hill Golden Bell](../../../../packages/content/varieties/doe-hill-golden-bell.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Comté de Highland, Virginie, États-Unis
+
+**Semenciers de la fiche** · Kokopelli (2026-12-14)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Identification des fiches de novembre (2026-12-01)
 
 - [Southern Exposure Seed Exchange](https://seedracks.southernexposure.com/products/doe-hill-golden-bell-pepper-frying-seed-packet) — D, réseau de semenciers. Droits **inspiration seule**. La fiche commerciale identifie précisément Doe Hill Golden Bell.

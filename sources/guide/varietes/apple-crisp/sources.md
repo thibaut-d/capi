@@ -1,5 +1,13 @@
 # Sources — Apple Crisp
 
+**Lignée relevée** · [Apple Crisp](../../../../packages/content/varieties/apple-crisp.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Trouvé dans un jardin ouvrier de Londres
+
+**Semenciers de la fiche** · Sea Spring Seeds (2026-09-22) · Red Dragon Seeds (2026-09-22) · South Devon Chilli Farm (2026-09-22) · Victoriana Nursery Gardens (2026-09-22) · Ferme du Bois Taillis (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
 
 Classement dans le guide : **Piments doux à rôtir et à farcir** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : ≈ 400 SHU. Espèce : *Capsicum annuum*.

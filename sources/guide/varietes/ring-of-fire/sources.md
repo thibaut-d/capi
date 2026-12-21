@@ -1,5 +1,13 @@
 # Sources — ring-of-fire
 
+**Lignée relevée** · [Ring Of Fire](../../../../packages/content/varieties/ring-of-fire.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Sélection horticole britannique.
+
+**Semenciers de la fiche** · Tummelsta Chili (2026-09-22) · ChilliChump Seeds (2026-09-22) · ChiliLovers.nu (Heat & Smoke AB) (2026-09-22) · Svenskafrön.se (2026-09-22) · Red Dragon Seeds (2026-09-22) · South Devon Chilli Farm (2026-09-22) · Bjarne's frø og planter (2026-09-22) · Kwekerij KWEEK (2026-09-22) · Gorol Chilli (2026-09-22) · Victoriana Nursery Gardens (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Cayenne précoce et costaud (70 000–90 000 SHU), « always the first hot chilli to ripen » chez South Devon : la variété de plein champ des producteurs britanniques et belges (Kwekerij KWEEK la cultive dehors sans serre). *Capsicum annuum*.
 
 Meilleures ventes (2026-09-19, tri « popularité » lu, détail dans `docs/content/seed-bestsellers.json`) : South Devon n° 4, ChilliChump n° 9 ; n° 1 du catalogue KWEEK.

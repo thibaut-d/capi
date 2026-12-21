@@ -1,5 +1,13 @@
 # Sources — cayenne
 
+**Lignée relevée** · [Cayenne](../../../../packages/content/varieties/cayenne.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Amérique du Sud ; la forme italienne est cultivée en Calabre depuis plusieurs siècles.
+
+**Semenciers de la fiche** · Fatalii Seeds (2026-09-22) · Tummelsta Chili (2026-09-22) · CoqHot (2026-09-22) · Chilibaron (2026-09-22) · Peperhof (2026-09-22) · ChiliLovers.nu (Heat & Smoke AB) (2026-09-22) · Svenskafrön.se (2026-09-22) · Red Dragon Seeds (2026-09-22) · Semillas.de (ex-Semillas La Palma) (2026-09-22) · Sow Diverse (2026-09-22) · Bjarne's frø og planter (2026-09-22) · Victoriana Nursery Gardens (2026-09-22) · DiavoloPiccante (2026-09-22) · Rühlemann's (2026-09-22) · Alsagarden (2026-09-22) · Graines de Folie (2026-09-22) · South Devon Chilli Farm (2026-09-22) · Boutique Végétale (2026-09-22) · La Boîte à Graines (2026-09-22) · Mille Variétés Anciennes (2026-09-22) · Willemse France (2026-09-22) · Graines de Style (2026-09-22) · enGraineToi (2026-09-22) · Graines et Bio (2026-09-22) · La Bonne Graine (2026-09-22) · Ferme du Bois Taillis (2026-09-22) · Graines Baumaux (2026-09-22) · Sea Spring Seeds (2026-09-22) · Passion Piment — La Maison du Piment (2026-09-22) · Gorol Chilli (2026-09-22) · Pepperworld Hot Shop (2026-09-22) · Kwekerij KWEEK (2026-09-22) · Inferno Peppers (2026-09-22) · ChilliChump Seeds (2026-09-22) · Graines-Semences (2026-09-22) · La Ferme de Sainte Marthe (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Images
 - [File:Large Cayenne.jpg](https://commons.wikimedia.org/wiki/File:Large_Cayenne.jpg) — André Karwath (Aka, 2004)
   · **Licence : CC BY-SA 2.5** (réutilisable avec attribution)

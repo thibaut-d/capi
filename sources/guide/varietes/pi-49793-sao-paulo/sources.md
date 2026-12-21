@@ -1,5 +1,13 @@
 # Sources — pi-49793-sao-paulo
 
+**Lignée relevée** · [PI 49793 Sao Paulo](../../../../packages/content/varieties/pi-49793-sao-paulo.json)
+
+**Ce qu'on sait** · *Capsicum baccatum* · Région de São Paulo, selon Tummelsta Chili et Svenskafrön. L’origine reste à confirmer.
+
+**Semenciers de la fiche** · Tummelsta Chili (2026-11-20) · Svenskafrön.se (2026-11-20)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 **Pi 49793 Sao Paulo** — lignée relevée le 2026-09-20 dans les catalogues de **2 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 2 — spécialité** (2 producteurs).
 Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : 30,000-50,000 Scoville (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
 

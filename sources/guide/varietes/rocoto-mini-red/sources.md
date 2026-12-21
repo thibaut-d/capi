@@ -1,5 +1,13 @@
 # Sources — rocoto-mini-red
 
+**Lignée relevée** · [Rocoto Mini Red](../../../../packages/content/varieties/rocoto-mini-red.json)
+
+**Ce qu'on sait** · *Capsicum pubescens* · Hautes terres d'Amérique du Sud, principalement la Bolivie et le Pérou (Alsagarden : « principalement de Bolivie et du Pérou »)
+
+**Semenciers de la fiche** · Alsagarden (2026-11-21)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Images
 - [File:Rocoto.jpg](https://commons.wikimedia.org/wiki/File:Rocoto.jpg) — Sebastian Aguilar (DrCooling, 2008)
   · **Licence : CC BY-SA 4.0** (l'auteur propose aussi 3.0/2.5/2.0/1.0 et GFDL — réutilisable avec attribution)

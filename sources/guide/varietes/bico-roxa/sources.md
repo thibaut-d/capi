@@ -1,5 +1,13 @@
 # Sources — bico-roxa
 
+**Lignée relevée** · [Bico Roxa](../../../../packages/content/varieties/bico-roxa.json)
+
+**Ce qu'on sait** · *Capsicum chinense* · Brésil, croisement de Biquinho et de Pimenta Bode Roxa ou de Chupetinho
+
+**Semenciers de la fiche** · Chilibaron (2026-11-21) · Fatalii Seeds (2026-11-21) · Pepper Joe's (2026-11-21)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Petit *Capsicum chinense* brésilien à feuillage pourpre-noir, fruits de 2-3 cm passant du noir
 au pourpre, à l'orange puis au rouge, 1 000-12 000 SHU annoncés ; donné par les revendeurs comme
 croisement Biquinho × Chupetinho ; plante compacte (≈ 60 cm) pour le pot ; poudre très aromatique.

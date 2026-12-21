@@ -1,5 +1,13 @@
 # Sources — Peruvian White Habanero
 
+**Lignée relevée** · [Peruvian White Habanero](../../../../packages/content/varieties/peruvian-white-habanero.json)
+
+**Ce qu'on sait** · *Capsicum chinense* · Pérou (Gorol : « Odrůda pochází z Peru » ; Bjarne's : « Stammer fra Peru » ; Ferme du Bois Taillis : « originaire du Pérou »)
+
+**Semenciers de la fiche** · Chilibaron (2026-11-21) · Bjarne's frø og planter (2026-11-21) · Gorol Chilli (2026-11-21) · ChiliLovers.nu (Heat & Smoke AB) (2026-11-21) · Ferme du Bois Taillis (2026-11-21)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Dossier ouvert le 2026-09-19 par l'axe « fenêtre sans LED » ; les autres angles (identité, goût, culture générale) restent à documenter.
 
 <!-- window-production:start -->

@@ -1,5 +1,13 @@
 # Sources — rocopica
 
+**Lignée relevée** · [Rocopica Cross, Large](../../../../packages/content/varieties/rocopica.json)
+
+**Ce qu'on sait** · *Capsicum pubescens* · Croisement entre le Rocopica (C cardenasii x C. pubescens) et un rocoto (C. pubescens) (Fatalii Seeds : « cross between Rocopica (C cardenasii x C. pubescens) and Rocoto (C. pubescens) »)
+
+**Semenciers de la fiche** · Fatalii Seeds (2026-11-21)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Identité (2026-09-19)
 
 Hybride interspécifique *C. cardenasii* × *C. pubescens* (Fatalii, Finlande), fertile parce que les deux

@@ -1,5 +1,13 @@
 # Sources — peter-pepper
 
+**Lignée relevée** · [Peter Pepper](../../../../packages/content/varieties/peter-pepper.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Origine inconnue ; cultivée surtout dans l'est du Texas et en Louisiane
+
+**Semenciers de la fiche** · Fatalii Seeds (2026-09-22) · Tummelsta Chili (2026-09-22) · CoqHot (2026-09-22) · Chilibaron (2026-09-22) · ChiliLovers.nu (Heat & Smoke AB) (2026-09-22) · Svenskafrön.se (2026-09-22) · Red Dragon Seeds (2026-09-22) · Bjarne's frø og planter (2026-09-22) · Victoriana Nursery Gardens (2026-09-22) · DiavoloPiccante (2026-09-22) · Pepperworld Hot Shop (2026-09-22) · Graines Baumaux (2026-09-22) · Passion Piment — La Maison du Piment (2026-09-22) · Ferme du Bois Taillis (2026-09-22) · Gorol Chilli (2026-09-22) · La Ferme de Sainte Marthe (2026-09-22) · Boutique Végétale (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Heirloom du sud des États-Unis (est du Texas, Louisiane), popularisé par H. W. Alfrey (Knoxville) : fruits 7–10 cm très plissés, à la forme fameuse, chair fine qui sèche vite, piquant de serrano/cayenne (≈ 10 000–20 000 SHU). *Capsicum annuum*, plant trapu et productif, facile. Vendu pour la blague, gardé pour la poudre.
 
 Meilleures ventes (2026-09-19, tri « popularité » lu, détail dans `docs/content/seed-bestsellers.json`) : Fatalii n° 20, ChiliLovers n° 8 ; CoqHot n° 29.

@@ -1,5 +1,13 @@
 # Sources — bhut-jolokia
 
+**Lignée relevée** · [Bhut Jolokia](../../../../packages/content/varieties/bhut-jolokia.json)
+
+**Ce qu'on sait** · *Capsicum chinense* · Assam, nord-est de l’Inde.
+
+**Semenciers de la fiche** · Fatalii Seeds (2026-09-22) · Tummelsta Chili (2026-09-22) · CoqHot (2026-09-22) · Chilibaron (2026-09-22) · Peperhof (2026-09-22) · ChiliLovers.nu (Heat & Smoke AB) (2026-09-22) · Svenskafrön.se (2026-09-22) · Red Dragon Seeds (2026-09-22) · South Devon Chilli Farm (2026-09-22) · Bjarne's frø og planter (2026-09-22) · Victoriana Nursery Gardens (2026-09-22) · DiavoloPiccante (2026-09-22) · Rühlemann's (2026-09-22) · Gorol Chilli (2026-09-22) · Boutique Végétale (2026-09-22) · Graines de Folie (2026-09-22) · Ferme du Bois Taillis (2026-09-22) · Graines Baumaux (2026-09-22) · Pepperworld Hot Shop (2026-09-22) · Passion Piment — La Maison du Piment (2026-09-22) · Alsagarden (2026-09-22) · Graines-Semences (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Images
 - [File:Naga Jolokia Peppers.jpg](https://commons.wikimedia.org/wiki/File:Naga_Jolokia_Peppers.jpg) — Gannon anjo (2006, Tezpur, Assam, Inde)
   · **Licence : domaine public** (réutilisable, aucune attribution requise)

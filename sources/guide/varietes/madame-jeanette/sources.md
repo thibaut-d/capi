@@ -1,5 +1,13 @@
 # Sources — madame-jeanette
 
+**Lignée relevée** · [Madame Jeanette](../../../../packages/content/varieties/madame-jeanette.json)
+
+**Ce qu'on sait** · *Capsicum chinense* · Suriname.
+
+**Semenciers de la fiche** · Fatalii Seeds (2026-09-22) · CoqHot (2026-09-22) · Peperhof (2026-09-22) · ChiliLovers.nu (Heat & Smoke AB) (2026-09-22) · Svenskafrön.se (2026-09-22) · Red Dragon Seeds (2026-09-22) · Bjarne's frø og planter (2026-09-22) · Gorol Chilli (2026-09-22) · Pepperworld Hot Shop (2026-09-22) · Ferme du Bois Taillis (2026-09-22) · Graines Baumaux (2026-09-22) · Boutique Végétale (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Piment jaune du Suriname, pilier de la cuisine surinamaise et donc des marchés belge et néerlandais (Peperhof en vend quatre formes dans son top 10). *Capsicum chinense*, 125 000–325 000 SHU (niveau habanero), fruité et légèrement sucré.
 
 Meilleures ventes (2026-09-19, tri « popularité » lu, détail dans `docs/content/seed-bestsellers.json`) : Fatalii n° 7 ; Peperhof n° 4, 5 et 7 (cuisine surinamaise au Benelux).

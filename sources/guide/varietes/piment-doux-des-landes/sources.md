@@ -1,5 +1,13 @@
 # Sources — piment-doux-des-landes
 
+**Lignée relevée** · [Piment doux des Landes](../../../../packages/content/varieties/piment-doux-des-landes.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Sud-Ouest de la France : Pays basque ou Landes, selon les sources
+
+**Semenciers de la fiche** · Graines de Style (2026-09-22) · La Bonne Graine (2026-09-22) · Ferme du Bois Taillis (2026-09-22) · Grelin Graines (2026-09-22) · Sow Diverse (2026-09-22) · Mille Variétés Anciennes (2026-09-22) · Graines et Bio (2026-09-22) · Willemse France (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Poivron doux très long du Sud-Ouest, ancienne variété d'origine basque malgré son nom, 15-22 cm,
 peau fine, précoce et productif ; base de la piperade avec le piment d'Espelette. *Capsicum
 annuum*. Climat de naissance : zone 3 (côte basque et Landes), variété de terroir.

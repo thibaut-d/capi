@@ -1,5 +1,13 @@
 # Sources — peperone-di-senise
 
+**Lignée relevée** · [Peperone di Senise](../../../../packages/content/varieties/peperone-di-senise.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Senise et communes voisines de Basilicate, vallées du Sinni et de l'Agri
+
+**Semenciers** · Aucun renseigné dans la fiche.
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Réputation gustative : patrimoniale — IGP « Peperone di Senise » (Basilicate, règlement CE 1263/96) ;
 chair fine, peu d'eau, « sapore dolce » ; base du peperone crusco (séché en « serte », frit croustillant)
 et de la poudre « zafaran ». *Capsicum annuum*, doux.

@@ -1,5 +1,13 @@
 # Sources — bolivian-rainbow
 
+**Lignée relevée** · [Bolivian Rainbow](../../../../packages/content/varieties/bolivian-rainbow.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Bolivie.
+
+**Semenciers de la fiche** · Fatalii Seeds (2026-09-22) · Tummelsta Chili (2026-09-22) · Sea Spring Seeds (2026-09-22) · CoqHot (2026-09-22) · Chilibaron (2026-09-22) · ChiliLovers.nu (Heat & Smoke AB) (2026-09-22) · Svenskafrön.se (2026-09-22) · Bjarne's frø og planter (2026-09-22) · Victoriana Nursery Gardens (2026-09-22) · Gorol Chilli (2026-09-22) · Boutique Végétale (2026-09-22) · Ferme du Bois Taillis (2026-09-22) · Alsagarden (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Piment d'ornement comestible bolivien : plant compact 40–60 cm à feuillage et fleurs teintés de violet, petits fruits dressés 2 cm qui passent du violet au crème, jaune, orange et rouge — plusieurs couleurs en même temps. *Capsicum annuum*. Le piquant diverge fortement selon le vendeur (20 000–30 000 SHU chez ChiliLovers, ≈ 62 000 chez Sea Spring) : à trancher.
 
 Meilleures ventes (2026-09-19, tri « popularité » lu, détail dans `docs/content/seed-bestsellers.json`) : ChiliLovers n° 6, Sea Spring n° 16 ; CoqHot n° 96.

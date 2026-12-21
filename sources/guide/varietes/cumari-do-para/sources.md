@@ -1,5 +1,13 @@
 # Sources — cumari-do-para
 
+**Lignée relevée** · [Cumari do Pará](../../../../packages/content/varieties/cumari-do-para.json)
+
+**Ce qu'on sait** · *Capsicum chinense* · Nord du Brésil, Pará ; ou surtout Minas Gerais selon une source
+
+**Semenciers de la fiche** · Chilibaron (2026-09-22) · Bjarne's frø og planter (2026-09-22) · CoqHot (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Réputation gustative : cultivateurs (« chili pepper powder made for kings », Fatalii) et patrimoniale
 pour la cumari brésilienne au sens large (Arche du goût Slow Food, Goiás). Attention : « cumari » désigne
 au Brésil plusieurs piments (cumari-do-Pará *C. chinense* jaune ; cumari verdadeira *C. baccatum* var.

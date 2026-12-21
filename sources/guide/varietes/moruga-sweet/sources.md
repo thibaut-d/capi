@@ -1,5 +1,13 @@
 # Sources — Moruga Sweet
 
+**Lignée relevée** · [Moruga Sweet](../../../../packages/content/varieties/moruga-sweet.json)
+
+**Ce qu'on sait** · *Capsicum chinense* · Forme douce du Moruga Scorpion, trouvée par Chris Fowler, ou hybride d'amateurs
+
+**Semenciers de la fiche** · Red Dragon Seeds (2026-09-22) · South Devon Chilli Farm (2026-09-22) · Gorol Chilli (2026-09-22) · Fatalii Seeds (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
 
 Classement dans le guide : **Chinense et baccatum sans piquant** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : faible (Fatalii) SHU. Espèce : *Capsicum chinense*.

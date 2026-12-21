@@ -1,5 +1,13 @@
 # Sources — Melrose
 
+**Lignée relevée** · [Melrose](../../../../packages/content/varieties/melrose.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · D’Italie à Melrose Park, dans l’Illinois. Baker Creek cite la Calabre et Terroir Seeds, la Campanie.
+
+**Semenciers de la fiche** · Baker Creek Heirloom Seeds (2026-12-13)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Identification des fiches de novembre (2026-12-01)
 
 - [Terroir Seeds](https://www.underwoodgardens.com/downloads/catalog/Catalog_2014.pdf#page=60) — D, catalogue de semences. Droits **inspiration seule**. Le catalogue distingue Melrose comme piment italien à frire transmis à Melrose Park, en Illinois.

@@ -1,5 +1,13 @@
 # Sources — Feher Ozon
 
+**Lignée relevée** · [Feher Ozon](../../../../packages/content/varieties/feher-ozon.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Hongrie ; variété ancienne des régions de paprika de Szeged et Kalocsa
+
+**Semenciers de la fiche** · Tummelsta Chili (2026-09-22) · Svenskafrön.se (2026-09-22) · enGraineToi (2026-09-22) · Ferme du Bois Taillis (2026-09-22) · Bjarne's frø og planter (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
 
 Classement dans le guide : **Piments doux à sécher et à moudre** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : ≈ 500 SHU. Espèce : *Capsicum annuum*.

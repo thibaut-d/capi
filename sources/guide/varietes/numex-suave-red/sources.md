@@ -1,5 +1,13 @@
 # Sources — NuMex Suave Red
 
+**Lignée relevée** · [NuMex Suave Red](../../../../packages/content/varieties/numex-suave-red.json)
+
+**Ce qu'on sait** · *Capsicum chinense*
+
+**Semenciers de la fiche** · Kokopelli (2026-12-13) · Graines Baumaux (2026-12-13)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Identification des fiches de novembre (2026-12-01)
 
 - [New Mexico State University](https://pubs.nmsu.edu/_circulars/CR706/index.html) — B, université obtentrice. Droits **inspiration seule**. Le programme de sélection présente les deux dénominations NuMex Suave Red et NuMex Suave Orange. Les images portant Red rejoignent le dossier Red déjà présent.

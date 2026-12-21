@@ -1,5 +1,13 @@
 # Sources — aji-fantasy-stripey
 
+**Lignée relevée** · [Aji Fantasy Stripey](../../../../packages/content/varieties/aji-fantasy-stripey.json)
+
+**Ce qu'on sait** · *Capsicum baccatum* · Finlande : variante panachée de la lignée Aji Fantasy, liée au Sugar Rush Stripey
+
+**Semenciers de la fiche** · Red Dragon Seeds (2026-11-21) · Fatalii Seeds (2026-11-21) · CoqHot (2026-11-21) · Tummelsta Chili (2026-11-21) · Svenskafrön.se (2026-11-21) · Ferme du Bois Taillis (2026-11-21)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Fiche technique
 - [Aji Fantasy Stripey](https://fataliiseeds.net/product/aji-fantasy-stripey/) — Fatalii Seeds, anglais, fiche technique (fiche produit semencier)
   · Droits : **inspiration seule** (© Fataliiseeds.net, « Copyright 2026 Fataliiseeds.net. All rights reserved »)

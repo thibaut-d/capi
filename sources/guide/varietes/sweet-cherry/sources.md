@@ -1,5 +1,13 @@
 # Sources — Cherry (sweet) · Hungarian Round · Cherry Bomb
 
+**Lignée relevée** · [Red Cherry Sweet](../../../../packages/content/varieties/sweet-cherry.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Non dite par ChiliLovers
+
+**Semenciers de la fiche** · ChiliLovers.nu (Heat & Smoke AB) (2026-11-21)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
 
 Classement dans le guide : **Piments doux à rôtir et à farcir** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : 0 – 5 000 selon la souche SHU. Espèce : *Capsicum annuum*.

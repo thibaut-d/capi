@@ -1,5 +1,13 @@
 # Sources — habanero-chocolate
 
+**Lignée relevée** · [Chocolate Habanero](../../../../packages/content/varieties/habanero-chocolate.json)
+
+**Ce qu'on sait** · *Capsicum chinense* · Jamaïque ou Caraïbes, selon les sources
+
+**Semenciers de la fiche** · Red Dragon Seeds (2026-09-22) · South Devon Chilli Farm (2026-09-22) · Fatalii Seeds (2026-11-21)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Réputation gustative : cultivateurs — l'habanero « à sauces » : fruité avec des notes terreuses et
 fumées, souvent cité pour les moles et les sauces sombres ; « a true classic with a lot of aroma »
 (Fatalii). Synonymes commerciaux : Congo Black, Black Habanero, Jamaican Hot Chocolate. Lignée :

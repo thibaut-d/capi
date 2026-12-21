@@ -21,15 +21,30 @@ const VARIETES = 'sources/guide/varietes';
 const SYNC = process.argv.includes('--sync');
 
 const reg = JSON.parse(await fs.readFile(REG, 'utf8'));
-const canon = new Map();               // alias ou id → id canonique
-for (const [id, e] of Object.entries(reg.ids)) { canon.set(id, id); for (const a of e.aliases || []) canon.set(a, id); }
 const errors = []; const warnings = [];
+const canon = new Map(Object.keys(reg.ids).map(id => [id, id]));
+for (const [id, entry] of Object.entries(reg.ids)) {
+  for (const alias of entry.aliases || []) {
+    if (canon.has(alias)) errors.push(`alias « ${alias} » partagé entre ${canon.get(alias)} et ${id}`);
+    else canon.set(alias, id);
+  }
+}
+const excluded = JSON.parse(await fs.readFile('docs/content/varieties-excluded.json', 'utf8'));
+const ambiguous = new Set();
+for (const { slug, candidates } of excluded.names) {
+  if (canon.has(slug) || ambiguous.has(slug)) errors.push(`nom ambigu « ${slug} » déjà attribué`);
+  ambiguous.add(slug);
+  if (new Set(candidates).size < 2 || candidates.some(id => !Object.hasOwn(reg.ids, id))) {
+    errors.push(`candidats invalides pour « ${slug} »`);
+  }
+}
 
 // --- dossiers ---------------------------------------------------------------------------------------
 const folders = (await fs.readdir(VARIETES, { withFileTypes: true })).filter((d) => d.isDirectory() && !d.name.startsWith('_')).map((d) => d.name);
 for (const f of folders) {
   if (!reg.ids[f]) {
     if (canon.has(f)) { errors.push(`dossier ${f} : ce slug est déclaré alias de ${canon.get(f)} — fusionner les dossiers`); continue; }
+    if (ambiguous.has(f)) { errors.push(`dossier ${f} : nom ambigu à préciser`); continue; }
     if (SYNC) {
       let name = f;
       try { const m = /^# Sources — (.+)$/m.exec(await fs.readFile(path.join(VARIETES, f, 'sources.md'), 'utf8')); if (m) name = m[1].trim(); } catch { /* pas de sources.md */ }
@@ -65,7 +80,7 @@ const byNorm = new Map();
 for (const id of Object.keys(reg.ids)) { const n = norm(id); if (!byNorm.has(n)) byNorm.set(n, []); byNorm.get(n).push(id); }
 for (const [n, list] of byNorm) if (list.length > 1 && !(reg.acceptedTwins || []).some((t) => t.every((x) => list.includes(x)))) warnings.push(`doublons probables : ${list.join(' / ')} — fusionner, ou les déclarer dans acceptedTwins`);
 
-if (SYNC) { reg.updated = new Date().toISOString().slice(0, 10); await fs.writeFile(REG, JSON.stringify(reg, null, 2) + '\n'); console.log(`✓ référentiel synchronisé : ${Object.keys(reg.ids).length} identifiants`); }
+if (SYNC && !errors.length) { reg.updated = new Date().toISOString().slice(0, 10); await fs.writeFile(REG, JSON.stringify(reg, null, 2) + '\n'); console.log(`✓ référentiel synchronisé : ${Object.keys(reg.ids).length} identifiants`); }
 for (const w of warnings) console.log(`⚠ ${w}`);
 if (errors.length) { console.error(`✗ ${errors.length} erreur(s) :\n- ` + errors.join('\n- ')); process.exit(1); }
 console.log(`✓ ${Object.keys(reg.ids).length} identifiants, ${folders.length} dossiers, ${used.size} identifiants cités dans ${files.length} fichiers`);

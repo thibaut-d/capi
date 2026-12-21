@@ -1,5 +1,13 @@
 # Sources — pequin
 
+**Lignée relevée** · [Pequin](../../../../packages/content/varieties/pequin.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Mexique et sud-ouest des États-Unis.
+
+**Semenciers de la fiche** · Chilibaron (2026-09-22) · ChiliLovers.nu (Heat & Smoke AB) (2026-09-22) · Svenskafrön.se (2026-09-22) · Bjarne's frø og planter (2026-09-22) · DiavoloPiccante (2026-09-22) · Gorol Chilli (2026-09-22) · Fatalii Seeds (2026-09-22) · Red Dragon Seeds (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Chile piquín / chiltepín, *Capsicum annuum* var. *glabriusculum*, 30 000-60 000 SHU, fruits
 < 2 cm, plante de 30-60 cm ; sauvage du sud-ouest des États-Unis aux Andes, cueilli et cultivé au
 Mexique (Tabasco, Nord-Est, Sonora) ; ingrédient de la sauce Cholula ; germination difficile

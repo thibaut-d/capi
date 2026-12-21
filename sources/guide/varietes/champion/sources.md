@@ -1,5 +1,13 @@
 # Sources — champion
 
+**Lignée relevée** · [Champion](../../../../packages/content/varieties/champion.json)
+
+**Ce qu'on sait** · *Capsicum baccatum* · Amérique du Sud ; obtenteur non nommé ; cultivé en serre depuis les années 2000
+
+**Semenciers de la fiche** · Fatalii Seeds (2026-09-22) · Tummelsta Chili (2026-09-22) · Svenskafrön.se (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Guides et articles
 - [Champion](https://fataliiseeds.net/product/champion/) — Fatalii Seeds, anglais, fiche technique (semencier)
   · Droits : **inspiration seule** (© Fatalii Seeds)

@@ -1,5 +1,13 @@
 # Sources — rocoto-canario
 
+**Lignée relevée** · [Rocoto Canario](../../../../packages/content/varieties/rocoto-canario.json)
+
+**Ce qu'on sait** · *Capsicum pubescens* · Pérou et Bolivie, régions andines d'Amérique du Sud
+
+**Semenciers de la fiche** · Tummelsta Chili (2026-09-22) · Chilibaron (2026-09-22) · ChiliLovers.nu (Heat & Smoke AB) (2026-09-22) · Svenskafrön.se (2026-09-22) · Bjarne's frø og planter (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Images
 - [File:Rocoto.jpg](https://commons.wikimedia.org/wiki/File:Rocoto.jpg) — Sebastian Aguilar (DrCooling, 2008)
   · **Licence : CC BY-SA 4.0** (l'auteur propose aussi 3.0/2.5/2.0/1.0 et GFDL — réutilisable avec attribution)

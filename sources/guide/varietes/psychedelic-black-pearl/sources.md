@@ -1,5 +1,13 @@
 # Sources — psychedelic-black-pearl
 
+**Lignée relevée** · [Psychedelic Black Pearl](../../../../packages/content/varieties/psychedelic-black-pearl.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Italie, mutation panachée de Black Pearl
+
+**Semenciers de la fiche** · Tummelsta Chili (2026-09-27) · Svenskafrön.se (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Images
 - [File:Capsicum annuum Black Pearl 5zz.jpg](https://commons.wikimedia.org/wiki/File:Capsicum_annuum_Black_Pearl_5zz.jpg) — Photo by David J. Stang (2006, ZipcodeZoo.com, US National Arboretum)
   · **Licence : CC BY-SA 4.0** (réutilisable avec attribution)

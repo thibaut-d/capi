@@ -1,5 +1,13 @@
 # Sources — Sweet Banana
 
+**Lignée relevée** · [Sweet Banana](../../../../packages/content/varieties/sweet-banana.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Type hongrois diffusé aux États-Unis dans les années 1940.
+
+**Semenciers de la fiche** · Tummelsta Chili (2026-09-22) · CoqHot (2026-09-22) · Chilibaron (2026-09-22) · ChiliLovers.nu (Heat & Smoke AB) (2026-09-22) · Svenskafrön.se (2026-09-22) · Red Dragon Seeds (2026-09-22) · Sow Diverse (2026-09-22) · Boutique Végétale (2026-09-22) · Grelin Graines (2026-09-22) · South Devon Chilli Farm (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
 
 Classement dans le guide : **Piments doux à rôtir et à farcir** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : 0 – 500 SHU. Espèce : *Capsicum annuum*.

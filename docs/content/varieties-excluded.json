@@ -1,0 +1,44 @@
+{
+  "updated": "2026-12-21",
+  "scope": "Noms ambigus écartés comme identifiants uniques. Conserver les fiches distinctes. Les autres noms de la même lignée restent dans variety-ids.json. Les produits hors catalogue sont dans seed-catalogues-exclusions.json.",
+  "names": [
+    {
+      "name": "Big Mama",
+      "slug": "big-mama",
+      "reason": "ambiguous",
+      "candidates": [
+        "big-mustard-mama",
+        "big-red-mama",
+        "big-yellow-mama"
+      ]
+    },
+    {
+      "name": "Jamaican Mushroom",
+      "slug": "jamaican-mushroom",
+      "reason": "ambiguous",
+      "candidates": [
+        "jamaican-hot",
+        "jamaican-red-mushroom"
+      ]
+    },
+    {
+      "name": "Jay’s Ghost Scorpion",
+      "slug": "jay-s-ghost-scorpion",
+      "reason": "ambiguous",
+      "candidates": [
+        "jays-peach-ghost-scorpion",
+        "jays-red-ghost-scorpion"
+      ]
+    },
+    {
+      "name": "Giant Scorpion",
+      "slug": "giant-scorpion",
+      "reason": "ambiguous",
+      "candidates": [
+        "giant-orange-scorpion",
+        "giant-white-scorpion",
+        "giant-yellow-scorpion"
+      ]
+    }
+  ]
+}

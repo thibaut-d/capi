@@ -1,5 +1,13 @@
 # Sources — Lesya
 
+**Lignée relevée** · [Lesya](../../../../packages/content/varieties/lesya.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Ukraine
+
+**Semenciers de la fiche** · CoqHot (2026-09-22) · Peperhof (2026-09-22) · Red Dragon Seeds (2026-09-22) · Gorol Chilli (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
 
 Classement dans le guide : **Piments doux à rôtir et à farcir** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : 0 SHU. Espèce : *Capsicum annuum*.

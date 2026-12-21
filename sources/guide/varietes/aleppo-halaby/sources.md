@@ -1,5 +1,13 @@
 # Sources — aleppo-halaby
 
+**Lignée relevée** · [Aleppo](../../../../packages/content/varieties/aleppo-halaby.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Alep, nord de la Syrie ; aujourd'hui surtout cultivé en Turquie selon Tummelsta
+
+**Semenciers de la fiche** · Tummelsta Chili (2026-09-22) · ChilliChump Seeds (2026-09-22) · Svenskafrön.se (2026-09-22) · Red Dragon Seeds (2026-09-22) · South Devon Chilli Farm (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Réputation gustative : gastronomique et patrimoniale — troisième épice de la cuisine turque (pul biber),
 Arche du goût Slow Food (variété menacée par la guerre en Syrie). *Capsicum annuum*, ~10 000 SHU.
 

@@ -1,5 +1,13 @@
 # Sources — putapario
 
+**Lignée relevée** · [Ají Putapario](../../../../packages/content/varieties/putapario.json)
+
+**Ce qu'on sait** · *Capsicum chacoense*
+
+**Semenciers de la fiche** · HRSeeds (2026-12-14)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Identité et biologie (2026-09-19)
 
 Putapario / putaparió / cobincho / tova / « ají puta madre » = *Capsicum chacoense* Hunz., piment sauvage

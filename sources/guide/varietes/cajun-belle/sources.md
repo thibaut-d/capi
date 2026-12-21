@@ -1,5 +1,13 @@
 # Sources — Cajun Belle
 
+**Lignée relevée** · [Cajun Belle](../../../../packages/content/varieties/cajun-belle.json)
+
+**Ce qu'on sait** · *Capsicum annuum*
+
+**Semenciers de la fiche** · PanAmerican Seed (2026-12-13)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Identification des fiches de novembre (2026-12-01)
 
 - [PanAmerican Seed](https://www.panamseed.com/Products/048300001025142/pepper-cajun-belle/) — D, obtenteur. Droits **inspiration seule**. La fiche commerciale identifie Cajun Belle, un petit poivron annoncé légèrement piquant.

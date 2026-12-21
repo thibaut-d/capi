@@ -1,5 +1,13 @@
 # Sources — brs-mari
 
+**Lignée relevée** · [BRS Mari](../../../../packages/content/varieties/brs-mari.json)
+
+**Ce qu'on sait** · *Capsicum baccatum* · Population CNPH 0039, collectée en 1980 à Brasília
+
+**Semenciers** · Aucun renseigné dans la fiche.
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Cultivar Embrapa Hortaliças (2009) de type dedo-de-moça, *Capsicum baccatum* var. *pendulum*,
 issu de la population CNPH 0039 (collection 1980) par six cycles de sélection massale ; fruits
 pendants 6 × 1,4 cm rouge intense ; **≈ 90 000 SHU**, bien plus que les dedo-de-moça courants ;

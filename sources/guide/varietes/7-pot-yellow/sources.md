@@ -1,5 +1,13 @@
 # Sources — 7-pot-yellow
 
+**Lignée relevée** · [7 Pot Yellow](../../../../packages/content/varieties/7-pot-yellow.json)
+
+**Ce qu'on sait** · *Capsicum chinense* · Trinidad et Tobago, famille des 7 Pot aux racines caribéennes
+
+**Semenciers de la fiche** · Tummelsta Chili (2026-11-21) · Svenskafrön.se (2026-11-21) · Chilibaron (2026-11-21)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Images
 - [File:Seven pod.jpg](https://commons.wikimedia.org/wiki/File:Seven_pod.jpg) — Assianir (2015)
   · **Licence : CC BY-SA 3.0** (réutilisable avec attribution)

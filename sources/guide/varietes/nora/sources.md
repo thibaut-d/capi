@@ -1,5 +1,13 @@
 # Sources — Ñora
 
+**Lignée relevée** · [Ñora](../../../../packages/content/varieties/nora.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Alicante et Murcie, en Espagne, où elle s'est popularisée (Wikipédia : « Alicante y Murcia »)
+
+**Semenciers de la fiche** · Bjarne's frø og planter (2026-11-21)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
 
 Classement dans le guide : **Piments doux à sécher et à moudre** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : 0 – 500 SHU. Espèce : *Capsicum annuum*.

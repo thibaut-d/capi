@@ -1,5 +1,13 @@
 # Sources — cayennetta-f1
 
+**Lignée relevée** · [Cayennetta F1](../../../../packages/content/varieties/cayennetta-f1.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Obtenu par Floranova Ltd. ; lieu de sélection non précisé
+
+**Semenciers de la fiche** · Sea Spring Seeds (2026-09-22) · South Devon Chilli Farm (2026-09-22) · Pepperworld Hot Shop (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Cayenne compact F1 de Floranova / Vegetalis (Foxley, Norfolk, Angleterre), lauréat All-America
 Selections 2012 : fruits effilés 8-10 cm, « mildly spicy », plante de 60 cm bien ramifiée sans
 tuteur, feuillage dense qui protège du coup de soleil, bonne tolérance au froid annoncée ; 97 j du

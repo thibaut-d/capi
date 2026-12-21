@@ -1,5 +1,13 @@
 # Sources — espelette-gorria
 
+**Lignée relevée** · [Espelette Gorria](../../../../packages/content/varieties/espelette-gorria.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Pays basque français, autour d'Espelette ; espèce venue d'Amérique du Sud
+
+**Semenciers de la fiche** · South Devon Chilli Farm (2026-09-22) · Boutique Végétale (2026-09-22) · Alsagarden (2026-09-22) · Grelin Graines (2026-09-22) · La Graine Libre (2026-09-22) · Willemse France (2026-09-22) · Graines de Style (2026-09-22) · Graines et Bio (2026-09-22) · Ferme du Bois Taillis (2026-09-22) · Tummelsta Chili (2026-09-22) · ChilliChump Seeds (2026-09-22) · ChiliLovers.nu (Heat & Smoke AB) (2026-09-22) · Svenskafrön.se (2026-09-22) · Semillas.de (ex-Semillas La Palma) (2026-09-22) · Bjarne's frø og planter (2026-09-22) · CoqHot (2026-09-22) · Chilibaron (2026-09-22) · Inferno Peppers (2026-09-22) · La Bonne Graine (2026-09-22) · Graines Baumaux (2026-09-22) · Kwekerij KWEEK (2026-09-22) · enGraineToi (2026-09-22) · Graines-Semences (2026-09-22) · Graines de Folie (2026-09-22) · La Boîte à Graines (2026-09-22) · La Ferme de Sainte Marthe (2026-09-22) · Plants-Pro (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Images
 - [File:France-Piment d'Espelette-2005-08-05.jpg](https://commons.wikimedia.org/wiki/File:France-Piment_d%27Espelette-2005-08-05.jpg) — Pinpin (2005)
   · **Licence : CC BY-SA 3.0** / GFDL 1.2+ (réutilisable avec attribution)

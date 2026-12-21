@@ -1,5 +1,13 @@
 # Sources — pepper-x
 
+**Lignée relevée** · [Pepper X](../../../../packages/content/varieties/pepper-x.json)
+
+**Ce qu'on sait** · *Capsicum chinense* · Caroline du Sud, USA
+
+**Semenciers** · Aucun renseigné dans la fiche.
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Superhot d'Ed Currie (PuckerButt, Fort Mill, Caroline du Sud), record Guinness du 16 octobre 2023 à
 2 693 000 SHU en moyenne (Winthrop University), croisement du Carolina Reaper avec une variété non
 divulguée. *Capsicum chinense*. Critique récurrente : pas de test indépendant hors Winthrop.

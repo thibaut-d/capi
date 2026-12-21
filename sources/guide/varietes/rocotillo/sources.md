@@ -1,5 +1,13 @@
 # Sources — rocotillo
 
+**Lignée relevée** · [Rocotillo](../../../../packages/content/varieties/rocotillo.json)
+
+**Ce qu'on sait** · *Capsicum baccatum* · Caraïbe / Amérique du Sud (Chilibaron : « Herkunft: Karibik / Südamerika »), le texte dit la variété venue à l'origine de la Caraïbe
+
+**Semenciers de la fiche** · Chilibaron (2026-11-21)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Images
 - [File:Rocoto.jpg](https://commons.wikimedia.org/wiki/File:Rocoto.jpg) — Sebastian Aguilar (DrCooling, 2008)
   · **Licence : CC BY-SA 4.0** (l'auteur propose aussi 3.0/2.5/2.0/1.0 et GFDL — réutilisable avec attribution)

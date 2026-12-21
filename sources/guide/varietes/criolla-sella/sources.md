@@ -1,5 +1,13 @@
 # Sources — criolla-sella
 
+**Lignée relevée** · [Criolla Sella](../../../../packages/content/varieties/criolla-sella.json)
+
+**Ce qu'on sait** · *Capsicum baccatum* · Andes (Bolivie, Pérou)
+
+**Semenciers de la fiche** · Fatalii Seeds (2026-09-22) · Tummelsta Chili (2026-09-22) · Chilibaron (2026-09-22) · Svenskafrön.se (2026-09-22) · Bjarne's frø og planter (2026-09-22) · Rühlemann's (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Guides et articles
 - [Criolla Sella](https://thehippyseedcompany.com/product/criolla-sella/) — The Hippy Seed Company, anglais, fiche technique (semencier)
   · Droits : **inspiration seule** (© The Hippy Seed Company)

@@ -1,5 +1,13 @@
 # Sources — gabi-hot-wax
 
+**Lignée relevée** · [Gabi Hot Wax](../../../../packages/content/varieties/gabi-hot-wax.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Non dite par Carrick Seeds, Pepperseeds.eu ni Peperzaden.nl
+
+**Semenciers de la fiche** · Peperzaden.nl (2026-11-21)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Fiche technique
 - [Gabi Hot Wax pepper](https://carrickseeds.ca/shop/fruitveg/gabi-hot-wax-pepper/) — Carrick Seeds, anglais, fiche produit semencier
   · Droits : **inspiration seule** (© 2024 Carrick Seeds)

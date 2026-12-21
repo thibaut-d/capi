@@ -1,5 +1,13 @@
 # Sources — capsicum-tovarii
 
+**Lignée relevée** · [Capsicum tovarii](../../../../packages/content/varieties/capsicum-tovarii.json)
+
+**Ce qu'on sait** · Andes du centre du Pérou, où l'espèce est endémique ; la population en culture en vient (Gorol : « Populace C. tovarii v kultivaci pochází z oblasti andskéhopohoří středního Peru »)
+
+**Semenciers de la fiche** · Gorol Chilli (2026-11-21)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Guides et articles
 - [List of Capsicum cultivars](https://en.wikipedia.org/wiki/List_of_Capsicum_cultivars) — Wikipedia, anglais, encyclopédie
   · Droits : **réutilisable** (CC BY-SA 4.0, attribution « Wikipedia contributors »)

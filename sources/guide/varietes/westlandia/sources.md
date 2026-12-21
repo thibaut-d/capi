@@ -1,6 +1,14 @@
 
 # Sources — westlandia
 
+**Lignée relevée** · [Westlandia](../../../../packages/content/varieties/westlandia.json)
+
+**Ce qu'on sait** · *Capsicum annuum*
+
+**Semenciers de la fiche** · Sluis Garden (2026-12-13)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Recherche variétés de climat frais (2026-09-19)
 
 Première source de la fiche : une variété néerlandaise de cayenne, vendue en bio par les semenciers

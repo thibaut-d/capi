@@ -1,5 +1,13 @@
 # Sources — jalapeno-pot-a-peno
 
+**Lignée relevée** · [Pot-a-Peño](../../../../packages/content/varieties/jalapeno-pot-a-peno.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · États-Unis (PanAmerican Seed, Illinois)
+
+**Semenciers de la fiche** · Tummelsta Chili (2026-09-22) · Svenskafrön.se (2026-09-22) · Red Dragon Seeds (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Images
 - [File:Jalapeño pile.jpg](https://commons.wikimedia.org/wiki/File:Jalape%C3%B1o_pile.jpg) — Jeffery Martin (Veronicasgardentracker, 2013)
   · **Licence : CC0** (domaine public, réutilisable sans condition)

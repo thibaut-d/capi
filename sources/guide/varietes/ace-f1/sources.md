@@ -1,5 +1,13 @@
 # Sources — Ace F1
 
+**Lignée relevée** · [Ace F1](../../../../packages/content/varieties/ace-f1.json)
+
+**Ce qu'on sait** · *Capsicum annuum*
+
+**Semenciers de la fiche** · Johnny’s Selected Seeds (2026-12-13)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Identification des fiches de novembre (2026-12-01)
 
 - [Johnny’s Selected Seeds](https://www.johnnyseeds.com/vegetables/peppers/sweet-bell-peppers/ace-f1-bell-pepper-seed-574.html) — D, semencier. Droits **inspiration seule**. Le catalogue identifie Ace (F1), référence 574. Le nom New Ace n'est pas ajouté comme alias.

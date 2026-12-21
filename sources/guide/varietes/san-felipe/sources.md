@@ -1,5 +1,13 @@
 # Sources — san-felipe
 
+**Lignée relevée** · [San Felipe Pueblo](../../../../packages/content/varieties/san-felipe.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Pueblo de San Felipe, Kay-tichi-tya, à 25 miles au nord d'Albuquerque, Nouveau-Mexique
+
+**Semenciers** · Aucun renseigné dans la fiche.
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Chile de terroir (landrace) du pueblo de San Felipe (Katishtya), sur le Rio Grande au nord
 d'Albuquerque : cônes 7-10 cm, 10 000-30 000 SHU selon les conditions, graines conservées par la
 communauté depuis plus de quatre siècles ; typique des landraces du nord du Nouveau-Mexique

@@ -1,5 +1,13 @@
 # Sources — madre-vieja
 
+**Lignée relevée** · [Madre Vieja](../../../../packages/content/varieties/madre-vieja.json)
+
+**Ce qu'on sait** · *Capsicum baccatum* · Guatemala : sud-ouest, région de la rivière Madre Vieja
+
+**Semenciers de la fiche** · Fatalii Seeds (2026-11-20) · Bjarne's frø og planter (2026-11-20)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Fiche technique
 - [Madre Vieja](https://fataliiseeds.net/product/madre-vieja/) — Fatalii Seeds, anglais, fiche technique (semencier)
   · Droits : **inspiration seule** (© Fataliiseeds.net, « Copyright 2026 Fataliiseeds.net. All rights reserved, created by Jan Lukš »)

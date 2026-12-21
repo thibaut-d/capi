@@ -1,5 +1,13 @@
 # Sources — buena-mulata
 
+**Lignée relevée** · [Buena Mulata](../../../../packages/content/varieties/buena-mulata.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · États-Unis ; lignée conservée en Pennsylvanie par Horace Pippin.
+
+**Semenciers de la fiche** · Fatalii Seeds (2026-09-22) · Tummelsta Chili (2026-09-22) · ChilliChump Seeds (2026-09-22) · CoqHot (2026-09-22) · Chilibaron (2026-09-22) · ChiliLovers.nu (Heat & Smoke AB) (2026-09-22) · Svenskafrön.se (2026-09-22) · Red Dragon Seeds (2026-09-22) · Bjarne's frø og planter (2026-09-22) · Kwekerij KWEEK (2026-09-22) · Passion Piment — La Maison du Piment (2026-09-22) · Gorol Chilli (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Cayenne violet de collection : fruits longs et fins qui passent du violet profond au saumon, à l'orange, au brun puis au rouge, souvent plusieurs couleurs en même temps sur le plant ; précoce (75–80 jours), piquant de cayenne. *Capsicum annuum*. Variété sauvée par le peintre américain Horace Pippin (graines reçues d'un apiculteur de Pennsylvanie en 1944) — belle histoire pour la page « Comment naît une variété ».
 
 Meilleures ventes (2026-09-19, tri « popularité » lu, détail dans `docs/content/seed-bestsellers.json`) : Fatalii n° 6, Red Dragon n° 21 ; n° 3 du catalogue KWEEK (plein air belge).

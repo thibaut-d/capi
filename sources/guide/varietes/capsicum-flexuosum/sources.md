@@ -1,5 +1,13 @@
 # Sources — capsicum-flexuosum
 
+**Lignée relevée** · [Capsicum flexuosum](../../../../packages/content/varieties/capsicum-flexuosum.json)
+
+**Ce qu'on sait** · *Capsicum flexuosum* · Brésil, surtout au sud-est et dans le Rio Grande do Sul
+
+**Semenciers de la fiche** · Gorol Chilli (2026-11-21)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Images
 - [File:Capsicum flexuosum at flowering.jpg](https://commons.wikimedia.org/wiki/File:Capsicum_flexuosum_at_flowering.jpg) — Horticulturalist RJ
   · **Licence : CC BY-SA 4.0** / GFDL 1.2+ (réutilisable avec attribution)

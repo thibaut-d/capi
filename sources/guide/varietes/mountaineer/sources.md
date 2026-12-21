@@ -1,5 +1,13 @@
 # Sources — Mountaineer
 
+**Lignée relevée** · [Mountaineer](../../../../packages/content/varieties/mountaineer.json)
+
+**Ce qu'on sait** · *Capsicum annuum*
+
+**Semenciers de la fiche** · Fedco Seeds (2026-12-13)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Identification des fiches de novembre (2026-12-01)
 
 - [Fedco Seeds](https://fedcoseeds.com/seeds/mountaineer-organic-sweet-bell-pepper-3709) — D, semencier. Droits **inspiration seule**. Le semencier identifie le poivron et attribue sa sélection à Will Bonsall.

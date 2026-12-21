@@ -1,5 +1,13 @@
 # Sources — Thai Compact
 
+**Lignée relevée** · [Thai Compact](../../../../packages/content/varieties/thai-hot-compact.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Thaïlande selon Reimer
+
+**Semenciers de la fiche** · Reimer Seeds (2026-12-13)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Relecture du 13 décembre 2026
 
 - [Thai Compact — Reimer Seeds](https://www.reimerseeds.com/thai-compact-pepper-seeds) — D. Droits **inspiration seule**.

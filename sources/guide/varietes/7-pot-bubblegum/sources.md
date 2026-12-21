@@ -1,5 +1,13 @@
 # Sources — 7-pot-bubblegum
 
+**Lignée relevée** · [7 Pot Bubblegum](../../../../packages/content/varieties/7-pot-bubblegum.json)
+
+**Ce qu'on sait** · *Capsicum chinense*
+
+**Semenciers de la fiche** · Tummelsta Chili (2026-09-22) · Chilibaron (2026-09-22) · Peperhof (2026-09-22) · ChiliLovers.nu (Heat & Smoke AB) (2026-09-22) · Svenskafrön.se (2026-09-22) · Red Dragon Seeds (2026-09-22) · Bjarne's frø og planter (2026-09-22) · DiavoloPiccante (2026-09-22) · Gorol Chilli (2026-09-22) · Graines Baumaux (2026-09-22) · CoqHot (2026-09-22) · Passion Piment — La Maison du Piment (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Contrôle de l’image photoréaliste (2026-11-06)
 
 - [Semi Bubble Gum 7PoT](https://diavolopiccante.it/semi-peperoncino/222-semi-bubble-gum-7pod.html) — Diavolo Piccante, italien, fiche semence (niveau D), ouverte et relue. Droits : **inspiration seule (© Diavolo Piccante)**. Fruits pendants, verts puis orange puis rouges ; calice rouge à maturité. Ces caractères guident le héros généré, représentant la forme rouge, sans reprendre la photo commerciale.

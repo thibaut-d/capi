@@ -1,5 +1,13 @@
 # Sources — North Star F1
 
+**Lignée relevée** · [North Star F1](../../../../packages/content/varieties/north-star-f1.json)
+
+**Ce qu'on sait** · *Capsicum annuum*
+
+**Semenciers de la fiche** · Vreeken's Zaden (2026-12-13)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Identification des fiches de novembre (2026-12-01)
 
 - [Cornell Cooperative Extension](https://vegvariety.cce.cornell.edu/main/detail.php?variety_id=2166) — B, extension universitaire. Droits **inspiration seule**. La base répertorie North Star comme poivron carré hybride mûrissant au rouge. Le nom est distinct de King of the North.

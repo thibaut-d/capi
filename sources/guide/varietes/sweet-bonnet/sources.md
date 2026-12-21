@@ -1,5 +1,13 @@
 # Sources — Sweet Bonnet
 
+**Lignée relevée** · [Sweet Bonnet](../../../../packages/content/varieties/sweet-bonnet.json)
+
+**Ce qu'on sait** · *Capsicum chinense* · Caraïbes ; Jamaïque selon une source ; obtenteur non nommé
+
+**Semenciers de la fiche** · Tummelsta Chili (2026-09-22) · CoqHot (2026-09-22) · Svenskafrön.se (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
 
 Classement dans le guide : **Chinense et baccatum sans piquant** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : 0 – 500 SHU. Espèce : *Capsicum chinense*.

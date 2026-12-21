@@ -1,5 +1,13 @@
 # Sources — Trinidad Scorpion Chocolate
 
+**Lignée relevée** · [Trinidad Scorpion Chocolate](../../../../packages/content/varieties/trinidad-scorpion-chocolate.json)
+
+**Ce qu'on sait** · *Capsicum chinense* · Trinité-et-Tobago
+
+**Semenciers de la fiche** · Reimer Seeds (2026-12-13)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Identification des fiches de novembre (2026-12-01)
 
 - [Orto Mio](https://www.ortomio.it/public/58/5810/listino2024v5.pdf#page=23) — D, catalogue producteur. Droits **inspiration seule**. Le produit HPF37 s'appelle Trinidad Scorpion Chocolate.

@@ -1,5 +1,13 @@
 # Sources — habanero-mellow
 
+**Lignée relevée** · [Habanero Mellow](../../../../packages/content/varieties/habanero-mellow.json)
+
+**Ce qu'on sait** · *Capsicum chinense* · Ligne de type habanero que Fatalii Seeds est encore en train de développer (Fatalii Seeds : « a line we are still developing »)
+
+**Semenciers de la fiche** · Fatalii Seeds (2026-11-21)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Images
 - [File:Orange habanero.jpg](https://commons.wikimedia.org/wiki/File:Orange_habanero.jpg) — Eric Polk (Epolk)
   · **Licence : CC BY-SA 4.0** (réutilisable avec attribution)

@@ -1,5 +1,13 @@
 # Sources — bishops-crown
 
+**Lignée relevée** · [Bishop's Crown](../../../../packages/content/varieties/bishops-crown.json)
+
+**Ce qu'on sait** · *Capsicum baccatum* · Amérique du Sud, probablement le Brésil
+
+**Semenciers de la fiche** · Fatalii Seeds (2026-09-22) · Tummelsta Chili (2026-09-22) · CoqHot (2026-09-22) · Chilibaron (2026-09-22) · ChiliLovers.nu (Heat & Smoke AB) (2026-09-22) · Svenskafrön.se (2026-09-22) · Red Dragon Seeds (2026-09-22) · Victoriana Nursery Gardens (2026-09-22) · Rühlemann's (2026-09-22) · La Boîte à Graines (2026-09-22) · Mille Variétés Anciennes (2026-09-22) · La Graine Libre (2026-09-22) · Bjarne's frø og planter (2026-09-22) · Boutique Végétale (2026-09-22) · Alsagarden (2026-09-22) · Graines de Folie (2026-09-22) · enGraineToi (2026-09-22) · Graines Baumaux (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Réputation gustative : cultivateurs — les « ailes » douces et croquantes (pomme, acidulé) se mangent
 crues, le cœur seul pique ; aussi une variété traditionnelle espagnole (« pimiento campanilla »).
 Synonymes : Christmas Bell, Bishop's Hat, ubatuba cambuci. *Capsicum baccatum* var. *pendulum*,

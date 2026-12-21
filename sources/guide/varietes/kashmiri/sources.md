@@ -1,5 +1,13 @@
 # Sources — kashmiri
 
+**Lignée relevée** · [Kashmiri](../../../../packages/content/varieties/kashmiri.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Cachemire (Inde)
+
+**Semenciers de la fiche** · Tummelsta Chili (2026-09-22) · Sea Spring Seeds (2026-09-22) · Svenskafrön.se (2026-09-22) · ChilliChump Seeds (2026-09-22) · Red Dragon Seeds (2026-09-22) · Victoriana Nursery Gardens (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Piment doux à colorant de la cuisine indienne (Kashmiri mirch, 1 000–2 000 SHU) : séché et moulu pour la couleur rouge des currys et du tandoori plus que pour le piquant. *Capsicum annuum*, fin, 10 cm, tardif et peu productif en climat frais — ce qui n'empêche pas trois producteurs britanniques de le vendre en tête.
 
 Meilleures ventes (2026-09-19, tri « popularité » lu, détail dans `docs/content/seed-bestsellers.json`) : Sea Spring n° 14, South Devon n° 13, ChilliChump n° 8.

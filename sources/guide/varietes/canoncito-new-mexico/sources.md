@@ -1,5 +1,13 @@
 # Sources — canoncito-new-mexico
 
+**Lignée relevée** · [Canoncito New Mexico](../../../../packages/content/varieties/canoncito-new-mexico.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Le nom renvoie à Cañoncito (Nouveau-Mexique) ; Kokopelli ne dit pas l'origine
+
+**Semenciers de la fiche** · Kokopelli (2026-11-21)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Images
 - [File:Hatch green chile.jpg](https://commons.wikimedia.org/wiki/File:Hatch_green_chile.jpg) — vxla (Flickr, 2011)
   · **Licence : CC BY 2.0** (réutilisable avec attribution)

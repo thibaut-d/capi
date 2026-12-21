@@ -1,5 +1,13 @@
 # Sources — Piment végétarien (Antilles)
 
+**Lignée relevée** · [Piment végétarien](../../../../packages/content/varieties/piment-vegetarien.json)
+
+**Ce qu'on sait** · *Capsicum chinense* · Antilles françaises.
+
+**Semenciers de la fiche** · CoqHot (2026-09-22) · Chilibaron (2026-09-22) · Passion Piment — La Maison du Piment (2026-09-22) · Boutique Végétale (2026-09-22) · La Boîte à Graines (2026-09-22) · La Graine Libre (2026-09-22) · Graines de Folie (2026-09-22) · Graines et Bio (2026-09-22) · Ferme du Bois Taillis (2026-09-22) · Graines Baumaux (2026-09-22) · La Ferme de Sainte Marthe (2026-09-22) · Alsagarden (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Repère morphologique pour l'image — 2026-11-06
 
 - [La Graine Libre](https://www.graine-libre.com/piment-vegetarien/) · grade D, semencier · page ouverte et lue : fruits rouges cornus de 4–7 cm. Utilisé pour cadrer le portrait généré. Droits : **inspiration seule**, aucune photographie reprise.

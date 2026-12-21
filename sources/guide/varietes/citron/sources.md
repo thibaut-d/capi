@@ -1,5 +1,13 @@
 # Sources — citron
 
+**Lignée relevée** · [Citron](../../../../packages/content/varieties/citron.json)
+
+**Ce qu'on sait** · *Capsicum chinense* · Brésil
+
+**Semenciers de la fiche** · Fatalii Seeds (2026-09-22) · Tummelsta Chili (2026-09-22) · ChilliChump Seeds (2026-09-22) · Svenskafrön.se (2026-09-22) · Pepperworld Hot Shop (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Guides et articles
 - [Citron](https://fataliiseeds.net/product/citron/) — Fatalii Seeds, anglais, fiche technique (semencier)
   · Droits : **inspiration seule** (© Fatalii Seeds)

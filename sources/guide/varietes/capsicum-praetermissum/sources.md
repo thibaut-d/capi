@@ -1,5 +1,13 @@
 # Sources — capsicum-praetermissum
 
+**Lignée relevée** · [Capsicum praetermissum](../../../../packages/content/varieties/capsicum-praetermissum.json)
+
+**Ce qu'on sait** · *Capsicum praetermissum* · Sud du Brésil, parfois aussi Paraguay ; espèce sauvage
+
+**Semenciers de la fiche** · Chilibaron (2026-09-22) · Red Dragon Seeds (2026-09-22) · Bjarne's frø og planter (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Identité (2026-09-19)
 
 *Capsicum praetermissum* Heiser & P.G.Sm. — listé dans le backlog « espèces sauvages et rustiques » du plan.

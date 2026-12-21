@@ -1,5 +1,13 @@
 # Sources — Apache F1
 
+**Lignée relevée** · [Apache F1](../../../../packages/content/varieties/apache-f1.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Royaume-Uni.
+
+**Semenciers de la fiche** · Tummelsta Chili (2026-09-22) · Sea Spring Seeds (2026-09-22) · ChiliLovers.nu (Heat & Smoke AB) (2026-09-22) · Svenskafrön.se (2026-09-22) · Red Dragon Seeds (2026-09-22) · Bjarne's frø og planter (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Dossier ouvert le 2026-09-19 par l'axe « fenêtre sans LED » ; les autres angles (identité, goût, culture générale) restent à documenter.
 
 <!-- window-production:start -->

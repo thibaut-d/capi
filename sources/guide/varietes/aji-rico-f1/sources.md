@@ -1,5 +1,13 @@
 # Sources — aji-rico-f1
 
+**Lignée relevée** · [Aji Rico](../../../../packages/content/varieties/aji-rico-f1.json)
+
+**Ce qu'on sait** · *Capsicum baccatum* · Développé chez PanAmerican Seed, au sortir du laboratoire du professeur Jim Nienhuis, à l'université du Wisconsin-Madison (Fatalii Seeds : « developed at PanAmerican Seed out of Professor Jim Nienhuis's lab at the University of Wisconsin-Madison »)
+
+**Semenciers de la fiche** · Fatalii Seeds (2026-11-21)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Premier hybride F1 de *Capsicum baccatum* pour la saison courte (PanAmerican Seed, lauréat
 All-America Selections 2017) : cônes 8-10 cm, parois fines et croquantes, « refreshing citrus
 flavor and warm heat level », 50-55 j (vert) / 70-75 j (rouge) après plantation, plante de

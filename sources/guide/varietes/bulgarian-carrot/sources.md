@@ -1,5 +1,13 @@
 # Sources — bulgarian-carrot
 
+**Lignée relevée** · [Bulgarian Carrot](../../../../packages/content/varieties/bulgarian-carrot.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Bulgarie.
+
+**Semenciers de la fiche** · Tummelsta Chili (2026-09-22) · CoqHot (2026-09-22) · Chilibaron (2026-09-22) · ChiliLovers.nu (Heat & Smoke AB) (2026-09-22) · Svenskafrön.se (2026-09-22) · Red Dragon Seeds (2026-09-22) · South Devon Chilli Farm (2026-09-22) · Bjarne's frø og planter (2026-09-22) · Victoriana Nursery Gardens (2026-09-22) · Pepperworld Hot Shop (2026-09-22) · Boutique Végétale (2026-09-22) · Graines de Folie (2026-09-22) · Sow Diverse (2026-09-22) · Alsagarden (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Fiche technique
 - [Bulgarian Carrot](https://fataliiseeds.net/product/bulgarian-carrot/) — Fatalii Seeds, anglais, fiche technique (semencier)
   · Droits : **inspiration seule** (© Fataliiseeds.net, tous droits réservés)

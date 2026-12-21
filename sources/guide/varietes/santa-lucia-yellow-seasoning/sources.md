@@ -1,5 +1,13 @@
 # Sources — Santa Lucia Yellow Seasoning
 
+**Lignée relevée** · [Santa Lucia Yellow Seasoning](../../../../packages/content/varieties/santa-lucia-yellow-seasoning.json)
+
+**Ce qu'on sait** · *Capsicum chinense* · Sainte-Lucie, Caraïbes
+
+**Semenciers de la fiche** · Tomatofifou (2026-12-13)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Identification des fiches de novembre (2026-12-01)
 
 - [Tomatofifou](https://www.tomatofifou.com/en/produit/santa-lucia-yellow-seasoning/) — D, semencier. Droits **inspiration seule**. La dénomination commerciale et la forme à fruit mûr jaune concordent avec le titre du brouillon.

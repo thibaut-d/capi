@@ -1,5 +1,13 @@
 # Sources — urfa-biber
 
+**Lignée relevée** · [Urfa Biber](../../../../packages/content/varieties/urfa-biber.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Région d'Urfa, en Turquie ; race locale à indication géographique protégée
+
+**Semenciers de la fiche** · Red Dragon Seeds (2026-11-21)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Réputation gustative : gastronomique (épice turque, notes fumées / raisin / chocolat obtenues par le
 « sweating » nocturne) ; a pris de l'ampleur à l'international dans les années 2010 quand l'Aleppo s'est
 raréfié. *Capsicum annuum*, ~7 500 SHU.

@@ -1,5 +1,13 @@
 # Sources — Kapia (Kapya, Yağ Biberi)
 
+**Lignée relevée** · [Kapia](../../../../packages/content/varieties/kapia.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Turquie (Kokopelli : « traditional variety, originally from Turkey » ; Sow Diverse : « heirloom variety from Turkey »)
+
+**Semenciers de la fiche** · Sow Diverse (2026-11-21) · Kokopelli (2026-11-21)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
 
 Classement dans le guide : **Piments doux à rôtir et à farcir** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : 0 SHU. Espèce : *Capsicum annuum*.

@@ -1,5 +1,13 @@
 # Sources — Fushimi Amanaga
 
+**Lignée relevée** · [Fushimi Amanaga](../../../../packages/content/varieties/fushimi-amanaga.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Kyoto, au Japon : variété ancienne choisie pour sa douceur
+
+**Semenciers de la fiche** · Fatalii Seeds (2026-09-22) · Chilibaron (2026-09-22) · Red Dragon Seeds (2026-09-22) · Graines et Bio (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
 
 Classement dans le guide : **Piments à frire** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : ≈ 0 – 100 SHU. Espèce : *Capsicum annuum*.

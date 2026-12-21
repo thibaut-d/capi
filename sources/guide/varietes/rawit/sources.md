@@ -1,5 +1,13 @@
 # Sources — rawit
 
+**Lignée relevée** · [Rawit](../../../../packages/content/varieties/rawit.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Indonésie, Asie du Sud-Est
+
+**Semenciers de la fiche** · Fatalii Seeds (2026-09-22) · Peperhof (2026-09-22) · Sow Diverse (2026-09-22) · Tummelsta Chili (2026-09-22) · Svenskafrön.se (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Piment-oiseau indonésien (cabe rawit ; cili padi en Malaisie, siling labuyo aux Philippines, phrik khi nu en Thaïlande) : le piment de cuisine d'Asie du Sud-Est, base du sambal. *Capsicum annuum* chez les trois vendeurs, mais le nom couvre plusieurs petits piments dressés (dont des *frutescens*) : l'espèce et le piquant sont à trancher par le prompt de recherche — les vendeurs annoncent de 50 000 à 400 000 SHU.
 
 Meilleures ventes (2026-09-19, tri « popularité » lu, détail dans `docs/content/seed-bestsellers.json`) : Fatalii n° 4, Peperhof n° 2, Sow Diverse n° 4 — le piment asiatique le plus vendu chez les producteurs européens.

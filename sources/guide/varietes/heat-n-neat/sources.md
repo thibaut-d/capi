@@ -1,5 +1,13 @@
 # Sources — Heat n' Neat
 
+**Lignée relevée** · [Heat n' Neat](../../../../packages/content/varieties/heat-n-neat.json)
+
+**Ce qu'on sait** · *Capsicum chinense*
+
+**Semenciers de la fiche** · Sea Spring Seeds (2026-11-21)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Dossier ouvert le 2026-09-19 par l'axe « fenêtre sans LED » ; les autres angles (identité, goût, culture générale) restent à documenter.
 
 <!-- window-production:start -->

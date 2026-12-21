@@ -1,5 +1,13 @@
 # Sources — Lipstick
 
+**Lignée relevée** · [Lipstick](../../../../packages/content/varieties/lipstick.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Sélectionné pour climats frais, puis resélectionné pour des poivrons plus gros et charnus
+
+**Semenciers de la fiche** · The Real Seed Catalogue (2026-11-21)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
 
 Classement dans le guide : **Piments doux à rôtir et à farcir** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : 0 SHU. Espèce : *Capsicum annuum*.

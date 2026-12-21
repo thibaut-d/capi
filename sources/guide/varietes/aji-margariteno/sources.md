@@ -1,5 +1,13 @@
 # Sources — aji-margariteno
 
+**Lignée relevée** · [Aji Margariteno](../../../../packages/content/varieties/aji-margariteno.json)
+
+**Ce qu'on sait** · *Capsicum chinense* · Île de Margarita, Venezuela ; culture ancienne, obtenteur non nommé
+
+**Semenciers de la fiche** · Fatalii Seeds (2026-09-22) · Red Dragon Seeds (2026-09-22) · Gorol Chilli (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Ají dulce de l'île de Margarita (Nueva Esparta, Venezuela), *Capsicum chinense* aromatique et
 « presque piquant », adapté à l'aridité et aux sols salins de l'île ; **Indication géographique
 protégée** obtenue le 27 août 2026 (SAPI), la huitième du Venezuela ; ≈ 470 ans de culture sur

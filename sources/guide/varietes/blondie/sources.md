@@ -1,5 +1,13 @@
 # Sources — blondie
 
+**Lignée relevée** · [Blondie](../../../../packages/content/varieties/blondie.json)
+
+**Ce qu'on sait** · *Capsicum baccatum* · Origine contestée : Suède selon une source, jamais documentée selon une autre
+
+**Semenciers de la fiche** · Fatalii Seeds (2026-09-22) · Tummelsta Chili (2026-09-22) · ChiliLovers.nu (Heat & Smoke AB) (2026-09-22) · Svenskafrön.se (2026-09-22) · Bjarne's frø og planter (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Fiche technique
 - [Blondie](https://fataliiseeds.net/product/blondie/) — Fatalii Seeds, anglais, fiche technique (semencier)
   · Droits : **inspiration seule** (© Fataliiseeds.net, tous droits réservés)

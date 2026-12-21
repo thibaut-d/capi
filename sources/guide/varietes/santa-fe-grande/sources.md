@@ -1,5 +1,13 @@
 # Sources — Santa Fe Grande (Güero)
 
+**Lignée relevée** · [Santa Fe Grande](../../../../packages/content/varieties/santa-fe-grande.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Nouveau-Mexique, États-Unis.
+
+**Semenciers de la fiche** · Tummelsta Chili (2026-09-22) · Sea Spring Seeds (2026-09-22) · ChiliLovers.nu (Heat & Smoke AB) (2026-09-22) · Svenskafrön.se (2026-09-22) · Red Dragon Seeds (2026-09-22) · South Devon Chilli Farm (2026-09-22) · Bjarne's frø og planter (2026-09-22) · Pepperworld Hot Shop (2026-09-22) · Graines de Folie (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Axe « réputation gustative » (2026-10-02)
 
 - [Taste test of terror](https://www.reddit.com/r/HotPeppers/comments/wwvljk/) — Reddit r/HotPeppers, anglais (inspiration seule), lu le 2026-10-02 : chilledcoyote2021 goûte le Santa Fe Grande mûr dans un test familial de la récolte et le juge agréable, sans arôme précisé. Observation dans `docs/content/taste-reputation-evidence.json` ; score dérivé par `scripts/build-taste-scores.mjs`.

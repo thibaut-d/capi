@@ -1,5 +1,13 @@
 # Sources — Antohi Romanian
 
+**Lignée relevée** · [Antohi Romanian](../../../../packages/content/varieties/antohi-romanian.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Roumanie
+
+**Semenciers de la fiche** · Kokopelli (2026-12-14)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Identité et récolte, 14 décembre 2026
 
 Les deux affiches du dossier Romanian Giallo portent le nom Antohi Romanian.

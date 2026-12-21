@@ -1,5 +1,13 @@
 # Sources — aji-finlandia
 
+**Lignée relevée** · [Aji Finlandia](../../../../packages/content/varieties/aji-finlandia.json)
+
+**Ce qu'on sait** · *Capsicum baccatum* · Finlande
+
+**Semenciers de la fiche** · Fatalii Seeds (2026-09-22) · Tummelsta Chili (2026-09-22) · Peperhof (2026-09-22) · Svenskafrön.se (2026-09-22) · Bjarne's frø og planter (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Fiche technique
 - [Aji Finlandia](https://fataliiseeds.net/product/aji-finlandia/) — Fatalii Seeds, anglais, fiche technique (fiche produit semencier)
   · Droits : **inspiration seule** (© Fataliiseeds.net, « Copyright 2026 Fataliiseeds.net. All rights reserved »)

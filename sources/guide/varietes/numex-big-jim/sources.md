@@ -1,5 +1,13 @@
 # Sources — numex-big-jim
 
+**Lignée relevée** · [NuMex Big Jim](../../../../packages/content/varieties/numex-big-jim.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Las Cruces, Nouveau-Mexique, États-Unis.
+
+**Semenciers de la fiche** · Tummelsta Chili (2026-09-22) · Chilibaron (2026-09-22) · Peperhof (2026-09-22) · Svenskafrön.se (2026-09-22) · Graines de Folie (2026-09-22) · ChiliLovers.nu (Heat & Smoke AB) (2026-09-22) · Red Dragon Seeds (2026-09-22) · Bjarne's frø og planter (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Chile du Nouveau-Mexique de type long vert, développé par Roy Nakayama (NMSU) avec le producteur
 Jim Lytle, sorti en 1975 ; 500-3 000 SHU ; record du plus long chile (17 pouces, 43 cm, en 2012).
 *Capsicum annuum*. Climat de naissance : zone 13 (Las Cruces, désert irrigué).

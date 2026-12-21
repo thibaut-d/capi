@@ -1,5 +1,13 @@
 # Sources — mini-chocolate-bell
 
+**Lignée relevée** · [Mini Chocolate Bell](../../../../packages/content/varieties/mini-chocolate-bell.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Ohio, États-Unis : une jardinière, Lucina Cress, années 1980
+
+**Semenciers de la fiche** · ChiliLovers.nu (Heat & Smoke AB) (2026-09-22) · Fatalii Seeds (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Images
 - [File:Miniature chocolate bell 4.JPG](https://commons.wikimedia.org/wiki/File:Miniature_chocolate_bell_4.JPG) — Léna (2011)
   · **Licence : CC BY 3.0** (réutilisable avec attribution)

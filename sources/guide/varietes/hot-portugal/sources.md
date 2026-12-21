@@ -1,5 +1,13 @@
 # Sources — hot-portugal
 
+**Lignée relevée** · [Hot Portugal](../../../../packages/content/varieties/hot-portugal.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Portugal, peut-être d'après le nom ; offerte dès 1935
+
+**Semenciers de la fiche** · Chilibaron (2026-09-22) · ChiliLovers.nu (Heat & Smoke AB) (2026-09-22) · Red Dragon Seeds (2026-09-22) · Boutique Végétale (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Images
 - [File:Hot peppers for jelly. Clockwise from bottom left; habaneros, hot Portugal, hot lemon, serrano, poblano, cajun bell & jalapeno.jpg](https://commons.wikimedia.org/wiki/File:Hot_peppers_for_jelly._Clockwise_from_bottom_left;_habaneros,_hot_Portugal,_hot_lemon,_serrano,_poblano,_cajun_bell_%26_jalapeno.jpg) — Mark Levisay, Ruckersville VA (Flickr, 2013)
   · **Licence : CC BY 2.0** (réutilisable avec attribution)

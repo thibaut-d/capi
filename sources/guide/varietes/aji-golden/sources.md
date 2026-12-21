@@ -1,5 +1,13 @@
 # Sources — aji-golden
 
+**Lignée relevée** · [Aji Golden](../../../../packages/content/varieties/aji-golden.json)
+
+**Ce qu'on sait** · *Capsicum baccatum* · Pérou ou Amérique du Sud ; obtenteur non nommé
+
+**Semenciers de la fiche** · Fatalii Seeds (2026-09-22) · Chilibaron (2026-09-22) · ChiliLovers.nu (Heat & Smoke AB) (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Fiche technique
 - [Aji Golden](https://fataliiseeds.net/product/aji-golden/) — Fatalii Seeds, anglais, fiche technique (fiche produit semencier)
   · Droits : **inspiration seule** (© Fataliiseeds.net, « Copyright 2026 Fataliiseeds.net. All rights reserved »)

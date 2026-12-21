@@ -1,5 +1,13 @@
 # Sources — Szegedi (paprika de Szeged)
 
+**Lignée relevée** · [De Boia Szegedi](../../../../packages/content/varieties/szegedi-paprika.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Ville de Szeged, Hongrie (Sow Diverse : « heirloom treasure from the city of Szeged in Hungary ») ; graines cultivées et récoltées à Cork, en Irlande (« Seeds grown and seed saved in Cork, Ireland »)
+
+**Semenciers de la fiche** · Sow Diverse (2026-11-21)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 ## Catalogues de semenciers et références — campagne « piments doux » du 2026-09-19
 
 Classement dans le guide : **Piments doux à sécher et à moudre** (section « Les piments doux : du goût sans la brûlure », ≤ 5 000 SHU, hors poivrons). Force retenue : 0 – 1 000 (paprika doux) SHU. Espèce : *Capsicum annuum*.

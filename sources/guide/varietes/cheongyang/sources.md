@@ -1,5 +1,13 @@
 # Sources — cheongyang
 
+**Lignée relevée** · [Cheongyang](../../../../packages/content/varieties/cheongyang.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Corée du Sud, années 1980 ; croisement Jeju et thaï selon une source
+
+**Semenciers de la fiche** · CoqHot (2026-11-21)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Gochu coréen fort (≈ 10 000 SHU) obtenu par Yoo Il-Woong en croisant des piments de Jeju avec des
 piments thaïlandais ; nommé d'après les comtés de Cheongsong et Yeongyang (Gyeongbuk) ; droits
 d'obtention vendus ensuite à Monsanto. *Capsicum annuum*. Climat de naissance : zone 10

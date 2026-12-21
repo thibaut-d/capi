@@ -1,5 +1,13 @@
 # Sources — numex-twilight
 
+**Lignée relevée** · [NuMex Twilight](../../../../packages/content/varieties/numex-twilight.json)
+
+**Ce qu'on sait** · *Capsicum annuum* · Nouveau-Mexique, États-Unis.
+
+**Semenciers de la fiche** · Tummelsta Chili (2026-09-22) · Sea Spring Seeds (2026-09-22) · Chilibaron (2026-09-22) · ChiliLovers.nu (Heat & Smoke AB) (2026-09-22) · Svenskafrön.se (2026-09-22) · Bjarne's frø og planter (2026-09-22) · Victoriana Nursery Gardens (2026-09-22) · Pepperworld Hot Shop (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Piment d'ornement comestible de la NMSU (Chile Pepper Institute, déjà cité en transversal) : plant compact 40–60 cm, petits cônes dressés qui passent du violet au jaune, à l'orange puis au rouge, 30 000–50 000 SHU. *Capsicum annuum*. La variété de rebord de fenêtre par excellence — utile pour l'axe « fenêtre sans LED » et les petits pots.
 
 Meilleures ventes (2026-09-19, tri « popularité » lu, détail dans `docs/content/seed-bestsellers.json`) : Sea Spring n° 5, Chilibaron n° 13, ChiliLovers n° 47.

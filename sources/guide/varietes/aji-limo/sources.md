@@ -1,5 +1,13 @@
 # Sources — aji-limo
 
+**Lignée relevée** · [Aji Limo](../../../../packages/content/varieties/aji-limo.json)
+
+**Ce qu'on sait** · *Capsicum chinense* · Pérou, ouest des Andes ; cultivé depuis 400 av. J.-C. ; obtenteur non nommé
+
+**Semenciers de la fiche** · Tummelsta Chili (2026-09-22) · Sea Spring Seeds (2026-09-22) · Svenskafrön.se (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Réputation gustative : gastronomique — le piment du ceviche péruvien (côte nord, cultivé depuis
 ~400 av. J.-C.), « intense citrusy aroma, crisp texture ». Ne pas confondre avec le Lemon Drop / ají
 limón (*C. baccatum*, jaune, dossier `../lemon-drop-aji-limon/`) ; l'ají mochero (backlog) en est un

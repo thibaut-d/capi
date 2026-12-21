@@ -1,5 +1,13 @@
 # Sources — scotch-bonnet
 
+**Lignée relevée** · [Scotch Bonnet](../../../../packages/content/varieties/scotch-bonnet.json)
+
+**Ce qu'on sait** · *Capsicum chinense* · Bassin amazonien, diffusé dans les Caraïbes par les Taïnos.
+
+**Semenciers de la fiche** · Tummelsta Chili (2026-09-22) · CoqHot (2026-09-22) · Chilibaron (2026-09-22) · Peperhof (2026-09-22) · ChiliLovers.nu (Heat & Smoke AB) (2026-09-22) · Svenskafrön.se (2026-09-22) · Red Dragon Seeds (2026-09-22) · South Devon Chilli Farm (2026-09-22) · Bjarne's frø og planter (2026-09-22) · Victoriana Nursery Gardens (2026-09-22) · DiavoloPiccante (2026-09-22) · Rühlemann's (2026-09-22) · Gorol Chilli (2026-09-22) · Inferno Peppers (2026-09-22) · Graines de Folie (2026-09-22) · Graines Baumaux (2026-09-22) · Semillas.de (ex-Semillas La Palma) (2026-09-22) · Boutique Végétale (2026-09-22) · Sow Diverse (2026-09-22)
+
+Synthèse du 21 décembre 2026. Les relevés commerciaux (D, inspiration seule) sont datés dans la fiche et ne garantissent pas la disponibilité actuelle.
+
 Réputation gustative : gastronomique — pilier de la cuisine jamaïcaine et caribéenne (jerk), « sweeter
 flavour profile, often described as fruity or citrus-like » face à l'habanero ; culture d'exportation
 encadrée par le ministère de l'Agriculture jamaïcain (souche « MoA »). *Capsicum chinense*,
