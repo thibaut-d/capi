@@ -228,7 +228,7 @@ Cette liste pilote l'exécution ; les sections historiques plus bas gardent le d
    description par image, un dossier par sujet, variantes concurrentes conservées ensemble, sans
    transformer automatiquement chaque fiche en page du guide.
 6. [x] (P2 § 5 et journal des lots) Appliquer les huit décisions de P2, puis lancer l'usine à fiches par lots de 20.
-7. [ ] Poursuivre les preuves et le catalogue : seuils du moteur, Reddit, autres axes, vieux
+7. [~] Poursuivre les preuves et le catalogue : seuils du moteur, Reddit, autres axes, vieux
    dossiers et exclusions. ERA5 et HadUK-Grid restent dépendants des accès indiqués plus bas.
 
 ### P1 — Moteur de recommandation + setups (features 6 et 4)
@@ -940,7 +940,8 @@ obscurs impossibles à obtenir ou tenus par des particuliers.
      des Graines, De mains en semences, Jardin des Thorains, Graines de Troc, Graines Rebelles,
      Histoire de Semence, Potager nourricier, Graines de Liberté) : gammes courtes mais variétés
      paysannes absentes des catalogues spécialisés.
-2 bis. [ ] **Passes par pays, sur le modèle de la France** — la passe française du 2026-09-22 a montré
+2 bis. [~] [Premier relevé Allemagne et Autriche](docs/content/releve-at-de-2026-12-21.md) · 146 produits chez trois vendeurs, dont trois mélanges. Identités et diffusion à confirmer.
+   **Passes par pays, sur le modèle de la France** — la passe française du 2026-09-22 a montré
    que le relevé de septembre était **structurellement incomplet** : quinze semenciers spécialisés ne
    donnent pas le commerce réel d'un pays. En ajoutant dix-sept boutiques françaises, **37 lignées ont
    changé de niveau** (dont 17 passées de « rare » ou « spécialité » à « courante ») et **34 lignées
@@ -1173,7 +1174,7 @@ qu'un « 4 » veuille dire la même chose sur toutes les fiches. Premier axe : `
 4. [~] Sources déjà lues par d'autres sessions : Wikipédia Espelette et Jimmy Nardello relues et
    entrées (Espelette passe à 5 A) ; reste la campagne « piments doux » (Sea Spring, Tummelsta,
    CoqHot = V) — une observation par `sources.md` de variété.
-5. [ ] **Sous-traité à Codex** : témoignages Reddit (signal G) pour les grades E/D/C et les
+5. [~] **Témoignages Reddit** · 21 décembre, ajout d’un avis pour Ají Rico. Voir la liste actualisée pour les grades E/D/C et les
    classiques sans observation — brief complet dans [TODO-CODEX.md](TODO-CODEX.md) § 2.
 6. [~] Étendre aux fiches à brouillon : au 2026-09-19 (soir), 89 fiches avec observation, 11
    rocotos par filiation, 200 observations, 145 sources (six passes : Wikipédia, PepperScale, Pepper
@@ -1182,8 +1183,9 @@ qu'un « 4 » veuille dire la même chose sur toutes les fiches. Premier axe : `
    les rares — pour celles-là, Reddit (Codex) est la seule piste hors vendeurs.
 7. [x] Arômes fermés dans Zod. Le validateur croise les notes avec les références générées pour chaque axe et refuse tout écart de goût.
 7 bis. [x] Pictos des vingt arômes + mots d'enfant livrés le 2026-10-02 : [TODO-CODEX.md](TODO-CODEX.md) § 1.
-8. [ ] Même traitement pour `heat` (SHU mesuré HPLC vs annoncé), `earliness`, `ease`,
-   `productivity`, `smallContainer` — un fichier de preuves par axe.
+8. [~] Précocité, facilité, productivité et petit pot ont leurs registres de preuves.
+   Pour la force, conserver la distinction entre mesure et annonce commerciale.
+   Le registre séparé des mesures HPLC reste à établir.
 
 **Questions ouvertes.**
 - Un signal P tiré d'une seule phrase de Wikipédia (« popular in chiles rellenos ») vaut-il autant
@@ -1299,7 +1301,7 @@ tranchée (Luciole).
 - [x] Guide · Consignes positives et négatives distinctes. Les résumés de travail sont masqués dans les parcours, les pages et les métadonnées.
 - [x] Pages planifiées listées dans le sitemap et indexables (pas de `noindex`) alors qu'exclues de Pagefind — 2026-09-22 : `noindex` et filtre du sitemap (`src/lib/planned-pages.ts`).
 - [x] Fiche : `highlights[0].value` (« 1,6 M SHU ») rendu sous l'en-tête ; kicker « Espèce non précisée » pour `species: 'other'` ; RatingRow par `Intl` (« 3,5 » / "3.5") ; jours avec unité — 2026-09-22.
-- [ ] Fiche (contenu) : ligne fruit = couleur + taille (pas un fait) ; points forts/faibles à 1 item.
+- [x] Fruit · Couleur, taille et forme ont chacune leur ligne. Le schéma exige 3 à 5 éléments par section renseignée. Les 382 listes de points forts et 194 listes de faiblesses publiées respectent cette règle.
 - [x] Validateur : nom de fichier === `id` (`loadDir`) ; doublons de `path` dans le manifeste d'images — 2026-09-22.
 - [x] `/app` : `ErrorBoundary` (écran d'erreur spec § 10) ; repli `client:only` ; caches runtime bornés (60 entrées / 30 j) ; manifeste avec `id`/`description` ; Pagefind pré-caché réduit au chargeur (index en cache d'exécution) — 2026-09-22.
 - [x] Jardin · Une saisie déclenche une demande avant rechargement. Sans saisie, la mise à jour reste automatique.
@@ -1307,7 +1309,7 @@ tranchée (Luciole).
 - [x] Outils · `pnpm --filter @capi/refs climate:classify` classe les villes à partir des normales locales.
 - [ ] Ajouter les références de capture Playwright sous Linux.
 - [x] Lighthouse · SEO public bloquant à 90. Pour le jardin, non-indexation obligatoire et autres critères SEO bloquants séparément.
-- [ ] Déploiement : `CLOUDFLARE_ACCOUNT_ID` si le jeton voit plusieurs comptes ; pas de `_headers` (CSP) ; le job deploy reconstruit au lieu de réutiliser l'artefact du gate ; `@vite-pwa/astro` déclare astro ≤ 5 (fonctionne avec 7 — revérifier à la prochaine montée).
+- [~] Déploiement · Cloudflare Pages a été remplacé par le VPS. Aucun en-tête CSP sur `/fr/` au contrôle du 21 décembre. Étudier une politique compatible avec le site puis la réutilisation de la compilation validée depuis une copie propre. Revérifier la compatibilité de `@vite-pwa/astro` à la prochaine montée de version.
 - [x] Spec socle : « quinze features » en § 8 ; plus de budget « PWA » (§§ 2.2, 8.1, 9.4) ; composants `Page`/`ModeCard`/`FactCard` et `schemas/collection.ts` notés non construits dans SPEC.md — révision 5, 2026-09-22.
 - [x] AGENTS.md § 2 : lignes SPEC.md / CLAUDE.md / README.md / `docs/decisions/` ajoutées le 2026-10-03.
 
