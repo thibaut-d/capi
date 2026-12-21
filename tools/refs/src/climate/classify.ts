@@ -1,10 +1,26 @@
 // Copie typée de la fonction classify() de scripts/climate-city-classify.mjs (lignes 77-121),
 // sans la récupération réseau (getClimate) ni les console.log de la partie CLI.
+import type { ClimateCityNormals } from '@capi/content/schemas';
+
 export const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 export const DAYS = [31, 28.25, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
 
 export type City = { lat: number; alt: number };
 export type Monthly = { tn: number[]; tx: number[]; tm: number[]; pr: (number | null)[] };
+
+/** Comparaison sur douze normales mensuelles, même pour les stations quotidiennes. */
+export function classifyNormals(city: Pick<ClimateCityNormals, 'lat' | 'alt' | 'monthly'>) {
+  if (city.monthly.length !== 12) return null;
+  const data: Monthly = { tn: [], tx: [], tm: [], pr: [] };
+  for (const { tn, tx, tm, rr } of city.monthly) {
+    if (tn === null || tx === null || tm === null) return null;
+    data.tn.push(tn);
+    data.tx.push(tx);
+    data.tm.push(tm);
+    data.pr.push(rr);
+  }
+  return classify(city, data);
+}
 
 export function classify(c: City, d: Monthly) {
   const S = c.lat < 0;

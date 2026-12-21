@@ -6,6 +6,7 @@
   "scripts": {
     "build": "tsx src/build.ts",
     "check": "tsx src/build.ts --check",
+    "climate:classify": "tsx src/climate/classify-main.ts",
     "normals:fr": "tsx src/climate/normals-main.ts fr",
     "normals:de": "tsx src/climate/normals-main.ts de",
     "normals:uk": "tsx src/climate/normals-main.ts uk",

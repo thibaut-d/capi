@@ -1,5 +1,17 @@
 # TODO — Chantiers ouverts
 
+## Reprise des dossiers ouverts · 21 décembre 2026
+
+[Résultats, maquette et commandes](docs/product/reliquats-2026-12-21.md).
+Le classement du guide couvre 9 214 notices dont 1 902 réaffectées dans
+le référentiel actuel. Les 3 188 descriptions passent le contrôle. Le
+fichier dérivé du guide est modifié dans une autre session, donc la
+régénération commune de P6 reste en attente. Aucun original déplacé.
+
+Le relevé des meilleures ventes reste prévu en février-mars. Le report
+de Copernicus est maintenu. Les autres tâches partielles conservent
+leur marque dans chaque chantier.
+
 ## Chantiers lancés le 18 décembre 2026
 
 Le propriétaire demande de traiter les oublis du contrôle mobile et de lancer les
@@ -212,10 +224,10 @@ Cette liste pilote l'exécution ; les sections historiques plus bas gardent le d
    pas créer cette page hors de son chantier de contenu.
 3. [x] *(2026-10-04)* Exécuter le catalogue avancé : P3, tâches 3 à 5 et 7 à 11 du plan.
 4. [x] *(2026-10-06)* Exécuter le parcours du jardinier : P4, les dix tâches du plan.
-5. [ ] **Verser et classer les 2 433 nouvelles fiches A4 de Téléchargements** selon P6 : une
+5. [~] (Versement fait. Voir P6 pour les index.) **Verser et classer les 2 433 nouvelles fiches A4 de Téléchargements** selon P6 : une
    description par image, un dossier par sujet, variantes concurrentes conservées ensemble, sans
    transformer automatiquement chaque fiche en page du guide.
-6. [ ] Appliquer les huit décisions de P2, puis lancer l'usine à fiches par lots de 20.
+6. [x] (P2 § 5 et journal des lots) Appliquer les huit décisions de P2, puis lancer l'usine à fiches par lots de 20.
 7. [ ] Poursuivre les preuves et le catalogue : seuils du moteur, Reddit, autres axes, vieux
    dossiers et exclusions. ERA5 et HadUK-Grid restent dépendants des accès indiqués plus bas.
 
@@ -239,7 +251,7 @@ et les setups.
    [2026-09-27-recommendation-engine.md](docs/superpowers/plans/2026-09-27-recommendation-engine.md).
 5. [x] *(2026-09-28 : quinze tâches, gate vert à chaque commit ; calage sur les villes passé sans
    retouche ; seuil de gel estimé calé à 5 °C sur 438 villes)* Exécution du plan.
-6. [ ] **Relecture des captures par un agent** : `apps/web/e2e/chez-moi.spec.ts-snapshots/`
+6. [x] (Captures relues le 21 décembre. Plafond de saison à trancher séparément.) **Relecture des captures par un agent** : `apps/web/e2e/chez-moi.spec.ts-snapshots/`
    (écran ville, Lyon réglé) et `apps/web/e2e/variety.spec.ts-snapshots/variety-chez-toi-lyon-*.png`.
    Écrans « écrits, non vérifiés » jusque-là. Point à trancher sur capture : à effort égal, le goût
    passe avant le verdict (spec § 6.3) — un ⚠️ très bon est classé devant un ✅ moyen. Second point
@@ -247,7 +259,8 @@ et les setups.
    si bien qu'une espèce sans estimation de saison (flexuosum…) avec un seul trait de froid sourcé
    aurait ✅ partout, Nuuk compris ; aucune des 13 fiches actuelles n'est concernée — faut-il que
    « saison inconnue » plafonne à ❔ dehors ?
-7. [ ] **Sourcer les trois seuils estimés du moteur — pour un agent d'exécution** : semis tôt
+- [ ] Décider du plafond extérieur quand la saison manque. La règle actuelle du § 5.1 reste en vigueur.
+7. [~] (Études relues, pas de seuil universel établi.) **Sourcer les trois seuils estimés du moteur — pour un agent d'exécution** : semis tôt
    (`earlyStart.gddSaved`), abri (`shelter.extendDays`, `tempGainC`), niveaux de lumière
    (`lightLevels`) — chercher une étude ou une fiche d'extension, remplacer la valeur et sa raison
    dans `crops/chili.json`, relancer `tools/refs/test/engine-calibration.test.ts`.
@@ -654,7 +667,7 @@ mesure l'état, borne la cible, prévoit le retour arrière et vérifie les deux
   la file d'attente de GitHub avait fait passer une version plus ancienne après la plus récente).
 - [x] ~~Couper `PasswordAuthentication` sur le VPS~~ — **refusé par le propriétaire le 2026-09-27** :
   l'authentification SSH par mot de passe reste active ; ne pas le reproposer ni le modifier.
-- [ ] Passage du serveur de la branche `codex/expand-extraction-observational-types` à `main` dans
+- [x] (21 décembre, dépôt propre sur main, HEAD et origin/main à 630bdfe, services actifs.) Passage du serveur de la branche `codex/expand-extraction-observational-types` à `main` dans
   `/srv/hyphagraph` (fichiers identiques depuis la fusion du 2026-09-27).
 - [ ] Compte Copernicus CDS (ERA5 pour les 441 villes sans station) — **reporté par le propriétaire le
   2026-09-27** : ne bloque rien ; en attendant, le moteur rattache un lecteur de ces régions à la
@@ -777,7 +790,7 @@ technique. Le schéma Zod vient en dernier et exécute un design de données val
    cours de finalisation (fil séparé, 2026-09-19) ; la **facilité de culture** suit, même
    méthode ; puis précocité, productivité, petit pot, taillé court — ce que vaut chaque palier,
    avec deux variétés de référence par palier, avant la première fiche pilote.
-5 bis. [ ] **Fiche courte assumée** : pas de minimum pour publier ; une fiche pauvre **dit
+5 bis. [x] (Fiche, crédits, contact et moteur livrés. Les verdicts suivent désormais la spec moteur.) **Fiche courte assumée** : pas de minimum pour publier ; une fiche pauvre **dit
    pourquoi** (« variété rare — un seul semencier, aucune source indépendante », « sélection
    récente », « exclusivité ») et renvoie aux sources ; **mail de contact** (mailto, pas de
    backend) « Tu la cultives ? Dis-nous ce que tu as vu ». **Pastille CC** discrète et cliquable
@@ -1044,16 +1057,16 @@ obscurs impossibles à obtenir ou tenus par des particuliers.
    - *Renommages d'identifiants* signalés dans les fiches (`pinocchios-nose`, `pinot-noir-f1`,
      `puerto-rican-yellow`, `tesuque-pueblo`, `tianjin`, `siling-labuyo`, `ora-long`,
      `topepo-rosso`, `serpent-noir`, `sepia-serpent`, `rocoto-montufar`, `rainforest`…).
-6. [ ] **Ficher les exclusions** : `docs/content/varieties-excluded.json` (nom, pourquoi : aucun
+6. [~] (Quatre noms ambigus isolés. Reste la réponse publique pour ces noms.) **Ficher les exclusions** : `docs/content/varieties-excluded.json` (nom, pourquoi : aucun
    vendeur, lignée de particulier, doublon d'une lignée existante) pour la réponse « connu, non
    listé ».
 7. [ ] **Refaire les meilleures ventes en février-mars** (pic de saison) et comparer avec
    septembre ; noter les entrées et sorties.
-7 bis. [ ] **Doublon probable** (vu en rédigeant la fiche, 2026-09-28) : `sibirischer-hauspaprika` a son
+7 bis. [x] (Fusion et alias de recherche le 21 décembre) **Doublon probable** (vu en rédigeant la fiche, 2026-09-28) : `sibirischer-hauspaprika` a son
    dossier, alors que les preuves « fenêtre » et les fils de forum sur la « Sibirische Hauspaprika »
    sont rattachés à `siberian-indoor-pepper` (fiche publiée). Fusionner le premier dans le second
    (règle MERGE + alias + section « Fusionné depuis ») — décision de nom laissée à l'agent.
-8. [ ] **Les 239 fiches au vieux format** — audit du 2026-09-22 (`scripts/audit-variety-folders.py`) : ce sont
+8. [~] (217 synthèses ajoutées et 25 dossiers sans fiche triés le 21 décembre.) **Les 239 fiches au vieux format** — audit du 2026-09-22 (`scripts/audit-variety-folders.py`) : ce sont
    les dossiers nés des campagnes d'axes (piments doux 85, réputation gustative 79, fenêtre sans
    LED 59, gel 15, increvables 5), écrits avant le relevé des catalogues ; ils n'ont ni en-tête
    « lignée relevée », ni « Ce qu'on sait ». **Ce n'est pas un trou de couverture : 200 d'entre eux
@@ -1167,7 +1180,7 @@ qu'un « 4 » veuille dire la même chose sur toutes les fiches. Premier axe : `
    Geek, forums allemands Hot-Pain / Chili-Pepper.de, Arche du goût, radars INIA) ; reste ~120
    dossiers sans avis, surtout les variétés propres de semenciers (Fatalii, Tummelsta, CoqHot) et
    les rares — pour celles-là, Reddit (Codex) est la seule piste hors vendeurs.
-7. [ ] Schéma Zod : `scores.taste` refusé s'il diffère de `taste-scores.json` ; `aromaTag` fermé.
+7. [x] Arômes fermés dans Zod. Le validateur croise les notes avec les références générées pour chaque axe et refuse tout écart de goût.
 7 bis. [x] Pictos des vingt arômes + mots d'enfant livrés le 2026-10-02 : [TODO-CODEX.md](TODO-CODEX.md) § 1.
 8. [ ] Même traitement pour `heat` (SHU mesuré HPLC vs annoncé), `earliness`, `ease`,
    `productivity`, `smallContainer` — un fichier de preuves par axe.
@@ -1283,18 +1296,17 @@ compte, secret ou déploiement restante est exécutée par un agent ; la police 
 tranchée (Luciole).
 
 **Reliquats du socle** (relevés en revue, reportés — à prendre dans le chantier concerné) :
-- [ ] Schéma des pages : `doDont` sans polarité (une seule liste verte) — scinder `do`/`dont` avant la première page publiée ; résumés des pages planifiées = notes de planification affichées telles quelles (rendu une seule fois depuis le 2026-09-22).
+- [x] Guide · Consignes positives et négatives distinctes. Les résumés de travail sont masqués dans les parcours, les pages et les métadonnées.
 - [x] Pages planifiées listées dans le sitemap et indexables (pas de `noindex`) alors qu'exclues de Pagefind — 2026-09-22 : `noindex` et filtre du sitemap (`src/lib/planned-pages.ts`).
 - [x] Fiche : `highlights[0].value` (« 1,6 M SHU ») rendu sous l'en-tête ; kicker « Espèce non précisée » pour `species: 'other'` ; RatingRow par `Intl` (« 3,5 » / "3.5") ; jours avec unité — 2026-09-22.
 - [ ] Fiche (contenu) : ligne fruit = couleur + taille (pas un fait) ; points forts/faibles à 1 item.
 - [x] Validateur : nom de fichier === `id` (`loadDir`) ; doublons de `path` dans le manifeste d'images — 2026-09-22.
 - [x] `/app` : `ErrorBoundary` (écran d'erreur spec § 10) ; repli `client:only` ; caches runtime bornés (60 entrées / 30 j) ; manifeste avec `id`/`description` ; Pagefind pré-caché réduit au chargeur (index en cache d'exécution) — 2026-09-22.
-- [ ] `/app` : `autoUpdate` recharge sans prévenir (ajouter `onNeedRefresh`).
+- [x] Jardin · Une saisie déclenche une demande avant rechargement. Sans saisie, la mise à jour reste automatique.
 - [x] Outils : `pnpm build:tokens` (`--check` sur `dist/tokens.css`) dans le gate et la CI ; `playwright.config.ts`/`e2e/**` typés par `tsconfig.e2e.json` — 2026-09-22.
-- [ ] Outils : `classify.ts` porté mais inutilisé (les normales sont générées dans `tools/refs` depuis le 2026-09-22 ; brancher le classement des villes sur `refs/climate/*.json` reste à faire) ; capture Playwright sans référence Linux (`ignoreSnapshots` en CI).
-- [ ] Lighthouse : `/app` obtient 0,63 en SEO au gate du 2026-10-03, sous le budget documenté
-  de 0,90, mais l'assertion n'est qu'un avertissement et la commande sort à 0 ; rendre le budget
-  cohérent (corriger le SEO de l'app ou documenter une exception, puis rendre l'assertion bloquante).
+- [x] Outils · `pnpm --filter @capi/refs climate:classify` classe les villes à partir des normales locales.
+- [ ] Ajouter les références de capture Playwright sous Linux.
+- [x] Lighthouse · SEO public bloquant à 90. Pour le jardin, non-indexation obligatoire et autres critères SEO bloquants séparément.
 - [ ] Déploiement : `CLOUDFLARE_ACCOUNT_ID` si le jeton voit plusieurs comptes ; pas de `_headers` (CSP) ; le job deploy reconstruit au lieu de réutiliser l'artefact du gate ; `@vite-pwa/astro` déclare astro ≤ 5 (fonctionne avec 7 — revérifier à la prochaine montée).
 - [x] Spec socle : « quinze features » en § 8 ; plus de budget « PWA » (§§ 2.2, 8.1, 9.4) ; composants `Page`/`ModeCard`/`FactCard` et `schemas/collection.ts` notés non construits dans SPEC.md — révision 5, 2026-09-22.
 - [x] AGENTS.md § 2 : lignes SPEC.md / CLAUDE.md / README.md / `docs/decisions/` ajoutées le 2026-10-03.
@@ -1374,7 +1386,7 @@ Starfish, Bode, Cheiro, Testanera, Jay's…).
 2. [x] *(18 décembre 2026, 26 pistes et quatre témoins)* Lister les familles candidates par script (bases de nom de `variety-ids.json` croisées avec
    `seed-catalogues-lineages.json` : nombre de fiches, de formes, de semenciers) →
    `docs/content/variety-families.json`.
-3. [ ] Trier les vraies familles, les homonymes et les couleurs. [Premier tri de 7 Pot et Rocoto](docs/content/variety-families-notes.md).
+3. [x] Trier les vraies familles, les homonymes et les couleurs. [Revue des 26 pistes](docs/content/variety-families-notes.md).
 4. [x] [Structure de lecture du 19 décembre](docs/content/variety-card-structure.md) — écrire la structure de la fiche de famille (ce que le nom annonce · d'où ça vient · qui l'a
    travaillée · ce qui change entre les membres · fourchettes force et taille · membres · à ne pas
    confondre avec · sources), sur le même principe que la fiche variété : saisie une fois, carte et
@@ -1384,7 +1396,7 @@ Starfish, Bode, Cheiro, Testanera, Jay's…).
    `sources.md` existants.
 6. [x] Liens dans les deux sens et recherche. Saisir « rocoto » propose un lien vers
    la famille dans la recherche et le catalogue. Chaque membre renvoie à sa famille.
-7. [ ] Vérifier que ça ne double pas `forms[]` : une **forme** reste dans la fiche variété (couleur
+7. [x] (265 formes et 260 membres contrôlés.) Vérifier que ça ne double pas `forms[]` : une **forme** reste dans la fiche variété (couleur
    d'une même lignée), une **famille** regroupe des fiches qui se justifient séparément.
 
 **Livrables.** `variety-families.json` (candidats + tri), section « fiche de famille » dans
@@ -1410,12 +1422,12 @@ tomates, potagères classiques, aromatiques, médicinales, petits fruits…).
   § 1 bis.
 
 **Étapes.**
-1. [ ] Inventorier les fiches déjà construites hors piment (environ 200 notices, dont un groupe de
+1. [x] ([252 notices dans 15 dossiers](docs/content/inventaire-autres-cultures.md)) Inventorier les fiches déjà construites hors piment (environ 200 notices, dont un groupe de
    132 dans `15-pleine-terre-et-sol/culture-des-plantes-autres-que-le-piment`, d'après
    [inventaire-base-connaissances.md](docs/content/inventaire-base-connaissances.md)).
-2. [ ] Relever les intérêts des jardiniers : quelles cultures ont des passionnés qui veulent
+2. [x] (Premiers signaux documentés et limites précisées.) Relever les intérêts des jardiniers : quelles cultures ont des passionnés qui veulent
    toutes les variétés, lesquelles se regroupent.
-3. [ ] Proposer la liste des cultures du sélecteur et leur niveau de détail, à valider par le
+3. [~] (Proposition rédigée, première question sur les tomates.) Proposer la liste des cultures du sélecteur et leur niveau de détail, à valider par le
    propriétaire question par question.
 
 ---
@@ -1431,8 +1443,8 @@ puis réunies dans un grand PDF où l'on cherche l'unité graphique.
 1. [x] *(2026-12-01 : [referentiel-tri.md](docs/content/referentiel-tri.md) et [referentiel-notions.json](docs/content/referentiel-notions.json) — 9 214 notices, 2 025 lignes après découpage des 28 gros groupes, 1 683 notices changent de chapitre)* Dans le Référentiel des notions, attribuer chaque groupe de fiches au chapitre où le
    lecteur le chercherait, le dossier d'origine restant noté comme provenance. Un simple tableau :
    aucun fichier déplacé à ce stade.
-2. [ ] Proposer au propriétaire la liste des chapitres qui en sort, une question à la fois.
-3. [ ] Une fois les chapitres arrêtés, ranger les fiches selon cette organisation (sans gêner
+2. [x] Seize chapitres arrêtés le 2 décembre, voir `guide-plan.md` § 1 bis.
+3. [~] (Sommaire local par chapitre réalisé, attribution individuelle des planches restantes à poursuivre.) Une fois les chapitres arrêtés, ranger les fiches selon cette organisation (sans gêner
    les sessions qui travaillent dans `sources/`).
 4. [ ] Chantier à part : le grand PDF des fiches, ordonné comme le guide, avec une unité
    graphique conforme à la [charte](docs/design/charte-graphique.md).
