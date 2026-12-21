@@ -148,3 +148,39 @@ test('Sugar Rush regroupe trois fiches et garde le croisement à part', async ({
   await expect(page.getByRole('link', { name: /Bih Jolokia/ })).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
 });
+
+for (const [query, slug, count] of [['aji fantasy', 'aji-fantasy', 2], ['Testanera', 'serie-testanera', 3]] as const) {
+  test('accès à la famille ' + query + ' depuis le catalogue', async ({ page }) => {
+    await page.goto('/fr/varietes/');
+    await page.getByTestId('search-input').fill(query);
+    await page.locator('.search-box .family-link a').click();
+    await expect(page).toHaveURL(new RegExp('/familles/' + slug + '/'));
+    await expect(page.locator('[data-catalogue-source] [data-id]:visible')).toHaveCount(count);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
+  });
+}
+
+test('corriger et effacer l’exposition après enregistrement du lieu', async ({ page }) => {
+  await page.goto('/app/setups/nouveau');
+  await page.getByLabel(/Partir d.un modèle/).selectOption('fenetre-en-pot');
+  await page.getByLabel('Nom').fill('Rebord cuisine');
+  await page.getByLabel('Orientation de la fenêtre').selectOption('SE');
+  await page.getByRole('button', { name: 'Enregistrer', exact: true }).click();
+  await page.getByRole('link', { name: 'Rebord cuisine' }).click();
+  await page.getByText('Fenêtre · Sud-est').click();
+  const select = page.getByLabel('Orientation de la fenêtre', { exact: true });
+  const save = page.getByRole('button', { name: 'Enregistrer l’orientation' });
+  await select.selectOption('W');
+  await save.click();
+  await expect(page.getByText('Fenêtre · Ouest')).toBeVisible();
+  await page.reload();
+  await page.getByText('Fenêtre · Ouest').click();
+  await expect(select).toHaveValue('W');
+  await select.selectOption('');
+  await save.click();
+  await expect(page.getByText('Indiquer l’orientation de la fenêtre')).toBeVisible();
+  await page.reload();
+  await page.getByText('Indiquer l’orientation de la fenêtre').click();
+  await expect(select).toHaveValue('');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
+});

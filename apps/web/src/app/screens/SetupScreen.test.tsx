@@ -108,3 +108,20 @@ it('permet de corriger les 14 cm calculés d’une ancienne étagère sans chang
   expect(saved.blocks).toEqual(old.blocks);
   expect(await screen.findByText('Hauteur calculée · 14 cm')).toBeVisible();
 });
+
+it('ajoute une exposition sans modifier le pot, la lampe ou le nom du lieu', async () => {
+  const user = userEvent.setup();
+  const original: SetupRecord = { ...setup, blocks: { ...setup.blocks,
+    location: { kind: 'kitchen', label: 'Cuisine' },
+    light: { sources: [{ kind: 'window' }, { kind: 'led', powerW: 40 }] } } };
+  let saved = original;
+  const setups = { get: async () => saved, put: async (record: SetupRecord) => { saved = record; } } as unknown as SetupRepo;
+  render(<I18nextProvider i18n={i18n}><SetupScreen setupId={original.id} setups={setups} garden={new Garden()}
+    loadData={async () => ({ varieties: [variety], cities: [], engine: {} as never })} /></I18nextProvider>);
+  await user.click(await screen.findByText('Indiquer l’orientation de la fenêtre'));
+  expect(saved).toBe(original);
+  await user.selectOptions(screen.getByLabelText('Orientation de la fenêtre'), 'NE');
+  await user.click(screen.getByRole('button', { name: 'Enregistrer l’orientation' }));
+  expect(saved.blocks).toEqual({ ...original.blocks, location: { ...original.blocks.location, orientation: 'NE' } });
+  expect(saved.name).toBe(original.name);
+});

@@ -27,7 +27,7 @@ export * from './recommend/climate';
 export { shelterEffect, seasonWindow, seasonNeedGdd, checkSeason, checkHeat, judgeOutdoor } from './recommend/outdoor';
 export type { Window, OutdoorJudgement } from './recommend/outdoor';
 export { verdictOf, VERDICT_RANK } from './recommend/verdict';
-export { setupLightLevel, checkRootVolume, checkLight, judgeSetup } from './recommend/indoor';
+export { usesWindow, setupLightLevel, checkRootVolume, checkLight, judgeSetup } from './recommend/indoor';
 export { calendarFor, reminderCalendar, toFortnight } from './recommend/calendar';
 export type { Calendar, Fortnight } from './recommend/calendar';
 export { profileSchema, HEAT_BANDS } from './profile/schema';

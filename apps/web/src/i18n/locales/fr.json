@@ -7,6 +7,7 @@
     "exampleNote": "Les modèles sont des exemples. La taille du pot ne fixe pas le minimum pour une variété.",
     "diff": {"ppfdUnknown": "Lumière du modèle non mesurée", "ppfd": "Le modèle reçoit plus de lumière · {{ppfd}} µmol/m²/s", "location": "Autre lieu", "environment": "Autre environnement", "container": "Autre contenant", "volumeUnknown": "Volume du pot à vérifier", "volume": "Pot plus grand · {{litres}} L", "heightUnknown": "Hauteur à vérifier", "height": "Plus de hauteur que chez toi", "lightUnknown": "Lumière à vérifier", "light": "Lumière différente · {{source}}", "none": "Aucun écart repéré sur les critères renseignés."},
     "orientation": "Orientation de la fenêtre", "unknownOrientation": "Je ne sais pas",
+    "addOrientation": "Indiquer l’orientation de la fenêtre", "windowFacing": "Fenêtre · {{direction}}", "saveOrientation": "Enregistrer l’orientation",
     "compareWith": "Comparer avec",
     "reference": "Modèle de référence",
     "unspecified": "Non précisé",
@@ -189,7 +190,7 @@
     "heat": { "ok": "chaleur suffisante", "coolNights": "nuits fraîches : nouera mal sans abri", "coldNights": "nuits froides", "unknown": "chaleur : on ne sait pas" },
     "height": { "fitsWithMargin": "bonne hauteur", "fitsTight": "hauteur juste", "fitsIfPruned": "taille régulière", "tooTall": "trop haute", "unknown": "indique la hauteur de ton étagère" },
     "pot": { "ok": "bon volume de pot", "small": "pot un peu petit", "tooSmall": "pot trop petit", "ground": "pleine terre", "unknown": "indique le volume du pot" },
-    "light": { "orientationUnknown": "Précise l’orientation de la fenêtre", "ok": "lumière suffisante", "tooLow": "pas assez de lumière pour fructifier", "windowUntested": "derrière une fenêtre : rarement assez", "unknown": "indique ta lumière" }
+    "light": { "measureLamp": "Lumière de la lampe à mesurer au niveau des feuilles", "orientationUnknown": "Précise l’orientation de la fenêtre", "ok": "lumière suffisante", "tooLow": "pas assez de lumière pour fructifier", "windowUntested": "derrière une fenêtre : rarement assez", "unknown": "indique ta lumière" }
   },
   "compare": {
     "add": "Comparer", "added": "Ajoutée", "bar": "Comparer ({{count}}) ›", "title": "Comparer les variétés",

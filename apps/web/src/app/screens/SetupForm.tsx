@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { canMeasureHeight, measurementInput, MeasurementField, isLamp } from './SetupMeasurement';
+import { orientations, canMeasureHeight, measurementInput, MeasurementField, isLamp } from './SetupMeasurement';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
@@ -15,7 +15,6 @@ const knownMedia = (initial: Setup | undefined): string[] => (initial?.growingMe
 
 // Mise en forme des saisies seulement (chaînes, volume vide ou nombre) ; la validation du document
 // est celle du domaine, setupRecordSchema, appliquée à la soumission et rapportée champ par champ.
-const orientations = ['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW'] as const;
 const formSchema = z.object({
   name: z.string(),
   location: z.string(),

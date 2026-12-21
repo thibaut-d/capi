@@ -4,7 +4,7 @@ import { slotState, type Candidate, type Phase, type Plant, type PlantRepo, type
 import { gardenRepo, repo as setupRepo } from '../repos';
 import { loadEngineData, type EngineData } from '../engine/data';
 import { NotFoundScreen } from './NotFoundScreen';
-import { SetupMeasurement } from './SetupMeasurement';
+import { SetupMeasurement, WindowOrientation } from './SetupMeasurement';
 import { SlotSheet } from './SlotSheet';
 
 type GardenRepo = SlotRepo & PlantRepo & SeedRepo;
@@ -35,6 +35,7 @@ export function SetupScreen({ setupId, setups = setupRepo, garden = gardenRepo, 
     <h1 id="setup-title" className="text-display">{setup.name}</h1>
     <SetupMeasurement key={setup.id} field="height" setup={setup} setups={setups} onSaved={setSetup} />
     <SetupMeasurement key={setup.id + '-light'} field="ppfd" setup={setup} setups={setups} onSaved={setSetup} />
+    <WindowOrientation key={setup.id + '-window'} setup={setup} setups={setups} onSaved={setSetup} />
     <ul className="slots-grid">{slots.map((slot) => {
       const state = slotState(slot.id, phases, plants, candidates);
       return <li key={slot.id} className="card slot-card"><button type="button" aria-label={t('slots.open', { label: slot.label })} onClick={() => setOpenId(slot.id)}><strong>{t('slots.card', { label: slot.label })}</strong><span>{t(`slots.state.${state}`)}</span></button></li>;

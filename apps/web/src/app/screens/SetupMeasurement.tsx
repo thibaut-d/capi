@@ -1,8 +1,10 @@
 import { useId, useRef, useState, type ComponentProps } from 'react';
 import { useTranslation } from 'react-i18next';
 import { z } from 'zod';
-import { UNBOUNDED_ENVIRONMENTS, setupRecordSchema, usablePlantHeightCm, type SetupRecord, type SetupRepo } from '@capi/domain';
-import { Button, TextField } from '../../ui/react';
+import { usesWindow, UNBOUNDED_ENVIRONMENTS, setupRecordSchema, usablePlantHeightCm, type SetupRecord, type SetupRepo } from '@capi/domain';
+import { Button, Select, TextField } from '../../ui/react';
+
+export const orientations = ['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW'] as const;
 
 export const canMeasureHeight = (kind: string) => !(UNBOUNDED_ENVIRONMENTS as readonly string[]).includes(kind);
 export const measurementInput = z.string().trim().transform((value) => value.replace(',', '.'))
@@ -70,6 +72,48 @@ export function SetupMeasurement({ setup, setups, onSaved, field }: {
     }}>
       <MeasurementField field={field} name={field} defaultValue={(measuringLight ? lamp?.ppfd : env?.usableHeightCm) ?? ''} error={error} onChange={() => setError(undefined)} />
       <Button type="submit" disabled={saving}>{t(measuringLight ? 'setupForm.saveLight' : 'setupForm.submit')}</Button>
+    </form>
+  </details>;
+}
+
+export function WindowOrientation({ setup, setups, onSaved }: {
+  setup: SetupRecord; setups: SetupRepo; onSaved: (record: SetupRecord) => void;
+}) {
+  const { t } = useTranslation();
+  const details = useRef<HTMLDetailsElement>(null);
+  const [saving, setSaving] = useState(false);
+  const [error, setError] = useState<string>();
+  if (!usesWindow(setup.blocks)) return null;
+  const current = setup.blocks.location?.orientation;
+  return <details className="setup-height" ref={details}>
+    <summary>{current ? t('setupForm.windowFacing', { direction: t('kinds.orientation.' + current) }) : t('setupForm.addOrientation')}</summary>
+    <form className="stack" onSubmit={async event => {
+      event.preventDefault();
+      const direction = new FormData(event.currentTarget).get('orientation');
+      const location = { ...setup.blocks.location, kind: setup.blocks.location?.kind ?? 'window' };
+      if (direction === '' && !current) {
+        if (details.current) details.current.open = false;
+        return;
+      }
+      const orientation = orientations.find(value => value === direction);
+      if (orientation) location.orientation = orientation;
+      else if (direction === '') delete location.orientation;
+      else { setError(t('setupForm.errors.invalid')); return; }
+      const record = { ...setup, blocks: { ...setup.blocks, location }, updatedAt: new Date().toISOString() };
+      if (!setupRecordSchema.safeParse(record).success) { setError(t('setupForm.errors.invalid')); return; }
+      setSaving(true);
+      try {
+        await setups.put(record);
+        onSaved(record);
+        if (details.current) details.current.open = false;
+      } catch { setError(t('setupForm.errors.save')); }
+      finally { setSaving(false); }
+    }}>
+      <Select name="orientation" label={t('setupForm.orientation')} defaultValue={current ?? ''}
+        options={[{ value: '', label: t('setupForm.unknownOrientation') },
+          ...orientations.map(value => ({ value, label: t('kinds.orientation.' + value) }))]}
+        error={error} onChange={() => setError(undefined)} />
+      <Button type="submit" disabled={saving}>{t('setupForm.saveOrientation')}</Button>
     </form>
   </details>;
 }

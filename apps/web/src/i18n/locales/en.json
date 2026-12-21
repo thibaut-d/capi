@@ -7,6 +7,7 @@
     "exampleNote": "These setups are examples. Pot size does not set a minimum for a variety.",
     "diff": {"ppfdUnknown": "No light measurement for this model", "ppfd": "The model receives more light · {{ppfd}} µmol/m²/s", "location": "Different location", "environment": "Different environment", "container": "Different container", "volumeUnknown": "Check pot volume", "volume": "Larger pot · {{litres}} L", "heightUnknown": "Check available height", "height": "Needs more height than you have", "lightUnknown": "Check the light source", "light": "Different light · {{source}}", "none": "No differences found for the choices you entered."},
     "orientation": "Which way does the window face?", "unknownOrientation": "I don’t know",
+    "addOrientation": "Add window direction", "windowFacing": "Window · {{direction}}", "saveOrientation": "Save window direction",
     "compareWith": "Compare with",
     "reference": "Reference setup",
     "unspecified": "Not specified",
@@ -189,7 +190,7 @@
     "heat": { "ok": "warm enough", "coolNights": "cool nights: poor fruit set without shelter", "coldNights": "cold nights", "unknown": "heat: we don't know" },
     "height": { "fitsWithMargin": "good height", "fitsTight": "just fits", "fitsIfPruned": "regular pruning", "tooTall": "too tall", "unknown": "enter your shelf height" },
     "pot": { "ok": "good pot size", "small": "pot a bit small", "tooSmall": "pot too small", "ground": "in the ground", "unknown": "enter the pot volume" },
-    "light": { "orientationUnknown": "Enter the direction your window faces", "ok": "enough light", "tooLow": "not enough light to fruit", "windowUntested": "behind a window: rarely enough", "unknown": "enter your light" }
+    "light": { "measureLamp": "Measure the light from the lamp at leaf level", "orientationUnknown": "Enter the direction your window faces", "ok": "enough light", "tooLow": "not enough light to fruit", "windowUntested": "behind a window: rarely enough", "unknown": "enter your light" }
   },
   "compare": {
     "add": "Compare", "added": "Added", "bar": "Compare ({{count}}) ›", "title": "Compare varieties",

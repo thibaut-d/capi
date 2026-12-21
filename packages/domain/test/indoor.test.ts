@@ -59,6 +59,18 @@ describe('lumière', () => {
     expect(checkLight(needs, led(120), cfg).status).toBe('no');
     expect(checkLight(needs, led(450), cfg)).toMatchObject({ status: 'ok', basis: 'estimated' });
   });
+  it('une lampe sans mesure ne vaut ni une fenêtre ni un manque de lumière certain', () => {
+    const lamp = { kind: 'led', powerW: 40 };
+    const north = win('N');
+    const onlyLamp = { ...north, light: { sources: [lamp] } };
+    expect(setupLightLevel(onlyLamp, cfg)).toBeNull();
+    expect(checkLight(needs, onlyLamp, cfg)).toMatchObject({ status: 'unknown', reason: 'light.measureLamp' });
+    const mixed = { ...north, light: { sources: [{ kind: 'window' }, lamp] } };
+    expect(checkLight(needs, mixed, cfg)).toMatchObject({ status: 'warn', reason: 'light.measureLamp' });
+    expect(checkLight(needs, { ...mixed, light: { sources: [{ kind: 'window' }, { ...lamp, ppfd: 120 }] } }, cfg).status).toBe('no');
+    expect(checkLight(needs, { ...mixed, light: { sources: [{ kind: 'sun' }, lamp] } }, cfg).status).toBe('ok');
+    expect(setupLightLevel({ schemaVersion: 1, location: north.location }, cfg)?.kind).toBe('window');
+  });
   it('setup sans lumière : unknown', () => {
     expect(checkLight(needs, { schemaVersion: 1 }, cfg).status).toBe('unknown');
   });

@@ -7,16 +7,24 @@ import { verdictOf } from './verdict';
 type LightLevel = 'low' | 'medium' | 'high' | 'veryHigh';
 const ORDER: LightLevel[] = ['low', 'medium', 'high', 'veryHigh'];
 
+const lampKinds = ['led', 'fluorescent', 'hps'];
+const lampsOf = (setup: Setup) => (setup.light?.sources ?? []).filter(s => lampKinds.includes(s.kind));
+
+export function usesWindow(setup: Setup): boolean {
+  const sources = setup.light?.sources ?? [];
+  return sources.some(s => s.kind === 'window') || (!sources.length && setup.location?.kind === 'window');
+}
+
 export function setupLightLevel(setup: Setup, cfg: EngineConfig): { level: LightLevel; kind: 'window' | 'lamp' | 'sun' } | null {
   const sources = setup.light?.sources ?? [];
   if (sources.some((s) => s.kind === 'sun')) return { level: 'veryHigh', kind: 'sun' };
-  const lamps = sources.filter((s) => s.kind === 'led' || s.kind === 'fluorescent' || s.kind === 'hps');
+  const lamps = lampsOf(setup);
   const ppfd = Math.max(0, ...lamps.map((s) => s.ppfd ?? 0));
   if (ppfd > 0) {
     const step = [...cfg.lightLevels.byLedPpfd].sort((a, b) => b.minPpfd - a.minPpfd).find((s) => ppfd >= s.minPpfd)!;
     return { level: step.level, kind: 'lamp' };
   }
-  if (sources.some((s) => s.kind === 'window') || setup.location?.kind === 'window') {
+  if (usesWindow(setup)) {
     const o = setup.location?.orientation;
     return { level: o === 'S' || o === 'SE' || o === 'SW' ? cfg.lightLevels.windowSouth : cfg.lightLevels.windowOther, kind: 'window' };
   }
@@ -45,6 +53,13 @@ export function checkRootVolume(needs: Needs, setup: Setup): Check {
 
 export function checkLight(needs: Needs, setup: Setup, cfg: EngineConfig): Check {
   const have = setupLightLevel(setup, cfg);
+  // Une lampe déclarée peut compléter l’éclairage connu. Sa puissance ne donne pas le PPFD.
+  if (needs.light && (!have || ORDER.indexOf(have.level) < ORDER.indexOf(needs.light.value)) &&
+      lampsOf(setup).some(s => s.ppfd === undefined)) {
+    return have?.kind === 'window' && !needs.windowTested
+      ? { criterion: 'light', status: 'warn', basis: 'estimated', reason: 'light.measureLamp' }
+      : { criterion: 'light', status: 'unknown', reason: 'light.measureLamp' };
+  }
   if (!have || !needs.light) return { criterion: 'light', status: 'unknown', reason: 'light.unknown' };
   // Ne pas éliminer une variété faute d’orientation si une autre exposition change le verdict.
   if (have.kind === 'window' && !setup.location?.orientation &&

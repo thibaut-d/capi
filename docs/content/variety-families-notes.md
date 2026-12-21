@@ -220,3 +220,22 @@ Elles ne démontrent pas à elles seules la filiation.
   reste attribuée au vendeur.
 - [Bih Jolokia × Sugar Rush Peach](../../sources/guide/varietes/bih-jolokia-sugar-rush/sources.md)
   est un croisement entre espèces selon Gorol. Son nom cite un parent.
+
+## Ají Fantasy et Testanera · 21 décembre
+
+- [White](../../sources/guide/varietes/aji-white-fantasy/sources.md) et
+  [Stripey](../../sources/guide/varietes/aji-fantasy-stripey/sources.md)
+  documentent la sélection finlandaise de Fatalii. Les variantes de nom
+  Striped et Stripey V1 restent sur la seconde fiche. Pour
+  [Cream Fantasy](../../sources/guide/varietes/cream-fantasy/sources.md),
+  les descriptions ne prouvent pas le rattachement à cette sélection.
+- La série commerciale Testanera rassemble trois descriptions de fruits
+  initialement très foncés. La fiche de [Chocolate](../../sources/guide/varietes/testanera/sources.md)
+  rapporte des attributions italienne et américaine contradictoires. Son
+  identifiant est déjà pris, la famille utilise donc `serie-testanera`.
+  [Magma](../../sources/guide/varietes/testanera-magma/sources.md) et
+  [Green Sensation](../../sources/guide/varietes/testanera-green-sensation/sources.md)
+  proviennent des descriptions de Gorol. L’hypothèse sur Pimenta da Neyde
+  ne constitue pas un pedigree. Ne pas attribuer toute la série à un obtenteur.
+- [Starfish](../../sources/guide/varietes/starfish/sources.md) reste une seule
+  fiche avec ses formes. Le relevé ne justifie pas une famille supplémentaire.
