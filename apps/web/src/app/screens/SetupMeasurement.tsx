@@ -1,7 +1,7 @@
 import { useId, useRef, useState, type ComponentProps } from 'react';
 import { useTranslation } from 'react-i18next';
 import { z } from 'zod';
-import { usesWindow, UNBOUNDED_ENVIRONMENTS, setupRecordSchema, usablePlantHeightCm, type SetupRecord, type SetupRepo } from '@capi/domain';
+import { isLamp, usesWindow, UNBOUNDED_ENVIRONMENTS, setupRecordSchema, usablePlantHeightCm, type SetupRecord, type SetupRepo } from '@capi/domain';
 import { Button, Select, TextField } from '../../ui/react';
 
 export const orientations = ['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW'] as const;
@@ -10,7 +10,7 @@ export const canMeasureHeight = (kind: string) => !(UNBOUNDED_ENVIRONMENTS as re
 export const measurementInput = z.string().trim().transform((value) => value.replace(',', '.'))
   .pipe(z.union([z.literal(''), z.string().regex(/^\d+(?:\.\d+)?$/).pipe(z.coerce.number<string>().positive())]));
 
-export const isLamp = (kind: string) => ['led', 'fluorescent', 'hps'].includes(kind);
+export { isLamp };
 
 export function MeasurementField({ field, ...props }: { field: 'height' | 'ppfd' } & Omit<ComponentProps<typeof TextField>, 'label'>) {
   const { t } = useTranslation();
@@ -21,10 +21,18 @@ export function MeasurementField({ field, ...props }: { field: 'height' | 'ppfd'
   </div>;
 }
 
-export function SetupMeasurement({ setup, setups, onSaved, field }: {
+type MeasurementProps = {
   field: 'height' | 'ppfd';
   setup: SetupRecord; setups: SetupRepo; onSaved: (record: SetupRecord) => void;
-}) {
+};
+
+export function SetupMeasurement(props: MeasurementProps) {
+  if (props.field === 'height') return <MeasurementEditor {...props} />;
+  const lamps = props.setup.blocks.light?.sources.filter(source => isLamp(source.kind)) ?? [];
+  return lamps.map((_, index) => <MeasurementEditor key={index} {...props} lampIndex={index} />);
+}
+
+function MeasurementEditor({ setup, setups, onSaved, field, lampIndex = 0 }: MeasurementProps & { lampIndex?: number }) {
   const { t, i18n } = useTranslation();
   const details = useRef<HTMLDetailsElement>(null);
   const [saving, setSaving] = useState(false);
@@ -32,7 +40,7 @@ export function SetupMeasurement({ setup, setups, onSaved, field }: {
   const env = setup.blocks.environment;
   const light = setup.blocks.light;
   const lamps = light?.sources.filter(source => isLamp(source.kind));
-  const lamp = lamps?.length === 1 ? lamps[0] : undefined;
+  const lamp = lamps?.[lampIndex];
   const measuringLight = field === 'ppfd';
   if (measuringLight ? !lamp : !env || !canMeasureHeight(env.kind)) return null;
   const height = usablePlantHeightCm(setup.blocks);
@@ -43,8 +51,11 @@ export function SetupMeasurement({ setup, setups, onSaved, field }: {
     : t(height.confidence === 'measured' ? 'setupForm.measured' : 'setupForm.calculated',
       { cm: new Intl.NumberFormat(i18n.language).format(height.valueCm) });
 
+  const title = measuringLight && lamp && lamps && lamps.length > 1
+    ? [t('setupForm.lampNumber', { number: format.format(lampIndex + 1) }), t('kinds.light.' + lamp.kind), lamp.label, label].filter(Boolean).join(' · ')
+    : label;
   return <details className="setup-height" ref={details}>
-    <summary>{label}</summary>
+    <summary>{title}</summary>
     <form className="stack" onSubmit={async (event) => {
       event.preventDefault();
       const parsed = measurementInput.safeParse(new FormData(event.currentTarget).get(field));

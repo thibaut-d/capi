@@ -36,6 +36,7 @@ export const ENVIRONMENT_KINDS = [
 ] as const;
 
 export const LIGHT_KINDS = ['sun', 'window', 'led', 'fluorescent', 'hps'] as const;
+export const isLamp = (kind: string) => ['led', 'fluorescent', 'hps'].includes(kind);
 
 export const CONTAINER_KINDS = [
   'pot',

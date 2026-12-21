@@ -1,4 +1,4 @@
-import { render, screen } from '@testing-library/react';
+import { render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { I18nextProvider } from 'react-i18next';
 import { describe, expect, it } from 'vitest';
@@ -107,6 +107,30 @@ it('permet de corriger les 14 cm calculés d’une ancienne étagère sans chang
   await user.click(screen.getByRole('button', { name: 'Enregistrer' }));
   expect(saved.blocks).toEqual(old.blocks);
   expect(await screen.findByText('Hauteur calculée · 14 cm')).toBeVisible();
+});
+
+it('corrige une seule des deux lampes et demande la hauteur utile quand le pot est inconnu', async () => {
+  const user = userEvent.setup();
+  const sources = [{ kind: 'led', ppfd: 200 }, { kind: 'window' }, { kind: 'led', label: 'Bas', powerW: 40 }];
+  const original: SetupRecord = { ...setup, blocks: { ...setup.blocks,
+    environment: { kind: 'shelf', heightCm: 60 }, light: { sources } } };
+  let saved = original;
+  const setups = { get: async () => saved, put: async (record: SetupRecord) => { saved = record; } } as unknown as SetupRepo;
+  render(<I18nextProvider i18n={i18n}><SetupScreen setupId={original.id} setups={setups} garden={new Garden()}
+    loadData={async () => ({ varieties: [variety], cities: [], engine: {} as never })} /></I18nextProvider>);
+  expect(await screen.findByText('Indiquer la hauteur disponible')).toBeVisible();
+  expect(screen.getByText(/Lampe 1 · LED · Lumière reçue · 200/)).toBeVisible();
+  const second = screen.getByText(/Lampe 2 · LED · Bas/);
+  const controls = within(second.closest('details')!);
+  await user.click(second);
+  const field = controls.getByLabelText('Lumière au niveau des feuilles (PPFD)');
+  await user.type(field, '315,5');
+  await user.click(controls.getByRole('button', { name: 'Enregistrer la lumière' }));
+  expect(saved.blocks.light?.sources).toEqual([sources[0], sources[1], { ...sources[2], ppfd: 315.5 }]);
+  await user.click(screen.getByText(/Lampe 2 · LED · Bas · Lumière reçue · 315,5/));
+  await user.clear(field);
+  await user.click(controls.getByRole('button', { name: 'Enregistrer la lumière' }));
+  expect(saved.blocks).toEqual(original.blocks);
 });
 
 it('ajoute une exposition sans modifier le pot, la lampe ou le nom du lieu', async () => {

@@ -15,13 +15,13 @@
   "related": [],
 
   "scores": {
-    "taste": { "score": 3, "label": { "fr": "Bon" }, "why": { "fr": "3 — Bon · patrimoine ou cuisine de référence (All-America Selections (jury d'essais indépendants))" }, "grade": "C", "caveat": { "fr": "une seule source indépendante (All-America Selections (jury d'essais indépendants)) ; pas de panel ni d'appellation" }, "estimated": false },
-    "heat": { "score": 2, "label": { "fr": "Piquant léger" }, "why": { "fr": "5 000 SHU annoncés (Tummelsta Chili)" }, "grade": "D", "caveat": { "fr": "chiffre d'un seul vendeur, jamais mesuré ; le jury AAS parle d'un piquant doux, pas écrasant" }, "estimated": false },
-    "earliness": { "score": 5, "label": { "fr": "Très précoce" }, "why": { "fr": "5 — Très précoce · ≈ 63 j plantation → mûr (médiane de 1 chiffre)" }, "grade": "A", "caveat": null, "estimated": false },
-    "ease": { "score": 4, "label": { "fr": "Facile" }, "why": { "fr": "4 — Facile · espèce annuum (4) · témoignages indépendants favorables (All-America Selections (jury d'essais indépendants)) +1" }, "grade": "C", "caveat": { "fr": "un seul témoignage indépendant (All-America Selections (jury d'essais indépendants))" }, "estimated": false },
-    "productivity": { "score": 4, "label": { "fr": "Productif" }, "why": { "fr": "4 — Productif · tendance « productif » (All-America Selections (jury d'essais indépendants))" }, "grade": "C", "caveat": { "fr": "aucun comptage, seulement une tendance" }, "estimated": false },
-    "smallContainer": { "score": 3, "label": { "fr": "Pot moyen ~" }, "why": { "fr": "3~ — Pot moyen · estimé d'après l'espèce et la taille du fruit (annuum, fruits medium)" }, "grade": "D", "caveat": { "fr": "note dérivée de l'espèce (~), aucune observation en pot sur cette variété" }, "estimated": false },
-    "pruning": { "score": 4, "label": { "fr": "Tient bas" }, "why": { "fr": "4 — Tient bas · tient 34 cm sans taille (All-America Selections)" }, "grade": "C", "caveat": { "fr": "tient bas sans taille : aucune preuve de production après coupe ; À la limite haute d'une étagère de 45 cm ; un pincement probablement suffisant (non documenté)" }, "estimated": false }
+    "taste": { "score": 3, "label": { "fr": "Bon", "en": "Good" }, "why": { "fr": "3 — Bon · patrimoine ou cuisine de référence (All-America Selections (jury d'essais indépendants))", "en": "3 — Good · heritage or culinary reference (All-America Selections independent trial judges)" }, "grade": "C", "caveat": { "fr": "une seule source indépendante (All-America Selections (jury d'essais indépendants)) ; pas de panel ni d'appellation", "en": "One independent source (All-America Selections trial judges). No tasting panel or protected designation." }, "estimated": false },
+    "heat": { "score": 2, "label": { "fr": "Piquant léger", "en": "Mild heat" }, "why": { "fr": "5 000 SHU annoncés (Tummelsta Chili)", "en": "Tummelsta Chili lists 5,000 SHU." }, "grade": "D", "caveat": { "fr": "chiffre d'un seul vendeur, jamais mesuré ; le jury AAS parle d'un piquant doux, pas écrasant", "en": "One seller’s figure, with no measured value. The AAS judges describe gentle heat that does not overpower the flavour." }, "estimated": false },
+    "earliness": { "score": 5, "label": { "fr": "Très précoce", "en": "Very early" }, "why": { "fr": "5 — Très précoce · ≈ 63 j plantation → mûr (médiane de 1 chiffre)", "en": "5 — Very early · about 63 days from planting to ripe fruit (one figure)" }, "grade": "A", "caveat": null, "estimated": false },
+    "ease": { "score": 4, "label": { "fr": "Facile", "en": "Easy" }, "why": { "fr": "4 — Facile · espèce annuum (4) · témoignages indépendants favorables (All-America Selections (jury d'essais indépendants)) +1", "en": "4 — Easy · annuum species (4) · favourable independent evidence (All-America Selections trial judges) +1" }, "grade": "C", "caveat": { "fr": "un seul témoignage indépendant (All-America Selections (jury d'essais indépendants))", "en": "One independent account (All-America Selections trial judges)" }, "estimated": false },
+    "productivity": { "score": 4, "label": { "fr": "Productif", "en": "Productive" }, "why": { "fr": "4 — Productif · tendance « productif » (All-America Selections (jury d'essais indépendants))", "en": "4 — Productive · generally described as productive (All-America Selections trial judges)" }, "grade": "C", "caveat": { "fr": "aucun comptage, seulement une tendance", "en": "A general trend without fruit counts" }, "estimated": false },
+    "smallContainer": { "score": 3, "label": { "fr": "Pot moyen ~", "en": "Medium pot ~" }, "why": { "fr": "3~ — Pot moyen · estimé d'après l'espèce et la taille du fruit (annuum, fruits medium)", "en": "3~ — Medium pot · estimated from species and fruit size (annuum, medium fruits)" }, "grade": "D", "caveat": { "fr": "note dérivée de l'espèce (~), aucune observation en pot sur cette variété", "en": "Species-based rating (~). No observations of this variety in pots." }, "estimated": false },
+    "pruning": { "score": 4, "label": { "fr": "Tient bas", "en": "Stays short" }, "why": { "fr": "4 — Tient bas · tient 34 cm sans taille (All-America Selections)", "en": "4 — Stays short · 34 cm without pruning (All-America Selections)" }, "grade": "C", "caveat": { "fr": "tient bas sans taille : aucune preuve de production après coupe ; À la limite haute d'une étagère de 45 cm ; un pincement probablement suffisant (non documenté)", "en": "Stays short without pruning. No evidence of fruit production after cutting back. Near the upper limit for a 45 cm shelf. Pinching might be enough, but this is undocumented." }, "estimated": false }
   },
 
   "plant": {
@@ -43,7 +43,7 @@
 
   "traits": {
     "maturationDays": { "range": [60, 65], "from": "transplant" },
-    "potRecommendedL": { "range": [6, 15], "estimated": true, "basis": "derived", "why": { "fr": "AAS recommande un pot de 10 à 12 pouces (25 à 30 cm de diamètre) ; volume converti pour un pot courant de ce diamètre, 6 à 15 L selon sa forme" } }
+    "potRecommendedL": { "range": [6, 15], "estimated": true, "basis": "derived", "why": { "fr": "AAS recommande un pot de 10 à 12 pouces (25 à 30 cm de diamètre) ; volume converti pour un pot courant de ce diamètre, 6 à 15 L selon sa forme", "en": "AAS recommends a pot 10 to 12 inches across (25 to 30 cm). A typical pot of that diameter holds an estimated 6 to 15 litres depending on its shape." } }
   },
 
   "strengths": [
@@ -95,6 +95,6 @@
   "sources": [
     { "title": "Pepper Pot-a-peno F1 (All-America Selections)", "url": "https://all-americaselections.org/product/pepper-pot-a-peno/", "supports": ["highlights", "identity", "chili.species", "scores.taste", "scores.heat", "market.stability", "market.breeder", "market.proprietary", "plant", "fruit", "taste", "traits.maturationDays", "traits.potRecommendedL", "strengths", "weaknesses", "tips"] },
     { "title": "Jalapeno Pot-a-peno (Tummelsta Chili)", "url": "https://tummelstachili.com/capsicum-annuum/jalapeno-pot-a-peno/", "supports": ["aliases", "chili.scovilleShu", "scores.heat", "plant.heightCm", "taste.aromas", "weaknesses", "market.suppliers"] },
-    { "title": "PanAmerican Seed (siège, West Chicago, Illinois)", "url": "https://www.panamseed.com/", "supports": ["identity.origin"] }
+    { "title": "PanAmerican Seed (West Chicago, Illinois)", "url": "https://www.panamseed.com/", "supports": ["identity.origin"] }
   ]
 }

@@ -1,5 +1,5 @@
 // Intérieur : pot et lumière (spec moteur § 5.3) ; la hauteur est `checkHeight`.
-import type { Setup } from '../setup/schema';
+import { isLamp, type Setup } from '../setup/schema';
 import { checkHeight } from './height';
 import type { Check, EngineConfig, Needs, Verdict } from './types';
 import { verdictOf } from './verdict';
@@ -7,8 +7,7 @@ import { verdictOf } from './verdict';
 type LightLevel = 'low' | 'medium' | 'high' | 'veryHigh';
 const ORDER: LightLevel[] = ['low', 'medium', 'high', 'veryHigh'];
 
-const lampKinds = ['led', 'fluorescent', 'hps'];
-const lampsOf = (setup: Setup) => (setup.light?.sources ?? []).filter(s => lampKinds.includes(s.kind));
+const lampsOf = (setup: Setup) => (setup.light?.sources ?? []).filter(s => isLamp(s.kind));
 
 export function usesWindow(setup: Setup): boolean {
   const sources = setup.light?.sources ?? [];

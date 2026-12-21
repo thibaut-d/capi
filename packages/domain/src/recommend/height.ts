@@ -1,5 +1,5 @@
 import type { Setup } from '../setup/schema';
-import { UNBOUNDED_ENVIRONMENTS } from '../setup/schema';
+import { isLamp, UNBOUNDED_ENVIRONMENTS } from '../setup/schema';
 import type { Check, Derived, VarietyHeightTraits } from './types';
 
 // hauteur atteignable avec taille, part de la hauteur naturelle max — règle provisoire à sourcer, feature 6
@@ -16,8 +16,19 @@ export function usablePlantHeightCm(setup: Setup): Derived<number> {
   if (env.heightCm === undefined) {
     return { valueCm: Number.POSITIVE_INFINITY, confidence: 'unknown', missing: ['environment.heightCm'] };
   }
-  const pot = setup.container?.heightCm ?? 0;
-  const lamp = setup.light?.sources.reduce((m, s) => Math.max(m, (s.fixtureHeightCm ?? 0) + (s.distanceCm ?? 0)), 0) ?? 0;
+  const missing: string[] = [];
+  const pot = setup.container?.kind === 'ground' ? 0 : setup.container?.heightCm;
+  if (pot === undefined) missing.push('container.heightCm');
+  let lamp = 0;
+  if (!setup.light?.sources.length) missing.push('light.sources');
+  setup.light?.sources.forEach((source, i) => {
+    if (!isLamp(source.kind)) return;
+    const { fixtureHeightCm, distanceCm } = source;
+    if (fixtureHeightCm === undefined) missing.push(`light.sources.${i}.fixtureHeightCm`);
+    if (distanceCm === undefined) missing.push(`light.sources.${i}.distanceCm`);
+    if (fixtureHeightCm !== undefined && distanceCm !== undefined) lamp = Math.max(lamp, fixtureHeightCm + distanceCm);
+  });
+  if (pot === undefined || missing.length) return { valueCm: Number.POSITIVE_INFINITY, confidence: 'unknown', missing };
   return { valueCm: Math.max(0, env.heightCm - pot - lamp), confidence: 'computed', missing: [] };
 }
 

@@ -86,6 +86,30 @@ describe('contenu', () => {
     expect(commencer?.pages.every((id) => c.pages.some((p) => p.id === id))).toBe(true);
     expect(c.setups.map((s) => s.id)).toContain('etagere-led-coco');
   });
+  it('garde les écrans de Commencer, leurs renvois directs et leurs illustrations disponibles en anglais', () => {
+    const { pages, paths, varieties, images } = loadContent();
+    const start = paths.find(p => p.id === 'commencer')!.pages;
+    const linked = pages.filter(p => start.includes(p.id)).flatMap(p => p.related);
+    const ids = new Set([...start, ...linked]);
+    const descriptions = new Map(images.map(image => [image.path, image.alt]));
+    function checkText(value: unknown, path: string) {
+      if (!value || typeof value !== 'object') return;
+      if ('fr' in value) expect('en' in value && value.en, path).toBeTruthy();
+      for (const [key, child] of Object.entries(value)) {
+        if (key === 'image' && typeof child === 'string') expect(descriptions.get(child)?.en, child).toBeTruthy();
+        checkText(child, path + '.' + key);
+      }
+    }
+    for (const page of pages.filter(p => ids.has(p.id))) {
+      checkText([page.title, page.summary, page.screens], page.id);
+    }
+    for (const variety of varieties.filter(v => ids.has(v.id))) {
+      checkText(variety, variety.id);
+      for (const image of Object.values(variety.images ?? {})) {
+        if (typeof image === 'string') expect(descriptions.get(image)?.en, image).toBeTruthy();
+      }
+    }
+  });
   it('retombe sur fr', () => {
     expect(pick({ fr: 'Piment', en: 'Pepper' }, 'de')).toBe('Piment');
     expect(pick({ fr: 'Piment', en: 'Pepper' }, 'en')).toBe('Pepper');

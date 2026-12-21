@@ -15,11 +15,11 @@
   "related": [],
 
   "scores": {
-    "heat": { "score": 2.5, "label": { "fr": "Piquant" }, "why": { "fr": "15 000 – 30 000 SHU annoncés (Fatalii Seeds) ; 7 sur 10 pour deux cultivateurs et SpiceGarden, « comme un cayenne » pour Magic Garden Seeds" }, "grade": "D", "caveat": { "fr": "chiffre d'un seul vendeur, jamais mesuré" }, "estimated": false },
-    "ease": { "score": 4, "label": { "fr": "Facile ~" }, "why": { "fr": "4~ — Facile · espèce annuum (4)" }, "grade": "E", "caveat": { "fr": "note d'espèce (~)" }, "estimated": false },
-    "productivity": { "score": 4, "label": { "fr": "Productif" }, "why": { "fr": "4 — Productif · ≈ 80 fruits par plant (enibas), fruits small" }, "grade": "B", "caveat": null, "estimated": false },
-    "smallContainer": { "score": 5, "label": { "fr": "Minuscule pot" }, "why": { "fr": "5 — Minuscule pot · fruits mûrs en 2 L (Abramis (Heiko), Südhanggriller)" }, "grade": "B", "caveat": null, "estimated": false },
-    "pruning": { "score": 4, "label": { "fr": "Tient bas ~" }, "why": { "fr": "4~ — Tient bas · estimé d'après l'espèce et la taille du fruit (annuum, fruits small)" }, "grade": "D", "caveat": { "fr": "note dérivée de l'espèce (~), aucune observation de taille sur cette variété" }, "estimated": false }
+    "heat": { "score": 2.5, "label": { "fr": "Piquant", "en": "Medium heat" }, "why": { "fr": "15 000 – 30 000 SHU annoncés (Fatalii Seeds) ; 7 sur 10 pour deux cultivateurs et SpiceGarden, « comme un cayenne » pour Magic Garden Seeds", "en": "Fatalii Seeds lists 15,000–30,000 SHU. Two growers and SpiceGarden rate it 7 out of 10. Magic Garden Seeds compares it to cayenne." }, "grade": "D", "caveat": { "fr": "chiffre d'un seul vendeur, jamais mesuré", "en": "One seller’s figure, with no measured value." }, "estimated": false },
+    "ease": { "score": 4, "label": { "fr": "Facile ~", "en": "Easy ~" }, "why": { "fr": "4~ — Facile · espèce annuum (4)", "en": "4~ — Easy · annuum species (4)" }, "grade": "E", "caveat": { "fr": "note d'espèce (~)", "en": "Species-based rating (~)" }, "estimated": false },
+    "productivity": { "score": 4, "label": { "fr": "Productif", "en": "Productive" }, "why": { "fr": "4 — Productif · ≈ 80 fruits par plant (enibas), fruits small", "en": "4 — Productive · about 80 small fruits per plant (enibas)" }, "grade": "B", "caveat": null, "estimated": false },
+    "smallContainer": { "score": 5, "label": { "fr": "Minuscule pot", "en": "Very small pot" }, "why": { "fr": "5 — Minuscule pot · fruits mûrs en 2 L (Abramis (Heiko), Südhanggriller)", "en": "5 — Very small pot · ripe fruit in 2 litres (Abramis (Heiko), Südhanggriller)" }, "grade": "B", "caveat": null, "estimated": false },
+    "pruning": { "score": 4, "label": { "fr": "Tient bas ~", "en": "Stays short ~" }, "why": { "fr": "4~ — Tient bas · estimé d'après l'espèce et la taille du fruit (annuum, fruits small)", "en": "4~ — Stays short · estimated from species and fruit size (annuum, small fruits)" }, "grade": "D", "caveat": { "fr": "note dérivée de l'espèce (~), aucune observation de taille sur cette variété", "en": "Species-based rating (~). No observations of pruning this variety." }, "estimated": false }
   },
 
   "plant": {
@@ -40,7 +40,7 @@
   },
 
   "traits": {
-    "maturationDays": { "range": [60, 90], "from": "transplant", "estimated": true, "basis": "derived", "why": { "fr": "« ripe pods reported from around 60 days » (Fatalii Seeds) et récolte vers trois mois (SpiceGarden) : deux vendeurs, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage" } },
+    "maturationDays": { "range": [60, 90], "from": "transplant", "estimated": true, "basis": "derived", "why": { "fr": "« ripe pods reported from around 60 days » (Fatalii Seeds) et récolte vers trois mois (SpiceGarden) : deux vendeurs, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage", "en": "Fatalii Seeds reports ripe fruit from about 60 days and SpiceGarden puts harvest at about three months. Neither seller specifies the starting point. Catalogues usually count from transplanting." } },
     "lightNeed": { "level": "low" },
     "potMinL": { "value": 2 },
     "potRecommendedL": { "range": [5, 5] },
@@ -109,10 +109,10 @@
     }
   ],
   "sources": [
-    { "title": "Sibirischer Hauspaprika, Capsicum annuum (Hot-Pain.de, forum, fil 1940)", "url": "https://chiliforum.hot-pain.de/threads/sibirischer-hauspaprika-capsicum-annuum.1940/", "supports": ["evidence.windowProduction", "scores.productivity", "traits.lightNeed", "traits.perennial", "plant.heightCm", "fruit.color", "taste.aromas", "highlights", "strengths", "tips", "weaknesses"] },
-    { "title": "Sibirische Hauspaprika (Chili-pepper.de, forum, fil 127)", "url": "https://chili-pepper.de/threads/sibirische-hauspaprika.127/", "supports": ["evidence.windowProduction", "plant.heightCm", "traits.potRecommendedL", "fruit", "chili.scovilleShu"] },
-    { "title": "Chilisorten für die Fensterbank (Chili-pepper.de, forum, fil 1639)", "url": "https://chili-pepper.de/threads/chilisorten-fuer-die-fensterbank-indoor.1639/", "supports": ["evidence.windowProduction"] },
-    { "title": "Sibirischer Hauspaprika — mein Favorit (Grillsportverein, forum, fil 278675)", "url": "https://www.grillsportverein.de/forum/threads/sibirischer-hauspaprika-mein-favorit.278675/", "supports": ["evidence.windowProduction", "scores.smallContainer", "traits.potMinL", "traits.lightNeed", "market.stability", "taste", "chili.scovilleShu", "strengths", "weaknesses", "tips"] },
+    { "title": "Sibirischer Hauspaprika, Capsicum annuum (Hot-Pain.de, forum #1940)", "url": "https://chiliforum.hot-pain.de/threads/sibirischer-hauspaprika-capsicum-annuum.1940/", "supports": ["evidence.windowProduction", "scores.productivity", "traits.lightNeed", "traits.perennial", "plant.heightCm", "fruit.color", "taste.aromas", "highlights", "strengths", "tips", "weaknesses"] },
+    { "title": "Sibirische Hauspaprika (Chili-pepper.de, forum #127)", "url": "https://chili-pepper.de/threads/sibirische-hauspaprika.127/", "supports": ["evidence.windowProduction", "plant.heightCm", "traits.potRecommendedL", "fruit", "chili.scovilleShu"] },
+    { "title": "Chilisorten für die Fensterbank (Chili-pepper.de, forum #1639)", "url": "https://chili-pepper.de/threads/chilisorten-fuer-die-fensterbank-indoor.1639/", "supports": ["evidence.windowProduction"] },
+    { "title": "Sibirischer Hauspaprika — mein Favorit (Grillsportverein, forum #278675)", "url": "https://www.grillsportverein.de/forum/threads/sibirischer-hauspaprika-mein-favorit.278675/", "supports": ["evidence.windowProduction", "scores.smallContainer", "traits.potMinL", "traits.lightNeed", "market.stability", "taste", "chili.scovilleShu", "strengths", "weaknesses", "tips"] },
     { "title": "Siberian Indoor Pepper (Fatalii Seeds)", "url": "https://fataliiseeds.net/product/siberian-indoor-pepper/", "supports": ["chili.species", "chili.scovilleShu", "scores.heat", "plant", "fruit.color", "taste", "traits.maturationDays", "weaknesses", "market.suppliers"] },
     { "title": "Chili 'Grandpa's Siberian Home Pepper' (Magic Garden Seeds)", "url": "https://www.magicgardenseeds.com/Chili-Grandpas-Siberian-Home-Pepper-Capsicum-annuum-seeds", "supports": ["aliases", "identity", "chili.species", "plant", "traits.lightNeed", "taste.aromas", "chili.scovilleShu", "weaknesses", "tips", "market.suppliers"] },
     { "title": "Siberian Home Chile seeds (SpiceGarden)", "url": "https://www.spicegarden.eu/Siberian-Home-Chile-seeds-Capsicum-anuum", "supports": ["aliases", "chili.species", "chili.scovilleShu", "fruit.sizeCm", "fruit.shape", "traits.maturationDays", "tips"] }

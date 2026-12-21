@@ -19,7 +19,7 @@ remettent pas en cause les décisions déjà prises.
   leurs photos en lecture seule, y compris après la dernière culture.
 - [x] **Photo** — afficher les noms localisés des plants, différencier deux plants
   d’une variété et écarter les cultures terminées.
-- [ ] **Familles** — [26 pistes et quatre témoins](docs/content/variety-families.json)
+- [x] **Familles** — [26 pistes et quatre témoins](docs/content/variety-families.json)
   croisés avec les catalogues. [33 fiches 7 Pot triées](docs/content/variety-families-notes.md).
   - [x] Le 20 décembre, expliquer les deux paires de noms voisins et la F2 instable.
     Voir le [tri des cinq cas](docs/content/variety-families-notes.md). Conserver les
@@ -32,14 +32,18 @@ remettent pas en cause les décisions déjà prises.
     Documenter les noms proches et les origines contestées. Starfish reste une fiche.
   - [x] Le 21 décembre, réunir 17 jalapeños, distinguer le Fresno et vérifier
     la recherche sans accent sur mobile.
-  - [ ] Poursuivre les autres familles et surveiller les cinq identités incertaines.
+  - [x] Le 21 décembre, trier les 26 pistes et ajouter 15 sélections bilingues.
+    Au total, 21 familles, 260 fiches distinctes. Les cinq pistes sans groupe
+    comparable et la nouvelle vérification des cinq rocotos incertains sont
+    [documentées](docs/content/variety-families-notes.md). Conserver les liens
+    séparés tant qu’aucune preuve nouvelle ne permet de trancher.
   - [x] Proposer la famille dans le catalogue quand on saisit son nom complet.
     Conserver la grille des variétés et la recherche générale.
   - [x] Second pilote Rocoto le 19 décembre. 47 membres, un hybride distingué,
     liste par lots de 24 et retour à la même longueur après lecture d’une fiche.
   - [x] Premier pilote 7 Pot le 19 décembre. Sept membres, liens retour,
     fourchettes calculées, portraits et filtres limités au groupe en français et anglais.
-- [ ] **Assistant de culture** — [trois cas et parcours proposé](docs/product/parcours-2026-12-18.md).
+- [x] **Assistant de culture** — [trois cas et parcours proposé](docs/product/parcours-2026-12-18.md).
   Le 19 décembre, ordre validé par le propriétaire dans la [spécification](docs/superpowers/specs/2026-09-17-setup-advisor-design.md).
   - [x] Proposer le parcours facultatif lieu, place, contraintes avec retour et
     vérification avant enregistrement. Première contrainte traitée, la lumière.
@@ -62,8 +66,9 @@ remettent pas en cause les décisions déjà prises.
     lieu enregistré, en conservant les autres réglages et ses emplacements.
   - [x] Le 21 décembre, permettre de saisir et effacer la mesure de l’unique
     lampe d’appoint sans perdre la fenêtre ni son exposition.
-  - [ ] Documenter les hauteurs et les mesures de lumière des modèles quand les
-    données sont disponibles. Ne pas inventer de minimum.
+  - [x] Le 21 décembre, [documenter les quatre modèles](docs/content/semis-lumiere-notes.md)
+    et permettre la correction de chaque lampe. La position de la sonde dans
+    un essai ne donne pas la hauteur utile. Aucune valeur minimale imposée.
   - [x] Le 19 décembre, retirer les dimensions arbitraires du modèle d’étagère.
     Demander la hauteur disponible si elle est connue. Permettre de corriger
     les lieux existants sans modifier les mesures enregistrées à leur ouverture.
@@ -72,13 +77,16 @@ remettent pas en cause les décisions déjà prises.
 - [x] **Jardin sur mobile** — le 19 décembre, rendre visible l’état des interrupteurs,
   garder les onglets lisibles à 320 px et rouvrir les lieux et plantes après
   rechargement, y compris depuis les anciennes adresses.
-- [ ] **Précision des recommandations** — [abri, sources et tests séparés](docs/content/abri-notes.md).
+- [x] **Précision des recommandations** — [abri, sources et tests séparés](docs/content/abri-notes.md).
   Depuis le 19 décembre, les hypothèses de l’abri sont visibles et les verdicts
   qui en dépendent sont signalés comme estimés.
   Distinguer jour et nuit, printemps et automne avant tout changement des seuils.
   Le 19 décembre, [quatre sources relues](docs/content/semis-lumiere-notes.md).
   Avance au semis et crédit thermique visibles. Estimation signalée quand le calcul
   utilise ce crédit. Poursuivre les essais comparables avant de recalibrer les seuils.
+  - [x] Le 21 décembre, vérifier minima, maxima et moyennes séparément.
+    Les essais de printemps et d’automne ne justifient pas de recalibrage.
+    Signaler la hauteur utile inconnue si les dimensions sont incomplètes.
   - [x] Le 21 décembre, conserver le meilleur niveau connu entre fenêtre et
     lampe sans additionner les niveaux. Garder les réserves liées au vitrage.
   - [x] Le 21 décembre, distinguer la source déclarée du lieu. Si une lampe
@@ -99,7 +107,7 @@ remettent pas en cause les décisions déjà prises.
     un abri et afficher dès décembre les rappels de janvier à moins de seize jours.
   - [x] Aligner les rappels de semis et de sortie sur les moyens retenus par
     la fiche, conserver le rappel de rentrée et signaler les dates estimées.
-- [ ] **Traductions** — sept étapes de Commencer traduites, textes et descriptions
+- [x] **Traductions** — sept étapes de Commencer traduites, textes et descriptions
   des images inclus. Le 19 décembre, 97 textes anglais ajoutés aux quatre variétés
   proposées et 12 articles liés dotés de titres et résumés anglais. Les cinq
   écrans de Récolter régulièrement et les deux descriptions d’images sont traduits.
@@ -115,8 +123,20 @@ remettent pas en cause les décisions déjà prises.
     y compris les délais en semaines, les notes et la description de l’image.
   - [x] Le 21 décembre, traduire les sept écrans de Que faire juste après la
     levée, les notes et les descriptions des deux illustrations.
-  - [ ] Traduire les quatre autres articles (support de germination, kit de
-    départ, température du sol, calendrier IPM), les justifications des notes et les sources.
+  - [x] Le 21 décembre, traduire les quatre autres articles (support de germination,
+    kit de départ, température du sol, calendrier IPM), les justifications et
+    réserves des quatre fiches et les descriptions d’image. Conserver les titres
+    originaux des sources. Test de couverture des 124 écrans de ces 19 pages
+    et des quatre fiches proposées dans le parcours.
+
+### Suivi après le lot du 21 décembre
+
+Le périmètre ci-dessus est celui des quatre chantiers du 18 décembre.
+Les cinq cas de rocotos, les mesures des modèles et les seuils de l’abri
+restent sous surveillance documentaire. Les familles sont des sélections
+évolutives. Le classement pondéré de l’assistant reste à définir dans la
+[spécification, § 8](docs/superpowers/specs/2026-09-17-setup-advisor-design.md).
+La couverture anglaise hors de Commencer et de ses renvois reste partielle.
 
 ## Feuille de route validée le 2026-12-13
 

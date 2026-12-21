@@ -973,6 +973,7 @@ a.step-card__title:focus-visible::after { outline: 3px solid var(--color-accent-
 }
 .setup-height { border-block: 1px solid var(--color-rule); }
 .setup-height > summary {
+  overflow-wrap: anywhere;
   display: flex;
   align-items: center;
   justify-content: space-between;

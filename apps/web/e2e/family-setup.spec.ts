@@ -149,12 +149,30 @@ test('Sugar Rush regroupe trois fiches et garde le croisement à part', async ({
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
 });
 
-for (const [query, slug, count] of [['aji fantasy', 'aji-fantasy', 2], ['Testanera', 'serie-testanera', 3], ['jalapeno', 'type-jalapeno', 17]] as const) {
+for (const [query, slug, count] of [
+  ['aji fantasy', 'aji-fantasy', 2], ['Testanera', 'serie-testanera', 3], ['jalapeno', 'type-jalapeno', 17],
+  ['Scotch Bonnet', 'scotch-bonnet-type', 6],
+  ['Bode', 'type-bode', 2],
+  ['Cheiro', 'cheiro', 7],
+  ['Khang Starr', 'khang-starr', 8],
+  ['Fadda', 'fadda', 13],
+  ['Drax', 'drax', 16],
+  ['NuMex', 'numex', 24],
+  ['Habanero', 'habanero', 45],
+  ['Cayenne', 'type-cayenne', 26],
+  ['Bhut Jolokia', 'type-bhut-jolokia', 2],
+  ['Naga', 'naga', 9],
+  ['Scorpion', 'scorpion', 9],
+  ['Reaper', 'reaper', 16],
+  ['BBG', 'bbg', 14],
+  ['Pasilla', 'pasilla', 2],
+] as const) {
   test('accès à la famille ' + query + ' depuis le catalogue', async ({ page }) => {
     await page.goto('/fr/varietes/');
     await page.getByTestId('search-input').fill(query);
     await page.locator('.search-box .family-link a').click();
     await expect(page).toHaveURL(new RegExp('/familles/' + slug + '/'));
+    if (count > 24) await page.locator('[data-catalogue-more] button').click();
     await expect(page.locator('[data-catalogue-source] [data-id]:visible')).toHaveCount(count);
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
   });

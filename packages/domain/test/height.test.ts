@@ -11,6 +11,14 @@ const reaper = { heightCm: [60, 100] as [number, number], pruningTolerance: 'hig
 const apache = { heightCm: [30, 45] as [number, number], pruningTolerance: 'medium' as const };
 
 describe('usablePlantHeightCm', () => {
+  it('ne remplace pas les dimensions manquantes par zéro', () => {
+    const partial = { ...shelf, container: { kind: 'pot' }, light: { sources: [{ kind: 'window' }, { kind: 'led' }] } };
+    expect(usablePlantHeightCm(partial).missing).toEqual(['container.heightCm', 'light.sources.1.fixtureHeightCm', 'light.sources.1.distanceCm']);
+    expect(checkHeight(apache, partial, false).status).toBe('unknown');
+    expect(usablePlantHeightCm({ ...partial, environment: { ...shelf.environment, usableHeightCm: 32 } }).valueCm).toBe(32);
+    expect(usablePlantHeightCm({ ...shelf, light: { sources: [{ kind: 'window' }] } }).valueCm).toBe(38);
+    expect(usablePlantHeightCm({ ...shelf, light: { sources: [...shelf.light.sources, { kind: 'hps', distanceCm: 25, fixtureHeightCm: 5 }] } }).valueCm).toBe(8);
+  });
   it('soustrait pot, lampe et distance de la hauteur totale', () => {
     expect(usablePlantHeightCm(shelf)).toEqual({ valueCm: 14, confidence: 'computed', missing: [] });
   });

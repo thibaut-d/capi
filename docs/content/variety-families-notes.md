@@ -251,3 +251,63 @@ documente le type doux. Les usages viennent des fiches, y compris pour
 Le Fresno reste à part. Une comparaison de force, une ressemblance de forme
 ou un parent jalapeño seul ne suffisent pas (Jalapearl, Scarlett, Jalahot).
 Le slug de la fiche générique reste disponible à son adresse historique.
+
+## Revue des 26 pistes · 21 décembre 2026
+
+Les quinze nouvelles sélections couvrent 185 fiches distinctes. Les
+[listes bilingues](../../packages/content/families/) donnent les membres et
+le contre-exemple de chaque groupe. Les déclarations sont celles des
+fiches, notamment du sous-titre, de l’origine et des points forts. Un groupe
+peut présenter une sélection de fiches sans recenser tous les descendants.
+Les 21 groupes réunis couvrent 260 fiches distinctes. Une même variété peut
+être comparée par type ou par obtenteur, par exemple NuMex Piñata.
+
+| Groupe | Fiches | Critère et limite |
+| --- | ---: | --- |
+| Habanero | 45 | Type déclaré ou sélection documentée, dont 7 Pot Elizabeth. Ni le goût seul d’Ají Habanero ni un alias seul ne suffisent. |
+| Scotch Bonnet | 6 | Dont Mini Bonnet et Jamaican Hot. Scotch Brain est un croisement déclaré. |
+| Cayenne | 26 | Type explicite dans les fiches. Black Fangs est comparé au cayenne pour son goût. |
+| Pasilla | 2 | Pasilla Bajío et Holy Mole. Le poblano rouge séché est l’ancho. |
+| Bode | 2 | Bode Roxa est décrit comme un Bode. La couleur violette seule ne suffit pas. |
+| Cheiro | 7 | Terme commun. Cherio Roxa reste distinct malgré une possible inversion de lettres. |
+| NuMex | 24 | Sélections de l’université du Nouveau-Mexique. [Barker’s Hot](../../packages/content/varieties/barkers-hot.json) n’a qu’une attribution de revendeur. |
+| Fadda | 13 | Attribution à Fadda. La fiche de Poison Tail chez Peperhof ne nomme pas l’obtenteur. |
+| Khang Starr | 8 | Y compris Lemon StarrBurst et Starrscream. MOA Scotch Bonnet reste un parent annoncé. |
+| Drax | 16 | Attribution dans les fiches. Testanera Chocolate a deux attributions incompatibles. |
+| Bhut Jolokia | 2 | Mutation orange de Copenhague. Ne pas confondre mutation et croisement Douglah. |
+| Naga | 9 | Noms commerciaux et sélections. Naga 7 Pod est expliqué séparément. |
+| Scorpion | 9 | Sélections de Trinidad et de Moruga. Une pointe ou un parent ne suffit pas. |
+| Reaper | 16 | Base et croisements déclarés, explicitement distingués dans le texte. Gorol conteste Yellow Reaper. |
+| BBG | 14 | Désignation commerciale Bubblegum. Ne pas en déduire une lignée 7 Pot commune. |
+
+### Cinq pistes sans page de comparaison
+
+- Piquillo et Starfish ont chacun une seule fiche publiée dans le relevé.
+- [Friggitello](../../sources/guide/varietes/friggitello/sources.md) et
+  [Pepperoncini](../../sources/guide/varietes/pepperoncini/sources.md)
+  se recouvrent dans les synonymes Golden Greek et Tuscan Pepper. Comparer
+  deux sélections distinctes demanderait une identification plus précise.
+- MAMP ne donne qu’une fiche principale, BBG7 MAMP. Chez Peach Jes et BBG Black
+  Jess il désigne un parent. Les deux formes commerciales restent sur leur fiche.
+- Bhutlah a six formes dans le relevé. Gasoline est un croisement,
+  Kraken lui ressemble et l’ascendance de Scotch Brains XCP reste incertaine.
+
+Les quatre témoins Black, Red, Ají et Trinidad restent exclus. Une couleur,
+un terme générique ou un lieu seuls ne définissent pas une famille.
+
+### Nouvelle vérification des cinq rocotos · 21 décembre
+
+- [AISPES, Rocoto Guatemalan Orange](https://www.aispes.org/gallerie-fotografiche.asp?id=7&l=1&n=736)
+  — C, notice consultée, inspiration seule. Fruit jaune orangé, origine
+  guatémaltèque. Aucun identifiant ne relie les deux lots commerciaux.
+- [South Devon, Mini Olive](https://southdevonchillifarm.co.uk/products/rocoto-mini-olive-chilli-seeds)
+  — D, notice relue, inspiration seule. Le vendeur décrit un fruit qui finit
+  bordeaux et une possible instabilité.
+  [Pepper Diaries](https://pepperdiaries.com/mini-olive-rocoto-pepper-review/)
+  — E, témoignage consulté, inspiration seule. Fruit décrit comme olive
+  à maturité, sans traçabilité commune avec le lot précédent.
+- [Gorol, Grande Rojo F2](https://www.gorolchilli.cz/eshop/rocoto-grande-rojo-f2)
+  — D, notice relue, inspiration seule. L’avertissement d’instabilité demeure.
+
+Garder cinq liens séparés et 47 membres comptés. Ne réexaminer ce classement
+que sur pièce nouvelle, par exemple une traçabilité des lots ou une génération fixée.
