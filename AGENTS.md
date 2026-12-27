@@ -4,6 +4,10 @@ Pour tout agent (Claude Code, Codex, autre) et toute personne qui travaille sur 
 de l'outil ; les spécificités Claude Code sont dans [CLAUDE.md](CLAUDE.md). Ce fichier dit *comment*
 on travaille ; *quoi* construire est dans les documents d'autorité ci-dessous.
 
+Pour reprendre un chantier, utiliser [le sommaire du suivi](TODO.md) et [la carte des sources](docs/reprise.md).
+Pour vérifier la provenance d’une note ou d’un verdict, ouvrir [verifier-derivation](.agents/skills/verifier-derivation/SKILL.md).
+Ces aides ne changent ni l’ordre d’autorité du § 2 ni les contrôles du § 9.
+
 ## 1. Penser utilisateur avant technique
 
 **Règle du 2026-09-19, posée par le propriétaire.** Avant tout schéma, toute table, tout type,

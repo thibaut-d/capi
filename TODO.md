@@ -1,5 +1,17 @@
 # TODO — Chantiers ouverts
 
+## Retrouver un chantier
+
+| Travail | Point de reprise |
+| --- | --- |
+| Produit, parcours, mobile | [Parcours et critères](docs/product/parcours-2026-12-18.md) · [Dernier bilan du 21 décembre](docs/product/reliquats-2026-12-21.md) |
+| Catalogue | [Fiche](#chantier-1) · [Variétés](#chantier-2) · [Familles](#chantier-6) · [Tri](#chantier-8) |
+| Notes | [Goût](#chantier-3) · [Autres axes](#chantier-4) · [Sources et contrôles](docs/reprise.md) |
+| Développement | [Socle](#chantier-0) · [Données de référence](#chantier-5) · [Cultures](#chantier-7) · [Spécifications](docs/superpowers/specs/) |
+| Images ou avis Reddit | [Consignes de collecte](TODO-CODEX.md) · [Liste des images](TODO-IMAGES.md) à filtrer par identifiant |
+
+Localiser les rubriques avec `rg -n '^## ' TODO.md`, puis chercher le numéro, le chemin ou le slug dans les relevés récents. Vérifier la dernière décision avant de reprendre une ancienne case. Pour chaque lot, conserver ici un seul point de reprise avec lien vers le détail, critère restant et éventuel blocage. Une fois le lot vérifié, garder la preuve dans son bilan et retirer les rappels devenus inutiles.
+
 ## Reprise des dossiers ouverts · 21 décembre 2026
 
 [Résultats, maquette et commandes](docs/product/reliquats-2026-12-21.md).
@@ -734,6 +746,8 @@ Ensuite :
 
 ---
 
+<a id="chantier-1"></a>
+
 ## Chantier 1 — Formalisation de la fiche d'une variété
 
 **But.** Une fiche = un fichier JSON validé par Zod, rendu en **trois niveaux** : la **carte**
@@ -865,6 +879,8 @@ piment » / « La culture ».
   par pas de 0,5) et la faire vérifier par le validateur.
 
 ---
+
+<a id="chantier-2"></a>
 
 ## Chantier 2 — Recherche de toutes les variétés commerciales à lister
 
@@ -1138,6 +1154,8 @@ qui copie qui, trous géographiques).
 
 ---
 
+<a id="chantier-3"></a>
+
 ## Chantier 3 — Scores dérivés des preuves (le goût d'abord)
 
 **But.** Qu'un score affiché sur une fiche ne soit jamais l'avis de l'agent qui l'a remplie, et
@@ -1197,6 +1215,8 @@ qu'un « 4 » veuille dire la même chose sur toutes les fiches. Premier axe : `
   et l'écran qui dit « réputé séché ».
 
 ---
+
+<a id="chantier-4"></a>
 
 ## Chantier 4 — Normaliser les autres axes comme le goût
 
@@ -1267,6 +1287,8 @@ revus une fois après la première passe Reddit.
 
 ---
 
+<a id="chantier-0"></a>
+
 ## Chantier 0 — Socle technique (tranche verticale)
 
 **But.** Prouver toutes les couches une fois, sur le web, avec la stack de la
@@ -1315,6 +1337,8 @@ tranchée (Luciole).
 - [x] Spec socle : « quinze features » en § 8 ; plus de budget « PWA » (§§ 2.2, 8.1, 9.4) ; composants `Page`/`ModeCard`/`FactCard` et `schemas/collection.ts` notés non construits dans SPEC.md — révision 5, 2026-09-22.
 - [x] AGENTS.md § 2 : lignes SPEC.md / CLAUDE.md / README.md / `docs/decisions/` ajoutées le 2026-10-03.
 
+<a id="chantier-5"></a>
+
 ## Chantier 5 — Pipelines de données (`tools/refs`)
 
 **But.** Toute donnée de référence du moteur ou des fiches est produite par un script testé, depuis
@@ -1335,6 +1359,8 @@ saisis ([chantiers 3 et 4](#chantier-3--scores-dérivés-des-preuves-le-goût-da
 8. [x] Sorties dans `packages/content/refs/climate/` : `cities.json` (index léger des villes de référence, cases, modificateurs), `fr.json`, `de.json` ; `variety-selected-at.json` et `breeders-geography.json` dans `refs/` (schémas `breederSchema`, `varietySelectedAtSchema`, copie + `--check`, cohérence `breederId`/`refCity` testée, `loadRefs()`, avertissement `validate:content` sur un `breederId` inconnu) — 2026-09-22 ; `ca.json` ajouté le même jour. `ghcn.json` (filet mondial, US) le même jour. `ghcn.json` porte aussi la résolution synoptique (2026-09-22). Reste : ERA5 pour les 441 villes sans station (étape 6), HadUK-Grid pour le reste du Royaume-Uni.
 
 ---
+
+<a id="chantier-6"></a>
 
 ## Chantier 6 — Fiches de famille (« air de famille »)
 
@@ -1408,6 +1434,8 @@ Starfish, Bode, Cheiro, Testanera, Jay's…).
 
 ---
 
+<a id="chantier-7"></a>
+
 ## Chantier 7 — Au-delà du piment : un sélecteur de cultures
 
 **But.** Capi ne restera pas un site sur le seul piment. Décision du propriétaire du 2026-12-01 :
@@ -1435,6 +1463,8 @@ tomates, potagères classiques, aromatiques, médicinales, petits fruits…).
    propriétaire question par question.
 
 ---
+
+<a id="chantier-8"></a>
 
 ## Chantier 8 — Trier les fiches visuelles selon le guide, puis le grand PDF
 
