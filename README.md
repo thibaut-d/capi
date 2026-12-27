@@ -99,16 +99,30 @@ capi/
 Caddy qu'il partage avec hyphagraph ([ADR 0008](docs/decisions/0008-hebergement-vps-ovh.md)). Le
 DevOps et les serveurs sont réservés à une session Opus (décision du propriétaire, 2026-09-27).
 
-- **Déploiement depuis le poste (voie actuelle).** Décision du propriétaire, 2026-12-06 : pas
-  d'abonnement payant aux minutes GitHub Actions ; les jobs de la CI ne démarrent plus (dépôt privé,
-  quota gratuit épuisé). Après un gate local vert (AGENTS.md § 9) et un push sur `main` :
-  `bash scripts/deploy-local.sh`. Le script construit `origin/main` en production dans une copie
+- **Publication automatique.** Après un push sur `main`, la CI publie la dernière révision si
+  les contrôles réussissent. Conserver la variable de dépôt `STAGE=production`. Ne pas lancer
+  simultanément la publication locale et celle de GitHub Actions.
+- **Secours en cas de panne GitHub.** Après les contrôles locaux (AGENTS.md § 9), vérifier
+  `git log -1`, puis lancer `bash scripts/deploy-local.sh --local` depuis Git Bash. Ce mode utilise
+  le commit local `HEAD` sans fetch ni push. Les modifications non commitées sont exclues.
+  Pour choisir un commit local vérifié, préfixer la commande par `DEPLOY_SHA=<sha>`.
+  Pour tester sans envoi, lancer `bash scripts/deploy-local.sh --local --build-only`.
+  Le transfert avec ce script nécessite Docker Desktop, Alpine et SSH vers le VPS.
+  La construction peut encore télécharger des dépendances pnpm. Au retour de GitHub, réconcilier `main`
+  avec la version publiée avant de pousser pour éviter de remplacer un correctif local.
+- **Secours sans Docker Desktop.** Depuis Git Bash, avec Ubuntu sous WSL, rsync et
+  openssh-client, lancer `bash scripts/deploy-wsl.sh --check` pour lire le lien en ligne
+  sans publier. Après les mêmes contrôles locaux, `bash scripts/deploy-wsl.sh --local`
+  construit le commit local et le publie sur brindilo.com avec la clé de déploiement.
+  Les deux chemins de secours utilisent le même dossier de construction, un seul à la fois.
+- **Depuis le poste avec GitHub disponible.** `bash scripts/deploy-local.sh` récupère
+  `origin/main`. Les deux modes construisent la version de production dans une copie
   propre (`tmp/deploy-worktree`, jamais le dossier de travail partagé par les sessions) puis lance
   `scripts/deploy-vps.sh` dans un conteneur Alpine (Docker Desktop requis : rsync n'existe pas dans
   Git Bash). Il lit la clé `~/.ssh/brindilo_deploy` et l'empreinte `~/.ssh/brindilo_known_hosts`
   (vérifiée le 2026-12-06 : même clé d'hôte que le VPS déjà connu). Retour arrière :
   `ROLLBACK_TO=<horodatage> bash scripts/deploy-local.sh`.
-- Le job `deploy` de la CI (quand elle tourne) construit le site après le gate et lance `scripts/deploy-vps.sh` : rsync
+- Le job `deploy` de la CI construit le site après le gate et lance `scripts/deploy-vps.sh` : rsync
   de `apps/web/dist` dans `/srv/brindilo/releases/<horodatage>`, puis bascule du lien `current`.
   Aucun rechargement de Caddy. Une tâche cron du serveur ne garde que les cinq dernières versions.
 - Secrets GitHub (Settings → Secrets and variables → Actions) : `BRINDILO_DEPLOY_KEY` (clé privée
@@ -118,7 +132,7 @@ DevOps et les serveurs sont réservés à une session Opus (décision du propri�
 - **Retour arrière** : `ROLLBACK_TO=<horodatage> DEPLOY_HOST=… DEPLOY_KEY=… bash scripts/deploy-vps.sh`
   rebascule `current` sur une version gardée.
 - **Bloc Caddy** : `deploy/brindilo.caddy`, copié à la main dans `/srv/caddy-sites/` puis
-  `docker exec hyphagraph-dev-caddy-1 caddy reload --config /etc/caddy/Caddyfile --adapter caddyfile`.
+  `docker exec hyphagraph-edge-caddy-1 caddy reload --config /etc/caddy/Caddyfile --adapter caddyfile`.
 - URL publique : la variable de dépôt `SITE` vaut `https://brindilo.com` par défaut dans la CI ; en
   local, `SITE=https://brindilo.com pnpm --filter web build`. Sans elle, `astro.config.mjs` retombe
   sur `https://capi.example`.
@@ -129,7 +143,7 @@ DevOps et les serveurs sont réservés à une session Opus (décision du propri�
 
 ## Licences
 
-- Le code est privé pour l'instant.
+- Le dépôt est public. Aucune licence générale de réutilisation du code n’est spécifiée ici.
 - Polices : SIL OFL 1.1 et Apache 2.0, détail dans [apps/web/public/fonts/LICENSES.md](apps/web/public/fonts/LICENSES.md).
 - Images de contenu : chacune a son entrée (licence, auteur, source, texte alternatif) dans
   [packages/content/images.json](packages/content/images.json), validée en CI ; seulement libres de
